@@ -1,0 +1,19 @@
+KAILASH — QUY ƯỚC DỰNG VÀ GIỌNG
+
+Video chính dài 20:42, tức 1.242 giây. Bản Anh gồm 175 đoạn lời có độ dài khác nhau, từ ba đến mười giây. Chín phần đầu mỗi phần 120 giây; phần cuối 162 giây. Các đoạn hình độc lập với câu lời: có 125 ô hình, gồm 124 ô mười giây và ô cuối hai giây. Clip nguồn cuối vẫn sinh mười giây, lấy source 8–10. Bộ prompt gồm 125 chính và năm dự phòng, tổng 130 trong 13 TXT, mỗi TXT mười prompt đánh số liên tục. Dự phòng chỉ thay hình, không nối dài video.
+
+Mỗi prompt có hai câu bắt buộc: “Video không có âm thanh, không có lời nói.” và “Không có hình trẻ em.” Không để trẻ em xuất hiện trong đoàn người xa, tranh, tượng, phản chiếu hoặc ảnh thật chèn vào. Mọi người trong cảnh dựng rõ từ hai mươi lăm tuổi. Các cảnh chính ngoài trời: đường hành hương, núi, hồ, tường đổ và mô hình giải thích ngoài trời. Không phòng thí nghiệm, nhà khoa học hiện đại, phỏng vấn hoặc người dẫn trên màn hình.
+
+Phân biệt minh họa, phục dựng lịch sử, mô hình định tính và tư liệu thật. Prompt archive là ô trống để editor chèn bảng, bản đồ hoặc trang thật có nguồn. Không dùng hình AI tạo chữ như bằng chứng. Không biến một di chỉ thành kinh đô đã được xác định. Giữ Qionglong/Qulong, Khardong và Gurgyam tách nhau; mẫu định tuổi ở một nơi không tự định ngày xây mọi tường ở nơi khác.
+
+Dựng theo chủ thể đang được nói tới. Cận đá khi nói cấu tạo, góc thấp theo bước chân khi nói tuyến đi, toàn cảnh khi định vị, mặt cắt khi giải thích nước và lớp đất. Tránh cắt máy móc chỉ vì hết một câu. Đầu mỗi phần có hình cụ thể; giữa phần đặt lại vật, số hoặc câu hỏi; nhịp giới hạn ngắn ở cuối phần rồi chuyển sang câu hỏi tiếp theo. Cảnh kết trở về hòn đá và đường đi mở đầu, để một câu hỏi còn lại về Cung điện Bạc.
+
+Bảng 17 mã giọng mới nhất là chuẩn. Bản Pháp đổi từ Henri sang Yves theo trả lời rõ ràng của người dùng ngày 2 tháng 12 năm 2026; không có thay thế giọng âm thầm khác. Tiếng Việt là Nam Minh. Nhật và Hàn dùng đúng Supertonic 3 M1, preset số năm; các mã Piper giữ cả tên mô hình và speaker số không. Ấn Độ dùng Hindi Rohan. Hồ sơ lưu ID, locale, nguồn backend, tốc độ, không đổi cao độ và mã kiểm tra mô hình.
+
+Năm giọng thuộc nhóm tốc độ đã chốt dùng tốc độ nền 0,98×: Anh, Tây Ban Nha, Pháp, Bồ Đào Nha và Phần Lan. Giữ cao độ gốc. Với nhóm này, biên tập lời và khoảng ngắt để vừa mốc, không tự tăng tempo phía sau rồi vẫn gọi là 0,98×. Mười hai giọng còn lại căn tốc độ theo từng phần của bản Anh và giữ cao độ. Khớp tổng và ranh giới phần không có nghĩa mọi câu dịch trùng đúng từng clip mười giây.
+
+Tool được dùng qua các backend của Melo-Viet-Studio 1.3.1 ghim revision trên GitHub, chạy trong môi trường Linux. Không tuyên bố đã mở giao diện Windows. Giọng trực tuyến do dịch vụ cung cấp; các mô hình Piper và Supertonic là mô hình cục bộ có mã kiểm tra. Danh mục một số mô hình Bắc Âu chưa nêu rõ giới tính; giữ đúng mã người dùng đã chọn và ghi trạng thái metadata, không gán xác minh giới tính chưa thực hiện.
+
+Bản dịch được rà thuật ngữ, địa danh, chiều đi, mốc năm, số và các nhịp giới hạn. Các bản địa hóa là chuyển ngữ theo ngữ cảnh, có thể cô đọng câu để giữ thời lượng. Chưa có biên tập hoặc nghe duyệt độc lập bởi người bản ngữ. Đối chiếu input, metadata dịch vụ, checksum và thời lượng là kiểm tra kỹ thuật, không thay thế nghe duyệt.
+
+Khi giao, mọi MP3 cần được giải mã kiểm tra đủ 59.616.000 mẫu ở 48 kHz. Giữ hồ sơ VoiceID và chỉ mục link/SHA để các tập sau dùng cùng nhận dạng. Không tự chuyển preset do đổi tốc độ. Tệp kiểm tra và manifest cho biết những bước thực sự đã chạy; chỉ đánh dấu hoàn tất khi đủ đầu ra thực và link đã kiểm tra.

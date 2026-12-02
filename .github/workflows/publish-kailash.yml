@@ -1,0 +1,22 @@
+name: Publish requested Kailash twenty minute documentary materials
+on:
+  push:
+    branches: [codex/kailash-20m42s-20261202]
+    paths: ['deliveries/kailash_20261202/READY.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /deliveries/kailash_20261202/
+      - name: Verify completed files and publish authorized downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python deliveries/kailash_20261202/publish_release.py

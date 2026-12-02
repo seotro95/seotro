@@ -1,0 +1,110 @@
+{
+  "locale": "vi-VN",
+  "voice_id": "vi-VN-NamMinhNeural",
+  "engine": "edge",
+  "base_speed": 1.0,
+  "approved_speed_preserved": false,
+  "pitch_shift": false,
+  "target_seconds": 1242,
+  "expected_decoded_samples_48000": 59616000,
+  "script_sha256": "fe0dba7414c6aede9c14557a74213bcdbcbbd76b31b165219eaa4715892c6709",
+  "source_commit": "4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043",
+  "mp3_filename": "KAILASH_Viet_Nam_Nam_Minh_20m42s.mp3",
+  "mp3_bytes": 14904620,
+  "mp3_sha256": "deba5fb5befe771c147645ff562150a21465d1ba20e6303306490384bd97e5e0",
+  "timing": [
+    {
+      "chapter": 1,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 114.008,
+      "ratio": 0.9500666666666666,
+      "base_speed": 1.0,
+      "alignment_speed": 0.9500666666666666,
+      "padding_seconds": 0.023458333333333335
+    },
+    {
+      "chapter": 2,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 115.208,
+      "ratio": 0.9600666666666666,
+      "base_speed": 1.0,
+      "alignment_speed": 0.9600666666666666,
+      "padding_seconds": 0.023041666666666665
+    },
+    {
+      "chapter": 3,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 109.424,
+      "ratio": 0.9118666666666667,
+      "base_speed": 1.0,
+      "alignment_speed": 0.9118666666666667,
+      "padding_seconds": 0.025083333333333332
+    },
+    {
+      "chapter": 4,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 102.488,
+      "ratio": 0.8540666666666666,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8540666666666666,
+      "padding_seconds": 0.0275625
+    },
+    {
+      "chapter": 5,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 101.14133333333334,
+      "ratio": 0.8428444444444444,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8428444444444444,
+      "padding_seconds": 0.028041666666666666
+    },
+    {
+      "chapter": 6,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 102.776,
+      "ratio": 0.8564666666666667,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8564666666666667,
+      "padding_seconds": 0.027458333333333335
+    },
+    {
+      "chapter": 7,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 100.01333333333334,
+      "ratio": 0.8334444444444444,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8334444444444444,
+      "padding_seconds": 0.0284375
+    },
+    {
+      "chapter": 8,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 102.344,
+      "ratio": 0.8528666666666667,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8528666666666667,
+      "padding_seconds": 0.027604166666666666
+    },
+    {
+      "chapter": 9,
+      "target_seconds": 120.0,
+      "raw_at_base_seconds": 105.272,
+      "ratio": 0.8772666666666666,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8772666666666666,
+      "padding_seconds": 0.026583333333333334
+    },
+    {
+      "chapter": 10,
+      "target_seconds": 162.0,
+      "raw_at_base_seconds": 135.512,
+      "ratio": 0.8364938271604938,
+      "base_speed": 1.0,
+      "alignment_speed": 0.8364938271604938,
+      "padding_seconds": 0.0274375
+    }
+  ],
+  "provider_text_metadata_verified": true,
+  "local_models_input_text_hashes_recorded": true,
+  "independent_native_listening_review": false
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "locale": "en-US",
+    "voice_id": "en-US-AndrewNeural",
+    "engine": "edge",
+    "backend_language": "en-US",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_My_Tieng_Anh_20m42s.mp3",
+    "reference_full_audio_sha256": "b9d273c6c0a8fac00c7af113864a79bf9d345ceaf05f8f3b8e48c1390f174859",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/en-US.mp3",
+    "reference_excerpt_sha256": "5eebe9881f510e28f03274b2979725207548ef7ff9a23f7dd4805d982c04b74f",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "vi-VN",
+    "voice_id": "vi-VN-NamMinhNeural",
+    "engine": "edge",
+    "backend_language": "vi-VN",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Viet_Nam_Nam_Minh_20m42s.mp3",
+    "reference_full_audio_sha256": "deba5fb5befe771c147645ff562150a21465d1ba20e6303306490384bd97e5e0",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/vi-VN.mp3",
+    "reference_excerpt_sha256": "93f7a5c6e50cfd37f93a0bec29d729181cdc2e4c2e490a9bd2331b17f8f95f0b",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "es-ES",
+    "voice_id": "es-ES-AlvaroNeural",
+    "engine": "edge",
+    "backend_language": "es-ES",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Tay_Ban_Nha_20m42s.mp3",
+    "reference_full_audio_sha256": "64ccbdba063fe9f2ff6495c573f0f71ebcdfd25a329eac1458dc9f6932c0330c",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/es-ES.mp3",
+    "reference_excerpt_sha256": "8e3754e017ea37359d3b30dd9a8be90fea071a7e5893e7cb58edd9bab90984fa",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fr-FR",
+    "voice_id": "fr-FR-YvesNeural",
+    "engine": "edge",
+    "backend_language": "fr-FR",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Phap_Yves_20m42s.mp3",
+    "reference_full_audio_sha256": "770122f49eef359d1c6dec4dedf73ca1a0d633ba7b262fb701212ab58ad424af",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/fr-FR.mp3",
+    "reference_excerpt_sha256": "b5b2db086e1ee4959a333812e8be631f6ffcf3a636ed666963ed6f6b6296408e",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ja-JP",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "JP",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Nhat_Ban_20m42s.mp3",
+    "reference_full_audio_sha256": "760d33668b42e092876773dfbbaca0430da960e023b049bc8bfceb7cf4629123",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/ja-JP.mp3",
+    "reference_excerpt_sha256": "0621dccf39ce8e63bc40d0c02e761dadffca5cd35e95f64f80a79469f0de99db",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ko-KR",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "KR",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Han_Quoc_20m42s.mp3",
+    "reference_full_audio_sha256": "84e74100a71ccd5635a4dd90fd02b17d1ec87d7625d1758bf1a93ec293f39311",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/ko-KR.mp3",
+    "reference_excerpt_sha256": "640093d912852651a9c739220cdb7b257e06aeebc84480f69fb22db350ee3c9f",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "de-DE",
+    "voice_id": "piper:de_DE-thorsten-medium:0",
+    "engine": "piper",
+    "backend_language": "DE",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Duc_20m42s.mp3",
+    "reference_full_audio_sha256": "0d0e837308fff26a49a6afff4071498bdcce45fae32c92258920f756e1ab7f56",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/de-DE.mp3",
+    "reference_excerpt_sha256": "6642bc35612f97ae080b6a4dfba5c1e88377baf31d54a44ec612cb1653ec171b",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "it-IT",
+    "voice_id": "piper:it_IT-riccardo-x_low:0",
+    "engine": "piper",
+    "backend_language": "IT",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Y_20m42s.mp3",
+    "reference_full_audio_sha256": "8820c22663a0ae41ae4b207ae0b17ebb7941006ae938cb41a825958f23c26f50",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/it-IT.mp3",
+    "reference_excerpt_sha256": "73c4b85b39585e8e161407f44789abbe77d969425eb8ee8a4cd294f02fd0f626",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pt-PT",
+    "voice_id": "pt-PT-DuarteNeural",
+    "engine": "edge",
+    "backend_language": "pt-PT",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Bo_Dao_Nha_20m42s.mp3",
+    "reference_full_audio_sha256": "ddbca04468c2a9375d17f3faafa99ab344d1c00b8fa37122fe851ed339f4c5cf",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/pt-PT.mp3",
+    "reference_excerpt_sha256": "f5e2a8446b07cb10379385bb1878c7cdb393cf16019fe0a6de01a1379c6762fe",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nl-NL",
+    "voice_id": "piper:nl_NL-pim-medium:0",
+    "engine": "piper",
+    "backend_language": "NL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Ha_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "cad5558a0f6e2c1e70e27dd4bd1bfedd045bf8547ff4d7073f972aba839e8957",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/nl-NL.mp3",
+    "reference_excerpt_sha256": "12f81cd5b219987a4d6f6e81067a1e74d3591a8ecba31ae7294b1f82013fab62",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pl-PL",
+    "voice_id": "piper:pl_PL-mc_speech-medium:0",
+    "engine": "piper",
+    "backend_language": "PL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Ba_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "c79508cc36ea8e96d7c1fd318ed08e4aecea93077e45c69a00a2602a1162fc04",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/pl-PL.mp3",
+    "reference_excerpt_sha256": "d0e226ec8f783490174ba91b9226eeb951ff3cf0ff47befa1dc4183d18ea25ad",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "sv-SE",
+    "voice_id": "piper:sv_SE-nst-medium:0",
+    "engine": "piper",
+    "backend_language": "SV",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Thuy_Dien_20m42s.mp3",
+    "reference_full_audio_sha256": "891f8b458a60a483de8cb2be4e1cbff9109c6e4a46478bc88c6adbdabbfe10f6",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/sv-SE.mp3",
+    "reference_excerpt_sha256": "71172f144cc4a3da08a2d19e47084cc0b69529f68eb4c40d1250c2351bec1649",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "da-DK",
+    "voice_id": "piper:da_DK-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "DA",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Dan_Mach_20m42s.mp3",
+    "reference_full_audio_sha256": "e1dcd6d1ab40737471d60ae0bf849c3b802850622c81939f1429e9dc2c6dcb6b",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/da-DK.mp3",
+    "reference_excerpt_sha256": "ae9d2bbfae692174031b209c5347d4b27b00d96de01139fcf42822a7e1331bf4",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fi-FI",
+    "voice_id": "fi-FI-HarriNeural",
+    "engine": "edge",
+    "backend_language": "fi-FI",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Phan_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "2f1a1138fdb59c4410127b02dfea92b7cb4cbc83eb9bcea8951514f7e3103fff",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/fi-FI.mp3",
+    "reference_excerpt_sha256": "3ecbf40dacd23f3fc645fa00172624ba0aab2e3f6b6ffcc3d216bb38849c1232",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nb-NO",
+    "voice_id": "piper:no_NO-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "NO",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Na_Uy_20m42s.mp3",
+    "reference_full_audio_sha256": "de963d633fde63f5385ae577d4da1de593d50f2d66da42b69461a314bb71b6df",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/nb-NO.mp3",
+    "reference_excerpt_sha256": "3530f8352819517cca52b4282dacee0baed413003038842134b627b6cfeaa447",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "cs-CZ",
+    "voice_id": "piper:cs_CZ-jirka-medium:0",
+    "engine": "piper",
+    "backend_language": "CS",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_Sec_20m42s.mp3",
+    "reference_full_audio_sha256": "fc2abe2e8733f42f0febb575170f3933eaa2700735133f1f6de29147f50438fe",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/cs-CZ.mp3",
+    "reference_excerpt_sha256": "e22e404c609f9832eb3937b5fe2f5cddf1e0f978ccbea1521b8356da6d6544bd",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "hi-IN",
+    "voice_id": "piper:hi_IN-rohan-medium:0",
+    "engine": "piper",
+    "backend_language": "HI",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/kailash-20m42s-20261202/KAILASH_An_Do_20m42s.mp3",
+    "reference_full_audio_sha256": "3595254bb588d05295cc78bf88757ac06d2bf9f7d237036eee09ca1326ba0708",
+    "reference_excerpt_local": "/workspace/series_current/KAILASH_REFERENCE_15S/hi-IN.mp3",
+    "reference_excerpt_sha256": "5b30f22ac8594b399d55bdb436c291639d2d24dc01c0c5bee7e19e1060663afa",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  }
+]

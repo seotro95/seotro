@@ -1,0 +1,131 @@
+{
+  "topic": "Kailash",
+  "duration": 1242,
+  "words": 3270,
+  "english_cues": 175,
+  "cue_duration_range": [
+    3.3391458339999645,
+    9.980166666999935
+  ],
+  "caveat_and_turn_starts": [
+    112.0,
+    232.0,
+    352.0,
+    472.0,
+    592.0,
+    712.0,
+    832.0,
+    952.0,
+    1072.0,
+    1234.0
+  ],
+  "central_question_before30": 14.023625,
+  "first_concrete_geology_payoff": 52.132770833,
+  "rehook_anchors": [
+    {
+      "time": 0,
+      "section": 1,
+      "text": "A single stone sits beside a worn mountain path. Why do people keep walking around this peak, instead of climbing it?"
+    },
+    {
+      "time": 59.401916667,
+      "section": 1,
+      "text": "Material carried by water became part of a mountain. The striking profile belongs to a long natural history of deposition, uplift, and erosion."
+    },
+    {
+      "time": 120.0,
+      "section": 2,
+      "text": "Imagine approaching the mountain from the open plateau. There is no single sign explaining what everyone must see."
+    },
+    {
+      "time": 180.017125,
+      "section": 2,
+      "text": "Those things shape what counts as a destination. The region also sits within a wider network."
+    },
+    {
+      "time": 240.0,
+      "section": 3,
+      "text": "Watch two adult walkers approach each other on a bend. They are circling the same mountain, but they are moving in opposite directions."
+    },
+    {
+      "time": 296.8325,
+      "section": 3,
+      "text": "The mountain may dominate every photograph, but the practical journey happens at this scale. Weather, footing, fatigue, and the location of shelter affect the day."
+    },
+    {
+      "time": 360.0,
+      "section": 4,
+      "text": "Look toward the summit without imagining a flag on it. Kailash has no widely accepted recorded ascent."
+    },
+    {
+      "time": 416.883833333,
+      "section": 4,
+      "text": "There is a second problem with the language of conquest. It assumes that the most important relationship with a place is ownership of its highest point."
+    },
+    {
+      "time": 480.0,
+      "section": 5,
+      "text": "Move close to an illustrative block of conglomerate. Rounded fragments interrupt its surface. These pieces were not carved one by one into a wall."
+    },
+    {
+      "time": 538.045020833,
+      "section": 5,
+      "text": "Hardness, fractures, water, ice, and gravity help determine what survives and what is removed. Layered rock can develop ledges."
+    },
+    {
+      "time": 600.0,
+      "section": 6,
+      "text": "Imagine two clear containers placed on a map, one for each lake. The samples are illustrative, but the question is measurable."
+    },
+    {
+      "time": 657.494166667,
+      "section": 6,
+      "text": "But the actual balance depends on each basin. The neighboring lakes have a connecting channel associated with overflow, and its flow is not necessarily continuous."
+    },
+    {
+      "time": 720.0,
+      "section": 7,
+      "text": "A doorway cut into an earthen slope stands above the valley. Through it there is darkness, then another surface beyond."
+    },
+    {
+      "time": 779.753333333,
+      "section": 7,
+      "text": "The problem requires relations: between the object and its layer, between the layer and a building, between that building and the name in a text."
+    },
+    {
+      "time": 840.0,
+      "section": 8,
+      "text": "Picture a narrow path climbing toward rooms cut into a slope."
+    },
+    {
+      "time": 899.4574375,
+      "section": 8,
+      "text": "Researchers have argued that its position, scale, and early material make it a serious candidate in the search for Zhang Zhung's center."
+    },
+    {
+      "time": 960.0,
+      "section": 9,
+      "text": "A fragment of patterned silk carries information on a very different scale."
+    },
+    {
+      "time": 1017.493916667,
+      "section": 9,
+      "text": "The well-known biography of Milarepa written by Tsangnyon Heruka was completed in fourteen eighty eight, centuries after the teacher's lifetime."
+    },
+    {
+      "time": 1080.0,
+      "section": 10,
+      "text": "Return to the stone beside the path. It has not opened a secret chamber. It has given us a way to change scale."
+    },
+    {
+      "time": 1138.0214375,
+      "section": 10,
+      "text": "An adult pilgrim adjusts a strap. Another pauses before the next climb. A yak carries a load through a valley."
+    },
+    {
+      "time": 1197.284854167,
+      "section": 10,
+      "text": "That is progress, even when a familiar legend becomes harder to turn into a single map pin."
+    }
+  ]
+}
