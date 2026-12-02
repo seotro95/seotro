@@ -1,0 +1,50 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Dach nadaje tym decyzjom materialną konsekwencję. Budynki wymagają uwagi nawet wtedy, gdy ich główny użytkownik jest nieobecny. Woda musi być odprowadzana, powierzchnie naprawiane, a pomieszczenia utrzymywane w stanie użytkowym. W ilustracyjnej scenie pracownik bada uszkodzony otwór odwadniający, podczas gdy sąsiednie podwórko stoi cicho. Mechanizm jest znany: zmiana użytkowania może zmienić utrzymanie, co może zmienić stan budynku. Stosowany do tego miasta, sugeruje pytania do zbadania o poszczególnych przestrzeniach. Nie wymaga to od nas wyobrażenia sobie jednej dramatycznej nocy, kiedy wszystkie drzwi były na stałe zamknięte.",
+  "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A roof gives those decisions a material consequence.",
+      "mt_input": "A roof gives those decisions a material consequence.",
+      "translation": "Dach nadaje tym decyzjom materialną konsekwencję."
+    },
+    {
+      "source": "Buildings need attention even when their main occupant is absent.",
+      "mt_input": "Buildings need attention even when their main occupant is absent.",
+      "translation": "Budynki wymagają uwagi nawet wtedy, gdy ich główny użytkownik jest nieobecny."
+    },
+    {
+      "source": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+      "mt_input": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+      "translation": "Woda musi być odprowadzana, powierzchnie naprawiane, a pomieszczenia utrzymywane w stanie użytkowym."
+    },
+    {
+      "source": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+      "mt_input": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+      "translation": "W ilustracyjnej scenie pracownik bada uszkodzony otwór odwadniający, podczas gdy sąsiednie podwórko stoi cicho."
+    },
+    {
+      "source": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+      "mt_input": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+      "translation": "Mechanizm jest znany: zmiana użytkowania może zmienić utrzymanie, co może zmienić stan budynku."
+    },
+    {
+      "source": "Applied to this city, it suggests questions to investigate about particular spaces.",
+      "mt_input": "Applied to this city, it suggests questions to investigate about particular spaces.",
+      "translation": "Stosowany do tego miasta, sugeruje pytania do zbadania o poszczególnych przestrzeniach."
+    },
+    {
+      "source": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "mt_input": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "translation": "Nie wymaga to od nas wyobrażenia sobie jednej dramatycznej nocy, kiedy wszystkie drzwi były na stałe zamknięte."
+    }
+  ]
+}

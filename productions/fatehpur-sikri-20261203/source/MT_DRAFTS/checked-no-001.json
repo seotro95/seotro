@@ -1,0 +1,50 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En smal steinbro ender over et tomt rom. Hvorfor fører den til en plattform på en utskåret søyle? Utenfor står en hel by av rød stein, bygget for en keiser hvis hoff flyttet bort. Dette er Fatehpur Sikri. Det store spørsmålet venter utenfor. Døde byen da Akbar dro, eller har vi forvekslet et tomt palass med en tom by? Følg bygningene, vannet og menneskene som ble igjen, og den kjente historien begynner å endre seg.",
+  "source_sha256": "ab6843580ce48a437229993459196da33d56f71ef531de4f8cdca1b450a4b660",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "91461b8b50ed0fc6188fefdd4ca7a0489136947e3713e1a91972e23bd1007ad4",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A narrow stone bridge ends above an empty room.",
+      "mt_input": "A narrow stone bridge ends above an empty room.",
+      "translation": "En smal steinbro ender over et tomt rom."
+    },
+    {
+      "source": "Why does it lead to a platform on one carved column?",
+      "mt_input": "Why does it lead to a platform on one carved column?",
+      "translation": "Hvorfor fører den til en plattform på en utskåret søyle?"
+    },
+    {
+      "source": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+      "mt_input": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+      "translation": "Utenfor står en hel by av rød stein, bygget for en keiser hvis hoff flyttet bort."
+    },
+    {
+      "source": "This is Fatehpur Sikri.",
+      "mt_input": "This is Fatehpur Sikri.",
+      "translation": "Dette er Fatehpur Sikri."
+    },
+    {
+      "source": "The bigger question waits outside.",
+      "mt_input": "The bigger question waits outside.",
+      "translation": "Det store spørsmålet venter utenfor."
+    },
+    {
+      "source": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+      "mt_input": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+      "translation": "Døde byen da Akbar dro, eller har vi forvekslet et tomt palass med en tom by?"
+    },
+    {
+      "source": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+      "mt_input": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+      "translation": "Følg bygningene, vannet og menneskene som ble igjen, og den kjente historien begynner å endre seg."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Ensuite, suivez un manuscrit dans un atelier imaginé. Une personne lit, une autre explique et une autre écrit. Akbar a commandé une traduction persane du Mahabharata sanskrit en 1582. Connue sous le nom de Razmnama, cette œuvre appartenait à une culture plus large de traduction et d’illustration. Une page survivante est un objet concret, réalisé par le travail, le matériel, l’interprétation et le mécénat. Son existence témoigne d’un projet organisé franchissant une frontière linguistique. La tâche n'a pas été résolue en plaçant deux livres l'un à côté de l'autre. Les gens devaient faire des choix sur la façon dont un texte parlerait dans une autre langue.",
+  "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1582"
+  ],
+  "numeric_seen": [
+    "1582"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then follow a manuscript into an imagined workshop.",
+      "mt_input": "Then follow a manuscript into an imagined workshop.",
+      "translation": "Ensuite, suivez un manuscrit dans un atelier imaginé."
+    },
+    {
+      "source": "One person reads, another explains, and another writes.",
+      "mt_input": "One person reads, another explains, and another writes.",
+      "translation": "Une personne lit, une autre explique et une autre écrit."
+    },
+    {
+      "source": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two.",
+      "mt_input": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in 1582.",
+      "translation": "Akbar a commandé une traduction persane du Mahabharata sanskrit en 1582."
+    },
+    {
+      "source": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+      "mt_input": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+      "translation": "Connue sous le nom de Razmnama, cette œuvre appartenait à une culture plus large de traduction et d’illustration."
+    },
+    {
+      "source": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+      "mt_input": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+      "translation": "Une page survivante est un objet concret, réalisé par le travail, le matériel, l’interprétation et le mécénat."
+    },
+    {
+      "source": "Its existence shows an organized project crossing a language boundary.",
+      "mt_input": "Its existence shows an organized project crossing a language boundary.",
+      "translation": "Son existence témoigne d’un projet organisé franchissant une frontière linguistique."
+    },
+    {
+      "source": "The task was not solved by placing two books beside each other.",
+      "mt_input": "The task was not solved by placing two books beside each other.",
+      "translation": "La tâche n'a pas été résolue en plaçant deux livres l'un à côté de l'autre."
+    },
+    {
+      "source": "People had to make choices about how one text would speak in another language.",
+      "mt_input": "People had to make choices about how one text would speak in another language.",
+      "translation": "Les gens devaient faire des choix sur la façon dont un texte parlerait dans une autre langue."
+    }
+  ]
+}

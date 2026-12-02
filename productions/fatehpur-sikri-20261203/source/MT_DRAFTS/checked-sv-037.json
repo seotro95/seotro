@@ -1,0 +1,55 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Tillbaka under den snidade pelaren har bron en annan betydelse. I början verkade det tillhöra en stad med ett enda slut. Nu tillhör den en plats med flera överlappande historier. Rummets ursprungliga funktion inbjuder fortfarande till tolkning, men dess tystnad talar inte längre om för oss att varje gata utanför tystnade med den. Tänk dig en besökare som går över tröskeln idag. Utsikten ramar in plattformen ovanför för att sedan öppna sig mot innergården bortom. En byggnad drar vår uppmärksamhet. Den större frågan ber oss att följa kopplingarna utanför dess väggar.",
+  "source_sha256": "60b1adf9a59f0a1c2242f5cffd175f557eadf2732b82afbbb35bbe2a8538ba7f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "eeb82bb6e415d621b6f9d93a10267cfe85d07beba25ea8cb854d3c2e914c7d5f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Back beneath the carved column, the bridge has a different meaning.",
+      "mt_input": "Back beneath the carved column, the bridge has a different meaning.",
+      "translation": "Tillbaka under den snidade pelaren har bron en annan betydelse."
+    },
+    {
+      "source": "At the start, it seemed to belong to a city with a single ending.",
+      "mt_input": "At the start, it seemed to belong to a city with a single ending.",
+      "translation": "I början verkade det tillhöra en stad med ett enda slut."
+    },
+    {
+      "source": "Now it belongs to a place with several overlapping histories.",
+      "mt_input": "Now it belongs to a place with several overlapping histories.",
+      "translation": "Nu tillhör den en plats med flera överlappande historier."
+    },
+    {
+      "source": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+      "mt_input": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+      "translation": "Rummets ursprungliga funktion inbjuder fortfarande till tolkning, men dess tystnad talar inte längre om för oss att varje gata utanför tystnade med den."
+    },
+    {
+      "source": "Imagine a visitor crossing the threshold today.",
+      "mt_input": "Imagine a visitor crossing the threshold today.",
+      "translation": "Tänk dig en besökare som går över tröskeln idag."
+    },
+    {
+      "source": "The view frames the platform above, then opens towards the courtyard beyond.",
+      "mt_input": "The view frames the platform above, then opens towards the courtyard beyond.",
+      "translation": "Utsikten ramar in plattformen ovanför för att sedan öppna sig mot innergården bortom."
+    },
+    {
+      "source": "One building attracts our attention.",
+      "mt_input": "One building attracts our attention.",
+      "translation": "En byggnad drar vår uppmärksamhet."
+    },
+    {
+      "source": "The larger question asks us to follow the connections outside its walls.",
+      "mt_input": "The larger question asks us to follow the connections outside its walls.",
+      "translation": "Den större frågan ber oss att följa kopplingarna utanför dess väggar."
+    }
+  ]
+}

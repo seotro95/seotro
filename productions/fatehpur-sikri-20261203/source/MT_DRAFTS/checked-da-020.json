@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Slottet er derfor både et udstillingssted og et arbejdssted. Stier leder den besøgende mod nogle rum og væk fra andre. Den centrale søjlebygnings præcise formål forbliver omstridt, ligesom nogle traditionelle associationer knyttet til boliger. Disse spørgsmål bør ikke skjules ved at vise en sikker rekonstruktion, som om det var et registreret faktum. Vi kan stadig følge en dokumenteret del af Akbars kejserlige hof: folk samledes for at diskutere religion, og bøger krydsede grænser gennem oversættelse. Det næste vigtige rum huskes dels gennem ord og billeder, ikke blot gennem væggene.",
+  "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The palace is therefore both a place of display and a place of work.",
+      "mt_input": "The palace is therefore both a place of display and a place of work.",
+      "translation": "Slottet er derfor både et udstillingssted og et arbejdssted."
+    },
+    {
+      "source": "Paths guide a visitor towards some spaces and away from others.",
+      "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+      "translation": "Stier leder den besøgende mod nogle rum og væk fra andre."
+    },
+    {
+      "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "translation": "Den centrale søjlebygnings præcise formål forbliver omstridt, ligesom nogle traditionelle associationer knyttet til boliger."
+    },
+    {
+      "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "translation": "Disse spørgsmål bør ikke skjules ved at vise en sikker rekonstruktion, som om det var et registreret faktum."
+    },
+    {
+      "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "translation": "Vi kan stadig følge en dokumenteret del af Akbars kejserlige hof: folk samledes for at diskutere religion, og bøger krydsede grænser gennem oversættelse."
+    },
+    {
+      "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "translation": "Det næste vigtige rum huskes dels gennem ord og billeder, ikke blot gennem væggene."
+    }
+  ]
+}

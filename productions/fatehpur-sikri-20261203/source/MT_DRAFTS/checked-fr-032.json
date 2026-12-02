@@ -1,0 +1,50 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Un pèlerin d'aujourd'hui ne peut pas reconstruire la population d'une ville du XVIIe siècle, et les visites royales ultérieures ne signifient pas que l'échelle de l'activité de l'ancienne cour a continué inchangée. Ce sont les limites à garder ensemble. Ce qu'ils établissent, c'est que l'histoire s'est poursuivie après 1585. Maintenant, l'explication de l'eau a besoin de la même discipline. Si un visiteur moderne voit un réservoir vide, qu’est-ce que cela prouve sur l’année où Akbar est parti? Pour tester une histoire d’effondrement, nous devons séparer l’existence d’un système d’eau, son rendement et les décisions prises autour de celui-ci.",
+  "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585",
+    "17"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "translation": "Un pèlerin d'aujourd'hui ne peut pas reconstruire la population d'une ville du XVIIe siècle, et les visites royales ultérieures ne signifient pas que l'échelle de l'activité de l'ancienne cour a continué inchangée."
+    },
+    {
+      "source": "Those are the limits to keep together.",
+      "mt_input": "Those are the limits to keep together.",
+      "translation": "Ce sont les limites à garder ensemble."
+    },
+    {
+      "source": "What they do establish is that the story continued after fifteen eighty-five.",
+      "mt_input": "What they do establish is that the story continued after 1585.",
+      "translation": "Ce qu'ils établissent, c'est que l'histoire s'est poursuivie après 1585."
+    },
+    {
+      "source": "Now the water explanation needs the same discipline.",
+      "mt_input": "Now the water explanation needs the same discipline.",
+      "translation": "Maintenant, l'explication de l'eau a besoin de la même discipline."
+    },
+    {
+      "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "translation": "Si un visiteur moderne voit un réservoir vide, qu’est-ce que cela prouve sur l’année où Akbar est parti?"
+    },
+    {
+      "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "translation": "Pour tester une histoire d’effondrement, nous devons séparer l’existence d’un système d’eau, son rendement et les décisions prises autour de celui-ci."
+    }
+  ]
+}

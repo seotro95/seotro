@@ -1,0 +1,51 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "En nutidig pilgrim kan ikke rekonstruere befolkningen i en by i det 17. århundrede, og senere kongelige besøg betyder ikke, at det gamle hof fortsatte uændret. Det er de grænser, vi skal holde sammen på. Hvad de fastslår er, at historien fortsatte efter 1585. Nu har vandforklaringen brug for den samme disciplin. Hvis en moderne besøgende ser en tom tank, hvad beviser det så om det år, Akbar forlod landet? For at teste en kollapshistorie, er vi nødt til at adskille eksistensen af et vandsystem, dets ydeevne og de beslutninger, der træffes omkring det.",
+  "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585",
+    "17"
+  ],
+  "numeric_seen": [
+    "1585",
+    "17"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "translation": "En nutidig pilgrim kan ikke rekonstruere befolkningen i en by i det 17. århundrede, og senere kongelige besøg betyder ikke, at det gamle hof fortsatte uændret."
+    },
+    {
+      "source": "Those are the limits to keep together.",
+      "mt_input": "Those are the limits to keep together.",
+      "translation": "Det er de grænser, vi skal holde sammen på."
+    },
+    {
+      "source": "What they do establish is that the story continued after fifteen eighty-five.",
+      "mt_input": "What they do establish is that the story continued after 1585.",
+      "translation": "Hvad de fastslår er, at historien fortsatte efter 1585."
+    },
+    {
+      "source": "Now the water explanation needs the same discipline.",
+      "mt_input": "Now the water explanation needs the same discipline.",
+      "translation": "Nu har vandforklaringen brug for den samme disciplin."
+    },
+    {
+      "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "translation": "Hvis en moderne besøgende ser en tom tank, hvad beviser det så om det år, Akbar forlod landet?"
+    },
+    {
+      "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "translation": "For at teste en kollapshistorie, er vi nødt til at adskille eksistensen af et vandsystem, dets ydeevne og de beslutninger, der træffes omkring det."
+    }
+  ]
+}

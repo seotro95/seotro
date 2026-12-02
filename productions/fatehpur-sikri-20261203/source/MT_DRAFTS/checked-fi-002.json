@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Kuvittele seisovasi tuon pylvään alla. Kaiverretut kannattimet leviävät kohti yläpuolella olevaa tasoa, kun taas neljä siltaa yhdistävät sen kulmiin. Kävele nyt ulos. Sisäpihat, käytävät, terassit ja suuri moskeija antavat yhä harjanteelle sen ainutlaatuisen muodon. Mutta meidän ensimmäinen käännekohtamme on päivämäärä, ei romahdus. Vuonna 1585 Akbar siirsi hovinsa kohti Lahorea, kun valtakunnan huomio siirtyi luoteiseen. Hallitus oli liikkeellä. Seuraa palatsin takana olevia katuja, ja tämä lähtö alkaa näyttää vähemmän yhdeltä universaalilta lopulta.",
+  "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing beneath that column.",
+      "mt_input": "Imagine standing beneath that column.",
+      "translation": "Kuvittele seisovasi tuon pylvään alla."
+    },
+    {
+      "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "translation": "Kaiverretut kannattimet leviävät kohti yläpuolella olevaa tasoa, kun taas neljä siltaa yhdistävät sen kulmiin."
+    },
+    {
+      "source": "Now walk outside.",
+      "mt_input": "Now walk outside.",
+      "translation": "Kävele nyt ulos."
+    },
+    {
+      "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "translation": "Sisäpihat, käytävät, terassit ja suuri moskeija antavat yhä harjanteelle sen ainutlaatuisen muodon."
+    },
+    {
+      "source": "But our first firm turning point is a date, not a collapse.",
+      "mt_input": "But our first firm turning point is a date, not a collapse.",
+      "translation": "Mutta meidän ensimmäinen käännekohtamme on päivämäärä, ei romahdus."
+    },
+    {
+      "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "translation": "Vuonna 1585 Akbar siirsi hovinsa kohti Lahorea, kun valtakunnan huomio siirtyi luoteiseen."
+    },
+    {
+      "source": "The government was moving.",
+      "mt_input": "The government was moving.",
+      "translation": "Hallitus oli liikkeellä."
+    },
+    {
+      "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "translation": "Seuraa palatsin takana olevia katuja, ja tämä lähtö alkaa näyttää vähemmän yhdeltä universaalilta lopulta."
+    }
+  ]
+}

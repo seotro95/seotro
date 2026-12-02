@@ -1,0 +1,50 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Stopniowa studnia sprawia, że kolejna część systemu jest namacalna. Zejdź w kierunku niższego poziomu wody, przechodząc kamienne schody, zamiast patrzeć tylko na powierzchnię z góry. Przechowywanie, dostęp i sezonowe zmiany stają się fizycznymi doświadczeniami. W innych miejscach zbiornik może przechowywać rezerwę, podczas gdy kanały łączą oddzielne przestrzenie. Miasto to wyraźnie posiadało inżynierię wodną. Staje się pytanie, w jaki sposób te uzgodnienia służyły różnym użytkownikom, na różnych wysokościach, poprzez zmiany w podaży i popycie. Sieć musi funkcjonować, a nie tylko istnieć.",
+  "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A stepped well makes another part of the system tangible.",
+      "mt_input": "A stepped well makes another part of the system tangible.",
+      "translation": "Stopniowa studnia sprawia, że kolejna część systemu jest namacalna."
+    },
+    {
+      "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "translation": "Zejdź w kierunku niższego poziomu wody, przechodząc kamienne schody, zamiast patrzeć tylko na powierzchnię z góry."
+    },
+    {
+      "source": "Storage, access, and seasonal change become physical experiences.",
+      "mt_input": "Storage, access, and seasonal change become physical experiences.",
+      "translation": "Przechowywanie, dostęp i sezonowe zmiany stają się fizycznymi doświadczeniami."
+    },
+    {
+      "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "translation": "W innych miejscach zbiornik może przechowywać rezerwę, podczas gdy kanały łączą oddzielne przestrzenie."
+    },
+    {
+      "source": "This city clearly had water engineering.",
+      "mt_input": "This city clearly had water engineering.",
+      "translation": "Miasto to wyraźnie posiadało inżynierię wodną."
+    },
+    {
+      "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "translation": "Staje się pytanie, w jaki sposób te uzgodnienia służyły różnym użytkownikom, na różnych wysokościach, poprzez zmiany w podaży i popycie."
+    },
+    {
+      "source": "The network has to perform, not merely exist.",
+      "mt_input": "The network has to perform, not merely exist.",
+      "translation": "Sieć musi funkcjonować, a nie tylko istnieć."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Em 1575, Akbar estabeleceu o Ibadat Khana, a casa de culto, para discussão religiosa. O que começou com participantes muçulmanos se expandiu para incluir pessoas de outras tradições. Imagine uma reunião noturna de estudiosos. Alguém termina um argumento, outro objeta, e o imperador faz uma pergunta. Vozes sobem, perguntas interrompem, e o governante deve decidir quem ouvir em seguida. O que importa é o encontro em si. Pessoas com explicações concorrentes do mundo foram trazidas para um cenário imperial, onde a discussão também ocorreu dentro de relações de poder.",
+  "source_sha256": "7aabf60a3350040030602c5b19ffc879ad4b10494274031d92e52aa45054e617",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e8388418f5cb271c57281c3ef6de8bc27a06464e134d32eac1d1d200e4818eb7",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1575"
+  ],
+  "numeric_seen": [
+    "1575"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+      "mt_input": "In 1575, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+      "translation": "Em 1575, Akbar estabeleceu o Ibadat Khana, a casa de culto, para discussão religiosa."
+    },
+    {
+      "source": "What began with Muslim participants expanded to include people from other traditions.",
+      "mt_input": "What began with Muslim participants expanded to include people from other traditions.",
+      "translation": "O que começou com participantes muçulmanos se expandiu para incluir pessoas de outras tradições."
+    },
+    {
+      "source": "Imagine an evening gathering of scholars.",
+      "mt_input": "Imagine an evening gathering of scholars.",
+      "translation": "Imagine uma reunião noturna de estudiosos."
+    },
+    {
+      "source": "Someone finishes an argument, another objects, and the emperor asks a question.",
+      "mt_input": "Someone finishes an argument, another objects, and the emperor asks a question.",
+      "translation": "Alguém termina um argumento, outro objeta, e o imperador faz uma pergunta."
+    },
+    {
+      "source": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+      "mt_input": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+      "translation": "Vozes sobem, perguntas interrompem, e o governante deve decidir quem ouvir em seguida."
+    },
+    {
+      "source": "What matters is the encounter itself.",
+      "mt_input": "What matters is the encounter itself.",
+      "translation": "O que importa é o encontro em si."
+    },
+    {
+      "source": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "mt_input": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "translation": "Pessoas com explicações concorrentes do mundo foram trazidas para um cenário imperial, onde a discussão também ocorreu dentro de relações de poder."
+    }
+  ]
+}

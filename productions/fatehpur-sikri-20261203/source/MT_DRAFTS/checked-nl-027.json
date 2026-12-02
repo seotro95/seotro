@@ -1,0 +1,50 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Een dak geeft die beslissingen een materieel gevolg. Gebouwen hebben aandacht nodig, ook als de hoofdbewoner afwezig is. Water moet worden afgevoerd, oppervlakken moeten worden gerepareerd en ruimtes moeten bruikbaar blijven. In een illustratieve scène onderzoekt een werknemer een beschadigde afvoeropening terwijl een aangrenzende binnenplaats stil staat. Het mechanisme is bekend: een verandering in gebruik kan het onderhoud veranderen, wat de staat van een gebouw kan veranderen. Toegepast op deze stad stelt het vragen om te onderzoeken over bepaalde ruimtes. We hoeven ons geen enkele dramatische nacht voor te stellen waarin alle deuren permanent gesloten waren.",
+  "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A roof gives those decisions a material consequence.",
+      "mt_input": "A roof gives those decisions a material consequence.",
+      "translation": "Een dak geeft die beslissingen een materieel gevolg."
+    },
+    {
+      "source": "Buildings need attention even when their main occupant is absent.",
+      "mt_input": "Buildings need attention even when their main occupant is absent.",
+      "translation": "Gebouwen hebben aandacht nodig, ook als de hoofdbewoner afwezig is."
+    },
+    {
+      "source": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+      "mt_input": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+      "translation": "Water moet worden afgevoerd, oppervlakken moeten worden gerepareerd en ruimtes moeten bruikbaar blijven."
+    },
+    {
+      "source": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+      "mt_input": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+      "translation": "In een illustratieve scène onderzoekt een werknemer een beschadigde afvoeropening terwijl een aangrenzende binnenplaats stil staat."
+    },
+    {
+      "source": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+      "mt_input": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+      "translation": "Het mechanisme is bekend: een verandering in gebruik kan het onderhoud veranderen, wat de staat van een gebouw kan veranderen."
+    },
+    {
+      "source": "Applied to this city, it suggests questions to investigate about particular spaces.",
+      "mt_input": "Applied to this city, it suggests questions to investigate about particular spaces.",
+      "translation": "Toegepast op deze stad stelt het vragen om te onderzoeken over bepaalde ruimtes."
+    },
+    {
+      "source": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "mt_input": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "translation": "We hoeven ons geen enkele dramatische nacht voor te stellen waarin alle deuren permanent gesloten waren."
+    }
+  ]
+}

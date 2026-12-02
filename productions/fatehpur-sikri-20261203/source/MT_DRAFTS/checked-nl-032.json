@@ -1,0 +1,51 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Een hedendaagse pelgrim kan de bevolking van een 17e-eeuwse stad niet reconstrueren, en latere koninklijke bezoeken betekenen niet dat de schaal van de activiteiten van het oude hof ongewijzigd bleef. Dat zijn de grenzen om bij elkaar te houden. Wat ze wel vaststellen is dat het verhaal na 1585 is voortgezet. Nu heeft de waterverklaring dezelfde discipline nodig. Als een moderne bezoeker een lege tank ziet, wat bewijst dat dan over het jaar dat Akbar vertrok? Om een instortingsverhaal te testen, moeten we het bestaan van een watersysteem scheiden van de prestaties ervan en de beslissingen die erover worden genomen.",
+  "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585",
+    "17"
+  ],
+  "numeric_seen": [
+    "1585",
+    "17"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "translation": "Een hedendaagse pelgrim kan de bevolking van een 17e-eeuwse stad niet reconstrueren, en latere koninklijke bezoeken betekenen niet dat de schaal van de activiteiten van het oude hof ongewijzigd bleef."
+    },
+    {
+      "source": "Those are the limits to keep together.",
+      "mt_input": "Those are the limits to keep together.",
+      "translation": "Dat zijn de grenzen om bij elkaar te houden."
+    },
+    {
+      "source": "What they do establish is that the story continued after fifteen eighty-five.",
+      "mt_input": "What they do establish is that the story continued after 1585.",
+      "translation": "Wat ze wel vaststellen is dat het verhaal na 1585 is voortgezet."
+    },
+    {
+      "source": "Now the water explanation needs the same discipline.",
+      "mt_input": "Now the water explanation needs the same discipline.",
+      "translation": "Nu heeft de waterverklaring dezelfde discipline nodig."
+    },
+    {
+      "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "translation": "Als een moderne bezoeker een lege tank ziet, wat bewijst dat dan over het jaar dat Akbar vertrok?"
+    },
+    {
+      "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "translation": "Om een instortingsverhaal te testen, moeten we het bestaan van een watersysteem scheiden van de prestaties ervan en de beslissingen die erover worden genomen."
+    }
+  ]
+}

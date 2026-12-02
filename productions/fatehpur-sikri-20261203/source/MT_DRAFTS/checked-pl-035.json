@@ -1,0 +1,50 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Duża sieć wodna również tworzy zależność. Sprzęt musi działać, magazyn musi być zarządzany, a dystrybucja potrzebuje ludzi. Jeśli te ustalenia ulegną zmianie, miasto może napotkać trudności, nawet jeśli niektóre źródła pozostają użyteczne. I odwrotnie, obecność problemu nie stwierdza, że spowodował on przeniesienie cesarza. Priorytety polityczne i presje operacyjne mogą działać razem. Pomyśl o cesarskim dworze i wodociągach jako o powiązanych systemach, a nie o rywalizujących odpowiedziach w grze w zgadywanie. Ludzie przenoszący ładunek pod górę i ludzie podejmujący imperialne decyzje należą do tego samego dochodzenia historycznego.",
+  "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A large water network also creates dependence.",
+      "mt_input": "A large water network also creates dependence.",
+      "translation": "Duża sieć wodna również tworzy zależność."
+    },
+    {
+      "source": "Equipment must work, storage must be managed, and distribution needs people.",
+      "mt_input": "Equipment must work, storage must be managed, and distribution needs people.",
+      "translation": "Sprzęt musi działać, magazyn musi być zarządzany, a dystrybucja potrzebuje ludzi."
+    },
+    {
+      "source": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+      "mt_input": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+      "translation": "Jeśli te ustalenia ulegną zmianie, miasto może napotkać trudności, nawet jeśli niektóre źródła pozostają użyteczne."
+    },
+    {
+      "source": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+      "mt_input": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+      "translation": "I odwrotnie, obecność problemu nie stwierdza, że spowodował on przeniesienie cesarza."
+    },
+    {
+      "source": "Political priorities and operating pressures can act together.",
+      "mt_input": "Political priorities and operating pressures can act together.",
+      "translation": "Priorytety polityczne i presje operacyjne mogą działać razem."
+    },
+    {
+      "source": "Think of the court and the waterworks as related systems, rather than rival answers in a guessing game.",
+      "mt_input": "Think of the imperial court and the waterworks as related systems, rather than rival answers in a guessing game.",
+      "translation": "Pomyśl o cesarskim dworze i wodociągach jako o powiązanych systemach, a nie o rywalizujących odpowiedziach w grze w zgadywanie."
+    },
+    {
+      "source": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "mt_input": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "translation": "Ludzie przenoszący ładunek pod górę i ludzie podejmujący imperialne decyzje należą do tego samego dochodzenia historycznego."
+    }
+  ]
+}

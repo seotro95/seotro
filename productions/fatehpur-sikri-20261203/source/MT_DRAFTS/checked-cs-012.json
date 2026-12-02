@@ -1,0 +1,54 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Následujte vodu směrem k palácovému bazénu. Stejný zdroj podporuje pití, vaření, čištění, zvířata, zahrady a zobrazení. Soud může soustředit mnoho požadavků v rámci malé oblasti. Zachované stavby dokládají plánování a investice, ale neměří množství vody dostupné každý den v 16. století. Dnes fungující studna nemůže sama o sobě tento historický výpočet vyřešit. Udržujte tuto hranici vedle důkazů. Další stopa je nad zemí: budova, která se setkává s horkou krajinou se sloupy, stínem a pozoruhodnou absencí pevných zdí.",
+  "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "16"
+  ],
+  "numeric_seen": [
+    "16"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Follow the water towards a palace pool.",
+      "mt_input": "Follow the water towards a palace pool.",
+      "translation": "Následujte vodu směrem k palácovému bazénu."
+    },
+    {
+      "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "translation": "Stejný zdroj podporuje pití, vaření, čištění, zvířata, zahrady a zobrazení."
+    },
+    {
+      "source": "A court can concentrate many demands within a small area.",
+      "mt_input": "A court can concentrate many demands within a small area.",
+      "translation": "Soud může soustředit mnoho požadavků v rámci malé oblasti."
+    },
+    {
+      "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+      "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+      "translation": "Zachované stavby dokládají plánování a investice, ale neměří množství vody dostupné každý den v 16. století."
+    },
+    {
+      "source": "A working well today cannot settle that historical calculation by itself.",
+      "mt_input": "A working well today cannot settle that historical calculation by itself.",
+      "translation": "Dnes fungující studna nemůže sama o sobě tento historický výpočet vyřešit."
+    },
+    {
+      "source": "Keep that limit beside the evidence.",
+      "mt_input": "Keep that limit beside the evidence.",
+      "translation": "Udržujte tuto hranici vedle důkazů."
+    },
+    {
+      "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "translation": "Další stopa je nad zemí: budova, která se setkává s horkou krajinou se sloupy, stínem a pozoruhodnou absencí pevných zdí."
+    }
+  ]
+}

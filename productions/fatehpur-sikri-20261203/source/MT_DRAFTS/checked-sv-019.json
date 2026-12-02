@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Gå nu förbi en bostadsgård som traditionellt förknippas med Jodha Bai, sedan mot byggnaden som populärt förknippas med Birbal. Deras välbekanta namn hjälper besökarna att komma ihåg rutten. De faktiska resterna erbjuder en annan uppsättning ledtrådar: snidade konsoler, balkonger, ingångar, takformer och relationer mellan utrymmen. Föreställ dig en assistent som passerar genom en kontrollerad dörröppning med en täckt bricka. Brickan behöver en destination. Den lilla resan påminner oss om att en bostad var beroende av upprepade rörelser av människor vars namn är mindre synliga än kejsare och rådgivare.",
+  "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "translation": "Gå nu förbi en bostadsgård som traditionellt förknippas med Jodha Bai, sedan mot byggnaden som populärt förknippas med Birbal."
+    },
+    {
+      "source": "Their familiar names help visitors remember the route.",
+      "mt_input": "Their familiar names help visitors remember the route.",
+      "translation": "Deras välbekanta namn hjälper besökarna att komma ihåg rutten."
+    },
+    {
+      "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "translation": "De faktiska resterna erbjuder en annan uppsättning ledtrådar: snidade konsoler, balkonger, ingångar, takformer och relationer mellan utrymmen."
+    },
+    {
+      "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "translation": "Föreställ dig en assistent som passerar genom en kontrollerad dörröppning med en täckt bricka."
+    },
+    {
+      "source": "The tray needs a destination.",
+      "mt_input": "The tray needs a destination.",
+      "translation": "Brickan behöver en destination."
+    },
+    {
+      "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "translation": "Den lilla resan påminner oss om att en bostad var beroende av upprepade rörelser av människor vars namn är mindre synliga än kejsare och rådgivare."
+    }
+  ]
+}

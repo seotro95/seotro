@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Wróć do kwadratowego budynku z centralną kolumną. Z zewnątrz układ wewnątrz jest trudny do przewidzenia. Po przekroczeniu progu nad tobą pojawia się platforma, niosona przez bogato rzeźbiony kapitał, z wąskimi ukośnymi mostkami sięgającymi w kierunku narożników. Geometria zwraca uwagę na środek. Nawet bez umieszczenia tam tronu, pokój wytwarza potężny efekt wizualny. Jego skala, połączenia i otaczające budynki są dowodami do zbadania. Opowieść o tym, kto stał na każdym moście to kolejny krok, wymagający czegoś więcej niż atrakcyjnego wizerunku architektonicznego.",
+  "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the square building with the central column.",
+      "mt_input": "Return to the square building with the central column.",
+      "translation": "Wróć do kwadratowego budynku z centralną kolumną."
+    },
+    {
+      "source": "From outside, the arrangement inside is difficult to anticipate.",
+      "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+      "translation": "Z zewnątrz układ wewnątrz jest trudny do przewidzenia."
+    },
+    {
+      "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "translation": "Po przekroczeniu progu nad tobą pojawia się platforma, niosona przez bogato rzeźbiony kapitał, z wąskimi ukośnymi mostkami sięgającymi w kierunku narożników."
+    },
+    {
+      "source": "The geometry draws attention to the centre.",
+      "mt_input": "The geometry draws attention to the centre.",
+      "translation": "Geometria zwraca uwagę na środek."
+    },
+    {
+      "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "translation": "Nawet bez umieszczenia tam tronu, pokój wytwarza potężny efekt wizualny."
+    },
+    {
+      "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "translation": "Jego skala, połączenia i otaczające budynki są dowodami do zbadania."
+    },
+    {
+      "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "translation": "Opowieść o tym, kto stał na każdym moście to kolejny krok, wymagający czegoś więcej niż atrakcyjnego wizerunku architektonicznego."
+    }
+  ]
+}

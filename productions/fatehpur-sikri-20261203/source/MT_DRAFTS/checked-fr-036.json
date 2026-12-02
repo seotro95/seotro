@@ -1,0 +1,49 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "L'eau reste une question sérieuse sur la façon dont le lieu a fonctionné, mais les structures survivantes ne prouvent ni une abondance permanente ni un seul échec décisif en 1585. La contribution exacte des conditions d'approvisionnement doit être établie à partir de preuves liées à cette période. La délocalisation politique est un terrain plus solide; l'abandon complet est une revendication beaucoup plus grande. Nous pouvons maintenant retourner au pont étroit et répondre à la question qui a commencé le voyage. Ce qui survit n’est pas simplement la coquille d’un rêve échoué. Il s’agit d’un ensemble d’espaces dont les usages ont changé lorsque le centre d’attention impérial s’est déplacé.",
+  "source_sha256": "b72c8ec48e32463ebb965cecfcb187231b80b000354a73522d10d09723249d9c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a1cdf0b6a5beee035595e35068e2d9ebea1857cedc9044a1e5d7b8e0bf4d0a65",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five.",
+      "mt_input": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in 1585.",
+      "translation": "L'eau reste une question sérieuse sur la façon dont le lieu a fonctionné, mais les structures survivantes ne prouvent ni une abondance permanente ni un seul échec décisif en 1585."
+    },
+    {
+      "source": "The exact contribution of supply conditions needs evidence tied to that period.",
+      "mt_input": "The exact contribution of supply conditions needs evidence tied to that period.",
+      "translation": "La contribution exacte des conditions d'approvisionnement doit être établie à partir de preuves liées à cette période."
+    },
+    {
+      "source": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+      "mt_input": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+      "translation": "La délocalisation politique est un terrain plus solide; l'abandon complet est une revendication beaucoup plus grande."
+    },
+    {
+      "source": "We can now return to the narrow bridge and answer the question that started the journey.",
+      "mt_input": "We can now return to the narrow bridge and answer the question that started the journey.",
+      "translation": "Nous pouvons maintenant retourner au pont étroit et répondre à la question qui a commencé le voyage."
+    },
+    {
+      "source": "What survives is not simply the shell of a failed dream.",
+      "mt_input": "What survives is not simply the shell of a failed dream.",
+      "translation": "Ce qui survit n’est pas simplement la coquille d’un rêve échoué."
+    },
+    {
+      "source": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "mt_input": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "translation": "Il s’agit d’un ensemble d’espaces dont les usages ont changé lorsque le centre d’attention impérial s’est déplacé."
+    }
+  ]
+}

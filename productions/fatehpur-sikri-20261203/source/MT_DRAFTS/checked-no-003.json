@@ -1,0 +1,60 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Her er den første oppdagelsen. Avreisen stengte ikke stedet for senere mogulherskere. De kom tilbake for midlertidige opphold. Det hellige sentrum fortsatte også å tiltrekke seg folk. Ved graven til Shaikh Salim Chishti nærmer dagens besøkende seg en levende helligdom, ikke bare restene av en utdødd institusjon. Sett disse bevegelsene ved siden av de tomme palassgårdene. Ulike deler av samme sted har forskjellige historier. En hersker kan slutte å bruke et rom mens tilbedelse, arbeid og vanlig bosted fortsetter andre steder. Vi trenger allerede en mer presis betydning for ordet forlatt.",
+  "source_sha256": "22f202a804cad29f52d42e1c5632d9c8f73632a02bbb72ab3ec47a7a979e5e9b",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ca07066f82adf0b85e205e7f8f886be02355cf103d438a60f7b00f15999feeea",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Here is the first discovery.",
+      "mt_input": "Here is the first discovery.",
+      "translation": "Her er den første oppdagelsen."
+    },
+    {
+      "source": "The departure did not close the place to later Mughal rulers.",
+      "mt_input": "The departure did not close the place to later Mughal rulers.",
+      "translation": "Avreisen stengte ikke stedet for senere mogulherskere."
+    },
+    {
+      "source": "They returned for temporary stays.",
+      "mt_input": "They returned for temporary stays.",
+      "translation": "De kom tilbake for midlertidige opphold."
+    },
+    {
+      "source": "The sacred centre also continued to draw people.",
+      "mt_input": "The sacred centre also continued to draw people.",
+      "translation": "Det hellige sentrum fortsatte også å tiltrekke seg folk."
+    },
+    {
+      "source": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+      "mt_input": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+      "translation": "Ved graven til Shaikh Salim Chishti nærmer dagens besøkende seg en levende helligdom, ikke bare restene av en utdødd institusjon."
+    },
+    {
+      "source": "Put those movements beside the empty palace courts.",
+      "mt_input": "Put those movements beside the empty palace courtyards.",
+      "translation": "Sett disse bevegelsene ved siden av de tomme palassgårdene."
+    },
+    {
+      "source": "Different parts of the same place have different histories.",
+      "mt_input": "Different parts of the same place have different histories.",
+      "translation": "Ulike deler av samme sted har forskjellige historier."
+    },
+    {
+      "source": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+      "mt_input": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+      "translation": "En hersker kan slutte å bruke et rom mens tilbedelse, arbeid og vanlig bosted fortsetter andre steder."
+    },
+    {
+      "source": "We already need a more precise meaning for the word abandoned.",
+      "mt_input": "We already need a more precise meaning for the word abandoned.",
+      "translation": "Vi trenger allerede en mer presis betydning for ordet forlatt."
+    }
+  ]
+}

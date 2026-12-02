@@ -1,0 +1,55 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Blick über den Grat vom offenen Innenhof. Die Steinbauten dominieren unseren Blick, weil sie substanziell, unvergesslich und geschützt sind. Ein Großteil des täglichen Lebens benötigte weniger beeindruckende Räume: Orte zum Kochen, Lagern von Vorräten, Unterbringen von Tieren und Bereitstellen von Wasser. Diese Bedürfnisse verbinden die schönen Flächen mit einer funktionierenden Siedlung. Die erhaltenen Denkmäler allein können nicht messen, wie viele Menschen blieben, oder alle Gründe für die Abreise des kaiserlichen Hofes beschreiben. Aber sie geben uns einen Weg durch das Problem. Bevor wir fragen, warum Akbar gegangen ist, müssen wir verstehen, warum es sich lohnt, auf diesem speziellen Bergrücken zu bauen. Blick nach unten in Richtung des ehemaligen Seebeckens.",
+  "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look across the ridge from the open court.",
+      "mt_input": "Look across the ridge from the open courtyard.",
+      "translation": "Blick über den Grat vom offenen Innenhof."
+    },
+    {
+      "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "translation": "Die Steinbauten dominieren unseren Blick, weil sie substanziell, unvergesslich und geschützt sind."
+    },
+    {
+      "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "translation": "Ein Großteil des täglichen Lebens benötigte weniger beeindruckende Räume: Orte zum Kochen, Lagern von Vorräten, Unterbringen von Tieren und Bereitstellen von Wasser."
+    },
+    {
+      "source": "Those needs connect the beautiful surfaces to a working settlement.",
+      "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+      "translation": "Diese Bedürfnisse verbinden die schönen Flächen mit einer funktionierenden Siedlung."
+    },
+    {
+      "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+      "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+      "translation": "Die erhaltenen Denkmäler allein können nicht messen, wie viele Menschen blieben, oder alle Gründe für die Abreise des kaiserlichen Hofes beschreiben."
+    },
+    {
+      "source": "But they give us a route through the problem.",
+      "mt_input": "But they give us a route through the problem.",
+      "translation": "Aber sie geben uns einen Weg durch das Problem."
+    },
+    {
+      "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "translation": "Bevor wir fragen, warum Akbar gegangen ist, müssen wir verstehen, warum es sich lohnt, auf diesem speziellen Bergrücken zu bauen."
+    },
+    {
+      "source": "Look down towards the former lake basin.",
+      "mt_input": "Look down towards the former lake basin.",
+      "translation": "Blick nach unten in Richtung des ehemaligen Seebeckens."
+    }
+  ]
+}

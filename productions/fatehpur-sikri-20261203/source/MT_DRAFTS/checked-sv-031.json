@@ -1,0 +1,55 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Senare Mughal härskare återvände till Fatehpur Sikri för tillfällig vistelse. Denna fortsatta användning ger en konkret korrigering till idén om en plats som omedelbart avlägsnats från det kejserliga livet. Det förändrar också hur vi läser den överlevande arkitekturen. En byggnad kan användas, försummas, ändras, repareras och användas igen. Dess historia behöver inte passa en enda nedåtgående linje från prakt till tystnad. Gå förbi en tröskel. Olika besökare kan korsa samma sten vid olika tidpunkter, var och en hittar en plats formad av vad som hände före dem. Dörren finns kvar, dess dagliga roll förändras.",
+  "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "translation": "Senare Mughal härskare återvände till Fatehpur Sikri för tillfällig vistelse."
+    },
+    {
+      "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "translation": "Denna fortsatta användning ger en konkret korrigering till idén om en plats som omedelbart avlägsnats från det kejserliga livet."
+    },
+    {
+      "source": "It also changes how we read the surviving architecture.",
+      "mt_input": "It also changes how we read the surviving architecture.",
+      "translation": "Det förändrar också hur vi läser den överlevande arkitekturen."
+    },
+    {
+      "source": "A building might be used, neglected, altered, repaired, and used again.",
+      "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+      "translation": "En byggnad kan användas, försummas, ändras, repareras och användas igen."
+    },
+    {
+      "source": "Its history need not fit a single downward line from splendour to silence.",
+      "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+      "translation": "Dess historia behöver inte passa en enda nedåtgående linje från prakt till tystnad."
+    },
+    {
+      "source": "Walk past a threshold .",
+      "mt_input": "Walk past a threshold .",
+      "translation": "Gå förbi en tröskel."
+    },
+    {
+      "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "translation": "Olika besökare kan korsa samma sten vid olika tidpunkter, var och en hittar en plats formad av vad som hände före dem."
+    },
+    {
+      "source": "The doorway remains; its daily role changes.",
+      "mt_input": "The doorway remains; its daily role changes.",
+      "translation": "Dörren finns kvar, dess dagliga roll förändras."
+    }
+  ]
+}

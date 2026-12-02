@@ -1,0 +1,49 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Akbar vybudoval mimořádné císařské centrum ve starší osadě s mocným náboženským spolkem. Vodní inženýrství, kvalifikovaná výstavba, služby a správa pomohly podpořit jeho využívání. V roce 1585 se císařský dvůr přestěhoval do Láhauru kvůli měnícím se záležitostem říše. Pozdější návštěvy a pokračující náboženský život ukazují, proč by celému místu neměl být přidělen jeden okamžik vyhynutí. Odpovědí je změna role s nerovnoměrnými důsledky, nikoliv prokázaný okamžik, kdy každá část města přestala fungovat. Můžeme to vysvětlit, aniž bychom museli vymýšlet tajný závěrečný rozkaz od císaře.",
+  "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "translation": "Akbar vybudoval mimořádné císařské centrum ve starší osadě s mocným náboženským spolkem."
+    },
+    {
+      "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "translation": "Vodní inženýrství, kvalifikovaná výstavba, služby a správa pomohly podpořit jeho využívání."
+    },
+    {
+      "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+      "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+      "translation": "V roce 1585 se císařský dvůr přestěhoval do Láhauru kvůli měnícím se záležitostem říše."
+    },
+    {
+      "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "translation": "Pozdější návštěvy a pokračující náboženský život ukazují, proč by celému místu neměl být přidělen jeden okamžik vyhynutí."
+    },
+    {
+      "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "translation": "Odpovědí je změna role s nerovnoměrnými důsledky, nikoliv prokázaný okamžik, kdy každá část města přestala fungovat."
+    },
+    {
+      "source": "We can explain that much without inventing a secret final order from the emperor.",
+      "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+      "translation": "Můžeme to vysvětlit, aniž bychom museli vymýšlet tajný závěrečný rozkaz od císaře."
+    }
+  ]
+}

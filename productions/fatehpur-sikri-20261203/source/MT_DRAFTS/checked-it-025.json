@@ -1,0 +1,54 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Torna la data decisiva: 1585. La residenza e la corte di Akbar si spostarono verso Lahore mentre il nord-ovest richiedeva attenzione. La geografia politica aveva cambiato il problema pratico del governo. Una posizione utile per una fase degli affari di un impero potrebbe diventare meno utile per un'altra. La città di pietra non poteva muoversi, ma l'imperatore e molte delle persone che lo servivano sì. Immaginate una partenza di giorno: gli addetti alla movimentazione assicurano i carichi, i funzionari preparano i documenti e gli animali aspettano accanto alle attrezzature imballate. Un carico impacchettato trasforma la partenza in un lavoro che qualcuno deve fare.",
+  "source_sha256": "c09671c9c099f607b64d9294b766802fb5448341395af6e617b0fb59abe3504a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "52d2d3a45971098c590ed0c68445550a48d0d9183f1e3ed64749d9e1b57e3b17",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The decisive date returns: fifteen eighty-five.",
+      "mt_input": "The decisive date returns: 1585.",
+      "translation": "Torna la data decisiva: 1585."
+    },
+    {
+      "source": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+      "mt_input": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+      "translation": "La residenza e la corte di Akbar si spostarono verso Lahore mentre il nord-ovest richiedeva attenzione."
+    },
+    {
+      "source": "Political geography had changed the practical problem of ruling.",
+      "mt_input": "Political geography had changed the practical problem of ruling.",
+      "translation": "La geografia politica aveva cambiato il problema pratico del governo."
+    },
+    {
+      "source": "A location useful for one phase of an empire's affairs could become less useful for another.",
+      "mt_input": "A location useful for one phase of an empire's affairs could become less useful for another.",
+      "translation": "Una posizione utile per una fase degli affari di un impero potrebbe diventare meno utile per un'altra."
+    },
+    {
+      "source": "The stone city could not move, but the emperor and many of the people serving him could.",
+      "mt_input": "The stone city could not move, but the emperor and many of the people serving him could.",
+      "translation": "La città di pietra non poteva muoversi, ma l'imperatore e molte delle persone che lo servivano sì."
+    },
+    {
+      "source": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+      "mt_input": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+      "translation": "Immaginate una partenza di giorno: gli addetti alla movimentazione assicurano i carichi, i funzionari preparano i documenti e gli animali aspettano accanto alle attrezzature imballate."
+    },
+    {
+      "source": "A packed load turns departure into work that someone has to do.",
+      "mt_input": "A packed load turns departure into work that someone has to do.",
+      "translation": "Un carico impacchettato trasforma la partenza in un lavoro che qualcuno deve fare."
+    }
+  ]
+}

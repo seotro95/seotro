@@ -1,0 +1,54 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Seuraa vettä kohti palatsin uima-allasta. Sama resurssi tukee juomista, ruoanlaittoa, siivousta, eläimiä, puutarhoja ja näyttöä. Tuomioistuin voi keskittää monia vaatimuksia pienelle alueelle. Säilyneistä rakennuksista käy ilmi suunnittelu ja investoinnit, mutta ne eivät mittaa käytettävissä olevaa vettä jokaisena 1500-luvun päivänä. Nykyään toimiva kaivo ei voi ratkaista tätä historiallista laskelmaa yksinään. Pidä se raja todisteiden rinnalla. Seuraava vihje on maanpinnan yläpuolella: rakennus, joka kohtaa kuuman maiseman pylväillä, varjossa ja huomattavalla kiinteiden seinien puutteella.",
+  "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "16"
+  ],
+  "numeric_seen": [
+    "1500"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "Follow the water towards a palace pool.",
+      "mt_input": "Follow the water towards a palace pool.",
+      "translation": "Seuraa vettä kohti palatsin uima-allasta."
+    },
+    {
+      "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "translation": "Sama resurssi tukee juomista, ruoanlaittoa, siivousta, eläimiä, puutarhoja ja näyttöä."
+    },
+    {
+      "source": "A court can concentrate many demands within a small area.",
+      "mt_input": "A court can concentrate many demands within a small area.",
+      "translation": "Tuomioistuin voi keskittää monia vaatimuksia pienelle alueelle."
+    },
+    {
+      "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+      "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+      "translation": "Säilyneistä rakennuksista käy ilmi suunnittelu ja investoinnit, mutta ne eivät mittaa käytettävissä olevaa vettä jokaisena 1500-luvun päivänä."
+    },
+    {
+      "source": "A working well today cannot settle that historical calculation by itself.",
+      "mt_input": "A working well today cannot settle that historical calculation by itself.",
+      "translation": "Nykyään toimiva kaivo ei voi ratkaista tätä historiallista laskelmaa yksinään."
+    },
+    {
+      "source": "Keep that limit beside the evidence.",
+      "mt_input": "Keep that limit beside the evidence.",
+      "translation": "Pidä se raja todisteiden rinnalla."
+    },
+    {
+      "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "translation": "Seuraava vihje on maanpinnan yläpuolella: rakennus, joka kohtaa kuuman maiseman pylväillä, varjossa ja huomattavalla kiinteiden seinien puutteella."
+    }
+  ]
+}

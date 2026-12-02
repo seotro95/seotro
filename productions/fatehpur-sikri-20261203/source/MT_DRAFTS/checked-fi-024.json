@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Nämä kohtaamiset paljastavat Akbarin keisarillisen hovin kunnianhimon ja hänen rauhan periaatteensa kaikkien kanssa. Heidän ei pitäisi tehdä keisarin kaupungista pelkkää kuvaa nykyaikaisesta tasa-arvosta. Keisarillinen auktoriteetti säilyi. Myös keskustelurakennuksen tarkka tunnistaminen ja jälleenrakentaminen vaatii huolellisuutta; myöhempi kuva ei ole koskematon näky eräästä illasta. Pidä nämä rajat yhdessä. Kirjat ja tilit paljastavat edelleen keisarillisesta hovista, joka pystyy kokoamaan ihmisiä, taitoja ja resursseja. Mitä tapahtuu asiakirjoja toimittavalle tuomioistuimelle, kun tuomioistuin muuttaa sijaintipaikkaansa?",
+  "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+      "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+      "translation": "Nämä kohtaamiset paljastavat Akbarin keisarillisen hovin kunnianhimon ja hänen rauhan periaatteensa kaikkien kanssa."
+    },
+    {
+      "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "translation": "Heidän ei pitäisi tehdä keisarin kaupungista pelkkää kuvaa nykyaikaisesta tasa-arvosta."
+    },
+    {
+      "source": "Imperial authority remained.",
+      "mt_input": "Imperial authority remained.",
+      "translation": "Keisarillinen auktoriteetti säilyi."
+    },
+    {
+      "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "translation": "Myös keskustelurakennuksen tarkka tunnistaminen ja jälleenrakentaminen vaatii huolellisuutta; myöhempi kuva ei ole koskematon näky eräästä illasta."
+    },
+    {
+      "source": "Keep those limits together.",
+      "mt_input": "Keep those limits together.",
+      "translation": "Pidä nämä rajat yhdessä."
+    },
+    {
+      "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+      "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+      "translation": "Kirjat ja tilit paljastavat edelleen keisarillisesta hovista, joka pystyy kokoamaan ihmisiä, taitoja ja resursseja."
+    },
+    {
+      "source": "What happens to the place supplying them when that court changes location?",
+      "mt_input": "What happens to the place supplying them when that court changes location?",
+      "translation": "Mitä tapahtuu asiakirjoja toimittavalle tuomioistuimelle, kun tuomioistuin muuttaa sijaintipaikkaansa?"
+    }
+  ]
+}

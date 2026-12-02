@@ -1,0 +1,49 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Akbar byggde ett enastående kejserligt centrum i en äldre bosättning med en mäktig religiös förening. Vattenteknik, skicklig konstruktion, tjänster och administration hjälpte till att stödja dess användning. År 1585 flyttade det kejserliga hovet mot Lahore för imperiets föränderliga angelägenheter. Senare besök och fortsatt religiöst liv visar varför hela platsen inte bör tilldelas ett ögonblick av utrotning. Svaret är en rollförändring med ojämna konsekvenser, inte ett påvisat ögonblick då alla delar av staden slutade fungera. Vi kan förklara så mycket utan att uppfinna en hemlig slutlig order från kejsaren.",
+  "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "translation": "Akbar byggde ett enastående kejserligt centrum i en äldre bosättning med en mäktig religiös förening."
+    },
+    {
+      "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "translation": "Vattenteknik, skicklig konstruktion, tjänster och administration hjälpte till att stödja dess användning."
+    },
+    {
+      "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+      "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+      "translation": "År 1585 flyttade det kejserliga hovet mot Lahore för imperiets föränderliga angelägenheter."
+    },
+    {
+      "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "translation": "Senare besök och fortsatt religiöst liv visar varför hela platsen inte bör tilldelas ett ögonblick av utrotning."
+    },
+    {
+      "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "translation": "Svaret är en rollförändring med ojämna konsekvenser, inte ett påvisat ögonblick då alla delar av staden slutade fungera."
+    },
+    {
+      "source": "We can explain that much without inventing a secret final order from the emperor.",
+      "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+      "translation": "Vi kan förklara så mycket utan att uppfinna en hemlig slutlig order från kejsaren."
+    }
+  ]
+}

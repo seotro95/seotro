@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "El Panch Mahal se eleva a través de cinco niveles decrecientes. Su estructura abierta de piedra arenisca cambia de carácter a medida que su mirada viaja desde los amplios pisos inferiores hacia el pequeño pabellón en la parte superior. Desde el patio, se ve el espacio entre los soportes en lugar de un bloque cerrado masivo. Imagina cruzar desde el pavimento expuesto a esa sombra. El techo interrumpe la luz solar directa. Los lados abiertos permiten el contacto con el aire en movimiento. Antes de asignar un ocupante real a cada nivel, la estructura hace visible una respuesta arquitectónica básica a su entorno: el confort ha sido considerado junto con el espectáculo.",
+  "source_sha256": "8c0dafe806382a192eadc8c07458c36056e51332734d4cf25b73f0d02a284387",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8f1cbae8b6bb037e59d6514f6107aea6fe456f134da00c712ad2f8ba8d133ac3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The Panch Mahal rises through five diminishing levels.",
+      "mt_input": "The Panch Mahal rises through five diminishing levels.",
+      "translation": "El Panch Mahal se eleva a través de cinco niveles decrecientes."
+    },
+    {
+      "source": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+      "mt_input": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+      "translation": "Su estructura abierta de piedra arenisca cambia de carácter a medida que su mirada viaja desde los amplios pisos inferiores hacia el pequeño pabellón en la parte superior."
+    },
+    {
+      "source": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+      "mt_input": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+      "translation": "Desde el patio, se ve el espacio entre los soportes en lugar de un bloque cerrado masivo."
+    },
+    {
+      "source": "Imagine crossing from the exposed paving into that shade.",
+      "mt_input": "Imagine crossing from the exposed paving into that shade.",
+      "translation": "Imagina cruzar desde el pavimento expuesto a esa sombra."
+    },
+    {
+      "source": "The roof interrupts direct sunlight.",
+      "mt_input": "The roof interrupts direct sunlight.",
+      "translation": "El techo interrumpe la luz solar directa."
+    },
+    {
+      "source": "Open sides allow contact with moving air.",
+      "mt_input": "Open sides allow contact with moving air.",
+      "translation": "Los lados abiertos permiten el contacto con el aire en movimiento."
+    },
+    {
+      "source": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "mt_input": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "translation": "Antes de asignar un ocupante real a cada nivel, la estructura hace visible una respuesta arquitectónica básica a su entorno: el confort ha sido considerado junto con el espectáculo."
+    }
+  ]
+}

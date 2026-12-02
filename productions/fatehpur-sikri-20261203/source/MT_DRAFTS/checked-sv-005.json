@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Fatehpur Sikri ligger nära Agra i norra Indien. Dess palatsbyggnader upptar en klippig ås bredvid bassängen av en tidigare sjö. Detta var inte tom mark som väntade på en kejsare att uppfinna sin historia. Arkeologiska fynd och äldre lämningar placerar mänsklig verksamhet här långt innan det mogulska hovet anlände. Akbars farfar Babur kände också till Sikri. Den nya staden anslöt sig därmed till ett befintligt landskap av rörelse, bosättning och minne. Åsen erbjöd en befälsposition, men att använda den positionen innebar att föra ett krävande kejserligt hushåll på upphöjd mark.",
+  "source_sha256": "2e5f38752840221fcc1c2b95ad78c6fa559e1b16ec9b39250feb5d2c26551591",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7116824d3c751bcf30898f516f1b4a55898303418663e8f9aa3da989dc56a67b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Fatehpur Sikri stands near Agra in northern India.",
+      "mt_input": "Fatehpur Sikri stands near Agra in northern India.",
+      "translation": "Fatehpur Sikri ligger nära Agra i norra Indien."
+    },
+    {
+      "source": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+      "mt_input": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+      "translation": "Dess palatsbyggnader upptar en klippig ås bredvid bassängen av en tidigare sjö."
+    },
+    {
+      "source": "This was not empty ground waiting for an emperor to invent its history.",
+      "mt_input": "This was not empty ground waiting for an emperor to invent its history.",
+      "translation": "Detta var inte tom mark som väntade på en kejsare att uppfinna sin historia."
+    },
+    {
+      "source": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+      "mt_input": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+      "translation": "Arkeologiska fynd och äldre lämningar placerar mänsklig verksamhet här långt innan det mogulska hovet anlände."
+    },
+    {
+      "source": "Akbar's grandfather Babur also knew Sikri.",
+      "mt_input": "Akbar's grandfather Babur also knew Sikri.",
+      "translation": "Akbars farfar Babur kände också till Sikri."
+    },
+    {
+      "source": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+      "mt_input": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+      "translation": "Den nya staden anslöt sig därmed till ett befintligt landskap av rörelse, bosättning och minne."
+    },
+    {
+      "source": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "mt_input": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "translation": "Åsen erbjöd en befälsposition, men att använda den positionen innebar att föra ett krävande kejserligt hushåll på upphöjd mark."
+    }
+  ]
+}

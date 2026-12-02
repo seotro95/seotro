@@ -1,0 +1,45 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Regardez vers le sanctuaire de marbre à l'intérieur de la cour de la mosquée. Ses visiteurs donnent à l'endroit un but qui ne dépend pas d'un empereur tenant audience à proximité. Imaginez des pèlerins se déplaçant tranquillement à travers l’entrée pendant qu’une autre personne s’occupe de l’espace. Le sanctuaire et le palais appartiennent à un même paysage historique, mais leurs usagers peuvent suivre des rythmes différents. C'est la première raison pour laquelle une salle royale déserte ne peut pas représenter l'ensemble de la colonie. Une destination religieuse peut continuer à attirer le mouvement, le soutien et le travail après que les affaires quotidiennes d'un dirigeant se soient déplacées ailleurs.",
+  "source_sha256": "f6fbde001d61c071e5533c972e8f1d05afbac2c4685d6d0f7d02d88849d94c9e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bc442be3df97d1a88d6d30842ca720eb3bbf43622e3b09c7ec4bc2bd8dd68f37",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look towards the marble shrine inside the mosque court.",
+      "mt_input": "Look towards the marble shrine inside the mosque court.",
+      "translation": "Regardez vers le sanctuaire de marbre à l'intérieur de la cour de la mosquée."
+    },
+    {
+      "source": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+      "mt_input": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+      "translation": "Ses visiteurs donnent à l'endroit un but qui ne dépend pas d'un empereur tenant audience à proximité."
+    },
+    {
+      "source": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+      "mt_input": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+      "translation": "Imaginez des pèlerins se déplaçant tranquillement à travers l’entrée pendant qu’une autre personne s’occupe de l’espace."
+    },
+    {
+      "source": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+      "mt_input": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+      "translation": "Le sanctuaire et le palais appartiennent à un même paysage historique, mais leurs usagers peuvent suivre des rythmes différents."
+    },
+    {
+      "source": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+      "mt_input": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+      "translation": "C'est la première raison pour laquelle une salle royale déserte ne peut pas représenter l'ensemble de la colonie."
+    },
+    {
+      "source": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+      "mt_input": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+      "translation": "Une destination religieuse peut continuer à attirer le mouvement, le soutien et le travail après que les affaires quotidiennes d'un dirigeant se soient déplacées ailleurs."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Toen begon steen zich te vermenigvuldigen. In de vroege jaren 1570 werden op de heuvelrug belangrijke religieuze, woon- en administratieve gebouwen gebouwd. De grote gemeentelijke moskee werd voltooid rond 1571 tot 1572. De overwinning in Gujarat werd ook onderdeel van de identiteit van de stad, weerspiegeld in de naam Fatehpur, de stad van de overwinning. Loop door een bouwwerf : geklede zandsteen, ruwe blokken, gereedschap, schaduw en volwassenen die materialen verplaatsen. De rode kleur bindt de gebouwen aan elkaar, terwijl het werk zich baseert op verschillende regionale bouwtradities. Een imperiaal centrum neemt fysieke vorm aan.",
+  "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_seen": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then stone began to multiply.",
+      "mt_input": "Then stone began to multiply.",
+      "translation": "Toen begon steen zich te vermenigvuldigen."
+    },
+    {
+      "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+      "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+      "translation": "In de vroege jaren 1570 werden op de heuvelrug belangrijke religieuze, woon- en administratieve gebouwen gebouwd."
+    },
+    {
+      "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+      "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+      "translation": "De grote gemeentelijke moskee werd voltooid rond 1571 tot 1572."
+    },
+    {
+      "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "translation": "De overwinning in Gujarat werd ook onderdeel van de identiteit van de stad, weerspiegeld in de naam Fatehpur, de stad van de overwinning."
+    },
+    {
+      "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "translation": "Loop door een bouwwerf : geklede zandsteen, ruwe blokken, gereedschap, schaduw en volwassenen die materialen verplaatsen."
+    },
+    {
+      "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "translation": "De rode kleur bindt de gebouwen aan elkaar, terwijl het werk zich baseert op verschillende regionale bouwtradities."
+    },
+    {
+      "source": "An imperial centre is taking physical form.",
+      "mt_input": "An imperial centre is taking physical form.",
+      "translation": "Een imperiaal centrum neemt fysieke vorm aan."
+    }
+  ]
+}

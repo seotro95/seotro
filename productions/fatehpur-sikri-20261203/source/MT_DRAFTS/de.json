@@ -1,0 +1,2091 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Eine schmale Steinbrücke endet über einem leeren Raum. Warum führt er zu einer Plattform auf einer geschnitzten Säule? Draußen steht eine ganze Stadt aus rotem Stein, erbaut für einen Kaiser, dessen Hof wegzog. Das ist Fatehpur Sikri. Die größere Frage wartet draußen. Ist die Stadt gestorben, als Akbar ging, oder haben wir einen leeren Palast mit einer leeren Stadt verwechselt? Folgen Sie den Gebäuden, dem Wasser und den Menschen, die geblieben sind, und die vertraute Geschichte beginnt sich zu ändern.",
+    "source_sha256": "ab6843580ce48a437229993459196da33d56f71ef531de4f8cdca1b450a4b660",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "91461b8b50ed0fc6188fefdd4ca7a0489136947e3713e1a91972e23bd1007ad4",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A narrow stone bridge ends above an empty room.",
+        "mt_input": "A narrow stone bridge ends above an empty room.",
+        "translation": "Eine schmale Steinbrücke endet über einem leeren Raum."
+      },
+      {
+        "source": "Why does it lead to a platform on one carved column?",
+        "mt_input": "Why does it lead to a platform on one carved column?",
+        "translation": "Warum führt er zu einer Plattform auf einer geschnitzten Säule?"
+      },
+      {
+        "source": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+        "mt_input": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+        "translation": "Draußen steht eine ganze Stadt aus rotem Stein, erbaut für einen Kaiser, dessen Hof wegzog."
+      },
+      {
+        "source": "This is Fatehpur Sikri.",
+        "mt_input": "This is Fatehpur Sikri.",
+        "translation": "Das ist Fatehpur Sikri."
+      },
+      {
+        "source": "The bigger question waits outside.",
+        "mt_input": "The bigger question waits outside.",
+        "translation": "Die größere Frage wartet draußen."
+      },
+      {
+        "source": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+        "mt_input": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+        "translation": "Ist die Stadt gestorben, als Akbar ging, oder haben wir einen leeren Palast mit einer leeren Stadt verwechselt?"
+      },
+      {
+        "source": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+        "mt_input": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+        "translation": "Folgen Sie den Gebäuden, dem Wasser und den Menschen, die geblieben sind, und die vertraute Geschichte beginnt sich zu ändern."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Stellen Sie sich vor, Sie stehen unter dieser Säule. Geschnitzte Konsolen erstrecken sich über die Plattform, während vier Brücken sie mit den Ecken verbinden. Gehen Sie jetzt nach draußen. Höfe, Passagen, Terrassen und die große Moschee geben dem Grat noch heute eine außergewöhnliche Form. Aber unser erster feste Wendepunkt ist ein Datum, kein Zusammenbruch. Im Jahr 1585 verlagerte Akbar seinen Hof in Richtung Lahore, als sich die kaiserliche Aufmerksamkeit nach Nordwesten verlagerte. Die Regierung bewegte sich. Folgt man den Straßen jenseits des Palastes, sieht dieser Abschied weniger wie ein universelles Ende aus.",
+    "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine standing beneath that column.",
+        "mt_input": "Imagine standing beneath that column.",
+        "translation": "Stellen Sie sich vor, Sie stehen unter dieser Säule."
+      },
+      {
+        "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+        "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+        "translation": "Geschnitzte Konsolen erstrecken sich über die Plattform, während vier Brücken sie mit den Ecken verbinden."
+      },
+      {
+        "source": "Now walk outside.",
+        "mt_input": "Now walk outside.",
+        "translation": "Gehen Sie jetzt nach draußen."
+      },
+      {
+        "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+        "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+        "translation": "Höfe, Passagen, Terrassen und die große Moschee geben dem Grat noch heute eine außergewöhnliche Form."
+      },
+      {
+        "source": "But our first firm turning point is a date, not a collapse.",
+        "mt_input": "But our first firm turning point is a date, not a collapse.",
+        "translation": "Aber unser erster feste Wendepunkt ist ein Datum, kein Zusammenbruch."
+      },
+      {
+        "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+        "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+        "translation": "Im Jahr 1585 verlagerte Akbar seinen Hof in Richtung Lahore, als sich die kaiserliche Aufmerksamkeit nach Nordwesten verlagerte."
+      },
+      {
+        "source": "The government was moving.",
+        "mt_input": "The government was moving.",
+        "translation": "Die Regierung bewegte sich."
+      },
+      {
+        "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+        "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+        "translation": "Folgt man den Straßen jenseits des Palastes, sieht dieser Abschied weniger wie ein universelles Ende aus."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Hier ist die erste Entdeckung. Die Abreise schloss den Ort nicht für spätere Mogulherrscher. Sie kehrten für vorübergehende Aufenthalte zurück. Auch das heilige Zentrum zog weiterhin Menschen an. Beim Grab von Shaikh Salim Chishti nähern sich die heutigen Besucher einem lebendigen Schrein, nicht einfach den Überresten einer erloschenen Institution. Setzen Sie diese Bewegungen neben die leeren Palasthöfe. Verschiedene Teile desselben Ortes haben unterschiedliche Geschichten. Ein Herrscher kann aufhören, einen Raum zu benutzen, während Anbetung, Arbeit und gewöhnlicher Wohnsitz an anderer Stelle fortgesetzt werden. Wir brauchen bereits eine genauere Bedeutung für das Wort verlassen.",
+    "source_sha256": "22f202a804cad29f52d42e1c5632d9c8f73632a02bbb72ab3ec47a7a979e5e9b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ca07066f82adf0b85e205e7f8f886be02355cf103d438a60f7b00f15999feeea",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Here is the first discovery.",
+        "mt_input": "Here is the first discovery.",
+        "translation": "Hier ist die erste Entdeckung."
+      },
+      {
+        "source": "The departure did not close the place to later Mughal rulers.",
+        "mt_input": "The departure did not close the place to later Mughal rulers.",
+        "translation": "Die Abreise schloss den Ort nicht für spätere Mogulherrscher."
+      },
+      {
+        "source": "They returned for temporary stays.",
+        "mt_input": "They returned for temporary stays.",
+        "translation": "Sie kehrten für vorübergehende Aufenthalte zurück."
+      },
+      {
+        "source": "The sacred centre also continued to draw people.",
+        "mt_input": "The sacred centre also continued to draw people.",
+        "translation": "Auch das heilige Zentrum zog weiterhin Menschen an."
+      },
+      {
+        "source": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+        "mt_input": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+        "translation": "Beim Grab von Shaikh Salim Chishti nähern sich die heutigen Besucher einem lebendigen Schrein, nicht einfach den Überresten einer erloschenen Institution."
+      },
+      {
+        "source": "Put those movements beside the empty palace courts.",
+        "mt_input": "Put those movements beside the empty palace courtyards.",
+        "translation": "Setzen Sie diese Bewegungen neben die leeren Palasthöfe."
+      },
+      {
+        "source": "Different parts of the same place have different histories.",
+        "mt_input": "Different parts of the same place have different histories.",
+        "translation": "Verschiedene Teile desselben Ortes haben unterschiedliche Geschichten."
+      },
+      {
+        "source": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+        "mt_input": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+        "translation": "Ein Herrscher kann aufhören, einen Raum zu benutzen, während Anbetung, Arbeit und gewöhnlicher Wohnsitz an anderer Stelle fortgesetzt werden."
+      },
+      {
+        "source": "We already need a more precise meaning for the word abandoned.",
+        "mt_input": "We already need a more precise meaning for the word abandoned.",
+        "translation": "Wir brauchen bereits eine genauere Bedeutung für das Wort verlassen."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Blick über den Grat vom offenen Innenhof. Die Steinbauten dominieren unseren Blick, weil sie substanziell, unvergesslich und geschützt sind. Ein Großteil des täglichen Lebens benötigte weniger beeindruckende Räume: Orte zum Kochen, Lagern von Vorräten, Unterbringen von Tieren und Bereitstellen von Wasser. Diese Bedürfnisse verbinden die schönen Flächen mit einer funktionierenden Siedlung. Die erhaltenen Denkmäler allein können nicht messen, wie viele Menschen blieben, oder alle Gründe für die Abreise des kaiserlichen Hofes beschreiben. Aber sie geben uns einen Weg durch das Problem. Bevor wir fragen, warum Akbar gegangen ist, müssen wir verstehen, warum es sich lohnt, auf diesem speziellen Bergrücken zu bauen. Blick nach unten in Richtung des ehemaligen Seebeckens.",
+    "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look across the ridge from the open court.",
+        "mt_input": "Look across the ridge from the open courtyard.",
+        "translation": "Blick über den Grat vom offenen Innenhof."
+      },
+      {
+        "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+        "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+        "translation": "Die Steinbauten dominieren unseren Blick, weil sie substanziell, unvergesslich und geschützt sind."
+      },
+      {
+        "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+        "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+        "translation": "Ein Großteil des täglichen Lebens benötigte weniger beeindruckende Räume: Orte zum Kochen, Lagern von Vorräten, Unterbringen von Tieren und Bereitstellen von Wasser."
+      },
+      {
+        "source": "Those needs connect the beautiful surfaces to a working settlement.",
+        "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+        "translation": "Diese Bedürfnisse verbinden die schönen Flächen mit einer funktionierenden Siedlung."
+      },
+      {
+        "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+        "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+        "translation": "Die erhaltenen Denkmäler allein können nicht messen, wie viele Menschen blieben, oder alle Gründe für die Abreise des kaiserlichen Hofes beschreiben."
+      },
+      {
+        "source": "But they give us a route through the problem.",
+        "mt_input": "But they give us a route through the problem.",
+        "translation": "Aber sie geben uns einen Weg durch das Problem."
+      },
+      {
+        "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+        "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+        "translation": "Bevor wir fragen, warum Akbar gegangen ist, müssen wir verstehen, warum es sich lohnt, auf diesem speziellen Bergrücken zu bauen."
+      },
+      {
+        "source": "Look down towards the former lake basin.",
+        "mt_input": "Look down towards the former lake basin.",
+        "translation": "Blick nach unten in Richtung des ehemaligen Seebeckens."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Fatehpur Sikri steht in der Nähe von Agra in Nordindien. Die Palastgebäude befinden sich auf einem Felsrücken neben dem Becken eines ehemaligen Sees. Dies war kein leerer Boden, der auf einen Kaiser wartete, um seine Geschichte zu erfinden. Archäologische Funde und ältere Überreste stellen menschliche Tätigkeit hier lange vor der Ankunft des Mogulhofs. Auch Akbars Großvater Babur kannte Sikri. Die neue Stadt fügte sich somit in eine bestehende Landschaft der Bewegung, Siedlung und Erinnerung ein. Der Bergrücken bot eine beherrschende Position, aber diese Position zu nutzen bedeutete, einen anspruchsvollen kaiserlichen Haushalt auf erhöhtes Gelände zu bringen.",
+    "source_sha256": "2e5f38752840221fcc1c2b95ad78c6fa559e1b16ec9b39250feb5d2c26551591",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7116824d3c751bcf30898f516f1b4a55898303418663e8f9aa3da989dc56a67b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Fatehpur Sikri stands near Agra in northern India.",
+        "mt_input": "Fatehpur Sikri stands near Agra in northern India.",
+        "translation": "Fatehpur Sikri steht in der Nähe von Agra in Nordindien."
+      },
+      {
+        "source": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+        "mt_input": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+        "translation": "Die Palastgebäude befinden sich auf einem Felsrücken neben dem Becken eines ehemaligen Sees."
+      },
+      {
+        "source": "This was not empty ground waiting for an emperor to invent its history.",
+        "mt_input": "This was not empty ground waiting for an emperor to invent its history.",
+        "translation": "Dies war kein leerer Boden, der auf einen Kaiser wartete, um seine Geschichte zu erfinden."
+      },
+      {
+        "source": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+        "mt_input": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+        "translation": "Archäologische Funde und ältere Überreste stellen menschliche Tätigkeit hier lange vor der Ankunft des Mogulhofs."
+      },
+      {
+        "source": "Akbar's grandfather Babur also knew Sikri.",
+        "mt_input": "Akbar's grandfather Babur also knew Sikri.",
+        "translation": "Auch Akbars Großvater Babur kannte Sikri."
+      },
+      {
+        "source": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+        "mt_input": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+        "translation": "Die neue Stadt fügte sich somit in eine bestehende Landschaft der Bewegung, Siedlung und Erinnerung ein."
+      },
+      {
+        "source": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+        "mt_input": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+        "translation": "Der Bergrücken bot eine beherrschende Position, aber diese Position zu nutzen bedeutete, einen anspruchsvollen kaiserlichen Haushalt auf erhöhtes Gelände zu bringen."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Eine Verbindung war persönlich und religiös. Akbar verehrte den Sufi-Lehrer Shaikh Salim Chishti, der in Sikri lebte. 1569 wurde hier der Sohn des Kaisers Salim geboren, der später als Jahangir regieren sollte. Berichte über den Segen des Heiligen gehören zur Geschichte von Akbars Bindung an diesen Ort. Stellen Sie sich einen Boten des kaiserlichen Hofes vor, der auf die Siedlung zuklettert und Nachrichten bringt, die für die Dynastie wichtig sind. Durch solche Assoziationen kann ein Standort politisches Gewicht erlangen. Das Gebäude in der Nähe des Heiligen verband die Zukunft des Kaisers mit einem Ort, der bereits für andere wichtig war.",
+    "source_sha256": "f238423b5aed290ac1be01cda3124b75986281b0cb842e86ce56f09579f3d94f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "45ae2fa6d9c6f8887b529e6f0f372f4bfb3f5d4598843aadced5052725131ba8",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1569"
+    ],
+    "numeric_seen": [
+      "1569"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "One connection was personal and religious.",
+        "mt_input": "One connection was personal and religious.",
+        "translation": "Eine Verbindung war persönlich und religiös."
+      },
+      {
+        "source": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+        "mt_input": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+        "translation": "Akbar verehrte den Sufi-Lehrer Shaikh Salim Chishti, der in Sikri lebte."
+      },
+      {
+        "source": "In fifteen sixty-nine, the emperor's son Salim was born here; he would later rule as Jahangir.",
+        "mt_input": "In 1569, the emperor's son Salim was born here; he would later rule as Jahangir.",
+        "translation": "1569 wurde hier der Sohn des Kaisers Salim geboren, der später als Jahangir regieren sollte."
+      },
+      {
+        "source": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+        "mt_input": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+        "translation": "Berichte über den Segen des Heiligen gehören zur Geschichte von Akbars Bindung an diesen Ort."
+      },
+      {
+        "source": "Imagine a court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+        "mt_input": "Imagine an imperial court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+        "translation": "Stellen Sie sich einen Boten des kaiserlichen Hofes vor, der auf die Siedlung zuklettert und Nachrichten bringt, die für die Dynastie wichtig sind."
+      },
+      {
+        "source": "A location can acquire political weight through such associations.",
+        "mt_input": "A location can acquire political weight through such associations.",
+        "translation": "Durch solche Assoziationen kann ein Standort politisches Gewicht erlangen."
+      },
+      {
+        "source": "Building near the saint linked the emperor's future to a place already important to others.",
+        "mt_input": "Building near the saint linked the emperor's future to a place already important to others.",
+        "translation": "Das Gebäude in der Nähe des Heiligen verband die Zukunft des Kaisers mit einem Ort, der bereits für andere wichtig war."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Dann begann Stein sich zu vermehren. In den frühen 1570er Jahren entstanden auf dem Bergrücken bedeutende religiöse, Wohn- und Verwaltungsgebäude. Die große Gemeindemoschee wurde um 1571 bis 1572 fertiggestellt. Der Sieg in Gujarat wurde auch Teil der Identität der Stadt, was sich im Namen Fatehpur, der Stadt des Sieges, widerspiegelt. Spazieren Sie durch einen Bauhof: Sandstein, raue Blöcke, Werkzeuge, Schatten und Erwachsene, die Material bewegen. Die rote Farbe verbindet die Gebäude miteinander, während das Werk auf verschiedene regionale Bautraditionen zurückgreift. Ein imperiales Zentrum nimmt physische Gestalt an.",
+    "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1570",
+      "1571",
+      "1572"
+    ],
+    "numeric_seen": [
+      "1570",
+      "1571",
+      "1572"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Then stone began to multiply.",
+        "mt_input": "Then stone began to multiply.",
+        "translation": "Dann begann Stein sich zu vermehren."
+      },
+      {
+        "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+        "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+        "translation": "In den frühen 1570er Jahren entstanden auf dem Bergrücken bedeutende religiöse, Wohn- und Verwaltungsgebäude."
+      },
+      {
+        "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+        "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+        "translation": "Die große Gemeindemoschee wurde um 1571 bis 1572 fertiggestellt."
+      },
+      {
+        "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+        "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+        "translation": "Der Sieg in Gujarat wurde auch Teil der Identität der Stadt, was sich im Namen Fatehpur, der Stadt des Sieges, widerspiegelt."
+      },
+      {
+        "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+        "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+        "translation": "Spazieren Sie durch einen Bauhof: Sandstein, raue Blöcke, Werkzeuge, Schatten und Erwachsene, die Material bewegen."
+      },
+      {
+        "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+        "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+        "translation": "Die rote Farbe verbindet die Gebäude miteinander, während das Werk auf verschiedene regionale Bautraditionen zurückgreift."
+      },
+      {
+        "source": "An imperial centre is taking physical form.",
+        "mt_input": "An imperial centre is taking physical form.",
+        "translation": "Ein imperiales Zentrum nimmt physische Gestalt an."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Die riesige Buland Darwaza macht diesen Ehrgeiz von unten sichtbar. Eine breite Treppe führt zum hohen Eingang und zieht den sich nähernden Besucher nach oben. Jenseits des Maßstabs ist eine weitere Anforderung: Gebäude, die tatsächlich genutzt werden können. Das Datum und die Interpretation einzelner Ergänzungen müssen sorgfältig behandelt werden, damit das Tor nicht zu einer bequem zeitlichen Prophezeiung der Abreise des kaiserlichen Hofes wird. Worauf es hier ankommt, ist der Niveauwechsel unter den Füßen. Die Leute können die Stufen erklimmen. Wasser kann nicht mit ihnen klettern. Wie versorgt man einen kaiserlichen Hof über dem See?",
+    "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The enormous Buland Darwaza makes that ambition visible from below.",
+        "mt_input": "The enormous Buland Darwaza makes that ambition visible from below.",
+        "translation": "Die riesige Buland Darwaza macht diesen Ehrgeiz von unten sichtbar."
+      },
+      {
+        "source": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+        "mt_input": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+        "translation": "Eine breite Treppe führt zum hohen Eingang und zieht den sich nähernden Besucher nach oben."
+      },
+      {
+        "source": "Beyond the scale is another requirement: buildings that can actually be used.",
+        "mt_input": "Beyond the scale is another requirement: buildings that can actually be used.",
+        "translation": "Jenseits des Maßstabs ist eine weitere Anforderung: Gebäude, die tatsächlich genutzt werden können."
+      },
+      {
+        "source": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure.",
+        "mt_input": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the imperial court's departure.",
+        "translation": "Das Datum und die Interpretation einzelner Ergänzungen müssen sorgfältig behandelt werden, damit das Tor nicht zu einer bequem zeitlichen Prophezeiung der Abreise des kaiserlichen Hofes wird."
+      },
+      {
+        "source": "What matters here is the change of level beneath your feet.",
+        "mt_input": "What matters here is the change of level beneath your feet.",
+        "translation": "Worauf es hier ankommt, ist der Niveauwechsel unter den Füßen."
+      },
+      {
+        "source": "People can climb the steps.",
+        "mt_input": "People can climb the steps.",
+        "translation": "Die Leute können die Stufen erklimmen."
+      },
+      {
+        "source": "Water cannot climb with them.",
+        "mt_input": "Water cannot climb with them.",
+        "translation": "Wasser kann nicht mit ihnen klettern."
+      },
+      {
+        "source": "How do you supply a court above the lake?",
+        "mt_input": "How do you supply an imperial court above the lake?",
+        "translation": "Wie versorgt man einen kaiserlichen Hof über dem See?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Stellen Sie sich neben einen Steinkanal und folgen Sie seinem Hang mit dem Auge. Sobald das Wasser die richtige Höhe erreicht hat, kann die Schwerkraft es zu einem Ziel führen. Es auf diese Höhe zu bringen ist eine andere Aufgabe. Bei Fatehpur Sikri unterstützte ein Netzwerk von Wasserquellen, Speicherplätzen und Verteilungsfunktionen das Leben auf und um den Bergrücken. Die Landschaft umfasste einen durch Barrieren geregelten See sowie Brunnen, Stufenbrunnen und Tanks. Das waren unterschiedliche Wege, Wasser zu gewinnen und zu halten. Sie waren keine Kopien eines dekorativen Pools.",
+    "source_sha256": "1558ac078fe74546cd6a580a7badf85e52fb3c47f1fad6eb76142a01fd1d3202",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "2cd50662abb305a48ca030ee8ace4d8d5d4e32dbea08ac7ca1b8d9bf01753528",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Stand beside a stone channel and follow its slope with your eye.",
+        "mt_input": "Stand beside a stone channel and follow its slope with your eye.",
+        "translation": "Stellen Sie sich neben einen Steinkanal und folgen Sie seinem Hang mit dem Auge."
+      },
+      {
+        "source": "Once water reaches the right height, gravity can guide it towards a destination.",
+        "mt_input": "Once water reaches the right height, gravity can guide it towards a destination.",
+        "translation": "Sobald das Wasser die richtige Höhe erreicht hat, kann die Schwerkraft es zu einem Ziel führen."
+      },
+      {
+        "source": "Getting it to that height is a different job.",
+        "mt_input": "Getting it to that height is a different job.",
+        "translation": "Es auf diese Höhe zu bringen ist eine andere Aufgabe."
+      },
+      {
+        "source": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+        "mt_input": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+        "translation": "Bei Fatehpur Sikri unterstützte ein Netzwerk von Wasserquellen, Speicherplätzen und Verteilungsfunktionen das Leben auf und um den Bergrücken."
+      },
+      {
+        "source": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+        "mt_input": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+        "translation": "Die Landschaft umfasste einen durch Barrieren geregelten See sowie Brunnen, Stufenbrunnen und Tanks."
+      },
+      {
+        "source": "These were different ways of obtaining and holding water.",
+        "mt_input": "These were different ways of obtaining and holding water.",
+        "translation": "Das waren unterschiedliche Wege, Wasser zu gewinnen und zu halten."
+      },
+      {
+        "source": "They were not copies of a decorative pool.",
+        "mt_input": "They were not copies of a decorative pool.",
+        "translation": "Sie waren keine Kopien eines dekorativen Pools."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Stellen Sie sich einen Arbeiter vor, der ein Gefäß unterhalb des Palastniveaus füllt. Jede Aufwärtsbewegung erfordert Kraft. In einer historischen Illustration kann ein Hebemechanismus zeigen, wie menschliche oder tierische Arbeit Wasser anhebt, bevor Kanäle es weitertragen. Das Prinzip ist einfach: Heben, Lagern, Verteilen. Es schafft auch praktische Aufgaben. Jemand muss die Ausrüstung bedienen, die Route inspizieren und feststellen, wenn eine Blockade den Fluss unterbricht. Ein schöner Brunnen ist das sichtbare Ende einer viel weniger glamourösen Kette. Das Gericht empfängt das Wasser; Arbeiter ermöglichen diese Ankunft.",
+    "source_sha256": "4f349c650c1eb7d60a9f58f7cc0c846dfc831ce4ac66c462b7fea52cade47ca8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f8ce8707477ffb01d576953bc6454af79cbc7b190d673bd311f7484ebf6bbf97",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine a worker filling a vessel below the palace level.",
+        "mt_input": "Imagine a worker filling a vessel below the palace level.",
+        "translation": "Stellen Sie sich einen Arbeiter vor, der ein Gefäß unterhalb des Palastniveaus füllt."
+      },
+      {
+        "source": "Every upward movement takes effort.",
+        "mt_input": "Every upward movement takes effort.",
+        "translation": "Jede Aufwärtsbewegung erfordert Kraft."
+      },
+      {
+        "source": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+        "mt_input": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+        "translation": "In einer historischen Illustration kann ein Hebemechanismus zeigen, wie menschliche oder tierische Arbeit Wasser anhebt, bevor Kanäle es weitertragen."
+      },
+      {
+        "source": "The principle is straightforward: lift, store, distribute.",
+        "mt_input": "The principle is straightforward: lift, store, distribute.",
+        "translation": "Das Prinzip ist einfach: Heben, Lagern, Verteilen."
+      },
+      {
+        "source": "It also creates practical tasks.",
+        "mt_input": "It also creates practical tasks.",
+        "translation": "Es schafft auch praktische Aufgaben."
+      },
+      {
+        "source": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+        "mt_input": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+        "translation": "Jemand muss die Ausrüstung bedienen, die Route inspizieren und feststellen, wenn eine Blockade den Fluss unterbricht."
+      },
+      {
+        "source": "A beautiful fountain is the visible end of a much less glamorous chain.",
+        "mt_input": "A beautiful fountain is the visible end of a much less glamorous chain.",
+        "translation": "Ein schöner Brunnen ist das sichtbare Ende einer viel weniger glamourösen Kette."
+      },
+      {
+        "source": "The court receives the water; workers make that arrival possible.",
+        "mt_input": "The court receives the water; workers make that arrival possible.",
+        "translation": "Das Gericht empfängt das Wasser; Arbeiter ermöglichen diese Ankunft."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Ein Stufenbrunnen macht einen weiteren Teil des Systems greifbar. Steigen Sie in Richtung eines niedrigeren Wasserspiegels ab und passieren Sie Steinstufen, anstatt nur die Oberfläche von oben zu betrachten. Lagerung, Zugriff und saisonale Veränderungen werden zu physischen Erlebnissen. An anderer Stelle kann ein Tank eine Reserve aufnehmen, während Kanäle getrennte Räume verbinden. Diese Stadt verfügte eindeutig über Wassertechnik. Es stellt sich die Frage, wie diese Anordnungen durch Änderungen in Angebot und Nachfrage verschiedenen Nutzern auf unterschiedlichen Höhen dienten. Das Netzwerk muss funktionieren, nicht nur existieren.",
+    "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A stepped well makes another part of the system tangible.",
+        "mt_input": "A stepped well makes another part of the system tangible.",
+        "translation": "Ein Stufenbrunnen macht einen weiteren Teil des Systems greifbar."
+      },
+      {
+        "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+        "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+        "translation": "Steigen Sie in Richtung eines niedrigeren Wasserspiegels ab und passieren Sie Steinstufen, anstatt nur die Oberfläche von oben zu betrachten."
+      },
+      {
+        "source": "Storage, access, and seasonal change become physical experiences.",
+        "mt_input": "Storage, access, and seasonal change become physical experiences.",
+        "translation": "Lagerung, Zugriff und saisonale Veränderungen werden zu physischen Erlebnissen."
+      },
+      {
+        "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+        "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+        "translation": "An anderer Stelle kann ein Tank eine Reserve aufnehmen, während Kanäle getrennte Räume verbinden."
+      },
+      {
+        "source": "This city clearly had water engineering.",
+        "mt_input": "This city clearly had water engineering.",
+        "translation": "Diese Stadt verfügte eindeutig über Wassertechnik."
+      },
+      {
+        "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+        "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+        "translation": "Es stellt sich die Frage, wie diese Anordnungen durch Änderungen in Angebot und Nachfrage verschiedenen Nutzern auf unterschiedlichen Höhen dienten."
+      },
+      {
+        "source": "The network has to perform, not merely exist.",
+        "mt_input": "The network has to perform, not merely exist.",
+        "translation": "Das Netzwerk muss funktionieren, nicht nur existieren."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Folgen Sie dem Wasser in Richtung eines Palastpools. Die gleiche Ressource unterstützt Trinken, Kochen, Putzen, Tiere, Gärten und Display. Ein Gericht kann viele Ansprüche auf einem kleinen Gebiet konzentrieren. Überlebende Bauwerke zeugen von Planung und Investition, messen aber nicht das an jedem Tag des 16. Jahrhunderts verfügbare Wasser. Ein heute funktionierender Brunnen kann diese historische Berechnung nicht von alleine begleichen. Halten Sie diese Grenze neben den Beweisen. Der nächste Hinweis befindet sich über dem Boden: ein Gebäude, das mit Säulen, Schatten und einem bemerkenswerten Fehlen von festen Wänden auf die heiße Landschaft trifft.",
+    "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "16"
+    ],
+    "numeric_seen": [
+      "16"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Follow the water towards a palace pool.",
+        "mt_input": "Follow the water towards a palace pool.",
+        "translation": "Folgen Sie dem Wasser in Richtung eines Palastpools."
+      },
+      {
+        "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+        "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+        "translation": "Die gleiche Ressource unterstützt Trinken, Kochen, Putzen, Tiere, Gärten und Display."
+      },
+      {
+        "source": "A court can concentrate many demands within a small area.",
+        "mt_input": "A court can concentrate many demands within a small area.",
+        "translation": "Ein Gericht kann viele Ansprüche auf einem kleinen Gebiet konzentrieren."
+      },
+      {
+        "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+        "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+        "translation": "Überlebende Bauwerke zeugen von Planung und Investition, messen aber nicht das an jedem Tag des 16. Jahrhunderts verfügbare Wasser."
+      },
+      {
+        "source": "A working well today cannot settle that historical calculation by itself.",
+        "mt_input": "A working well today cannot settle that historical calculation by itself.",
+        "translation": "Ein heute funktionierender Brunnen kann diese historische Berechnung nicht von alleine begleichen."
+      },
+      {
+        "source": "Keep that limit beside the evidence.",
+        "mt_input": "Keep that limit beside the evidence.",
+        "translation": "Halten Sie diese Grenze neben den Beweisen."
+      },
+      {
+        "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+        "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+        "translation": "Der nächste Hinweis befindet sich über dem Boden: ein Gebäude, das mit Säulen, Schatten und einem bemerkenswerten Fehlen von festen Wänden auf die heiße Landschaft trifft."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Der Panch Mahal erhebt sich durch fünf abnehmende Ebenen. Die offene Sandsteinstruktur verändert ihren Charakter, wenn der Blick von den breiten unteren Stockwerken auf den kleinen Pavillon oben fällt. Vom Innenhof aus sieht man den Raum zwischen den Stützen und nicht einen massiven eingeschlossenen Block. Stellen Sie sich vor, Sie überqueren den freiliegenden Pflasterstein in diesen Schatten. Das Dach unterbricht die direkte Sonneneinstrahlung. Offene Seiten ermöglichen den Kontakt mit bewegter Luft. Bevor jede Ebene einem königlichen Bewohner zugewiesen wird, macht die Struktur eine grundlegende architektonische Antwort auf ihre Umgebung sichtbar: Komfort wurde neben dem Spektakel berücksichtigt.",
+    "source_sha256": "8c0dafe806382a192eadc8c07458c36056e51332734d4cf25b73f0d02a284387",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8f1cbae8b6bb037e59d6514f6107aea6fe456f134da00c712ad2f8ba8d133ac3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The Panch Mahal rises through five diminishing levels.",
+        "mt_input": "The Panch Mahal rises through five diminishing levels.",
+        "translation": "Der Panch Mahal erhebt sich durch fünf abnehmende Ebenen."
+      },
+      {
+        "source": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+        "mt_input": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+        "translation": "Die offene Sandsteinstruktur verändert ihren Charakter, wenn der Blick von den breiten unteren Stockwerken auf den kleinen Pavillon oben fällt."
+      },
+      {
+        "source": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+        "mt_input": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+        "translation": "Vom Innenhof aus sieht man den Raum zwischen den Stützen und nicht einen massiven eingeschlossenen Block."
+      },
+      {
+        "source": "Imagine crossing from the exposed paving into that shade.",
+        "mt_input": "Imagine crossing from the exposed paving into that shade.",
+        "translation": "Stellen Sie sich vor, Sie überqueren den freiliegenden Pflasterstein in diesen Schatten."
+      },
+      {
+        "source": "The roof interrupts direct sunlight.",
+        "mt_input": "The roof interrupts direct sunlight.",
+        "translation": "Das Dach unterbricht die direkte Sonneneinstrahlung."
+      },
+      {
+        "source": "Open sides allow contact with moving air.",
+        "mt_input": "Open sides allow contact with moving air.",
+        "translation": "Offene Seiten ermöglichen den Kontakt mit bewegter Luft."
+      },
+      {
+        "source": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+        "mt_input": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+        "translation": "Bevor jede Ebene einem königlichen Bewohner zugewiesen wird, macht die Struktur eine grundlegende architektonische Antwort auf ihre Umgebung sichtbar: Komfort wurde neben dem Spektakel berücksichtigt."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Jetzt schauen Sie genau auf eine geschnitzte Unterstützung. Stein trägt Gewicht, aber er trägt auch die Spuren der Handwerkskunst. Reihen von Säulen und Balken organisieren die Etagen, während die oberen Ebenen kleiner werden. Einige Öffnungen wurden einst von Bildschirmen besetzt; die gegenwärtige Offenheit des Gebäudes ist daher keine vollständige Abbildung seiner ursprünglichen Anordnung. Vom Pavillon aus blicken Sie auf benachbarte Plätze und Privatwohnungen. Die Bewegung durch diese Verbindungen konnte kontrollieren, wer sich näherte, wer nach draußen schaute und wer voneinander entfernt blieb. Ein scheinbar luftiges Gebäude gehörte noch zu einer organisierten Palastlandschaft mit Grenzen und Zugangswegen.",
+    "source_sha256": "f05893e78858821aa39765eaf0489ceff33f1b90593b651dbfc387eb521cd682",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4c4fd83953a68c685c5da062f016ce8b4137d6311640d1cc46c4004b6352caa8",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now look closely at one carved support.",
+        "mt_input": "Now look closely at one carved support.",
+        "translation": "Jetzt schauen Sie genau auf eine geschnitzte Unterstützung."
+      },
+      {
+        "source": "Stone carries weight, but it also carries the marks of skilled work.",
+        "mt_input": "Stone carries weight, but it also carries the marks of skilled work.",
+        "translation": "Stein trägt Gewicht, aber er trägt auch die Spuren der Handwerkskunst."
+      },
+      {
+        "source": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+        "mt_input": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+        "translation": "Reihen von Säulen und Balken organisieren die Etagen, während die oberen Ebenen kleiner werden."
+      },
+      {
+        "source": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+        "mt_input": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+        "translation": "Einige Öffnungen wurden einst von Bildschirmen besetzt; die gegenwärtige Offenheit des Gebäudes ist daher keine vollständige Abbildung seiner ursprünglichen Anordnung."
+      },
+      {
+        "source": "Look from the pavilion towards neighbouring courts and private apartments.",
+        "mt_input": "Look from the pavilion towards neighbouring courts and private apartments.",
+        "translation": "Vom Pavillon aus blicken Sie auf benachbarte Plätze und Privatwohnungen."
+      },
+      {
+        "source": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+        "mt_input": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+        "translation": "Die Bewegung durch diese Verbindungen konnte kontrollieren, wer sich näherte, wer nach draußen schaute und wer voneinander entfernt blieb."
+      },
+      {
+        "source": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+        "mt_input": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+        "translation": "Ein scheinbar luftiges Gebäude gehörte noch zu einer organisierten Palastlandschaft mit Grenzen und Zugangswegen."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Ein durchbrochener Steinschirm bietet eine andere Möglichkeit, diese Umgebung zu erleben. Halten Sie Ihren Blick auf das Muster, während das Sonnenlicht über den Boden reist. Das Licht dringt durch viele kleine Öffnungen ein, und der Bildschirm trennt Räume, ohne eine völlig leere Wand zu werden. Beim Schrein von Salim Chishti verleiht fein bearbeiteter Marmor dieser Technik ein auffallend anderes Aussehen als der umliegende Sandstein. Die Materialien schaffen Kontrast, aber die nützliche Lektion ist physisch. Architektur kann Licht, Sicht, Schatten und Bewegung gleichzeitig gestalten. Dekoration bedeutet mehr, als eine Oberfläche mit teuren Details zu bedecken.",
+    "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A pierced stone screen offers another way to experience that environment.",
+        "mt_input": "A pierced stone screen offers another way to experience that environment.",
+        "translation": "Ein durchbrochener Steinschirm bietet eine andere Möglichkeit, diese Umgebung zu erleben."
+      },
+      {
+        "source": "Hold your view on the pattern as sunlight travels across the ground.",
+        "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+        "translation": "Halten Sie Ihren Blick auf das Muster, während das Sonnenlicht über den Boden reist."
+      },
+      {
+        "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+        "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+        "translation": "Das Licht dringt durch viele kleine Öffnungen ein, und der Bildschirm trennt Räume, ohne eine völlig leere Wand zu werden."
+      },
+      {
+        "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+        "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+        "translation": "Beim Schrein von Salim Chishti verleiht fein bearbeiteter Marmor dieser Technik ein auffallend anderes Aussehen als der umliegende Sandstein."
+      },
+      {
+        "source": "The materials create contrast, but the useful lesson is physical.",
+        "mt_input": "The materials create contrast, but the useful lesson is physical.",
+        "translation": "Die Materialien schaffen Kontrast, aber die nützliche Lektion ist physisch."
+      },
+      {
+        "source": "Architecture can shape light, sight, shade, and movement at once.",
+        "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+        "translation": "Architektur kann Licht, Sicht, Schatten und Bewegung gleichzeitig gestalten."
+      },
+      {
+        "source": "Decoration is doing more than covering a surface with expensive detail.",
+        "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+        "translation": "Dekoration bedeutet mehr, als eine Oberfläche mit teuren Details zu bedecken."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Schritt zurück zum Rand des kaiserlichen Hofes. Der Palast kombiniert offene Terrassen, geschützte Räume, Bildschirme und Durchgänge, anstatt sich überall auf eine Lösung zu verlassen. Exposition und Privatsphäre sind hier gleichermaßen wichtig. Die genaue ursprüngliche Verwendung des Panch Mahal bleibt umstritten, und spätere Restaurierung hat sein Aussehen verändert. Wir sollten daher unterscheiden, was seine Struktur zeigt, von einer vollständigen Geschichte über alle, die es verwendet haben. Eine Verbindung führt uns weg vom Komfort und in Richtung Autorität. Wer durfte sich dem Herrscher nähern, und was ließ sie das Gebäude sehen?",
+    "source_sha256": "14fd32f39ee3dc5bd45f77a9dcdf3b12a2e810952d8a05a0f9ce45c5d6a0c40b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "cdeabb6911b3cd4a835f156029b4b9a59656fc887fb2416951847533a3fcda4c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Step back towards the edge of the court.",
+        "mt_input": "Step back towards the edge of the imperial court.",
+        "translation": "Schritt zurück zum Rand des kaiserlichen Hofes."
+      },
+      {
+        "source": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+        "mt_input": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+        "translation": "Der Palast kombiniert offene Terrassen, geschützte Räume, Bildschirme und Durchgänge, anstatt sich überall auf eine Lösung zu verlassen."
+      },
+      {
+        "source": "Exposure and privacy both matter here.",
+        "mt_input": "Exposure and privacy both matter here.",
+        "translation": "Exposition und Privatsphäre sind hier gleichermaßen wichtig."
+      },
+      {
+        "source": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+        "mt_input": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+        "translation": "Die genaue ursprüngliche Verwendung des Panch Mahal bleibt umstritten, und spätere Restaurierung hat sein Aussehen verändert."
+      },
+      {
+        "source": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+        "mt_input": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+        "translation": "Wir sollten daher unterscheiden, was seine Struktur zeigt, von einer vollständigen Geschichte über alle, die es verwendet haben."
+      },
+      {
+        "source": "One connection leads us away from comfort and towards authority.",
+        "mt_input": "One connection leads us away from comfort and towards authority.",
+        "translation": "Eine Verbindung führt uns weg vom Komfort und in Richtung Autorität."
+      },
+      {
+        "source": "Who was allowed to approach the ruler, and what did the building make them see?",
+        "mt_input": "Who was allowed to approach the ruler, and what did the building make them see?",
+        "translation": "Wer durfte sich dem Herrscher nähern, und was ließ sie das Gebäude sehen?"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Im öffentlichen Publikumsbereich gibt die Architektur dem Treffen eine Richtung. Die Menschen nähern sich von einem Raum aus, während der Herrscher eine von ihnen entfernte Position einnimmt. Stellen Sie sich vor, Sie kommen mit einer Petition an. Die Entfernung, die Sie überqueren müssen, die Öffnung, auf die Sie blicken, und die Personen, die den Zugang kontrollieren, helfen, die Begegnung zu organisieren. Regierung ist nicht nur eine Idee im Kopf eines Kaisers. Es braucht Orte, an denen Nachrichten ankommen, Entscheidungen gehört werden und die Menschen wissen, wo sie warten können. Stone kann einen Statusunterschied in einen Weg verwandeln, dem der Körper folgen muss.",
+    "source_sha256": "72d68b41c8829c5beb10bd7881f8207df183656fc1f201d1626e949dcf0798dd",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d8f2f08d03ab40d78190fb82c674e76b0bb7f713373ee0bd17e765347d581260",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In the public audience area, architecture gives a meeting a direction.",
+        "mt_input": "In the public audience area, architecture gives a meeting a direction.",
+        "translation": "Im öffentlichen Publikumsbereich gibt die Architektur dem Treffen eine Richtung."
+      },
+      {
+        "source": "People approach from one space while the ruler occupies a position set apart from them.",
+        "mt_input": "People approach from one space while the ruler occupies a position set apart from them.",
+        "translation": "Die Menschen nähern sich von einem Raum aus, während der Herrscher eine von ihnen entfernte Position einnimmt."
+      },
+      {
+        "source": "Imagine arriving with a petition.",
+        "mt_input": "Imagine arriving with a petition.",
+        "translation": "Stellen Sie sich vor, Sie kommen mit einer Petition an."
+      },
+      {
+        "source": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+        "mt_input": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+        "translation": "Die Entfernung, die Sie überqueren müssen, die Öffnung, auf die Sie blicken, und die Personen, die den Zugang kontrollieren, helfen, die Begegnung zu organisieren."
+      },
+      {
+        "source": "Government is not just an idea inside an emperor's mind.",
+        "mt_input": "Government is not just an idea inside an emperor's mind.",
+        "translation": "Regierung ist nicht nur eine Idee im Kopf eines Kaisers."
+      },
+      {
+        "source": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+        "mt_input": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+        "translation": "Es braucht Orte, an denen Nachrichten ankommen, Entscheidungen gehört werden und die Menschen wissen, wo sie warten können."
+      },
+      {
+        "source": "Stone can turn a difference in status into a route that the body must follow.",
+        "mt_input": "Stone can turn a difference in status into a route that the body must follow.",
+        "translation": "Stone kann einen Statusunterschied in einen Weg verwandeln, dem der Körper folgen muss."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Kehrt zum quadratischen Gebäude mit der zentralen Säule zurück. Von außen ist die Anordnung im Inneren schwer vorherzusagen. Überschreiten Sie die Schwelle und über Ihnen erscheint die Plattform, getragen von einem reich geschnitzten Kapitell, mit schmalen diagonalen Brücken, die in Richtung der Ecken reichen. Die Geometrie lenkt die Aufmerksamkeit auf die Mitte. Auch ohne einen Thron dort zu platzieren, erzeugt der Raum einen kraftvollen visuellen Effekt. Sein Ausmaß, seine Verbindungen und die umliegenden Gebäude sind Beweise, die es zu untersuchen gilt. Eine Geschichte darüber, wer auf jeder Brücke stand, ist ein weiterer Schritt, der mehr erfordert als ein attraktives architektonisches Bild.",
+    "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the square building with the central column.",
+        "mt_input": "Return to the square building with the central column.",
+        "translation": "Kehrt zum quadratischen Gebäude mit der zentralen Säule zurück."
+      },
+      {
+        "source": "From outside, the arrangement inside is difficult to anticipate.",
+        "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+        "translation": "Von außen ist die Anordnung im Inneren schwer vorherzusagen."
+      },
+      {
+        "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+        "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+        "translation": "Überschreiten Sie die Schwelle und über Ihnen erscheint die Plattform, getragen von einem reich geschnitzten Kapitell, mit schmalen diagonalen Brücken, die in Richtung der Ecken reichen."
+      },
+      {
+        "source": "The geometry draws attention to the centre.",
+        "mt_input": "The geometry draws attention to the centre.",
+        "translation": "Die Geometrie lenkt die Aufmerksamkeit auf die Mitte."
+      },
+      {
+        "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+        "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+        "translation": "Auch ohne einen Thron dort zu platzieren, erzeugt der Raum einen kraftvollen visuellen Effekt."
+      },
+      {
+        "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+        "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+        "translation": "Sein Ausmaß, seine Verbindungen und die umliegenden Gebäude sind Beweise, die es zu untersuchen gilt."
+      },
+      {
+        "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+        "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+        "translation": "Eine Geschichte darüber, wer auf jeder Brücke stand, ist ein weiterer Schritt, der mehr erfordert als ein attraktives architektonisches Bild."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Gehen Sie nun an einem Wohnhof vorbei, der traditionell mit Jodha Bai in Verbindung gebracht wird, dann in Richtung des Gebäudes, das im Volksmund mit Birbal in Verbindung gebracht wird. Ihre bekannten Namen helfen den Besuchern, sich an die Route zu erinnern. Die tatsächlichen Überreste bieten eine weitere Reihe von Hinweisen: geschnitzte Klammern, Balkone, Eingänge, Dachformen und Beziehungen zwischen Räumen. Stellen Sie sich einen Mitarbeiter vor, der durch eine kontrollierte Tür mit einem abgedeckten Tablett geht. Das Tablett benötigt ein Ziel. Diese kleine Reise erinnert uns daran, dass eine Residenz von wiederholten Bewegungen von Personen abhängig war, deren Namen weniger sichtbar sind als die von Kaisern und Beratern.",
+    "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+        "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+        "translation": "Gehen Sie nun an einem Wohnhof vorbei, der traditionell mit Jodha Bai in Verbindung gebracht wird, dann in Richtung des Gebäudes, das im Volksmund mit Birbal in Verbindung gebracht wird."
+      },
+      {
+        "source": "Their familiar names help visitors remember the route.",
+        "mt_input": "Their familiar names help visitors remember the route.",
+        "translation": "Ihre bekannten Namen helfen den Besuchern, sich an die Route zu erinnern."
+      },
+      {
+        "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+        "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+        "translation": "Die tatsächlichen Überreste bieten eine weitere Reihe von Hinweisen: geschnitzte Klammern, Balkone, Eingänge, Dachformen und Beziehungen zwischen Räumen."
+      },
+      {
+        "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+        "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+        "translation": "Stellen Sie sich einen Mitarbeiter vor, der durch eine kontrollierte Tür mit einem abgedeckten Tablett geht."
+      },
+      {
+        "source": "The tray needs a destination.",
+        "mt_input": "The tray needs a destination.",
+        "translation": "Das Tablett benötigt ein Ziel."
+      },
+      {
+        "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+        "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+        "translation": "Diese kleine Reise erinnert uns daran, dass eine Residenz von wiederholten Bewegungen von Personen abhängig war, deren Namen weniger sichtbar sind als die von Kaisern und Beratern."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Das Schloss ist somit zugleich Ausstellungs- und Arbeitsort. Pfade führen den Besucher zu einigen Räumen und weg von anderen. Der genaue Zweck des zentralen Säulenbaus bleibt umstritten, ebenso wie einige traditionelle Assoziationen, die mit Wohnhäusern verbunden sind. Diese Fragen sollten nicht dadurch verschleiert werden, dass eine selbstbewusste Rekonstruktion gezeigt wird, als wäre es eine aufgezeichnete Tatsache. Wir können noch einen dokumentierten Teil von Akbars kaiserlichem Hof verfolgen: Menschen versammelten sich, um über Religion zu diskutieren, und Bücher überschritten durch Übersetzungen Grenzen. An den nächsten wichtigen Raum erinnert man sich teilweise durch Worte und Bilder, nicht nur durch seine Wände.",
+    "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The palace is therefore both a place of display and a place of work.",
+        "mt_input": "The palace is therefore both a place of display and a place of work.",
+        "translation": "Das Schloss ist somit zugleich Ausstellungs- und Arbeitsort."
+      },
+      {
+        "source": "Paths guide a visitor towards some spaces and away from others.",
+        "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+        "translation": "Pfade führen den Besucher zu einigen Räumen und weg von anderen."
+      },
+      {
+        "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+        "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+        "translation": "Der genaue Zweck des zentralen Säulenbaus bleibt umstritten, ebenso wie einige traditionelle Assoziationen, die mit Wohnhäusern verbunden sind."
+      },
+      {
+        "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+        "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+        "translation": "Diese Fragen sollten nicht dadurch verschleiert werden, dass eine selbstbewusste Rekonstruktion gezeigt wird, als wäre es eine aufgezeichnete Tatsache."
+      },
+      {
+        "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+        "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+        "translation": "Wir können noch einen dokumentierten Teil von Akbars kaiserlichem Hof verfolgen: Menschen versammelten sich, um über Religion zu diskutieren, und Bücher überschritten durch Übersetzungen Grenzen."
+      },
+      {
+        "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+        "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+        "translation": "An den nächsten wichtigen Raum erinnert man sich teilweise durch Worte und Bilder, nicht nur durch seine Wände."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Im Jahr 1575 gründete Akbar das Ibadat Khana, das Haus der Anbetung, für religiöse Diskussionen. Was mit muslimischen Teilnehmern begann, erweiterte sich auf Menschen anderer Traditionen. Stellen Sie sich eine abendliche Versammlung von Gelehrten vor. Jemand beendet ein Argument, ein anderer widerspricht, und der Kaiser stellt eine Frage. Stimmen erheben sich, Fragen unterbrechen, und der Herrscher muss entscheiden, wen er als nächstes hören soll. Entscheidend ist die Begegnung selbst. Menschen mit konkurrierenden Erklärungen der Welt wurden in einen imperialen Rahmen gebracht, in dem auch innerhalb von Machtverhältnissen diskutiert wurde.",
+    "source_sha256": "7aabf60a3350040030602c5b19ffc879ad4b10494274031d92e52aa45054e617",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e8388418f5cb271c57281c3ef6de8bc27a06464e134d32eac1d1d200e4818eb7",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1575"
+    ],
+    "numeric_seen": [
+      "1575"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+        "mt_input": "In 1575, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+        "translation": "Im Jahr 1575 gründete Akbar das Ibadat Khana, das Haus der Anbetung, für religiöse Diskussionen."
+      },
+      {
+        "source": "What began with Muslim participants expanded to include people from other traditions.",
+        "mt_input": "What began with Muslim participants expanded to include people from other traditions.",
+        "translation": "Was mit muslimischen Teilnehmern begann, erweiterte sich auf Menschen anderer Traditionen."
+      },
+      {
+        "source": "Imagine an evening gathering of scholars.",
+        "mt_input": "Imagine an evening gathering of scholars.",
+        "translation": "Stellen Sie sich eine abendliche Versammlung von Gelehrten vor."
+      },
+      {
+        "source": "Someone finishes an argument, another objects, and the emperor asks a question.",
+        "mt_input": "Someone finishes an argument, another objects, and the emperor asks a question.",
+        "translation": "Jemand beendet ein Argument, ein anderer widerspricht, und der Kaiser stellt eine Frage."
+      },
+      {
+        "source": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+        "mt_input": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+        "translation": "Stimmen erheben sich, Fragen unterbrechen, und der Herrscher muss entscheiden, wen er als nächstes hören soll."
+      },
+      {
+        "source": "What matters is the encounter itself.",
+        "mt_input": "What matters is the encounter itself.",
+        "translation": "Entscheidend ist die Begegnung selbst."
+      },
+      {
+        "source": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+        "mt_input": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+        "translation": "Menschen mit konkurrierenden Erklärungen der Welt wurden in einen imperialen Rahmen gebracht, in dem auch innerhalb von Machtverhältnissen diskutiert wurde."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Eine spezifischere Ankunft gibt der Geschichte ein Datum. 1580 erreichte die erste Jesuitenmission Fatehpur Sikri. Die Missionare brachten ihre eigenen Hoffnungen und Interpretationen mit, und ihre Berichte bewahren eine andere Sicht auf den kaiserlichen Hof. Setzen Sie ihre schriftlichen Berichte neben Mogul-Chroniken und überlebenden Bildern. Das sind unterschiedliche Arten von Zeugnissen, die für unterschiedliche Zielgruppen produziert werden. Sie erlauben uns zu fragen, wer gesprochen hat, wer zugehört hat und wer das Treffen danach beschrieben hat. Die Stadt wird mehr als eine Ansammlung roter Gebäude. Es wird zu einem Ort, an dem die Menschen versuchen, sich gegenseitig zu erklären.",
+    "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1580"
+    ],
+    "numeric_seen": [
+      "1580"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A more specific arrival gives the story a date.",
+        "mt_input": "A more specific arrival gives the story a date.",
+        "translation": "Eine spezifischere Ankunft gibt der Geschichte ein Datum."
+      },
+      {
+        "source": "In fifteen eighty, the first Jesuit mission reached Fatehpur Sikri.",
+        "mt_input": "In 1580, the first Jesuit mission reached Fatehpur Sikri.",
+        "translation": "1580 erreichte die erste Jesuitenmission Fatehpur Sikri."
+      },
+      {
+        "source": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the court.",
+        "mt_input": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the imperial court.",
+        "translation": "Die Missionare brachten ihre eigenen Hoffnungen und Interpretationen mit, und ihre Berichte bewahren eine andere Sicht auf den kaiserlichen Hof."
+      },
+      {
+        "source": "Put their written accounts beside Mughal chronicles and surviving images.",
+        "mt_input": "Put their written accounts beside Mughal chronicles and surviving images.",
+        "translation": "Setzen Sie ihre schriftlichen Berichte neben Mogul-Chroniken und überlebenden Bildern."
+      },
+      {
+        "source": "These are different kinds of testimony, produced for different audiences.",
+        "mt_input": "These are different kinds of testimony, produced for different audiences.",
+        "translation": "Das sind unterschiedliche Arten von Zeugnissen, die für unterschiedliche Zielgruppen produziert werden."
+      },
+      {
+        "source": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+        "mt_input": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+        "translation": "Sie erlauben uns zu fragen, wer gesprochen hat, wer zugehört hat und wer das Treffen danach beschrieben hat."
+      },
+      {
+        "source": "The city becomes more than a collection of red buildings.",
+        "mt_input": "The city becomes more than a collection of red buildings.",
+        "translation": "Die Stadt wird mehr als eine Ansammlung roter Gebäude."
+      },
+      {
+        "source": "It becomes a place where people tried to explain one another.",
+        "mt_input": "It becomes a place where people tried to explain one another.",
+        "translation": "Es wird zu einem Ort, an dem die Menschen versuchen, sich gegenseitig zu erklären."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Dann folgen Sie einem Manuskript in eine imaginäre Werkstatt. Eine Person liest, eine andere erklärt und eine andere schreibt. Akbar gab 1582 eine persische Übersetzung des Sanskrit-Mahabharata in Auftrag. Dieses als Razmnama bekannte Werk gehörte zu einer breiteren Kultur der Übersetzung und Illustration. Eine überlebende Seite ist ein konkretes Objekt, das durch Arbeit, Material, Interpretation und Förderung entstanden ist. Seine Existenz zeigt ein organisiertes Projekt, das eine Sprachgrenze überschreitet. Die Aufgabe wurde nicht gelöst, indem man zwei Bücher nebeneinander stellte. Die Menschen mussten Entscheidungen darüber treffen, wie ein Text in einer anderen Sprache sprechen würde.",
+    "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1582"
+    ],
+    "numeric_seen": [
+      "1582"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Then follow a manuscript into an imagined workshop.",
+        "mt_input": "Then follow a manuscript into an imagined workshop.",
+        "translation": "Dann folgen Sie einem Manuskript in eine imaginäre Werkstatt."
+      },
+      {
+        "source": "One person reads, another explains, and another writes.",
+        "mt_input": "One person reads, another explains, and another writes.",
+        "translation": "Eine Person liest, eine andere erklärt und eine andere schreibt."
+      },
+      {
+        "source": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two.",
+        "mt_input": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in 1582.",
+        "translation": "Akbar gab 1582 eine persische Übersetzung des Sanskrit-Mahabharata in Auftrag."
+      },
+      {
+        "source": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+        "mt_input": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+        "translation": "Dieses als Razmnama bekannte Werk gehörte zu einer breiteren Kultur der Übersetzung und Illustration."
+      },
+      {
+        "source": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+        "mt_input": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+        "translation": "Eine überlebende Seite ist ein konkretes Objekt, das durch Arbeit, Material, Interpretation und Förderung entstanden ist."
+      },
+      {
+        "source": "Its existence shows an organized project crossing a language boundary.",
+        "mt_input": "Its existence shows an organized project crossing a language boundary.",
+        "translation": "Seine Existenz zeigt ein organisiertes Projekt, das eine Sprachgrenze überschreitet."
+      },
+      {
+        "source": "The task was not solved by placing two books beside each other.",
+        "mt_input": "The task was not solved by placing two books beside each other.",
+        "translation": "Die Aufgabe wurde nicht gelöst, indem man zwei Bücher nebeneinander stellte."
+      },
+      {
+        "source": "People had to make choices about how one text would speak in another language.",
+        "mt_input": "People had to make choices about how one text would speak in another language.",
+        "translation": "Die Menschen mussten Entscheidungen darüber treffen, wie ein Text in einer anderen Sprache sprechen würde."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Diese Begegnungen offenbaren den Ehrgeiz von Akbars kaiserlichem Hof und sein Prinzip des Friedens mit allen. Sie sollten die Stadt des Kaisers nicht zu einem einfachen Bild moderner Gleichheit machen. Die kaiserliche Autorität blieb. Die genaue Identifizierung und Rekonstruktion des Debattengebäudes bedarf ebenfalls der Sorgfalt; eine spätere Abbildung ist keine unberührte Ansicht eines Abends. Halten Sie diese Grenzen zusammen. Die Bücher und Berichte offenbaren immer noch einen kaiserlichen Hof, der in der Lage war, Menschen, Fähigkeiten und Ressourcen zu sammeln. Was passiert mit dem Ort, der sie liefert, wenn das Gericht seinen Sitz ändert?",
+    "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+        "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+        "translation": "Diese Begegnungen offenbaren den Ehrgeiz von Akbars kaiserlichem Hof und sein Prinzip des Friedens mit allen."
+      },
+      {
+        "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+        "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+        "translation": "Sie sollten die Stadt des Kaisers nicht zu einem einfachen Bild moderner Gleichheit machen."
+      },
+      {
+        "source": "Imperial authority remained.",
+        "mt_input": "Imperial authority remained.",
+        "translation": "Die kaiserliche Autorität blieb."
+      },
+      {
+        "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+        "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+        "translation": "Die genaue Identifizierung und Rekonstruktion des Debattengebäudes bedarf ebenfalls der Sorgfalt; eine spätere Abbildung ist keine unberührte Ansicht eines Abends."
+      },
+      {
+        "source": "Keep those limits together.",
+        "mt_input": "Keep those limits together.",
+        "translation": "Halten Sie diese Grenzen zusammen."
+      },
+      {
+        "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+        "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+        "translation": "Die Bücher und Berichte offenbaren immer noch einen kaiserlichen Hof, der in der Lage war, Menschen, Fähigkeiten und Ressourcen zu sammeln."
+      },
+      {
+        "source": "What happens to the place supplying them when that court changes location?",
+        "mt_input": "What happens to the place supplying them when that court changes location?",
+        "translation": "Was passiert mit dem Ort, der sie liefert, wenn das Gericht seinen Sitz ändert?"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Das entscheidende Datum kehrt zurück: 1585. Akbars Residenz und Hof bewegten sich in Richtung Lahore, da der Nordwesten Aufmerksamkeit verlangte. Die politische Geographie hatte das praktische Problem der Herrschaft verändert. Ein Standort, der für eine Phase der Angelegenheiten eines Imperiums nützlich war, könnte für eine andere weniger nützlich werden. Die steinerne Stadt konnte sich nicht bewegen, aber der Kaiser und viele seiner Diener konnten. Stellen Sie sich eine Abfahrt bei Tageslicht vor: Handler sichern Ladungen, Beamte bereiten Papiere vor und Tiere warten neben verpackter Ausrüstung. Eine gepackte Ladung macht die Abfahrt zur Arbeit, die jemand erledigen muss.",
+    "source_sha256": "c09671c9c099f607b64d9294b766802fb5448341395af6e617b0fb59abe3504a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "52d2d3a45971098c590ed0c68445550a48d0d9183f1e3ed64749d9e1b57e3b17",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The decisive date returns: fifteen eighty-five.",
+        "mt_input": "The decisive date returns: 1585.",
+        "translation": "Das entscheidende Datum kehrt zurück: 1585."
+      },
+      {
+        "source": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+        "mt_input": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+        "translation": "Akbars Residenz und Hof bewegten sich in Richtung Lahore, da der Nordwesten Aufmerksamkeit verlangte."
+      },
+      {
+        "source": "Political geography had changed the practical problem of ruling.",
+        "mt_input": "Political geography had changed the practical problem of ruling.",
+        "translation": "Die politische Geographie hatte das praktische Problem der Herrschaft verändert."
+      },
+      {
+        "source": "A location useful for one phase of an empire's affairs could become less useful for another.",
+        "mt_input": "A location useful for one phase of an empire's affairs could become less useful for another.",
+        "translation": "Ein Standort, der für eine Phase der Angelegenheiten eines Imperiums nützlich war, könnte für eine andere weniger nützlich werden."
+      },
+      {
+        "source": "The stone city could not move, but the emperor and many of the people serving him could.",
+        "mt_input": "The stone city could not move, but the emperor and many of the people serving him could.",
+        "translation": "Die steinerne Stadt konnte sich nicht bewegen, aber der Kaiser und viele seiner Diener konnten."
+      },
+      {
+        "source": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+        "mt_input": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+        "translation": "Stellen Sie sich eine Abfahrt bei Tageslicht vor: Handler sichern Ladungen, Beamte bereiten Papiere vor und Tiere warten neben verpackter Ausrüstung."
+      },
+      {
+        "source": "A packed load turns departure into work that someone has to do.",
+        "mt_input": "A packed load turns departure into work that someone has to do.",
+        "translation": "Eine gepackte Ladung macht die Abfahrt zur Arbeit, die jemand erledigen muss."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Ein Wandergericht trägt mehr als nur Gepäck. Es braucht Nahrung, Konten, Korrespondenz, Schutz, Unterkunft und Möglichkeiten, Entscheidungen bei der nächsten Station zu treffen. Leute, die dafür bezahlt werden, können damit reisen. Andere Menschen können den Möglichkeiten folgen, die es schafft. Schauen Sie jetzt zurück auf einen Hof, nachdem die Bewegung vorbei ist. Weniger Ankünfte bedeuten weniger Einkäufe bei einigen Lieferanten und weniger Arbeit für einige Dienstleister. Das erfordert nicht, dass jeder Bewohner auf einmal verlässt. Ein wichtiger Kunde ist umgezogen. Verschiedene Haushalte stehen nun vor unterschiedlichen Entscheidungen, ob sie bleiben wollen.",
+    "source_sha256": "094dbb085fd16ce15896bacbbaa34a9149c0e13d0533ea3a4584e3aa72f9d386",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ca14bb47c00951c94ce3c12aef60c89d7e4c2b54963e262a7bb8f37278e8c7ff",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A travelling court carries more than luggage.",
+        "mt_input": "A travelling court carries more than luggage.",
+        "translation": "Ein Wandergericht trägt mehr als nur Gepäck."
+      },
+      {
+        "source": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+        "mt_input": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+        "translation": "Es braucht Nahrung, Konten, Korrespondenz, Schutz, Unterkunft und Möglichkeiten, Entscheidungen bei der nächsten Station zu treffen."
+      },
+      {
+        "source": "People paid to provide those things may travel with it.",
+        "mt_input": "People paid to provide those things may travel with it.",
+        "translation": "Leute, die dafür bezahlt werden, können damit reisen."
+      },
+      {
+        "source": "Other people may follow the opportunities it creates.",
+        "mt_input": "Other people may follow the opportunities it creates.",
+        "translation": "Andere Menschen können den Möglichkeiten folgen, die es schafft."
+      },
+      {
+        "source": "Now look back at a courtyard after the movement has passed.",
+        "mt_input": "Now look back at a courtyard after the movement has passed.",
+        "translation": "Schauen Sie jetzt zurück auf einen Hof, nachdem die Bewegung vorbei ist."
+      },
+      {
+        "source": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+        "mt_input": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+        "translation": "Weniger Ankünfte bedeuten weniger Einkäufe bei einigen Lieferanten und weniger Arbeit für einige Dienstleister."
+      },
+      {
+        "source": "That does not require every inhabitant to leave at once.",
+        "mt_input": "That does not require every inhabitant to leave at once.",
+        "translation": "Das erfordert nicht, dass jeder Bewohner auf einmal verlässt."
+      },
+      {
+        "source": "An important customer has moved.",
+        "mt_input": "An important customer has moved.",
+        "translation": "Ein wichtiger Kunde ist umgezogen."
+      },
+      {
+        "source": "Different households now face different decisions about whether to stay.",
+        "mt_input": "Different households now face different decisions about whether to stay.",
+        "translation": "Verschiedene Haushalte stehen nun vor unterschiedlichen Entscheidungen, ob sie bleiben wollen."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Ein Dach gibt diesen Entscheidungen eine materielle Konsequenz. Gebäude brauchen Aufmerksamkeit, auch wenn ihr Hauptbewohner abwesend ist. Wasser muss abgeleitet, Oberflächen repariert und Räume nutzbar gehalten werden. In einer illustrativen Szene untersucht ein Arbeiter eine beschädigte Entwässerungsöffnung, während ein angrenzender Hof still steht. Der Mechanismus ist bekannt: Eine Änderung der Nutzung kann die Instandhaltung verändern, was den Zustand eines Gebäudes verändern kann. Angewandt auf diese Stadt schlägt es Fragen vor, die über bestimmte Räume zu untersuchen sind. Es erfordert nicht, dass wir uns eine einzige dramatische Nacht vorstellen, in der alle Türen dauerhaft geschlossen waren.",
+    "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A roof gives those decisions a material consequence.",
+        "mt_input": "A roof gives those decisions a material consequence.",
+        "translation": "Ein Dach gibt diesen Entscheidungen eine materielle Konsequenz."
+      },
+      {
+        "source": "Buildings need attention even when their main occupant is absent.",
+        "mt_input": "Buildings need attention even when their main occupant is absent.",
+        "translation": "Gebäude brauchen Aufmerksamkeit, auch wenn ihr Hauptbewohner abwesend ist."
+      },
+      {
+        "source": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+        "mt_input": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+        "translation": "Wasser muss abgeleitet, Oberflächen repariert und Räume nutzbar gehalten werden."
+      },
+      {
+        "source": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+        "mt_input": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+        "translation": "In einer illustrativen Szene untersucht ein Arbeiter eine beschädigte Entwässerungsöffnung, während ein angrenzender Hof still steht."
+      },
+      {
+        "source": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+        "mt_input": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+        "translation": "Der Mechanismus ist bekannt: Eine Änderung der Nutzung kann die Instandhaltung verändern, was den Zustand eines Gebäudes verändern kann."
+      },
+      {
+        "source": "Applied to this city, it suggests questions to investigate about particular spaces.",
+        "mt_input": "Applied to this city, it suggests questions to investigate about particular spaces.",
+        "translation": "Angewandt auf diese Stadt schlägt es Fragen vor, die über bestimmte Räume zu untersuchen sind."
+      },
+      {
+        "source": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+        "mt_input": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+        "translation": "Es erfordert nicht, dass wir uns eine einzige dramatische Nacht vorstellen, in der alle Türen dauerhaft geschlossen waren."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Die Bewegung in Richtung Lahore wird durch die historische Abfolge unterstützt. Das stellt einen großen politischen Wandel dar; es liefert keine genaue Bevölkerungszahl für jedes Viertel oder beweist, dass Wasser bei keiner Entscheidung eine Rolle gespielt hat. Verfolgen Sie den späteren Zustand jedes Gebäudes separat. Als Nächstes hören Sie den Menschen zu, die der Stadt nach Akbars Abreise begegnet sind. Ihre Beschreibungen ergeben nicht alle das gleiche Bild. Um diesen Unterschied zu verstehen, müssen wir eine täuschend einfache Frage stellen: Welchen Teil von Fatehpur Sikri sah jeder Beobachter tatsächlich?",
+    "source_sha256": "f0a86124dfd8fb13f64673be17fff48fb870d8b528972ac2751e90119340502c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bbc78783d4ba05f33887dc613370104ad1fbfcc3ac751b6f14d24ceb83ef2605",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The move towards Lahore is supported by the historical sequence.",
+        "mt_input": "The move towards Lahore is supported by the historical sequence.",
+        "translation": "Die Bewegung in Richtung Lahore wird durch die historische Abfolge unterstützt."
+      },
+      {
+        "source": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+        "mt_input": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+        "translation": "Das stellt einen großen politischen Wandel dar; es liefert keine genaue Bevölkerungszahl für jedes Viertel oder beweist, dass Wasser bei keiner Entscheidung eine Rolle gespielt hat."
+      },
+      {
+        "source": "Follow each building's later condition separately.",
+        "mt_input": "Follow each building's later condition separately.",
+        "translation": "Verfolgen Sie den späteren Zustand jedes Gebäudes separat."
+      },
+      {
+        "source": "Next, listen to people who encountered the city after Akbar's departure.",
+        "mt_input": "Next, listen to people who encountered the city after Akbar's departure.",
+        "translation": "Als Nächstes hören Sie den Menschen zu, die der Stadt nach Akbars Abreise begegnet sind."
+      },
+      {
+        "source": "Their descriptions do not all produce the same picture.",
+        "mt_input": "Their descriptions do not all produce the same picture.",
+        "translation": "Ihre Beschreibungen ergeben nicht alle das gleiche Bild."
+      },
+      {
+        "source": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+        "mt_input": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+        "translation": "Um diesen Unterschied zu verstehen, müssen wir eine täuschend einfache Frage stellen: Welchen Teil von Fatehpur Sikri sah jeder Beobachter tatsächlich?"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Schauen Sie in Richtung des Marmorschreins im Moscheehof. Seine Besucher geben dem Ort einen Zweck, der nicht davon abhängt, dass ein Kaiser in der Nähe Audienz hält. Stellen Sie sich Pilger vor, die sich leise durch den Eingang bewegen, während eine andere Person den Raum betreut. Der Schrein und der Palast gehören zu einer historischen Landschaft, aber ihre Nutzer können unterschiedlichen Rhythmen folgen. Das ist der erste Grund, warum ein verlassener königlicher Raum nicht für die gesamte Siedlung stehen kann. Ein religiöses Ziel kann weiterhin Bewegung, Unterstützung und Arbeit anziehen, nachdem das tägliche Geschäft eines Herrschers anderswo verlegt wurde.",
+    "source_sha256": "f6fbde001d61c071e5533c972e8f1d05afbac2c4685d6d0f7d02d88849d94c9e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bc442be3df97d1a88d6d30842ca720eb3bbf43622e3b09c7ec4bc2bd8dd68f37",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look towards the marble shrine inside the mosque court.",
+        "mt_input": "Look towards the marble shrine inside the mosque court.",
+        "translation": "Schauen Sie in Richtung des Marmorschreins im Moscheehof."
+      },
+      {
+        "source": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+        "mt_input": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+        "translation": "Seine Besucher geben dem Ort einen Zweck, der nicht davon abhängt, dass ein Kaiser in der Nähe Audienz hält."
+      },
+      {
+        "source": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+        "mt_input": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+        "translation": "Stellen Sie sich Pilger vor, die sich leise durch den Eingang bewegen, während eine andere Person den Raum betreut."
+      },
+      {
+        "source": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+        "mt_input": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+        "translation": "Der Schrein und der Palast gehören zu einer historischen Landschaft, aber ihre Nutzer können unterschiedlichen Rhythmen folgen."
+      },
+      {
+        "source": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+        "mt_input": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+        "translation": "Das ist der erste Grund, warum ein verlassener königlicher Raum nicht für die gesamte Siedlung stehen kann."
+      },
+      {
+        "source": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+        "mt_input": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+        "translation": "Ein religiöses Ziel kann weiterhin Bewegung, Unterstützung und Arbeit anziehen, nachdem das tägliche Geschäft eines Herrschers anderswo verlegt wurde."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Historische Beschreibungen benötigen auch einen Standpunkt. Ein Reisender, der eine vernachlässigte Wohnung findet, kann den Verlust sehr anschaulich beschreiben. Ein anderer Bericht betont möglicherweise Aktivitäten in anderen Teilen des Ortes oder einen kaiserlichen Besuch zu einem anderen Zeitpunkt. Die Wörter verlassen und blühend sind mächtig, aber ihre Subjekte sind wichtig. Sprechen wir von den Wohnungen des Kaisers, Adelshäusern, einem Markt, einem Schrein oder der ganzen Stadt? Stellen Sie sich vor, Sie folgen zweimal derselben Route, einmal durch einen leeren Palastinnenhof und einmal zu den Menschen, die sich in der Moschee versammeln. Die beiden Eindrücke können koexistieren, ohne zwei verschiedene Städte zu beschreiben.",
+    "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Historical descriptions also require a viewpoint.",
+        "mt_input": "Historical descriptions also require a viewpoint.",
+        "translation": "Historische Beschreibungen benötigen auch einen Standpunkt."
+      },
+      {
+        "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+        "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+        "translation": "Ein Reisender, der eine vernachlässigte Wohnung findet, kann den Verlust sehr anschaulich beschreiben."
+      },
+      {
+        "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+        "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+        "translation": "Ein anderer Bericht betont möglicherweise Aktivitäten in anderen Teilen des Ortes oder einen kaiserlichen Besuch zu einem anderen Zeitpunkt."
+      },
+      {
+        "source": "The words deserted and thriving are powerful, but their subjects matter.",
+        "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+        "translation": "Die Wörter verlassen und blühend sind mächtig, aber ihre Subjekte sind wichtig."
+      },
+      {
+        "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+        "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+        "translation": "Sprechen wir von den Wohnungen des Kaisers, Adelshäusern, einem Markt, einem Schrein oder der ganzen Stadt?"
+      },
+      {
+        "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+        "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+        "translation": "Stellen Sie sich vor, Sie folgen zweimal derselben Route, einmal durch einen leeren Palastinnenhof und einmal zu den Menschen, die sich in der Moschee versammeln."
+      },
+      {
+        "source": "The two impressions can coexist without describing two different cities.",
+        "mt_input": "The two impressions can coexist without describing two different cities.",
+        "translation": "Die beiden Eindrücke können koexistieren, ohne zwei verschiedene Städte zu beschreiben."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Spätere Mughal-Herrscher kehrten nach Fatehpur Sikri für vorübergehenden Aufenthalt zurück. Diese fortgesetzte Nutzung bietet eine konkrete Korrektur der Vorstellung eines Ortes, der sofort vom kaiserlichen Leben entfernt ist. Es verändert auch, wie wir die überlebende Architektur lesen. Ein Gebäude kann benutzt, vernachlässigt, verändert, repariert und wieder benutzt werden. Seine Geschichte muss nicht auf eine einzige Linie vom Glanz zum Schweigen passen. Gehen Sie über eine Schwelle. Verschiedene Besucher können denselben Stein zu unterschiedlichen Zeiten überqueren, wobei jeder einen Ort findet, der von dem geprägt ist, was vor ihm geschehen ist. Die Tür bleibt, ihre tägliche Rolle ändert sich.",
+    "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+        "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+        "translation": "Spätere Mughal-Herrscher kehrten nach Fatehpur Sikri für vorübergehenden Aufenthalt zurück."
+      },
+      {
+        "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+        "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+        "translation": "Diese fortgesetzte Nutzung bietet eine konkrete Korrektur der Vorstellung eines Ortes, der sofort vom kaiserlichen Leben entfernt ist."
+      },
+      {
+        "source": "It also changes how we read the surviving architecture.",
+        "mt_input": "It also changes how we read the surviving architecture.",
+        "translation": "Es verändert auch, wie wir die überlebende Architektur lesen."
+      },
+      {
+        "source": "A building might be used, neglected, altered, repaired, and used again.",
+        "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+        "translation": "Ein Gebäude kann benutzt, vernachlässigt, verändert, repariert und wieder benutzt werden."
+      },
+      {
+        "source": "Its history need not fit a single downward line from splendour to silence.",
+        "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+        "translation": "Seine Geschichte muss nicht auf eine einzige Linie vom Glanz zum Schweigen passen."
+      },
+      {
+        "source": "Walk past a threshold .",
+        "mt_input": "Walk past a threshold .",
+        "translation": "Gehen Sie über eine Schwelle."
+      },
+      {
+        "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+        "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+        "translation": "Verschiedene Besucher können denselben Stein zu unterschiedlichen Zeiten überqueren, wobei jeder einen Ort findet, der von dem geprägt ist, was vor ihm geschehen ist."
+      },
+      {
+        "source": "The doorway remains; its daily role changes.",
+        "mt_input": "The doorway remains; its daily role changes.",
+        "translation": "Die Tür bleibt, ihre tägliche Rolle ändert sich."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Ein heutiger Pilger kann die Bevölkerung einer Stadt des 17. Jahrhunderts nicht rekonstruieren, und spätere königliche Besuche bedeuten nicht, dass das Ausmaß der Tätigkeit des alten Hofes unverändert blieb. Das sind die Grenzen, die zusammen zu halten sind. Was sie feststellen, ist, dass die Geschichte nach 1585 fortgesetzt wurde. Jetzt braucht die Wassererklärung die gleiche Disziplin. Wenn ein moderner Besucher einen leeren Tank sieht, was beweist das über das Jahr, in dem Akbar ging? Um eine Kollaps-Geschichte zu testen, müssen wir die Existenz eines Wassersystems, seine Leistung und die Entscheidungen, die um es herum getroffen werden, trennen.",
+    "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585",
+      "17"
+    ],
+    "numeric_seen": [
+      "1585",
+      "17"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+        "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+        "translation": "Ein heutiger Pilger kann die Bevölkerung einer Stadt des 17. Jahrhunderts nicht rekonstruieren, und spätere königliche Besuche bedeuten nicht, dass das Ausmaß der Tätigkeit des alten Hofes unverändert blieb."
+      },
+      {
+        "source": "Those are the limits to keep together.",
+        "mt_input": "Those are the limits to keep together.",
+        "translation": "Das sind die Grenzen, die zusammen zu halten sind."
+      },
+      {
+        "source": "What they do establish is that the story continued after fifteen eighty-five.",
+        "mt_input": "What they do establish is that the story continued after 1585.",
+        "translation": "Was sie feststellen, ist, dass die Geschichte nach 1585 fortgesetzt wurde."
+      },
+      {
+        "source": "Now the water explanation needs the same discipline.",
+        "mt_input": "Now the water explanation needs the same discipline.",
+        "translation": "Jetzt braucht die Wassererklärung die gleiche Disziplin."
+      },
+      {
+        "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+        "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+        "translation": "Wenn ein moderner Besucher einen leeren Tank sieht, was beweist das über das Jahr, in dem Akbar ging?"
+      },
+      {
+        "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+        "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+        "translation": "Um eine Kollaps-Geschichte zu testen, müssen wir die Existenz eines Wassersystems, seine Leistung und die Entscheidungen, die um es herum getroffen werden, trennen."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Stehe heute über einem trockenen Pool. Steinstufen führen hinab zu einem Boden, auf dem einst Wasser stand. Das Bild ist überzeugend, weil es wie eine Antwort aussieht. Aber der gegenwärtige Zustand hat ein eigenes Datum. Sie kann nicht automatisch das Angebot beschreiben, das zur Zeit des Abzugs des kaiserlichen Hofes vor Jahrhunderten zur Verfügung stand. Unsere erste Aufgabe besteht darin, herauszufinden, was der Pool tat, was ihn versorgte und wie sich sein Zustand änderte. Ein dramatisches leeres Becken wird erst dann zu einem nützlichen Beweis, wenn es mit einer historischen Abfolge verbunden ist. Ansonsten haben wir ein Foto in einen Kalender verwandelt, den es niemals enthielt.",
+    "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Stand above a dry pool today.",
+        "mt_input": "Stand above a dry pool today.",
+        "translation": "Stehe heute über einem trockenen Pool."
+      },
+      {
+        "source": "Stone steps descend towards a floor where water once stood.",
+        "mt_input": "Stone steps descend towards a floor where water once stood.",
+        "translation": "Steinstufen führen hinab zu einem Boden, auf dem einst Wasser stand."
+      },
+      {
+        "source": "The image is persuasive because it looks like an answer.",
+        "mt_input": "The image is persuasive because it looks like an answer.",
+        "translation": "Das Bild ist überzeugend, weil es wie eine Antwort aussieht."
+      },
+      {
+        "source": "But the present condition has a date of its own.",
+        "mt_input": "But the present condition has a date of its own.",
+        "translation": "Aber der gegenwärtige Zustand hat ein eigenes Datum."
+      },
+      {
+        "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+        "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+        "translation": "Sie kann nicht automatisch das Angebot beschreiben, das zur Zeit des Abzugs des kaiserlichen Hofes vor Jahrhunderten zur Verfügung stand."
+      },
+      {
+        "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+        "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+        "translation": "Unsere erste Aufgabe besteht darin, herauszufinden, was der Pool tat, was ihn versorgte und wie sich sein Zustand änderte."
+      },
+      {
+        "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+        "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+        "translation": "Ein dramatisches leeres Becken wird erst dann zu einem nützlichen Beweis, wenn es mit einer historischen Abfolge verbunden ist."
+      },
+      {
+        "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+        "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+        "translation": "Ansonsten haben wir ein Foto in einen Kalender verwandelt, den es niemals enthielt."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Stellen Sie nun drei Arten von Beweisen neben dieses Becken. Überlebende Brunnen, Tanks und Kanäle zeigen physikalische Anordnungen. Schriftliche Beschreibungen können Daten, Benutzer oder Beschwerden enthalten. Belege aus verschiedenen Gebieten können zeigen, dass sich eine Stadt nicht überall gleich verändert hat. Stellen Sie sich vor, Sie ziehen einen Kanal durch offenes Gelände, während Sie diese Fragen im Hinterkopf behalten. Wohin führt das? Welche Ebene bedient es? Welche Wartung würde es benötigen? Ein Kanal verbindet reale Orte. Seine Wendungen, Ebenen und Ausgänge geben der Suche eine Richtung.",
+    "source_sha256": "2e19729c3972d9c5020d60792c24342ddc212a91aeb912d3cd95e0f6aa43f48a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b3a22ea39c9df8338b553eb4a640c1ef094a5ffbe74ed8b4505ff9d972470137",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now put three kinds of evidence beside that basin.",
+        "mt_input": "Now put three kinds of evidence beside that basin.",
+        "translation": "Stellen Sie nun drei Arten von Beweisen neben dieses Becken."
+      },
+      {
+        "source": "Surviving wells, tanks, and channels show physical arrangements.",
+        "mt_input": "Surviving wells, tanks, and channels show physical arrangements.",
+        "translation": "Überlebende Brunnen, Tanks und Kanäle zeigen physikalische Anordnungen."
+      },
+      {
+        "source": "Written descriptions can give dates, users, or complaints.",
+        "mt_input": "Written descriptions can give dates, users, or complaints.",
+        "translation": "Schriftliche Beschreibungen können Daten, Benutzer oder Beschwerden enthalten."
+      },
+      {
+        "source": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+        "mt_input": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+        "translation": "Belege aus verschiedenen Gebieten können zeigen, dass sich eine Stadt nicht überall gleich verändert hat."
+      },
+      {
+        "source": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+        "mt_input": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+        "translation": "Stellen Sie sich vor, Sie ziehen einen Kanal durch offenes Gelände, während Sie diese Fragen im Hinterkopf behalten."
+      },
+      {
+        "source": "Where does it lead?",
+        "mt_input": "Where does it lead?",
+        "translation": "Wohin führt das?"
+      },
+      {
+        "source": "Which level does it serve?",
+        "mt_input": "Which level does it serve?",
+        "translation": "Welche Ebene bedient es?"
+      },
+      {
+        "source": "What maintenance would it need?",
+        "mt_input": "What maintenance would it need?",
+        "translation": "Welche Wartung würde es benötigen?"
+      },
+      {
+        "source": "A channel connects real places.",
+        "mt_input": "A channel connects real places.",
+        "translation": "Ein Kanal verbindet reale Orte."
+      },
+      {
+        "source": "Its turns, levels, and outlets give the search a direction.",
+        "mt_input": "Its turns, levels, and outlets give the search a direction.",
+        "translation": "Seine Wendungen, Ebenen und Ausgänge geben der Suche eine Richtung."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Ein großes Wassernetz schafft auch Abhängigkeit. Die Ausrüstung muss funktionieren, die Lagerung muss verwaltet werden und der Vertrieb braucht Menschen. Ändern sich diese Vorkehrungen, kann es zu Schwierigkeiten kommen, auch wenn einige Quellen weiterhin nutzbar sind. Umgekehrt stellt das Vorhandensein eines Problems nicht fest, dass es die Umsiedlung eines Kaisers verursacht hat. Politische Prioritäten und betrieblicher Druck können zusammenwirken. Stellen Sie sich den kaiserlichen Hof und die Wasserwerke als verwandte Systeme vor, anstatt als rivalisierende Antworten in einem Rätselspiel. Die Menschen, die eine Last bergauf bewegen, und die Menschen, die imperiale Entscheidungen treffen, gehören zur gleichen historischen Untersuchung.",
+    "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A large water network also creates dependence.",
+        "mt_input": "A large water network also creates dependence.",
+        "translation": "Ein großes Wassernetz schafft auch Abhängigkeit."
+      },
+      {
+        "source": "Equipment must work, storage must be managed, and distribution needs people.",
+        "mt_input": "Equipment must work, storage must be managed, and distribution needs people.",
+        "translation": "Die Ausrüstung muss funktionieren, die Lagerung muss verwaltet werden und der Vertrieb braucht Menschen."
+      },
+      {
+        "source": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+        "mt_input": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+        "translation": "Ändern sich diese Vorkehrungen, kann es zu Schwierigkeiten kommen, auch wenn einige Quellen weiterhin nutzbar sind."
+      },
+      {
+        "source": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+        "mt_input": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+        "translation": "Umgekehrt stellt das Vorhandensein eines Problems nicht fest, dass es die Umsiedlung eines Kaisers verursacht hat."
+      },
+      {
+        "source": "Political priorities and operating pressures can act together.",
+        "mt_input": "Political priorities and operating pressures can act together.",
+        "translation": "Politische Prioritäten und betrieblicher Druck können zusammenwirken."
+      },
+      {
+        "source": "Think of the court and the waterworks as related systems, rather than rival answers in a guessing game.",
+        "mt_input": "Think of the imperial court and the waterworks as related systems, rather than rival answers in a guessing game.",
+        "translation": "Stellen Sie sich den kaiserlichen Hof und die Wasserwerke als verwandte Systeme vor, anstatt als rivalisierende Antworten in einem Rätselspiel."
+      },
+      {
+        "source": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+        "mt_input": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+        "translation": "Die Menschen, die eine Last bergauf bewegen, und die Menschen, die imperiale Entscheidungen treffen, gehören zur gleichen historischen Untersuchung."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Wasser bleibt eine ernsthafte Frage, wie der Ort funktioniert hat, aber die überlebenden Strukturen beweisen weder dauerhaften Überfluss noch einen einzigen entscheidenden Ausfall im Jahr 1585. Der genaue Beitrag der Versorgungsbedingungen bedarf eines Nachweises, der an diesen Zeitraum gebunden ist. Die politische Verlagerung ist festerer Boden; die vollständige Verlassenheit ist ein viel größerer Anspruch. Wir können nun zur schmalen Brücke zurückkehren und die Frage beantworten, die die Reise begonnen hat. Was überlebt, ist nicht einfach die Hülle eines gescheiterten Traums. Es ist eine Sammlung von Räumen, deren Nutzung sich änderte, als sich der Mittelpunkt der imperialen Aufmerksamkeit verlagerte.",
+    "source_sha256": "b72c8ec48e32463ebb965cecfcb187231b80b000354a73522d10d09723249d9c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a1cdf0b6a5beee035595e35068e2d9ebea1857cedc9044a1e5d7b8e0bf4d0a65",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five.",
+        "mt_input": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in 1585.",
+        "translation": "Wasser bleibt eine ernsthafte Frage, wie der Ort funktioniert hat, aber die überlebenden Strukturen beweisen weder dauerhaften Überfluss noch einen einzigen entscheidenden Ausfall im Jahr 1585."
+      },
+      {
+        "source": "The exact contribution of supply conditions needs evidence tied to that period.",
+        "mt_input": "The exact contribution of supply conditions needs evidence tied to that period.",
+        "translation": "Der genaue Beitrag der Versorgungsbedingungen bedarf eines Nachweises, der an diesen Zeitraum gebunden ist."
+      },
+      {
+        "source": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+        "mt_input": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+        "translation": "Die politische Verlagerung ist festerer Boden; die vollständige Verlassenheit ist ein viel größerer Anspruch."
+      },
+      {
+        "source": "We can now return to the narrow bridge and answer the question that started the journey.",
+        "mt_input": "We can now return to the narrow bridge and answer the question that started the journey.",
+        "translation": "Wir können nun zur schmalen Brücke zurückkehren und die Frage beantworten, die die Reise begonnen hat."
+      },
+      {
+        "source": "What survives is not simply the shell of a failed dream.",
+        "mt_input": "What survives is not simply the shell of a failed dream.",
+        "translation": "Was überlebt, ist nicht einfach die Hülle eines gescheiterten Traums."
+      },
+      {
+        "source": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+        "mt_input": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+        "translation": "Es ist eine Sammlung von Räumen, deren Nutzung sich änderte, als sich der Mittelpunkt der imperialen Aufmerksamkeit verlagerte."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Zurück unter der geschnitzten Säule hat die Brücke eine andere Bedeutung. Am Anfang schien es einer Stadt mit einem einzigen Ende zu gehören. Jetzt gehört es zu einem Ort mit mehreren überlappenden Geschichten. Die ursprüngliche Funktion des Raumes lädt immer noch zur Interpretation ein, aber seine Stille sagt uns nicht mehr, dass jede Straße draußen mit ihm verstummte. Stellen Sie sich einen Besucher vor, der heute die Schwelle überschreitet. Der Blick umrahmt die Plattform darüber, öffnet sich dann zum Innenhof darüber. Ein Gebäude zieht unsere Aufmerksamkeit. Die größere Frage fordert uns auf, den Verbindungen außerhalb seiner Mauern zu folgen.",
+    "source_sha256": "60b1adf9a59f0a1c2242f5cffd175f557eadf2732b82afbbb35bbe2a8538ba7f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "eeb82bb6e415d621b6f9d93a10267cfe85d07beba25ea8cb854d3c2e914c7d5f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Back beneath the carved column, the bridge has a different meaning.",
+        "mt_input": "Back beneath the carved column, the bridge has a different meaning.",
+        "translation": "Zurück unter der geschnitzten Säule hat die Brücke eine andere Bedeutung."
+      },
+      {
+        "source": "At the start, it seemed to belong to a city with a single ending.",
+        "mt_input": "At the start, it seemed to belong to a city with a single ending.",
+        "translation": "Am Anfang schien es einer Stadt mit einem einzigen Ende zu gehören."
+      },
+      {
+        "source": "Now it belongs to a place with several overlapping histories.",
+        "mt_input": "Now it belongs to a place with several overlapping histories.",
+        "translation": "Jetzt gehört es zu einem Ort mit mehreren überlappenden Geschichten."
+      },
+      {
+        "source": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+        "mt_input": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+        "translation": "Die ursprüngliche Funktion des Raumes lädt immer noch zur Interpretation ein, aber seine Stille sagt uns nicht mehr, dass jede Straße draußen mit ihm verstummte."
+      },
+      {
+        "source": "Imagine a visitor crossing the threshold today.",
+        "mt_input": "Imagine a visitor crossing the threshold today.",
+        "translation": "Stellen Sie sich einen Besucher vor, der heute die Schwelle überschreitet."
+      },
+      {
+        "source": "The view frames the platform above, then opens towards the courtyard beyond.",
+        "mt_input": "The view frames the platform above, then opens towards the courtyard beyond.",
+        "translation": "Der Blick umrahmt die Plattform darüber, öffnet sich dann zum Innenhof darüber."
+      },
+      {
+        "source": "One building attracts our attention.",
+        "mt_input": "One building attracts our attention.",
+        "translation": "Ein Gebäude zieht unsere Aufmerksamkeit."
+      },
+      {
+        "source": "The larger question asks us to follow the connections outside its walls.",
+        "mt_input": "The larger question asks us to follow the connections outside its walls.",
+        "translation": "Die größere Frage fordert uns auf, den Verbindungen außerhalb seiner Mauern zu folgen."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Akbar errichtete in einer älteren Siedlung mit mächtiger religiöser Vereinigung ein außergewöhnliches kaiserliches Zentrum. Wasserbau, fachkundiges Bauen, Dienstleistungen und Verwaltung trugen dazu bei, seine Nutzung zu unterstützen. Im Jahr 1585 zog der kaiserliche Hof in Richtung Lahore für die sich ändernden Angelegenheiten des Reiches. Spätere Besuche und das fortgesetzte religiöse Leben zeigen, warum der gesamte Ort nicht einem Augenblick des Aussterbens zugeordnet werden sollte. Die Antwort ist ein Rollenwechsel mit ungleichen Konsequenzen, nicht ein demonstrierter Moment, in dem jeder Teil der Stadt aufhörte zu funktionieren. Das können wir erklären, ohne einen geheimen letzten Befehl des Kaisers zu erfinden.",
+    "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+        "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+        "translation": "Akbar errichtete in einer älteren Siedlung mit mächtiger religiöser Vereinigung ein außergewöhnliches kaiserliches Zentrum."
+      },
+      {
+        "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+        "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+        "translation": "Wasserbau, fachkundiges Bauen, Dienstleistungen und Verwaltung trugen dazu bei, seine Nutzung zu unterstützen."
+      },
+      {
+        "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+        "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+        "translation": "Im Jahr 1585 zog der kaiserliche Hof in Richtung Lahore für die sich ändernden Angelegenheiten des Reiches."
+      },
+      {
+        "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+        "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+        "translation": "Spätere Besuche und das fortgesetzte religiöse Leben zeigen, warum der gesamte Ort nicht einem Augenblick des Aussterbens zugeordnet werden sollte."
+      },
+      {
+        "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+        "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+        "translation": "Die Antwort ist ein Rollenwechsel mit ungleichen Konsequenzen, nicht ein demonstrierter Moment, in dem jeder Teil der Stadt aufhörte zu funktionieren."
+      },
+      {
+        "source": "We can explain that much without inventing a secret final order from the emperor.",
+        "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+        "translation": "Das können wir erklären, ohne einen geheimen letzten Befehl des Kaisers zu erfinden."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Am großen Tor laden die vertrauten Worte über die Welt als Brücke zum Nachdenken über den Durchgang durch das Leben ein. Sie brauchen kein verlassenes Kapital vorherzusagen, um mächtig zu bleiben. In der Nähe erinnern uns erhaltene Steinarbeiten daran, dass der Blick auch zur späteren Pflege, Reparatur und Interpretation gehört. Fatehpur Sikri wurde 1986 in die Welterbeliste aufgenommen. Schutz bewahrt Orte, die wir inspizieren können, aber unsere Fragen sollten über die fotogensten Gebäude hinausgehen. Die Menschen, die diese Landschaft versorgten, unterhielten, besuchten und bewohnten, waren ebenso wichtig wie der Herrscher, dessen Name die Geschichte dominiert.",
+    "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1986"
+    ],
+    "numeric_seen": [
+      "1986"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+        "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+        "translation": "Am großen Tor laden die vertrauten Worte über die Welt als Brücke zum Nachdenken über den Durchgang durch das Leben ein."
+      },
+      {
+        "source": "They do not need to predict an abandoned capital to remain powerful.",
+        "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+        "translation": "Sie brauchen kein verlassenes Kapital vorherzusagen, um mächtig zu bleiben."
+      },
+      {
+        "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+        "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+        "translation": "In der Nähe erinnern uns erhaltene Steinarbeiten daran, dass der Blick auch zur späteren Pflege, Reparatur und Interpretation gehört."
+      },
+      {
+        "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+        "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+        "translation": "Fatehpur Sikri wurde 1986 in die Welterbeliste aufgenommen."
+      },
+      {
+        "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+        "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+        "translation": "Schutz bewahrt Orte, die wir inspizieren können, aber unsere Fragen sollten über die fotogensten Gebäude hinausgehen."
+      },
+      {
+        "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+        "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+        "translation": "Die Menschen, die diese Landschaft versorgten, unterhielten, besuchten und bewohnten, waren ebenso wichtig wie der Herrscher, dessen Name die Geschichte dominiert."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Die Evidenz gibt nicht die Entscheidung jedes Bewohners oder das verfügbare Wasser in jeder Jahreszeit. Es gibt eine klarere Antwort auf die zentrale Frage: Akbars kaiserlicher Hof ging weg, während der Ort durch verschiedene Nutzungen, spätere Besuche und ein lebendiges heiliges Zentrum fortgesetzt wurde. Die Steinbrücke führt immer noch zu ihrer erhöhten Plattform. Draußen erreicht das Licht den Innenhof und den Weg zur Moschee. Was wir wiedergefunden haben, ist ein genaueres Ende für eine Hauptstadt und ein weniger vollständiges Ende für eine Stadt. Wie viel des Alltagslebens setzte sich außerhalb der kaiserlichen Aufzeichnungen fort?",
+    "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+        "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+        "translation": "Die Evidenz gibt nicht die Entscheidung jedes Bewohners oder das verfügbare Wasser in jeder Jahreszeit."
+      },
+      {
+        "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+        "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+        "translation": "Es gibt eine klarere Antwort auf die zentrale Frage: Akbars kaiserlicher Hof ging weg, während der Ort durch verschiedene Nutzungen, spätere Besuche und ein lebendiges heiliges Zentrum fortgesetzt wurde."
+      },
+      {
+        "source": "The stone bridge still leads towards its raised platform.",
+        "mt_input": "The stone bridge still leads towards its raised platform.",
+        "translation": "Die Steinbrücke führt immer noch zu ihrer erhöhten Plattform."
+      },
+      {
+        "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+        "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+        "translation": "Draußen erreicht das Licht den Innenhof und den Weg zur Moschee."
+      },
+      {
+        "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+        "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+        "translation": "Was wir wiedergefunden haben, ist ein genaueres Ende für eine Hauptstadt und ein weniger vollständiges Ende für eine Stadt."
+      },
+      {
+        "source": "How much everyday life continued outside the imperial record?",
+        "mt_input": "How much everyday life continued outside the imperial record?",
+        "translation": "Wie viel des Alltagslebens setzte sich außerhalb der kaiserlichen Aufzeichnungen fort?"
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Et tag giver disse beslutninger en materiel konsekvens. Bygninger har brug for opmærksomhed, selv når deres primære beboer er fraværende. Vand skal ledes væk, overflader skal repareres, og rum skal holdes brugbare. I en illustrerende scene undersøger en arbejder en beskadiget afløbsåbning, mens en tilstødende gård står stille. Mekanismen er velkendt: En ændring i anvendelsen kan ændre vedligeholdelsen, hvilket kan ændre en bygnings tilstand. Anvendt på denne by, foreslår det spørgsmål at undersøge om bestemte rum. Det kræver ikke, at vi forestiller os en enkelt dramatisk nat, hvor alle døre var permanent lukket.",
+  "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A roof gives those decisions a material consequence.",
+      "mt_input": "A roof gives those decisions a material consequence.",
+      "translation": "Et tag giver disse beslutninger en materiel konsekvens."
+    },
+    {
+      "source": "Buildings need attention even when their main occupant is absent.",
+      "mt_input": "Buildings need attention even when their main occupant is absent.",
+      "translation": "Bygninger har brug for opmærksomhed, selv når deres primære beboer er fraværende."
+    },
+    {
+      "source": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+      "mt_input": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+      "translation": "Vand skal ledes væk, overflader skal repareres, og rum skal holdes brugbare."
+    },
+    {
+      "source": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+      "mt_input": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+      "translation": "I en illustrerende scene undersøger en arbejder en beskadiget afløbsåbning, mens en tilstødende gård står stille."
+    },
+    {
+      "source": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+      "mt_input": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+      "translation": "Mekanismen er velkendt: En ændring i anvendelsen kan ændre vedligeholdelsen, hvilket kan ændre en bygnings tilstand."
+    },
+    {
+      "source": "Applied to this city, it suggests questions to investigate about particular spaces.",
+      "mt_input": "Applied to this city, it suggests questions to investigate about particular spaces.",
+      "translation": "Anvendt på denne by, foreslår det spørgsmål at undersøge om bestemte rum."
+    },
+    {
+      "source": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "mt_input": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "translation": "Det kræver ikke, at vi forestiller os en enkelt dramatisk nat, hvor alle døre var permanent lukket."
+    }
+  ]
+}

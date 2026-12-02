@@ -1,0 +1,45 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Dowody nie dają każdego mieszkańca decyzji lub rozliczenia wody dostępnej w każdej porze roku. Daje to jaśniejszą odpowiedź na centralne pytanie: cesarski dwór Akbara odszedł, podczas gdy miejsce nadal było wykorzystywane do różnych celów, późniejszych wizyt i żywego świętego centrum. Kamienny most wciąż prowadzi w kierunku jego podniesionej platformy. Na zewnątrz światło dociera na dziedziniec i drogę w kierunku meczetu. To, co odzyskaliśmy, to bardziej precyzyjne zakończenie na capital i mniej kompletne zakończenie na city. Jak wiele codziennego życia trwało poza cesarskim zapisem?",
+  "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "translation": "Dowody nie dają każdego mieszkańca decyzji lub rozliczenia wody dostępnej w każdej porze roku."
+    },
+    {
+      "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "translation": "Daje to jaśniejszą odpowiedź na centralne pytanie: cesarski dwór Akbara odszedł, podczas gdy miejsce nadal było wykorzystywane do różnych celów, późniejszych wizyt i żywego świętego centrum."
+    },
+    {
+      "source": "The stone bridge still leads towards its raised platform.",
+      "mt_input": "The stone bridge still leads towards its raised platform.",
+      "translation": "Kamienny most wciąż prowadzi w kierunku jego podniesionej platformy."
+    },
+    {
+      "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "translation": "Na zewnątrz światło dociera na dziedziniec i drogę w kierunku meczetu."
+    },
+    {
+      "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "translation": "To, co odzyskaliśmy, to bardziej precyzyjne zakończenie na capital i mniej kompletne zakończenie na city."
+    },
+    {
+      "source": "How much everyday life continued outside the imperial record?",
+      "mt_input": "How much everyday life continued outside the imperial record?",
+      "translation": "Jak wiele codziennego życia trwało poza cesarskim zapisem?"
+    }
+  ]
+}

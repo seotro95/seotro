@@ -1,0 +1,50 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Fate un passo indietro verso il bordo della corte imperiale. Il palazzo combina terrazze aperte, stanze protette, schermi e passaggi piuttosto che fare affidamento su un'unica soluzione ovunque. Esposizione e privacy sono entrambi importanti qui. Gli esatti usi originali del Panch Mahal rimangono oggetto di dibattito, e successivi restauri ne hanno modificato l'aspetto. Dovremmo quindi distinguere ciò che la sua struttura mostra da una storia completa su tutti coloro che l'hanno usato. Una connessione ci porta lontano dal comfort e verso l’autorità. A chi era permesso avvicinarsi al sovrano, e cosa gli faceva vedere l’edificio?",
+  "source_sha256": "14fd32f39ee3dc5bd45f77a9dcdf3b12a2e810952d8a05a0f9ce45c5d6a0c40b",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "cdeabb6911b3cd4a835f156029b4b9a59656fc887fb2416951847533a3fcda4c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Step back towards the edge of the court.",
+      "mt_input": "Step back towards the edge of the imperial court.",
+      "translation": "Fate un passo indietro verso il bordo della corte imperiale."
+    },
+    {
+      "source": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+      "mt_input": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+      "translation": "Il palazzo combina terrazze aperte, stanze protette, schermi e passaggi piuttosto che fare affidamento su un'unica soluzione ovunque."
+    },
+    {
+      "source": "Exposure and privacy both matter here.",
+      "mt_input": "Exposure and privacy both matter here.",
+      "translation": "Esposizione e privacy sono entrambi importanti qui."
+    },
+    {
+      "source": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+      "mt_input": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+      "translation": "Gli esatti usi originali del Panch Mahal rimangono oggetto di dibattito, e successivi restauri ne hanno modificato l'aspetto."
+    },
+    {
+      "source": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+      "mt_input": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+      "translation": "Dovremmo quindi distinguere ciò che la sua struttura mostra da una storia completa su tutti coloro che l'hanno usato."
+    },
+    {
+      "source": "One connection leads us away from comfort and towards authority.",
+      "mt_input": "One connection leads us away from comfort and towards authority.",
+      "translation": "Una connessione ci porta lontano dal comfort e verso l’autorità."
+    },
+    {
+      "source": "Who was allowed to approach the ruler, and what did the building make them see?",
+      "mt_input": "Who was allowed to approach the ruler, and what did the building make them see?",
+      "translation": "A chi era permesso avvicinarsi al sovrano, e cosa gli faceva vedere l’edificio?"
+    }
+  ]
+}

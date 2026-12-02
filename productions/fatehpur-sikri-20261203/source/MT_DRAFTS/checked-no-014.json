@@ -1,0 +1,50 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Nå se nøye på en utskåret støtte. Stein bærer vekt, men det bærer også merkene av dyktig arbeid. Rekker av søyler og bjelker organiserer etasjene, mens de øvre nivåene blir mindre. Skjermer opptok en gang noen åpninger; bygningens nåværende åpenhet er derfor ikke et fullstendig bilde av dens opprinnelige arrangement. Se fra paviljongen mot nabodomstolene og private leiligheter. Bevegelse gjennom disse forbindelsene kunne kontrollere hvem som nærmet seg, hvem som så ut, og hvem som forble fra hverandre. En tilsynelatende luftig bygning tilhørte fortsatt et organisert palassmiljø med grenser og adkomstveier.",
+  "source_sha256": "f05893e78858821aa39765eaf0489ceff33f1b90593b651dbfc387eb521cd682",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4c4fd83953a68c685c5da062f016ce8b4137d6311640d1cc46c4004b6352caa8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now look closely at one carved support.",
+      "mt_input": "Now look closely at one carved support.",
+      "translation": "Nå se nøye på en utskåret støtte."
+    },
+    {
+      "source": "Stone carries weight, but it also carries the marks of skilled work.",
+      "mt_input": "Stone carries weight, but it also carries the marks of skilled work.",
+      "translation": "Stein bærer vekt, men det bærer også merkene av dyktig arbeid."
+    },
+    {
+      "source": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+      "mt_input": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+      "translation": "Rekker av søyler og bjelker organiserer etasjene, mens de øvre nivåene blir mindre."
+    },
+    {
+      "source": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+      "mt_input": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+      "translation": "Skjermer opptok en gang noen åpninger; bygningens nåværende åpenhet er derfor ikke et fullstendig bilde av dens opprinnelige arrangement."
+    },
+    {
+      "source": "Look from the pavilion towards neighbouring courts and private apartments.",
+      "mt_input": "Look from the pavilion towards neighbouring courts and private apartments.",
+      "translation": "Se fra paviljongen mot nabodomstolene og private leiligheter."
+    },
+    {
+      "source": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+      "mt_input": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+      "translation": "Bevegelse gjennom disse forbindelsene kunne kontrollere hvem som nærmet seg, hvem som så ut, og hvem som forble fra hverandre."
+    },
+    {
+      "source": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+      "mt_input": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+      "translation": "En tilsynelatende luftig bygning tilhørte fortsatt et organisert palassmiljø med grenser og adkomstveier."
+    }
+  ]
+}

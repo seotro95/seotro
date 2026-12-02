@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Näin ollen palatsi on sekä näyttely- että työskentelypaikka. Polut ohjaavat kävijää kohti tiettyjä tiloja ja poispäin toisista. Keskimmäisen pylväsrakennuksen tarkka tarkoitus on edelleen kiistanalainen, samoin kuin jotkin perinteiset asuinrakennuksiin liittyvät yhdistelmät. Näitä kysymyksiä ei pitäisi peitellä näyttämällä luottavainen rekonstruktio ikään kuin se olisi kirjattu tosiasia. Voimme edelleen seurata dokumentoitua osaa Akbarin keisarillisesta hovista: ihmiset kokoontuivat väittelemään uskonnosta, ja kirjat ylittivät rajoja käännösten kautta. Seuraava tärkeä huone muistetaan osittain sanojen ja kuvien kautta, ei pelkästään sen seinien kautta.",
+  "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The palace is therefore both a place of display and a place of work.",
+      "mt_input": "The palace is therefore both a place of display and a place of work.",
+      "translation": "Näin ollen palatsi on sekä näyttely- että työskentelypaikka."
+    },
+    {
+      "source": "Paths guide a visitor towards some spaces and away from others.",
+      "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+      "translation": "Polut ohjaavat kävijää kohti tiettyjä tiloja ja poispäin toisista."
+    },
+    {
+      "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "translation": "Keskimmäisen pylväsrakennuksen tarkka tarkoitus on edelleen kiistanalainen, samoin kuin jotkin perinteiset asuinrakennuksiin liittyvät yhdistelmät."
+    },
+    {
+      "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "translation": "Näitä kysymyksiä ei pitäisi peitellä näyttämällä luottavainen rekonstruktio ikään kuin se olisi kirjattu tosiasia."
+    },
+    {
+      "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "translation": "Voimme edelleen seurata dokumentoitua osaa Akbarin keisarillisesta hovista: ihmiset kokoontuivat väittelemään uskonnosta, ja kirjat ylittivät rajoja käännösten kautta."
+    },
+    {
+      "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "translation": "Seuraava tärkeä huone muistetaan osittain sanojen ja kuvien kautta, ei pelkästään sen seinien kautta."
+    }
+  ]
+}

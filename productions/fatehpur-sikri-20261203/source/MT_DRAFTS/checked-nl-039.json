@@ -1,0 +1,49 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Bij de grote poort nodigen de vertrouwde woorden over de wereld als brug uit tot reflectie over het doorlopen van het leven. Ze hoeven geen verlaten hoofdstad te voorspellen om machtig te blijven. Nabijgelegen, geconserveerd steenwerk herinnert ons eraan dat het uitzicht ook behoort tot latere verzorging, reparatie en interpretatie. Fatehpur Sikri staat sinds 1986 op de Werelderfgoedlijst. Bescherming behoudt plaatsen die we kunnen inspecteren, maar onze vragen moeten verder reiken dan de meest fotogenieke gebouwen. De mensen die dit landschap voorzagen, onderhielden, bezochten en bewoonden, waren belangrijk naast de heerser wiens naam het verhaal domineert.",
+  "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1986"
+  ],
+  "numeric_seen": [
+    "1986"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "translation": "Bij de grote poort nodigen de vertrouwde woorden over de wereld als brug uit tot reflectie over het doorlopen van het leven."
+    },
+    {
+      "source": "They do not need to predict an abandoned capital to remain powerful.",
+      "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+      "translation": "Ze hoeven geen verlaten hoofdstad te voorspellen om machtig te blijven."
+    },
+    {
+      "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "translation": "Nabijgelegen, geconserveerd steenwerk herinnert ons eraan dat het uitzicht ook behoort tot latere verzorging, reparatie en interpretatie."
+    },
+    {
+      "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+      "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+      "translation": "Fatehpur Sikri staat sinds 1986 op de Werelderfgoedlijst."
+    },
+    {
+      "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "translation": "Bescherming behoudt plaatsen die we kunnen inspecteren, maar onze vragen moeten verder reiken dan de meest fotogenieke gebouwen."
+    },
+    {
+      "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "translation": "De mensen die dit landschap voorzagen, onderhielden, bezochten en bewoonden, waren belangrijk naast de heerser wiens naam het verhaal domineert."
+    }
+  ]
+}

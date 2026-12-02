@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Regresa al edificio cuadrado con la columna central. Desde el exterior, la disposición interior es difícil de anticipar. Al cruzar el umbral, la plataforma aparece por encima de usted, llevada por un capitel ricamente tallado, con puentes diagonales estrechos que llegan hasta las esquinas. La geometría llama la atención hacia el centro. Incluso sin colocar un trono allí, la habitación produce un poderoso efecto visual. Su escala, conexiones y edificios circundantes son evidencia para inspeccionar. Una historia sobre quién estuvo en cada puente es un paso más, que requiere más que una imagen arquitectónica atractiva.",
+  "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the square building with the central column.",
+      "mt_input": "Return to the square building with the central column.",
+      "translation": "Regresa al edificio cuadrado con la columna central."
+    },
+    {
+      "source": "From outside, the arrangement inside is difficult to anticipate.",
+      "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+      "translation": "Desde el exterior, la disposición interior es difícil de anticipar."
+    },
+    {
+      "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "translation": "Al cruzar el umbral, la plataforma aparece por encima de usted, llevada por un capitel ricamente tallado, con puentes diagonales estrechos que llegan hasta las esquinas."
+    },
+    {
+      "source": "The geometry draws attention to the centre.",
+      "mt_input": "The geometry draws attention to the centre.",
+      "translation": "La geometría llama la atención hacia el centro."
+    },
+    {
+      "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "translation": "Incluso sin colocar un trono allí, la habitación produce un poderoso efecto visual."
+    },
+    {
+      "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "translation": "Su escala, conexiones y edificios circundantes son evidencia para inspeccionar."
+    },
+    {
+      "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "translation": "Una historia sobre quién estuvo en cada puente es un paso más, que requiere más que una imagen arquitectónica atractiva."
+    }
+  ]
+}

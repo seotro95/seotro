@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Historialliset kuvaukset edellyttävät myös näkökulmaa. Matkustaja, joka löytää laiminlyödyn asunnon, voi kuvailla menetystä hyvin elävästi. Toinen selitys saattaa korostaa toimintaa paikan muissa osissa tai keisarin vierailua eri ajankohtana. Sanat autio ja kukoistava ovat voimakkaita, mutta niiden aiheilla on väliä. Puhummeko keisarin asunnoista, aateliston taloista, markkinoista, pyhäköistä vai laajasta kaupungista? Kuvittele kulkevasi samaa reittiä kahdesti, kerran palatsin tyhjän sisäpihan läpi ja kerran kohti moskeijaan kokoontuneita ihmisiä. Nämä kaksi vaikutelmaa voivat elää rinnakkain kuvailematta kahta eri kaupunkia.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Historialliset kuvaukset edellyttävät myös näkökulmaa."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "Matkustaja, joka löytää laiminlyödyn asunnon, voi kuvailla menetystä hyvin elävästi."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "Toinen selitys saattaa korostaa toimintaa paikan muissa osissa tai keisarin vierailua eri ajankohtana."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "Sanat autio ja kukoistava ovat voimakkaita, mutta niiden aiheilla on väliä."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "Puhummeko keisarin asunnoista, aateliston taloista, markkinoista, pyhäköistä vai laajasta kaupungista?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Kuvittele kulkevasi samaa reittiä kahdesti, kerran palatsin tyhjän sisäpihan läpi ja kerran kohti moskeijaan kokoontuneita ihmisiä."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "Nämä kaksi vaikutelmaa voivat elää rinnakkain kuvailematta kahta eri kaupunkia."
+    }
+  ]
+}

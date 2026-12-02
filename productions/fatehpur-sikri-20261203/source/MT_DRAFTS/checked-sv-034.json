@@ -1,0 +1,65 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Sätt nu tre sorters bevis bredvid det bäckenet. Överlevande brunnar, tankar och kanaler visar fysiska arrangemang. Skriftliga beskrivningar kan ge datum, användare eller klagomål. Bevis från olika områden kan visa att en stad inte förändrades överallt på samma sätt. Tänk dig att spåra en kanal över öppen mark med dessa frågor i åtanke. Vart leder det? Vilken nivå tjänar den? Vilket underhåll skulle det behöva? En kanal kopplar samman verkliga platser. Dess svängar, nivåer och utlopp ger sökningen en riktning.",
+  "source_sha256": "2e19729c3972d9c5020d60792c24342ddc212a91aeb912d3cd95e0f6aa43f48a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b3a22ea39c9df8338b553eb4a640c1ef094a5ffbe74ed8b4505ff9d972470137",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now put three kinds of evidence beside that basin.",
+      "mt_input": "Now put three kinds of evidence beside that basin.",
+      "translation": "Sätt nu tre sorters bevis bredvid det bäckenet."
+    },
+    {
+      "source": "Surviving wells, tanks, and channels show physical arrangements.",
+      "mt_input": "Surviving wells, tanks, and channels show physical arrangements.",
+      "translation": "Överlevande brunnar, tankar och kanaler visar fysiska arrangemang."
+    },
+    {
+      "source": "Written descriptions can give dates, users, or complaints.",
+      "mt_input": "Written descriptions can give dates, users, or complaints.",
+      "translation": "Skriftliga beskrivningar kan ge datum, användare eller klagomål."
+    },
+    {
+      "source": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+      "mt_input": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+      "translation": "Bevis från olika områden kan visa att en stad inte förändrades överallt på samma sätt."
+    },
+    {
+      "source": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+      "mt_input": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+      "translation": "Tänk dig att spåra en kanal över öppen mark med dessa frågor i åtanke."
+    },
+    {
+      "source": "Where does it lead?",
+      "mt_input": "Where does it lead?",
+      "translation": "Vart leder det?"
+    },
+    {
+      "source": "Which level does it serve?",
+      "mt_input": "Which level does it serve?",
+      "translation": "Vilken nivå tjänar den?"
+    },
+    {
+      "source": "What maintenance would it need?",
+      "mt_input": "What maintenance would it need?",
+      "translation": "Vilket underhåll skulle det behöva?"
+    },
+    {
+      "source": "A channel connects real places.",
+      "mt_input": "A channel connects real places.",
+      "translation": "En kanal kopplar samman verkliga platser."
+    },
+    {
+      "source": "Its turns, levels, and outlets give the search a direction.",
+      "mt_input": "Its turns, levels, and outlets give the search a direction.",
+      "translation": "Dess svängar, nivåer och utlopp ger sökningen en riktning."
+    }
+  ]
+}

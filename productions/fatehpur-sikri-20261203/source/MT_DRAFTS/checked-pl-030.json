@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Opisy historyczne wymagają również punktu widzenia. Podróżnik, który znajduje zaniedbaną rezydencję, może opisać utratę bardzo żywiołowo. Inna relacja może podkreślać aktywność w innych częściach miejsca, lub wizytę cesarską w innym terminie. Słowa opuszczone i kwitnące są potężne, ale ich przedmioty mają znaczenie. Czy mówimy o apartamentach cesarza, domach szlacheckich, rynku, sanktuarium, czy o szerszym mieście? Wyobraź sobie, że podążasz tą samą trasą dwa razy, raz przez pusty dziedziniec pałacu, a raz w kierunku ludzi gromadzących się przy meczecie. Te dwa wrażenia mogą współistnieć bez opisywania dwóch różnych miast.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Opisy historyczne wymagają również punktu widzenia."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "Podróżnik, który znajduje zaniedbaną rezydencję, może opisać utratę bardzo żywiołowo."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "Inna relacja może podkreślać aktywność w innych częściach miejsca, lub wizytę cesarską w innym terminie."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "Słowa opuszczone i kwitnące są potężne, ale ich przedmioty mają znaczenie."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "Czy mówimy o apartamentach cesarza, domach szlacheckich, rynku, sanktuarium, czy o szerszym mieście?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Wyobraź sobie, że podążasz tą samą trasą dwa razy, raz przez pusty dziedziniec pałacu, a raz w kierunku ludzi gromadzących się przy meczecie."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "Te dwa wrażenia mogą współistnieć bez opisywania dwóch różnych miast."
+    }
+  ]
+}

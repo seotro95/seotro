@@ -1,0 +1,45 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Bevisen ger inte varje invånares beslut eller avgör det tillgängliga vattnet i varje säsong. Det ger ett tydligare svar på den centrala frågan: Akbars kejserliga hov lämnade platsen, medan den fortsatte genom olika användningar, senare besök och ett levande heligt centrum. Stenbron leder fortfarande mot sin upphöjda plattform. Utanför når ljuset innergården och vägen mot moskén. Vad vi har återfått är en mer exakt avslutning på en huvudstad, och en mindre fullständig avslutning på en stad. Hur mycket av vardagslivet fortsatte utanför det kejserliga registret?",
+  "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "translation": "Bevisen ger inte varje invånares beslut eller avgör det tillgängliga vattnet i varje säsong."
+    },
+    {
+      "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "translation": "Det ger ett tydligare svar på den centrala frågan: Akbars kejserliga hov lämnade platsen, medan den fortsatte genom olika användningar, senare besök och ett levande heligt centrum."
+    },
+    {
+      "source": "The stone bridge still leads towards its raised platform.",
+      "mt_input": "The stone bridge still leads towards its raised platform.",
+      "translation": "Stenbron leder fortfarande mot sin upphöjda plattform."
+    },
+    {
+      "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "translation": "Utanför når ljuset innergården och vägen mot moskén."
+    },
+    {
+      "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "translation": "Vad vi har återfått är en mer exakt avslutning på en huvudstad, och en mindre fullständig avslutning på en stad."
+    },
+    {
+      "source": "How much everyday life continued outside the imperial record?",
+      "mt_input": "How much everyday life continued outside the imperial record?",
+      "translation": "Hur mycket av vardagslivet fortsatte utanför det kejserliga registret?"
+    }
+  ]
+}

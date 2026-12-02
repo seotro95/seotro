@@ -1,0 +1,49 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Vid den stora porten inbjuder de välbekanta orden om världen som en bro till eftertanke om att gå igenom livet. De behöver inte förutsäga ett övergivet kapital för att förbli mäktiga. I närheten påminner bevarade stensättningar om att utsikten också tillhör senare skötsel, reparation och tolkning. Fatehpur Sikri upptogs på världsarvslistan 1986. Skydd bevarar platser som vi kan inspektera, men våra frågor bör sträcka sig bortom de mest fotogena byggnaderna. Människorna som försörjde, underhöll, besökte och bebodde detta landskap var viktiga vid sidan av den härskare vars namn dominerar dess historia.",
+  "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1986"
+  ],
+  "numeric_seen": [
+    "1986"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "translation": "Vid den stora porten inbjuder de välbekanta orden om världen som en bro till eftertanke om att gå igenom livet."
+    },
+    {
+      "source": "They do not need to predict an abandoned capital to remain powerful.",
+      "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+      "translation": "De behöver inte förutsäga ett övergivet kapital för att förbli mäktiga."
+    },
+    {
+      "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "translation": "I närheten påminner bevarade stensättningar om att utsikten också tillhör senare skötsel, reparation och tolkning."
+    },
+    {
+      "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+      "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+      "translation": "Fatehpur Sikri upptogs på världsarvslistan 1986."
+    },
+    {
+      "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "translation": "Skydd bevarar platser som vi kan inspektera, men våra frågor bör sträcka sig bortom de mest fotogena byggnaderna."
+    },
+    {
+      "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "translation": "Människorna som försörjde, underhöll, besökte och bebodde detta landskap var viktiga vid sidan av den härskare vars namn dominerar dess historia."
+    }
+  ]
+}

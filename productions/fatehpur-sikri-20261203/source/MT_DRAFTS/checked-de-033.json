@@ -1,0 +1,55 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Stehe heute über einem trockenen Pool. Steinstufen führen hinab zu einem Boden, auf dem einst Wasser stand. Das Bild ist überzeugend, weil es wie eine Antwort aussieht. Aber der gegenwärtige Zustand hat ein eigenes Datum. Sie kann nicht automatisch das Angebot beschreiben, das zur Zeit des Abzugs des kaiserlichen Hofes vor Jahrhunderten zur Verfügung stand. Unsere erste Aufgabe besteht darin, herauszufinden, was der Pool tat, was ihn versorgte und wie sich sein Zustand änderte. Ein dramatisches leeres Becken wird erst dann zu einem nützlichen Beweis, wenn es mit einer historischen Abfolge verbunden ist. Ansonsten haben wir ein Foto in einen Kalender verwandelt, den es niemals enthielt.",
+  "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Stand above a dry pool today.",
+      "mt_input": "Stand above a dry pool today.",
+      "translation": "Stehe heute über einem trockenen Pool."
+    },
+    {
+      "source": "Stone steps descend towards a floor where water once stood.",
+      "mt_input": "Stone steps descend towards a floor where water once stood.",
+      "translation": "Steinstufen führen hinab zu einem Boden, auf dem einst Wasser stand."
+    },
+    {
+      "source": "The image is persuasive because it looks like an answer.",
+      "mt_input": "The image is persuasive because it looks like an answer.",
+      "translation": "Das Bild ist überzeugend, weil es wie eine Antwort aussieht."
+    },
+    {
+      "source": "But the present condition has a date of its own.",
+      "mt_input": "But the present condition has a date of its own.",
+      "translation": "Aber der gegenwärtige Zustand hat ein eigenes Datum."
+    },
+    {
+      "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+      "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+      "translation": "Sie kann nicht automatisch das Angebot beschreiben, das zur Zeit des Abzugs des kaiserlichen Hofes vor Jahrhunderten zur Verfügung stand."
+    },
+    {
+      "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "translation": "Unsere erste Aufgabe besteht darin, herauszufinden, was der Pool tat, was ihn versorgte und wie sich sein Zustand änderte."
+    },
+    {
+      "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "translation": "Ein dramatisches leeres Becken wird erst dann zu einem nützlichen Beweis, wenn es mit einer historischen Abfolge verbunden ist."
+    },
+    {
+      "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "translation": "Ansonsten haben wir ein Foto in einen Kalender verwandelt, den es niemals enthielt."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Um poço escalonado torna outra parte do sistema tangível. Desça em direção a um nível de água mais baixo, passando por degraus de pedra em vez de olhar apenas para a superfície de cima. Armazenamento, acesso e mudança sazonal se tornam experiências físicas. Em outros lugares, um tanque pode conter uma reserva enquanto canais conectam espaços separados. Esta cidade claramente tinha engenharia de água. A questão torna-se como esses arranjos serviram diferentes usuários, em diferentes alturas, através de mudanças na oferta e demanda. A rede tem que executar, não apenas existir.",
+  "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A stepped well makes another part of the system tangible.",
+      "mt_input": "A stepped well makes another part of the system tangible.",
+      "translation": "Um poço escalonado torna outra parte do sistema tangível."
+    },
+    {
+      "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "translation": "Desça em direção a um nível de água mais baixo, passando por degraus de pedra em vez de olhar apenas para a superfície de cima."
+    },
+    {
+      "source": "Storage, access, and seasonal change become physical experiences.",
+      "mt_input": "Storage, access, and seasonal change become physical experiences.",
+      "translation": "Armazenamento, acesso e mudança sazonal se tornam experiências físicas."
+    },
+    {
+      "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "translation": "Em outros lugares, um tanque pode conter uma reserva enquanto canais conectam espaços separados."
+    },
+    {
+      "source": "This city clearly had water engineering.",
+      "mt_input": "This city clearly had water engineering.",
+      "translation": "Esta cidade claramente tinha engenharia de água."
+    },
+    {
+      "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "translation": "A questão torna-se como esses arranjos serviram diferentes usuários, em diferentes alturas, através de mudanças na oferta e demanda."
+    },
+    {
+      "source": "The network has to perform, not merely exist.",
+      "mt_input": "The network has to perform, not merely exist.",
+      "translation": "A rede tem que executar, não apenas existir."
+    }
+  ]
+}

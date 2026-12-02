@@ -1,0 +1,50 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Im öffentlichen Publikumsbereich gibt die Architektur dem Treffen eine Richtung. Die Menschen nähern sich von einem Raum aus, während der Herrscher eine von ihnen entfernte Position einnimmt. Stellen Sie sich vor, Sie kommen mit einer Petition an. Die Entfernung, die Sie überqueren müssen, die Öffnung, auf die Sie blicken, und die Personen, die den Zugang kontrollieren, helfen, die Begegnung zu organisieren. Regierung ist nicht nur eine Idee im Kopf eines Kaisers. Es braucht Orte, an denen Nachrichten ankommen, Entscheidungen gehört werden und die Menschen wissen, wo sie warten können. Stone kann einen Statusunterschied in einen Weg verwandeln, dem der Körper folgen muss.",
+  "source_sha256": "72d68b41c8829c5beb10bd7881f8207df183656fc1f201d1626e949dcf0798dd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d8f2f08d03ab40d78190fb82c674e76b0bb7f713373ee0bd17e765347d581260",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In the public audience area, architecture gives a meeting a direction.",
+      "mt_input": "In the public audience area, architecture gives a meeting a direction.",
+      "translation": "Im öffentlichen Publikumsbereich gibt die Architektur dem Treffen eine Richtung."
+    },
+    {
+      "source": "People approach from one space while the ruler occupies a position set apart from them.",
+      "mt_input": "People approach from one space while the ruler occupies a position set apart from them.",
+      "translation": "Die Menschen nähern sich von einem Raum aus, während der Herrscher eine von ihnen entfernte Position einnimmt."
+    },
+    {
+      "source": "Imagine arriving with a petition.",
+      "mt_input": "Imagine arriving with a petition.",
+      "translation": "Stellen Sie sich vor, Sie kommen mit einer Petition an."
+    },
+    {
+      "source": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+      "mt_input": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+      "translation": "Die Entfernung, die Sie überqueren müssen, die Öffnung, auf die Sie blicken, und die Personen, die den Zugang kontrollieren, helfen, die Begegnung zu organisieren."
+    },
+    {
+      "source": "Government is not just an idea inside an emperor's mind.",
+      "mt_input": "Government is not just an idea inside an emperor's mind.",
+      "translation": "Regierung ist nicht nur eine Idee im Kopf eines Kaisers."
+    },
+    {
+      "source": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+      "mt_input": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+      "translation": "Es braucht Orte, an denen Nachrichten ankommen, Entscheidungen gehört werden und die Menschen wissen, wo sie warten können."
+    },
+    {
+      "source": "Stone can turn a difference in status into a route that the body must follow.",
+      "mt_input": "Stone can turn a difference in status into a route that the body must follow.",
+      "translation": "Stone kann einen Statusunterschied in einen Weg verwandeln, dem der Körper folgen muss."
+    }
+  ]
+}

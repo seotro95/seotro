@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Przebity kamienny ekran oferuje inny sposób doświadczenia tego środowiska. Przytrzymaj wzrok na wzorze, gdy światło słoneczne podróżuje po ziemi. Światło wpada przez wiele małych otworów, a ekran oddziela przestrzenie, nie stając się całkowicie pustą ścianą. W świątyni Salim Chishti, drobno obrabiany marmur nadaje tej technice zupełnie inny wygląd od otaczającego piaskowca. Materiały tworzą kontrast, ale przydatna lekcja jest fizyczna. Architektura może jednocześnie kształtować światło, widok, cień i ruch. Dekoracja to coś więcej niż pokrycie powierzchni drogim detalem.",
+  "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A pierced stone screen offers another way to experience that environment.",
+      "mt_input": "A pierced stone screen offers another way to experience that environment.",
+      "translation": "Przebity kamienny ekran oferuje inny sposób doświadczenia tego środowiska."
+    },
+    {
+      "source": "Hold your view on the pattern as sunlight travels across the ground.",
+      "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+      "translation": "Przytrzymaj wzrok na wzorze, gdy światło słoneczne podróżuje po ziemi."
+    },
+    {
+      "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "translation": "Światło wpada przez wiele małych otworów, a ekran oddziela przestrzenie, nie stając się całkowicie pustą ścianą."
+    },
+    {
+      "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "translation": "W świątyni Salim Chishti, drobno obrabiany marmur nadaje tej technice zupełnie inny wygląd od otaczającego piaskowca."
+    },
+    {
+      "source": "The materials create contrast, but the useful lesson is physical.",
+      "mt_input": "The materials create contrast, but the useful lesson is physical.",
+      "translation": "Materiały tworzą kontrast, ale przydatna lekcja jest fizyczna."
+    },
+    {
+      "source": "Architecture can shape light, sight, shade, and movement at once.",
+      "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+      "translation": "Architektura może jednocześnie kształtować światło, widok, cień i ruch."
+    },
+    {
+      "source": "Decoration is doing more than covering a surface with expensive detail.",
+      "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+      "translation": "Dekoracja to coś więcej niż pokrycie powierzchni drogim detalem."
+    }
+  ]
+}

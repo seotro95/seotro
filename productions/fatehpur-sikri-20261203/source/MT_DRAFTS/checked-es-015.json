@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Una pantalla de piedra perforada ofrece otra manera de experimentar ese ambiente. Mantén tu mirada en el patrón mientras la luz del sol viaja por el suelo. La luz entra a través de muchas pequeñas aberturas, y la pantalla separa espacios sin convertirse en una pared completamente en blanco. En el santuario de Salim Chishti, el mármol finamente trabajado da a esta técnica una apariencia sorprendentemente diferente de la arenisca circundante. Los materiales crean contraste, pero la lección útil es física. La arquitectura puede dar forma a la luz, la vista, la sombra y el movimiento a la vez. La decoración es hacer más que cubrir una superficie con detalles costosos.",
+  "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A pierced stone screen offers another way to experience that environment.",
+      "mt_input": "A pierced stone screen offers another way to experience that environment.",
+      "translation": "Una pantalla de piedra perforada ofrece otra manera de experimentar ese ambiente."
+    },
+    {
+      "source": "Hold your view on the pattern as sunlight travels across the ground.",
+      "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+      "translation": "Mantén tu mirada en el patrón mientras la luz del sol viaja por el suelo."
+    },
+    {
+      "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "translation": "La luz entra a través de muchas pequeñas aberturas, y la pantalla separa espacios sin convertirse en una pared completamente en blanco."
+    },
+    {
+      "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "translation": "En el santuario de Salim Chishti, el mármol finamente trabajado da a esta técnica una apariencia sorprendentemente diferente de la arenisca circundante."
+    },
+    {
+      "source": "The materials create contrast, but the useful lesson is physical.",
+      "mt_input": "The materials create contrast, but the useful lesson is physical.",
+      "translation": "Los materiales crean contraste, pero la lección útil es física."
+    },
+    {
+      "source": "Architecture can shape light, sight, shade, and movement at once.",
+      "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+      "translation": "La arquitectura puede dar forma a la luz, la vista, la sombra y el movimiento a la vez."
+    },
+    {
+      "source": "Decoration is doing more than covering a surface with expensive detail.",
+      "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+      "translation": "La decoración es hacer más que cubrir una superficie con detalles costosos."
+    }
+  ]
+}

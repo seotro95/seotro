@@ -1,0 +1,55 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Myöhemmin mogulihallitsijat palasivat Fatehpur Sikriin väliaikaiseksi asuinpaikakseen. Tämä jatkuva käyttö tarjoaa konkreettisen korjauksen idealle paikasta, joka on välittömästi poistettu keisarillisesta elämästä. Se muuttaa myös sitä, miten luemme säilynyttä arkkitehtuuria. Rakennusta voidaan käyttää, laiminlyödä, muuttaa, korjata ja käyttää uudelleen. Sen historian ei tarvitse sopia yhteenkään alaspäin kulkevaan viivaan loistosta hiljaisuuteen. Kävele kynnyksen ohi. Eri kävijät voivat ylittää saman kiven eri aikoina, ja jokainen löytää paikan, jota on muokannut se, mitä on tapahtunut ennen häntä. Ovi pysyy, mutta sen päivittäinen rooli muuttuu.",
+  "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "translation": "Myöhemmin mogulihallitsijat palasivat Fatehpur Sikriin väliaikaiseksi asuinpaikakseen."
+    },
+    {
+      "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "translation": "Tämä jatkuva käyttö tarjoaa konkreettisen korjauksen idealle paikasta, joka on välittömästi poistettu keisarillisesta elämästä."
+    },
+    {
+      "source": "It also changes how we read the surviving architecture.",
+      "mt_input": "It also changes how we read the surviving architecture.",
+      "translation": "Se muuttaa myös sitä, miten luemme säilynyttä arkkitehtuuria."
+    },
+    {
+      "source": "A building might be used, neglected, altered, repaired, and used again.",
+      "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+      "translation": "Rakennusta voidaan käyttää, laiminlyödä, muuttaa, korjata ja käyttää uudelleen."
+    },
+    {
+      "source": "Its history need not fit a single downward line from splendour to silence.",
+      "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+      "translation": "Sen historian ei tarvitse sopia yhteenkään alaspäin kulkevaan viivaan loistosta hiljaisuuteen."
+    },
+    {
+      "source": "Walk past a threshold .",
+      "mt_input": "Walk past a threshold .",
+      "translation": "Kävele kynnyksen ohi."
+    },
+    {
+      "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "translation": "Eri kävijät voivat ylittää saman kiven eri aikoina, ja jokainen löytää paikan, jota on muokannut se, mitä on tapahtunut ennen häntä."
+    },
+    {
+      "source": "The doorway remains; its daily role changes.",
+      "mt_input": "The doorway remains; its daily role changes.",
+      "translation": "Ovi pysyy, mutta sen päivittäinen rooli muuttuu."
+    }
+  ]
+}

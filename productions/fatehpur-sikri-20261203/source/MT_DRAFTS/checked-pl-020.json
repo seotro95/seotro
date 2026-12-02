@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Pałac jest zatem zarówno miejscem ekspozycji, jak i miejscem pracy. Ścieżki prowadzą zwiedzających w kierunku niektórych przestrzeni, a z dala od innych. Dokładny cel budynku z centralną kolumną pozostaje kwestionowany, podobnie jak niektóre tradycyjne skojarzenia związane z rezydencjami. Pytania te nie powinny być maskowane przez pokazanie pewnej rekonstrukcji, jak gdyby był to zarejestrowany fakt. Nadal możemy śledzić udokumentowaną część cesarskiego dworu Akbara: ludzie gromadzili się, aby dyskutować o religii, a książki przekraczały granice dzięki tłumaczeniom. Kolejny ważny pokój jest zapamiętywany częściowo poprzez słowa i obrazy, a nie tylko poprzez jego ściany.",
+  "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The palace is therefore both a place of display and a place of work.",
+      "mt_input": "The palace is therefore both a place of display and a place of work.",
+      "translation": "Pałac jest zatem zarówno miejscem ekspozycji, jak i miejscem pracy."
+    },
+    {
+      "source": "Paths guide a visitor towards some spaces and away from others.",
+      "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+      "translation": "Ścieżki prowadzą zwiedzających w kierunku niektórych przestrzeni, a z dala od innych."
+    },
+    {
+      "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "translation": "Dokładny cel budynku z centralną kolumną pozostaje kwestionowany, podobnie jak niektóre tradycyjne skojarzenia związane z rezydencjami."
+    },
+    {
+      "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "translation": "Pytania te nie powinny być maskowane przez pokazanie pewnej rekonstrukcji, jak gdyby był to zarejestrowany fakt."
+    },
+    {
+      "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "translation": "Nadal możemy śledzić udokumentowaną część cesarskiego dworu Akbara: ludzie gromadzili się, aby dyskutować o religii, a książki przekraczały granice dzięki tłumaczeniom."
+    },
+    {
+      "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "translation": "Kolejny ważny pokój jest zapamiętywany częściowo poprzez słowa i obrazy, a nie tylko poprzez jego ściany."
+    }
+  ]
+}

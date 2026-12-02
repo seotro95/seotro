@@ -1,0 +1,52 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Seguire l'acqua verso una piscina di palazzo. La stessa risorsa supporta bere, cucinare, pulire, animali, giardini e display. Un tribunale può concentrare molte richieste all'interno di una piccola area. Le strutture sopravvissute dimostrano pianificazione e investimenti, ma non misurano l'acqua disponibile in ogni giorno del XVI secolo. Un pozzo funzionante oggi non può risolvere da solo quel calcolo storico. Tenere quel limite accanto alla prova. Il prossimo indizio è fuori terra: un edificio che incontra il caldo paesaggio con colonne, ombra e una notevole assenza di muri solidi.",
+  "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "16"
+  ],
+  "numeric_seen": [],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "Follow the water towards a palace pool.",
+      "mt_input": "Follow the water towards a palace pool.",
+      "translation": "Seguire l'acqua verso una piscina di palazzo."
+    },
+    {
+      "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "translation": "La stessa risorsa supporta bere, cucinare, pulire, animali, giardini e display."
+    },
+    {
+      "source": "A court can concentrate many demands within a small area.",
+      "mt_input": "A court can concentrate many demands within a small area.",
+      "translation": "Un tribunale può concentrare molte richieste all'interno di una piccola area."
+    },
+    {
+      "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+      "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+      "translation": "Le strutture sopravvissute dimostrano pianificazione e investimenti, ma non misurano l'acqua disponibile in ogni giorno del XVI secolo."
+    },
+    {
+      "source": "A working well today cannot settle that historical calculation by itself.",
+      "mt_input": "A working well today cannot settle that historical calculation by itself.",
+      "translation": "Un pozzo funzionante oggi non può risolvere da solo quel calcolo storico."
+    },
+    {
+      "source": "Keep that limit beside the evidence.",
+      "mt_input": "Keep that limit beside the evidence.",
+      "translation": "Tenere quel limite accanto alla prova."
+    },
+    {
+      "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "translation": "Il prossimo indizio è fuori terra: un edificio che incontra il caldo paesaggio con colonne, ombra e una notevole assenza di muri solidi."
+    }
+  ]
+}

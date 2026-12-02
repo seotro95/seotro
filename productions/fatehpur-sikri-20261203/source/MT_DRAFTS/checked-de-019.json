@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Gehen Sie nun an einem Wohnhof vorbei, der traditionell mit Jodha Bai in Verbindung gebracht wird, dann in Richtung des Gebäudes, das im Volksmund mit Birbal in Verbindung gebracht wird. Ihre bekannten Namen helfen den Besuchern, sich an die Route zu erinnern. Die tatsächlichen Überreste bieten eine weitere Reihe von Hinweisen: geschnitzte Klammern, Balkone, Eingänge, Dachformen und Beziehungen zwischen Räumen. Stellen Sie sich einen Mitarbeiter vor, der durch eine kontrollierte Tür mit einem abgedeckten Tablett geht. Das Tablett benötigt ein Ziel. Diese kleine Reise erinnert uns daran, dass eine Residenz von wiederholten Bewegungen von Personen abhängig war, deren Namen weniger sichtbar sind als die von Kaisern und Beratern.",
+  "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "translation": "Gehen Sie nun an einem Wohnhof vorbei, der traditionell mit Jodha Bai in Verbindung gebracht wird, dann in Richtung des Gebäudes, das im Volksmund mit Birbal in Verbindung gebracht wird."
+    },
+    {
+      "source": "Their familiar names help visitors remember the route.",
+      "mt_input": "Their familiar names help visitors remember the route.",
+      "translation": "Ihre bekannten Namen helfen den Besuchern, sich an die Route zu erinnern."
+    },
+    {
+      "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "translation": "Die tatsächlichen Überreste bieten eine weitere Reihe von Hinweisen: geschnitzte Klammern, Balkone, Eingänge, Dachformen und Beziehungen zwischen Räumen."
+    },
+    {
+      "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "translation": "Stellen Sie sich einen Mitarbeiter vor, der durch eine kontrollierte Tür mit einem abgedeckten Tablett geht."
+    },
+    {
+      "source": "The tray needs a destination.",
+      "mt_input": "The tray needs a destination.",
+      "translation": "Das Tablett benötigt ein Ziel."
+    },
+    {
+      "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "translation": "Diese kleine Reise erinnert uns daran, dass eine Residenz von wiederholten Bewegungen von Personen abhängig war, deren Namen weniger sichtbar sind als die von Kaisern und Beratern."
+    }
+  ]
+}

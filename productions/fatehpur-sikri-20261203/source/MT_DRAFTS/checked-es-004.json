@@ -1,0 +1,55 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Mira a través de la cresta desde el patio abierto. Los edificios de piedra dominan nuestra vista porque son sustanciales, memorables y protegidos. Gran parte de la vida diaria necesitaba espacios menos impresionantes: lugares para cocinar, almacenar suministros, albergar animales y suministrar agua. Esas necesidades conectan las hermosas superficies a un asentamiento de trabajo. Los monumentos sobrevivientes por sí solos no pueden medir cuántas personas se quedaron, o describir todas las razones de la partida de la corte imperial. Pero nos dan una ruta a través del problema. Antes de preguntar por qué Akbar se fue, necesitamos entender por qué esta cresta en particular se convirtió en digno de construir. Mire hacia abajo hacia la antigua cuenca del lago.",
+  "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look across the ridge from the open court.",
+      "mt_input": "Look across the ridge from the open courtyard.",
+      "translation": "Mira a través de la cresta desde el patio abierto."
+    },
+    {
+      "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "translation": "Los edificios de piedra dominan nuestra vista porque son sustanciales, memorables y protegidos."
+    },
+    {
+      "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "translation": "Gran parte de la vida diaria necesitaba espacios menos impresionantes: lugares para cocinar, almacenar suministros, albergar animales y suministrar agua."
+    },
+    {
+      "source": "Those needs connect the beautiful surfaces to a working settlement.",
+      "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+      "translation": "Esas necesidades conectan las hermosas superficies a un asentamiento de trabajo."
+    },
+    {
+      "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+      "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+      "translation": "Los monumentos sobrevivientes por sí solos no pueden medir cuántas personas se quedaron, o describir todas las razones de la partida de la corte imperial."
+    },
+    {
+      "source": "But they give us a route through the problem.",
+      "mt_input": "But they give us a route through the problem.",
+      "translation": "Pero nos dan una ruta a través del problema."
+    },
+    {
+      "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "translation": "Antes de preguntar por qué Akbar se fue, necesitamos entender por qué esta cresta en particular se convirtió en digno de construir."
+    },
+    {
+      "source": "Look down towards the former lake basin.",
+      "mt_input": "Look down towards the former lake basin.",
+      "translation": "Mire hacia abajo hacia la antigua cuenca del lago."
+    }
+  ]
+}

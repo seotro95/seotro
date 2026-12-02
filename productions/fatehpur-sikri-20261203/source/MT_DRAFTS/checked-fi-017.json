@@ -1,0 +1,50 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Yleisöalueella arkkitehtuuri antaa kokoukselle suunnan. Ihmiset lähestyvät toisiaan yhdestä paikasta, kun taas hallitsija on heistä erillään. Kuvittele saapuvasi vetoomuksen kanssa. Etäisyys, joka sinun täytyy ylittää, aukko, johon katsot, ja ihmiset, jotka valvovat pääsyä, auttavat kaikki järjestämään kohtaamisen. Hallitus ei ole vain ajatus keisarin mielessä. Se tarvitsee paikkoja, joissa viestit saapuvat, päätökset kuullaan ja ihmiset tietävät, missä odottaa. Kivi voi muuttaa statuseron reitiksi, jota kehon on pakko seurata.",
+  "source_sha256": "72d68b41c8829c5beb10bd7881f8207df183656fc1f201d1626e949dcf0798dd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d8f2f08d03ab40d78190fb82c674e76b0bb7f713373ee0bd17e765347d581260",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In the public audience area, architecture gives a meeting a direction.",
+      "mt_input": "In the public audience area, architecture gives a meeting a direction.",
+      "translation": "Yleisöalueella arkkitehtuuri antaa kokoukselle suunnan."
+    },
+    {
+      "source": "People approach from one space while the ruler occupies a position set apart from them.",
+      "mt_input": "People approach from one space while the ruler occupies a position set apart from them.",
+      "translation": "Ihmiset lähestyvät toisiaan yhdestä paikasta, kun taas hallitsija on heistä erillään."
+    },
+    {
+      "source": "Imagine arriving with a petition.",
+      "mt_input": "Imagine arriving with a petition.",
+      "translation": "Kuvittele saapuvasi vetoomuksen kanssa."
+    },
+    {
+      "source": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+      "mt_input": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+      "translation": "Etäisyys, joka sinun täytyy ylittää, aukko, johon katsot, ja ihmiset, jotka valvovat pääsyä, auttavat kaikki järjestämään kohtaamisen."
+    },
+    {
+      "source": "Government is not just an idea inside an emperor's mind.",
+      "mt_input": "Government is not just an idea inside an emperor's mind.",
+      "translation": "Hallitus ei ole vain ajatus keisarin mielessä."
+    },
+    {
+      "source": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+      "mt_input": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+      "translation": "Se tarvitsee paikkoja, joissa viestit saapuvat, päätökset kuullaan ja ihmiset tietävät, missä odottaa."
+    },
+    {
+      "source": "Stone can turn a difference in status into a route that the body must follow.",
+      "mt_input": "Stone can turn a difference in status into a route that the body must follow.",
+      "translation": "Kivi voi muuttaa statuseron reitiksi, jota kehon on pakko seurata."
+    }
+  ]
+}

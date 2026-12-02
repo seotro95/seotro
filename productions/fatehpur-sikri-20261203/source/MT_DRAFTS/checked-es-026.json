@@ -1,0 +1,60 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Un tribunal itinerante lleva más que equipaje. Necesita comida, cuentas, correspondencia, protección, alojamiento y formas de tomar decisiones en la próxima parada. Las personas a las que se les paga para proporcionar esas cosas pueden viajar con él. Otras personas pueden seguir las oportunidades que crea. Ahora mira hacia atrás a un patio después de que el movimiento haya pasado. Menos llegadas significa menos compras de algunos proveedores y menos trabajo para algunos proveedores de servicios. Eso no requiere que todos los habitantes se vayan de inmediato. Un cliente importante se ha mudado. Diferentes hogares ahora enfrentan diferentes decisiones sobre si permanecer o no.",
+  "source_sha256": "094dbb085fd16ce15896bacbbaa34a9149c0e13d0533ea3a4584e3aa72f9d386",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ca14bb47c00951c94ce3c12aef60c89d7e4c2b54963e262a7bb8f37278e8c7ff",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A travelling court carries more than luggage.",
+      "mt_input": "A travelling court carries more than luggage.",
+      "translation": "Un tribunal itinerante lleva más que equipaje."
+    },
+    {
+      "source": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+      "mt_input": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+      "translation": "Necesita comida, cuentas, correspondencia, protección, alojamiento y formas de tomar decisiones en la próxima parada."
+    },
+    {
+      "source": "People paid to provide those things may travel with it.",
+      "mt_input": "People paid to provide those things may travel with it.",
+      "translation": "Las personas a las que se les paga para proporcionar esas cosas pueden viajar con él."
+    },
+    {
+      "source": "Other people may follow the opportunities it creates.",
+      "mt_input": "Other people may follow the opportunities it creates.",
+      "translation": "Otras personas pueden seguir las oportunidades que crea."
+    },
+    {
+      "source": "Now look back at a courtyard after the movement has passed.",
+      "mt_input": "Now look back at a courtyard after the movement has passed.",
+      "translation": "Ahora mira hacia atrás a un patio después de que el movimiento haya pasado."
+    },
+    {
+      "source": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+      "mt_input": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+      "translation": "Menos llegadas significa menos compras de algunos proveedores y menos trabajo para algunos proveedores de servicios."
+    },
+    {
+      "source": "That does not require every inhabitant to leave at once.",
+      "mt_input": "That does not require every inhabitant to leave at once.",
+      "translation": "Eso no requiere que todos los habitantes se vayan de inmediato."
+    },
+    {
+      "source": "An important customer has moved.",
+      "mt_input": "An important customer has moved.",
+      "translation": "Un cliente importante se ha mudado."
+    },
+    {
+      "source": "Different households now face different decisions about whether to stay.",
+      "mt_input": "Different households now face different decisions about whether to stay.",
+      "translation": "Diferentes hogares ahora enfrentan diferentes decisiones sobre si permanecer o no."
+    }
+  ]
+}

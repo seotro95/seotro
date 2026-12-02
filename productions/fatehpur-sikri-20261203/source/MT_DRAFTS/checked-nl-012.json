@@ -1,0 +1,54 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Volg het water naar een paleis zwembad. Dezelfde bron ondersteunt drinken, koken, schoonmaken, dieren, tuinen en weergave. Een rechtbank kan veel eisen concentreren binnen een klein gebied. De overgebleven bouwwerken getuigen van planning en investeringen, maar ze meten niet het beschikbare water op elke dag van de 16e eeuw. Een werkende bron van vandaag kan die historische berekening niet op zichzelf afhandelen. Houd die grens naast het bewijs. De volgende aanwijzing is bovengronds: een gebouw dat het hete landschap ontmoet met zuilen, schaduw en een opmerkelijke afwezigheid van stevige muren.",
+  "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "16"
+  ],
+  "numeric_seen": [
+    "16"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Follow the water towards a palace pool.",
+      "mt_input": "Follow the water towards a palace pool.",
+      "translation": "Volg het water naar een paleis zwembad."
+    },
+    {
+      "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "translation": "Dezelfde bron ondersteunt drinken, koken, schoonmaken, dieren, tuinen en weergave."
+    },
+    {
+      "source": "A court can concentrate many demands within a small area.",
+      "mt_input": "A court can concentrate many demands within a small area.",
+      "translation": "Een rechtbank kan veel eisen concentreren binnen een klein gebied."
+    },
+    {
+      "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+      "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+      "translation": "De overgebleven bouwwerken getuigen van planning en investeringen, maar ze meten niet het beschikbare water op elke dag van de 16e eeuw."
+    },
+    {
+      "source": "A working well today cannot settle that historical calculation by itself.",
+      "mt_input": "A working well today cannot settle that historical calculation by itself.",
+      "translation": "Een werkende bron van vandaag kan die historische berekening niet op zichzelf afhandelen."
+    },
+    {
+      "source": "Keep that limit beside the evidence.",
+      "mt_input": "Keep that limit beside the evidence.",
+      "translation": "Houd die grens naast het bewijs."
+    },
+    {
+      "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "translation": "De volgende aanwijzing is bovengronds: een gebouw dat het hete landschap ontmoet met zuilen, schaduw en een opmerkelijke afwezigheid van stevige muren."
+    }
+  ]
+}

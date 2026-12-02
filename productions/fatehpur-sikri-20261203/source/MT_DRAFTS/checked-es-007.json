@@ -1,0 +1,58 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Entonces la piedra comenzó a multiplicarse. A principios de la década de 1570, se levantaron importantes edificios religiosos, residenciales y administrativos en la cresta. La gran mezquita congregacional se completó alrededor de 1571 a 1572. La victoria en Gujarat también se convirtió en parte de la identidad de la ciudad, reflejada en el nombre Fatehpur, la ciudad de la victoria. Camina por un patio de construcción: piedra arenisca, bloques áspero, herramientas, sombra, y los adultos que mueven materiales. El color rojo une los edificios, mientras que la obra se basa en diferentes tradiciones de construcción regionales. Un centro imperial está tomando forma física.",
+  "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_seen": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then stone began to multiply.",
+      "mt_input": "Then stone began to multiply.",
+      "translation": "Entonces la piedra comenzó a multiplicarse."
+    },
+    {
+      "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+      "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+      "translation": "A principios de la década de 1570, se levantaron importantes edificios religiosos, residenciales y administrativos en la cresta."
+    },
+    {
+      "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+      "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+      "translation": "La gran mezquita congregacional se completó alrededor de 1571 a 1572."
+    },
+    {
+      "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "translation": "La victoria en Gujarat también se convirtió en parte de la identidad de la ciudad, reflejada en el nombre Fatehpur, la ciudad de la victoria."
+    },
+    {
+      "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "translation": "Camina por un patio de construcción: piedra arenisca, bloques áspero, herramientas, sombra, y los adultos que mueven materiales."
+    },
+    {
+      "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "translation": "El color rojo une los edificios, mientras que la obra se basa en diferentes tradiciones de construcción regionales."
+    },
+    {
+      "source": "An imperial centre is taking physical form.",
+      "mt_input": "An imperial centre is taking physical form.",
+      "translation": "Un centro imperial está tomando forma física."
+    }
+  ]
+}

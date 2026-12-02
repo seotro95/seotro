@@ -1,0 +1,45 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Mira hacia el santuario de mármol dentro del patio de la mezquita. Sus visitantes le dan al lugar un propósito que no depende de que un emperador tenga audiencia cerca. Imagina a los peregrinos moviéndose silenciosamente a través de la entrada mientras otra persona atiende al espacio. El santuario y el palacio pertenecen a un paisaje histórico, pero sus usuarios pueden seguir ritmos diferentes. Esta es la primera razón por la que una habitación real desierta no puede representar a todo el asentamiento. Un destino religioso puede seguir atrayendo movimiento, apoyo y trabajo después de que el negocio diario de un gobernante se haya trasladado a otro lugar.",
+  "source_sha256": "f6fbde001d61c071e5533c972e8f1d05afbac2c4685d6d0f7d02d88849d94c9e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bc442be3df97d1a88d6d30842ca720eb3bbf43622e3b09c7ec4bc2bd8dd68f37",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look towards the marble shrine inside the mosque court.",
+      "mt_input": "Look towards the marble shrine inside the mosque court.",
+      "translation": "Mira hacia el santuario de mármol dentro del patio de la mezquita."
+    },
+    {
+      "source": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+      "mt_input": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+      "translation": "Sus visitantes le dan al lugar un propósito que no depende de que un emperador tenga audiencia cerca."
+    },
+    {
+      "source": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+      "mt_input": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+      "translation": "Imagina a los peregrinos moviéndose silenciosamente a través de la entrada mientras otra persona atiende al espacio."
+    },
+    {
+      "source": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+      "mt_input": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+      "translation": "El santuario y el palacio pertenecen a un paisaje histórico, pero sus usuarios pueden seguir ritmos diferentes."
+    },
+    {
+      "source": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+      "mt_input": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+      "translation": "Esta es la primera razón por la que una habitación real desierta no puede representar a todo el asentamiento."
+    },
+    {
+      "source": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+      "mt_input": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+      "translation": "Un destino religioso puede seguir atrayendo movimiento, apoyo y trabajo después de que el negocio diario de un gobernante se haya trasladado a otro lugar."
+    }
+  ]
+}

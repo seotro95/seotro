@@ -1,0 +1,49 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Akbar bouwde een buitengewoon keizerlijk centrum in een oudere nederzetting met een krachtige religieuze associatie. Waterbouwkunde, vakkundige bouw, diensten en administratie hielpen het gebruik ervan te ondersteunen. In 1585 verhuisde het keizerlijk hof naar Lahore voor de veranderende zaken van het rijk. Latere bezoeken en voortgezet religieus leven tonen aan waarom de hele plaats niet één moment van uitsterven zou moeten worden toegewezen. Het antwoord is een verandering van rol met ongelijke gevolgen, niet een gedemonstreerd moment waarop elk deel van de stad stopte met werken. Dat kunnen we uitleggen zonder een geheim eindbevel van de keizer te verzinnen.",
+  "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "translation": "Akbar bouwde een buitengewoon keizerlijk centrum in een oudere nederzetting met een krachtige religieuze associatie."
+    },
+    {
+      "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "translation": "Waterbouwkunde, vakkundige bouw, diensten en administratie hielpen het gebruik ervan te ondersteunen."
+    },
+    {
+      "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+      "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+      "translation": "In 1585 verhuisde het keizerlijk hof naar Lahore voor de veranderende zaken van het rijk."
+    },
+    {
+      "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "translation": "Latere bezoeken en voortgezet religieus leven tonen aan waarom de hele plaats niet één moment van uitsterven zou moeten worden toegewezen."
+    },
+    {
+      "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "translation": "Het antwoord is een verandering van rol met ongelijke gevolgen, niet een gedemonstreerd moment waarop elk deel van de stad stopte met werken."
+    },
+    {
+      "source": "We can explain that much without inventing a secret final order from the emperor.",
+      "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+      "translation": "Dat kunnen we uitleggen zonder een geheim eindbevel van de keizer te verzinnen."
+    }
+  ]
+}

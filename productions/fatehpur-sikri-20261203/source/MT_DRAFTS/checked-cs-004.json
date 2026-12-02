@@ -1,0 +1,55 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Podívejte se přes hřeben z otevřeného nádvoří. Kamenné stavby dominují našemu pohledu, protože jsou podstatné, nezapomenutelné a chráněné. Většina každodenního života potřebovala méně působivé prostory: místa pro vaření, skladování zásob, přístřeší pro zvířata a dodávání vody. Tyto potřeby spojují krásné povrchy s funkčním osídlením. Zachované památky samy o sobě nemohou změřit, kolik lidí zůstalo, ani popsat všechny důvody odchodu císařského dvora. Ale dávají nám cestu skrz problém. Než se zeptáme, proč Akbar odešel, musíme pochopit, proč se tento konkrétní hřeben stal hodný budování. Podívejte se dolů směrem k bývalé jezerní pánvi.",
+  "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look across the ridge from the open court.",
+      "mt_input": "Look across the ridge from the open courtyard.",
+      "translation": "Podívejte se přes hřeben z otevřeného nádvoří."
+    },
+    {
+      "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "translation": "Kamenné stavby dominují našemu pohledu, protože jsou podstatné, nezapomenutelné a chráněné."
+    },
+    {
+      "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "translation": "Většina každodenního života potřebovala méně působivé prostory: místa pro vaření, skladování zásob, přístřeší pro zvířata a dodávání vody."
+    },
+    {
+      "source": "Those needs connect the beautiful surfaces to a working settlement.",
+      "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+      "translation": "Tyto potřeby spojují krásné povrchy s funkčním osídlením."
+    },
+    {
+      "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+      "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+      "translation": "Zachované památky samy o sobě nemohou změřit, kolik lidí zůstalo, ani popsat všechny důvody odchodu císařského dvora."
+    },
+    {
+      "source": "But they give us a route through the problem.",
+      "mt_input": "But they give us a route through the problem.",
+      "translation": "Ale dávají nám cestu skrz problém."
+    },
+    {
+      "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "translation": "Než se zeptáme, proč Akbar odešel, musíme pochopit, proč se tento konkrétní hřeben stal hodný budování."
+    },
+    {
+      "source": "Look down towards the former lake basin.",
+      "mt_input": "Look down towards the former lake basin.",
+      "translation": "Podívejte se dolů směrem k bývalé jezerní pánvi."
+    }
+  ]
+}

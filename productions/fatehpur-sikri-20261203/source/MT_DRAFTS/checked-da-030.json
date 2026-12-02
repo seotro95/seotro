@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Historiske beskrivelser kræver også et synspunkt. En rejsende, der finder en forsømt bolig, kan beskrive tabet meget levende. En anden beretning kan fremhæve aktivitet i andre dele af stedet, eller et kejserligt besøg på en anden dato. Ordene forladt og blomstrende er stærke, men deres emner betyder noget. Snakker vi om kejserens lejligheder, adelige huse, et marked, en helligdom eller den bredere by? Forestil dig at følge den samme rute to gange, en gang gennem en tom paladsgård og en gang mod folk, der samles ved moskeen. De to indtryk kan eksistere side om side uden at beskrive to forskellige byer.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Historiske beskrivelser kræver også et synspunkt."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "En rejsende, der finder en forsømt bolig, kan beskrive tabet meget levende."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "En anden beretning kan fremhæve aktivitet i andre dele af stedet, eller et kejserligt besøg på en anden dato."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "Ordene forladt og blomstrende er stærke, men deres emner betyder noget."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "Snakker vi om kejserens lejligheder, adelige huse, et marked, en helligdom eller den bredere by?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Forestil dig at følge den samme rute to gange, en gang gennem en tom paladsgård og en gang mod folk, der samles ved moskeen."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "De to indtryk kan eksistere side om side uden at beskrive to forskellige byer."
+    }
+  ]
+}

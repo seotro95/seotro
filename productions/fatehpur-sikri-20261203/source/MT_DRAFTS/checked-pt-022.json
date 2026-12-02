@@ -1,0 +1,59 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Uma chegada mais específica dá à história uma data. Em 1580, a primeira missão jesuíta chegou a Fatehpur Sikri. Os missionários trouxeram suas próprias esperanças e interpretações, e seus relatórios preservam outra visão da corte imperial. Coloque seus relatos escritos ao lado de crônicas mughals e imagens sobreviventes. Estes são diferentes tipos de testemunhos, produzidos para diferentes públicos. Eles nos permitem perguntar quem estava falando, quem estava ouvindo e quem estava descrevendo a reunião depois. A cidade torna-se mais do que uma coleção de edifícios vermelhos. Torna-se um lugar onde as pessoas tentam explicar umas às outras.",
+  "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1580"
+  ],
+  "numeric_seen": [
+    "1580"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A more specific arrival gives the story a date.",
+      "mt_input": "A more specific arrival gives the story a date.",
+      "translation": "Uma chegada mais específica dá à história uma data."
+    },
+    {
+      "source": "In fifteen eighty, the first Jesuit mission reached Fatehpur Sikri.",
+      "mt_input": "In 1580, the first Jesuit mission reached Fatehpur Sikri.",
+      "translation": "Em 1580, a primeira missão jesuíta chegou a Fatehpur Sikri."
+    },
+    {
+      "source": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the court.",
+      "mt_input": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the imperial court.",
+      "translation": "Os missionários trouxeram suas próprias esperanças e interpretações, e seus relatórios preservam outra visão da corte imperial."
+    },
+    {
+      "source": "Put their written accounts beside Mughal chronicles and surviving images.",
+      "mt_input": "Put their written accounts beside Mughal chronicles and surviving images.",
+      "translation": "Coloque seus relatos escritos ao lado de crônicas mughals e imagens sobreviventes."
+    },
+    {
+      "source": "These are different kinds of testimony, produced for different audiences.",
+      "mt_input": "These are different kinds of testimony, produced for different audiences.",
+      "translation": "Estes são diferentes tipos de testemunhos, produzidos para diferentes públicos."
+    },
+    {
+      "source": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+      "mt_input": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+      "translation": "Eles nos permitem perguntar quem estava falando, quem estava ouvindo e quem estava descrevendo a reunião depois."
+    },
+    {
+      "source": "The city becomes more than a collection of red buildings.",
+      "mt_input": "The city becomes more than a collection of red buildings.",
+      "translation": "A cidade torna-se mais do que uma coleção de edifícios vermelhos."
+    },
+    {
+      "source": "It becomes a place where people tried to explain one another.",
+      "mt_input": "It becomes a place where people tried to explain one another.",
+      "translation": "Torna-se um lugar onde as pessoas tentam explicar umas às outras."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Później władcy Mogołów powrócili do Fatehpur Sikri na tymczasową rezydencję. To ciągłe używanie stanowi konkretną korektę idei miejsca natychmiast usuniętego z życia cesarskiego. Zmienia to również sposób, w jaki odczytujemy przetrwałą architekturę. Budynek może być używany, zaniedbywany, zmieniany, naprawiany i ponownie używany. Jego historia nie musi pasować do jednej linii w dół od świetności do ciszy. Przejść przez próg. Różni odwiedzający mogą przejść przez ten sam kamień w różnych momentach, każdy znajdując miejsce ukształtowane przez to, co wydarzyło się przed nimi. Drzwi pozostają, zmienia się ich codzienna rola.",
+  "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "translation": "Później władcy Mogołów powrócili do Fatehpur Sikri na tymczasową rezydencję."
+    },
+    {
+      "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "translation": "To ciągłe używanie stanowi konkretną korektę idei miejsca natychmiast usuniętego z życia cesarskiego."
+    },
+    {
+      "source": "It also changes how we read the surviving architecture.",
+      "mt_input": "It also changes how we read the surviving architecture.",
+      "translation": "Zmienia to również sposób, w jaki odczytujemy przetrwałą architekturę."
+    },
+    {
+      "source": "A building might be used, neglected, altered, repaired, and used again.",
+      "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+      "translation": "Budynek może być używany, zaniedbywany, zmieniany, naprawiany i ponownie używany."
+    },
+    {
+      "source": "Its history need not fit a single downward line from splendour to silence.",
+      "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+      "translation": "Jego historia nie musi pasować do jednej linii w dół od świetności do ciszy."
+    },
+    {
+      "source": "Walk past a threshold .",
+      "mt_input": "Walk past a threshold .",
+      "translation": "Przejść przez próg."
+    },
+    {
+      "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "translation": "Różni odwiedzający mogą przejść przez ten sam kamień w różnych momentach, każdy znajdując miejsce ukształtowane przez to, co wydarzyło się przed nimi."
+    },
+    {
+      "source": "The doorway remains; its daily role changes.",
+      "mt_input": "The doorway remains; its daily role changes.",
+      "translation": "Drzwi pozostają, zmienia się ich codzienna rola."
+    }
+  ]
+}

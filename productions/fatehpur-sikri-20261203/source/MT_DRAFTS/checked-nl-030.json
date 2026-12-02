@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Historische beschrijvingen vereisen ook een gezichtspunt. Een reiziger die een verwaarloosde woning vindt, kan het verlies heel levendig beschrijven. Een ander verslag benadrukt activiteit in andere delen van de plaats, of een keizerlijk bezoek op een andere datum. De woorden verlaten en bloeiend zijn krachtig, maar hun onderwerpen zijn belangrijk. Hebben we het over de appartementen van de keizer, adellijke huizen, een markt, een heiligdom of de bredere stad? Stel je voor dat je twee keer dezelfde route volgt, een keer door een lege binnenplaats van het paleis en een keer naar mensen die zich verzamelen bij de moskee. De twee indrukken kunnen naast elkaar bestaan zonder twee verschillende steden te beschrijven.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Historische beschrijvingen vereisen ook een gezichtspunt."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "Een reiziger die een verwaarloosde woning vindt, kan het verlies heel levendig beschrijven."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "Een ander verslag benadrukt activiteit in andere delen van de plaats, of een keizerlijk bezoek op een andere datum."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "De woorden verlaten en bloeiend zijn krachtig, maar hun onderwerpen zijn belangrijk."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "Hebben we het over de appartementen van de keizer, adellijke huizen, een markt, een heiligdom of de bredere stad?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Stel je voor dat je twee keer dezelfde route volgt, een keer door een lege binnenplaats van het paleis en een keer naar mensen die zich verzamelen bij de moskee."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "De twee indrukken kunnen naast elkaar bestaan zonder twee verschillende steden te beschrijven."
+    }
+  ]
+}

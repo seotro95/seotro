@@ -1,0 +1,54 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Den ene forbindelse var personlig og religiøs. Akbar ærede Sufi-læreren Shaikh Salim Chishti, som boede i Sikri. I 1569 blev kejserens søn Salim født her; han skulle senere regere som Jahangir. Beretninger om helgenens velsignelse hører til historien om Akbars tilknytning til dette sted. Forestil dig en kejserlig hofbudbringer, der klatrer op mod bosættelserne og bringer nyheder, der er vigtige for dynastiet. Et sted kan opnå politisk vægt gennem sådanne foreninger. Bygning nær helgenen forbandt kejserens fremtid med et sted, der allerede var vigtigt for andre.",
+  "source_sha256": "f238423b5aed290ac1be01cda3124b75986281b0cb842e86ce56f09579f3d94f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "45ae2fa6d9c6f8887b529e6f0f372f4bfb3f5d4598843aadced5052725131ba8",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1569"
+  ],
+  "numeric_seen": [
+    "1569"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "One connection was personal and religious.",
+      "mt_input": "One connection was personal and religious.",
+      "translation": "Den ene forbindelse var personlig og religiøs."
+    },
+    {
+      "source": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+      "mt_input": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+      "translation": "Akbar ærede Sufi-læreren Shaikh Salim Chishti, som boede i Sikri."
+    },
+    {
+      "source": "In fifteen sixty-nine, the emperor's son Salim was born here; he would later rule as Jahangir.",
+      "mt_input": "In 1569, the emperor's son Salim was born here; he would later rule as Jahangir.",
+      "translation": "I 1569 blev kejserens søn Salim født her; han skulle senere regere som Jahangir."
+    },
+    {
+      "source": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+      "mt_input": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+      "translation": "Beretninger om helgenens velsignelse hører til historien om Akbars tilknytning til dette sted."
+    },
+    {
+      "source": "Imagine a court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+      "mt_input": "Imagine an imperial court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+      "translation": "Forestil dig en kejserlig hofbudbringer, der klatrer op mod bosættelserne og bringer nyheder, der er vigtige for dynastiet."
+    },
+    {
+      "source": "A location can acquire political weight through such associations.",
+      "mt_input": "A location can acquire political weight through such associations.",
+      "translation": "Et sted kan opnå politisk vægt gennem sådanne foreninger."
+    },
+    {
+      "source": "Building near the saint linked the emperor's future to a place already important to others.",
+      "mt_input": "Building near the saint linked the emperor's future to a place already important to others.",
+      "translation": "Bygning nær helgenen forbandt kejserens fremtid med et sted, der allerede var vigtigt for andre."
+    }
+  ]
+}

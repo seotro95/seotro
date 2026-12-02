@@ -1,0 +1,50 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Ein Stufenbrunnen macht einen weiteren Teil des Systems greifbar. Steigen Sie in Richtung eines niedrigeren Wasserspiegels ab und passieren Sie Steinstufen, anstatt nur die Oberfläche von oben zu betrachten. Lagerung, Zugriff und saisonale Veränderungen werden zu physischen Erlebnissen. An anderer Stelle kann ein Tank eine Reserve aufnehmen, während Kanäle getrennte Räume verbinden. Diese Stadt verfügte eindeutig über Wassertechnik. Es stellt sich die Frage, wie diese Anordnungen durch Änderungen in Angebot und Nachfrage verschiedenen Nutzern auf unterschiedlichen Höhen dienten. Das Netzwerk muss funktionieren, nicht nur existieren.",
+  "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A stepped well makes another part of the system tangible.",
+      "mt_input": "A stepped well makes another part of the system tangible.",
+      "translation": "Ein Stufenbrunnen macht einen weiteren Teil des Systems greifbar."
+    },
+    {
+      "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "translation": "Steigen Sie in Richtung eines niedrigeren Wasserspiegels ab und passieren Sie Steinstufen, anstatt nur die Oberfläche von oben zu betrachten."
+    },
+    {
+      "source": "Storage, access, and seasonal change become physical experiences.",
+      "mt_input": "Storage, access, and seasonal change become physical experiences.",
+      "translation": "Lagerung, Zugriff und saisonale Veränderungen werden zu physischen Erlebnissen."
+    },
+    {
+      "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "translation": "An anderer Stelle kann ein Tank eine Reserve aufnehmen, während Kanäle getrennte Räume verbinden."
+    },
+    {
+      "source": "This city clearly had water engineering.",
+      "mt_input": "This city clearly had water engineering.",
+      "translation": "Diese Stadt verfügte eindeutig über Wassertechnik."
+    },
+    {
+      "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "translation": "Es stellt sich die Frage, wie diese Anordnungen durch Änderungen in Angebot und Nachfrage verschiedenen Nutzern auf unterschiedlichen Höhen dienten."
+    },
+    {
+      "source": "The network has to perform, not merely exist.",
+      "mt_input": "The network has to perform, not merely exist.",
+      "translation": "Das Netzwerk muss funktionieren, nicht nur existieren."
+    }
+  ]
+}

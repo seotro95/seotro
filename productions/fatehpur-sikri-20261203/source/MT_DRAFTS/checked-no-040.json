@@ -1,0 +1,45 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Bevisene gir ikke hver beboers avgjørelse eller avgjøre vannet som er tilgjengelig i hver sesong. Det gir et klarere svar på det sentrale spørsmålet: Akbars keiserlige hoff forlot stedet, mens stedet fortsatte gjennom ulike bruksområder, senere besøk og et levende hellig senter. Steinbroen fører fremdeles mot den opphøyde plattformen. Utenfor når lyset gårdsplassen og ruten mot moskeen. Det vi har gjenvunnet er en mer presis avslutning på en hovedstad, og en mindre fullstendig avslutning på en by. Hvor mye dagligliv fortsatte utenfor den keiserlige opptegnelsen?",
+  "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "translation": "Bevisene gir ikke hver beboers avgjørelse eller avgjøre vannet som er tilgjengelig i hver sesong."
+    },
+    {
+      "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "translation": "Det gir et klarere svar på det sentrale spørsmålet: Akbars keiserlige hoff forlot stedet, mens stedet fortsatte gjennom ulike bruksområder, senere besøk og et levende hellig senter."
+    },
+    {
+      "source": "The stone bridge still leads towards its raised platform.",
+      "mt_input": "The stone bridge still leads towards its raised platform.",
+      "translation": "Steinbroen fører fremdeles mot den opphøyde plattformen."
+    },
+    {
+      "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "translation": "Utenfor når lyset gårdsplassen og ruten mot moskeen."
+    },
+    {
+      "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "translation": "Det vi har gjenvunnet er en mer presis avslutning på en hovedstad, og en mindre fullstendig avslutning på en by."
+    },
+    {
+      "source": "How much everyday life continued outside the imperial record?",
+      "mt_input": "How much everyday life continued outside the imperial record?",
+      "translation": "Hvor mye dagligliv fortsatte utenfor den keiserlige opptegnelsen?"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Terug onder de gebeeldhouwde zuil heeft de brug een andere betekenis. In het begin leek het bij een stad met één einde te horen. Nu behoort het tot een plaats met meerdere overlappende geschiedenissen. De oorspronkelijke functie van de ruimte nodigt nog steeds uit tot interpretatie, maar de stilte vertelt ons niet langer dat elke straat buiten stil werd. Stel je voor dat een bezoeker vandaag de drempel oversteekt. Het uitzicht omlijst het platform boven, opent dan naar de binnenplaats daarbuiten. Eén gebouw trekt onze aandacht. De grotere vraag vraagt ons om de verbindingen buiten de muren te volgen.",
+  "source_sha256": "60b1adf9a59f0a1c2242f5cffd175f557eadf2732b82afbbb35bbe2a8538ba7f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "eeb82bb6e415d621b6f9d93a10267cfe85d07beba25ea8cb854d3c2e914c7d5f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Back beneath the carved column, the bridge has a different meaning.",
+      "mt_input": "Back beneath the carved column, the bridge has a different meaning.",
+      "translation": "Terug onder de gebeeldhouwde zuil heeft de brug een andere betekenis."
+    },
+    {
+      "source": "At the start, it seemed to belong to a city with a single ending.",
+      "mt_input": "At the start, it seemed to belong to a city with a single ending.",
+      "translation": "In het begin leek het bij een stad met één einde te horen."
+    },
+    {
+      "source": "Now it belongs to a place with several overlapping histories.",
+      "mt_input": "Now it belongs to a place with several overlapping histories.",
+      "translation": "Nu behoort het tot een plaats met meerdere overlappende geschiedenissen."
+    },
+    {
+      "source": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+      "mt_input": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+      "translation": "De oorspronkelijke functie van de ruimte nodigt nog steeds uit tot interpretatie, maar de stilte vertelt ons niet langer dat elke straat buiten stil werd."
+    },
+    {
+      "source": "Imagine a visitor crossing the threshold today.",
+      "mt_input": "Imagine a visitor crossing the threshold today.",
+      "translation": "Stel je voor dat een bezoeker vandaag de drempel oversteekt."
+    },
+    {
+      "source": "The view frames the platform above, then opens towards the courtyard beyond.",
+      "mt_input": "The view frames the platform above, then opens towards the courtyard beyond.",
+      "translation": "Het uitzicht omlijst het platform boven, opent dan naar de binnenplaats daarbuiten."
+    },
+    {
+      "source": "One building attracts our attention.",
+      "mt_input": "One building attracts our attention.",
+      "translation": "Eén gebouw trekt onze aandacht."
+    },
+    {
+      "source": "The larger question asks us to follow the connections outside its walls.",
+      "mt_input": "The larger question asks us to follow the connections outside its walls.",
+      "translation": "De grotere vraag vraagt ons om de verbindingen buiten de muren te volgen."
+    }
+  ]
+}

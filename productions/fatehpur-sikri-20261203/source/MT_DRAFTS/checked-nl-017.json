@@ -1,0 +1,50 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "In de publieksruimte geeft architectuur richting aan een bijeenkomst. Mensen benaderen elkaar vanuit één ruimte, terwijl de heerser zich op een afstand van hen bevindt. Stel je voor dat je aankomt met een petitie. De afstand die je moet overbruggen, de opening waar je naar kijkt en de mensen die de toegang controleren, helpen allemaal bij het organiseren van de ontmoeting. Overheid is niet alleen een idee in de geest van een keizer. Het heeft plaatsen nodig waar berichten binnenkomen, beslissingen worden gehoord en mensen weten waar ze moeten wachten. Stone kan een verschil in status veranderen in een route die het lichaam moet volgen.",
+  "source_sha256": "72d68b41c8829c5beb10bd7881f8207df183656fc1f201d1626e949dcf0798dd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d8f2f08d03ab40d78190fb82c674e76b0bb7f713373ee0bd17e765347d581260",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In the public audience area, architecture gives a meeting a direction.",
+      "mt_input": "In the public audience area, architecture gives a meeting a direction.",
+      "translation": "In de publieksruimte geeft architectuur richting aan een bijeenkomst."
+    },
+    {
+      "source": "People approach from one space while the ruler occupies a position set apart from them.",
+      "mt_input": "People approach from one space while the ruler occupies a position set apart from them.",
+      "translation": "Mensen benaderen elkaar vanuit één ruimte, terwijl de heerser zich op een afstand van hen bevindt."
+    },
+    {
+      "source": "Imagine arriving with a petition.",
+      "mt_input": "Imagine arriving with a petition.",
+      "translation": "Stel je voor dat je aankomt met een petitie."
+    },
+    {
+      "source": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+      "mt_input": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+      "translation": "De afstand die je moet overbruggen, de opening waar je naar kijkt en de mensen die de toegang controleren, helpen allemaal bij het organiseren van de ontmoeting."
+    },
+    {
+      "source": "Government is not just an idea inside an emperor's mind.",
+      "mt_input": "Government is not just an idea inside an emperor's mind.",
+      "translation": "Overheid is niet alleen een idee in de geest van een keizer."
+    },
+    {
+      "source": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+      "mt_input": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+      "translation": "Het heeft plaatsen nodig waar berichten binnenkomen, beslissingen worden gehoord en mensen weten waar ze moeten wachten."
+    },
+    {
+      "source": "Stone can turn a difference in status into a route that the body must follow.",
+      "mt_input": "Stone can turn a difference in status into a route that the body must follow.",
+      "translation": "Stone kan een verschil in status veranderen in een route die het lichaam moet volgen."
+    }
+  ]
+}

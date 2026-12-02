@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Panch Mahal stiger genom fem minskande nivåer. Den öppna sandstensstrukturen ändrar karaktär när blicken rör sig från de breda nedre våningarna mot den lilla paviljongen högst upp. Från gården ser du utrymme mellan stöd snarare än ett massivt inhägnat block. Tänk dig att korsa från den exponerade beläggningen in i den skuggan. Taket avbryter direkt solljus. Öppna sidor tillåter kontakt med rörlig luft. Innan en kunglig invånare tilldelas varje nivå, gör strukturen ett grundläggande arkitektoniskt svar på sin omgivning synlig: komfort har beaktats vid sidan av spektakel.",
+  "source_sha256": "8c0dafe806382a192eadc8c07458c36056e51332734d4cf25b73f0d02a284387",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8f1cbae8b6bb037e59d6514f6107aea6fe456f134da00c712ad2f8ba8d133ac3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The Panch Mahal rises through five diminishing levels.",
+      "mt_input": "The Panch Mahal rises through five diminishing levels.",
+      "translation": "Panch Mahal stiger genom fem minskande nivåer."
+    },
+    {
+      "source": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+      "mt_input": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+      "translation": "Den öppna sandstensstrukturen ändrar karaktär när blicken rör sig från de breda nedre våningarna mot den lilla paviljongen högst upp."
+    },
+    {
+      "source": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+      "mt_input": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+      "translation": "Från gården ser du utrymme mellan stöd snarare än ett massivt inhägnat block."
+    },
+    {
+      "source": "Imagine crossing from the exposed paving into that shade.",
+      "mt_input": "Imagine crossing from the exposed paving into that shade.",
+      "translation": "Tänk dig att korsa från den exponerade beläggningen in i den skuggan."
+    },
+    {
+      "source": "The roof interrupts direct sunlight.",
+      "mt_input": "The roof interrupts direct sunlight.",
+      "translation": "Taket avbryter direkt solljus."
+    },
+    {
+      "source": "Open sides allow contact with moving air.",
+      "mt_input": "Open sides allow contact with moving air.",
+      "translation": "Öppna sidor tillåter kontakt med rörlig luft."
+    },
+    {
+      "source": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "mt_input": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "translation": "Innan en kunglig invånare tilldelas varje nivå, gör strukturen ett grundläggande arkitektoniskt svar på sin omgivning synlig: komfort har beaktats vid sidan av spektakel."
+    }
+  ]
+}

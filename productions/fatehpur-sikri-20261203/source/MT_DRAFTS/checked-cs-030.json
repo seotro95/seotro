@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Historické popisy také vyžadují úhel pohledu. Cestovatel, který najde zanedbaný dům, může velmi živě popsat ztrátu. Další zpráva může zdůrazňovat aktivitu v jiných částech místa, nebo císařskou návštěvu v jiném datu. Slova opuštěný a vzkvétající jsou mocná, ale na jejich předmětech záleží. Mluvíme o císařských apartmánech, šlechtických domech, trhu, svatyni nebo o širším městě? Představte si, že jdete stejnou cestou dvakrát, jednou přes prázdný palácový dvůr a jednou směrem k lidem shromažďujícím se v mešitě. Tyto dva dojmy mohou koexistovat, aniž by popisovaly dvě různá města.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Historické popisy také vyžadují úhel pohledu."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "Cestovatel, který najde zanedbaný dům, může velmi živě popsat ztrátu."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "Další zpráva může zdůrazňovat aktivitu v jiných částech místa, nebo císařskou návštěvu v jiném datu."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "Slova opuštěný a vzkvétající jsou mocná, ale na jejich předmětech záleží."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "Mluvíme o císařských apartmánech, šlechtických domech, trhu, svatyni nebo o širším městě?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Představte si, že jdete stejnou cestou dvakrát, jednou přes prázdný palácový dvůr a jednou směrem k lidem shromažďujícím se v mešitě."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "Tyto dva dojmy mohou koexistovat, aniž by popisovaly dvě různá města."
+    }
+  ]
+}

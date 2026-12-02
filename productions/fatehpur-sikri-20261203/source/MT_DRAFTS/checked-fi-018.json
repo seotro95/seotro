@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Palaa keskellä olevan pylvään ympärillä olevaan neliömäiseen rakennukseen. Ulkopuolelta katsottuna sisällä olevaa järjestelyä on vaikea ennakoida. Kun olet ylittänyt kynnyksen, yläpuolellesi ilmestyy taso, jota kantaa runsaasti veistetty pääkappale, jonka kulmia kohti ulottuvat kapeat diagonaaliset sillat. Geometria kiinnittää huomion keskelle. Vaikka valtaistuinta ei sijoiteta sinne, huone tuottaa voimakkaan visuaalisen vaikutuksen. Sen mittakaava, yhteydet ja ympäröivät rakennukset ovat todisteita tarkasteltavaksi. Tarina siitä, kuka jokaisella sillalla seisoi, on seuraava askel, joka vaatii muutakin kuin houkuttelevan arkkitehtonisen kuvan.",
+  "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the square building with the central column.",
+      "mt_input": "Return to the square building with the central column.",
+      "translation": "Palaa keskellä olevan pylvään ympärillä olevaan neliömäiseen rakennukseen."
+    },
+    {
+      "source": "From outside, the arrangement inside is difficult to anticipate.",
+      "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+      "translation": "Ulkopuolelta katsottuna sisällä olevaa järjestelyä on vaikea ennakoida."
+    },
+    {
+      "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "translation": "Kun olet ylittänyt kynnyksen, yläpuolellesi ilmestyy taso, jota kantaa runsaasti veistetty pääkappale, jonka kulmia kohti ulottuvat kapeat diagonaaliset sillat."
+    },
+    {
+      "source": "The geometry draws attention to the centre.",
+      "mt_input": "The geometry draws attention to the centre.",
+      "translation": "Geometria kiinnittää huomion keskelle."
+    },
+    {
+      "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "translation": "Vaikka valtaistuinta ei sijoiteta sinne, huone tuottaa voimakkaan visuaalisen vaikutuksen."
+    },
+    {
+      "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "translation": "Sen mittakaava, yhteydet ja ympäröivät rakennukset ovat todisteita tarkasteltavaksi."
+    },
+    {
+      "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "translation": "Tarina siitä, kuka jokaisella sillalla seisoi, on seuraava askel, joka vaatii muutakin kuin houkuttelevan arkkitehtonisen kuvan."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Fatehpur Sikri steht in der Nähe von Agra in Nordindien. Die Palastgebäude befinden sich auf einem Felsrücken neben dem Becken eines ehemaligen Sees. Dies war kein leerer Boden, der auf einen Kaiser wartete, um seine Geschichte zu erfinden. Archäologische Funde und ältere Überreste stellen menschliche Tätigkeit hier lange vor der Ankunft des Mogulhofs. Auch Akbars Großvater Babur kannte Sikri. Die neue Stadt fügte sich somit in eine bestehende Landschaft der Bewegung, Siedlung und Erinnerung ein. Der Bergrücken bot eine beherrschende Position, aber diese Position zu nutzen bedeutete, einen anspruchsvollen kaiserlichen Haushalt auf erhöhtes Gelände zu bringen.",
+  "source_sha256": "2e5f38752840221fcc1c2b95ad78c6fa559e1b16ec9b39250feb5d2c26551591",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7116824d3c751bcf30898f516f1b4a55898303418663e8f9aa3da989dc56a67b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Fatehpur Sikri stands near Agra in northern India.",
+      "mt_input": "Fatehpur Sikri stands near Agra in northern India.",
+      "translation": "Fatehpur Sikri steht in der Nähe von Agra in Nordindien."
+    },
+    {
+      "source": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+      "mt_input": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+      "translation": "Die Palastgebäude befinden sich auf einem Felsrücken neben dem Becken eines ehemaligen Sees."
+    },
+    {
+      "source": "This was not empty ground waiting for an emperor to invent its history.",
+      "mt_input": "This was not empty ground waiting for an emperor to invent its history.",
+      "translation": "Dies war kein leerer Boden, der auf einen Kaiser wartete, um seine Geschichte zu erfinden."
+    },
+    {
+      "source": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+      "mt_input": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+      "translation": "Archäologische Funde und ältere Überreste stellen menschliche Tätigkeit hier lange vor der Ankunft des Mogulhofs."
+    },
+    {
+      "source": "Akbar's grandfather Babur also knew Sikri.",
+      "mt_input": "Akbar's grandfather Babur also knew Sikri.",
+      "translation": "Auch Akbars Großvater Babur kannte Sikri."
+    },
+    {
+      "source": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+      "mt_input": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+      "translation": "Die neue Stadt fügte sich somit in eine bestehende Landschaft der Bewegung, Siedlung und Erinnerung ein."
+    },
+    {
+      "source": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "mt_input": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "translation": "Der Bergrücken bot eine beherrschende Position, aber diese Position zu nutzen bedeutete, einen anspruchsvollen kaiserlichen Haushalt auf erhöhtes Gelände zu bringen."
+    }
+  ]
+}

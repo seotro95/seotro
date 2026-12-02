@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Lävistetty kiviseinä tarjoaa toisen tavan kokea tämä ympäristö. Pidä katseesi kuviossa, kun auringonvalo kulkee maan poikki. Valo pääsee sisään monien pienten aukkojen kautta, ja näyttö erottaa tilat muuttumatta täysin tyhjäksi seinäksi. Salim Chishtin pyhäkössä hienoksi työstetty marmori antaa tälle tekniikalle huomattavasti erilaisen ilmeen kuin ympäröivä hiekkakivi. Materiaalit luovat kontrastia, mutta hyödyllinen oppitunti on fyysinen. Arkkitehtuuri voi muokata valoa, näkymää, varjoa ja liikettä samanaikaisesti. Koristelu on muutakin kuin pinnan peittämistä kalliilla yksityiskohdilla.",
+  "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A pierced stone screen offers another way to experience that environment.",
+      "mt_input": "A pierced stone screen offers another way to experience that environment.",
+      "translation": "Lävistetty kiviseinä tarjoaa toisen tavan kokea tämä ympäristö."
+    },
+    {
+      "source": "Hold your view on the pattern as sunlight travels across the ground.",
+      "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+      "translation": "Pidä katseesi kuviossa, kun auringonvalo kulkee maan poikki."
+    },
+    {
+      "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "translation": "Valo pääsee sisään monien pienten aukkojen kautta, ja näyttö erottaa tilat muuttumatta täysin tyhjäksi seinäksi."
+    },
+    {
+      "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "translation": "Salim Chishtin pyhäkössä hienoksi työstetty marmori antaa tälle tekniikalle huomattavasti erilaisen ilmeen kuin ympäröivä hiekkakivi."
+    },
+    {
+      "source": "The materials create contrast, but the useful lesson is physical.",
+      "mt_input": "The materials create contrast, but the useful lesson is physical.",
+      "translation": "Materiaalit luovat kontrastia, mutta hyödyllinen oppitunti on fyysinen."
+    },
+    {
+      "source": "Architecture can shape light, sight, shade, and movement at once.",
+      "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+      "translation": "Arkkitehtuuri voi muokata valoa, näkymää, varjoa ja liikettä samanaikaisesti."
+    },
+    {
+      "source": "Decoration is doing more than covering a surface with expensive detail.",
+      "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+      "translation": "Koristelu on muutakin kuin pinnan peittämistä kalliilla yksityiskohdilla."
+    }
+  ]
+}

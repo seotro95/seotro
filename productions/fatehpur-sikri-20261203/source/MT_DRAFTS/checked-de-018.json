@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Kehrt zum quadratischen Gebäude mit der zentralen Säule zurück. Von außen ist die Anordnung im Inneren schwer vorherzusagen. Überschreiten Sie die Schwelle und über Ihnen erscheint die Plattform, getragen von einem reich geschnitzten Kapitell, mit schmalen diagonalen Brücken, die in Richtung der Ecken reichen. Die Geometrie lenkt die Aufmerksamkeit auf die Mitte. Auch ohne einen Thron dort zu platzieren, erzeugt der Raum einen kraftvollen visuellen Effekt. Sein Ausmaß, seine Verbindungen und die umliegenden Gebäude sind Beweise, die es zu untersuchen gilt. Eine Geschichte darüber, wer auf jeder Brücke stand, ist ein weiterer Schritt, der mehr erfordert als ein attraktives architektonisches Bild.",
+  "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the square building with the central column.",
+      "mt_input": "Return to the square building with the central column.",
+      "translation": "Kehrt zum quadratischen Gebäude mit der zentralen Säule zurück."
+    },
+    {
+      "source": "From outside, the arrangement inside is difficult to anticipate.",
+      "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+      "translation": "Von außen ist die Anordnung im Inneren schwer vorherzusagen."
+    },
+    {
+      "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "translation": "Überschreiten Sie die Schwelle und über Ihnen erscheint die Plattform, getragen von einem reich geschnitzten Kapitell, mit schmalen diagonalen Brücken, die in Richtung der Ecken reichen."
+    },
+    {
+      "source": "The geometry draws attention to the centre.",
+      "mt_input": "The geometry draws attention to the centre.",
+      "translation": "Die Geometrie lenkt die Aufmerksamkeit auf die Mitte."
+    },
+    {
+      "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "translation": "Auch ohne einen Thron dort zu platzieren, erzeugt der Raum einen kraftvollen visuellen Effekt."
+    },
+    {
+      "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "translation": "Sein Ausmaß, seine Verbindungen und die umliegenden Gebäude sind Beweise, die es zu untersuchen gilt."
+    },
+    {
+      "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "translation": "Eine Geschichte darüber, wer auf jeder Brücke stand, ist ein weiterer Schritt, der mehr erfordert als ein attraktives architektonisches Bild."
+    }
+  ]
+}

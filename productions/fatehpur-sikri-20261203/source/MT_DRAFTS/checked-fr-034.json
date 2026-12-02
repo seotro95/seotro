@@ -1,0 +1,65 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Maintenant, mettez trois sortes de preuves à côté de ce bassin. Les puits, les réservoirs et les canaux qui ont survécu montrent des arrangements physiques. Les descriptions écrites peuvent donner des dates, des utilisateurs ou des plaintes. Des preuves provenant de différentes régions peuvent montrer qu’une ville n’a pas changé partout de la même manière. Imaginez tracer un chenal en pleine terre tout en gardant ces questions à l’esprit. Où cela mène-t-il? Quel niveau sert-il? De quel entretien aurait-il besoin? Un canal relie des lieux réels. Ses virages, ses niveaux et ses sorties donnent une direction à la recherche.",
+  "source_sha256": "2e19729c3972d9c5020d60792c24342ddc212a91aeb912d3cd95e0f6aa43f48a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b3a22ea39c9df8338b553eb4a640c1ef094a5ffbe74ed8b4505ff9d972470137",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now put three kinds of evidence beside that basin.",
+      "mt_input": "Now put three kinds of evidence beside that basin.",
+      "translation": "Maintenant, mettez trois sortes de preuves à côté de ce bassin."
+    },
+    {
+      "source": "Surviving wells, tanks, and channels show physical arrangements.",
+      "mt_input": "Surviving wells, tanks, and channels show physical arrangements.",
+      "translation": "Les puits, les réservoirs et les canaux qui ont survécu montrent des arrangements physiques."
+    },
+    {
+      "source": "Written descriptions can give dates, users, or complaints.",
+      "mt_input": "Written descriptions can give dates, users, or complaints.",
+      "translation": "Les descriptions écrites peuvent donner des dates, des utilisateurs ou des plaintes."
+    },
+    {
+      "source": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+      "mt_input": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+      "translation": "Des preuves provenant de différentes régions peuvent montrer qu’une ville n’a pas changé partout de la même manière."
+    },
+    {
+      "source": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+      "mt_input": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+      "translation": "Imaginez tracer un chenal en pleine terre tout en gardant ces questions à l’esprit."
+    },
+    {
+      "source": "Where does it lead?",
+      "mt_input": "Where does it lead?",
+      "translation": "Où cela mène-t-il?"
+    },
+    {
+      "source": "Which level does it serve?",
+      "mt_input": "Which level does it serve?",
+      "translation": "Quel niveau sert-il?"
+    },
+    {
+      "source": "What maintenance would it need?",
+      "mt_input": "What maintenance would it need?",
+      "translation": "De quel entretien aurait-il besoin?"
+    },
+    {
+      "source": "A channel connects real places.",
+      "mt_input": "A channel connects real places.",
+      "translation": "Un canal relie des lieux réels."
+    },
+    {
+      "source": "Its turns, levels, and outlets give the search a direction.",
+      "mt_input": "Its turns, levels, and outlets give the search a direction.",
+      "translation": "Ses virages, ses niveaux et ses sorties donnent une direction à la recherche."
+    }
+  ]
+}

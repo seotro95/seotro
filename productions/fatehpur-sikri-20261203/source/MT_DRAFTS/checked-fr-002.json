@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Imaginez-vous debout sous cette colonne. Des consoles sculptées s’étendent vers la plate-forme au-dessus de la tête, tandis que quatre ponts la relient aux coins. Maintenant, marchez dehors. Cours, passages, terrasses, et la grande mosquée donnent encore à la crête une forme extraordinaire. Mais notre premier tournant ferme est une date, pas un effondrement. En 1585, Akbar déplace sa cour vers Lahore alors que l'attention impériale se déplace vers le nord-ouest. Le gouvernement bougeait. Suivez les rues au-delà du palais, et ce départ commence à ressembler moins à une fin universelle.",
+  "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing beneath that column.",
+      "mt_input": "Imagine standing beneath that column.",
+      "translation": "Imaginez-vous debout sous cette colonne."
+    },
+    {
+      "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "translation": "Des consoles sculptées s’étendent vers la plate-forme au-dessus de la tête, tandis que quatre ponts la relient aux coins."
+    },
+    {
+      "source": "Now walk outside.",
+      "mt_input": "Now walk outside.",
+      "translation": "Maintenant, marchez dehors."
+    },
+    {
+      "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "translation": "Cours, passages, terrasses, et la grande mosquée donnent encore à la crête une forme extraordinaire."
+    },
+    {
+      "source": "But our first firm turning point is a date, not a collapse.",
+      "mt_input": "But our first firm turning point is a date, not a collapse.",
+      "translation": "Mais notre premier tournant ferme est une date, pas un effondrement."
+    },
+    {
+      "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "translation": "En 1585, Akbar déplace sa cour vers Lahore alors que l'attention impériale se déplace vers le nord-ouest."
+    },
+    {
+      "source": "The government was moving.",
+      "mt_input": "The government was moving.",
+      "translation": "Le gouvernement bougeait."
+    },
+    {
+      "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "translation": "Suivez les rues au-delà du palais, et ce départ commence à ressembler moins à une fin universelle."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Tornato sotto la colonna scolpita, il ponte ha un significato diverso. All’inizio, sembrava appartenere ad una città con un unico finale. Ora appartiene a un luogo con diverse storie che si sovrappongono. La funzione originale della stanza invita ancora all'interpretazione, ma il suo silenzio non ci dice più che tutte le strade fuori sono rimaste in silenzio con essa. Immaginate un visitatore che attraversa la soglia oggi. La vista incornicia la piattaforma sopra, poi si apre verso il cortile oltre. Un edificio attira la nostra attenzione. La domanda più ampia ci chiede di seguire le connessioni al di fuori delle sue mura.",
+  "source_sha256": "60b1adf9a59f0a1c2242f5cffd175f557eadf2732b82afbbb35bbe2a8538ba7f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "eeb82bb6e415d621b6f9d93a10267cfe85d07beba25ea8cb854d3c2e914c7d5f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Back beneath the carved column, the bridge has a different meaning.",
+      "mt_input": "Back beneath the carved column, the bridge has a different meaning.",
+      "translation": "Tornato sotto la colonna scolpita, il ponte ha un significato diverso."
+    },
+    {
+      "source": "At the start, it seemed to belong to a city with a single ending.",
+      "mt_input": "At the start, it seemed to belong to a city with a single ending.",
+      "translation": "All’inizio, sembrava appartenere ad una città con un unico finale."
+    },
+    {
+      "source": "Now it belongs to a place with several overlapping histories.",
+      "mt_input": "Now it belongs to a place with several overlapping histories.",
+      "translation": "Ora appartiene a un luogo con diverse storie che si sovrappongono."
+    },
+    {
+      "source": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+      "mt_input": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+      "translation": "La funzione originale della stanza invita ancora all'interpretazione, ma il suo silenzio non ci dice più che tutte le strade fuori sono rimaste in silenzio con essa."
+    },
+    {
+      "source": "Imagine a visitor crossing the threshold today.",
+      "mt_input": "Imagine a visitor crossing the threshold today.",
+      "translation": "Immaginate un visitatore che attraversa la soglia oggi."
+    },
+    {
+      "source": "The view frames the platform above, then opens towards the courtyard beyond.",
+      "mt_input": "The view frames the platform above, then opens towards the courtyard beyond.",
+      "translation": "La vista incornicia la piattaforma sopra, poi si apre verso il cortile oltre."
+    },
+    {
+      "source": "One building attracts our attention.",
+      "mt_input": "One building attracts our attention.",
+      "translation": "Un edificio attira la nostra attenzione."
+    },
+    {
+      "source": "The larger question asks us to follow the connections outside its walls.",
+      "mt_input": "The larger question asks us to follow the connections outside its walls.",
+      "translation": "La domanda più ampia ci chiede di seguire le connessioni al di fuori delle sue mura."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Så sten begyndte at formere sig. I begyndelsen af 1570'erne opførtes store religiøse, beboelses- og administrative bygninger på højderyggen. Den store menighedsmoské blev færdiggjort omkring 1571 til 1572. Sejr i Gujarat blev også en del af byens identitet, afspejlet i navnet Fatehpur, byen af sejr. Gå gennem en byggeplads: klædt sandsten, grove blokke, værktøj, skygge, og voksne flytte materialer. Den røde farve binder bygningerne sammen, mens værket trækker på forskellige regionale byggetraditioner. Et kejserligt center er ved at tage fysisk form.",
+  "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_seen": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then stone began to multiply.",
+      "mt_input": "Then stone began to multiply.",
+      "translation": "Så sten begyndte at formere sig."
+    },
+    {
+      "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+      "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+      "translation": "I begyndelsen af 1570'erne opførtes store religiøse, beboelses- og administrative bygninger på højderyggen."
+    },
+    {
+      "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+      "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+      "translation": "Den store menighedsmoské blev færdiggjort omkring 1571 til 1572."
+    },
+    {
+      "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "translation": "Sejr i Gujarat blev også en del af byens identitet, afspejlet i navnet Fatehpur, byen af sejr."
+    },
+    {
+      "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "translation": "Gå gennem en byggeplads: klædt sandsten, grove blokke, værktøj, skygge, og voksne flytte materialer."
+    },
+    {
+      "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "translation": "Den røde farve binder bygningerne sammen, mens værket trækker på forskellige regionale byggetraditioner."
+    },
+    {
+      "source": "An imperial centre is taking physical form.",
+      "mt_input": "An imperial centre is taking physical form.",
+      "translation": "Et kejserligt center er ved at tage fysisk form."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Følg vannet mot et palassbasseng. Den samme ressursen støtter drikke, matlaging, rengjøring, dyr, hager og visning. En domstol kan konsentrere mange krav innenfor et lite område. Bevarte strukturer demonstrerer planlegging og investering, men de måler ikke vannet som var tilgjengelig hver dag på 1500-tallet. En fungerende brønn i dag kan ikke avgjøre den historiske beregningen av seg selv. Hold den grensen ved siden av bevisene. Neste ledetråd er over bakken: en bygning som møter det varme landskapet med søyler, skygge og et bemerkelsesverdig fravær av solide vegger.",
+  "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "16"
+  ],
+  "numeric_seen": [
+    "1500"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "Follow the water towards a palace pool.",
+      "mt_input": "Follow the water towards a palace pool.",
+      "translation": "Følg vannet mot et palassbasseng."
+    },
+    {
+      "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+      "translation": "Den samme ressursen støtter drikke, matlaging, rengjøring, dyr, hager og visning."
+    },
+    {
+      "source": "A court can concentrate many demands within a small area.",
+      "mt_input": "A court can concentrate many demands within a small area.",
+      "translation": "En domstol kan konsentrere mange krav innenfor et lite område."
+    },
+    {
+      "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+      "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+      "translation": "Bevarte strukturer demonstrerer planlegging og investering, men de måler ikke vannet som var tilgjengelig hver dag på 1500-tallet."
+    },
+    {
+      "source": "A working well today cannot settle that historical calculation by itself.",
+      "mt_input": "A working well today cannot settle that historical calculation by itself.",
+      "translation": "En fungerende brønn i dag kan ikke avgjøre den historiske beregningen av seg selv."
+    },
+    {
+      "source": "Keep that limit beside the evidence.",
+      "mt_input": "Keep that limit beside the evidence.",
+      "translation": "Hold den grensen ved siden av bevisene."
+    },
+    {
+      "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "translation": "Neste ledetråd er over bakken: en bygning som møter det varme landskapet med søyler, skygge og et bemerkelsesverdig fravær av solide vegger."
+    }
+  ]
+}

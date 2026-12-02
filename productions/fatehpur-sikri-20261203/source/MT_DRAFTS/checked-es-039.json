@@ -1,0 +1,49 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "En la gran puerta de entrada, las palabras familiares sobre el mundo como un puente invitan a la reflexión sobre el paso a través de la vida. No necesitan predecir un capital abandonado para seguir siendo poderosos. Cerca, la cantería conservada nos recuerda que la vista también pertenece al cuidado, la reparación y la interpretación posteriores. Fatehpur Sikri entró en la Lista del Patrimonio Mundial en 1986. La protección preserva los lugares que podemos inspeccionar, pero nuestras preguntas deben extenderse más allá de los edificios más fotogénicos. Las personas que abastecían, mantenían, visitaban y habitaban este paisaje eran importantes junto con el gobernante cuyo nombre domina su historia.",
+  "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1986"
+  ],
+  "numeric_seen": [
+    "1986"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "translation": "En la gran puerta de entrada, las palabras familiares sobre el mundo como un puente invitan a la reflexión sobre el paso a través de la vida."
+    },
+    {
+      "source": "They do not need to predict an abandoned capital to remain powerful.",
+      "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+      "translation": "No necesitan predecir un capital abandonado para seguir siendo poderosos."
+    },
+    {
+      "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "translation": "Cerca, la cantería conservada nos recuerda que la vista también pertenece al cuidado, la reparación y la interpretación posteriores."
+    },
+    {
+      "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+      "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+      "translation": "Fatehpur Sikri entró en la Lista del Patrimonio Mundial en 1986."
+    },
+    {
+      "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "translation": "La protección preserva los lugares que podemos inspeccionar, pero nuestras preguntas deben extenderse más allá de los edificios más fotogénicos."
+    },
+    {
+      "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "translation": "Las personas que abastecían, mantenían, visitaban y habitaban este paisaje eran importantes junto con el gobernante cuyo nombre domina su historia."
+    }
+  ]
+}

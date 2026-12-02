@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "En genomborrad stenskärm erbjuder ett annat sätt att uppleva den miljön. Håll blicken på mönstret när solljuset färdas över marken. Ljuset tränger in genom många små öppningar och skärmen skiljer utrymmen åt utan att bli en helt tom vägg. Vid helgedomen Salim Chishti ger finbearbetad marmor denna teknik ett slående annorlunda utseende än den omgivande sandstenen. Materialen skapar kontrast, men den användbara lektionen är fysisk. Arkitektur kan forma ljus, syn, skugga och rörelse samtidigt. Dekoration är mer än att täcka en yta med dyra detaljer.",
+  "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A pierced stone screen offers another way to experience that environment.",
+      "mt_input": "A pierced stone screen offers another way to experience that environment.",
+      "translation": "En genomborrad stenskärm erbjuder ett annat sätt att uppleva den miljön."
+    },
+    {
+      "source": "Hold your view on the pattern as sunlight travels across the ground.",
+      "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+      "translation": "Håll blicken på mönstret när solljuset färdas över marken."
+    },
+    {
+      "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "translation": "Ljuset tränger in genom många små öppningar och skärmen skiljer utrymmen åt utan att bli en helt tom vägg."
+    },
+    {
+      "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "translation": "Vid helgedomen Salim Chishti ger finbearbetad marmor denna teknik ett slående annorlunda utseende än den omgivande sandstenen."
+    },
+    {
+      "source": "The materials create contrast, but the useful lesson is physical.",
+      "mt_input": "The materials create contrast, but the useful lesson is physical.",
+      "translation": "Materialen skapar kontrast, men den användbara lektionen är fysisk."
+    },
+    {
+      "source": "Architecture can shape light, sight, shade, and movement at once.",
+      "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+      "translation": "Arkitektur kan forma ljus, syn, skugga och rörelse samtidigt."
+    },
+    {
+      "source": "Decoration is doing more than covering a surface with expensive detail.",
+      "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+      "translation": "Dekoration är mer än att täcka en yta med dyra detaljer."
+    }
+  ]
+}

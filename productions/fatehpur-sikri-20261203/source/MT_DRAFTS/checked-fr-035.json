@@ -1,0 +1,50 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Un grand réseau d’eau crée aussi de la dépendance. L’équipement doit fonctionner, le stockage doit être géré et la distribution a besoin de personnes. Si ces arrangements changent, une ville peut éprouver des difficultés même si certaines sources restent utilisables. Inversement, la présence d'un problème n'établit pas qu'il ait causé la délocalisation d'un empereur. Les priorités politiques et les pressions opérationnelles peuvent agir ensemble. Pensez à la cour impériale et à l'aqueduc comme à des systèmes liés, plutôt qu'à des réponses rivales dans un jeu de devinettes. Les gens qui déplacent une charge en montée et les gens qui prennent des décisions impériales appartiennent à la même enquête historique.",
+  "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A large water network also creates dependence.",
+      "mt_input": "A large water network also creates dependence.",
+      "translation": "Un grand réseau d’eau crée aussi de la dépendance."
+    },
+    {
+      "source": "Equipment must work, storage must be managed, and distribution needs people.",
+      "mt_input": "Equipment must work, storage must be managed, and distribution needs people.",
+      "translation": "L’équipement doit fonctionner, le stockage doit être géré et la distribution a besoin de personnes."
+    },
+    {
+      "source": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+      "mt_input": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+      "translation": "Si ces arrangements changent, une ville peut éprouver des difficultés même si certaines sources restent utilisables."
+    },
+    {
+      "source": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+      "mt_input": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+      "translation": "Inversement, la présence d'un problème n'établit pas qu'il ait causé la délocalisation d'un empereur."
+    },
+    {
+      "source": "Political priorities and operating pressures can act together.",
+      "mt_input": "Political priorities and operating pressures can act together.",
+      "translation": "Les priorités politiques et les pressions opérationnelles peuvent agir ensemble."
+    },
+    {
+      "source": "Think of the court and the waterworks as related systems, rather than rival answers in a guessing game.",
+      "mt_input": "Think of the imperial court and the waterworks as related systems, rather than rival answers in a guessing game.",
+      "translation": "Pensez à la cour impériale et à l'aqueduc comme à des systèmes liés, plutôt qu'à des réponses rivales dans un jeu de devinettes."
+    },
+    {
+      "source": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "mt_input": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "translation": "Les gens qui déplacent une charge en montée et les gens qui prennent des décisions impériales appartiennent à la même enquête historique."
+    }
+  ]
+}

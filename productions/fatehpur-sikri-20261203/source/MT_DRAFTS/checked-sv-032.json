@@ -1,0 +1,51 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "En nutida pilgrim kan inte rekonstruera befolkningen i en 1600-talsstad, och senare kungliga besök betyder inte att det gamla hovets verksamhetsskala fortsatte oförändrad. Dessa är de gränser att hålla ihop. Vad de fastställer är att berättelsen fortsatte efter 1585. Nu behöver vattenförklaringen samma disciplin. Om en modern besökare ser en tom tank, vad bevisar det om året Akbar lämnade? För att testa en kollaps berättelse, måste vi separera existensen av ett vattensystem, dess prestanda, och de beslut som fattas kring det.",
+  "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585",
+    "17"
+  ],
+  "numeric_seen": [
+    "1585",
+    "1600"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "translation": "En nutida pilgrim kan inte rekonstruera befolkningen i en 1600-talsstad, och senare kungliga besök betyder inte att det gamla hovets verksamhetsskala fortsatte oförändrad."
+    },
+    {
+      "source": "Those are the limits to keep together.",
+      "mt_input": "Those are the limits to keep together.",
+      "translation": "Dessa är de gränser att hålla ihop."
+    },
+    {
+      "source": "What they do establish is that the story continued after fifteen eighty-five.",
+      "mt_input": "What they do establish is that the story continued after 1585.",
+      "translation": "Vad de fastställer är att berättelsen fortsatte efter 1585."
+    },
+    {
+      "source": "Now the water explanation needs the same discipline.",
+      "mt_input": "Now the water explanation needs the same discipline.",
+      "translation": "Nu behöver vattenförklaringen samma disciplin."
+    },
+    {
+      "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "translation": "Om en modern besökare ser en tom tank, vad bevisar det om året Akbar lämnade?"
+    },
+    {
+      "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "translation": "För att testa en kollaps berättelse, måste vi separera existensen av ett vattensystem, dess prestanda, och de beslut som fattas kring det."
+    }
+  ]
+}

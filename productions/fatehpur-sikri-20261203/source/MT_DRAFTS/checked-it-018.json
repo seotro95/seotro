@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Tornate all'edificio quadrato con la colonna centrale. Dall'esterno, la disposizione interna è difficile da anticipare. Varcata la soglia, sopra di voi appare la piattaforma, sostenuta da un capitello riccamente scolpito, con stretti ponti diagonali che si estendono verso gli angoli. La geometria attira l’attenzione sul centro. Anche senza posizionare un trono lì, la stanza produce un potente effetto visivo. La sua scala, le connessioni e gli edifici circostanti sono prove da ispezionare. Una storia su chi si trovava su ogni ponte è un ulteriore passo, che richiede più di un'immagine architettonica attraente.",
+  "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the square building with the central column.",
+      "mt_input": "Return to the square building with the central column.",
+      "translation": "Tornate all'edificio quadrato con la colonna centrale."
+    },
+    {
+      "source": "From outside, the arrangement inside is difficult to anticipate.",
+      "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+      "translation": "Dall'esterno, la disposizione interna è difficile da anticipare."
+    },
+    {
+      "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+      "translation": "Varcata la soglia, sopra di voi appare la piattaforma, sostenuta da un capitello riccamente scolpito, con stretti ponti diagonali che si estendono verso gli angoli."
+    },
+    {
+      "source": "The geometry draws attention to the centre.",
+      "mt_input": "The geometry draws attention to the centre.",
+      "translation": "La geometria attira l’attenzione sul centro."
+    },
+    {
+      "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+      "translation": "Anche senza posizionare un trono lì, la stanza produce un potente effetto visivo."
+    },
+    {
+      "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+      "translation": "La sua scala, le connessioni e gli edifici circostanti sono prove da ispezionare."
+    },
+    {
+      "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "translation": "Una storia su chi si trovava su ogni ponte è un ulteriore passo, che richiede più di un'immagine architettonica attraente."
+    }
+  ]
+}

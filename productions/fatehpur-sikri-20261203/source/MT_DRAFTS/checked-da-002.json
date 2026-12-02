@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Forestil dig at stå under den søjle. Udskårne beslag spreder sig mod platformen over hovedet, mens fire broer forbinder den med hjørnerne. Gå nu udenfor. Gårde, passager, terrasser og den store moské giver stadig højderyggen en ekstraordinær form. Men vores første faste vendepunkt er en dato, ikke et sammenbrud. I 1585 flyttede Akbar sit hof mod Lahore, da den kejserlige opmærksomhed skiftede mod nordvest. Regeringen bevægede sig. Følg gaderne uden for paladset, og den afgang begynder at ligne mindre af en universel slutning.",
+  "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing beneath that column.",
+      "mt_input": "Imagine standing beneath that column.",
+      "translation": "Forestil dig at stå under den søjle."
+    },
+    {
+      "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "translation": "Udskårne beslag spreder sig mod platformen over hovedet, mens fire broer forbinder den med hjørnerne."
+    },
+    {
+      "source": "Now walk outside.",
+      "mt_input": "Now walk outside.",
+      "translation": "Gå nu udenfor."
+    },
+    {
+      "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "translation": "Gårde, passager, terrasser og den store moské giver stadig højderyggen en ekstraordinær form."
+    },
+    {
+      "source": "But our first firm turning point is a date, not a collapse.",
+      "mt_input": "But our first firm turning point is a date, not a collapse.",
+      "translation": "Men vores første faste vendepunkt er en dato, ikke et sammenbrud."
+    },
+    {
+      "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "translation": "I 1585 flyttede Akbar sit hof mod Lahore, da den kejserlige opmærksomhed skiftede mod nordvest."
+    },
+    {
+      "source": "The government was moving.",
+      "mt_input": "The government was moving.",
+      "translation": "Regeringen bevægede sig."
+    },
+    {
+      "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "translation": "Følg gaderne uden for paladset, og den afgang begynder at ligne mindre af en universel slutning."
+    }
+  ]
+}

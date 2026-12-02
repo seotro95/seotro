@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Ora camminate oltre un cortile residenziale tradizionalmente associato a Jodha Bai, poi verso l'edificio popolarmente legato a Birbal. I loro nomi familiari aiutano i visitatori a ricordare il percorso. I resti reali offrono un altro insieme di indizi: staffe scolpite, balconi, ingressi, forme del tetto e relazioni tra gli spazi. Immaginate un assistente che passa attraverso una porta controllata con un vassoio coperto. Il vassoio ha bisogno di una destinazione. Quel piccolo viaggio ci ricorda che una residenza dipendeva da ripetuti spostamenti di persone i cui nomi sono meno visibili di quelli di imperatori e consiglieri.",
+  "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "translation": "Ora camminate oltre un cortile residenziale tradizionalmente associato a Jodha Bai, poi verso l'edificio popolarmente legato a Birbal."
+    },
+    {
+      "source": "Their familiar names help visitors remember the route.",
+      "mt_input": "Their familiar names help visitors remember the route.",
+      "translation": "I loro nomi familiari aiutano i visitatori a ricordare il percorso."
+    },
+    {
+      "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "translation": "I resti reali offrono un altro insieme di indizi: staffe scolpite, balconi, ingressi, forme del tetto e relazioni tra gli spazi."
+    },
+    {
+      "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "translation": "Immaginate un assistente che passa attraverso una porta controllata con un vassoio coperto."
+    },
+    {
+      "source": "The tray needs a destination.",
+      "mt_input": "The tray needs a destination.",
+      "translation": "Il vassoio ha bisogno di una destinazione."
+    },
+    {
+      "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "translation": "Quel piccolo viaggio ci ricorda che una residenza dipendeva da ripetuti spostamenti di persone i cui nomi sono meno visibili di quelli di imperatori e consiglieri."
+    }
+  ]
+}

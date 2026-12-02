@@ -1,0 +1,55 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Kuvittele työntekijä, joka täyttää palatsin tason alapuolella olevan säiliön. Jokainen ylöspäin suuntautuva liike vaatii ponnistelua. Historiallisessa kuvassa nostomekanismi voi osoittaa, miten ihmisen tai eläimen työ nostaa vettä ennen kuin kanavat kuljettavat sitä eteenpäin. Periaate on yksinkertainen: nostaa, varastoida, jakaa. Se luo myös käytännön tehtäviä. Jonkun on käytettävä laitteita, tarkasteltava reittiä ja huomattava, kun tukos keskeyttää virtauksen. Kaunis suihkulähde on näkyvä pää paljon vähemmän hohdokas ketju. Tuomioistuin vastaanottaa veden; työntekijät tekevät sen saapumisen mahdolliseksi.",
+  "source_sha256": "4f349c650c1eb7d60a9f58f7cc0c846dfc831ce4ac66c462b7fea52cade47ca8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f8ce8707477ffb01d576953bc6454af79cbc7b190d673bd311f7484ebf6bbf97",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine a worker filling a vessel below the palace level.",
+      "mt_input": "Imagine a worker filling a vessel below the palace level.",
+      "translation": "Kuvittele työntekijä, joka täyttää palatsin tason alapuolella olevan säiliön."
+    },
+    {
+      "source": "Every upward movement takes effort.",
+      "mt_input": "Every upward movement takes effort.",
+      "translation": "Jokainen ylöspäin suuntautuva liike vaatii ponnistelua."
+    },
+    {
+      "source": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+      "mt_input": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+      "translation": "Historiallisessa kuvassa nostomekanismi voi osoittaa, miten ihmisen tai eläimen työ nostaa vettä ennen kuin kanavat kuljettavat sitä eteenpäin."
+    },
+    {
+      "source": "The principle is straightforward: lift, store, distribute.",
+      "mt_input": "The principle is straightforward: lift, store, distribute.",
+      "translation": "Periaate on yksinkertainen: nostaa, varastoida, jakaa."
+    },
+    {
+      "source": "It also creates practical tasks.",
+      "mt_input": "It also creates practical tasks.",
+      "translation": "Se luo myös käytännön tehtäviä."
+    },
+    {
+      "source": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+      "mt_input": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+      "translation": "Jonkun on käytettävä laitteita, tarkasteltava reittiä ja huomattava, kun tukos keskeyttää virtauksen."
+    },
+    {
+      "source": "A beautiful fountain is the visible end of a much less glamorous chain.",
+      "mt_input": "A beautiful fountain is the visible end of a much less glamorous chain.",
+      "translation": "Kaunis suihkulähde on näkyvä pää paljon vähemmän hohdokas ketju."
+    },
+    {
+      "source": "The court receives the water; workers make that arrival possible.",
+      "mt_input": "The court receives the water; workers make that arrival possible.",
+      "translation": "Tuomioistuin vastaanottaa veden; työntekijät tekevät sen saapumisen mahdolliseksi."
+    }
+  ]
+}

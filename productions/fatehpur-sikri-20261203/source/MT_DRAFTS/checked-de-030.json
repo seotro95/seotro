@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Historische Beschreibungen benötigen auch einen Standpunkt. Ein Reisender, der eine vernachlässigte Wohnung findet, kann den Verlust sehr anschaulich beschreiben. Ein anderer Bericht betont möglicherweise Aktivitäten in anderen Teilen des Ortes oder einen kaiserlichen Besuch zu einem anderen Zeitpunkt. Die Wörter verlassen und blühend sind mächtig, aber ihre Subjekte sind wichtig. Sprechen wir von den Wohnungen des Kaisers, Adelshäusern, einem Markt, einem Schrein oder der ganzen Stadt? Stellen Sie sich vor, Sie folgen zweimal derselben Route, einmal durch einen leeren Palastinnenhof und einmal zu den Menschen, die sich in der Moschee versammeln. Die beiden Eindrücke können koexistieren, ohne zwei verschiedene Städte zu beschreiben.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Historische Beschreibungen benötigen auch einen Standpunkt."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "Ein Reisender, der eine vernachlässigte Wohnung findet, kann den Verlust sehr anschaulich beschreiben."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "Ein anderer Bericht betont möglicherweise Aktivitäten in anderen Teilen des Ortes oder einen kaiserlichen Besuch zu einem anderen Zeitpunkt."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "Die Wörter verlassen und blühend sind mächtig, aber ihre Subjekte sind wichtig."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "Sprechen wir von den Wohnungen des Kaisers, Adelshäusern, einem Markt, einem Schrein oder der ganzen Stadt?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Stellen Sie sich vor, Sie folgen zweimal derselben Route, einmal durch einen leeren Palastinnenhof und einmal zu den Menschen, die sich in der Moschee versammeln."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "Die beiden Eindrücke können koexistieren, ohne zwei verschiedene Städte zu beschreiben."
+    }
+  ]
+}

@@ -1,0 +1,2091 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "En smal stenbro slutar ovanför ett tomt rum. Varför leder den till en plattform på en snidad pelare? Utanför står en hel stad av röd sten, byggd för en kejsare vars hov flyttade bort. Det här är Fatehpur Sikri. Den större frågan väntar utanför. Dödde staden när Akbar lämnade, eller har vi förväxlat ett tomt palats med en tom stad? Följ byggnaderna, vattnet och de människor som stannade kvar, och den välbekanta berättelsen börjar förändras.",
+    "source_sha256": "ab6843580ce48a437229993459196da33d56f71ef531de4f8cdca1b450a4b660",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "91461b8b50ed0fc6188fefdd4ca7a0489136947e3713e1a91972e23bd1007ad4",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A narrow stone bridge ends above an empty room.",
+        "mt_input": "A narrow stone bridge ends above an empty room.",
+        "translation": "En smal stenbro slutar ovanför ett tomt rum."
+      },
+      {
+        "source": "Why does it lead to a platform on one carved column?",
+        "mt_input": "Why does it lead to a platform on one carved column?",
+        "translation": "Varför leder den till en plattform på en snidad pelare?"
+      },
+      {
+        "source": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+        "mt_input": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+        "translation": "Utanför står en hel stad av röd sten, byggd för en kejsare vars hov flyttade bort."
+      },
+      {
+        "source": "This is Fatehpur Sikri.",
+        "mt_input": "This is Fatehpur Sikri.",
+        "translation": "Det här är Fatehpur Sikri."
+      },
+      {
+        "source": "The bigger question waits outside.",
+        "mt_input": "The bigger question waits outside.",
+        "translation": "Den större frågan väntar utanför."
+      },
+      {
+        "source": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+        "mt_input": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+        "translation": "Dödde staden när Akbar lämnade, eller har vi förväxlat ett tomt palats med en tom stad?"
+      },
+      {
+        "source": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+        "mt_input": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+        "translation": "Följ byggnaderna, vattnet och de människor som stannade kvar, och den välbekanta berättelsen börjar förändras."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Föreställ dig att du står under den pelaren. Ristade konsoler sträcker sig mot plattformen ovanför huvudet, medan fyra broar förbinder den med hörnen. Gå nu ut. Gårdar, passager, terrasser och den stora moskén ger fortfarande åsen en extraordinär form. Men vår första bestämda vändpunkt är ett datum, inte en kollaps. År 1585 flyttade Akbar sitt hov mot Lahore när den kejserliga uppmärksamheten flyttades mot nordväst. Regeringen rörde sig. Följ gatorna bortom palatset, och den avgången börjar se mindre ut som ett universellt slut.",
+    "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine standing beneath that column.",
+        "mt_input": "Imagine standing beneath that column.",
+        "translation": "Föreställ dig att du står under den pelaren."
+      },
+      {
+        "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+        "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+        "translation": "Ristade konsoler sträcker sig mot plattformen ovanför huvudet, medan fyra broar förbinder den med hörnen."
+      },
+      {
+        "source": "Now walk outside.",
+        "mt_input": "Now walk outside.",
+        "translation": "Gå nu ut."
+      },
+      {
+        "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+        "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+        "translation": "Gårdar, passager, terrasser och den stora moskén ger fortfarande åsen en extraordinär form."
+      },
+      {
+        "source": "But our first firm turning point is a date, not a collapse.",
+        "mt_input": "But our first firm turning point is a date, not a collapse.",
+        "translation": "Men vår första bestämda vändpunkt är ett datum, inte en kollaps."
+      },
+      {
+        "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+        "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+        "translation": "År 1585 flyttade Akbar sitt hov mot Lahore när den kejserliga uppmärksamheten flyttades mot nordväst."
+      },
+      {
+        "source": "The government was moving.",
+        "mt_input": "The government was moving.",
+        "translation": "Regeringen rörde sig."
+      },
+      {
+        "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+        "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+        "translation": "Följ gatorna bortom palatset, och den avgången börjar se mindre ut som ett universellt slut."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Här är den första upptäckten. Avgången stängde inte platsen för senare mogulhärskare. De återvände för tillfälliga vistelser. Det heliga centrumet fortsatte också att locka människor. Vid Shaikh Salim Chishtis grav närmar sig dagens besökare en levande helgedom, inte bara resterna av en utdöd institution. Sätt dessa rörelser bredvid de tomma palatsgårdarna. Olika delar av samma plats har olika historia. En härskare kan sluta använda ett rum medan dyrkan, arbete och vanlig bostad fortsätter någon annanstans. Vi behöver redan en mer exakt betydelse för ordet övergiven.",
+    "source_sha256": "22f202a804cad29f52d42e1c5632d9c8f73632a02bbb72ab3ec47a7a979e5e9b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ca07066f82adf0b85e205e7f8f886be02355cf103d438a60f7b00f15999feeea",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Here is the first discovery.",
+        "mt_input": "Here is the first discovery.",
+        "translation": "Här är den första upptäckten."
+      },
+      {
+        "source": "The departure did not close the place to later Mughal rulers.",
+        "mt_input": "The departure did not close the place to later Mughal rulers.",
+        "translation": "Avgången stängde inte platsen för senare mogulhärskare."
+      },
+      {
+        "source": "They returned for temporary stays.",
+        "mt_input": "They returned for temporary stays.",
+        "translation": "De återvände för tillfälliga vistelser."
+      },
+      {
+        "source": "The sacred centre also continued to draw people.",
+        "mt_input": "The sacred centre also continued to draw people.",
+        "translation": "Det heliga centrumet fortsatte också att locka människor."
+      },
+      {
+        "source": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+        "mt_input": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+        "translation": "Vid Shaikh Salim Chishtis grav närmar sig dagens besökare en levande helgedom, inte bara resterna av en utdöd institution."
+      },
+      {
+        "source": "Put those movements beside the empty palace courts.",
+        "mt_input": "Put those movements beside the empty palace courtyards.",
+        "translation": "Sätt dessa rörelser bredvid de tomma palatsgårdarna."
+      },
+      {
+        "source": "Different parts of the same place have different histories.",
+        "mt_input": "Different parts of the same place have different histories.",
+        "translation": "Olika delar av samma plats har olika historia."
+      },
+      {
+        "source": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+        "mt_input": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+        "translation": "En härskare kan sluta använda ett rum medan dyrkan, arbete och vanlig bostad fortsätter någon annanstans."
+      },
+      {
+        "source": "We already need a more precise meaning for the word abandoned.",
+        "mt_input": "We already need a more precise meaning for the word abandoned.",
+        "translation": "Vi behöver redan en mer exakt betydelse för ordet övergiven."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Titta över åsen från den öppna gården. Stenbyggnaderna dominerar vår syn eftersom de är betydande, minnesvärda och skyddade. Mycket av det dagliga livet behövde mindre imponerande utrymmen: platser att laga mat, lagra förnödenheter, skydd för djur och leverera vatten. Dessa behov förbinder de vackra ytorna till en fungerande bosättning. Enbart de bevarade monumenten kan inte mäta hur många som stannade kvar, eller beskriva alla orsaker till det kejserliga hovets avfärd. Men de ger oss en väg genom problemet. Innan vi frågar varför Akbar lämnade, måste vi förstå varför just denna ås blev värd att bygga på. Titta ner mot det tidigare sjöbassängen.",
+    "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look across the ridge from the open court.",
+        "mt_input": "Look across the ridge from the open courtyard.",
+        "translation": "Titta över åsen från den öppna gården."
+      },
+      {
+        "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+        "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+        "translation": "Stenbyggnaderna dominerar vår syn eftersom de är betydande, minnesvärda och skyddade."
+      },
+      {
+        "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+        "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+        "translation": "Mycket av det dagliga livet behövde mindre imponerande utrymmen: platser att laga mat, lagra förnödenheter, skydd för djur och leverera vatten."
+      },
+      {
+        "source": "Those needs connect the beautiful surfaces to a working settlement.",
+        "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+        "translation": "Dessa behov förbinder de vackra ytorna till en fungerande bosättning."
+      },
+      {
+        "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+        "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+        "translation": "Enbart de bevarade monumenten kan inte mäta hur många som stannade kvar, eller beskriva alla orsaker till det kejserliga hovets avfärd."
+      },
+      {
+        "source": "But they give us a route through the problem.",
+        "mt_input": "But they give us a route through the problem.",
+        "translation": "Men de ger oss en väg genom problemet."
+      },
+      {
+        "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+        "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+        "translation": "Innan vi frågar varför Akbar lämnade, måste vi förstå varför just denna ås blev värd att bygga på."
+      },
+      {
+        "source": "Look down towards the former lake basin.",
+        "mt_input": "Look down towards the former lake basin.",
+        "translation": "Titta ner mot det tidigare sjöbassängen."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Fatehpur Sikri ligger nära Agra i norra Indien. Dess palatsbyggnader upptar en klippig ås bredvid bassängen av en tidigare sjö. Detta var inte tom mark som väntade på en kejsare att uppfinna sin historia. Arkeologiska fynd och äldre lämningar placerar mänsklig verksamhet här långt innan det mogulska hovet anlände. Akbars farfar Babur kände också till Sikri. Den nya staden anslöt sig därmed till ett befintligt landskap av rörelse, bosättning och minne. Åsen erbjöd en befälsposition, men att använda den positionen innebar att föra ett krävande kejserligt hushåll på upphöjd mark.",
+    "source_sha256": "2e5f38752840221fcc1c2b95ad78c6fa559e1b16ec9b39250feb5d2c26551591",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7116824d3c751bcf30898f516f1b4a55898303418663e8f9aa3da989dc56a67b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Fatehpur Sikri stands near Agra in northern India.",
+        "mt_input": "Fatehpur Sikri stands near Agra in northern India.",
+        "translation": "Fatehpur Sikri ligger nära Agra i norra Indien."
+      },
+      {
+        "source": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+        "mt_input": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+        "translation": "Dess palatsbyggnader upptar en klippig ås bredvid bassängen av en tidigare sjö."
+      },
+      {
+        "source": "This was not empty ground waiting for an emperor to invent its history.",
+        "mt_input": "This was not empty ground waiting for an emperor to invent its history.",
+        "translation": "Detta var inte tom mark som väntade på en kejsare att uppfinna sin historia."
+      },
+      {
+        "source": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+        "mt_input": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+        "translation": "Arkeologiska fynd och äldre lämningar placerar mänsklig verksamhet här långt innan det mogulska hovet anlände."
+      },
+      {
+        "source": "Akbar's grandfather Babur also knew Sikri.",
+        "mt_input": "Akbar's grandfather Babur also knew Sikri.",
+        "translation": "Akbars farfar Babur kände också till Sikri."
+      },
+      {
+        "source": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+        "mt_input": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+        "translation": "Den nya staden anslöt sig därmed till ett befintligt landskap av rörelse, bosättning och minne."
+      },
+      {
+        "source": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+        "mt_input": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+        "translation": "Åsen erbjöd en befälsposition, men att använda den positionen innebar att föra ett krävande kejserligt hushåll på upphöjd mark."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "En koppling var personlig och religiös. Akbar vördade sufiläraren Shaikh Salim Chishti, som bodde i Sikri. År 1569 föddes kejsarens son Salim här; han skulle senare regera som Jahangir. Redogörelser för helgonets välsignelse hör till berättelsen om Akbars anknytning till denna plats. Föreställ dig en kejserlig hovbudbärare som klättrar mot bosättningen och bär nyheter som är viktiga för dynastin. En ort kan få politisk tyngd genom sådana sammanslutningar. Att bygga nära helgonet knöt kejsarens framtid till en plats som redan var viktig för andra.",
+    "source_sha256": "f238423b5aed290ac1be01cda3124b75986281b0cb842e86ce56f09579f3d94f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "45ae2fa6d9c6f8887b529e6f0f372f4bfb3f5d4598843aadced5052725131ba8",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1569"
+    ],
+    "numeric_seen": [
+      "1569"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "One connection was personal and religious.",
+        "mt_input": "One connection was personal and religious.",
+        "translation": "En koppling var personlig och religiös."
+      },
+      {
+        "source": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+        "mt_input": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+        "translation": "Akbar vördade sufiläraren Shaikh Salim Chishti, som bodde i Sikri."
+      },
+      {
+        "source": "In fifteen sixty-nine, the emperor's son Salim was born here; he would later rule as Jahangir.",
+        "mt_input": "In 1569, the emperor's son Salim was born here; he would later rule as Jahangir.",
+        "translation": "År 1569 föddes kejsarens son Salim här; han skulle senare regera som Jahangir."
+      },
+      {
+        "source": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+        "mt_input": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+        "translation": "Redogörelser för helgonets välsignelse hör till berättelsen om Akbars anknytning till denna plats."
+      },
+      {
+        "source": "Imagine a court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+        "mt_input": "Imagine an imperial court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+        "translation": "Föreställ dig en kejserlig hovbudbärare som klättrar mot bosättningen och bär nyheter som är viktiga för dynastin."
+      },
+      {
+        "source": "A location can acquire political weight through such associations.",
+        "mt_input": "A location can acquire political weight through such associations.",
+        "translation": "En ort kan få politisk tyngd genom sådana sammanslutningar."
+      },
+      {
+        "source": "Building near the saint linked the emperor's future to a place already important to others.",
+        "mt_input": "Building near the saint linked the emperor's future to a place already important to others.",
+        "translation": "Att bygga nära helgonet knöt kejsarens framtid till en plats som redan var viktig för andra."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Sedan sten började föröka sig. Under det tidiga 1570-talet uppfördes stora religiösa, bostads- och administrativa byggnader på åsen. Den stora församlingsmoskén stod färdig omkring 1571 till 1572. Segern i Gujarat blev också en del av stadens identitet, vilket återspeglas i namnet Fatehpur, segerns stad. Gå genom en byggarbetsplats: klädd sandsten, grova block, verktyg, skugga och vuxna som flyttar material. Den röda färgen binder samman byggnaderna, samtidigt som verket bygger på olika regionala byggnadstraditioner. Ett kejserligt centrum tar fysisk form.",
+    "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1570",
+      "1571",
+      "1572"
+    ],
+    "numeric_seen": [
+      "1570",
+      "1571",
+      "1572"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Then stone began to multiply.",
+        "mt_input": "Then stone began to multiply.",
+        "translation": "Sedan sten började föröka sig."
+      },
+      {
+        "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+        "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+        "translation": "Under det tidiga 1570-talet uppfördes stora religiösa, bostads- och administrativa byggnader på åsen."
+      },
+      {
+        "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+        "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+        "translation": "Den stora församlingsmoskén stod färdig omkring 1571 till 1572."
+      },
+      {
+        "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+        "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+        "translation": "Segern i Gujarat blev också en del av stadens identitet, vilket återspeglas i namnet Fatehpur, segerns stad."
+      },
+      {
+        "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+        "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+        "translation": "Gå genom en byggarbetsplats: klädd sandsten, grova block, verktyg, skugga och vuxna som flyttar material."
+      },
+      {
+        "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+        "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+        "translation": "Den röda färgen binder samman byggnaderna, samtidigt som verket bygger på olika regionala byggnadstraditioner."
+      },
+      {
+        "source": "An imperial centre is taking physical form.",
+        "mt_input": "An imperial centre is taking physical form.",
+        "translation": "Ett kejserligt centrum tar fysisk form."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Den enorma Buland Darwaza gör den ambitionen synlig underifrån. En bred trappa leder upp till den höga entrén och drar besökaren uppåt. Bortom skalan finns ett annat krav: byggnader som faktiskt kan användas. Datum och tolkning av särskilda tillägg behöver noggrann behandling, så porten bör inte bli en bekvämt tidsinställd profetia om kejserliga hovets avgång. Det som är viktigt här är nivåförändringen under dina fötter. Folk kan klättra uppför trapporna. Vatten kan inte klättra med dem. Hur försörjer man ett kejserligt hov ovanför sjön?",
+    "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The enormous Buland Darwaza makes that ambition visible from below.",
+        "mt_input": "The enormous Buland Darwaza makes that ambition visible from below.",
+        "translation": "Den enorma Buland Darwaza gör den ambitionen synlig underifrån."
+      },
+      {
+        "source": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+        "mt_input": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+        "translation": "En bred trappa leder upp till den höga entrén och drar besökaren uppåt."
+      },
+      {
+        "source": "Beyond the scale is another requirement: buildings that can actually be used.",
+        "mt_input": "Beyond the scale is another requirement: buildings that can actually be used.",
+        "translation": "Bortom skalan finns ett annat krav: byggnader som faktiskt kan användas."
+      },
+      {
+        "source": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure.",
+        "mt_input": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the imperial court's departure.",
+        "translation": "Datum och tolkning av särskilda tillägg behöver noggrann behandling, så porten bör inte bli en bekvämt tidsinställd profetia om kejserliga hovets avgång."
+      },
+      {
+        "source": "What matters here is the change of level beneath your feet.",
+        "mt_input": "What matters here is the change of level beneath your feet.",
+        "translation": "Det som är viktigt här är nivåförändringen under dina fötter."
+      },
+      {
+        "source": "People can climb the steps.",
+        "mt_input": "People can climb the steps.",
+        "translation": "Folk kan klättra uppför trapporna."
+      },
+      {
+        "source": "Water cannot climb with them.",
+        "mt_input": "Water cannot climb with them.",
+        "translation": "Vatten kan inte klättra med dem."
+      },
+      {
+        "source": "How do you supply a court above the lake?",
+        "mt_input": "How do you supply an imperial court above the lake?",
+        "translation": "Hur försörjer man ett kejserligt hov ovanför sjön?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Stå bredvid en stenkanal och följ dess lutning med ögat. När vattnet når rätt höjd kan gravitationen styra det mot en destination. Att få det till den höjden är ett annat jobb. Vid Fatehpur Sikri fanns ett nätverk av vattenkällor, förvaringsplatser och distributionsfunktioner som stödde livet på och runt åsen. Landskapet omfattade en sjö som reglerades av barriärer, samt brunnar, stegbrunn och tankar. Dessa var olika sätt att få och hålla vatten. De var inte kopior av en dekorativ pool.",
+    "source_sha256": "1558ac078fe74546cd6a580a7badf85e52fb3c47f1fad6eb76142a01fd1d3202",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "2cd50662abb305a48ca030ee8ace4d8d5d4e32dbea08ac7ca1b8d9bf01753528",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Stand beside a stone channel and follow its slope with your eye.",
+        "mt_input": "Stand beside a stone channel and follow its slope with your eye.",
+        "translation": "Stå bredvid en stenkanal och följ dess lutning med ögat."
+      },
+      {
+        "source": "Once water reaches the right height, gravity can guide it towards a destination.",
+        "mt_input": "Once water reaches the right height, gravity can guide it towards a destination.",
+        "translation": "När vattnet når rätt höjd kan gravitationen styra det mot en destination."
+      },
+      {
+        "source": "Getting it to that height is a different job.",
+        "mt_input": "Getting it to that height is a different job.",
+        "translation": "Att få det till den höjden är ett annat jobb."
+      },
+      {
+        "source": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+        "mt_input": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+        "translation": "Vid Fatehpur Sikri fanns ett nätverk av vattenkällor, förvaringsplatser och distributionsfunktioner som stödde livet på och runt åsen."
+      },
+      {
+        "source": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+        "mt_input": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+        "translation": "Landskapet omfattade en sjö som reglerades av barriärer, samt brunnar, stegbrunn och tankar."
+      },
+      {
+        "source": "These were different ways of obtaining and holding water.",
+        "mt_input": "These were different ways of obtaining and holding water.",
+        "translation": "Dessa var olika sätt att få och hålla vatten."
+      },
+      {
+        "source": "They were not copies of a decorative pool.",
+        "mt_input": "They were not copies of a decorative pool.",
+        "translation": "De var inte kopior av en dekorativ pool."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Tänk dig en arbetare som fyller ett kärl under palatsnivån. Varje uppåtgående rörelse kräver ansträngning. I en historisk illustration kan en lyftmekanism visa hur mänskligt eller djuriskt arbete lyfter vatten innan kanaler bär det vidare. Principen är enkel: lyft, lagra, distribuera. Det skapar också praktiska uppgifter. Någon måste manövrera utrustningen, inspektera rutten och märka när en blockering avbryter flödet. En vacker fontän är den synliga änden av en mycket mindre glamorös kedja. Domstolen tar emot vattnet; arbetare gör denna ankomst möjlig.",
+    "source_sha256": "4f349c650c1eb7d60a9f58f7cc0c846dfc831ce4ac66c462b7fea52cade47ca8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f8ce8707477ffb01d576953bc6454af79cbc7b190d673bd311f7484ebf6bbf97",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine a worker filling a vessel below the palace level.",
+        "mt_input": "Imagine a worker filling a vessel below the palace level.",
+        "translation": "Tänk dig en arbetare som fyller ett kärl under palatsnivån."
+      },
+      {
+        "source": "Every upward movement takes effort.",
+        "mt_input": "Every upward movement takes effort.",
+        "translation": "Varje uppåtgående rörelse kräver ansträngning."
+      },
+      {
+        "source": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+        "mt_input": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+        "translation": "I en historisk illustration kan en lyftmekanism visa hur mänskligt eller djuriskt arbete lyfter vatten innan kanaler bär det vidare."
+      },
+      {
+        "source": "The principle is straightforward: lift, store, distribute.",
+        "mt_input": "The principle is straightforward: lift, store, distribute.",
+        "translation": "Principen är enkel: lyft, lagra, distribuera."
+      },
+      {
+        "source": "It also creates practical tasks.",
+        "mt_input": "It also creates practical tasks.",
+        "translation": "Det skapar också praktiska uppgifter."
+      },
+      {
+        "source": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+        "mt_input": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+        "translation": "Någon måste manövrera utrustningen, inspektera rutten och märka när en blockering avbryter flödet."
+      },
+      {
+        "source": "A beautiful fountain is the visible end of a much less glamorous chain.",
+        "mt_input": "A beautiful fountain is the visible end of a much less glamorous chain.",
+        "translation": "En vacker fontän är den synliga änden av en mycket mindre glamorös kedja."
+      },
+      {
+        "source": "The court receives the water; workers make that arrival possible.",
+        "mt_input": "The court receives the water; workers make that arrival possible.",
+        "translation": "Domstolen tar emot vattnet; arbetare gör denna ankomst möjlig."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "En stegbrunn gör en annan del av systemet påtaglig. Gå ner mot en lägre vattennivå, passera stentrappor istället för att bara titta på ytan ovanifrån. Förvaring, åtkomst och säsongsförändringar blir fysiska upplevelser. På andra ställen kan en tank hålla en reserv medan kanaler förbinder separata utrymmen. Denna stad hade helt klart vattenteknik. Frågan blir hur dessa arrangemang tjänade olika användare, på olika höjder, genom förändringar i utbud och efterfrågan. Nätverket måste fungera, inte bara existera.",
+    "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A stepped well makes another part of the system tangible.",
+        "mt_input": "A stepped well makes another part of the system tangible.",
+        "translation": "En stegbrunn gör en annan del av systemet påtaglig."
+      },
+      {
+        "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+        "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+        "translation": "Gå ner mot en lägre vattennivå, passera stentrappor istället för att bara titta på ytan ovanifrån."
+      },
+      {
+        "source": "Storage, access, and seasonal change become physical experiences.",
+        "mt_input": "Storage, access, and seasonal change become physical experiences.",
+        "translation": "Förvaring, åtkomst och säsongsförändringar blir fysiska upplevelser."
+      },
+      {
+        "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+        "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+        "translation": "På andra ställen kan en tank hålla en reserv medan kanaler förbinder separata utrymmen."
+      },
+      {
+        "source": "This city clearly had water engineering.",
+        "mt_input": "This city clearly had water engineering.",
+        "translation": "Denna stad hade helt klart vattenteknik."
+      },
+      {
+        "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+        "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+        "translation": "Frågan blir hur dessa arrangemang tjänade olika användare, på olika höjder, genom förändringar i utbud och efterfrågan."
+      },
+      {
+        "source": "The network has to perform, not merely exist.",
+        "mt_input": "The network has to perform, not merely exist.",
+        "translation": "Nätverket måste fungera, inte bara existera."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Följ vattnet mot en palatspool. Samma resurs stöder dricka, matlagning, städning, djur, trädgårdar och display. En domstol kan koncentrera många krav inom ett litet område. Bevarade byggnader visar på planering och investeringar, men de mäter inte det vatten som fanns tillgängligt varje dag under 1500-talet. En fungerande brunn idag kan inte avgöra den historiska beräkningen av sig själv. Håll den gränsen bredvid bevisen. Nästa ledtråd är ovan jord: en byggnad som möter det varma landskapet med pelare, skugga och en anmärkningsvärd frånvaro av fasta väggar.",
+    "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "16"
+    ],
+    "numeric_seen": [
+      "1500"
+    ],
+    "numeric_review_required": true,
+    "sentence_pairs": [
+      {
+        "source": "Follow the water towards a palace pool.",
+        "mt_input": "Follow the water towards a palace pool.",
+        "translation": "Följ vattnet mot en palatspool."
+      },
+      {
+        "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+        "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+        "translation": "Samma resurs stöder dricka, matlagning, städning, djur, trädgårdar och display."
+      },
+      {
+        "source": "A court can concentrate many demands within a small area.",
+        "mt_input": "A court can concentrate many demands within a small area.",
+        "translation": "En domstol kan koncentrera många krav inom ett litet område."
+      },
+      {
+        "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+        "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+        "translation": "Bevarade byggnader visar på planering och investeringar, men de mäter inte det vatten som fanns tillgängligt varje dag under 1500-talet."
+      },
+      {
+        "source": "A working well today cannot settle that historical calculation by itself.",
+        "mt_input": "A working well today cannot settle that historical calculation by itself.",
+        "translation": "En fungerande brunn idag kan inte avgöra den historiska beräkningen av sig själv."
+      },
+      {
+        "source": "Keep that limit beside the evidence.",
+        "mt_input": "Keep that limit beside the evidence.",
+        "translation": "Håll den gränsen bredvid bevisen."
+      },
+      {
+        "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+        "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+        "translation": "Nästa ledtråd är ovan jord: en byggnad som möter det varma landskapet med pelare, skugga och en anmärkningsvärd frånvaro av fasta väggar."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Panch Mahal stiger genom fem minskande nivåer. Den öppna sandstensstrukturen ändrar karaktär när blicken rör sig från de breda nedre våningarna mot den lilla paviljongen högst upp. Från gården ser du utrymme mellan stöd snarare än ett massivt inhägnat block. Tänk dig att korsa från den exponerade beläggningen in i den skuggan. Taket avbryter direkt solljus. Öppna sidor tillåter kontakt med rörlig luft. Innan en kunglig invånare tilldelas varje nivå, gör strukturen ett grundläggande arkitektoniskt svar på sin omgivning synlig: komfort har beaktats vid sidan av spektakel.",
+    "source_sha256": "8c0dafe806382a192eadc8c07458c36056e51332734d4cf25b73f0d02a284387",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8f1cbae8b6bb037e59d6514f6107aea6fe456f134da00c712ad2f8ba8d133ac3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The Panch Mahal rises through five diminishing levels.",
+        "mt_input": "The Panch Mahal rises through five diminishing levels.",
+        "translation": "Panch Mahal stiger genom fem minskande nivåer."
+      },
+      {
+        "source": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+        "mt_input": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+        "translation": "Den öppna sandstensstrukturen ändrar karaktär när blicken rör sig från de breda nedre våningarna mot den lilla paviljongen högst upp."
+      },
+      {
+        "source": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+        "mt_input": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+        "translation": "Från gården ser du utrymme mellan stöd snarare än ett massivt inhägnat block."
+      },
+      {
+        "source": "Imagine crossing from the exposed paving into that shade.",
+        "mt_input": "Imagine crossing from the exposed paving into that shade.",
+        "translation": "Tänk dig att korsa från den exponerade beläggningen in i den skuggan."
+      },
+      {
+        "source": "The roof interrupts direct sunlight.",
+        "mt_input": "The roof interrupts direct sunlight.",
+        "translation": "Taket avbryter direkt solljus."
+      },
+      {
+        "source": "Open sides allow contact with moving air.",
+        "mt_input": "Open sides allow contact with moving air.",
+        "translation": "Öppna sidor tillåter kontakt med rörlig luft."
+      },
+      {
+        "source": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+        "mt_input": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+        "translation": "Innan en kunglig invånare tilldelas varje nivå, gör strukturen ett grundläggande arkitektoniskt svar på sin omgivning synlig: komfort har beaktats vid sidan av spektakel."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Titta nu noga på en snidad stöd. Stenen bär tyngd, men den bär också märken av skickligt arbete. Rader av pelare och balkar organiserar våningarna, medan de övre nivåerna blir mindre. Skärmar ockuperade en gång vissa öppningar; byggnadens nuvarande öppenhet är därför inte ett fullständigt fotografi av dess ursprungliga arrangemang. Titta från paviljongen mot angränsande domstolar och privata lägenheter. Rörelse genom dessa förbindelser kunde kontrollera vem som närmade sig, som tittade ut, och som förblev åtskilda. En till synes luftig byggnad hörde fortfarande till en organiserad palatsmiljö med gränser och tillfartsvägar.",
+    "source_sha256": "f05893e78858821aa39765eaf0489ceff33f1b90593b651dbfc387eb521cd682",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4c4fd83953a68c685c5da062f016ce8b4137d6311640d1cc46c4004b6352caa8",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now look closely at one carved support.",
+        "mt_input": "Now look closely at one carved support.",
+        "translation": "Titta nu noga på en snidad stöd."
+      },
+      {
+        "source": "Stone carries weight, but it also carries the marks of skilled work.",
+        "mt_input": "Stone carries weight, but it also carries the marks of skilled work.",
+        "translation": "Stenen bär tyngd, men den bär också märken av skickligt arbete."
+      },
+      {
+        "source": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+        "mt_input": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+        "translation": "Rader av pelare och balkar organiserar våningarna, medan de övre nivåerna blir mindre."
+      },
+      {
+        "source": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+        "mt_input": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+        "translation": "Skärmar ockuperade en gång vissa öppningar; byggnadens nuvarande öppenhet är därför inte ett fullständigt fotografi av dess ursprungliga arrangemang."
+      },
+      {
+        "source": "Look from the pavilion towards neighbouring courts and private apartments.",
+        "mt_input": "Look from the pavilion towards neighbouring courts and private apartments.",
+        "translation": "Titta från paviljongen mot angränsande domstolar och privata lägenheter."
+      },
+      {
+        "source": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+        "mt_input": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+        "translation": "Rörelse genom dessa förbindelser kunde kontrollera vem som närmade sig, som tittade ut, och som förblev åtskilda."
+      },
+      {
+        "source": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+        "mt_input": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+        "translation": "En till synes luftig byggnad hörde fortfarande till en organiserad palatsmiljö med gränser och tillfartsvägar."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "En genomborrad stenskärm erbjuder ett annat sätt att uppleva den miljön. Håll blicken på mönstret när solljuset färdas över marken. Ljuset tränger in genom många små öppningar och skärmen skiljer utrymmen åt utan att bli en helt tom vägg. Vid helgedomen Salim Chishti ger finbearbetad marmor denna teknik ett slående annorlunda utseende än den omgivande sandstenen. Materialen skapar kontrast, men den användbara lektionen är fysisk. Arkitektur kan forma ljus, syn, skugga och rörelse samtidigt. Dekoration är mer än att täcka en yta med dyra detaljer.",
+    "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A pierced stone screen offers another way to experience that environment.",
+        "mt_input": "A pierced stone screen offers another way to experience that environment.",
+        "translation": "En genomborrad stenskärm erbjuder ett annat sätt att uppleva den miljön."
+      },
+      {
+        "source": "Hold your view on the pattern as sunlight travels across the ground.",
+        "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+        "translation": "Håll blicken på mönstret när solljuset färdas över marken."
+      },
+      {
+        "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+        "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+        "translation": "Ljuset tränger in genom många små öppningar och skärmen skiljer utrymmen åt utan att bli en helt tom vägg."
+      },
+      {
+        "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+        "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+        "translation": "Vid helgedomen Salim Chishti ger finbearbetad marmor denna teknik ett slående annorlunda utseende än den omgivande sandstenen."
+      },
+      {
+        "source": "The materials create contrast, but the useful lesson is physical.",
+        "mt_input": "The materials create contrast, but the useful lesson is physical.",
+        "translation": "Materialen skapar kontrast, men den användbara lektionen är fysisk."
+      },
+      {
+        "source": "Architecture can shape light, sight, shade, and movement at once.",
+        "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+        "translation": "Arkitektur kan forma ljus, syn, skugga och rörelse samtidigt."
+      },
+      {
+        "source": "Decoration is doing more than covering a surface with expensive detail.",
+        "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+        "translation": "Dekoration är mer än att täcka en yta med dyra detaljer."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Steg tillbaka mot kanten av det kejserliga hovet. Palatset kombinerar öppna terrasser, skyddade rum, skärmar och gångar istället för att förlita sig på en lösning överallt. Exponering och integritet är båda viktiga här. Den exakta ursprungliga användningen av Panch Mahal är fortfarande omdiskuterad, och senare restaureringar har förändrat dess utseende. Vi bör därför skilja mellan vad dess struktur visar från en fullständig berättelse om alla som använde den. En anslutning leder oss bort från komfort och mot auktoritet. Vem fick närma sig härskaren, och vad fick byggnaden dem att se?",
+    "source_sha256": "14fd32f39ee3dc5bd45f77a9dcdf3b12a2e810952d8a05a0f9ce45c5d6a0c40b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "cdeabb6911b3cd4a835f156029b4b9a59656fc887fb2416951847533a3fcda4c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Step back towards the edge of the court.",
+        "mt_input": "Step back towards the edge of the imperial court.",
+        "translation": "Steg tillbaka mot kanten av det kejserliga hovet."
+      },
+      {
+        "source": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+        "mt_input": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+        "translation": "Palatset kombinerar öppna terrasser, skyddade rum, skärmar och gångar istället för att förlita sig på en lösning överallt."
+      },
+      {
+        "source": "Exposure and privacy both matter here.",
+        "mt_input": "Exposure and privacy both matter here.",
+        "translation": "Exponering och integritet är båda viktiga här."
+      },
+      {
+        "source": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+        "mt_input": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+        "translation": "Den exakta ursprungliga användningen av Panch Mahal är fortfarande omdiskuterad, och senare restaureringar har förändrat dess utseende."
+      },
+      {
+        "source": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+        "mt_input": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+        "translation": "Vi bör därför skilja mellan vad dess struktur visar från en fullständig berättelse om alla som använde den."
+      },
+      {
+        "source": "One connection leads us away from comfort and towards authority.",
+        "mt_input": "One connection leads us away from comfort and towards authority.",
+        "translation": "En anslutning leder oss bort från komfort och mot auktoritet."
+      },
+      {
+        "source": "Who was allowed to approach the ruler, and what did the building make them see?",
+        "mt_input": "Who was allowed to approach the ruler, and what did the building make them see?",
+        "translation": "Vem fick närma sig härskaren, och vad fick byggnaden dem att se?"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "I det offentliga auditoriet ger arkitekturen ett möte en riktning. Människor närmar sig från ett utrymme medan linjalen upptar en position som skiljer sig från dem. Tänk dig att du kommer med en petition. Avståndet du måste korsa, öppningen du tittar mot och de personer som kontrollerar tillträdet hjälper alla till att organisera mötet. Regeringen är inte bara en idé i en kejsares sinne. Det behövs platser där meddelanden når fram, beslut hörs och människor vet var de ska vänta. Sten kan förvandla en skillnad i status till en väg som kroppen måste följa.",
+    "source_sha256": "72d68b41c8829c5beb10bd7881f8207df183656fc1f201d1626e949dcf0798dd",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d8f2f08d03ab40d78190fb82c674e76b0bb7f713373ee0bd17e765347d581260",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In the public audience area, architecture gives a meeting a direction.",
+        "mt_input": "In the public audience area, architecture gives a meeting a direction.",
+        "translation": "I det offentliga auditoriet ger arkitekturen ett möte en riktning."
+      },
+      {
+        "source": "People approach from one space while the ruler occupies a position set apart from them.",
+        "mt_input": "People approach from one space while the ruler occupies a position set apart from them.",
+        "translation": "Människor närmar sig från ett utrymme medan linjalen upptar en position som skiljer sig från dem."
+      },
+      {
+        "source": "Imagine arriving with a petition.",
+        "mt_input": "Imagine arriving with a petition.",
+        "translation": "Tänk dig att du kommer med en petition."
+      },
+      {
+        "source": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+        "mt_input": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+        "translation": "Avståndet du måste korsa, öppningen du tittar mot och de personer som kontrollerar tillträdet hjälper alla till att organisera mötet."
+      },
+      {
+        "source": "Government is not just an idea inside an emperor's mind.",
+        "mt_input": "Government is not just an idea inside an emperor's mind.",
+        "translation": "Regeringen är inte bara en idé i en kejsares sinne."
+      },
+      {
+        "source": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+        "mt_input": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+        "translation": "Det behövs platser där meddelanden når fram, beslut hörs och människor vet var de ska vänta."
+      },
+      {
+        "source": "Stone can turn a difference in status into a route that the body must follow.",
+        "mt_input": "Stone can turn a difference in status into a route that the body must follow.",
+        "translation": "Sten kan förvandla en skillnad i status till en väg som kroppen måste följa."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Återvänd till den fyrkantiga byggnaden med den centrala pelaren. Från utsidan är arrangemanget inuti svårt att förutse. Kommer man över tröskeln dyker plattformen upp ovanför en, bärd av ett rikt utsmyckat kapitel, med smala diagonala broar som sträcker sig mot hörnen. Geometrin riktar uppmärksamheten mot mitten. Även utan att placera en tron där, ger rummet en kraftfull visuell effekt. Dess storlek, anslutningar och omgivande byggnader är bevis att inspektera. En berättelse om vem som stod på varje bro är ett ytterligare steg som kräver mer än en attraktiv arkitektonisk bild.",
+    "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the square building with the central column.",
+        "mt_input": "Return to the square building with the central column.",
+        "translation": "Återvänd till den fyrkantiga byggnaden med den centrala pelaren."
+      },
+      {
+        "source": "From outside, the arrangement inside is difficult to anticipate.",
+        "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+        "translation": "Från utsidan är arrangemanget inuti svårt att förutse."
+      },
+      {
+        "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+        "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+        "translation": "Kommer man över tröskeln dyker plattformen upp ovanför en, bärd av ett rikt utsmyckat kapitel, med smala diagonala broar som sträcker sig mot hörnen."
+      },
+      {
+        "source": "The geometry draws attention to the centre.",
+        "mt_input": "The geometry draws attention to the centre.",
+        "translation": "Geometrin riktar uppmärksamheten mot mitten."
+      },
+      {
+        "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+        "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+        "translation": "Även utan att placera en tron där, ger rummet en kraftfull visuell effekt."
+      },
+      {
+        "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+        "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+        "translation": "Dess storlek, anslutningar och omgivande byggnader är bevis att inspektera."
+      },
+      {
+        "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+        "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+        "translation": "En berättelse om vem som stod på varje bro är ett ytterligare steg som kräver mer än en attraktiv arkitektonisk bild."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Gå nu förbi en bostadsgård som traditionellt förknippas med Jodha Bai, sedan mot byggnaden som populärt förknippas med Birbal. Deras välbekanta namn hjälper besökarna att komma ihåg rutten. De faktiska resterna erbjuder en annan uppsättning ledtrådar: snidade konsoler, balkonger, ingångar, takformer och relationer mellan utrymmen. Föreställ dig en assistent som passerar genom en kontrollerad dörröppning med en täckt bricka. Brickan behöver en destination. Den lilla resan påminner oss om att en bostad var beroende av upprepade rörelser av människor vars namn är mindre synliga än kejsare och rådgivare.",
+    "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+        "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+        "translation": "Gå nu förbi en bostadsgård som traditionellt förknippas med Jodha Bai, sedan mot byggnaden som populärt förknippas med Birbal."
+      },
+      {
+        "source": "Their familiar names help visitors remember the route.",
+        "mt_input": "Their familiar names help visitors remember the route.",
+        "translation": "Deras välbekanta namn hjälper besökarna att komma ihåg rutten."
+      },
+      {
+        "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+        "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+        "translation": "De faktiska resterna erbjuder en annan uppsättning ledtrådar: snidade konsoler, balkonger, ingångar, takformer och relationer mellan utrymmen."
+      },
+      {
+        "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+        "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+        "translation": "Föreställ dig en assistent som passerar genom en kontrollerad dörröppning med en täckt bricka."
+      },
+      {
+        "source": "The tray needs a destination.",
+        "mt_input": "The tray needs a destination.",
+        "translation": "Brickan behöver en destination."
+      },
+      {
+        "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+        "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+        "translation": "Den lilla resan påminner oss om att en bostad var beroende av upprepade rörelser av människor vars namn är mindre synliga än kejsare och rådgivare."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Slottet är därför både en plats för uppvisning och en plats för arbete. Stigar leder besökaren mot vissa utrymmen och bort från andra. Det exakta syftet med den centrala pelaren är fortfarande omtvistat, liksom vissa traditionella associationer med bostäder. Dessa frågor bör inte döljas genom att visa en säker rekonstruktion som om det vore ett dokumenterat faktum. Vi kan fortfarande följa en dokumenterad del av Akbars kejserliga hov: människor samlades för att argumentera om religion, och böcker korsade gränser genom översättning. Nästa viktiga rum kommer man ihåg delvis genom ord och bilder, inte bara genom dess väggar.",
+    "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The palace is therefore both a place of display and a place of work.",
+        "mt_input": "The palace is therefore both a place of display and a place of work.",
+        "translation": "Slottet är därför både en plats för uppvisning och en plats för arbete."
+      },
+      {
+        "source": "Paths guide a visitor towards some spaces and away from others.",
+        "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+        "translation": "Stigar leder besökaren mot vissa utrymmen och bort från andra."
+      },
+      {
+        "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+        "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+        "translation": "Det exakta syftet med den centrala pelaren är fortfarande omtvistat, liksom vissa traditionella associationer med bostäder."
+      },
+      {
+        "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+        "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+        "translation": "Dessa frågor bör inte döljas genom att visa en säker rekonstruktion som om det vore ett dokumenterat faktum."
+      },
+      {
+        "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+        "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+        "translation": "Vi kan fortfarande följa en dokumenterad del av Akbars kejserliga hov: människor samlades för att argumentera om religion, och böcker korsade gränser genom översättning."
+      },
+      {
+        "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+        "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+        "translation": "Nästa viktiga rum kommer man ihåg delvis genom ord och bilder, inte bara genom dess väggar."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "År 1575 grundade Akbar Ibadat Khana, ett hus för gudstjänst, för religiös diskussion. Det som började med muslimska deltagare utvidgades till att inkludera människor från andra traditioner. Tänk dig en kvällssamling av forskare. Någon avslutar ett argument, en annan invänder, och kejsaren ställer en fråga. Röster stiger, frågor avbryter, och linjalen måste bestämma vem som ska höra nästa. Det viktiga är mötet i sig. Människor med konkurrerande förklaringar av världen fördes in i en imperialistisk miljö, där diskussionen också ägde rum inom maktförhållanden.",
+    "source_sha256": "7aabf60a3350040030602c5b19ffc879ad4b10494274031d92e52aa45054e617",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e8388418f5cb271c57281c3ef6de8bc27a06464e134d32eac1d1d200e4818eb7",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1575"
+    ],
+    "numeric_seen": [
+      "1575"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+        "mt_input": "In 1575, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+        "translation": "År 1575 grundade Akbar Ibadat Khana, ett hus för gudstjänst, för religiös diskussion."
+      },
+      {
+        "source": "What began with Muslim participants expanded to include people from other traditions.",
+        "mt_input": "What began with Muslim participants expanded to include people from other traditions.",
+        "translation": "Det som började med muslimska deltagare utvidgades till att inkludera människor från andra traditioner."
+      },
+      {
+        "source": "Imagine an evening gathering of scholars.",
+        "mt_input": "Imagine an evening gathering of scholars.",
+        "translation": "Tänk dig en kvällssamling av forskare."
+      },
+      {
+        "source": "Someone finishes an argument, another objects, and the emperor asks a question.",
+        "mt_input": "Someone finishes an argument, another objects, and the emperor asks a question.",
+        "translation": "Någon avslutar ett argument, en annan invänder, och kejsaren ställer en fråga."
+      },
+      {
+        "source": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+        "mt_input": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+        "translation": "Röster stiger, frågor avbryter, och linjalen måste bestämma vem som ska höra nästa."
+      },
+      {
+        "source": "What matters is the encounter itself.",
+        "mt_input": "What matters is the encounter itself.",
+        "translation": "Det viktiga är mötet i sig."
+      },
+      {
+        "source": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+        "mt_input": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+        "translation": "Människor med konkurrerande förklaringar av världen fördes in i en imperialistisk miljö, där diskussionen också ägde rum inom maktförhållanden."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "En mer specifik ankomst ger berättelsen ett datum. År 1580 nådde den första jesuitmissionen Fatehpur Sikri. Missionärerna förde sina egna förhoppningar och tolkningar, och deras rapporter bevara en annan syn på det kejserliga hovet. Lägg deras skriftliga redogörelser bredvid Mughal krönikor och bevarade bilder. Dessa är olika typer av vittnesbörd, producerade för olika målgrupper. De tillåter oss att fråga vem som talade, vem som lyssnade och vem som beskrev mötet efteråt. Staden blir mer än en samling röda byggnader. Det blir en plats där människor försökte förklara varandra.",
+    "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1580"
+    ],
+    "numeric_seen": [
+      "1580"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A more specific arrival gives the story a date.",
+        "mt_input": "A more specific arrival gives the story a date.",
+        "translation": "En mer specifik ankomst ger berättelsen ett datum."
+      },
+      {
+        "source": "In fifteen eighty, the first Jesuit mission reached Fatehpur Sikri.",
+        "mt_input": "In 1580, the first Jesuit mission reached Fatehpur Sikri.",
+        "translation": "År 1580 nådde den första jesuitmissionen Fatehpur Sikri."
+      },
+      {
+        "source": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the court.",
+        "mt_input": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the imperial court.",
+        "translation": "Missionärerna förde sina egna förhoppningar och tolkningar, och deras rapporter bevara en annan syn på det kejserliga hovet."
+      },
+      {
+        "source": "Put their written accounts beside Mughal chronicles and surviving images.",
+        "mt_input": "Put their written accounts beside Mughal chronicles and surviving images.",
+        "translation": "Lägg deras skriftliga redogörelser bredvid Mughal krönikor och bevarade bilder."
+      },
+      {
+        "source": "These are different kinds of testimony, produced for different audiences.",
+        "mt_input": "These are different kinds of testimony, produced for different audiences.",
+        "translation": "Dessa är olika typer av vittnesbörd, producerade för olika målgrupper."
+      },
+      {
+        "source": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+        "mt_input": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+        "translation": "De tillåter oss att fråga vem som talade, vem som lyssnade och vem som beskrev mötet efteråt."
+      },
+      {
+        "source": "The city becomes more than a collection of red buildings.",
+        "mt_input": "The city becomes more than a collection of red buildings.",
+        "translation": "Staden blir mer än en samling röda byggnader."
+      },
+      {
+        "source": "It becomes a place where people tried to explain one another.",
+        "mt_input": "It becomes a place where people tried to explain one another.",
+        "translation": "Det blir en plats där människor försökte förklara varandra."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Följ sedan ett manuskript in i en tänkt verkstad. En person läser, en annan förklarar och en annan skriver. Akbar beställde en persisk översättning av sanskrit Mahabharata år 1582. Det verket, känt som Razmnama, hörde till en bredare översättnings- och illustrationskultur. En överlevande sida är ett konkret objekt, skapat genom arbete, material, tolkning och beskydd. Dess existens visar på ett organiserat projekt som överskrider en språkgräns. Uppgiften löstes inte genom att placera två böcker bredvid varandra. Människor var tvungna att göra val om hur en text skulle tala på ett annat språk.",
+    "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1582"
+    ],
+    "numeric_seen": [
+      "1582"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Then follow a manuscript into an imagined workshop.",
+        "mt_input": "Then follow a manuscript into an imagined workshop.",
+        "translation": "Följ sedan ett manuskript in i en tänkt verkstad."
+      },
+      {
+        "source": "One person reads, another explains, and another writes.",
+        "mt_input": "One person reads, another explains, and another writes.",
+        "translation": "En person läser, en annan förklarar och en annan skriver."
+      },
+      {
+        "source": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two.",
+        "mt_input": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in 1582.",
+        "translation": "Akbar beställde en persisk översättning av sanskrit Mahabharata år 1582."
+      },
+      {
+        "source": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+        "mt_input": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+        "translation": "Det verket, känt som Razmnama, hörde till en bredare översättnings- och illustrationskultur."
+      },
+      {
+        "source": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+        "mt_input": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+        "translation": "En överlevande sida är ett konkret objekt, skapat genom arbete, material, tolkning och beskydd."
+      },
+      {
+        "source": "Its existence shows an organized project crossing a language boundary.",
+        "mt_input": "Its existence shows an organized project crossing a language boundary.",
+        "translation": "Dess existens visar på ett organiserat projekt som överskrider en språkgräns."
+      },
+      {
+        "source": "The task was not solved by placing two books beside each other.",
+        "mt_input": "The task was not solved by placing two books beside each other.",
+        "translation": "Uppgiften löstes inte genom att placera två böcker bredvid varandra."
+      },
+      {
+        "source": "People had to make choices about how one text would speak in another language.",
+        "mt_input": "People had to make choices about how one text would speak in another language.",
+        "translation": "Människor var tvungna att göra val om hur en text skulle tala på ett annat språk."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Dessa möten avslöjar ambitionerna hos Akbars kejserliga hov och hans princip om fred med alla. De bör inte förvandla kejsarens stad till en enkel bild av modern jämlikhet. Kejserlig auktoritet förblev. Den exakta identifieringen och rekonstruktionen av debattbyggnaden kräver också omsorg; en senare illustration är inte en orörd syn på en kväll. Håll dessa gränser tillsammans. Böckerna och räkenskaperna avslöjar fortfarande ett kejserligt hov som kan samla människor, färdigheter och resurser. Vad händer med den plats som tillhandahåller dem när domstolen flyttar?",
+    "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+        "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+        "translation": "Dessa möten avslöjar ambitionerna hos Akbars kejserliga hov och hans princip om fred med alla."
+      },
+      {
+        "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+        "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+        "translation": "De bör inte förvandla kejsarens stad till en enkel bild av modern jämlikhet."
+      },
+      {
+        "source": "Imperial authority remained.",
+        "mt_input": "Imperial authority remained.",
+        "translation": "Kejserlig auktoritet förblev."
+      },
+      {
+        "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+        "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+        "translation": "Den exakta identifieringen och rekonstruktionen av debattbyggnaden kräver också omsorg; en senare illustration är inte en orörd syn på en kväll."
+      },
+      {
+        "source": "Keep those limits together.",
+        "mt_input": "Keep those limits together.",
+        "translation": "Håll dessa gränser tillsammans."
+      },
+      {
+        "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+        "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+        "translation": "Böckerna och räkenskaperna avslöjar fortfarande ett kejserligt hov som kan samla människor, färdigheter och resurser."
+      },
+      {
+        "source": "What happens to the place supplying them when that court changes location?",
+        "mt_input": "What happens to the place supplying them when that court changes location?",
+        "translation": "Vad händer med den plats som tillhandahåller dem när domstolen flyttar?"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Det avgörande datumet återkommer: 1585. Akbars residens och hov flyttade mot Lahore när nordväst krävde uppmärksamhet. Den politiska geografin hade förändrat det praktiska problemet med att regera. En plats som var användbar för en fas av ett imperiums angelägenheter kunde bli mindre användbar för en annan. Stenstaden kunde inte röra sig, men kejsaren och många av folket som tjänade honom kunde. Föreställ dig en avgång i dagsljus: lastbilar säkrar laster, tjänstemän förbereder papper och djur väntar bredvid packad utrustning. En packad last gör avfärd till arbete som någon måste göra.",
+    "source_sha256": "c09671c9c099f607b64d9294b766802fb5448341395af6e617b0fb59abe3504a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "52d2d3a45971098c590ed0c68445550a48d0d9183f1e3ed64749d9e1b57e3b17",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The decisive date returns: fifteen eighty-five.",
+        "mt_input": "The decisive date returns: 1585.",
+        "translation": "Det avgörande datumet återkommer: 1585."
+      },
+      {
+        "source": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+        "mt_input": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+        "translation": "Akbars residens och hov flyttade mot Lahore när nordväst krävde uppmärksamhet."
+      },
+      {
+        "source": "Political geography had changed the practical problem of ruling.",
+        "mt_input": "Political geography had changed the practical problem of ruling.",
+        "translation": "Den politiska geografin hade förändrat det praktiska problemet med att regera."
+      },
+      {
+        "source": "A location useful for one phase of an empire's affairs could become less useful for another.",
+        "mt_input": "A location useful for one phase of an empire's affairs could become less useful for another.",
+        "translation": "En plats som var användbar för en fas av ett imperiums angelägenheter kunde bli mindre användbar för en annan."
+      },
+      {
+        "source": "The stone city could not move, but the emperor and many of the people serving him could.",
+        "mt_input": "The stone city could not move, but the emperor and many of the people serving him could.",
+        "translation": "Stenstaden kunde inte röra sig, men kejsaren och många av folket som tjänade honom kunde."
+      },
+      {
+        "source": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+        "mt_input": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+        "translation": "Föreställ dig en avgång i dagsljus: lastbilar säkrar laster, tjänstemän förbereder papper och djur väntar bredvid packad utrustning."
+      },
+      {
+        "source": "A packed load turns departure into work that someone has to do.",
+        "mt_input": "A packed load turns departure into work that someone has to do.",
+        "translation": "En packad last gör avfärd till arbete som någon måste göra."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "En resande domstol bär mer än bara bagage. Den behöver mat, konton, korrespondens, skydd, boende och sätt att fatta beslut vid nästa stopp. Personer som betalas för att tillhandahålla dessa saker kan resa med den. Andra människor kan följa de möjligheter som den skapar. Titta nu tillbaka på en innergård efter att rörelsen har passerat. Färre ankomster innebär färre inköp från vissa leverantörer och mindre arbete för vissa tjänsteleverantörer. Det kräver inte att alla invånare lämnar på en gång. En viktig kund har flyttat. Olika hushåll står nu inför olika beslut om att stanna.",
+    "source_sha256": "094dbb085fd16ce15896bacbbaa34a9149c0e13d0533ea3a4584e3aa72f9d386",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ca14bb47c00951c94ce3c12aef60c89d7e4c2b54963e262a7bb8f37278e8c7ff",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A travelling court carries more than luggage.",
+        "mt_input": "A travelling court carries more than luggage.",
+        "translation": "En resande domstol bär mer än bara bagage."
+      },
+      {
+        "source": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+        "mt_input": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+        "translation": "Den behöver mat, konton, korrespondens, skydd, boende och sätt att fatta beslut vid nästa stopp."
+      },
+      {
+        "source": "People paid to provide those things may travel with it.",
+        "mt_input": "People paid to provide those things may travel with it.",
+        "translation": "Personer som betalas för att tillhandahålla dessa saker kan resa med den."
+      },
+      {
+        "source": "Other people may follow the opportunities it creates.",
+        "mt_input": "Other people may follow the opportunities it creates.",
+        "translation": "Andra människor kan följa de möjligheter som den skapar."
+      },
+      {
+        "source": "Now look back at a courtyard after the movement has passed.",
+        "mt_input": "Now look back at a courtyard after the movement has passed.",
+        "translation": "Titta nu tillbaka på en innergård efter att rörelsen har passerat."
+      },
+      {
+        "source": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+        "mt_input": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+        "translation": "Färre ankomster innebär färre inköp från vissa leverantörer och mindre arbete för vissa tjänsteleverantörer."
+      },
+      {
+        "source": "That does not require every inhabitant to leave at once.",
+        "mt_input": "That does not require every inhabitant to leave at once.",
+        "translation": "Det kräver inte att alla invånare lämnar på en gång."
+      },
+      {
+        "source": "An important customer has moved.",
+        "mt_input": "An important customer has moved.",
+        "translation": "En viktig kund har flyttat."
+      },
+      {
+        "source": "Different households now face different decisions about whether to stay.",
+        "mt_input": "Different households now face different decisions about whether to stay.",
+        "translation": "Olika hushåll står nu inför olika beslut om att stanna."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Ett tak ger dessa beslut en materiell konsekvens. Byggnader behöver uppmärksamhet även när deras huvudsakliga användare är frånvarande. Vatten måste ledas bort, ytor repareras och utrymmen hållas användbara. I en illustrerande scen undersöker en arbetare en skadad avloppsöppning medan en intilliggande gård står tyst. Mekanismen är välbekant: en förändrad användning kan förändra underhållet, vilket kan förändra en byggnads skick. Tillämpad på denna stad, föreslår det frågor att undersöka om särskilda utrymmen. Det kräver inte att vi föreställer oss en enda dramatisk natt när alla dörrar var permanent stängda.",
+    "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A roof gives those decisions a material consequence.",
+        "mt_input": "A roof gives those decisions a material consequence.",
+        "translation": "Ett tak ger dessa beslut en materiell konsekvens."
+      },
+      {
+        "source": "Buildings need attention even when their main occupant is absent.",
+        "mt_input": "Buildings need attention even when their main occupant is absent.",
+        "translation": "Byggnader behöver uppmärksamhet även när deras huvudsakliga användare är frånvarande."
+      },
+      {
+        "source": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+        "mt_input": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+        "translation": "Vatten måste ledas bort, ytor repareras och utrymmen hållas användbara."
+      },
+      {
+        "source": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+        "mt_input": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+        "translation": "I en illustrerande scen undersöker en arbetare en skadad avloppsöppning medan en intilliggande gård står tyst."
+      },
+      {
+        "source": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+        "mt_input": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+        "translation": "Mekanismen är välbekant: en förändrad användning kan förändra underhållet, vilket kan förändra en byggnads skick."
+      },
+      {
+        "source": "Applied to this city, it suggests questions to investigate about particular spaces.",
+        "mt_input": "Applied to this city, it suggests questions to investigate about particular spaces.",
+        "translation": "Tillämpad på denna stad, föreslår det frågor att undersöka om särskilda utrymmen."
+      },
+      {
+        "source": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+        "mt_input": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+        "translation": "Det kräver inte att vi föreställer oss en enda dramatisk natt när alla dörrar var permanent stängda."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Rörelsen mot Lahore stöds av den historiska sekvensen. Det innebär en stor politisk förändring; det ger inte en exakt folkmängd för varje stadsdel eller bevisar att vatten inte spelade någon roll i något beslut. Följ varje byggnads senare tillstånd separat. Lyssna sedan på människor som mötte staden efter Akbars avfärd. Deras beskrivningar ger inte alla samma bild. För att förstå denna skillnad måste vi ställa en bedrägligt enkel fråga: vilken del av Fatehpur Sikri såg varje observatör egentligen?",
+    "source_sha256": "f0a86124dfd8fb13f64673be17fff48fb870d8b528972ac2751e90119340502c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bbc78783d4ba05f33887dc613370104ad1fbfcc3ac751b6f14d24ceb83ef2605",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The move towards Lahore is supported by the historical sequence.",
+        "mt_input": "The move towards Lahore is supported by the historical sequence.",
+        "translation": "Rörelsen mot Lahore stöds av den historiska sekvensen."
+      },
+      {
+        "source": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+        "mt_input": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+        "translation": "Det innebär en stor politisk förändring; det ger inte en exakt folkmängd för varje stadsdel eller bevisar att vatten inte spelade någon roll i något beslut."
+      },
+      {
+        "source": "Follow each building's later condition separately.",
+        "mt_input": "Follow each building's later condition separately.",
+        "translation": "Följ varje byggnads senare tillstånd separat."
+      },
+      {
+        "source": "Next, listen to people who encountered the city after Akbar's departure.",
+        "mt_input": "Next, listen to people who encountered the city after Akbar's departure.",
+        "translation": "Lyssna sedan på människor som mötte staden efter Akbars avfärd."
+      },
+      {
+        "source": "Their descriptions do not all produce the same picture.",
+        "mt_input": "Their descriptions do not all produce the same picture.",
+        "translation": "Deras beskrivningar ger inte alla samma bild."
+      },
+      {
+        "source": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+        "mt_input": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+        "translation": "För att förstå denna skillnad måste vi ställa en bedrägligt enkel fråga: vilken del av Fatehpur Sikri såg varje observatör egentligen?"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Titta mot marmorhelgedomen inne i moskéns innergård. Dess besökare ger platsen ett syfte som inte är beroende av en kejsare som håller publik i närheten. Föreställ dig pilgrimer som rör sig tyst genom entrén medan en annan person tar hand om utrymmet. Helgedomen och slottet tillhör ett historiskt landskap, men deras användare kan följa olika rytmer. Detta är den första anledningen till att ett övergivet kungligt rum inte kan stå för hela bosättningen. En religiös destination kan fortsätta att locka rörelse, stöd och arbete efter att en härskares dagliga verksamhet har flyttat någon annanstans.",
+    "source_sha256": "f6fbde001d61c071e5533c972e8f1d05afbac2c4685d6d0f7d02d88849d94c9e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bc442be3df97d1a88d6d30842ca720eb3bbf43622e3b09c7ec4bc2bd8dd68f37",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look towards the marble shrine inside the mosque court.",
+        "mt_input": "Look towards the marble shrine inside the mosque court.",
+        "translation": "Titta mot marmorhelgedomen inne i moskéns innergård."
+      },
+      {
+        "source": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+        "mt_input": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+        "translation": "Dess besökare ger platsen ett syfte som inte är beroende av en kejsare som håller publik i närheten."
+      },
+      {
+        "source": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+        "mt_input": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+        "translation": "Föreställ dig pilgrimer som rör sig tyst genom entrén medan en annan person tar hand om utrymmet."
+      },
+      {
+        "source": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+        "mt_input": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+        "translation": "Helgedomen och slottet tillhör ett historiskt landskap, men deras användare kan följa olika rytmer."
+      },
+      {
+        "source": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+        "mt_input": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+        "translation": "Detta är den första anledningen till att ett övergivet kungligt rum inte kan stå för hela bosättningen."
+      },
+      {
+        "source": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+        "mt_input": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+        "translation": "En religiös destination kan fortsätta att locka rörelse, stöd och arbete efter att en härskares dagliga verksamhet har flyttat någon annanstans."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Historiska beskrivningar kräver också en synvinkel. En resenär som hittar en försummad bostad kan beskriva förlusten mycket levande. En annan berättelse kan betona aktivitet i andra delar av platsen, eller ett kejserligt besök vid ett annat datum. Orden övergiven och blomstrande är kraftfulla, men deras ämnen spelar roll. Talar vi om kejsarens lägenheter, adelshus, en marknad, en helgedom eller den större staden? Tänk dig att följa samma väg två gånger, en gång genom en tom palatsgård och en gång mot människor som samlas vid moskén. De två intrycken kan samexistera utan att beskriva två olika städer.",
+    "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Historical descriptions also require a viewpoint.",
+        "mt_input": "Historical descriptions also require a viewpoint.",
+        "translation": "Historiska beskrivningar kräver också en synvinkel."
+      },
+      {
+        "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+        "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+        "translation": "En resenär som hittar en försummad bostad kan beskriva förlusten mycket levande."
+      },
+      {
+        "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+        "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+        "translation": "En annan berättelse kan betona aktivitet i andra delar av platsen, eller ett kejserligt besök vid ett annat datum."
+      },
+      {
+        "source": "The words deserted and thriving are powerful, but their subjects matter.",
+        "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+        "translation": "Orden övergiven och blomstrande är kraftfulla, men deras ämnen spelar roll."
+      },
+      {
+        "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+        "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+        "translation": "Talar vi om kejsarens lägenheter, adelshus, en marknad, en helgedom eller den större staden?"
+      },
+      {
+        "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+        "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+        "translation": "Tänk dig att följa samma väg två gånger, en gång genom en tom palatsgård och en gång mot människor som samlas vid moskén."
+      },
+      {
+        "source": "The two impressions can coexist without describing two different cities.",
+        "mt_input": "The two impressions can coexist without describing two different cities.",
+        "translation": "De två intrycken kan samexistera utan att beskriva två olika städer."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Senare Mughal härskare återvände till Fatehpur Sikri för tillfällig vistelse. Denna fortsatta användning ger en konkret korrigering till idén om en plats som omedelbart avlägsnats från det kejserliga livet. Det förändrar också hur vi läser den överlevande arkitekturen. En byggnad kan användas, försummas, ändras, repareras och användas igen. Dess historia behöver inte passa en enda nedåtgående linje från prakt till tystnad. Gå förbi en tröskel. Olika besökare kan korsa samma sten vid olika tidpunkter, var och en hittar en plats formad av vad som hände före dem. Dörren finns kvar, dess dagliga roll förändras.",
+    "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+        "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+        "translation": "Senare Mughal härskare återvände till Fatehpur Sikri för tillfällig vistelse."
+      },
+      {
+        "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+        "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+        "translation": "Denna fortsatta användning ger en konkret korrigering till idén om en plats som omedelbart avlägsnats från det kejserliga livet."
+      },
+      {
+        "source": "It also changes how we read the surviving architecture.",
+        "mt_input": "It also changes how we read the surviving architecture.",
+        "translation": "Det förändrar också hur vi läser den överlevande arkitekturen."
+      },
+      {
+        "source": "A building might be used, neglected, altered, repaired, and used again.",
+        "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+        "translation": "En byggnad kan användas, försummas, ändras, repareras och användas igen."
+      },
+      {
+        "source": "Its history need not fit a single downward line from splendour to silence.",
+        "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+        "translation": "Dess historia behöver inte passa en enda nedåtgående linje från prakt till tystnad."
+      },
+      {
+        "source": "Walk past a threshold .",
+        "mt_input": "Walk past a threshold .",
+        "translation": "Gå förbi en tröskel."
+      },
+      {
+        "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+        "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+        "translation": "Olika besökare kan korsa samma sten vid olika tidpunkter, var och en hittar en plats formad av vad som hände före dem."
+      },
+      {
+        "source": "The doorway remains; its daily role changes.",
+        "mt_input": "The doorway remains; its daily role changes.",
+        "translation": "Dörren finns kvar, dess dagliga roll förändras."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "En nutida pilgrim kan inte rekonstruera befolkningen i en 1600-talsstad, och senare kungliga besök betyder inte att det gamla hovets verksamhetsskala fortsatte oförändrad. Dessa är de gränser att hålla ihop. Vad de fastställer är att berättelsen fortsatte efter 1585. Nu behöver vattenförklaringen samma disciplin. Om en modern besökare ser en tom tank, vad bevisar det om året Akbar lämnade? För att testa en kollaps berättelse, måste vi separera existensen av ett vattensystem, dess prestanda, och de beslut som fattas kring det.",
+    "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585",
+      "17"
+    ],
+    "numeric_seen": [
+      "1585",
+      "1600"
+    ],
+    "numeric_review_required": true,
+    "sentence_pairs": [
+      {
+        "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+        "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+        "translation": "En nutida pilgrim kan inte rekonstruera befolkningen i en 1600-talsstad, och senare kungliga besök betyder inte att det gamla hovets verksamhetsskala fortsatte oförändrad."
+      },
+      {
+        "source": "Those are the limits to keep together.",
+        "mt_input": "Those are the limits to keep together.",
+        "translation": "Dessa är de gränser att hålla ihop."
+      },
+      {
+        "source": "What they do establish is that the story continued after fifteen eighty-five.",
+        "mt_input": "What they do establish is that the story continued after 1585.",
+        "translation": "Vad de fastställer är att berättelsen fortsatte efter 1585."
+      },
+      {
+        "source": "Now the water explanation needs the same discipline.",
+        "mt_input": "Now the water explanation needs the same discipline.",
+        "translation": "Nu behöver vattenförklaringen samma disciplin."
+      },
+      {
+        "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+        "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+        "translation": "Om en modern besökare ser en tom tank, vad bevisar det om året Akbar lämnade?"
+      },
+      {
+        "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+        "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+        "translation": "För att testa en kollaps berättelse, måste vi separera existensen av ett vattensystem, dess prestanda, och de beslut som fattas kring det."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Stå ovanför en torr pool idag. Stentrappa ned mot ett golv där vatten en gång stod. Bilden är övertygande eftersom den ser ut som ett svar. Men det nuvarande tillståndet har ett eget datum. Det kan inte automatiskt beskriva det utbud som fanns tillgängligt när det kejserliga hovet lämnade århundraden tidigare. Vår första uppgift är att identifiera vad poolen gjorde, vad som försörjde den och hur dess tillstånd förändrades. Ett dramatiskt tomt bassäng blir användbart bevis endast när det är kopplat till en historisk sekvens. Annars har vi förvandlat ett fotografi till en kalender som det aldrig innehöll.",
+    "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Stand above a dry pool today.",
+        "mt_input": "Stand above a dry pool today.",
+        "translation": "Stå ovanför en torr pool idag."
+      },
+      {
+        "source": "Stone steps descend towards a floor where water once stood.",
+        "mt_input": "Stone steps descend towards a floor where water once stood.",
+        "translation": "Stentrappa ned mot ett golv där vatten en gång stod."
+      },
+      {
+        "source": "The image is persuasive because it looks like an answer.",
+        "mt_input": "The image is persuasive because it looks like an answer.",
+        "translation": "Bilden är övertygande eftersom den ser ut som ett svar."
+      },
+      {
+        "source": "But the present condition has a date of its own.",
+        "mt_input": "But the present condition has a date of its own.",
+        "translation": "Men det nuvarande tillståndet har ett eget datum."
+      },
+      {
+        "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+        "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+        "translation": "Det kan inte automatiskt beskriva det utbud som fanns tillgängligt när det kejserliga hovet lämnade århundraden tidigare."
+      },
+      {
+        "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+        "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+        "translation": "Vår första uppgift är att identifiera vad poolen gjorde, vad som försörjde den och hur dess tillstånd förändrades."
+      },
+      {
+        "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+        "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+        "translation": "Ett dramatiskt tomt bassäng blir användbart bevis endast när det är kopplat till en historisk sekvens."
+      },
+      {
+        "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+        "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+        "translation": "Annars har vi förvandlat ett fotografi till en kalender som det aldrig innehöll."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Sätt nu tre sorters bevis bredvid det bäckenet. Överlevande brunnar, tankar och kanaler visar fysiska arrangemang. Skriftliga beskrivningar kan ge datum, användare eller klagomål. Bevis från olika områden kan visa att en stad inte förändrades överallt på samma sätt. Tänk dig att spåra en kanal över öppen mark med dessa frågor i åtanke. Vart leder det? Vilken nivå tjänar den? Vilket underhåll skulle det behöva? En kanal kopplar samman verkliga platser. Dess svängar, nivåer och utlopp ger sökningen en riktning.",
+    "source_sha256": "2e19729c3972d9c5020d60792c24342ddc212a91aeb912d3cd95e0f6aa43f48a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b3a22ea39c9df8338b553eb4a640c1ef094a5ffbe74ed8b4505ff9d972470137",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now put three kinds of evidence beside that basin.",
+        "mt_input": "Now put three kinds of evidence beside that basin.",
+        "translation": "Sätt nu tre sorters bevis bredvid det bäckenet."
+      },
+      {
+        "source": "Surviving wells, tanks, and channels show physical arrangements.",
+        "mt_input": "Surviving wells, tanks, and channels show physical arrangements.",
+        "translation": "Överlevande brunnar, tankar och kanaler visar fysiska arrangemang."
+      },
+      {
+        "source": "Written descriptions can give dates, users, or complaints.",
+        "mt_input": "Written descriptions can give dates, users, or complaints.",
+        "translation": "Skriftliga beskrivningar kan ge datum, användare eller klagomål."
+      },
+      {
+        "source": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+        "mt_input": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+        "translation": "Bevis från olika områden kan visa att en stad inte förändrades överallt på samma sätt."
+      },
+      {
+        "source": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+        "mt_input": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+        "translation": "Tänk dig att spåra en kanal över öppen mark med dessa frågor i åtanke."
+      },
+      {
+        "source": "Where does it lead?",
+        "mt_input": "Where does it lead?",
+        "translation": "Vart leder det?"
+      },
+      {
+        "source": "Which level does it serve?",
+        "mt_input": "Which level does it serve?",
+        "translation": "Vilken nivå tjänar den?"
+      },
+      {
+        "source": "What maintenance would it need?",
+        "mt_input": "What maintenance would it need?",
+        "translation": "Vilket underhåll skulle det behöva?"
+      },
+      {
+        "source": "A channel connects real places.",
+        "mt_input": "A channel connects real places.",
+        "translation": "En kanal kopplar samman verkliga platser."
+      },
+      {
+        "source": "Its turns, levels, and outlets give the search a direction.",
+        "mt_input": "Its turns, levels, and outlets give the search a direction.",
+        "translation": "Dess svängar, nivåer och utlopp ger sökningen en riktning."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Ett stort vattennät skapar också beroende. Utrustningen måste fungera, lagringen måste hanteras och distributionen behöver människor. Om dessa arrangemang ändras kan en stad uppleva svårigheter även om vissa källor fortfarande är användbara. Omvänt innebär inte förekomsten av ett problem att det orsakade en kejsares förflyttning. Politiska prioriteringar och driftstryck kan verka tillsammans. Tänk på det kejserliga hovet och vattenverket som relaterade system, snarare än rivaliserande svar i en gissningslek. Människorna som flyttar en last uppför en backe och människorna som fattar kejserliga beslut hör hemma i samma historiska undersökning.",
+    "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A large water network also creates dependence.",
+        "mt_input": "A large water network also creates dependence.",
+        "translation": "Ett stort vattennät skapar också beroende."
+      },
+      {
+        "source": "Equipment must work, storage must be managed, and distribution needs people.",
+        "mt_input": "Equipment must work, storage must be managed, and distribution needs people.",
+        "translation": "Utrustningen måste fungera, lagringen måste hanteras och distributionen behöver människor."
+      },
+      {
+        "source": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+        "mt_input": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+        "translation": "Om dessa arrangemang ändras kan en stad uppleva svårigheter även om vissa källor fortfarande är användbara."
+      },
+      {
+        "source": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+        "mt_input": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+        "translation": "Omvänt innebär inte förekomsten av ett problem att det orsakade en kejsares förflyttning."
+      },
+      {
+        "source": "Political priorities and operating pressures can act together.",
+        "mt_input": "Political priorities and operating pressures can act together.",
+        "translation": "Politiska prioriteringar och driftstryck kan verka tillsammans."
+      },
+      {
+        "source": "Think of the court and the waterworks as related systems, rather than rival answers in a guessing game.",
+        "mt_input": "Think of the imperial court and the waterworks as related systems, rather than rival answers in a guessing game.",
+        "translation": "Tänk på det kejserliga hovet och vattenverket som relaterade system, snarare än rivaliserande svar i en gissningslek."
+      },
+      {
+        "source": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+        "mt_input": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+        "translation": "Människorna som flyttar en last uppför en backe och människorna som fattar kejserliga beslut hör hemma i samma historiska undersökning."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Vatten är fortfarande en allvarlig fråga om hur platsen fungerade, men de bevarade strukturerna bevisar varken permanent överflöd eller ett enda avgörande misslyckande 1585. Det exakta bidraget från försörjningsvillkoren kräver bevis som är knutna till den perioden. Den politiska förflyttningen är fastare grund; fullständigt övergivande är ett mycket större krav. Vi kan nu återvända till den smala bron och besvara frågan som startade resan. Det som överlever är inte bara skalet av en misslyckad dröm. Det är en samling utrymmen vars användning förändrades när centrum för kejserlig uppmärksamhet flyttades.",
+    "source_sha256": "b72c8ec48e32463ebb965cecfcb187231b80b000354a73522d10d09723249d9c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a1cdf0b6a5beee035595e35068e2d9ebea1857cedc9044a1e5d7b8e0bf4d0a65",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five.",
+        "mt_input": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in 1585.",
+        "translation": "Vatten är fortfarande en allvarlig fråga om hur platsen fungerade, men de bevarade strukturerna bevisar varken permanent överflöd eller ett enda avgörande misslyckande 1585."
+      },
+      {
+        "source": "The exact contribution of supply conditions needs evidence tied to that period.",
+        "mt_input": "The exact contribution of supply conditions needs evidence tied to that period.",
+        "translation": "Det exakta bidraget från försörjningsvillkoren kräver bevis som är knutna till den perioden."
+      },
+      {
+        "source": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+        "mt_input": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+        "translation": "Den politiska förflyttningen är fastare grund; fullständigt övergivande är ett mycket större krav."
+      },
+      {
+        "source": "We can now return to the narrow bridge and answer the question that started the journey.",
+        "mt_input": "We can now return to the narrow bridge and answer the question that started the journey.",
+        "translation": "Vi kan nu återvända till den smala bron och besvara frågan som startade resan."
+      },
+      {
+        "source": "What survives is not simply the shell of a failed dream.",
+        "mt_input": "What survives is not simply the shell of a failed dream.",
+        "translation": "Det som överlever är inte bara skalet av en misslyckad dröm."
+      },
+      {
+        "source": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+        "mt_input": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+        "translation": "Det är en samling utrymmen vars användning förändrades när centrum för kejserlig uppmärksamhet flyttades."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Tillbaka under den snidade pelaren har bron en annan betydelse. I början verkade det tillhöra en stad med ett enda slut. Nu tillhör den en plats med flera överlappande historier. Rummets ursprungliga funktion inbjuder fortfarande till tolkning, men dess tystnad talar inte längre om för oss att varje gata utanför tystnade med den. Tänk dig en besökare som går över tröskeln idag. Utsikten ramar in plattformen ovanför för att sedan öppna sig mot innergården bortom. En byggnad drar vår uppmärksamhet. Den större frågan ber oss att följa kopplingarna utanför dess väggar.",
+    "source_sha256": "60b1adf9a59f0a1c2242f5cffd175f557eadf2732b82afbbb35bbe2a8538ba7f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "eeb82bb6e415d621b6f9d93a10267cfe85d07beba25ea8cb854d3c2e914c7d5f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Back beneath the carved column, the bridge has a different meaning.",
+        "mt_input": "Back beneath the carved column, the bridge has a different meaning.",
+        "translation": "Tillbaka under den snidade pelaren har bron en annan betydelse."
+      },
+      {
+        "source": "At the start, it seemed to belong to a city with a single ending.",
+        "mt_input": "At the start, it seemed to belong to a city with a single ending.",
+        "translation": "I början verkade det tillhöra en stad med ett enda slut."
+      },
+      {
+        "source": "Now it belongs to a place with several overlapping histories.",
+        "mt_input": "Now it belongs to a place with several overlapping histories.",
+        "translation": "Nu tillhör den en plats med flera överlappande historier."
+      },
+      {
+        "source": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+        "mt_input": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+        "translation": "Rummets ursprungliga funktion inbjuder fortfarande till tolkning, men dess tystnad talar inte längre om för oss att varje gata utanför tystnade med den."
+      },
+      {
+        "source": "Imagine a visitor crossing the threshold today.",
+        "mt_input": "Imagine a visitor crossing the threshold today.",
+        "translation": "Tänk dig en besökare som går över tröskeln idag."
+      },
+      {
+        "source": "The view frames the platform above, then opens towards the courtyard beyond.",
+        "mt_input": "The view frames the platform above, then opens towards the courtyard beyond.",
+        "translation": "Utsikten ramar in plattformen ovanför för att sedan öppna sig mot innergården bortom."
+      },
+      {
+        "source": "One building attracts our attention.",
+        "mt_input": "One building attracts our attention.",
+        "translation": "En byggnad drar vår uppmärksamhet."
+      },
+      {
+        "source": "The larger question asks us to follow the connections outside its walls.",
+        "mt_input": "The larger question asks us to follow the connections outside its walls.",
+        "translation": "Den större frågan ber oss att följa kopplingarna utanför dess väggar."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Akbar byggde ett enastående kejserligt centrum i en äldre bosättning med en mäktig religiös förening. Vattenteknik, skicklig konstruktion, tjänster och administration hjälpte till att stödja dess användning. År 1585 flyttade det kejserliga hovet mot Lahore för imperiets föränderliga angelägenheter. Senare besök och fortsatt religiöst liv visar varför hela platsen inte bör tilldelas ett ögonblick av utrotning. Svaret är en rollförändring med ojämna konsekvenser, inte ett påvisat ögonblick då alla delar av staden slutade fungera. Vi kan förklara så mycket utan att uppfinna en hemlig slutlig order från kejsaren.",
+    "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+        "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+        "translation": "Akbar byggde ett enastående kejserligt centrum i en äldre bosättning med en mäktig religiös förening."
+      },
+      {
+        "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+        "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+        "translation": "Vattenteknik, skicklig konstruktion, tjänster och administration hjälpte till att stödja dess användning."
+      },
+      {
+        "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+        "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+        "translation": "År 1585 flyttade det kejserliga hovet mot Lahore för imperiets föränderliga angelägenheter."
+      },
+      {
+        "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+        "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+        "translation": "Senare besök och fortsatt religiöst liv visar varför hela platsen inte bör tilldelas ett ögonblick av utrotning."
+      },
+      {
+        "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+        "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+        "translation": "Svaret är en rollförändring med ojämna konsekvenser, inte ett påvisat ögonblick då alla delar av staden slutade fungera."
+      },
+      {
+        "source": "We can explain that much without inventing a secret final order from the emperor.",
+        "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+        "translation": "Vi kan förklara så mycket utan att uppfinna en hemlig slutlig order från kejsaren."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Vid den stora porten inbjuder de välbekanta orden om världen som en bro till eftertanke om att gå igenom livet. De behöver inte förutsäga ett övergivet kapital för att förbli mäktiga. I närheten påminner bevarade stensättningar om att utsikten också tillhör senare skötsel, reparation och tolkning. Fatehpur Sikri upptogs på världsarvslistan 1986. Skydd bevarar platser som vi kan inspektera, men våra frågor bör sträcka sig bortom de mest fotogena byggnaderna. Människorna som försörjde, underhöll, besökte och bebodde detta landskap var viktiga vid sidan av den härskare vars namn dominerar dess historia.",
+    "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1986"
+    ],
+    "numeric_seen": [
+      "1986"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+        "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+        "translation": "Vid den stora porten inbjuder de välbekanta orden om världen som en bro till eftertanke om att gå igenom livet."
+      },
+      {
+        "source": "They do not need to predict an abandoned capital to remain powerful.",
+        "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+        "translation": "De behöver inte förutsäga ett övergivet kapital för att förbli mäktiga."
+      },
+      {
+        "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+        "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+        "translation": "I närheten påminner bevarade stensättningar om att utsikten också tillhör senare skötsel, reparation och tolkning."
+      },
+      {
+        "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+        "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+        "translation": "Fatehpur Sikri upptogs på världsarvslistan 1986."
+      },
+      {
+        "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+        "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+        "translation": "Skydd bevarar platser som vi kan inspektera, men våra frågor bör sträcka sig bortom de mest fotogena byggnaderna."
+      },
+      {
+        "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+        "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+        "translation": "Människorna som försörjde, underhöll, besökte och bebodde detta landskap var viktiga vid sidan av den härskare vars namn dominerar dess historia."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Bevisen ger inte varje invånares beslut eller avgör det tillgängliga vattnet i varje säsong. Det ger ett tydligare svar på den centrala frågan: Akbars kejserliga hov lämnade platsen, medan den fortsatte genom olika användningar, senare besök och ett levande heligt centrum. Stenbron leder fortfarande mot sin upphöjda plattform. Utanför når ljuset innergården och vägen mot moskén. Vad vi har återfått är en mer exakt avslutning på en huvudstad, och en mindre fullständig avslutning på en stad. Hur mycket av vardagslivet fortsatte utanför det kejserliga registret?",
+    "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+        "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+        "translation": "Bevisen ger inte varje invånares beslut eller avgör det tillgängliga vattnet i varje säsong."
+      },
+      {
+        "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+        "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+        "translation": "Det ger ett tydligare svar på den centrala frågan: Akbars kejserliga hov lämnade platsen, medan den fortsatte genom olika användningar, senare besök och ett levande heligt centrum."
+      },
+      {
+        "source": "The stone bridge still leads towards its raised platform.",
+        "mt_input": "The stone bridge still leads towards its raised platform.",
+        "translation": "Stenbron leder fortfarande mot sin upphöjda plattform."
+      },
+      {
+        "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+        "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+        "translation": "Utanför når ljuset innergården och vägen mot moskén."
+      },
+      {
+        "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+        "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+        "translation": "Vad vi har återfått är en mer exakt avslutning på en huvudstad, och en mindre fullständig avslutning på en stad."
+      },
+      {
+        "source": "How much everyday life continued outside the imperial record?",
+        "mt_input": "How much everyday life continued outside the imperial record?",
+        "translation": "Hur mycket av vardagslivet fortsatte utanför det kejserliga registret?"
+      }
+    ]
+  }
+]

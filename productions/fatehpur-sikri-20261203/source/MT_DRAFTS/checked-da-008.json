@@ -1,0 +1,55 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Den enorme Buland Darwaza gør denne ambition synlig nedefra. En bred trappe fører op til den høje indgang og trækker den besøgende opad. Ud over størrelsen er der et andet krav: bygninger, der rent faktisk kan bruges. Datoen og fortolkningen af særlige tilføjelser kræver omhyggelig behandling, så porten ikke skulle blive en bekvemt tidsbestemt profeti om kejserhoffets afgang. Det, der betyder noget her, er niveauændringen under dine fødder. Folk kan klatre op ad trapperne. Vand kan ikke klatre med dem. Hvordan forsyner man et kejserligt hof over søen?",
+  "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The enormous Buland Darwaza makes that ambition visible from below.",
+      "mt_input": "The enormous Buland Darwaza makes that ambition visible from below.",
+      "translation": "Den enorme Buland Darwaza gør denne ambition synlig nedefra."
+    },
+    {
+      "source": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+      "mt_input": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+      "translation": "En bred trappe fører op til den høje indgang og trækker den besøgende opad."
+    },
+    {
+      "source": "Beyond the scale is another requirement: buildings that can actually be used.",
+      "mt_input": "Beyond the scale is another requirement: buildings that can actually be used.",
+      "translation": "Ud over størrelsen er der et andet krav: bygninger, der rent faktisk kan bruges."
+    },
+    {
+      "source": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure.",
+      "mt_input": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the imperial court's departure.",
+      "translation": "Datoen og fortolkningen af særlige tilføjelser kræver omhyggelig behandling, så porten ikke skulle blive en bekvemt tidsbestemt profeti om kejserhoffets afgang."
+    },
+    {
+      "source": "What matters here is the change of level beneath your feet.",
+      "mt_input": "What matters here is the change of level beneath your feet.",
+      "translation": "Det, der betyder noget her, er niveauændringen under dine fødder."
+    },
+    {
+      "source": "People can climb the steps.",
+      "mt_input": "People can climb the steps.",
+      "translation": "Folk kan klatre op ad trapperne."
+    },
+    {
+      "source": "Water cannot climb with them.",
+      "mt_input": "Water cannot climb with them.",
+      "translation": "Vand kan ikke klatre med dem."
+    },
+    {
+      "source": "How do you supply a court above the lake?",
+      "mt_input": "How do you supply an imperial court above the lake?",
+      "translation": "Hvordan forsyner man et kejserligt hof over søen?"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Akbar zbudował niezwykłe centrum cesarskie w starszej osadzie o potężnym związku religijnym. Inżynieria wodna, umiejętne budownictwo, usługi i administracja pomogły wesprzeć jego wykorzystanie. W 1585 roku cesarski dwór przeniósł się do Lahore w związku ze zmieniającymi się sprawami imperium. Późniejsze wizyty i kontynuowane życie religijne pokazują, dlaczego całemu miejscu nie należy przypisać jednej chwili zagłady. Odpowiedzią jest zmiana roli z nierównomiernymi konsekwencjami, a nie zademonstrowany moment, kiedy każda część miasta przestała działać. Możemy to wyjaśnić bez wymyślania tajnego ostatecznego rozkazu od cesarza.",
+  "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+      "translation": "Akbar zbudował niezwykłe centrum cesarskie w starszej osadzie o potężnym związku religijnym."
+    },
+    {
+      "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+      "translation": "Inżynieria wodna, umiejętne budownictwo, usługi i administracja pomogły wesprzeć jego wykorzystanie."
+    },
+    {
+      "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+      "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+      "translation": "W 1585 roku cesarski dwór przeniósł się do Lahore w związku ze zmieniającymi się sprawami imperium."
+    },
+    {
+      "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+      "translation": "Późniejsze wizyty i kontynuowane życie religijne pokazują, dlaczego całemu miejscu nie należy przypisać jednej chwili zagłady."
+    },
+    {
+      "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+      "translation": "Odpowiedzią jest zmiana roli z nierównomiernymi konsekwencjami, a nie zademonstrowany moment, kiedy każda część miasta przestała działać."
+    },
+    {
+      "source": "We can explain that much without inventing a secret final order from the emperor.",
+      "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+      "translation": "Możemy to wyjaśnić bez wymyślania tajnego ostatecznego rozkazu od cesarza."
+    }
+  ]
+}

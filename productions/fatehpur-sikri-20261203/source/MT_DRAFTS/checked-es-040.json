@@ -1,0 +1,45 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "La evidencia no da la decisión de cada residente ni establece el agua disponible en cada estación. Da una respuesta más clara a la pregunta central: la corte imperial de Akbar se fue, mientras que el lugar continuó a través de diferentes usos, visitas posteriores y un centro sagrado vivo. El puente de piedra todavía conduce hacia su plataforma elevada. En el exterior, la luz alcanza el patio y la ruta hacia la mezquita. Lo que hemos recuperado es un final más preciso para una capital, y un final menos completo para una ciudad. ¿Cuánta vida cotidiana continuó fuera del registro imperial?",
+  "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+      "translation": "La evidencia no da la decisión de cada residente ni establece el agua disponible en cada estación."
+    },
+    {
+      "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+      "translation": "Da una respuesta más clara a la pregunta central: la corte imperial de Akbar se fue, mientras que el lugar continuó a través de diferentes usos, visitas posteriores y un centro sagrado vivo."
+    },
+    {
+      "source": "The stone bridge still leads towards its raised platform.",
+      "mt_input": "The stone bridge still leads towards its raised platform.",
+      "translation": "El puente de piedra todavía conduce hacia su plataforma elevada."
+    },
+    {
+      "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+      "translation": "En el exterior, la luz alcanza el patio y la ruta hacia la mezquita."
+    },
+    {
+      "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+      "translation": "Lo que hemos recuperado es un final más preciso para una capital, y un final menos completo para una ciudad."
+    },
+    {
+      "source": "How much everyday life continued outside the imperial record?",
+      "mt_input": "How much everyday life continued outside the imperial record?",
+      "translation": "¿Cuánta vida cotidiana continuó fuera del registro imperial?"
+    }
+  ]
+}

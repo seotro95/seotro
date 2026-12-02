@@ -1,0 +1,58 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Dann begann Stein sich zu vermehren. In den frühen 1570er Jahren entstanden auf dem Bergrücken bedeutende religiöse, Wohn- und Verwaltungsgebäude. Die große Gemeindemoschee wurde um 1571 bis 1572 fertiggestellt. Der Sieg in Gujarat wurde auch Teil der Identität der Stadt, was sich im Namen Fatehpur, der Stadt des Sieges, widerspiegelt. Spazieren Sie durch einen Bauhof: Sandstein, raue Blöcke, Werkzeuge, Schatten und Erwachsene, die Material bewegen. Die rote Farbe verbindet die Gebäude miteinander, während das Werk auf verschiedene regionale Bautraditionen zurückgreift. Ein imperiales Zentrum nimmt physische Gestalt an.",
+  "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_seen": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then stone began to multiply.",
+      "mt_input": "Then stone began to multiply.",
+      "translation": "Dann begann Stein sich zu vermehren."
+    },
+    {
+      "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+      "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+      "translation": "In den frühen 1570er Jahren entstanden auf dem Bergrücken bedeutende religiöse, Wohn- und Verwaltungsgebäude."
+    },
+    {
+      "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+      "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+      "translation": "Die große Gemeindemoschee wurde um 1571 bis 1572 fertiggestellt."
+    },
+    {
+      "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "translation": "Der Sieg in Gujarat wurde auch Teil der Identität der Stadt, was sich im Namen Fatehpur, der Stadt des Sieges, widerspiegelt."
+    },
+    {
+      "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "translation": "Spazieren Sie durch einen Bauhof: Sandstein, raue Blöcke, Werkzeuge, Schatten und Erwachsene, die Material bewegen."
+    },
+    {
+      "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "translation": "Die rote Farbe verbindet die Gebäude miteinander, während das Werk auf verschiedene regionale Bautraditionen zurückgreift."
+    },
+    {
+      "source": "An imperial centre is taking physical form.",
+      "mt_input": "An imperial centre is taking physical form.",
+      "translation": "Ein imperiales Zentrum nimmt physische Gestalt an."
+    }
+  ]
+}

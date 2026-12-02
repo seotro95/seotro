@@ -1,0 +1,50 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Een groot waternetwerk creëert ook afhankelijkheid. Apparatuur moet werken, opslag moet worden beheerd en distributie heeft mensen nodig. Als die regelingen veranderen, kan een stad moeilijkheden ondervinden, zelfs als sommige bronnen bruikbaar blijven. Omgekeerd bewijst de aanwezigheid van een probleem niet dat het de verhuizing van een keizer veroorzaakte. Politieke prioriteiten en operationele druk kunnen samenwerken. Denk aan het keizerlijk hof en de waterwerken als gerelateerde systemen, in plaats van rivaliserende antwoorden in een gokspel. De mensen die een lading bergopwaarts verplaatsen en de mensen die keizerlijke beslissingen nemen horen bij hetzelfde historische onderzoek.",
+  "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A large water network also creates dependence.",
+      "mt_input": "A large water network also creates dependence.",
+      "translation": "Een groot waternetwerk creëert ook afhankelijkheid."
+    },
+    {
+      "source": "Equipment must work, storage must be managed, and distribution needs people.",
+      "mt_input": "Equipment must work, storage must be managed, and distribution needs people.",
+      "translation": "Apparatuur moet werken, opslag moet worden beheerd en distributie heeft mensen nodig."
+    },
+    {
+      "source": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+      "mt_input": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+      "translation": "Als die regelingen veranderen, kan een stad moeilijkheden ondervinden, zelfs als sommige bronnen bruikbaar blijven."
+    },
+    {
+      "source": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+      "mt_input": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+      "translation": "Omgekeerd bewijst de aanwezigheid van een probleem niet dat het de verhuizing van een keizer veroorzaakte."
+    },
+    {
+      "source": "Political priorities and operating pressures can act together.",
+      "mt_input": "Political priorities and operating pressures can act together.",
+      "translation": "Politieke prioriteiten en operationele druk kunnen samenwerken."
+    },
+    {
+      "source": "Think of the court and the waterworks as related systems, rather than rival answers in a guessing game.",
+      "mt_input": "Think of the imperial court and the waterworks as related systems, rather than rival answers in a guessing game.",
+      "translation": "Denk aan het keizerlijk hof en de waterwerken als gerelateerde systemen, in plaats van rivaliserende antwoorden in een gokspel."
+    },
+    {
+      "source": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "mt_input": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "translation": "De mensen die een lading bergopwaarts verplaatsen en de mensen die keizerlijke beslissingen nemen horen bij hetzelfde historische onderzoek."
+    }
+  ]
+}

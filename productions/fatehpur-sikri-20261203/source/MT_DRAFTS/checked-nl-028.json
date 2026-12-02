@@ -1,0 +1,45 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "De beweging naar Lahore wordt ondersteund door de historische volgorde. Dat stelt een grote politieke verandering vast; het levert geen exacte bevolkingstelling voor elke wijk op of bewijst dat water geen rol heeft gespeeld in enige beslissing. Volg de latere staat van elk gebouw afzonderlijk. Luister vervolgens naar mensen die de stad tegenkwamen na Akbar's vertrek. Hun beschrijvingen geven niet allemaal hetzelfde beeld. Om dat verschil te begrijpen, moeten we een bedrieglijk eenvoudige vraag stellen: welk deel van Fatehpur Sikri zag elke waarnemer eigenlijk?",
+  "source_sha256": "f0a86124dfd8fb13f64673be17fff48fb870d8b528972ac2751e90119340502c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bbc78783d4ba05f33887dc613370104ad1fbfcc3ac751b6f14d24ceb83ef2605",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The move towards Lahore is supported by the historical sequence.",
+      "mt_input": "The move towards Lahore is supported by the historical sequence.",
+      "translation": "De beweging naar Lahore wordt ondersteund door de historische volgorde."
+    },
+    {
+      "source": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+      "mt_input": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+      "translation": "Dat stelt een grote politieke verandering vast; het levert geen exacte bevolkingstelling voor elke wijk op of bewijst dat water geen rol heeft gespeeld in enige beslissing."
+    },
+    {
+      "source": "Follow each building's later condition separately.",
+      "mt_input": "Follow each building's later condition separately.",
+      "translation": "Volg de latere staat van elk gebouw afzonderlijk."
+    },
+    {
+      "source": "Next, listen to people who encountered the city after Akbar's departure.",
+      "mt_input": "Next, listen to people who encountered the city after Akbar's departure.",
+      "translation": "Luister vervolgens naar mensen die de stad tegenkwamen na Akbar's vertrek."
+    },
+    {
+      "source": "Their descriptions do not all produce the same picture.",
+      "mt_input": "Their descriptions do not all produce the same picture.",
+      "translation": "Hun beschrijvingen geven niet allemaal hetzelfde beeld."
+    },
+    {
+      "source": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+      "mt_input": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+      "translation": "Om dat verschil te begrijpen, moeten we een bedrieglijk eenvoudige vraag stellen: welk deel van Fatehpur Sikri zag elke waarnemer eigenlijk?"
+    }
+  ]
+}

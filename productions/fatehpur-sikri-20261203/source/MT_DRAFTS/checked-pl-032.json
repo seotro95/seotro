@@ -1,0 +1,50 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Współczesny pielgrzym nie jest w stanie odtworzyć populacji XVII-wiecznego miasta, a późniejsze królewskie wizyty nie oznaczają, że skala działalności dawnego dworu pozostała niezmieniona. To są granice, które należy utrzymać razem. To, co ustalają, to fakt, że historia była kontynuowana po 1585 roku. Teraz wyjaśnienie wody wymaga tej samej dyscypliny. Jeśli współczesny odwiedzający zobaczy pusty zbiornik, co to dowodzi o roku, w którym Akbar odszedł? Aby przetestować historię załamania, musimy oddzielić istnienie systemu wodnego, jego wydajność i decyzje podejmowane wokół niego.",
+  "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585",
+    "17"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "translation": "Współczesny pielgrzym nie jest w stanie odtworzyć populacji XVII-wiecznego miasta, a późniejsze królewskie wizyty nie oznaczają, że skala działalności dawnego dworu pozostała niezmieniona."
+    },
+    {
+      "source": "Those are the limits to keep together.",
+      "mt_input": "Those are the limits to keep together.",
+      "translation": "To są granice, które należy utrzymać razem."
+    },
+    {
+      "source": "What they do establish is that the story continued after fifteen eighty-five.",
+      "mt_input": "What they do establish is that the story continued after 1585.",
+      "translation": "To, co ustalają, to fakt, że historia była kontynuowana po 1585 roku."
+    },
+    {
+      "source": "Now the water explanation needs the same discipline.",
+      "mt_input": "Now the water explanation needs the same discipline.",
+      "translation": "Teraz wyjaśnienie wody wymaga tej samej dyscypliny."
+    },
+    {
+      "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "translation": "Jeśli współczesny odwiedzający zobaczy pusty zbiornik, co to dowodzi o roku, w którym Akbar odszedł?"
+    },
+    {
+      "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "translation": "Aby przetestować historię załamania, musimy oddzielić istnienie systemu wodnego, jego wydajność i decyzje podejmowane wokół niego."
+    }
+  ]
+}

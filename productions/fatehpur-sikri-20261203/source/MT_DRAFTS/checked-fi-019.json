@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Kävele nyt perinteisesti Jodha Baihin yhdistetyn asuinpihan ohitse kohti rakennusta, joka on yleisesti yhdistetty Birbaliin. Niiden tutut nimet auttavat vierailijoita muistamaan reitin. Varsinaiset jäännökset tarjoavat toisenlaisia vihjeitä: veistetyt kannattimet, parvekkeet, sisäänkäynnit, katon muodot ja tilojen väliset suhteet. Kuvittele, että henkilökunta kulkee valvotun oven läpi peitetyn tarjottimen kanssa. Tarjotin tarvitsee kohteen. Tämä pieni matka muistuttaa meitä siitä, että asuinpaikka oli riippuvainen sellaisten ihmisten toistuvista liikkeistä, joiden nimet ovat vähemmän näkyviä kuin keisareiden ja neuvonantajien.",
+  "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "translation": "Kävele nyt perinteisesti Jodha Baihin yhdistetyn asuinpihan ohitse kohti rakennusta, joka on yleisesti yhdistetty Birbaliin."
+    },
+    {
+      "source": "Their familiar names help visitors remember the route.",
+      "mt_input": "Their familiar names help visitors remember the route.",
+      "translation": "Niiden tutut nimet auttavat vierailijoita muistamaan reitin."
+    },
+    {
+      "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "translation": "Varsinaiset jäännökset tarjoavat toisenlaisia vihjeitä: veistetyt kannattimet, parvekkeet, sisäänkäynnit, katon muodot ja tilojen väliset suhteet."
+    },
+    {
+      "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "translation": "Kuvittele, että henkilökunta kulkee valvotun oven läpi peitetyn tarjottimen kanssa."
+    },
+    {
+      "source": "The tray needs a destination.",
+      "mt_input": "The tray needs a destination.",
+      "translation": "Tarjotin tarvitsee kohteen."
+    },
+    {
+      "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "translation": "Tämä pieni matka muistuttaa meitä siitä, että asuinpaikka oli riippuvainen sellaisten ihmisten toistuvista liikkeistä, joiden nimet ovat vähemmän näkyviä kuin keisareiden ja neuvonantajien."
+    }
+  ]
+}

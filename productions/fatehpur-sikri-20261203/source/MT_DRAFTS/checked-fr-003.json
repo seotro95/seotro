@@ -1,0 +1,60 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Voici la première découverte. Le départ n'a pas fermé l'endroit aux dirigeants moghols ultérieurs. Ils sont revenus pour des séjours temporaires. Le centre sacré a également continué à attirer les gens. Au tombeau de Shaikh Salim Chishti, les visiteurs d’aujourd’hui s’approchent d’un sanctuaire vivant, pas simplement des vestiges d’une institution éteinte. Mettez ces mouvements à côté des cours vides du palais. Différentes parties du même endroit ont des histoires différentes. Un dirigeant peut cesser d'utiliser une pièce tandis que le culte, le travail et la résidence ordinaire continuent ailleurs. Nous avons déjà besoin d'un sens plus précis pour le mot abandonné.",
+  "source_sha256": "22f202a804cad29f52d42e1c5632d9c8f73632a02bbb72ab3ec47a7a979e5e9b",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ca07066f82adf0b85e205e7f8f886be02355cf103d438a60f7b00f15999feeea",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Here is the first discovery.",
+      "mt_input": "Here is the first discovery.",
+      "translation": "Voici la première découverte."
+    },
+    {
+      "source": "The departure did not close the place to later Mughal rulers.",
+      "mt_input": "The departure did not close the place to later Mughal rulers.",
+      "translation": "Le départ n'a pas fermé l'endroit aux dirigeants moghols ultérieurs."
+    },
+    {
+      "source": "They returned for temporary stays.",
+      "mt_input": "They returned for temporary stays.",
+      "translation": "Ils sont revenus pour des séjours temporaires."
+    },
+    {
+      "source": "The sacred centre also continued to draw people.",
+      "mt_input": "The sacred centre also continued to draw people.",
+      "translation": "Le centre sacré a également continué à attirer les gens."
+    },
+    {
+      "source": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+      "mt_input": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+      "translation": "Au tombeau de Shaikh Salim Chishti, les visiteurs d’aujourd’hui s’approchent d’un sanctuaire vivant, pas simplement des vestiges d’une institution éteinte."
+    },
+    {
+      "source": "Put those movements beside the empty palace courts.",
+      "mt_input": "Put those movements beside the empty palace courtyards.",
+      "translation": "Mettez ces mouvements à côté des cours vides du palais."
+    },
+    {
+      "source": "Different parts of the same place have different histories.",
+      "mt_input": "Different parts of the same place have different histories.",
+      "translation": "Différentes parties du même endroit ont des histoires différentes."
+    },
+    {
+      "source": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+      "mt_input": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+      "translation": "Un dirigeant peut cesser d'utiliser une pièce tandis que le culte, le travail et la résidence ordinaire continuent ailleurs."
+    },
+    {
+      "source": "We already need a more precise meaning for the word abandoned.",
+      "mt_input": "We already need a more precise meaning for the word abandoned.",
+      "translation": "Nous avons déjà besoin d'un sens plus précis pour le mot abandonné."
+    }
+  ]
+}

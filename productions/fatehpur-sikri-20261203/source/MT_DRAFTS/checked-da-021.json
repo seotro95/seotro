@@ -1,0 +1,54 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "I 1575 etablerede Akbar Ibadat Khana, et hus for tilbedelse, til religiøse diskussioner. Det, der begyndte med muslimske deltagere, blev udvidet til at omfatte mennesker fra andre traditioner. Forestil dig en aften samling af lærde. Nogen afslutter et argument, en anden indvendinger, og kejseren stiller et spørgsmål. Stemmer stiger, spørgsmål afbryder, og herskeren skal beslutte, hvem der skal høre næste. Det, der betyder noget, er selve mødet. Mennesker med konkurrerende forklaringer på verden blev bragt ind i en imperial setting, hvor diskussionen også fandt sted inden for magtforhold.",
+  "source_sha256": "7aabf60a3350040030602c5b19ffc879ad4b10494274031d92e52aa45054e617",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e8388418f5cb271c57281c3ef6de8bc27a06464e134d32eac1d1d200e4818eb7",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1575"
+  ],
+  "numeric_seen": [
+    "1575"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+      "mt_input": "In 1575, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+      "translation": "I 1575 etablerede Akbar Ibadat Khana, et hus for tilbedelse, til religiøse diskussioner."
+    },
+    {
+      "source": "What began with Muslim participants expanded to include people from other traditions.",
+      "mt_input": "What began with Muslim participants expanded to include people from other traditions.",
+      "translation": "Det, der begyndte med muslimske deltagere, blev udvidet til at omfatte mennesker fra andre traditioner."
+    },
+    {
+      "source": "Imagine an evening gathering of scholars.",
+      "mt_input": "Imagine an evening gathering of scholars.",
+      "translation": "Forestil dig en aften samling af lærde."
+    },
+    {
+      "source": "Someone finishes an argument, another objects, and the emperor asks a question.",
+      "mt_input": "Someone finishes an argument, another objects, and the emperor asks a question.",
+      "translation": "Nogen afslutter et argument, en anden indvendinger, og kejseren stiller et spørgsmål."
+    },
+    {
+      "source": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+      "mt_input": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+      "translation": "Stemmer stiger, spørgsmål afbryder, og herskeren skal beslutte, hvem der skal høre næste."
+    },
+    {
+      "source": "What matters is the encounter itself.",
+      "mt_input": "What matters is the encounter itself.",
+      "translation": "Det, der betyder noget, er selve mødet."
+    },
+    {
+      "source": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "mt_input": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "translation": "Mennesker med konkurrerende forklaringer på verden blev bragt ind i en imperial setting, hvor diskussionen også fandt sted inden for magtforhold."
+    }
+  ]
+}

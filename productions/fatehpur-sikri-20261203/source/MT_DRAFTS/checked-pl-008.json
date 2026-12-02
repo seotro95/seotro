@@ -1,0 +1,55 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Ogromna Buland Darwaza sprawia, że ta ambicja jest widoczna z dołu. Szerokie schody prowadzą do jego wysokiego wejścia, przyciągając zbliżającego się gościa w górę. Poza skalą jest jeszcze jeden wymóg: budynki, które mogą być faktycznie wykorzystywane. Data i interpretacja poszczególnych dodatków wymagają starannego traktowania, aby brama nie stała się wygodnie zaplanowaną proroctwem odejścia cesarskiego dworu. Liczy się tutaj zmiana poziomu pod twoimi stopami. Ludzie mogą wspinać się po schodach. Woda nie może się z nimi wspinać. W jaki sposób zaopatrujesz cesarski dwór nad jeziorem?",
+  "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The enormous Buland Darwaza makes that ambition visible from below.",
+      "mt_input": "The enormous Buland Darwaza makes that ambition visible from below.",
+      "translation": "Ogromna Buland Darwaza sprawia, że ta ambicja jest widoczna z dołu."
+    },
+    {
+      "source": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+      "mt_input": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+      "translation": "Szerokie schody prowadzą do jego wysokiego wejścia, przyciągając zbliżającego się gościa w górę."
+    },
+    {
+      "source": "Beyond the scale is another requirement: buildings that can actually be used.",
+      "mt_input": "Beyond the scale is another requirement: buildings that can actually be used.",
+      "translation": "Poza skalą jest jeszcze jeden wymóg: budynki, które mogą być faktycznie wykorzystywane."
+    },
+    {
+      "source": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure.",
+      "mt_input": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the imperial court's departure.",
+      "translation": "Data i interpretacja poszczególnych dodatków wymagają starannego traktowania, aby brama nie stała się wygodnie zaplanowaną proroctwem odejścia cesarskiego dworu."
+    },
+    {
+      "source": "What matters here is the change of level beneath your feet.",
+      "mt_input": "What matters here is the change of level beneath your feet.",
+      "translation": "Liczy się tutaj zmiana poziomu pod twoimi stopami."
+    },
+    {
+      "source": "People can climb the steps.",
+      "mt_input": "People can climb the steps.",
+      "translation": "Ludzie mogą wspinać się po schodach."
+    },
+    {
+      "source": "Water cannot climb with them.",
+      "mt_input": "Water cannot climb with them.",
+      "translation": "Woda nie może się z nimi wspinać."
+    },
+    {
+      "source": "How do you supply a court above the lake?",
+      "mt_input": "How do you supply an imperial court above the lake?",
+      "translation": "W jaki sposób zaopatrujesz cesarski dwór nad jeziorem?"
+    }
+  ]
+}

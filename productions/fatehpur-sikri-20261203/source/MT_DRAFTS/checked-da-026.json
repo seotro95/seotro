@@ -1,0 +1,60 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "En omrejsende domstol bærer mere end bagage. Det har brug for mad, regnskaber, korrespondance, beskyttelse, indkvartering og måder at træffe beslutninger på ved næste stop. Folk, der er betalt for at levere disse ting, kan rejse med den. Andre mennesker kan følge de muligheder, det skaber. Se nu tilbage på en gårdsplads efter bevægelsen er gået. Færre ankomster betyder færre indkøb hos nogle leverandører og mindre arbejde for nogle serviceudbydere. Det kræver ikke, at alle indbyggere forlader landet med det samme. En vigtig kunde er flyttet. Forskellige husstande står nu over for forskellige beslutninger om, hvorvidt de skal blive.",
+  "source_sha256": "094dbb085fd16ce15896bacbbaa34a9149c0e13d0533ea3a4584e3aa72f9d386",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ca14bb47c00951c94ce3c12aef60c89d7e4c2b54963e262a7bb8f37278e8c7ff",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A travelling court carries more than luggage.",
+      "mt_input": "A travelling court carries more than luggage.",
+      "translation": "En omrejsende domstol bærer mere end bagage."
+    },
+    {
+      "source": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+      "mt_input": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+      "translation": "Det har brug for mad, regnskaber, korrespondance, beskyttelse, indkvartering og måder at træffe beslutninger på ved næste stop."
+    },
+    {
+      "source": "People paid to provide those things may travel with it.",
+      "mt_input": "People paid to provide those things may travel with it.",
+      "translation": "Folk, der er betalt for at levere disse ting, kan rejse med den."
+    },
+    {
+      "source": "Other people may follow the opportunities it creates.",
+      "mt_input": "Other people may follow the opportunities it creates.",
+      "translation": "Andre mennesker kan følge de muligheder, det skaber."
+    },
+    {
+      "source": "Now look back at a courtyard after the movement has passed.",
+      "mt_input": "Now look back at a courtyard after the movement has passed.",
+      "translation": "Se nu tilbage på en gårdsplads efter bevægelsen er gået."
+    },
+    {
+      "source": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+      "mt_input": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+      "translation": "Færre ankomster betyder færre indkøb hos nogle leverandører og mindre arbejde for nogle serviceudbydere."
+    },
+    {
+      "source": "That does not require every inhabitant to leave at once.",
+      "mt_input": "That does not require every inhabitant to leave at once.",
+      "translation": "Det kræver ikke, at alle indbyggere forlader landet med det samme."
+    },
+    {
+      "source": "An important customer has moved.",
+      "mt_input": "An important customer has moved.",
+      "translation": "En vigtig kunde er flyttet."
+    },
+    {
+      "source": "Different households now face different decisions about whether to stay.",
+      "mt_input": "Different households now face different decisions about whether to stay.",
+      "translation": "Forskellige husstande står nu over for forskellige beslutninger om, hvorvidt de skal blive."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Zet nu drie soorten bewijs naast dat bekken. Overlevende putten, tanks en kanalen tonen fysieke regelingen. Schriftelijke beschrijvingen kunnen data, gebruikers of klachten bevatten. Bewijs uit verschillende gebieden kan aantonen dat een stad niet overal op dezelfde manier veranderde. Stel je voor dat je een kanaal over open terrein trekt terwijl je die vragen in gedachten houdt. Waar leidt het naartoe? Welk niveau bedient het? Welk onderhoud zou het nodig hebben? Een kanaal verbindt echte plaatsen. De bochten, niveaus en uitgangen geven de zoektocht een richting.",
+  "source_sha256": "2e19729c3972d9c5020d60792c24342ddc212a91aeb912d3cd95e0f6aa43f48a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b3a22ea39c9df8338b553eb4a640c1ef094a5ffbe74ed8b4505ff9d972470137",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now put three kinds of evidence beside that basin.",
+      "mt_input": "Now put three kinds of evidence beside that basin.",
+      "translation": "Zet nu drie soorten bewijs naast dat bekken."
+    },
+    {
+      "source": "Surviving wells, tanks, and channels show physical arrangements.",
+      "mt_input": "Surviving wells, tanks, and channels show physical arrangements.",
+      "translation": "Overlevende putten, tanks en kanalen tonen fysieke regelingen."
+    },
+    {
+      "source": "Written descriptions can give dates, users, or complaints.",
+      "mt_input": "Written descriptions can give dates, users, or complaints.",
+      "translation": "Schriftelijke beschrijvingen kunnen data, gebruikers of klachten bevatten."
+    },
+    {
+      "source": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+      "mt_input": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+      "translation": "Bewijs uit verschillende gebieden kan aantonen dat een stad niet overal op dezelfde manier veranderde."
+    },
+    {
+      "source": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+      "mt_input": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+      "translation": "Stel je voor dat je een kanaal over open terrein trekt terwijl je die vragen in gedachten houdt."
+    },
+    {
+      "source": "Where does it lead?",
+      "mt_input": "Where does it lead?",
+      "translation": "Waar leidt het naartoe?"
+    },
+    {
+      "source": "Which level does it serve?",
+      "mt_input": "Which level does it serve?",
+      "translation": "Welk niveau bedient het?"
+    },
+    {
+      "source": "What maintenance would it need?",
+      "mt_input": "What maintenance would it need?",
+      "translation": "Welk onderhoud zou het nodig hebben?"
+    },
+    {
+      "source": "A channel connects real places.",
+      "mt_input": "A channel connects real places.",
+      "translation": "Een kanaal verbindt echte plaatsen."
+    },
+    {
+      "source": "Its turns, levels, and outlets give the search a direction.",
+      "mt_input": "Its turns, levels, and outlets give the search a direction.",
+      "translation": "De bochten, niveaus en uitgangen geven de zoektocht een richting."
+    }
+  ]
+}

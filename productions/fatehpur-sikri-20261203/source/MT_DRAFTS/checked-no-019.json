@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Nå går du forbi en boliggård som tradisjonelt er forbundet med Jodha Bai, deretter mot bygningen som populært er forbundet med Birbal. De kjente navnene hjelper besøkende å huske ruten. De faktiske restene gir et annet sett med ledetråder: utskårne braketter, balkonger, innganger, takformer og forhold mellom rom. Tenk deg en betjent som passerer gjennom en kontrollert døråpning med et dekket brett. Skuffen trenger en destinasjon. Den lille reisen minner oss om at en residens var avhengig av gjentatte bevegelser av mennesker hvis navn er mindre synlige enn keiserne og rådgiverne.",
+  "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "translation": "Nå går du forbi en boliggård som tradisjonelt er forbundet med Jodha Bai, deretter mot bygningen som populært er forbundet med Birbal."
+    },
+    {
+      "source": "Their familiar names help visitors remember the route.",
+      "mt_input": "Their familiar names help visitors remember the route.",
+      "translation": "De kjente navnene hjelper besøkende å huske ruten."
+    },
+    {
+      "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "translation": "De faktiske restene gir et annet sett med ledetråder: utskårne braketter, balkonger, innganger, takformer og forhold mellom rom."
+    },
+    {
+      "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "translation": "Tenk deg en betjent som passerer gjennom en kontrollert døråpning med et dekket brett."
+    },
+    {
+      "source": "The tray needs a destination.",
+      "mt_input": "The tray needs a destination.",
+      "translation": "Skuffen trenger en destinasjon."
+    },
+    {
+      "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "translation": "Den lille reisen minner oss om at en residens var avhengig av gjentatte bevegelser av mennesker hvis navn er mindre synlige enn keiserne og rådgiverne."
+    }
+  ]
+}

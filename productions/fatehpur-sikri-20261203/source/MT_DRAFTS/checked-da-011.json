@@ -1,0 +1,50 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "En trinbrønd gør en anden del af systemet håndgribelig. Stig ned mod en lavere vandstand, passerer stentrin i stedet for kun at se på overfladen ovenfra. Opbevaring, adgang og sæsonudsving bliver fysiske oplevelser. Andre steder kan en tank indeholde en reserve, mens kanaler forbinder separate rum. Denne by havde tydeligvis vandteknik. Spørgsmålet bliver, hvordan disse ordninger tjente forskellige brugere, på forskellige højder, gennem ændringer i udbud og efterspørgsel. Netværket skal fungere, ikke blot eksistere.",
+  "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A stepped well makes another part of the system tangible.",
+      "mt_input": "A stepped well makes another part of the system tangible.",
+      "translation": "En trinbrønd gør en anden del af systemet håndgribelig."
+    },
+    {
+      "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "translation": "Stig ned mod en lavere vandstand, passerer stentrin i stedet for kun at se på overfladen ovenfra."
+    },
+    {
+      "source": "Storage, access, and seasonal change become physical experiences.",
+      "mt_input": "Storage, access, and seasonal change become physical experiences.",
+      "translation": "Opbevaring, adgang og sæsonudsving bliver fysiske oplevelser."
+    },
+    {
+      "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "translation": "Andre steder kan en tank indeholde en reserve, mens kanaler forbinder separate rum."
+    },
+    {
+      "source": "This city clearly had water engineering.",
+      "mt_input": "This city clearly had water engineering.",
+      "translation": "Denne by havde tydeligvis vandteknik."
+    },
+    {
+      "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "translation": "Spørgsmålet bliver, hvordan disse ordninger tjente forskellige brugere, på forskellige højder, gennem ændringer i udbud og efterspørgsel."
+    },
+    {
+      "source": "The network has to perform, not merely exist.",
+      "mt_input": "The network has to perform, not merely exist.",
+      "translation": "Netværket skal fungere, ikke blot eksistere."
+    }
+  ]
+}

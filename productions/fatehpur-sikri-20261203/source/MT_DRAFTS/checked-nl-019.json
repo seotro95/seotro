@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Loop nu langs een residentiële binnenplaats die traditioneel wordt geassocieerd met Jodha Bai, dan naar het gebouw dat in de volksmond wordt geassocieerd met Birbal. Hun vertrouwde namen helpen bezoekers de route te onthouden. De eigenlijke overblijfselen bieden een andere reeks aanwijzingen: gesneden beugels, balkons, ingangen, dakvormen en relaties tussen ruimtes. Stelt u zich een medewerker voor die door een gecontroleerde deuropening gaat met een afgedekt dienblad. De lade heeft een bestemming nodig. Die kleine reis herinnert ons eraan dat een residentie afhankelijk was van herhaalde bewegingen van mensen wier namen minder zichtbaar zijn dan die van keizers en adviseurs.",
+  "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+      "translation": "Loop nu langs een residentiële binnenplaats die traditioneel wordt geassocieerd met Jodha Bai, dan naar het gebouw dat in de volksmond wordt geassocieerd met Birbal."
+    },
+    {
+      "source": "Their familiar names help visitors remember the route.",
+      "mt_input": "Their familiar names help visitors remember the route.",
+      "translation": "Hun vertrouwde namen helpen bezoekers de route te onthouden."
+    },
+    {
+      "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+      "translation": "De eigenlijke overblijfselen bieden een andere reeks aanwijzingen: gesneden beugels, balkons, ingangen, dakvormen en relaties tussen ruimtes."
+    },
+    {
+      "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+      "translation": "Stelt u zich een medewerker voor die door een gecontroleerde deuropening gaat met een afgedekt dienblad."
+    },
+    {
+      "source": "The tray needs a destination.",
+      "mt_input": "The tray needs a destination.",
+      "translation": "De lade heeft een bestemming nodig."
+    },
+    {
+      "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "translation": "Die kleine reis herinnert ons eraan dat een residentie afhankelijk was van herhaalde bewegingen van mensen wier namen minder zichtbaar zijn dan die van keizers en adviseurs."
+    }
+  ]
+}

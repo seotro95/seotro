@@ -1,0 +1,49 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Vatten är fortfarande en allvarlig fråga om hur platsen fungerade, men de bevarade strukturerna bevisar varken permanent överflöd eller ett enda avgörande misslyckande 1585. Det exakta bidraget från försörjningsvillkoren kräver bevis som är knutna till den perioden. Den politiska förflyttningen är fastare grund; fullständigt övergivande är ett mycket större krav. Vi kan nu återvända till den smala bron och besvara frågan som startade resan. Det som överlever är inte bara skalet av en misslyckad dröm. Det är en samling utrymmen vars användning förändrades när centrum för kejserlig uppmärksamhet flyttades.",
+  "source_sha256": "b72c8ec48e32463ebb965cecfcb187231b80b000354a73522d10d09723249d9c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a1cdf0b6a5beee035595e35068e2d9ebea1857cedc9044a1e5d7b8e0bf4d0a65",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five.",
+      "mt_input": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in 1585.",
+      "translation": "Vatten är fortfarande en allvarlig fråga om hur platsen fungerade, men de bevarade strukturerna bevisar varken permanent överflöd eller ett enda avgörande misslyckande 1585."
+    },
+    {
+      "source": "The exact contribution of supply conditions needs evidence tied to that period.",
+      "mt_input": "The exact contribution of supply conditions needs evidence tied to that period.",
+      "translation": "Det exakta bidraget från försörjningsvillkoren kräver bevis som är knutna till den perioden."
+    },
+    {
+      "source": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+      "mt_input": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+      "translation": "Den politiska förflyttningen är fastare grund; fullständigt övergivande är ett mycket större krav."
+    },
+    {
+      "source": "We can now return to the narrow bridge and answer the question that started the journey.",
+      "mt_input": "We can now return to the narrow bridge and answer the question that started the journey.",
+      "translation": "Vi kan nu återvända till den smala bron och besvara frågan som startade resan."
+    },
+    {
+      "source": "What survives is not simply the shell of a failed dream.",
+      "mt_input": "What survives is not simply the shell of a failed dream.",
+      "translation": "Det som överlever är inte bara skalet av en misslyckad dröm."
+    },
+    {
+      "source": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "mt_input": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "translation": "Det är en samling utrymmen vars användning förändrades när centrum för kejserlig uppmärksamhet flyttades."
+    }
+  ]
+}

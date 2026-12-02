@@ -1,0 +1,55 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Forestil dig en arbejder, der fylder et kar under paladsniveauet. Hver opadgående bevægelse kræver en indsats. I en historisk illustration kan en løftemekanisme vise, hvordan menneske- eller dyrearbejde løfter vand, før kanaler bærer det videre. Princippet er ligetil: løft, opbevar, fordel. Det skaber også praktiske opgaver. Nogen skal betjene udstyret, inspicere ruten og lægge mærke til, når en blokering afbryder flowet. Et smukt springvand er den synlige ende af en langt mindre glamourøs kæde. Retten modtager vandet; arbejdere gør denne ankomst mulig.",
+  "source_sha256": "4f349c650c1eb7d60a9f58f7cc0c846dfc831ce4ac66c462b7fea52cade47ca8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f8ce8707477ffb01d576953bc6454af79cbc7b190d673bd311f7484ebf6bbf97",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine a worker filling a vessel below the palace level.",
+      "mt_input": "Imagine a worker filling a vessel below the palace level.",
+      "translation": "Forestil dig en arbejder, der fylder et kar under paladsniveauet."
+    },
+    {
+      "source": "Every upward movement takes effort.",
+      "mt_input": "Every upward movement takes effort.",
+      "translation": "Hver opadgående bevægelse kræver en indsats."
+    },
+    {
+      "source": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+      "mt_input": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+      "translation": "I en historisk illustration kan en løftemekanisme vise, hvordan menneske- eller dyrearbejde løfter vand, før kanaler bærer det videre."
+    },
+    {
+      "source": "The principle is straightforward: lift, store, distribute.",
+      "mt_input": "The principle is straightforward: lift, store, distribute.",
+      "translation": "Princippet er ligetil: løft, opbevar, fordel."
+    },
+    {
+      "source": "It also creates practical tasks.",
+      "mt_input": "It also creates practical tasks.",
+      "translation": "Det skaber også praktiske opgaver."
+    },
+    {
+      "source": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+      "mt_input": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+      "translation": "Nogen skal betjene udstyret, inspicere ruten og lægge mærke til, når en blokering afbryder flowet."
+    },
+    {
+      "source": "A beautiful fountain is the visible end of a much less glamorous chain.",
+      "mt_input": "A beautiful fountain is the visible end of a much less glamorous chain.",
+      "translation": "Et smukt springvand er den synlige ende af en langt mindre glamourøs kæde."
+    },
+    {
+      "source": "The court receives the water; workers make that arrival possible.",
+      "mt_input": "The court receives the water; workers make that arrival possible.",
+      "translation": "Retten modtager vandet; arbejdere gør denne ankomst mulig."
+    }
+  ]
+}

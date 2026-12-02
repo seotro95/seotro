@@ -1,0 +1,59 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "En mere specifik ankomst giver historien en dato. I 1580 nåede den første jesuitiske mission Fatehpur Sikri. Missionærerne medbragte deres egne håb og fortolkninger, og deres rapporter bevarer et andet syn på det kejserlige hof. Sæt deres skriftlige beretninger ved siden af Mogul krøniker og overlevende billeder. Det er forskellige slags vidnesbyrd, produceret til forskellige målgrupper. De giver os mulighed for at spørge, hvem der talte, hvem der lyttede, og hvem der beskrev mødet bagefter. Byen bliver mere end en samling af røde bygninger. Det bliver et sted, hvor folk forsøgte at forklare hinanden.",
+  "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1580"
+  ],
+  "numeric_seen": [
+    "1580"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A more specific arrival gives the story a date.",
+      "mt_input": "A more specific arrival gives the story a date.",
+      "translation": "En mere specifik ankomst giver historien en dato."
+    },
+    {
+      "source": "In fifteen eighty, the first Jesuit mission reached Fatehpur Sikri.",
+      "mt_input": "In 1580, the first Jesuit mission reached Fatehpur Sikri.",
+      "translation": "I 1580 nåede den første jesuitiske mission Fatehpur Sikri."
+    },
+    {
+      "source": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the court.",
+      "mt_input": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the imperial court.",
+      "translation": "Missionærerne medbragte deres egne håb og fortolkninger, og deres rapporter bevarer et andet syn på det kejserlige hof."
+    },
+    {
+      "source": "Put their written accounts beside Mughal chronicles and surviving images.",
+      "mt_input": "Put their written accounts beside Mughal chronicles and surviving images.",
+      "translation": "Sæt deres skriftlige beretninger ved siden af Mogul krøniker og overlevende billeder."
+    },
+    {
+      "source": "These are different kinds of testimony, produced for different audiences.",
+      "mt_input": "These are different kinds of testimony, produced for different audiences.",
+      "translation": "Det er forskellige slags vidnesbyrd, produceret til forskellige målgrupper."
+    },
+    {
+      "source": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+      "mt_input": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+      "translation": "De giver os mulighed for at spørge, hvem der talte, hvem der lyttede, og hvem der beskrev mødet bagefter."
+    },
+    {
+      "source": "The city becomes more than a collection of red buildings.",
+      "mt_input": "The city becomes more than a collection of red buildings.",
+      "translation": "Byen bliver mere end en samling af røde bygninger."
+    },
+    {
+      "source": "It becomes a place where people tried to explain one another.",
+      "mt_input": "It becomes a place where people tried to explain one another.",
+      "translation": "Det bliver et sted, hvor folk forsøgte at forklare hinanden."
+    }
+  ]
+}

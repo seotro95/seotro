@@ -1,0 +1,49 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Woda pozostaje poważnym pytaniem o to, jak funkcjonowało to miejsce, ale zachowane struktury nie dowodzą ani stałej obfitości, ani pojedynczej decydującej porażki w 1585 roku. Dokładny wkład warunków dostaw wymaga dowodów związanych z tym okresem. Przeniesienie polityczne jest mocniejszym fundamentem; całkowite porzucenie jest znacznie większym roszczeniem. Możemy teraz wrócić do wąskiego mostu i odpowiedzieć na pytanie, które rozpoczęło podróż. To, co przetrwało, nie jest po prostu skorupą nieudanego snu. Jest to zbiór przestrzeni, których przeznaczenie zmieniało się wraz z przemieszczaniem się centrum imperialnej uwagi.",
+  "source_sha256": "b72c8ec48e32463ebb965cecfcb187231b80b000354a73522d10d09723249d9c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a1cdf0b6a5beee035595e35068e2d9ebea1857cedc9044a1e5d7b8e0bf4d0a65",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five.",
+      "mt_input": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in 1585.",
+      "translation": "Woda pozostaje poważnym pytaniem o to, jak funkcjonowało to miejsce, ale zachowane struktury nie dowodzą ani stałej obfitości, ani pojedynczej decydującej porażki w 1585 roku."
+    },
+    {
+      "source": "The exact contribution of supply conditions needs evidence tied to that period.",
+      "mt_input": "The exact contribution of supply conditions needs evidence tied to that period.",
+      "translation": "Dokładny wkład warunków dostaw wymaga dowodów związanych z tym okresem."
+    },
+    {
+      "source": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+      "mt_input": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+      "translation": "Przeniesienie polityczne jest mocniejszym fundamentem; całkowite porzucenie jest znacznie większym roszczeniem."
+    },
+    {
+      "source": "We can now return to the narrow bridge and answer the question that started the journey.",
+      "mt_input": "We can now return to the narrow bridge and answer the question that started the journey.",
+      "translation": "Możemy teraz wrócić do wąskiego mostu i odpowiedzieć na pytanie, które rozpoczęło podróż."
+    },
+    {
+      "source": "What survives is not simply the shell of a failed dream.",
+      "mt_input": "What survives is not simply the shell of a failed dream.",
+      "translation": "To, co przetrwało, nie jest po prostu skorupą nieudanego snu."
+    },
+    {
+      "source": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "mt_input": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "translation": "Jest to zbiór przestrzeni, których przeznaczenie zmieniało się wraz z przemieszczaniem się centrum imperialnej uwagi."
+    }
+  ]
+}

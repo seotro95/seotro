@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Ein durchbrochener Steinschirm bietet eine andere Möglichkeit, diese Umgebung zu erleben. Halten Sie Ihren Blick auf das Muster, während das Sonnenlicht über den Boden reist. Das Licht dringt durch viele kleine Öffnungen ein, und der Bildschirm trennt Räume, ohne eine völlig leere Wand zu werden. Beim Schrein von Salim Chishti verleiht fein bearbeiteter Marmor dieser Technik ein auffallend anderes Aussehen als der umliegende Sandstein. Die Materialien schaffen Kontrast, aber die nützliche Lektion ist physisch. Architektur kann Licht, Sicht, Schatten und Bewegung gleichzeitig gestalten. Dekoration bedeutet mehr, als eine Oberfläche mit teuren Details zu bedecken.",
+  "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A pierced stone screen offers another way to experience that environment.",
+      "mt_input": "A pierced stone screen offers another way to experience that environment.",
+      "translation": "Ein durchbrochener Steinschirm bietet eine andere Möglichkeit, diese Umgebung zu erleben."
+    },
+    {
+      "source": "Hold your view on the pattern as sunlight travels across the ground.",
+      "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+      "translation": "Halten Sie Ihren Blick auf das Muster, während das Sonnenlicht über den Boden reist."
+    },
+    {
+      "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+      "translation": "Das Licht dringt durch viele kleine Öffnungen ein, und der Bildschirm trennt Räume, ohne eine völlig leere Wand zu werden."
+    },
+    {
+      "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+      "translation": "Beim Schrein von Salim Chishti verleiht fein bearbeiteter Marmor dieser Technik ein auffallend anderes Aussehen als der umliegende Sandstein."
+    },
+    {
+      "source": "The materials create contrast, but the useful lesson is physical.",
+      "mt_input": "The materials create contrast, but the useful lesson is physical.",
+      "translation": "Die Materialien schaffen Kontrast, aber die nützliche Lektion ist physisch."
+    },
+    {
+      "source": "Architecture can shape light, sight, shade, and movement at once.",
+      "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+      "translation": "Architektur kann Licht, Sicht, Schatten und Bewegung gleichzeitig gestalten."
+    },
+    {
+      "source": "Decoration is doing more than covering a surface with expensive detail.",
+      "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+      "translation": "Dekoration bedeutet mehr, als eine Oberfläche mit teuren Details zu bedecken."
+    }
+  ]
+}

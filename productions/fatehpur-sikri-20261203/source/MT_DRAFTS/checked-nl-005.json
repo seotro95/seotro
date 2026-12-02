@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Fatehpur Sikri staat in de buurt van Agra in Noord-India. De paleisgebouwen bevinden zich op een rotsachtige heuvelrug naast het bekken van een voormalig meer. Dit was geen lege grond die wachtte op een keizer om zijn geschiedenis te verzinnen. Archeologische vondsten en oudere overblijfselen plaatsen menselijke activiteit hier lang voordat het Mogol hof arriveerde. Ook Akbars grootvader Babur kende Sikri. De nieuwe stad sloot zich dus aan bij een bestaand landschap van beweging, nederzetting en herinnering. De heuvelrug bood een commanderende positie, maar het gebruik van die positie betekende dat een veeleisend keizerlijk huishouden op verhoogde grond moest worden gebracht.",
+  "source_sha256": "2e5f38752840221fcc1c2b95ad78c6fa559e1b16ec9b39250feb5d2c26551591",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7116824d3c751bcf30898f516f1b4a55898303418663e8f9aa3da989dc56a67b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Fatehpur Sikri stands near Agra in northern India.",
+      "mt_input": "Fatehpur Sikri stands near Agra in northern India.",
+      "translation": "Fatehpur Sikri staat in de buurt van Agra in Noord-India."
+    },
+    {
+      "source": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+      "mt_input": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+      "translation": "De paleisgebouwen bevinden zich op een rotsachtige heuvelrug naast het bekken van een voormalig meer."
+    },
+    {
+      "source": "This was not empty ground waiting for an emperor to invent its history.",
+      "mt_input": "This was not empty ground waiting for an emperor to invent its history.",
+      "translation": "Dit was geen lege grond die wachtte op een keizer om zijn geschiedenis te verzinnen."
+    },
+    {
+      "source": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+      "mt_input": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+      "translation": "Archeologische vondsten en oudere overblijfselen plaatsen menselijke activiteit hier lang voordat het Mogol hof arriveerde."
+    },
+    {
+      "source": "Akbar's grandfather Babur also knew Sikri.",
+      "mt_input": "Akbar's grandfather Babur also knew Sikri.",
+      "translation": "Ook Akbars grootvader Babur kende Sikri."
+    },
+    {
+      "source": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+      "mt_input": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+      "translation": "De nieuwe stad sloot zich dus aan bij een bestaand landschap van beweging, nederzetting en herinnering."
+    },
+    {
+      "source": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "mt_input": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "translation": "De heuvelrug bood een commanderende positie, maar het gebruik van die positie betekende dat een veeleisend keizerlijk huishouden op verhoogde grond moest worden gebracht."
+    }
+  ]
+}

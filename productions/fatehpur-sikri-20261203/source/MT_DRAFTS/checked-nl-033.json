@@ -1,0 +1,55 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Sta vandaag boven een droog zwembad. Stenen treden dalen af naar een vloer waar ooit water stond. Het beeld is overtuigend omdat het lijkt op een antwoord. Maar de huidige toestand heeft een eigen datum. Het kan niet automatisch het aanbod beschrijven dat beschikbaar was toen het keizerlijke hof eeuwen eerder vertrok. Onze eerste taak is om te identificeren wat het zwembad deed, wat het bevoorraadde en hoe de toestand ervan veranderde. Een dramatisch leeg bassin wordt pas bruikbaar bewijs als het verbonden is met een historische opeenvolging. Anders hebben we een foto veranderd in een kalender die het nooit bevatte.",
+  "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Stand above a dry pool today.",
+      "mt_input": "Stand above a dry pool today.",
+      "translation": "Sta vandaag boven een droog zwembad."
+    },
+    {
+      "source": "Stone steps descend towards a floor where water once stood.",
+      "mt_input": "Stone steps descend towards a floor where water once stood.",
+      "translation": "Stenen treden dalen af naar een vloer waar ooit water stond."
+    },
+    {
+      "source": "The image is persuasive because it looks like an answer.",
+      "mt_input": "The image is persuasive because it looks like an answer.",
+      "translation": "Het beeld is overtuigend omdat het lijkt op een antwoord."
+    },
+    {
+      "source": "But the present condition has a date of its own.",
+      "mt_input": "But the present condition has a date of its own.",
+      "translation": "Maar de huidige toestand heeft een eigen datum."
+    },
+    {
+      "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+      "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+      "translation": "Het kan niet automatisch het aanbod beschrijven dat beschikbaar was toen het keizerlijke hof eeuwen eerder vertrok."
+    },
+    {
+      "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "translation": "Onze eerste taak is om te identificeren wat het zwembad deed, wat het bevoorraadde en hoe de toestand ervan veranderde."
+    },
+    {
+      "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "translation": "Een dramatisch leeg bassin wordt pas bruikbaar bewijs als het verbonden is met een historische opeenvolging."
+    },
+    {
+      "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "translation": "Anders hebben we een foto veranderd in een kalender die het nooit bevatte."
+    }
+  ]
+}

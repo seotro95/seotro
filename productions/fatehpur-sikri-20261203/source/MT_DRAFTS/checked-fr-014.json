@@ -1,0 +1,50 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Maintenant, regardez de près un support sculpté. La pierre porte du poids, mais elle porte aussi les marques d’un travail habile. Des rangées de colonnes et de poutres organisent les étages, tandis que les niveaux supérieurs deviennent plus petits. Des écrans occupaient autrefois certaines ouvertures; l'ouverture actuelle du bâtiment n'est donc pas une photographie complète de son agencement original. Regardez du pavillon vers les tribunaux voisins et les appartements privés. Le mouvement à travers ces connexions pouvait contrôler qui s'approchait, qui regardait et qui restait à l'écart. Un bâtiment apparemment aéré appartenait encore à un environnement de palais organisé avec des limites et des voies d'accès.",
+  "source_sha256": "f05893e78858821aa39765eaf0489ceff33f1b90593b651dbfc387eb521cd682",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4c4fd83953a68c685c5da062f016ce8b4137d6311640d1cc46c4004b6352caa8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now look closely at one carved support.",
+      "mt_input": "Now look closely at one carved support.",
+      "translation": "Maintenant, regardez de près un support sculpté."
+    },
+    {
+      "source": "Stone carries weight, but it also carries the marks of skilled work.",
+      "mt_input": "Stone carries weight, but it also carries the marks of skilled work.",
+      "translation": "La pierre porte du poids, mais elle porte aussi les marques d’un travail habile."
+    },
+    {
+      "source": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+      "mt_input": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+      "translation": "Des rangées de colonnes et de poutres organisent les étages, tandis que les niveaux supérieurs deviennent plus petits."
+    },
+    {
+      "source": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+      "mt_input": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+      "translation": "Des écrans occupaient autrefois certaines ouvertures; l'ouverture actuelle du bâtiment n'est donc pas une photographie complète de son agencement original."
+    },
+    {
+      "source": "Look from the pavilion towards neighbouring courts and private apartments.",
+      "mt_input": "Look from the pavilion towards neighbouring courts and private apartments.",
+      "translation": "Regardez du pavillon vers les tribunaux voisins et les appartements privés."
+    },
+    {
+      "source": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+      "mt_input": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+      "translation": "Le mouvement à travers ces connexions pouvait contrôler qui s'approchait, qui regardait et qui restait à l'écart."
+    },
+    {
+      "source": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+      "mt_input": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+      "translation": "Un bâtiment apparemment aéré appartenait encore à un environnement de palais organisé avec des limites et des voies d'accès."
+    }
+  ]
+}

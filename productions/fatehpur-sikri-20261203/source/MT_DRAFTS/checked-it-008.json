@@ -1,0 +1,55 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "L'enorme Buland Darwaza rende questa ambizione visibile dal basso. Un’ampia scalinata conduce verso l’alto ingresso, attirando verso l’alto il visitatore che si avvicina. Al di là della scala c’è un altro requisito: edifici che possono essere effettivamente utilizzati. La data e l'interpretazione di particolari aggiunte hanno bisogno di un trattamento attento, in modo che il portale non debba diventare una profezia opportunamente tempestiva della partenza della corte imperiale. Ciò che conta qui è il cambiamento di livello sotto i tuoi piedi. Le persone possono salire i gradini. L'acqua non può arrampicarsi con loro. Come si rifornisce una corte imperiale sopra il lago?",
+  "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The enormous Buland Darwaza makes that ambition visible from below.",
+      "mt_input": "The enormous Buland Darwaza makes that ambition visible from below.",
+      "translation": "L'enorme Buland Darwaza rende questa ambizione visibile dal basso."
+    },
+    {
+      "source": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+      "mt_input": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+      "translation": "Un’ampia scalinata conduce verso l’alto ingresso, attirando verso l’alto il visitatore che si avvicina."
+    },
+    {
+      "source": "Beyond the scale is another requirement: buildings that can actually be used.",
+      "mt_input": "Beyond the scale is another requirement: buildings that can actually be used.",
+      "translation": "Al di là della scala c’è un altro requisito: edifici che possono essere effettivamente utilizzati."
+    },
+    {
+      "source": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure.",
+      "mt_input": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the imperial court's departure.",
+      "translation": "La data e l'interpretazione di particolari aggiunte hanno bisogno di un trattamento attento, in modo che il portale non debba diventare una profezia opportunamente tempestiva della partenza della corte imperiale."
+    },
+    {
+      "source": "What matters here is the change of level beneath your feet.",
+      "mt_input": "What matters here is the change of level beneath your feet.",
+      "translation": "Ciò che conta qui è il cambiamento di livello sotto i tuoi piedi."
+    },
+    {
+      "source": "People can climb the steps.",
+      "mt_input": "People can climb the steps.",
+      "translation": "Le persone possono salire i gradini."
+    },
+    {
+      "source": "Water cannot climb with them.",
+      "mt_input": "Water cannot climb with them.",
+      "translation": "L'acqua non può arrampicarsi con loro."
+    },
+    {
+      "source": "How do you supply a court above the lake?",
+      "mt_input": "How do you supply an imperial court above the lake?",
+      "translation": "Come si rifornisce una corte imperiale sopra il lago?"
+    }
+  ]
+}

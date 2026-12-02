@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Stellen Sie sich neben einen Steinkanal und folgen Sie seinem Hang mit dem Auge. Sobald das Wasser die richtige Höhe erreicht hat, kann die Schwerkraft es zu einem Ziel führen. Es auf diese Höhe zu bringen ist eine andere Aufgabe. Bei Fatehpur Sikri unterstützte ein Netzwerk von Wasserquellen, Speicherplätzen und Verteilungsfunktionen das Leben auf und um den Bergrücken. Die Landschaft umfasste einen durch Barrieren geregelten See sowie Brunnen, Stufenbrunnen und Tanks. Das waren unterschiedliche Wege, Wasser zu gewinnen und zu halten. Sie waren keine Kopien eines dekorativen Pools.",
+  "source_sha256": "1558ac078fe74546cd6a580a7badf85e52fb3c47f1fad6eb76142a01fd1d3202",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2cd50662abb305a48ca030ee8ace4d8d5d4e32dbea08ac7ca1b8d9bf01753528",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Stand beside a stone channel and follow its slope with your eye.",
+      "mt_input": "Stand beside a stone channel and follow its slope with your eye.",
+      "translation": "Stellen Sie sich neben einen Steinkanal und folgen Sie seinem Hang mit dem Auge."
+    },
+    {
+      "source": "Once water reaches the right height, gravity can guide it towards a destination.",
+      "mt_input": "Once water reaches the right height, gravity can guide it towards a destination.",
+      "translation": "Sobald das Wasser die richtige Höhe erreicht hat, kann die Schwerkraft es zu einem Ziel führen."
+    },
+    {
+      "source": "Getting it to that height is a different job.",
+      "mt_input": "Getting it to that height is a different job.",
+      "translation": "Es auf diese Höhe zu bringen ist eine andere Aufgabe."
+    },
+    {
+      "source": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+      "mt_input": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+      "translation": "Bei Fatehpur Sikri unterstützte ein Netzwerk von Wasserquellen, Speicherplätzen und Verteilungsfunktionen das Leben auf und um den Bergrücken."
+    },
+    {
+      "source": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+      "mt_input": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+      "translation": "Die Landschaft umfasste einen durch Barrieren geregelten See sowie Brunnen, Stufenbrunnen und Tanks."
+    },
+    {
+      "source": "These were different ways of obtaining and holding water.",
+      "mt_input": "These were different ways of obtaining and holding water.",
+      "translation": "Das waren unterschiedliche Wege, Wasser zu gewinnen und zu halten."
+    },
+    {
+      "source": "They were not copies of a decorative pool.",
+      "mt_input": "They were not copies of a decorative pool.",
+      "translation": "Sie waren keine Kopien eines dekorativen Pools."
+    }
+  ]
+}

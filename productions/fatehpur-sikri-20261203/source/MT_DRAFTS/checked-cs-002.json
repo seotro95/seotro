@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Představte si, že stojíte pod tím sloupem. Vyřezávané konzoly se šíří směrem k nástupišti nad hlavou, zatímco čtyři mosty jej spojují s rohy. Teď jdi ven. Nádvoří, průchody, terasy a velká mešita dodnes dávají hřebeni mimořádný tvar. Naším prvním pevným bodem obratu je však datum, nikoli kolaps. V roce 1585 Akbar přesunul svůj dvůr směrem k Láhauru, když se císařská pozornost přesunula na severozápad. Vláda se hýbala. Sledujte ulice za palácem a tento odchod začíná vypadat méně jako jeden univerzální konec.",
+  "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing beneath that column.",
+      "mt_input": "Imagine standing beneath that column.",
+      "translation": "Představte si, že stojíte pod tím sloupem."
+    },
+    {
+      "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+      "translation": "Vyřezávané konzoly se šíří směrem k nástupišti nad hlavou, zatímco čtyři mosty jej spojují s rohy."
+    },
+    {
+      "source": "Now walk outside.",
+      "mt_input": "Now walk outside.",
+      "translation": "Teď jdi ven."
+    },
+    {
+      "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+      "translation": "Nádvoří, průchody, terasy a velká mešita dodnes dávají hřebeni mimořádný tvar."
+    },
+    {
+      "source": "But our first firm turning point is a date, not a collapse.",
+      "mt_input": "But our first firm turning point is a date, not a collapse.",
+      "translation": "Naším prvním pevným bodem obratu je však datum, nikoli kolaps."
+    },
+    {
+      "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+      "translation": "V roce 1585 Akbar přesunul svůj dvůr směrem k Láhauru, když se císařská pozornost přesunula na severozápad."
+    },
+    {
+      "source": "The government was moving.",
+      "mt_input": "The government was moving.",
+      "translation": "Vláda se hýbala."
+    },
+    {
+      "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "translation": "Sledujte ulice za palácem a tento odchod začíná vypadat méně jako jeden univerzální konec."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Later keerden Mogolheersers terug naar Fatehpur Sikri voor een tijdelijke verblijfplaats. Dat voortgezette gebruik biedt een concrete correctie op het idee van een plaats die onmiddellijk verwijderd is van het keizerlijke leven. Het verandert ook hoe we de overlevende architectuur lezen. Een gebouw kan gebruikt, verwaarloosd, veranderd, gerepareerd en opnieuw gebruikt worden. Haar geschiedenis hoeft niet te passen in een enkele neerwaartse lijn van pracht naar stilte. Loop voorbij een drempel. Verschillende bezoekers kunnen dezelfde steen op verschillende momenten oversteken, ieder vindt een plek gevormd door wat er voor hen gebeurde. De deuropening blijft, de dagelijkse rol verandert.",
+  "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+      "translation": "Later keerden Mogolheersers terug naar Fatehpur Sikri voor een tijdelijke verblijfplaats."
+    },
+    {
+      "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+      "translation": "Dat voortgezette gebruik biedt een concrete correctie op het idee van een plaats die onmiddellijk verwijderd is van het keizerlijke leven."
+    },
+    {
+      "source": "It also changes how we read the surviving architecture.",
+      "mt_input": "It also changes how we read the surviving architecture.",
+      "translation": "Het verandert ook hoe we de overlevende architectuur lezen."
+    },
+    {
+      "source": "A building might be used, neglected, altered, repaired, and used again.",
+      "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+      "translation": "Een gebouw kan gebruikt, verwaarloosd, veranderd, gerepareerd en opnieuw gebruikt worden."
+    },
+    {
+      "source": "Its history need not fit a single downward line from splendour to silence.",
+      "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+      "translation": "Haar geschiedenis hoeft niet te passen in een enkele neerwaartse lijn van pracht naar stilte."
+    },
+    {
+      "source": "Walk past a threshold .",
+      "mt_input": "Walk past a threshold .",
+      "translation": "Loop voorbij een drempel."
+    },
+    {
+      "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+      "translation": "Verschillende bezoekers kunnen dezelfde steen op verschillende momenten oversteken, ieder vindt een plek gevormd door wat er voor hen gebeurde."
+    },
+    {
+      "source": "The doorway remains; its daily role changes.",
+      "mt_input": "The doorway remains; its daily role changes.",
+      "translation": "De deuropening blijft, de dagelijkse rol verandert."
+    }
+  ]
+}

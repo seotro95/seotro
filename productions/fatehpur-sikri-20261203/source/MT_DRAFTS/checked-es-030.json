@@ -1,0 +1,50 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Las descripciones históricas también requieren un punto de vista. Un viajero que encuentra una residencia descuidada puede describir la pérdida muy vívidamente. Otro relato puede enfatizar la actividad en otras partes del lugar, o una visita imperial en una fecha diferente. Las palabras desierto y próspero son poderosas, pero sus sujetos importan. ¿Estamos hablando de los apartamentos del emperador, casas nobles, un mercado, un santuario, o la ciudad en general? Imagina seguir la misma ruta dos veces, una vez a través de un patio de palacio vacío y otra vez hacia la gente que se reúne en la mezquita. Las dos impresiones pueden coexistir sin describir dos ciudades diferentes.",
+  "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Historical descriptions also require a viewpoint.",
+      "mt_input": "Historical descriptions also require a viewpoint.",
+      "translation": "Las descripciones históricas también requieren un punto de vista."
+    },
+    {
+      "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+      "translation": "Un viajero que encuentra una residencia descuidada puede describir la pérdida muy vívidamente."
+    },
+    {
+      "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+      "translation": "Otro relato puede enfatizar la actividad en otras partes del lugar, o una visita imperial en una fecha diferente."
+    },
+    {
+      "source": "The words deserted and thriving are powerful, but their subjects matter.",
+      "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+      "translation": "Las palabras desierto y próspero son poderosas, pero sus sujetos importan."
+    },
+    {
+      "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+      "translation": "¿Estamos hablando de los apartamentos del emperador, casas nobles, un mercado, un santuario, o la ciudad en general?"
+    },
+    {
+      "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+      "translation": "Imagina seguir la misma ruta dos veces, una vez a través de un patio de palacio vacío y otra vez hacia la gente que se reúne en la mezquita."
+    },
+    {
+      "source": "The two impressions can coexist without describing two different cities.",
+      "mt_input": "The two impressions can coexist without describing two different cities.",
+      "translation": "Las dos impresiones pueden coexistir sin describir dos ciudades diferentes."
+    }
+  ]
+}

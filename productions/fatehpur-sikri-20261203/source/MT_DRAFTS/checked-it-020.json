@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Il palazzo è quindi sia un luogo di esposizione che un luogo di lavoro. I percorsi guidano il visitatore verso alcuni spazi e lontano da altri. Lo scopo preciso dell'edificio a colonna centrale rimane controverso, così come alcune associazioni tradizionali legate alle residenze. Queste domande non dovrebbero essere mascherate mostrando una ricostruzione fiduciosa come se fosse un fatto registrato. Possiamo ancora seguire una parte documentata della corte imperiale di Akbar: la gente si riuniva per discutere di religione, e i libri attraversavano i confini attraverso la traduzione. La prossima stanza importante è ricordata in parte attraverso parole e immagini, non semplicemente attraverso le sue pareti.",
+  "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The palace is therefore both a place of display and a place of work.",
+      "mt_input": "The palace is therefore both a place of display and a place of work.",
+      "translation": "Il palazzo è quindi sia un luogo di esposizione che un luogo di lavoro."
+    },
+    {
+      "source": "Paths guide a visitor towards some spaces and away from others.",
+      "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+      "translation": "I percorsi guidano il visitatore verso alcuni spazi e lontano da altri."
+    },
+    {
+      "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+      "translation": "Lo scopo preciso dell'edificio a colonna centrale rimane controverso, così come alcune associazioni tradizionali legate alle residenze."
+    },
+    {
+      "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+      "translation": "Queste domande non dovrebbero essere mascherate mostrando una ricostruzione fiduciosa come se fosse un fatto registrato."
+    },
+    {
+      "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+      "translation": "Possiamo ancora seguire una parte documentata della corte imperiale di Akbar: la gente si riuniva per discutere di religione, e i libri attraversavano i confini attraverso la traduzione."
+    },
+    {
+      "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "translation": "La prossima stanza importante è ricordata in parte attraverso parole e immagini, non semplicemente attraverso le sue pareti."
+    }
+  ]
+}

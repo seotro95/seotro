@@ -1,0 +1,58 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Sitten kivi alkoi lisääntyä. 1570-luvun alussa harjanteelle rakennettiin suuria uskonnollisia, asuin- ja hallintorakennuksia. Suuri seurakuntamoskeija valmistui noin vuosina 1571–1572. Voitoista Gujaratissa tuli myös osa kaupungin identiteettiä, mikä heijastuu nimessä Fatehpur, joka tarkoittaa voiton kaupunkia. Kävele rakennuspihan läpi: käsiteltyä hiekkakiveä, karkeita lohkareita, työkaluja, varjoa ja aikuisia siirtämässä materiaaleja. Punainen väri yhdistää rakennukset toisiinsa, ja teos pohjautuu eri alueiden rakennusperinteisiin. Imperialistinen keskus on ottamassa fyysistä muotoa.",
+  "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_seen": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then stone began to multiply.",
+      "mt_input": "Then stone began to multiply.",
+      "translation": "Sitten kivi alkoi lisääntyä."
+    },
+    {
+      "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+      "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+      "translation": "1570-luvun alussa harjanteelle rakennettiin suuria uskonnollisia, asuin- ja hallintorakennuksia."
+    },
+    {
+      "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+      "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+      "translation": "Suuri seurakuntamoskeija valmistui noin vuosina 1571–1572."
+    },
+    {
+      "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "translation": "Voitoista Gujaratissa tuli myös osa kaupungin identiteettiä, mikä heijastuu nimessä Fatehpur, joka tarkoittaa voiton kaupunkia."
+    },
+    {
+      "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "translation": "Kävele rakennuspihan läpi: käsiteltyä hiekkakiveä, karkeita lohkareita, työkaluja, varjoa ja aikuisia siirtämässä materiaaleja."
+    },
+    {
+      "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "translation": "Punainen väri yhdistää rakennukset toisiinsa, ja teos pohjautuu eri alueiden rakennusperinteisiin."
+    },
+    {
+      "source": "An imperial centre is taking physical form.",
+      "mt_input": "An imperial centre is taking physical form.",
+      "translation": "Imperialistinen keskus on ottamassa fyysistä muotoa."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Poté následujte rukopis do imaginární dílny. Jeden člověk čte, druhý vysvětluje a další píše. Akbar nechal v roce 1582 vydat perský překlad sanskrtské Mahábháraty. Toto dílo, známé jako Razmnama, patřilo do širší kultury překladů a ilustrací. Přežívající stránka je konkrétní objekt, vytvořený prací, materiálem, interpretací a patronací. Jeho existence ukazuje organizovaný projekt překračující jazykovou hranici. Úkol nebyl vyřešen umístěním dvou knih vedle sebe. Lidé museli dělat rozhodnutí o tom, jak jeden text bude mluvit v jiném jazyce.",
+  "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1582"
+  ],
+  "numeric_seen": [
+    "1582"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then follow a manuscript into an imagined workshop.",
+      "mt_input": "Then follow a manuscript into an imagined workshop.",
+      "translation": "Poté následujte rukopis do imaginární dílny."
+    },
+    {
+      "source": "One person reads, another explains, and another writes.",
+      "mt_input": "One person reads, another explains, and another writes.",
+      "translation": "Jeden člověk čte, druhý vysvětluje a další píše."
+    },
+    {
+      "source": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two.",
+      "mt_input": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in 1582.",
+      "translation": "Akbar nechal v roce 1582 vydat perský překlad sanskrtské Mahábháraty."
+    },
+    {
+      "source": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+      "mt_input": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+      "translation": "Toto dílo, známé jako Razmnama, patřilo do širší kultury překladů a ilustrací."
+    },
+    {
+      "source": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+      "mt_input": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+      "translation": "Přežívající stránka je konkrétní objekt, vytvořený prací, materiálem, interpretací a patronací."
+    },
+    {
+      "source": "Its existence shows an organized project crossing a language boundary.",
+      "mt_input": "Its existence shows an organized project crossing a language boundary.",
+      "translation": "Jeho existence ukazuje organizovaný projekt překračující jazykovou hranici."
+    },
+    {
+      "source": "The task was not solved by placing two books beside each other.",
+      "mt_input": "The task was not solved by placing two books beside each other.",
+      "translation": "Úkol nebyl vyřešen umístěním dvou knih vedle sebe."
+    },
+    {
+      "source": "People had to make choices about how one text would speak in another language.",
+      "mt_input": "People had to make choices about how one text would speak in another language.",
+      "translation": "Lidé museli dělat rozhodnutí o tom, jak jeden text bude mluvit v jiném jazyce."
+    }
+  ]
+}

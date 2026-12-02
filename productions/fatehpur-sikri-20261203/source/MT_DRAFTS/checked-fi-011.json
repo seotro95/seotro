@@ -1,0 +1,50 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Porrastettu kaivo tekee järjestelmän toisesta osasta konkreettisen. Laskeudu kohti alempaa vedenpintaa, ohittaen kiviaskelmat sen sijaan, että katsoisit vain pintaa ylhäältä. Varastoinnista, käyttömahdollisuuksista ja vuodenaikojen vaihtumisesta tulee fyysisiä kokemuksia. Muualla säiliö voi pitää varastoa, kun taas kanavat yhdistävät erillisiä tiloja. Tässä kaupungissa oli selvästi vesitekniikkaa. Kysymys on siitä, miten nämä järjestelyt palvelivat eri käyttäjiä eri korkeuksilla tarjonnan ja kysynnän muutosten kautta. Verkon on toimittava, ei vain oltava olemassa.",
+  "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A stepped well makes another part of the system tangible.",
+      "mt_input": "A stepped well makes another part of the system tangible.",
+      "translation": "Porrastettu kaivo tekee järjestelmän toisesta osasta konkreettisen."
+    },
+    {
+      "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+      "translation": "Laskeudu kohti alempaa vedenpintaa, ohittaen kiviaskelmat sen sijaan, että katsoisit vain pintaa ylhäältä."
+    },
+    {
+      "source": "Storage, access, and seasonal change become physical experiences.",
+      "mt_input": "Storage, access, and seasonal change become physical experiences.",
+      "translation": "Varastoinnista, käyttömahdollisuuksista ja vuodenaikojen vaihtumisesta tulee fyysisiä kokemuksia."
+    },
+    {
+      "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+      "translation": "Muualla säiliö voi pitää varastoa, kun taas kanavat yhdistävät erillisiä tiloja."
+    },
+    {
+      "source": "This city clearly had water engineering.",
+      "mt_input": "This city clearly had water engineering.",
+      "translation": "Tässä kaupungissa oli selvästi vesitekniikkaa."
+    },
+    {
+      "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+      "translation": "Kysymys on siitä, miten nämä järjestelyt palvelivat eri käyttäjiä eri korkeuksilla tarjonnan ja kysynnän muutosten kautta."
+    },
+    {
+      "source": "The network has to perform, not merely exist.",
+      "mt_input": "The network has to perform, not merely exist.",
+      "translation": "Verkon on toimittava, ei vain oltava olemassa."
+    }
+  ]
+}

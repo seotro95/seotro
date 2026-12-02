@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Il Panch Mahal si eleva attraverso cinque livelli decrescenti. La sua struttura in arenaria aperta cambia carattere man mano che il tuo sguardo viaggia dagli ampi piani inferiori verso il piccolo padiglione in cima. Dal cortile, si vede lo spazio tra i supporti piuttosto che un blocco massiccio racchiuso. Immaginate di attraversare dalla pavimentazione esposta in quell'ombra. Il tetto interrompe la luce solare diretta. I lati aperti permettono il contatto con l'aria in movimento. Prima di assegnare un occupante reale ad ogni livello, la struttura rende visibile una risposta architettonica di base al suo ambiente: il comfort è stato considerato accanto allo spettacolo.",
+  "source_sha256": "8c0dafe806382a192eadc8c07458c36056e51332734d4cf25b73f0d02a284387",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8f1cbae8b6bb037e59d6514f6107aea6fe456f134da00c712ad2f8ba8d133ac3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The Panch Mahal rises through five diminishing levels.",
+      "mt_input": "The Panch Mahal rises through five diminishing levels.",
+      "translation": "Il Panch Mahal si eleva attraverso cinque livelli decrescenti."
+    },
+    {
+      "source": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+      "mt_input": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+      "translation": "La sua struttura in arenaria aperta cambia carattere man mano che il tuo sguardo viaggia dagli ampi piani inferiori verso il piccolo padiglione in cima."
+    },
+    {
+      "source": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+      "mt_input": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+      "translation": "Dal cortile, si vede lo spazio tra i supporti piuttosto che un blocco massiccio racchiuso."
+    },
+    {
+      "source": "Imagine crossing from the exposed paving into that shade.",
+      "mt_input": "Imagine crossing from the exposed paving into that shade.",
+      "translation": "Immaginate di attraversare dalla pavimentazione esposta in quell'ombra."
+    },
+    {
+      "source": "The roof interrupts direct sunlight.",
+      "mt_input": "The roof interrupts direct sunlight.",
+      "translation": "Il tetto interrompe la luce solare diretta."
+    },
+    {
+      "source": "Open sides allow contact with moving air.",
+      "mt_input": "Open sides allow contact with moving air.",
+      "translation": "I lati aperti permettono il contatto con l'aria in movimento."
+    },
+    {
+      "source": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "mt_input": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "translation": "Prima di assegnare un occupante reale ad ogni livello, la struttura rende visibile una risposta architettonica di base al suo ambiente: il comfort è stato considerato accanto allo spettacolo."
+    }
+  ]
+}

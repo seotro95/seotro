@@ -1,0 +1,60 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Kiertävällä tuomioistuimella on mukanaan muutakin kuin matkatavaroita. Se tarvitsee ruokaa, tilejä, kirjeenvaihtoa, suojaa, majoitusta ja tapoja tehdä päätöksiä seuraavalla pysähdyksellä. Ihmiset, joille on maksettu näiden asioiden tarjoamisesta, voivat matkustaa sen kanssa. Muut ihmiset voivat seurata sen luomia mahdollisuuksia. Katso nyt takaisin sisäpihalle sen jälkeen, kun liike on ohi. Vähemmän saapuvia tarkoittaa vähemmän ostoja joiltakin toimittajilta ja vähemmän työtä joillekin palveluntarjoajille. Se ei edellytä, että kaikkien asukkaiden on lähdettävä heti. Tärkeä asiakas on muuttanut. Eri kotitaloudet joutuvat nyt tekemään erilaisia päätöksiä siitä, jäävätkö maahan vai eivät.",
+  "source_sha256": "094dbb085fd16ce15896bacbbaa34a9149c0e13d0533ea3a4584e3aa72f9d386",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ca14bb47c00951c94ce3c12aef60c89d7e4c2b54963e262a7bb8f37278e8c7ff",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A travelling court carries more than luggage.",
+      "mt_input": "A travelling court carries more than luggage.",
+      "translation": "Kiertävällä tuomioistuimella on mukanaan muutakin kuin matkatavaroita."
+    },
+    {
+      "source": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+      "mt_input": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+      "translation": "Se tarvitsee ruokaa, tilejä, kirjeenvaihtoa, suojaa, majoitusta ja tapoja tehdä päätöksiä seuraavalla pysähdyksellä."
+    },
+    {
+      "source": "People paid to provide those things may travel with it.",
+      "mt_input": "People paid to provide those things may travel with it.",
+      "translation": "Ihmiset, joille on maksettu näiden asioiden tarjoamisesta, voivat matkustaa sen kanssa."
+    },
+    {
+      "source": "Other people may follow the opportunities it creates.",
+      "mt_input": "Other people may follow the opportunities it creates.",
+      "translation": "Muut ihmiset voivat seurata sen luomia mahdollisuuksia."
+    },
+    {
+      "source": "Now look back at a courtyard after the movement has passed.",
+      "mt_input": "Now look back at a courtyard after the movement has passed.",
+      "translation": "Katso nyt takaisin sisäpihalle sen jälkeen, kun liike on ohi."
+    },
+    {
+      "source": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+      "mt_input": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+      "translation": "Vähemmän saapuvia tarkoittaa vähemmän ostoja joiltakin toimittajilta ja vähemmän työtä joillekin palveluntarjoajille."
+    },
+    {
+      "source": "That does not require every inhabitant to leave at once.",
+      "mt_input": "That does not require every inhabitant to leave at once.",
+      "translation": "Se ei edellytä, että kaikkien asukkaiden on lähdettävä heti."
+    },
+    {
+      "source": "An important customer has moved.",
+      "mt_input": "An important customer has moved.",
+      "translation": "Tärkeä asiakas on muuttanut."
+    },
+    {
+      "source": "Different households now face different decisions about whether to stay.",
+      "mt_input": "Different households now face different decisions about whether to stay.",
+      "translation": "Eri kotitaloudet joutuvat nyt tekemään erilaisia päätöksiä siitä, jäävätkö maahan vai eivät."
+    }
+  ]
+}

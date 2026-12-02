@@ -1,0 +1,54 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "V roce 1575 Akbar založil Ibadat Khana, dům uctívání, pro náboženské diskuse. To, co začalo s muslimskými účastníky, se rozšířilo na lidi z jiných tradic. Představte si večerní setkání učenců. Někdo dokončí argument, jiný namítá a císař se ptá. Hlasy stoupají, otázky přerušují a vládce se musí rozhodnout, koho slyšet dál. Důležité je setkání samotné. Lidé s konkurenčními vysvětleními světa byli přivedeni do imperiálního prostředí, kde se diskuse odehrávala také v rámci mocenských vztahů.",
+  "source_sha256": "7aabf60a3350040030602c5b19ffc879ad4b10494274031d92e52aa45054e617",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e8388418f5cb271c57281c3ef6de8bc27a06464e134d32eac1d1d200e4818eb7",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1575"
+  ],
+  "numeric_seen": [
+    "1575"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+      "mt_input": "In 1575, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+      "translation": "V roce 1575 Akbar založil Ibadat Khana, dům uctívání, pro náboženské diskuse."
+    },
+    {
+      "source": "What began with Muslim participants expanded to include people from other traditions.",
+      "mt_input": "What began with Muslim participants expanded to include people from other traditions.",
+      "translation": "To, co začalo s muslimskými účastníky, se rozšířilo na lidi z jiných tradic."
+    },
+    {
+      "source": "Imagine an evening gathering of scholars.",
+      "mt_input": "Imagine an evening gathering of scholars.",
+      "translation": "Představte si večerní setkání učenců."
+    },
+    {
+      "source": "Someone finishes an argument, another objects, and the emperor asks a question.",
+      "mt_input": "Someone finishes an argument, another objects, and the emperor asks a question.",
+      "translation": "Někdo dokončí argument, jiný namítá a císař se ptá."
+    },
+    {
+      "source": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+      "mt_input": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+      "translation": "Hlasy stoupají, otázky přerušují a vládce se musí rozhodnout, koho slyšet dál."
+    },
+    {
+      "source": "What matters is the encounter itself.",
+      "mt_input": "What matters is the encounter itself.",
+      "translation": "Důležité je setkání samotné."
+    },
+    {
+      "source": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "mt_input": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "translation": "Lidé s konkurenčními vysvětleními světa byli přivedeni do imperiálního prostředí, kde se diskuse odehrávala také v rámci mocenských vztahů."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Seiso kuivan altaan yläpuolella tänään. Kiviaskelmat laskeutuvat kohti lattiaa, jossa vesi kerran seisoi. Kuva on vakuuttava, koska se näyttää vastaukselta. Mutta nykyisellä tilanteella on oma päivämääränsä. Se ei voi automaattisesti kuvata tarjontaa, joka oli saatavilla, kun keisarillinen hovi lähti vuosisatoja aiemmin. Ensimmäinen tehtävämme on tunnistaa, mitä uima-allas teki, mikä toimitti sen ja miten sen kunto muuttui. Dramaattisesta tyhjästä altaasta tulee hyödyllinen todiste vasta, kun se liitetään historialliseen järjestykseen. Muuten olemme muuttaneet valokuvan kalenteriksi, jota se ei koskaan sisältänyt.",
+  "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Stand above a dry pool today.",
+      "mt_input": "Stand above a dry pool today.",
+      "translation": "Seiso kuivan altaan yläpuolella tänään."
+    },
+    {
+      "source": "Stone steps descend towards a floor where water once stood.",
+      "mt_input": "Stone steps descend towards a floor where water once stood.",
+      "translation": "Kiviaskelmat laskeutuvat kohti lattiaa, jossa vesi kerran seisoi."
+    },
+    {
+      "source": "The image is persuasive because it looks like an answer.",
+      "mt_input": "The image is persuasive because it looks like an answer.",
+      "translation": "Kuva on vakuuttava, koska se näyttää vastaukselta."
+    },
+    {
+      "source": "But the present condition has a date of its own.",
+      "mt_input": "But the present condition has a date of its own.",
+      "translation": "Mutta nykyisellä tilanteella on oma päivämääränsä."
+    },
+    {
+      "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+      "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+      "translation": "Se ei voi automaattisesti kuvata tarjontaa, joka oli saatavilla, kun keisarillinen hovi lähti vuosisatoja aiemmin."
+    },
+    {
+      "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "translation": "Ensimmäinen tehtävämme on tunnistaa, mitä uima-allas teki, mikä toimitti sen ja miten sen kunto muuttui."
+    },
+    {
+      "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "translation": "Dramaattisesta tyhjästä altaasta tulee hyödyllinen todiste vasta, kun se liitetään historialliseen järjestykseen."
+    },
+    {
+      "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "translation": "Muuten olemme muuttaneet valokuvan kalenteriksi, jota se ei koskaan sisältänyt."
+    }
+  ]
+}

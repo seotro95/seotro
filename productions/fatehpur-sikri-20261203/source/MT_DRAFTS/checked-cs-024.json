@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Tato setkání odhalují ambice Akbarova císařského dvora a jeho princip míru se všemi. Neměli by z císařova města udělat pouhý obraz moderní rovnosti. Císařská autorita zůstala. Přesná identifikace a rekonstrukce debatní budovy také vyžaduje péči, pozdější ilustrace není nedotčeným pohledem na jeden večer. Držte tyto hranice pohromadě. Knihy a záznamy stále odhalují císařský dvůr schopný shromažďovat lidi, dovednosti a zdroje. Co se stane s místem, které je poskytuje, když se soud přestěhuje?",
+  "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+      "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+      "translation": "Tato setkání odhalují ambice Akbarova císařského dvora a jeho princip míru se všemi."
+    },
+    {
+      "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "translation": "Neměli by z císařova města udělat pouhý obraz moderní rovnosti."
+    },
+    {
+      "source": "Imperial authority remained.",
+      "mt_input": "Imperial authority remained.",
+      "translation": "Císařská autorita zůstala."
+    },
+    {
+      "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "translation": "Přesná identifikace a rekonstrukce debatní budovy také vyžaduje péči, pozdější ilustrace není nedotčeným pohledem na jeden večer."
+    },
+    {
+      "source": "Keep those limits together.",
+      "mt_input": "Keep those limits together.",
+      "translation": "Držte tyto hranice pohromadě."
+    },
+    {
+      "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+      "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+      "translation": "Knihy a záznamy stále odhalují císařský dvůr schopný shromažďovat lidi, dovednosti a zdroje."
+    },
+    {
+      "source": "What happens to the place supplying them when that court changes location?",
+      "mt_input": "What happens to the place supplying them when that court changes location?",
+      "translation": "Co se stane s místem, které je poskytuje, když se soud přestěhuje?"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Disse møder afslører ambitionerne hos Akbars kejserlige hof og hans princip om fred med alle. De bør ikke gøre kejserens by til et simpelt billede af moderne lighed. Den kejserlige autoritet forblev. Den nøjagtige identifikation og rekonstruktion af debatbygningen kræver også omhu; en senere illustration er ikke et uberørt billede af en aften. Hold disse grænser sammen. Bøgerne og regnskaberne afslører stadig et kejserligt hof i stand til at samle folk, færdigheder og ressourcer. Hvad sker der med det sted, der leverer dem, når retten flytter?",
+  "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+      "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+      "translation": "Disse møder afslører ambitionerne hos Akbars kejserlige hof og hans princip om fred med alle."
+    },
+    {
+      "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "translation": "De bør ikke gøre kejserens by til et simpelt billede af moderne lighed."
+    },
+    {
+      "source": "Imperial authority remained.",
+      "mt_input": "Imperial authority remained.",
+      "translation": "Den kejserlige autoritet forblev."
+    },
+    {
+      "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "translation": "Den nøjagtige identifikation og rekonstruktion af debatbygningen kræver også omhu; en senere illustration er ikke et uberørt billede af en aften."
+    },
+    {
+      "source": "Keep those limits together.",
+      "mt_input": "Keep those limits together.",
+      "translation": "Hold disse grænser sammen."
+    },
+    {
+      "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+      "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+      "translation": "Bøgerne og regnskaberne afslører stadig et kejserligt hof i stand til at samle folk, færdigheder og ressourcer."
+    },
+    {
+      "source": "What happens to the place supplying them when that court changes location?",
+      "mt_input": "What happens to the place supplying them when that court changes location?",
+      "translation": "Hvad sker der med det sted, der leverer dem, når retten flytter?"
+    }
+  ]
+}

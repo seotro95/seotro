@@ -1,0 +1,50 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Stap terug naar de rand van het keizerlijk hof. Het paleis combineert open terrassen, beschermde kamers, schermen en doorgangen in plaats van overal op één oplossing te vertrouwen. Blootstelling en privacy zijn hier beide van belang. Het exacte oorspronkelijke gebruik van de Panch Mahal blijft omstreden, en latere restauratie heeft het uiterlijk veranderd. We moeten daarom onderscheid maken tussen wat de structuur ervan laat zien en een compleet verhaal over iedereen die het gebruikte. Eén verbinding leidt ons weg van comfort en naar autoriteit. Wie mocht de heerser benaderen, en wat liet het gebouw hen zien?",
+  "source_sha256": "14fd32f39ee3dc5bd45f77a9dcdf3b12a2e810952d8a05a0f9ce45c5d6a0c40b",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "cdeabb6911b3cd4a835f156029b4b9a59656fc887fb2416951847533a3fcda4c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Step back towards the edge of the court.",
+      "mt_input": "Step back towards the edge of the imperial court.",
+      "translation": "Stap terug naar de rand van het keizerlijk hof."
+    },
+    {
+      "source": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+      "mt_input": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+      "translation": "Het paleis combineert open terrassen, beschermde kamers, schermen en doorgangen in plaats van overal op één oplossing te vertrouwen."
+    },
+    {
+      "source": "Exposure and privacy both matter here.",
+      "mt_input": "Exposure and privacy both matter here.",
+      "translation": "Blootstelling en privacy zijn hier beide van belang."
+    },
+    {
+      "source": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+      "mt_input": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+      "translation": "Het exacte oorspronkelijke gebruik van de Panch Mahal blijft omstreden, en latere restauratie heeft het uiterlijk veranderd."
+    },
+    {
+      "source": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+      "mt_input": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+      "translation": "We moeten daarom onderscheid maken tussen wat de structuur ervan laat zien en een compleet verhaal over iedereen die het gebruikte."
+    },
+    {
+      "source": "One connection leads us away from comfort and towards authority.",
+      "mt_input": "One connection leads us away from comfort and towards authority.",
+      "translation": "Eén verbinding leidt ons weg van comfort en naar autoriteit."
+    },
+    {
+      "source": "Who was allowed to approach the ruler, and what did the building make them see?",
+      "mt_input": "Who was allowed to approach the ruler, and what did the building make them see?",
+      "translation": "Wie mocht de heerser benaderen, en wat liet het gebouw hen zien?"
+    }
+  ]
+}

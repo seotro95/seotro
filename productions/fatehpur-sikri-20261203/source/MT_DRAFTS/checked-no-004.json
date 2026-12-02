@@ -1,0 +1,55 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Se over åsen fra den åpne gårdsplassen. Steinbygningene dominerer vårt syn fordi de er betydelige, minneverdige og beskyttet. Mye av det daglige livet trengte mindre imponerende rom: steder å lage mat, lagre forsyninger, ly for dyr og levere vann. Disse behovene knytter de vakre overflatene til en fungerende bosetning. De bevarte monumentene alene kan ikke måle hvor mange som ble igjen, eller beskrive alle grunnene til det keiserlige hoffets avreise. Men de gir oss en vei gjennom problemet. Før vi spør hvorfor Akbar dro, må vi forstå hvorfor akkurat denne ryggen ble verdt å bygge på. Se ned mot det tidligere innsjøbassenget.",
+  "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look across the ridge from the open court.",
+      "mt_input": "Look across the ridge from the open courtyard.",
+      "translation": "Se over åsen fra den åpne gårdsplassen."
+    },
+    {
+      "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+      "translation": "Steinbygningene dominerer vårt syn fordi de er betydelige, minneverdige og beskyttet."
+    },
+    {
+      "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+      "translation": "Mye av det daglige livet trengte mindre imponerende rom: steder å lage mat, lagre forsyninger, ly for dyr og levere vann."
+    },
+    {
+      "source": "Those needs connect the beautiful surfaces to a working settlement.",
+      "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+      "translation": "Disse behovene knytter de vakre overflatene til en fungerende bosetning."
+    },
+    {
+      "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+      "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+      "translation": "De bevarte monumentene alene kan ikke måle hvor mange som ble igjen, eller beskrive alle grunnene til det keiserlige hoffets avreise."
+    },
+    {
+      "source": "But they give us a route through the problem.",
+      "mt_input": "But they give us a route through the problem.",
+      "translation": "Men de gir oss en vei gjennom problemet."
+    },
+    {
+      "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+      "translation": "Før vi spør hvorfor Akbar dro, må vi forstå hvorfor akkurat denne ryggen ble verdt å bygge på."
+    },
+    {
+      "source": "Look down towards the former lake basin.",
+      "mt_input": "Look down towards the former lake basin.",
+      "translation": "Se ned mot det tidligere innsjøbassenget."
+    }
+  ]
+}

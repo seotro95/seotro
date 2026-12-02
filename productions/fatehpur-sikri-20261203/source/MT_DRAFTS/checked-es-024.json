@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Estos encuentros revelan la ambición de la corte imperial de Akbar y su principio de paz con todos. No deben convertir la ciudad del emperador en una simple imagen de la igualdad moderna. La autoridad imperial permaneció. La identificación exacta y la reconstrucción del edificio del debate también necesitan cuidado; una ilustración posterior no es una vista intacta de una noche. Mantenga esos límites juntos. Los libros y cuentas todavía revelan una corte imperial capaz de reunir personas, habilidades y recursos. ¿Qué sucede con el lugar que los suministra cuando ese tribunal cambia de ubicación?",
+  "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+      "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+      "translation": "Estos encuentros revelan la ambición de la corte imperial de Akbar y su principio de paz con todos."
+    },
+    {
+      "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+      "translation": "No deben convertir la ciudad del emperador en una simple imagen de la igualdad moderna."
+    },
+    {
+      "source": "Imperial authority remained.",
+      "mt_input": "Imperial authority remained.",
+      "translation": "La autoridad imperial permaneció."
+    },
+    {
+      "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+      "translation": "La identificación exacta y la reconstrucción del edificio del debate también necesitan cuidado; una ilustración posterior no es una vista intacta de una noche."
+    },
+    {
+      "source": "Keep those limits together.",
+      "mt_input": "Keep those limits together.",
+      "translation": "Mantenga esos límites juntos."
+    },
+    {
+      "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+      "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+      "translation": "Los libros y cuentas todavía revelan una corte imperial capaz de reunir personas, habilidades y recursos."
+    },
+    {
+      "source": "What happens to the place supplying them when that court changes location?",
+      "mt_input": "What happens to the place supplying them when that court changes location?",
+      "translation": "¿Qué sucede con el lugar que los suministra cuando ese tribunal cambia de ubicación?"
+    }
+  ]
+}

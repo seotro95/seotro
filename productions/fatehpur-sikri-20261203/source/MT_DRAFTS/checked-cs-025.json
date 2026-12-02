@@ -1,0 +1,54 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Rozhodující datum se vrací: 1585. Akbarova rezidence a dvůr se přesunuly směrem k Láhauru, protože severozápad vyžadoval pozornost. Politická geografie změnila praktický problém vládnutí. Umístění užitečné pro jednu fázi záležitostí říše se mohlo stát méně užitečným pro jinou. Kamenné město se nemohlo pohnout, ale císař a mnoho lidí, kteří mu sloužili, ano. Představte si odjezd za denního světla: manipulátoři zajišťují náklad, úředníci připravují papíry a zvířata čekají vedle zabaleného vybavení. Naložený náklad změní odjezd na práci, kterou někdo musí udělat.",
+  "source_sha256": "c09671c9c099f607b64d9294b766802fb5448341395af6e617b0fb59abe3504a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "52d2d3a45971098c590ed0c68445550a48d0d9183f1e3ed64749d9e1b57e3b17",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585"
+  ],
+  "numeric_seen": [
+    "1585"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The decisive date returns: fifteen eighty-five.",
+      "mt_input": "The decisive date returns: 1585.",
+      "translation": "Rozhodující datum se vrací: 1585."
+    },
+    {
+      "source": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+      "mt_input": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+      "translation": "Akbarova rezidence a dvůr se přesunuly směrem k Láhauru, protože severozápad vyžadoval pozornost."
+    },
+    {
+      "source": "Political geography had changed the practical problem of ruling.",
+      "mt_input": "Political geography had changed the practical problem of ruling.",
+      "translation": "Politická geografie změnila praktický problém vládnutí."
+    },
+    {
+      "source": "A location useful for one phase of an empire's affairs could become less useful for another.",
+      "mt_input": "A location useful for one phase of an empire's affairs could become less useful for another.",
+      "translation": "Umístění užitečné pro jednu fázi záležitostí říše se mohlo stát méně užitečným pro jinou."
+    },
+    {
+      "source": "The stone city could not move, but the emperor and many of the people serving him could.",
+      "mt_input": "The stone city could not move, but the emperor and many of the people serving him could.",
+      "translation": "Kamenné město se nemohlo pohnout, ale císař a mnoho lidí, kteří mu sloužili, ano."
+    },
+    {
+      "source": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+      "mt_input": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+      "translation": "Představte si odjezd za denního světla: manipulátoři zajišťují náklad, úředníci připravují papíry a zvířata čekají vedle zabaleného vybavení."
+    },
+    {
+      "source": "A packed load turns departure into work that someone has to do.",
+      "mt_input": "A packed load turns departure into work that someone has to do.",
+      "translation": "Naložený náklad změní odjezd na práci, kterou někdo musí udělat."
+    }
+  ]
+}

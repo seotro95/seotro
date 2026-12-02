@@ -1,0 +1,58 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Puis la pierre a commencé à se multiplier. Au début des années 1570, d'importants bâtiments religieux, résidentiels et administratifs s'élèvent sur la crête. La grande mosquée paroissiale fut achevée vers 1571-1572. La victoire au Gujarat est également devenue une partie de l'identité de la ville, reflétée dans le nom de Fatehpur, la ville de la victoire. Promenez-vous dans une cour de construction : grès habillés, blocs bruts, outils, ombre, et des adultes déplaçant des matériaux. La couleur rouge relie les bâtiments, tandis que l'œuvre s'inspire de différentes traditions de construction régionales. Un centre impérial prend forme physique.",
+  "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_seen": [
+    "1570",
+    "1571",
+    "1572"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then stone began to multiply.",
+      "mt_input": "Then stone began to multiply.",
+      "translation": "Puis la pierre a commencé à se multiplier."
+    },
+    {
+      "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+      "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+      "translation": "Au début des années 1570, d'importants bâtiments religieux, résidentiels et administratifs s'élèvent sur la crête."
+    },
+    {
+      "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+      "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+      "translation": "La grande mosquée paroissiale fut achevée vers 1571-1572."
+    },
+    {
+      "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+      "translation": "La victoire au Gujarat est également devenue une partie de l'identité de la ville, reflétée dans le nom de Fatehpur, la ville de la victoire."
+    },
+    {
+      "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+      "translation": "Promenez-vous dans une cour de construction : grès habillés, blocs bruts, outils, ombre, et des adultes déplaçant des matériaux."
+    },
+    {
+      "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+      "translation": "La couleur rouge relie les bâtiments, tandis que l'œuvre s'inspire de différentes traditions de construction régionales."
+    },
+    {
+      "source": "An imperial centre is taking physical form.",
+      "mt_input": "An imperial centre is taking physical form.",
+      "translation": "Un centre impérial prend forme physique."
+    }
+  ]
+}

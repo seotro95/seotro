@@ -1,0 +1,49 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "U velké brány vyzývají známá slova o světě jako mostě k zamyšlení nad procházením životem. Nepotřebují předpovědět opuštěný kapitál, aby zůstali mocní. Nedaleko se nachází zachovalé kamenické dílo, které nám připomíná, že pohled patří i pozdější péči, opravám a interpretaci. Fatehpur Sikri bylo zapsáno na seznam světového dědictví v roce 1986. Ochrana zachovává místa, která můžeme prozkoumat, ale naše otázky by se neměly omezovat jen na ty nejfotogeničtější budovy. Lidé, kteří zásobovali, udržovali, navštěvovali a obývali tuto krajinu, byli důležití vedle vládce, jehož jméno dominuje jejímu příběhu.",
+  "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1986"
+  ],
+  "numeric_seen": [
+    "1986"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+      "translation": "U velké brány vyzývají známá slova o světě jako mostě k zamyšlení nad procházením životem."
+    },
+    {
+      "source": "They do not need to predict an abandoned capital to remain powerful.",
+      "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+      "translation": "Nepotřebují předpovědět opuštěný kapitál, aby zůstali mocní."
+    },
+    {
+      "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+      "translation": "Nedaleko se nachází zachovalé kamenické dílo, které nám připomíná, že pohled patří i pozdější péči, opravám a interpretaci."
+    },
+    {
+      "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+      "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+      "translation": "Fatehpur Sikri bylo zapsáno na seznam světového dědictví v roce 1986."
+    },
+    {
+      "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+      "translation": "Ochrana zachovává místa, která můžeme prozkoumat, ale naše otázky by se neměly omezovat jen na ty nejfotogeničtější budovy."
+    },
+    {
+      "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "translation": "Lidé, kteří zásobovali, udržovali, navštěvovali a obývali tuto krajinu, byli důležití vedle vládce, jehož jméno dominuje jejímu příběhu."
+    }
+  ]
+}

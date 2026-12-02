@@ -1,0 +1,59 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Seuraa sitten käsikirjoitusta kuvitteelliseen työpajaan. Yksi henkilö lukee, toinen selittää ja toinen kirjoittaa. Vuonna 1582 Akbar tilasi sanskritinkielisen Mahabharatan käännöksen persiaksi. Teos tunnetaan nimellä Razmnama ja se kuului laajempaan kääntämisen ja kuvittamisen kulttuuriin. Säilynyt sivu on konkreettinen esine, joka on tehty työllä, materiaalilla, tulkinnalla ja suojeluksella. Sen olemassaolo osoittaa, että kyseessä on järjestäytynyt projekti, joka ylittää kielirajat. Tehtävää ei ratkaistu asettamalla kaksi kirjaa toistensa viereen. Ihmisten piti tehdä valintoja siitä, miten yksi teksti puhuisi toisella kielellä.",
+  "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1582"
+  ],
+  "numeric_seen": [
+    "1582"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Then follow a manuscript into an imagined workshop.",
+      "mt_input": "Then follow a manuscript into an imagined workshop.",
+      "translation": "Seuraa sitten käsikirjoitusta kuvitteelliseen työpajaan."
+    },
+    {
+      "source": "One person reads, another explains, and another writes.",
+      "mt_input": "One person reads, another explains, and another writes.",
+      "translation": "Yksi henkilö lukee, toinen selittää ja toinen kirjoittaa."
+    },
+    {
+      "source": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two.",
+      "mt_input": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in 1582.",
+      "translation": "Vuonna 1582 Akbar tilasi sanskritinkielisen Mahabharatan käännöksen persiaksi."
+    },
+    {
+      "source": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+      "mt_input": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+      "translation": "Teos tunnetaan nimellä Razmnama ja se kuului laajempaan kääntämisen ja kuvittamisen kulttuuriin."
+    },
+    {
+      "source": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+      "mt_input": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+      "translation": "Säilynyt sivu on konkreettinen esine, joka on tehty työllä, materiaalilla, tulkinnalla ja suojeluksella."
+    },
+    {
+      "source": "Its existence shows an organized project crossing a language boundary.",
+      "mt_input": "Its existence shows an organized project crossing a language boundary.",
+      "translation": "Sen olemassaolo osoittaa, että kyseessä on järjestäytynyt projekti, joka ylittää kielirajat."
+    },
+    {
+      "source": "The task was not solved by placing two books beside each other.",
+      "mt_input": "The task was not solved by placing two books beside each other.",
+      "translation": "Tehtävää ei ratkaistu asettamalla kaksi kirjaa toistensa viereen."
+    },
+    {
+      "source": "People had to make choices about how one text would speak in another language.",
+      "mt_input": "People had to make choices about how one text would speak in another language.",
+      "translation": "Ihmisten piti tehdä valintoja siitä, miten yksi teksti puhuisi toisella kielellä."
+    }
+  ]
+}

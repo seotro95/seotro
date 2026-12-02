@@ -1,0 +1,55 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Fique acima de uma piscina seca hoje. Degraus de pedra descem em direção a um chão onde a água já esteve. A imagem é persuasiva porque parece uma resposta. Mas a presente condição tem uma data própria. Não pode descrever automaticamente a oferta disponível quando a corte imperial partiu séculos antes. Nossa primeira tarefa é identificar o que a piscina fazia, o que a abastecia e como sua condição mudou. Uma dramática bacia vazia só se torna uma evidência útil quando está ligada a uma sequência histórica. Caso contrário, transformamos uma fotografia em um calendário que ela nunca continha.",
+  "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Stand above a dry pool today.",
+      "mt_input": "Stand above a dry pool today.",
+      "translation": "Fique acima de uma piscina seca hoje."
+    },
+    {
+      "source": "Stone steps descend towards a floor where water once stood.",
+      "mt_input": "Stone steps descend towards a floor where water once stood.",
+      "translation": "Degraus de pedra descem em direção a um chão onde a água já esteve."
+    },
+    {
+      "source": "The image is persuasive because it looks like an answer.",
+      "mt_input": "The image is persuasive because it looks like an answer.",
+      "translation": "A imagem é persuasiva porque parece uma resposta."
+    },
+    {
+      "source": "But the present condition has a date of its own.",
+      "mt_input": "But the present condition has a date of its own.",
+      "translation": "Mas a presente condição tem uma data própria."
+    },
+    {
+      "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+      "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+      "translation": "Não pode descrever automaticamente a oferta disponível quando a corte imperial partiu séculos antes."
+    },
+    {
+      "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+      "translation": "Nossa primeira tarefa é identificar o que a piscina fazia, o que a abastecia e como sua condição mudou."
+    },
+    {
+      "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+      "translation": "Uma dramática bacia vazia só se torna uma evidência útil quando está ligada a uma sequência histórica."
+    },
+    {
+      "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+      "translation": "Caso contrário, transformamos uma fotografia em um calendário que ela nunca continha."
+    }
+  ]
+}

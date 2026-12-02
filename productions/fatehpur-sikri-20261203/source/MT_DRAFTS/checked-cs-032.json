@@ -1,0 +1,51 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Dnešní poutník nedokáže rekonstruovat obyvatelstvo města ze 17. století a pozdější královské návštěvy neznamenají, že rozsah činnosti starého dvora zůstal nezměněn. To jsou hranice, které musíme držet pohromadě. Co ale dokládají, je to, že příběh pokračoval i po roce 1585. Nyní vysvětlení vody potřebuje stejnou disciplínu. Pokud moderní návštěvník uvidí prázdnou nádrž, co to dokazuje o roce, kdy Akbar odešel? Chceme-li otestovat příběh o kolapsu, musíme oddělit existenci vodohospodářského systému, jeho výkonnost a rozhodnutí, která se kolem něj dělají.",
+  "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1585",
+    "17"
+  ],
+  "numeric_seen": [
+    "1585",
+    "17"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+      "translation": "Dnešní poutník nedokáže rekonstruovat obyvatelstvo města ze 17. století a pozdější královské návštěvy neznamenají, že rozsah činnosti starého dvora zůstal nezměněn."
+    },
+    {
+      "source": "Those are the limits to keep together.",
+      "mt_input": "Those are the limits to keep together.",
+      "translation": "To jsou hranice, které musíme držet pohromadě."
+    },
+    {
+      "source": "What they do establish is that the story continued after fifteen eighty-five.",
+      "mt_input": "What they do establish is that the story continued after 1585.",
+      "translation": "Co ale dokládají, je to, že příběh pokračoval i po roce 1585."
+    },
+    {
+      "source": "Now the water explanation needs the same discipline.",
+      "mt_input": "Now the water explanation needs the same discipline.",
+      "translation": "Nyní vysvětlení vody potřebuje stejnou disciplínu."
+    },
+    {
+      "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+      "translation": "Pokud moderní návštěvník uvidí prázdnou nádrž, co to dokazuje o roce, kdy Akbar odešel?"
+    },
+    {
+      "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "translation": "Chceme-li otestovat příběh o kolapsu, musíme oddělit existenci vodohospodářského systému, jeho výkonnost a rozhodnutí, která se kolem něj dělají."
+    }
+  ]
+}
