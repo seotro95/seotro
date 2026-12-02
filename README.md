@@ -1,5 +1,9 @@
 # Pakistan phục hồi rừng — 22:05
 
+**[TẢI MỘT ZIP TOÀN BỘ — 17 GIỌNG + KỊCH BẢN + PROMPT](https://github.com/seotro95/seotro/archive/refs/heads/deliverables/pakistan-billion-trees-22m05s-17-voices.zip)**
+
+Khoảng 703 MB. Giải nén ZIP tổng, rồi giải nén các gói giọng và gói sản xuất bên trong.
+
 Kịch bản tiếng Anh, 133 prompt video, bản dịch, 5 tiêu đề, 5 prompt thumbnail và 17 giọng nam.
 
 **Tải kịch bản và prompt** — [pakistan-forest-production.zip](https://github.com/seotro95/seotro/raw/refs/heads/deliverables/pakistan-billion-trees-22m05s-17-voices/pakistan-forest-production.zip)
