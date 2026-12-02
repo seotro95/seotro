@@ -1,5 +1,8 @@
 name: Package sixteen completed Karakoram voices
 on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261203-ready16.yml]
   workflow_dispatch:
 permissions:
   contents: write

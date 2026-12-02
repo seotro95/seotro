@@ -1,0 +1,18 @@
+{
+  "language": "fi",
+  "requested_voice": "fi-FI-HarriNeural",
+  "voices_verified_other_than_fi": 16,
+  "provider_error": "ConnectionClosedBeforeAudio",
+  "close_code": 1006,
+  "last_received": [
+    "turn.start",
+    "response"
+  ],
+  "transport_versions_tested": [
+    "7.3.1",
+    "7.4.2"
+  ],
+  "sample_probes": "Some short probes succeed; other short and full paragraphs repeatedly fail. No complete Finnish audio produced.",
+  "voice_substitution_applied": false,
+  "user_alternative_selection_pending": true
+}

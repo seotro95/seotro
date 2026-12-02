@@ -1,10 +1,14 @@
 name: Verify and package all seventeen Karakoram voices
 on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261203-finalize.yml]
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   verify:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
