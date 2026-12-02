@@ -1,0 +1,28 @@
+{
+  "stage": "all_17_voices_complete",
+  "target_seconds": 1242,
+  "voices_completed": [
+    "en",
+    "vi",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "sv",
+    "da",
+    "fi",
+    "no",
+    "cs",
+    "hi"
+  ],
+  "voices_requested": 17,
+  "voice_profile_id": "user-17voices-fi-piper-098-20261203",
+  "all_17_fully_decoded": true,
+  "all_17_sample_frames_48000": 59616000,
+  "independent_native_listening_review": false
+}
