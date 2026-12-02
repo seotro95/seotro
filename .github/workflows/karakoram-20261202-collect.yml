@@ -1,0 +1,36 @@
+name: Karakoram collect translation drafts
+on:
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/china-pakistan-20m42s-20261202
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46850482614
+          github-token: ${{ github.token }}
+          pattern: karakoram-translation-*
+          path: collected
+      - name: Save translation checkpoints
+        shell: bash
+        run: |
+          python - <<'PY'
+          import shutil
+          from pathlib import Path
+          out=Path('productions/china-pakistan-20261202/source/translation-drafts')
+          out.mkdir(exist_ok=True)
+          for f in Path('collected').rglob('*.json'):
+              shutil.copyfile(f,out/f.name)
+          print('Collected',len(list(out.glob('*.json'))),'draft files')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add productions/china-pakistan-20261202/source/translation-drafts
+          git diff --cached --quiet || git commit -m "Save Karakoram translation drafts and failed-job checkpoints"
+          git push origin HEAD:codex/china-pakistan-20m42s-20261202
