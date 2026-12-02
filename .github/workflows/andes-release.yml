@@ -1,5 +1,6 @@
 name: Publish Andes 20m04 package
 on:
+  workflow_dispatch:
   push:
     branches:
       - delivery/andes-20m04-17voices-v1
