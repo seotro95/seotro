@@ -1,0 +1,70 @@
+{
+  "filename": "KARAKORAM_My_Tieng_Anh.mp3",
+  "bytes": 19872812,
+  "sha256": "a20548220d8fb4b069b4798e982b76af040dbfdd2130ff72f2ba7b21bf1bba99",
+  "voice_id": "en-US-AndrewNeural",
+  "fixed_tempo": 0.98,
+  "target_seconds": 1242,
+  "parts": [
+    {
+      "name": "EN_001.bin",
+      "bytes": 2097152,
+      "sha256": "11c168b49d2966112b9b1cc5ca410cc19418da386fa4599b3f70d5db0c7dcdf7",
+      "blob_sha": "7c9ef0a577c76e0907325dfd19c09391d399aa40"
+    },
+    {
+      "name": "EN_002.bin",
+      "bytes": 2097152,
+      "sha256": "2240deb1d99eeb04476af348ff8003689b7d768979f87c5b2a0071db237e89d4",
+      "blob_sha": "bd94a68af3735f37308df56a460c29cd3e72287b"
+    },
+    {
+      "name": "EN_003.bin",
+      "bytes": 2097152,
+      "sha256": "12d372d6fd801269f25f8c10909b795c8c435f136cec68729478310d7e5fd539",
+      "blob_sha": "52f7c9dd6e9ffea815437cec5cb5b6cf8678cec2"
+    },
+    {
+      "name": "EN_004.bin",
+      "bytes": 2097152,
+      "sha256": "feed2e7f22b78bebabd980e0b14506b2d58418c47d98ff6da8d826bb8265d96b",
+      "blob_sha": "402f370f31102731d02b9861777c91ed3a42bd79"
+    },
+    {
+      "name": "EN_005.bin",
+      "bytes": 2097152,
+      "sha256": "664e534b6f72fc31f32950db670a4e10c040a6b340a67146488b4ec78859fc4e",
+      "blob_sha": "b3e605203226a546bc30e25d11ac6cff0c0c89da"
+    },
+    {
+      "name": "EN_006.bin",
+      "bytes": 2097152,
+      "sha256": "09cfb98f45e32fa1390abbc2b54490c19bd8757f6db178d1a6640f0301ebf44e",
+      "blob_sha": "50258600d858607ae0fa5899db6212829a0a190a"
+    },
+    {
+      "name": "EN_007.bin",
+      "bytes": 2097152,
+      "sha256": "3336b7cd6ba3f08ad87f2dae5c448d3f05434fd67f4c23851ada9b0fd08f7355",
+      "blob_sha": "61c2147ca7b8a7bb62f149ec76b3e7f23b2e89c4"
+    },
+    {
+      "name": "EN_008.bin",
+      "bytes": 2097152,
+      "sha256": "3aa2effc3c76d169fbcd56bfc9600828f8bc916bab53b397b7485d81fac30c06",
+      "blob_sha": "ff32a71d1a7b48b76f9d55e2f1bd1c0c423f19f2"
+    },
+    {
+      "name": "EN_009.bin",
+      "bytes": 2097152,
+      "sha256": "b4c978e31b34887f7ad9dd1e11f7b8dffeba3e8de239b04052b566036da05fb4",
+      "blob_sha": "5541e351f9c57f632d6213f7a5c3339e71c3f2ca"
+    },
+    {
+      "name": "EN_010.bin",
+      "bytes": 998444,
+      "sha256": "f03a69685d6316088e8df2c58b27d990a8135ad764760c5104f62a6a9d0a1f9c",
+      "blob_sha": "0bf700a94bd5333713636548a511fa9eeaf6054c"
+    }
+  ]
+}

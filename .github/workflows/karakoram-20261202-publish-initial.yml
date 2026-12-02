@@ -1,0 +1,24 @@
+name: Karakoram publish original English and verified documents
+on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261202-publish-initial.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: productions/china-pakistan-20261202/source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python productions/china-pakistan-20261202/source/extract_source.py
+          python -u productions/china-pakistan-20261202/source/publish_initial.py
+        env:
+          GH_TOKEN: ${{ github.token }}
