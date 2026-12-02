@@ -1,0 +1,52 @@
+name: Karakoram repaired sentence translations and Vietnamese delivery
+on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261202-continue.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  vietnamese:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install imageio-ffmpeg==0.6.0
+      - name: Verify and publish original Nam Minh audio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python productions/china-pakistan-20261202/source/publish_vietnamese.py
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        language: [es, fr, pt, fi, ja, ko, de, it, nl, pl, sv, da, no, cs, hi]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python productions/china-pakistan-20261202/source/extract_source.py
+          python -m pip install ctranslate2==4.6.0 sentencepiece==0.2.1 transformers==4.57.1 tokenizers==0.22.0
+      - uses: actions/cache@v4
+        with:
+          path: productions/china-pakistan-20261202/source/runtime/madlad
+          key: karakoram-madlad-fd0b55729c074372eb84b52b9309a00dc65c40c4-v1
+      - run: python productions/china-pakistan-20261202/source/fetch_madlad.py
+      - run: python -u productions/china-pakistan-20261202/source/translate_sentencewise.py '${{ matrix.language }}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: karakoram-sentencewise-${{ matrix.language }}
+          path: |
+            productions/china-pakistan-20261202/source/translations/${{ matrix.language }}.json
+            productions/china-pakistan-20261202/source/translations/sentencewise-${{ matrix.language }}-*.json
+          retention-days: 30

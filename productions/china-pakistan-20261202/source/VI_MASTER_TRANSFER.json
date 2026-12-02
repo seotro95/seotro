@@ -1,0 +1,57 @@
+{
+  "filename": "KARAKORAM_Viet_Nam_Nam_Minh.mp3",
+  "bytes": 19872812,
+  "sha256": "940280e481cd66d57c4b1f22db17a7f3d0b31b6be13766f6aede6ef600ea483d",
+  "parts": [
+    {
+      "name": "VI_001.bin",
+      "bytes": 2097152,
+      "sha256": "755a8393b19b85010d2eeb3886cc1e22c7394600b15b346a401640163a39adbc"
+    },
+    {
+      "name": "VI_002.bin",
+      "bytes": 2097152,
+      "sha256": "58f258dd3c4c313ee9846611f0b38b37ce9b90b2f18a7d0ee1f8dafb04c1a26b"
+    },
+    {
+      "name": "VI_003.bin",
+      "bytes": 2097152,
+      "sha256": "f7e56b01d51a2a12464b51786e36d4aad4e3795dd8538c5b239cfe6afba2fc07"
+    },
+    {
+      "name": "VI_004.bin",
+      "bytes": 2097152,
+      "sha256": "183796662a62dbd87002567f7164fcd90576080610adadaaaa9cf7b2c2419b0b"
+    },
+    {
+      "name": "VI_005.bin",
+      "bytes": 2097152,
+      "sha256": "707383e1c42116578548dc012f9f900cb8cb1b31ee913329c7df1fc0de837e7f"
+    },
+    {
+      "name": "VI_006.bin",
+      "bytes": 2097152,
+      "sha256": "cb937510f51dcfb1908ec077b8d93d68c2e6d047c3ac09c792c93ea5a993defa"
+    },
+    {
+      "name": "VI_007.bin",
+      "bytes": 2097152,
+      "sha256": "e48f0ef4d710306b06b19abf1d6719c093a908e30a13c0679b1463fb72ea475b"
+    },
+    {
+      "name": "VI_008.bin",
+      "bytes": 2097152,
+      "sha256": "53dd8ef6cb8b5174dea207f76f3d82369c68e5fdb8a952d2aff8c3dae2d33fc8"
+    },
+    {
+      "name": "VI_009.bin",
+      "bytes": 2097152,
+      "sha256": "cd7eb207279665149c3f2fee1bfdbd6c1508636f8107e63ebc8f90fa02f52c48"
+    },
+    {
+      "name": "VI_010.bin",
+      "bytes": 998444,
+      "sha256": "20efcc8e1d97ed3e617a8e59fbc6f5449f9c0ee0b41587f92b43b54c05915b33"
+    }
+  ]
+}
