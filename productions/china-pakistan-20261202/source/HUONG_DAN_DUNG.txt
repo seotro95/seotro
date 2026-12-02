@@ -1,0 +1,20 @@
+HƯỚNG DẪN SỬ DỤNG BỘ SẢN XUẤT
+
+Master: tiếng Anh Andrew, 20:42, tốc độ 0,98×, giữ cao độ gốc. Lời đọc mới viết từ câu chuyện hành lang Trung Quốc–Pakistan, theo nội dung tệp người dùng gửi. Không dùng lại chủ đề Bosnia 096 và không tự gán số tập cho ô chủ đề đang để trống.
+
+KỊCH BẢN
+KICH_BAN_EN_20m42s.txt là bản đọc sạch. Bản có mốc chia mười phần. EN_TIMELINE.json lưu thời gian thực từng đoạn và ranh giới từ từ lần tạo giọng. SRT dựa trên audio đã tạo, không chia đều thời gian theo số chữ.
+
+PROMPT
+Có 130 prompt nguồn, mỗi video tạo dài mười giây. Chia 13 TXT, mỗi TXT đúng mười prompt, đánh số liên tục. Mọi prompt kết thúc bằng “Video không có âm thanh, không có lời nói.” Không hình trẻ em. Ưu tiên đường núi, cảng, hiện trường ngoài trời và mô hình giải thích đặt ngoài trời; không phòng thí nghiệm.
+
+TIMELINE
+TIMELINE_130_CANH.csv là gợi ý thứ tự và thời gian sử dụng. Tổng clip nguồn dài hơn phim 20:42 nên cắt đầu/cuối theo voice và dùng nhịp chuyển cảnh phù hợp. Mười giây đầu giữ một vật thể trung tâm. Không kéo dài voice cho khớp video. Nếu cần thay cảnh, dùng video liên quan cùng ý, không bù bằng ảnh chứa chữ.
+
+HÌNH MINH HỌA
+Ảnh/video tạo không phải tư liệu thật, ảnh vệ tinh đã đo hoặc bằng chứng công trình. Không dựng một đường sắt xuyên Khunjerab hay đường ống dầu đang hoạt động chỉ vì có nét vẽ trong kế hoạch. Giữ an toàn giao thông và bốc dỡ; người xuất hiện đều là người trưởng thành.
+
+GIỌNG
+VOICE_PROFILES_LOCKED.json lưu đúng 17 mã và model được yêu cầu, gồm Hindi Ấn Độ. Năm giọng đánh dấu sao: Andrew, Álvaro, Henri, Duarte, Harri ở tempo 0,98. Các giọng khác căn tốc độ từng đoạn theo master. Không đổi cao độ. Với một bản dịch ở tốc độ cố định bị dài hơn khung, cần biên tập câu dịch và tạo lại đúng đoạn; không cắt mất lời hoặc bí mật đổi giọng.
+
+Kiểm tra kỹ thuật không thay việc nghe duyệt bởi người bản ngữ. Không ghi giọng hoàn tất trước khi có tệp audio, kiểm tra thời lượng và link tải thực. Bộ tài liệu hiện chưa phải video MP4 đã dựng; clip hình do người dùng tạo từ prompt hoặc thay bằng footage có quyền sử dụng.
