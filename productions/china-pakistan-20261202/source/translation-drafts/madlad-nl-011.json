@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Zet een houten zadel naast een aanhangwagenbevestiging. Beide objecten beantwoorden een vraag: hoe blijft de lading bevestigd terwijl de drager beweegt? Breid nu het gezichtsveld uit. Een caravan moet zijn volgende stopplaats vinden. Een vrachtwagen moet brandstof, een veilige parkeerplaats en een betrouwbare oversteekplaats vinden. Deze vergelijking verklaart een terugkerend transportprobleem. Het maakt een moderne snelweg niet identiek aan een bepaald oud pad. Valleien kunnen beweging over vele perioden kanaliseren zonder een ononderbroken route door elke eeuw heen te behouden.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

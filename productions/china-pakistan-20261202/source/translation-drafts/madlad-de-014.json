@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Für einen Fahrer, der eine Reise plant, konnte der Kalender entscheiden, ob dieses Tor verfügbar war. Eine offizielle Ankündigung änderte das Bild: Ab Dezember 2024 sollte Khunjerab das ganze Jahr über betrieben werden. Das Datum ist wichtig. Es unterscheidet eine ältere saisonale Vereinbarung von der neueren Betriebspolitik. Eine Grenze für den Winterhandel verfügbar zu halten, erweitert das, was Transportplaner versuchen können. Es erhöht auch die Bedeutung der Menschen und der Ausrüstung, die benötigt werden, um die Bewegung durch die kalten Monate zu unterstützen.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

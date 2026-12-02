@@ -1,0 +1,11 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "La liste officielle des projets distingue également les travaux terminés des projets encore en préparation. La mise à niveau proposée de la ligne ferroviaire principale du Pakistan est une entreprise distincte, avec un itinéraire spécifique au Pakistan. Elle ne devrait pas être présentée comme un chemin de fer terminé à travers Khunjerab. Cette distinction empêche une carte ambitieuse de devenir discrètement une revendication sur le service existant. Notre conteneur continue vers la côte en utilisant les liaisons réellement disponibles. Au bord de l'eau, une autre distinction importante attend: avoir un port et avoir un service de transport maritime occupé sont des réalisations différentes.",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

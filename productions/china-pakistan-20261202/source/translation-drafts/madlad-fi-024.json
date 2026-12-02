@@ -1,0 +1,13 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Viisi tunnelia osoittavat täydellisen vastauksen tähän sijaintiin. Niiden olemassaolo ei tee jokaisesta pitkän aikavälin käytäväehdotuksesta valmiita laitteita. Kiinan ja Pakistanin välinen taloudellinen käytävä kokoaa yhteen eri-ikäisiä, eri tarkoituksia ja eri vaiheita saavuttaneita hankkeita. Hyvä tilinpäätös pitää nämä kategoriat näkyvissä. Kun järvi on lähetyksemme takana, seuraava vaihe avautuu laajempaan maahan. Tie on kohtaamassa verkoston, jonka hyödyllisyys riippuu paljon enemmän kuin yhdestä dramaattisesta vuorten läpi kulkemisesta.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [],
+  "numeric_review_required": true
+}

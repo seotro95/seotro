@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Una spedizione da Kashgar deve raggiungere un gateway oceanico o un'altra rete terrestre verso il suo cliente. Gwadar offre una possibile direzione sulla costa del Mar Arabico del Pakistan. Ma segui la linea a sud. Attraversa un confine, sale un alto passo, infila strette valli, attraversa il Pakistan e raggiunge un porto. Ogni cambiamento introduce un altro problema operativo.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

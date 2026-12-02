@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Wyobraźmy sobie załadowaną ciężarówkę zbliżającą się do wody, zanim otworzyła się ta zastępcza. Jej ładunek nie może płynąć. Przeprawa łodzią dodaje kolejny transfer, kolejną kolejkę i kolejną szansę na przegapienie dostawy. Daleko, statek ma swój własny czas wypłynięcia. To jest to, co naprawdę zawiera korytarz transportowy: oddzielne podróże, które muszą się ze sobą zgadzać. Piękna droga rozwiązuje tylko część problemu. W Attabad brakujące połączenie uwypukliło tę zależność. Jeden zepsuty odcinek mógłby powstrzymać ruch daleko poza dolinę.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

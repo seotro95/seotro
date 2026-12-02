@@ -1,0 +1,15 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Os 5 túneis demonstram uma resposta completa neste local. Sua existência não transforma todas as propostas de corredor de longo prazo em uma instalação concluída. O Corredor Econômico China-Paquistão reúne projetos de diferentes idades, propósitos e estados de conclusão. Um relato sólido mantém essas categorias visíveis. Com o lago atrás de nosso embarque, a próxima etapa se abre para um país mais amplo. A estrada está prestes a encontrar uma rede cuja utilidade depende de muito mais do que uma passagem dramática através das montanhas.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [
+    "5"
+  ],
+  "numeric_review_required": false
+}

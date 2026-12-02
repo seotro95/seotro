@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "中国の西端に近いカシュガルの外の貨物倉庫を想像してください。成人ドライバーがトレーラーの固定を確認し、タクシーに戻ります。荷物には目的地、重量、文書が含まれています。貨物は問題を具体化します。最初の山の曲がり角に到達する前に、誰かがどのように運ぶか、どこで止まるか、どこで所有者が変わるかを決めなければなりません。旅はこれらの実際的な決断から始まります。",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

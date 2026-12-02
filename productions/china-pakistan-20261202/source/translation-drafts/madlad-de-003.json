@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Stellen Sie sich einen beladenen LKW vor, der sich dem Wasser nähert, bevor der Ersatz geöffnet wurde. Seine Ladung kann nicht schwimmen. Eine Bootsüberfahrt fügt einen weiteren Transfer hinzu, eine weitere Schlange und eine weitere Chance für eine verpasste Lieferung. Ein Schiff hat weit weg seine eigene Abfahrtszeit. Das ist es, was ein Transportkorridor wirklich enthält: separate Reisen, die miteinander übereinstimmen müssen. Eine schöne Straße löst nur einen Teil des Problems. In Attabad machte die fehlende Verbindung diese Abhängigkeit sichtbar. Ein defekter Abschnitt könnte Bewegungen weit über das Tal hinaus aufhalten.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

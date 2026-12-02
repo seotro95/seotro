@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "En las llanuras, la escala visual cambia. Las carreteras más anchas y los asentamientos más cercanos crean más conexiones de carga. Un proyecto de corredor completado es la autopista Multan-Sukkur, que se encuentra a 392 kilómetros. Otro es la mejora Havelian-Thakot más al norte. Estos son diferentes enlaces dentro de una red más grande. No hacen que todos los envíos sigan un itinerario idéntico. La ruta elegida para una carga depende de su punto de partida, destino, conexiones disponibles y las condiciones que se aplican cuando viaja.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

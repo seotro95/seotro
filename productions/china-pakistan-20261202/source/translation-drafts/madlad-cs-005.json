@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Kontejnerová loď přepravuje tisíce ocelových krabic. Přesun stejného nákladu po silnici se stává obrovským počtem samostatných cest. Na moři se rušné trasy také setkávají s úzkými průchody. Mezi Malajským poloostrovem a Sumatrou spojuje Malacký průliv Indický a Tichý oceán. Jeho poloha je důležitá pro obchod mezi Středním východem a východní Asií. Úzké místo má globální důsledky. Udržování alternativních tras vyvolává otázky odolnosti i vzdálenosti.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

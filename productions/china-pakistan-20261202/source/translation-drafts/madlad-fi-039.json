@@ -1,0 +1,11 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Kuvittele kuljettaja tarkastamassa samaa kiinnitystä pitkän päivän päätteeksi. Suuresta reitistä on tullut tavanomaisia päätöksiä: missä pysähtyä, kehen ottaa yhteyttä ja milloin jatkaa. Kauempana etelässä toinen työntekijä valmistelee laituripaikkaa tai tarkistaa konttiliikennettä. Heidän tehtäviensä on täytyttävä. Luotettavuus rakentuu toistolla. Tämä on se, mitä avajaisseremonia voi aloittaa, mutta ei voi lopettaa: tehdä vaikeasta matkasta riittävän luotettava, jotta tuntemattomat voivat järjestää työnsä sen ympärille.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

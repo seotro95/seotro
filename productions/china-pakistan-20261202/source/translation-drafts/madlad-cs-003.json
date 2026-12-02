@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Představte si naložený kamion blížící se k vodě předtím, než se otevřela náhrada. Jeho náklad nemůže plavat. Překročení lodí přidává další přestup, další frontu a další šanci na zmeškanou dodávku. Daleko, loď má svůj vlastní čas odjezdu. To je to, co dopravní koridor skutečně obsahuje: samostatné cesty, které se musí vzájemně shodovat. Krásná silnice řeší jen část problému. V Attabadu chybějící spojení zviditelnilo tuto závislost. Jeden přerušený úsek by mohl zadržet pohyb daleko za údolím.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

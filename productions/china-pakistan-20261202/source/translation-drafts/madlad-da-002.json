@@ -1,0 +1,19 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Den 4. januar 2010 blokerede et jordskred Hunza-floden. Vand ophobede sig bag klippen og slugte dele af Karakoram-motorvejen, hvilket afbrød en vigtig forbindelse mellem Pakistan og Kina. At rydde murbrokker ville aldrig være nok. Vejen selv var under vand. Ingeniører genoprettede til sidst forbindelsen med en ny tilpasning, der omfattede 5 tunneler. Her er den første overraskelse: at nå havet afhænger af at overleve en sø højt i bjergene. Dalen var blevet forhindring, og erstatningen skulle finde en anden vej igennem den.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_review_required": false
+}

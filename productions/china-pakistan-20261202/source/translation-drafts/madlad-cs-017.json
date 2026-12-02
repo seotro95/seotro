@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Řeka zabírá dno údolí. Strmé svahy zabírají jeho strany. Silnice musí najít pozici mezi nimi. Z vysokého úhlu pohledu se může zdát jako tenký škrábanec podél skály. Na úrovni silnice je tento škrábanec posloupností rozhodnutí o ohybech, mostech, opěrných konstrukcích a odvodnění. Přesuňte ji od řeky a možná budete muset řezat do svahu. Přesuňte ji směrem k řece a můžete ji vystavit erozi. Každá volba mění práci potřebnou k podpoře stejného pásu vozovky.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

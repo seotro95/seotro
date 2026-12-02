@@ -1,0 +1,16 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Die Hafenbehörde von Gwadar listet drei Mehrzweck-Liegeplätze entlang eines etwa 600 Meter langen Kais auf. Stellen Sie sich ein Schiff vor, das aus dem Arabischen Meer herankommt. Es benötigt einen geeigneten Kanal, genügend Wasser darunter und Platz zum Wenden und Anlegen. Seine Ladung muss dann umgeschlagen und weitertransportiert werden. Die Küste liefert eine Position. Der Service muss aufgebaut werden, durch Ausrüstung und Menschen, die die Bewegungen der tatsächlichen Schiffe und ihrer Ladungen koordinieren.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "3",
+    "600"
+  ],
+  "numeric_values_seen": [
+    "600"
+  ],
+  "numeric_review_required": true
+}

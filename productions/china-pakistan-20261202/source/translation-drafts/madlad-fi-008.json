@@ -1,0 +1,11 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Siksi kahden etäisyyden dramaattinen vertailu voi olla harhaanjohtavaa. Eri lähtökohdista, eri rahdeista tai kuvitelluista putkista lasketut luvut eivät kuvaa samaa matkaa. Voimme määrittää maantieteelliset etäisyydet ja tarkastaa toteutuneet yhteydet. Jokaisen lähetyksen universaali säästö vaatii paljon enemmän näyttöä. Hyödyllinen kysymys on kapeampi ja mielenkiintoisempi: mitä liikkeitä tämä yhteys voi palvella hyvin? Selvittääksemme tämän lähetyksemme poistuu kartalta ja astuu ensimmäiseen toimivaan maisemaan, jossa tiet jo kohtaavat toisia teitä.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

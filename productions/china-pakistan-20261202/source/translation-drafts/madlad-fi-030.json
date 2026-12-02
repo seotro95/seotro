@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Seuraa konttia, kun se saapuu maalle. Hissi asettaa sen odottavaan perävaunuun. Kuorma-auto suuntaa satamayhteyteen sen sijaan, että päättäisi matkan nosturiin. Gwadarin East Bay Expressway, 19 kilometrin pituinen yhteys, joka otetaan käyttöön kesäkuussa 2022, yhdistää sataman ja vapaa-alueen rannikkomoottoritieverkostoon. Se vastaa käytännön kysymykseen: miten rahti liikkuu sataman ja sen takana olevien teiden välillä? Jopa pitkä kansainvälinen käytävä voi olla riippuvainen sen lopullisen paikallisen yhteyden laadusta.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

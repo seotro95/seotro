@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Czarny pas drogi znika pod turkusową wodą. Dlaczego autostrada prowadząca do oceanu kończy się na dnie jeziora? To jest Attabad, w północnym Pakistanie. Poza wodą ciężarówki wjeżdżają teraz do tuneli wyciętych w zboczu góry. Śledź jedną przesyłkę z zachodnich Chin do Morza Arabskiego i pojawia się większe pytanie. Czego potrzeba, aby ta górska trasa była użyteczna, dzień po dniu? Odpowiedź zaczyna się od rzeki, która nagle przestała się poruszać.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

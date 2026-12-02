@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Følg en container, når den når land. En elevator placerer den på en trailer, der venter. Lastbilen kører mod havneforbindelsen i stedet for at afslutte sin rejse ved kranen. Gwadars East Bay Expressway, en 19 km lang forbindelse, der indvies i juni 2022, forbinder havnen og frizonen mod kystmotorvejsnettet. Den besvarer et praktisk spørgsmål: Hvordan bevæger godset sig mellem havnen og vejene uden for den? Selv en lang international korridor kan afhænge af kvaliteten af den endelige lokale forbindelse.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

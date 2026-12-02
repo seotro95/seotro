@@ -1,0 +1,11 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "C’est pourquoi une comparaison dramatique entre deux distances peut être trompeuse. Les chiffres calculés à partir de différents points de départ, de différentes cargaisons ou d’un pipeline imaginé ne décrivent pas le même voyage. Nous pouvons établir la géographie et inspecter les liaisons effectuées. Une économie universelle pour chaque expédition nécessiterait beaucoup plus de preuves. La question utile est plus étroite et plus intéressante: quels mouvements cette connexion peut-elle bien servir? Pour le savoir, notre expédition quitte la carte et entre dans le premier paysage de travail, où les routes se croisent déjà avec d’autres routes.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

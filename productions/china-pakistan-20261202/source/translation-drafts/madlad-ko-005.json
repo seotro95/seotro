@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "컨테이너 선박은 수천 개의 강철 상자를 운반합니다. 동일한 화물을 도로로 이동시키면 엄청난 수의 별도의 여행이 됩니다. 바다에서는 바쁜 노선도 좁은 통로에 부딪 힙니다. 말레이 반도와 수마트라 사이에 있는 말라카 해협은 인도양과 태평양을 연결합니다. 중동과 동아시아 간의 무역에 중요한 위치입니다. 이 병목 현상은 전 세계적인 영향을 미칩니다. 대체 루트를 유지하는 것은 거리뿐만 아니라 회복력에 대한 질문을 제기합니다.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

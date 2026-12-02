@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Oba objekty odpovídají na otázku: jak zůstává náklad připevněn, zatímco se nosič pohybuje? Nyní rozšiřme pohled. Karavana musí najít své další místo zastavení. Nákladní vůz musí najít palivo, bezpečné parkovací místo a spolehlivý přechod. Toto srovnání vysvětluje opakující se dopravní problém. Moderní dálnice není totožná s konkrétní starou stezkou. Údolí mohou směrovat pohyb napříč mnoha obdobími, aniž by si zachovala nepřerušenou trasu v každém století.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

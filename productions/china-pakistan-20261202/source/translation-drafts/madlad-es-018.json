@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imagine una abertura de drenaje junto a un área de mantenimiento protegida. El agua pasa por debajo de la carretera en lugar de a través de su superficie. La lluvia y el agua de deshielo necesitan un lugar para ir; obstruir ese flujo puede dañar la estructura que soporta el tráfico. Una alcantarilla proporciona un paso controlado. Las estructuras pequeñas tienen grandes responsabilidades. A través de una larga carretera de montaña, su condición importa junto con los famosos túneles, incluso cuando nadie se detiene para fotografiarlos.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

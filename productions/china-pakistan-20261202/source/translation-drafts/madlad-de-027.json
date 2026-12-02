@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Zu den fertiggestellten Korridorverbindungen gehört auch ein 820 Kilometer langes Glasfaserprojekt, dessen Fracht Informationen sind: Aufträge, Fahrpläne und Dokumente, die neben physischen Gütern über eine andere Verbindung reisen. Verkehr, Kommunikation, Energie und Industrie hängen voneinander ab. Die Verbindungen müssen zusammenarbeiten. Eine Fabrik braucht Strom und Kunden; eine Sendung braucht Vereinbarungen an beiden Enden.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

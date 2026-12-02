@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Aseta nyt konttiin todellinen tilaus. Ehkä asiakas tarvitsee valmistettuja osia tiettyyn viikkoon mennessä. Asiaankuuluvasta kysymyksestä tulee toimitettujen osien kokonaiskustannukset: kuljetus, käsittely, paperityöt, varastointi, vakuutus ja viivästyksen seuraukset. Etäisyys on yksi osa tätä laskelmaa. Luotettavuus voi muuttaa vastausta. Reitti voi olla arvokas joillekin länsikiinalaisille lähetyksille, mutta siitä ei tule parasta vaihtoehtoa tavaroille, jotka on valmistettu Itä-Kiinan sataman vieressä. Lähtötehdas ja vastaanottava asiakas kuuluvat samaan kuvaan kuin tie.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Žádná opěrná zeď nebo tunelový návrh nevyřeší každý svah podél dálnice. Specifické podmínky terénu vyžadují specifické posouzení; scény zde ilustrují mechanismy spíše než certifikované návrhy pro skutečné místo. Širší bod je viditelný, aniž bychom předstírali, že tyto návrhy řešíme sami. Budování trasy vytváří trvalý vztah s vodou, horninou a počasím. V Attabadu všechny tři změnily trasu v měřítku, které by běžné vyčištění nemohlo zvrátit. To nás přivádí zpět k jezeru a k pěti otvorům vyříznutým do svahu hory.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

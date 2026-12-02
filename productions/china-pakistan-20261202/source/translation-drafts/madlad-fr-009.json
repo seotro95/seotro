@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Imaginez un dépôt de marchandises à l'extérieur de Kashgar, près de la frontière occidentale de la Chine. Un conducteur adulte vérifie l'attache d'une remorque et revient à la cabine. La cargaison a une destination, un poids et des documents. La cargaison rend la question concrète. Avant le premier virage, quelqu'un doit décider comment elle se déplacera, où elle s'arrêtera et où elle pourrait changer de mains. Le voyage commence par ces décisions pratiques.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

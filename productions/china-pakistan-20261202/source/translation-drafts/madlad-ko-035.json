@@ -1,0 +1,11 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "석유는 규모의 문제를 특히 명확하게 보여준다. 탱커는 엄청난 양의 화물을 이동시킨다. 도로를 통해 내륙으로 석유를 보내는 것은 차량, 취급, 저장, 산악 여행을 필요로 한다. 고속도로만으로는 특별히 지어진 파이프라인의 지속적인 흐름을 제공할 수 없다. 따라서 해양 우회로에 대한 주장은 실제 교통 시설과 그 운영 능력을 확인해야 한다. 복도는 특정 무역, 서비스, 연결을 통해 지역적 가치를 갖을 수 있으며, 멀리 떨어진 해상 운송의 대부분은 다른 루트에 의존한다.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

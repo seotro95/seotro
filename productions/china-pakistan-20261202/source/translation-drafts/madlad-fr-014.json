@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Pendant de nombreuses années, la fermeture hivernale était une caractéristique régulière de ce passage. Pour un conducteur planifiant un voyage, le calendrier pouvait déterminer si cette porte était disponible. Une annonce officielle a changé le tableau : à partir de décembre 2024, Khunjerab devait fonctionner toute l’année. La date est importante. Elle distingue un ancien arrangement saisonnier de la nouvelle politique d’exploitation. Le maintien d’une frontière disponible pour le commerce hivernal élargit ce que les planificateurs de transport peuvent essayer.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Historiallisesta vertailusta jää käytännön oppitunti. Porttiin saapuminen on hyödyllistä vain, jos seuraava vaihe toimii. Moderni kuorma-auto tuo mukanaan vaatimuksia, joita matkailuvaunulla ei koskaan ollut, akselikuormista polttoainevarastoihin. Voimme seurata näitä vaatimuksia olettamatta, että moderni reitti vain toistaa muinaisen reitin. Maaperä määrää omat valintansa. Edessä oleva maasto nousee kohti Khunjerabia. Rahtimme lähestyy risteystä, jossa rutiinipysähdys vaatii enemmän valmistelua ja jossa toimintapolitiikan muutos voi muuttaa koko matkan aikataulua.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

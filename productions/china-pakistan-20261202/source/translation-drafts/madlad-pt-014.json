@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Por muitos anos, o fechamento de inverno foi uma característica regular dessa travessia. Para um motorista planejando uma viagem, o calendário poderia decidir se esse portão estava disponível. Um anúncio oficial mudou o quadro: a partir de dezembro de 2024, Khunjerab deveria operar durante todo o ano. A data importa. Ela distingue um acordo sazonal mais antigo da nova política operacional. Manter uma fronteira disponível para o comércio de inverno expande o que os planejadores de transporte podem tentar.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

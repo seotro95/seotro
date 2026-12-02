@@ -1,0 +1,11 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Joten miksi valita reitti näiden vuorten läpi kohti valtamerta? Koska se tarjoaa toisen suunnan tietyille paikoille ja tietyille liikkeille, ja koska yhteydet voivat myös palvella matkan varrella olevia yhteisöjä ja yrityksiä. Hyötyykö lähetys siitä, riippuu siitä, onko sille saatavilla täydellinen palvelu. Hankkeet tarjoavat mahdollisuuksia rakentaa tätä palvelua. Ne eivät poista tarvetta ylläpitää tietä, toimittaa kaupunkia, operoida ylityspaikkaa, käsitellä rahtia tai löytää asiakkaita, jotka ovat halukkaita palaamaan seuraavan tilauksen kanssa.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

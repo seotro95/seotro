@@ -1,0 +1,11 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Hlavní plán ukazuje zamýšlenou budoucnost; slavnostní otevření zaznamenává určitý milník; pokračující provoz vyžaduje vlastní důkazy. Ty by měly zůstat odděleny při posuzování přístavu a města. Letiště a svobodná zóna přidávají další možnosti, ale naše zásilka stále potřebuje přepravní spojení, které vyhovuje jejímu zákazníkovi. Jeřáb může umístit krabici na nábřeží. Nemůže vytvořit poptávku po obsahu. Po horách a dálnici může mít nejtěžší zbývající překážka vůbec žádný dramatický tvar. Může to být prázdné místo v plavebním řádu.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

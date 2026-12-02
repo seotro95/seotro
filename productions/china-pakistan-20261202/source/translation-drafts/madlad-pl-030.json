@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Podążaj za kontenerem, gdy dociera on do brzegu. Winda umieszcza go na czekającej naczepie. Ciężarówka zmierza w kierunku połączenia portowego, a nie kończy podróży przy dźwigu. Droga ekspresowa East Bay Expressway w Gwadarze, 19-kilometrowe połączenie, które zostanie otwarte w czerwcu 2022 r., łączy port i strefę wolnocłową z siecią autostrad przybrzeżnych. Rozwiązuje praktyczne pytanie: w jaki sposób ładunek przemieszcza się między portem a drogami poza nim? Nawet długi korytarz międzynarodowy może zależeć od jakości jego końcowego połączenia lokalnego.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

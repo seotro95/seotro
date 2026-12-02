@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Hacia el sur, la carretera conduce hacia Tashkurgan y el país alto cerca de la frontera con Pakistán. Asentamientos, pastizales, laderas pálidas y picos nevados reemplazan la idea de un espacio vacío entre dos puntos. Los viajeros más antiguos también tenían que encontrar pasajes viables a través de estos paisajes. Las rutas de la seda formaban una red de rutas cambiantes y lugares de parada. Los comerciantes necesitaban agua, alimentos, refugio, animales y acuerdos con la gente a lo largo del camino. Sus viajes dependían de una cadena de conexiones locales, al igual que un envío moderno depende de los servicios más allá de la superficie pavimentada.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

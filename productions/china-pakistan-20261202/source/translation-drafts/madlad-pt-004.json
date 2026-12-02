@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "O desastre também destruiu casas e interrompeu comunidades cujas vidas estavam aqui muito antes dos últimos planos comerciais. A popularidade posterior do lago com os visitantes não apaga essa perda. Sua costa agora oferece uma visão extraordinária de uma resposta prática de engenharia: a antiga rota desaparece, enquanto a substituição mantém sua linha através da rocha sólida.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

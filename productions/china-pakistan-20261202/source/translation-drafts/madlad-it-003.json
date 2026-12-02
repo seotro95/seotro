@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Immaginate un camion carico che si avvicina all’acqua prima che si apra quella sostitutiva. Il suo carico non può nuotare. Un passaggio in barca aggiunge un altro trasferimento, un’altra coda, e un’altra possibilità per una consegna mancata. Lontano, una nave ha il proprio orario di partenza. Questo è ciò che un corridoio di trasporto contiene davvero: viaggi separati che devono concordare tra loro. Una bella strada risolve solo una parte del problema. Ad Attabad, il collegamento mancante ha reso visibile questa dipendenza. Un tratto rotto potrebbe trattenere i movimenti ben oltre la valle.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

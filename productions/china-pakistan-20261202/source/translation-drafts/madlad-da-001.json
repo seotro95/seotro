@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En stribe sort vej forsvinder under det turkisblå vand. Hvorfor skulle en motorvej til havet ende på bunden af en sø? Dette er Attabad i det nordlige Pakistan. På den anden side af vandet kører lastbilerne nu ind i tunneller, der er skåret gennem bjergsiden. Følg en forsendelse fra det vestlige Kina til Det Arabiske Hav, og et større spørgsmål dukker op. Hvad skal der til for at gøre denne bjergrute nyttig, dag efter dag?",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

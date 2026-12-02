@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Etelään päin tie johtaa Tashkurganiin ja Pakistanin rajan tuntumaan. Asutukset, laidunmaat, kalpeat rinteet ja lumiset huiput korvaavat ajatuksen kahden pisteen välisestä tyhjästä tilasta. Myös vanhempien matkailijoiden oli löydettävä toimivia kulkuväyliä näiden maisemien läpi. Silkkitiet muodostivat reittien ja pysähdyspaikkojen verkoston. Kauppiaat tarvitsivat vettä, ruokaa, suojaa, eläimiä ja sopimuksia matkan varrella olevien ihmisten kanssa. Heidän matkansa olivat riippuvaisia paikallisten yhteyksien ketjusta, aivan kuten nykyaikainen rahti riippuu päällystetyn pinnan ulkopuolella olevista palveluista.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

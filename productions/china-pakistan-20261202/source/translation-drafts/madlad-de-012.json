@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Der historische Vergleich hinterlässt eine praktische Lektion. Ein Tor zu erreichen ist nur dann sinnvoll, wenn die nächste Etappe funktioniert. Ein moderner LKW bringt Anforderungen mit sich, die ein Wohnwagen nie hatte, von Achslasten bis hin zu Kraftstoffversorgung. Wir können diesen Anforderungen folgen, ohne davon auszugehen, dass eine moderne Route einfach eine alte wiederholt. Der Boden legt seine eigenen Entscheidungen fest. Vor uns steigt das Gelände in Richtung Khunjerab an. Unsere Fracht nähert sich einer Kreuzung, an der ein Routine-Stopp mehr Vorbereitung erfordert und an der eine Änderung der Betriebspolitik den Zeitplan einer ganzen Reise verändern kann.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

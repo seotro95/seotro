@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "완성된 복도 링크에는 또한 820km의 광섬유 프로젝트가 포함되어 있습니다. 이 프로젝트의 화물은 정보입니다. 주문, 일정 및 문서가 다른 연결을 통해 물리적 상품과 함께 이동합니다. 운송, 통신, 에너지 및 산업은 서로 의존합니다. 링크는 협력해야합니다. 공장에는 전력과 고객이 필요하며, 화물은 양쪽 끝에서 준비가 필요합니다.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

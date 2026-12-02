@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Představte si odvodňovací otvor vedle chráněné údržbové oblasti. Voda protéká pod silnicí, nikoli přes její povrch. Dešťová voda a voda z roztaveného sněhu potřebují někam jít; překážka tohoto toku může poškodit konstrukci nesoucí provoz. Přepad poskytuje kontrolovaný průchod. Malé konstrukce nesou velkou odpovědnost. Na druhé straně dlouhé horské silnice je jejich stav důležitý stejně jako slavné tunely, i když se nikdo nezastaví, aby je vyfotografoval.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

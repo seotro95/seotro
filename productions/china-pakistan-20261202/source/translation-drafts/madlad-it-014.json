@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Per molti anni, la chiusura invernale è stata una caratteristica regolare di questo passaggio. Per un conducente che pianifica un viaggio, il calendario poteva decidere se questo cancello era disponibile. Un annuncio ufficiale ha cambiato il quadro: da dicembre 2024, Khunjerab doveva operare tutto l'anno. La data è importante. Distingue un vecchio accordo stagionale dalla nuova politica operativa. Mantenere un confine disponibile per il commercio invernale espande ciò che i pianificatori dei trasporti possono tentare.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

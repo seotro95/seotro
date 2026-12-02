@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "중국의 동부 해안에는 광범위한 항구가 있으며 서부 지역은 다른 지리적 특성을 가지고 있습니다. 카슈가르에서 발송되는 물품은 해양 게이트웨이 또는 다른 육상 네트워크를 통해 고객에게 도달해야 합니다. 과다르는 파키스탄의 아라비아해 해안에서 가능한 방향을 제시합니다. 그러나 남쪽 선을 따르십시오. 국경을 넘고, 고산을 오르고, 좁은 계곡을 지나고, 파키스탄을 가로질러 항구에 도착합니다.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

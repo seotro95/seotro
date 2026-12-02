@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "En flod upptar botten av dalen. Branta sluttningar upptar dess sidor. Vägen måste hitta en position mellan dem. Från en hög utsiktspunkt kan det verka som en tunn repa längs berget. På vägnivå är repan en sekvens av beslut om kurvor, broar, stödkonstruktioner och dränering. Flytta den bort från floden och du kan behöva skära in i sluttningen. Flytta den mot floden och du kan utsätta den för erosion. Varje val ändrar det arbete som krävs för att stödja samma remsa av beläggning.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "긴 하루가 끝나고 운전자가 같은 패스너를 확인하는 것을 상상해 보십시오. 어디서 멈추고, 누구에게 연락하고, 언제 진행해야 하는지에 대한 일상적인 결정이 큰 경로가 되었습니다. 남쪽으로 더 나아가 다른 작업자가 항구를 준비하거나 컨테이너 이동을 확인합니다. 그들의 작업은 일치해야합니다. 신뢰성은 반복을 통해 구축됩니다. 이것이 개막식이 시작할 수 있지만 끝낼 수 없는 것입니다: 낯선 사람이 그 주변에서 작업을 조직할 수 있도록 어려운 여정을 충분히 신뢰할 수 있도록 만드는 것입니다.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Lägg en packsadel i trä bredvid en släpvagnskoppling. Båda objekten svarar på en fråga: hur hålls lasten på plats medan släpvagnen rör sig? Vidga nu vyn. En husvagn måste hitta sin nästa stoppplats. En lastbil måste hitta bränsle, en säker parkeringsplats och en tillförlitlig korsning. Denna jämförelse förklarar ett återkommande transportproblem. Det gör inte en modern motorväg identisk med en viss forntida stig. Dalar kan kanalisera rörelse över många perioder utan att bevara en obruten rutt genom varje århundrade.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

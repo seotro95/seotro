@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Pás černé silnice mizí pod tyrkysovou vodou. Proč by dálnice k oceánu měla končit na dně jezera? Tohle je Attabad v severním Pákistánu. Za vodou nyní kamiony vjíždějí do tunelů proražených horským svahem. Sledujte jednu zásilku ze západní Číny k Arabskému moři a objeví se větší otázka. Co je potřeba k tomu, aby byla tato horská trasa den co den užitečná? Odpověď začíná řekou, která se náhle zastavila.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

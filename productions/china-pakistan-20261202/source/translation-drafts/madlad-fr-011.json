@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Les deux objets répondent à une question : comment la charge reste-t-elle attachée pendant que le transporteur se déplace? Maintenant, élargissez la vue. Une caravane doit trouver son prochain endroit d’arrêt. Un camion doit trouver du carburant, une aire de stationnement sûre et un passage fiable. Cette comparaison explique un problème de transport récurrent. Elle ne rend pas une route moderne identique à un sentier ancien particulier. Les vallées peuvent canaliser le mouvement à travers de nombreuses périodes sans préserver une route ininterrompue à travers chaque siècle.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

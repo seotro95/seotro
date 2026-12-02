@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "För en förare som planerar en resa, kan kalendern avgöra om denna grind var tillgänglig. Ett officiellt tillkännagivande förändrade bilden: från december 2024 skulle Khunjerab vara i drift året runt. Datumet är viktigt. Det skiljer ett äldre säsongsarrangemang från den nyare driftspolicyn. Att hålla en gräns tillgänglig för vinterhandel utökar vad transportplanerare kan försöka. Det ökar också betydelsen av de människor och den utrustning som behövs för att stödja rörlighet genom de kalla månaderna.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

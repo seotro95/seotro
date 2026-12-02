@@ -1,0 +1,14 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Imaginez un navire qui approche de la mer d'Arabie. Il a besoin d'un chenal approprié, d'assez d'eau sous lui et d'espace pour tourner et s'amarrer. Sa cargaison doit ensuite être manutentionnée et transportée. La côte fournit une position. Le service doit être construit, grâce à l'équipement et au personnel coordonnant les mouvements des navires réels et de leurs chargements.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "3",
+    "600"
+  ],
+  "numeric_values_seen": [],
+  "numeric_review_required": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Öljy tekee mittakaavaongelman erityisen selväksi. Säiliöalus kuljettaa valtavaa kuormaa. Öljyn kuljettaminen sisämaahan maanteitse tuo mukanaan ajoneuvoja, käsittelyä, varastointia ja vuoristomatkailua. Valtatie yksin ei tarjoa tarkoitukseen rakennettujen putkistojen jatkuvaa virtausta. Valtameren ohitusväitteissä on siksi tunnistettava todelliset kuljetuslaitteet ja niiden toimintakapasiteetti. Käytävällä voi olla alueellista arvoa tiettyjen kauppojen, palvelujen ja yhteyksien kautta, kun taas suurin osa kaukaisista meriliikenteistä on edelleen riippuvaisia muista reiteistä.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

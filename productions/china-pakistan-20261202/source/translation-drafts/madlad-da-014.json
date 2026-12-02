@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "I mange år var vinterlukning et regelmæssigt træk ved denne overgang. For en chauffør, der planlægger en rejse, kunne kalenderen afgøre, om denne port var tilgængelig. En officiel meddelelse ændrede billedet: fra december 2024 skulle Khunjerab operere hele året. Datoen er vigtig. Den adskiller en ældre sæsonmæssig ordning fra den nyere driftspolitik. At holde en grænse til rådighed for vinterhandel udvider, hvad transportplanlæggere kan forsøge. Det øger også betydningen af de mennesker og det udstyr, der er nødvendigt for at støtte bevægelsen gennem de kolde måneder.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

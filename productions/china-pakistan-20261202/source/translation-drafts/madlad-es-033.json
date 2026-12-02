@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dos contenedores idénticos pueden tener economías de transporte muy diferentes. Uno lleva mercancías valiosas que pesan relativamente poco; otro contiene un producto pesado y barato. Sus propietarios pueden elegir rutas diferentes desde la misma ciudad. La carga cambia la respuesta. Una fecha límite, una carga de regreso o un nuevo destino cambian el cálculo de nuevo. Un corredor útil atrae a los clientes repetidamente. El éxito significa que suficientes negocios encuentran el servicio completo que vale la pena comprar, en lugar de un vehículo que completa el viaje.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

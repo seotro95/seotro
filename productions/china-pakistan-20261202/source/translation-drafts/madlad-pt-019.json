@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Agora olhe para cima. Rochas soltas podem atingir a rota de cima, enquanto um rio pode atacar seu suporte de baixo. Engenheiros estudam o solo, escolhem alinhamentos e usam medidas de proteção adequadas a locais específicos. Equipes de manutenção inspecionam, limpa e repara. Um motorista experimenta o resultado como uma estrada que está aberta, estreita ou temporariamente indisponível. O cliente de transporte experimenta isso como uma entrega que chega a tempo ou precisa de um novo plano. Os processos geológicos se tornam parte de um cronograma comercial através de uma cadeia muito direta de consequências.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "W Khunjerab droga dociera do przejścia granicznego na wysokości prawie 5000 metrów nad poziomem morza. Śnieg i odsłonięty grunt mogą zajmować ten sam widok. Wyobraź sobie, że wychodzisz z zaparkowanego tutaj pojazdu. Powietrze jest rozrzedzone, wiatr wieje przez otwarte zbocza, a ciepła dolina wydaje się bardzo odległa. Ciężarówka przywiozła swój ładunek na grzbiet, ale przybycie na granicę to tylko jeden etap. Kierowcy, pojazdy, dokumenty, procedury celne i dalsza podróż muszą spełniać warunki panujące przy tej wysokiej bramie.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5000"
+  ],
+  "numeric_values_seen": [
+    "5000"
+  ],
+  "numeric_review_required": false
+}

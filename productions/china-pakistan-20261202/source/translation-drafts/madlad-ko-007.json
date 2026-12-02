@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "이제 그 컨테이너 안에 실제 주문을 넣어. 어쩌면 고객은 특정 주에 의해 제조 부품이 필요합니다. 관련된 질문은 전체 배달 비용이 된다: 운송, 취급, 서류 작업, 저장, 보험, 지연의 결과. 거리는 그 계산에 하나의 항목입니다. 신뢰성은 답변을 변경할 수 있습니다. 경로는 일부 서부 중국어 화물에 대한 가치가 될 수 있지만 동부 중국어 항구 옆에 만든 상품에 대한 최선의 선택이되지 않습니다. 출발 공장과 수신 고객은 도로와 같은 그림에 속한다.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

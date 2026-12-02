@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Ett containerfartyg transporterar tusentals stållådor. Flytta samma last på väg och det blir ett enormt antal separata resor. Till sjöss möter också upptagna rutter smala passager. Mellan den malaysiska halvön och Sumatra förbinder Malackasundet Indiska oceanen och Stilla havet. Dess läge är viktigt för handeln mellan Mellanöstern och Ostasien. Flaskhalsen har globala konsekvenser. Att hålla alternativa rutter tillgängliga väcker frågor om motståndskraft såväl som avstånd.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Zwei identische Container können sehr unterschiedliche Transportökonomien haben. Einer transportiert wertvolle Güter, die relativ wenig wiegen, ein anderer enthält ein schweres, billiges Produkt. Ihre Besitzer können verschiedene Routen aus derselben Stadt wählen. Die Ladung ändert die Antwort. Eine Frist, eine Rückführung oder ein neues Ziel ändern die Berechnung erneut. Ein nützlicher Korridor zieht Kunden wiederholt an. Erfolg bedeutet, dass genügend Unternehmen den kompletten Service für den Kauf wert finden, anstatt dass ein Fahrzeug die Reise abschließt.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

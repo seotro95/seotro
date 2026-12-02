@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Les liaisons de corridor achevées comprennent également un projet de fibre optique de 820 kilomètres. Sa cargaison est l’information : les commandes, les horaires et les documents voyagent parallèlement aux marchandises physiques via une connexion différente. Les transports, les communications, l’énergie et l’industrie dépendent les uns des autres. Les liaisons doivent coopérer. Une usine a besoin d’électricité et de clients; un envoi nécessite des arrangements aux deux extrémités.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

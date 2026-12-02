@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Imagine entrar en uno de esos túneles en un vehículo en movimiento. La luz del día brillante se convierte en un interior iluminado. La ruta mantiene una línea a través de la roca, luego lo devuelve a la orilla abierta del lago. Desde el exterior, el portal marca una reunión entre dos ambientes. Dentro, un túnel de carretera requiere una apertura estable, drenaje, una calzada adecuada y disposiciones de operación apropiadas para su diseño. La superficie de conducción es solo la parte que el viajero toca. Gran parte de la ingeniería existe para mantener ese espacio utilizable disponible a lo largo del tiempo.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

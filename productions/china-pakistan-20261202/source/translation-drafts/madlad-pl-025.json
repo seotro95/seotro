@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Na równinach skala wizualna zmienia się. Szersze drogi i bliższe osiedla tworzą więcej połączeń towarowych. Jednym z ukończonych projektów korytarzy jest autostrada Multan-Sukkur, licząca 392 kilometry. Kolejnym jest udoskonalenie Havelian-Thakot dalej na północ. Są to różne połączenia w ramach większej sieci. Nie sprawiają one, że każda przesyłka podąża jedną identyczną trasą. Trasa wybrana dla ładunku zależy od jego punktu początkowego, miejsca przeznaczenia, dostępnych połączeń i warunków, które obowiązują podczas jego podróży.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

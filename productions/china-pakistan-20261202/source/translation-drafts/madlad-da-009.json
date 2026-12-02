@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Forestil dig en fragtplads uden for Kashgar, tæt på Kinas vestlige grænse. En voksen chauffør kontrollerer en trailerkobling og vender tilbage til førerhuset. Lasten har en destination, en vægt og dokumenter. Lasten gør spørgsmålet konkret. Før det første bjergkurv skal nogen beslutte, hvordan den skal rejse, hvor den skal stoppe, og hvor den kan skifte ejer. Rejsen begynder med disse praktiske beslutninger.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

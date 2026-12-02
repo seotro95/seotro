@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "荷物は泳げません。ボートが渡河すると、別の乗り換え、別の列、別の配達ミスの可能性が生じます。遠く離れた場所では、船は別の出発時間を持っています。これが輸送回廊の本質です。互いに合致しなければならない別々の旅行です。美しい道路は問題の一部を解決するだけです。アッタバードでは、欠けている接続がその依存関係を明らかにしました。一つの断片が谷の遠くまで移動を妨げることができました。",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

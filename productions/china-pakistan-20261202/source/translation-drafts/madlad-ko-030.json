@@ -1,0 +1,18 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "컨테이너가 육지에 도착하면 리프트가 컨테이너를 기다리는 트레일러에 올려 놓습니다. 트럭은 크레인에서 여정을 끝내는 것이 아니라 항구 연결을 향해 향합니다. 2022년 6월에 개통될 19km 길이의 과다르 이스트 베이 익스프레스웨이는 항구와 자유지대를 연결하여 해안 고속도로 네트워크를 이루고 있습니다. 이는 항구와 그 너머의 도로 사이에서 화물이 어떻게 이동하는지에 대한 실질적인 문제를 해결합니다.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022",
+    "6"
+  ],
+  "numeric_review_required": false
+}

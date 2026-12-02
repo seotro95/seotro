@@ -1,0 +1,15 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Die 5 Tunnel zeigen eine vollständige Antwort an diesem Ort. Ihre Existenz macht nicht jeden langfristigen Korridorvorschlag zu einer fertigen Anlage. Der China-Pakistan-Wirtschaftskorridor vereint Projekte unterschiedlichen Alters, Zwecks und Fertigstellungsstatus. Ein solider Bericht hält diese Kategorien sichtbar. Mit dem See hinter unserer Sendung öffnet sich die nächste Etappe in ein größeres Land. Die Straße ist dabei, ein Netzwerk zu treffen, dessen Nützlichkeit von viel mehr als einer dramatischen Passage durch die Berge abhängt.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [
+    "5"
+  ],
+  "numeric_review_required": false
+}

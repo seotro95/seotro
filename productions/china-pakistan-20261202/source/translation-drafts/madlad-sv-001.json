@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En svart vägremsa försvinner under det turkosa vattnet. Varför skulle en motorväg till havet sluta på botten av en sjö? Detta är Attabad i norra Pakistan. Bortom vattnet kör lastbilar nu in i tunnlar som skärs genom bergssluttningarna. Följ en last från västra Kina till Arabiska havet, och en större fråga dyker upp. Vad krävs för att göra denna bergsväg användbar, dag efter dag? Svaret börjar med en flod som plötsligt slutar röra sig.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

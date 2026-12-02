@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "川が谷の底を占めています。急な斜面がその両側を占めています。道路はその間の位置を見つけなければなりません。高いところから見ると、それは岩に沿った細いスクラッチのように見えます。道路レベルでは、そのスクラッチは曲線、橋、支え構造、排水に関する決定の一連です。川から遠ざけると、斜面に切り込む必要があるかもしれません。川に向かって移動すると、侵食にさらされるかもしれません。それぞれの選択は、同じストリップの舗装を支えるために必要な作業を変えます。",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Coloque um selim de madeira ao lado de uma fixação de reboque. Ambos os objetos respondem a uma pergunta: como a carga permanece presa enquanto o transportador se move? Agora amplie a visão. Uma caravana deve encontrar seu próximo local de parada. Um caminhão deve encontrar combustível, uma área de estacionamento segura e uma travessia confiável. Esta comparação explica um problema de transporte recorrente. Não torna uma estrada moderna idêntica a uma trilha antiga em particular. Vales podem canalizar o movimento através de muitos períodos sem preservar uma rota ininterrupta através de cada século.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

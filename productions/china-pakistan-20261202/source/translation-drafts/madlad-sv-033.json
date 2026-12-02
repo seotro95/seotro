@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Två identiska containrar kan ha mycket olika transportekonomi. En bär värdefulla varor som väger relativt lite, en annan rymmer en tung, billig produkt. Deras ägare kan välja olika rutter från samma stad. Lasten ändrar svaret. En deadline, en returlast eller en ny destination ändrar beräkningen igen. En användbar korridor lockar kunder upprepade gånger. Framgång innebär att tillräckligt många företag finner den kompletta tjänsten värt att köpa, snarare än ett fordon som slutför resan.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Monien vuosien ajan rajan sulkeminen talvella oli säännöllinen piirre tällä rajanylityspaikalla. Kuljettajalle, joka suunnittelee matkaa, kalenteri saattoi päättää, onko tämä portti käytettävissä. Virallinen ilmoitus muutti kuvaa: joulukuusta 2024 lähtien Khunjerab oli tarkoitus toimia ympäri vuoden. Päivämäärä on tärkeä. Se erottaa vanhemman kausiluonteisen järjestelyn uudemmasta toimintapolitiikasta. Rajan pitäminen käytettävissä talvikauppaa varten laajentaa sitä, mitä kuljetussuunnittelijat voivat yrittää. Se myös lisää ihmisten ja laitteiden merkitystä, joita tarvitaan liikkumisen tukemiseen kylmien kuukausien aikana.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

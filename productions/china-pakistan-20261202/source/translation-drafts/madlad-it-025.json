@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Nelle pianure, la scala visiva cambia. Strade più larghe e insediamenti più vicini creano più collegamenti per il trasporto merci. Un progetto di corridoio completato è l’autostrada Multan-Sukkur, elencata a 392 chilometri. Un altro è il miglioramento Havelian-Thakot più a nord. Si tratta di collegamenti diversi all’interno di una rete più ampia. Non fanno seguire a ogni spedizione un itinerario identico. Il percorso scelto per un carico dipende dal suo punto di partenza, destinazione, collegamenti disponibili e le condizioni che si applicano quando viaggia.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

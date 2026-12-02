@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Una nave portacontainer trasporta migliaia di scatole di acciaio. Se si sposta lo stesso carico su strada, diventa un numero immenso di viaggi separati. In mare, anche le rotte trafficate incontrano passaggi stretti. Tra la penisola malese e Sumatra, lo stretto di Malacca collega gli oceani Indiano e Pacifico. La sua posizione è importante per il commercio tra il Medio Oriente e l'Asia orientale.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

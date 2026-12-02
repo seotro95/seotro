@@ -1,0 +1,19 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Le 4 janvier 2010, un glissement de terrain a bloqué la rivière Hunza. L’eau s’est accumulée derrière le rocher et a englouti des sections de la route du Karakoram, coupant une liaison importante entre le Pakistan et la Chine. Le déblaiement des débris ne suffirait jamais. La route elle-même était sous l’eau. Les ingénieurs ont finalement rétabli la liaison avec un nouvel alignement qui comprenait 5 tunnels. Voici la première surprise : atteindre la mer dépend de survivre à un lac haut dans les montagnes. La vallée était devenue l’obstacle, et le remplacement devait trouver un autre moyen de le traverser.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_review_required": false
+}

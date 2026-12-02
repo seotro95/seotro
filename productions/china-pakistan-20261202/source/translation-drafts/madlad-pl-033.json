@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dwa identyczne kontenery mogą mieć bardzo różną ekonomię transportu. Jeden przewozi cenne towary, które ważą stosunkowo niewiele; drugi zawiera ciężki, tani produkt. Ich właściciele mogą wybrać różne trasy z tego samego miasta. Ładunek zmienia odpowiedź. Termin, ładunek powrotny lub nowy cel znów zmienia obliczenia. Przydatny korytarz przyciąga klientów wielokrotnie. Sukces oznacza, że wystarczająca liczba firm uważa, że warto kupić kompletną usługę, a nie jeden pojazd, który kończy podróż.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

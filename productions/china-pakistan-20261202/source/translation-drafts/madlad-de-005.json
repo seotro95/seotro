@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Ein Containerschiff transportiert Tausende von Stahlkisten. Befördert man dieselbe Ladung auf der Straße, wird sie zu einer immensen Anzahl von separaten Reisen. Auf See treffen auch belebte Routen auf enge Passagen. Zwischen der malaysischen Halbinsel und Sumatra verbindet die Straße von Malakka den Indischen und den Pazifischen Ozean. Ihre Lage ist wichtig für den Handel zwischen dem Nahen Osten und Ostasien. Der Engpass hat globale Folgen. Die Bereitstellung alternativer Routen wirft Fragen der Widerstandsfähigkeit sowie der Entfernung auf.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

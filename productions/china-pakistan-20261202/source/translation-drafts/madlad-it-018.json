@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Immaginate un'apertura di drenaggio accanto a un'area di manutenzione protetta. L'acqua passa sotto la strada invece che sulla sua superficie. La pioggia e l'acqua di fusione hanno bisogno di un posto dove andare; ostacolare il flusso può danneggiare la struttura che sostiene il traffico. Un pozzetto fornisce un passaggio controllato.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

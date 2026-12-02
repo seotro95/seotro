@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Most i tunel również rozwiązują różne elementy układu. Jeden przechodzi przez lukę, drugi przechodzi przez barierę. Pomiędzy nimi znajdują się krótsze otwarte odcinki, które nadal muszą bezpiecznie łączyć się z otaczającą drogą. Wyobraź sobie zdanie, w którym każde słowo musi spotkać się z następnym w dokładnie odpowiednim miejscu. Brakujące ogniwo łamie znaczenie. Na trasie transportu towarowego brakujące połączenie przerywa podróż. Dlatego pomyślna renowacja ma znaczenie wykraczające poza całkowitą długość wydobytej skały lub ułożonej nawierzchni.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

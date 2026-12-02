@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Stellen Sie sich vor, Sie betreten einen dieser Tunnel in einem fahrenden Fahrzeug. Helles Tageslicht wird zu einem beleuchteten Innenraum. Die Route hält eine Linie durch Felsen, dann kehrt Sie zum offenen Seeufer zurück. Von außen markiert das Portal eine Begegnung zwischen zwei Umgebungen. Im Inneren erfordert ein Straßentunnel eine stabile Öffnung, Entwässerung, eine geeignete Fahrbahn und Betriebsvorkehrungen, die seinem Design entsprechen. Die Fahrbahn ist nur der Teil, den der Reisende berührt. Ein Großteil der Technik existiert, um diesen nutzbaren Raum über die Zeit verfügbar zu halten.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Volg een container terwijl deze het land bereikt. Een lift plaatst deze op een wachtende trailer. De vrachtwagen rijdt naar de havenverbinding in plaats van zijn reis te beëindigen bij de kraan. Gwadar's East Bay Expressway, een 19 kilometer lange verbinding die in juni 2022 wordt ingehuldigd, verbindt de haven en de vrije zone met het kustsnelwegennetwerk. Het richt zich op een praktische vraag: hoe verplaatst goederen zich tussen de haven en de wegen erachter? Zelfs een lange internationale corridor kan afhangen van de kwaliteit van de uiteindelijke lokale verbinding.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

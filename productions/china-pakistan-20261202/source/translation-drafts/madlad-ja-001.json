@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "黒い道路が緑色の水の下に消えていく。なぜ海に向かう高速道路が湖の底に終わるのか？これはパキスタン北部のアッタバードです。水の向こう側では、トラックが山の斜面を通るトンネルに入ります。中国西部からアラビア海への一つの輸送を追跡すると、より大きな疑問が浮かびます。この山のルートを日々有用にするには何が必要なのか？答えは突然動きを止めた川から始まります。",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

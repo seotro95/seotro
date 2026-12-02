@@ -1,0 +1,494 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Een strook zwarte weg verdwijnt onder het turquoise water. Waarom zou een snelweg naar de oceaan op de bodem van een meer eindigen? Dit is Attabad, in het noorden van Pakistan. Aan de overkant van het water rijden vrachtwagens nu tunnels door de berghelling. Volg een zending van West-China naar de Arabische Zee, en een grotere vraag duikt op. Wat is er nodig om deze bergroute nuttig te maken, dag na dag? Het antwoord begint met een rivier die plotseling stopte met bewegen.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Op 4 januari 2010 blokkeerde een aardverschuiving de Hunza rivier. Water stapelde zich op achter de rots en verslond delen van de Karakoram Highway, waardoor een belangrijke verbinding tussen Pakistan en China werd afgesneden. Het opruimen van puin zou nooit genoeg zijn. De weg zelf stond onder water. Ingenieurs herstelden uiteindelijk de verbinding met een nieuwe uitlijning die 5 tunnels omvatte. Hier is de eerste verrassing: om de zee te bereiken, hangt het af van het overleven van een meer hoog in de bergen. De vallei was het obstakel geworden, en de vervanger zou een andere manier moeten vinden om er doorheen te komen.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Stel je een beladen vrachtwagen voor die het water nadert voordat die vervanging geopend is. Zijn lading kan niet zwemmen. Een bootoversteek voegt nog een overstap toe, nog een wachtrij en nog een kans op een gemiste levering. Ver weg heeft een schip zijn eigen vertrektijd. Dit is wat een transportcorridor echt bevat: afzonderlijke reizen die met elkaar moeten overeenstemmen. Een mooie weg lost slechts een deel van het probleem op. Bij Attabad maakte de ontbrekende verbinding die afhankelijkheid zichtbaar. Eén gebroken stuk kon bewegingen ver voorbij de vallei tegenhouden.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "De ramp vernietigde ook huizen en verstoorde gemeenschappen die hier lang voor de laatste handelsplannen leefden. De latere populariteit van het meer bij bezoekers wist dat verlies niet uit. De oeverlijn biedt nu een buitengewoon uitzicht op een praktische technische reactie: de oude route verdwijnt, terwijl de vervanger zijn lijn door massief gesteente houdt. Dat succesvolle herstel is gedocumenteerd. Het bewijst niet dat elke toekomstige blokkade even beheersbaar zal zijn. Om te begrijpen waarom iemand deze moeilijkheden accepteert, moeten we de bergen even verlaten en naar de zee kijken.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Een containerschip vervoert duizenden stalen kisten. Verplaats dezelfde lading over de weg en het wordt een enorm aantal afzonderlijke reizen. Op zee komen drukke routes ook smalle passages tegen. Tussen het Maleisische schiereiland en Sumatra verbindt de Straat van Malacca de Indische en Stille Oceaan. De positie is belangrijk voor de handel tussen het Midden-Oosten en Oost-Azië. De knelpunt heeft wereldwijde gevolgen. Het beschikbaar houden van alternatieve routes roept vragen op over veerkracht en afstand.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "De oostkust van China heeft uitgebreide zeehavens. De westelijke regio's worden geconfronteerd met een andere geografie. Een zending vanuit Kashgar moet een oceaanpoort of een ander landnetwerk naar de klant bereiken. Gwadar biedt een mogelijke richting aan de kust van de Arabische Zee van Pakistan. Maar volg de lijn naar het zuiden. Het steekt een grens over, beklimt een hoge pas, doorkruist smalle valleien, doorkruist Pakistan en bereikt een haven.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Plaats nu een daadwerkelijke bestelling in die container. Misschien heeft de klant geproduceerde onderdelen nodig voor een bepaalde week. De relevante vraag wordt de volledige geleverde kosten: transport, handling, papierwerk, opslag, verzekering en de gevolgen van vertraging. Afstand is een ingang in die berekening. Betrouwbaarheid kan het antwoord veranderen. Een route kan waardevol zijn voor sommige west-Chinese zendingen zonder de beste keuze te worden voor goederen die naast een oost-Chinese haven worden gemaakt. De startfabriek en de ontvangende klant horen in hetzelfde plaatje als de weg.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Daarom kan een dramatische vergelijking tussen twee afstanden misleidend zijn. Cijfers berekend vanuit verschillende startpunten, verschillende ladingen of een denkbeeldige pijpleiding beschrijven niet dezelfde reis. We kunnen de geografie vaststellen en voltooide verbindingen inspecteren. Een universele besparing voor elke zending zou veel meer bewijs nodig hebben. De nuttige vraag is smaller en interessanter: welke bewegingen kan deze verbinding goed dienen? Om erachter te komen, verlaat onze zending de kaart en betreedt het eerste werkende landschap, waar wegen al andere wegen ontmoeten.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Stelt u zich een vrachtterrein voor buiten Kashgar, aan de westelijke rand van China. Een volwassen chauffeur controleert een aanhangwagenbevestiging en keert terug naar de cabine. De lading heeft een bestemming, een gewicht en documenten. De lading maakt de vraag concreet. Voor de eerste bocht moet iemand beslissen hoe het zal reizen, waar het zal stoppen en waar het van eigenaar kan veranderen. De reis begint met die praktische beslissingen.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "In zuidelijke richting leidt de weg naar Tashkurgan en het hoogland bij de Pakistaanse grens. Nederzettingen, weilanden, bleke hellingen en besneeuwde bergtoppen vervangen het idee van een lege ruimte tussen twee punten. Oudere reizigers moesten ook werkbare doorgangen door deze landschappen vinden. De zijderoutes vormden een netwerk van veranderende routes en tussenstops. Handelaren hadden water, voedsel, onderdak, dieren en overeenkomsten met de mensen onderweg nodig. Hun reizen waren afhankelijk van een keten van lokale verbindingen, net zoals een moderne zending afhankelijk is van diensten buiten het verharde oppervlak.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Zet een houten zadel naast een aanhangwagenbevestiging. Beide objecten beantwoorden een vraag: hoe blijft de lading bevestigd terwijl de drager beweegt? Breid nu het gezichtsveld uit. Een caravan moet zijn volgende stopplaats vinden. Een vrachtwagen moet brandstof, een veilige parkeerplaats en een betrouwbare oversteekplaats vinden. Deze vergelijking verklaart een terugkerend transportprobleem. Het maakt een moderne snelweg niet identiek aan een bepaald oud pad. Valleien kunnen beweging over vele perioden kanaliseren zonder een ononderbroken route door elke eeuw heen te behouden.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "De historische vergelijking laat een praktische les achter. Een gateway bereiken is alleen nuttig als de volgende etappe werkt. Een moderne vrachtwagen brengt eisen met zich mee die een caravan nooit heeft gehad, van asbelastingen tot brandstofvoorraden. We kunnen die eisen volgen zonder ervan uit te gaan dat een moderne route eenvoudigweg een oude herhaalt. Het terrein legt zijn eigen keuzes op. Vooruit stijgt het terrein richting Khunjerab. Onze lading nadert een oversteekplaats waar een routinestop meer voorbereiding vereist, en waar een verandering in het operationele beleid de kalender van een hele reis kan veranderen.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Bij Khunjerab bereikt de weg een grensovergang op bijna 5000 meter boven zeeniveau. Sneeuw en blootgelegde grond kunnen hetzelfde uitzicht innemen. Stel je voor dat je hier uit een geparkeerde auto stapt. De lucht is dun, de wind waait over de open hellingen en de warme vallei voelt heel ver weg. Een vrachtwagen heeft zijn lading naar de top gebracht, maar de aankomst aan de grens is slechts een etappe. Chauffeurs, voertuigen, documenten, douaneprocedures en de verdere reis moeten allemaal voldoen aan de omstandigheden bij deze hoge poort.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [
+      "5000"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Voor een chauffeur die een reis plant, kon de kalender bepalen of deze gate beschikbaar was. Een officiële aankondiging veranderde het beeld: vanaf december 2024 zou Khunjerab het hele jaar door open zijn. De datum is belangrijk. Het onderscheidt een oudere seizoensgebonden regeling van het nieuwere operationele beleid. Het beschikbaar houden van een grens voor winterhandel breidt uit wat transportplanners kunnen proberen. Het verhoogt ook het belang van de mensen en apparatuur die nodig zijn om de beweging door de koude maanden te ondersteunen.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Een sneeuwruimvoertuig geeft het beleid een fysieke vorm. Het blad duwt materiaal van de rijbaan, maar een geruimd gedeelte is slechts een deel van de route. Chauffeurs zijn nog steeds afhankelijk van het zicht, de beschikbare diensten en de beslissingen die langs de weg worden genomen. De volgende sneeuwval wordt de test. Het beschikbaar houden van deze poort vereist terugkerend werk, apparatuur en mensen die de koude maanden door kunnen werken. Een aankondiging creëert een taak die ter plaatse moet worden uitgevoerd.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Jaarrond rijden beschrijft een administratieve en operationele verplichting. Het kan niet garanderen dat het verkeer ononderbroken door elke storm kan. Dat is de korte limiet om naast de aankondiging te blijven. Onder de pas verandert de taak weer. Sneeuw maakt plaats voor steile dalwanden en de weg begint de ruimte tussen rots en bewegend water te overbruggen. Het oversteken van de kam heeft de ene vraag beantwoord. Het heeft de volgende niet beantwoord: waar kunnen ingenieurs een betrouwbare weg leggen als het dal nauwelijks reserveruimte biedt?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Een rivier bezet de bodem van de vallei. Steile hellingen bezetten de zijkanten. De weg moet een positie tussen hen vinden. Vanuit een hoog gezichtspunt kan het lijken op een dunne kras langs de rots. Op wegniveau is die kras een reeks beslissingen over bochten, bruggen, steunconstructies en drainage. Verplaats het van de rivier en je moet misschien in de helling snijden. Verplaats het naar de rivier en je kunt het blootstellen aan erosie. Elke keuze verandert het werk dat nodig is om dezelfde strook bestrating te ondersteunen.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Water stroomt onder de weg door in plaats van over het wegdek. Regen en smeltwater moeten ergens heen; als de stroming wordt belemmerd, kan dat de constructie die het verkeer draagt beschadigen. Een duikbrug zorgt voor een gecontroleerde doorgang. Kleine constructies dragen grote verantwoordelijkheden. Aan de overkant van een lange bergweg is hun staat net zo belangrijk als die van de beroemde tunnels, zelfs als niemand stopt om ze te fotograferen.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Kijk nu omhoog. Losse rotsen kunnen de route van bovenaf bereiken, terwijl een rivier de ondersteuning van onderaf kan aanvallen. Ingenieurs bestuderen de grond, kiezen uitlijningen en gebruiken beschermende maatregelen die geschikt zijn voor bepaalde locaties. Onderhoudsploegen inspecteren, ruimen en repareren. Een chauffeur ervaart het resultaat als een weg die open is, versmald of tijdelijk niet beschikbaar is. De scheepvaartklant ervaart het als een levering die op tijd aankomt of een nieuw plan nodig heeft. Geologische processen worden onderdeel van een commercieel tijdschema door een zeer directe keten van gevolgen.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Specifieke grondomstandigheden vereisen specifieke beoordelingen; de scènes hier illustreren mechanismen in plaats van gecertificeerde ontwerpen voor een echte site. Het bredere punt is zichtbaar zonder te doen alsof we die ontwerpen zelf oplossen. Het bouwen van de route creëert een voortdurende relatie met water, rots en weer. Bij Attabad hebben alle drie de route veranderd op een schaal die gewone vrijmaking niet kon ongedaan maken. Dat brengt ons terug naar het meer, en naar vijf openingen die in de berghelling zijn gesneden.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "In september 2015 werd de verbinding met Attabad hersteld met 24 kilometer weg, waaronder 5 tunnels. Het meer bleef behouden. De weg vond een andere weg. Ingenieurs plaatsten het verkeer op een nieuwe lijn door de berghelling naast een door de ramp veranderde vallei. Dat onderscheid verklaart de prestatie: het aanpassen van de verbinding aan het landschap dat nu bestond.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Stel je voor dat je een van deze tunnels binnenrijdt in een bewegend voertuig. Helder daglicht verandert in een verlicht interieur. De route houdt een lijn door rots, waarna je terugkeert naar de open oever van het meer. Van buitenaf markeert het portaal een ontmoeting tussen twee omgevingen. Binnenin heeft een wegtunnel een stabiele opening, drainage, een geschikte rijbaan en operationele voorzieningen nodig die passen bij het ontwerp. Het rijoppervlak is slechts het deel dat de reiziger aanraakt. Veel van de techniek bestaat om die bruikbare ruimte beschikbaar te houden in de loop van de tijd.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Een brug en een tunnel lossen ook verschillende stukken van de uitlijning op. De ene overspant een kloof, de andere gaat door een barrière. Tussen hen moeten kortere open stukken nog veilig verbinden met de omringende weg. Denk aan het samenstellen van een zin waarin elk woord het volgende moet ontmoeten op precies de juiste plaats. Een ontbrekende schakel breekt de betekenis. Op een vrachtroute breekt een ontbrekende verbinding de reis. Daarom is het succesvolle herstel belangrijker dan de totale lengte van de uitgegraven rots of de geplaveide weg.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "De 5 tunnels tonen een voltooid antwoord op deze locatie. Hun bestaan verandert niet elk langetermijncorridorvoorstel in een voltooide faciliteit. De China-Pakistan Economic Corridor brengt projecten van verschillende leeftijden, doeleinden en stadia van voltooiing samen. Een gedegen verslag houdt deze categorieën zichtbaar. Met het meer achter onze zending opent de volgende etappe zich naar een breder land. De weg staat op het punt een netwerk te ontmoeten waarvan het nut afhangt van veel meer dan één dramatische passage door de bergen.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Op de vlaktes verandert de visuele schaal. Bredere wegen en dichter bij elkaar gelegen nederzettingen zorgen voor meer vrachtverbindingen. Een voltooid corridorproject is de snelweg Multan-Sukkur, die 392 kilometer lang is. Een ander is de Havelian-Thakot-verbetering verder naar het noorden. Dit zijn verschillende verbindingen binnen een groter netwerk. Ze zorgen ervoor dat niet elke zending een identieke route volgt. De gekozen route voor een lading hangt af van het vertrekpunt, de bestemming, de beschikbare verbindingen en de omstandigheden die van toepassing zijn wanneer deze reist.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Volg onze illustratieve container naar een veilige vrachtwerf. Een werknemer controleert de lading op de papieren terwijl een ander voertuig buiten de afhandelingsruimte wacht. De zending kan opslag, een andere trailer of regelingen voor de volgende fase nodig hebben. Dit zijn kansen voor diensten en banen, maar ze verbruiken ook tijd en geld. Betrouwbare werven, communicatie, brandstof en stroom helpen de weg te functioneren als onderdeel van een commercieel systeem. Een verharde verbinding wordt nuttiger wanneer de ondersteunende diensten gelijke tred kunnen houden met de bewegingen die het aantrekt.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Onderdeel van de voltooide corridorverbindingen is ook een glasvezelproject van 820 kilometer. De lading is informatie: orders, schema’s en documenten reizen naast fysieke goederen via een andere verbinding. Transport, communicatie, energie en industrie zijn van elkaar afhankelijk. De verbindingen moeten samenwerken. Een fabriek heeft stroom en klanten nodig; een zending heeft regelingen aan beide uiteinden nodig.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "De officiële projectlijst maakt ook onderscheid tussen voltooide werken en projecten die nog in voorbereiding zijn. De voorgestelde upgrade van de belangrijkste spoorlijn van Pakistan is een aparte onderneming, met een gespecificeerde route binnen Pakistan. Het moet niet worden gepresenteerd als een voltooide spoorlijn over Khunjerab. Dat onderscheid voorkomt dat een ambitieuze kaart stilletjes een claim wordt over bestaande dienstverlening. Onze container gaat verder richting de kust met behulp van de daadwerkelijk beschikbare verbindingen. Aan de rand van het water wacht een ander belangrijk onderscheid: een haven hebben en een drukke scheepvaartdienst hebben zijn verschillende prestaties.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "De havenautoriteit van Gwadar vermeldt 3 multifunctionele ligplaatsen langs een kade van ongeveer 600 meter lang. Stel je voor dat een schip nadert vanuit de Arabische Zee. Het heeft een geschikt kanaal nodig, voldoende water eronder en ruimte om te draaien en aan te leggen. De lading moet dan worden afgehandeld en verder vervoerd. De kustlijn levert een positie. De dienst moet worden gebouwd, door middel van apparatuur en mensen die de bewegingen van de daadwerkelijke schepen en hun ladingen coördineren.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [
+      "3",
+      "600"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Volg een container terwijl deze het land bereikt. Een lift plaatst deze op een wachtende trailer. De vrachtwagen rijdt naar de havenverbinding in plaats van zijn reis te beëindigen bij de kraan. Gwadar's East Bay Expressway, een 19 kilometer lange verbinding die in juni 2022 wordt ingehuldigd, verbindt de haven en de vrije zone met het kustsnelwegennetwerk. Het richt zich op een praktische vraag: hoe verplaatst goederen zich tussen de haven en de wegen erachter? Zelfs een lange internationale corridor kan afhangen van de kwaliteit van de uiteindelijke lokale verbinding.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Watervoorziening, elektriciteit, training, toegang en de effecten op bestaande levensmiddelen horen in dezelfde rekening als nieuwe infrastructuur. Het officiële corridorrecord vermeldt een ontziltingsinstallatie die in december 2023 wordt ingehuldigd, terwijl andere waterprojecten in verschillende stadia verschijnen. Het noemen van een voltooide installatie is nuttig. Zo is het vragen of de levering de mensen en werkplekken bereikt die het nodig hebben, consistent genoeg om het dagelijks leven te ondersteunen.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Een masterplan schetst een beoogde toekomst; een inhuldiging legt een bepaalde mijlpaal vast; voortdurende dienstverlening vraagt om eigen bewijs. Deze moeten gescheiden blijven bij het beoordelen van de haven en de stad. De luchthaven en de vrije zone voegen verdere mogelijkheden toe, maar onze zending heeft nog steeds een scheepvaartverbinding nodig die bij zijn klant past. De kraan kan een doos op een kade zetten. Hij kan geen vraag naar de inhoud creëren. Na de bergen en de snelweg heeft het moeilijkste resterende obstakel misschien helemaal geen dramatische vorm. Het kan een lege ruimte zijn op een vaarschema.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Twee identieke containers kunnen zeer verschillende transporteconomieën hebben. De ene vervoert waardevolle goederen die relatief weinig wegen; de andere bevat een zwaar, goedkoop product. Hun eigenaren kunnen verschillende routes kiezen vanuit dezelfde stad. De lading verandert het antwoord. Een deadline, een retourlading of een nieuwe bestemming verandert de berekening weer. Een nuttige corridor trekt klanten herhaaldelijk aan. Succes betekent dat genoeg bedrijven de complete service de moeite waard vinden om te kopen, in plaats van één voertuig dat de reis voltooit.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Stel je voor dat een dispatcher twee werkelijke aanbiedingen vergelijkt. De ene route heeft een langere afstand, maar een voorspelbare verbinding. De andere lijkt korter, maar omvat onzeker wachten op een overstappunt. De goedkopere keuze op papier kan duur worden als de lading zijn volgende vertrek mist. Opslag, extra handling en vertragingen in de ontvangende fabriek kunnen het resultaat veranderen. Dit voorbeeld berekent geen universele prijs voor de corridor. Het legt uit welke vragen een eerlijke vergelijking moet stellen voordat een route de voor de hand liggende winnaar wordt verklaard.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Olie maakt het schaalprobleem vooral duidelijk. Een tanker verplaatst een enorme lading. Het verzenden van olie landinwaarts over de weg introduceert voertuigen, handling, opslag en bergreizen. Een snelweg alleen biedt niet de continue stroom van een speciaal gebouwde pijpleiding. Claims over een oceaanbypass moeten daarom de daadwerkelijke transportfaciliteiten en hun operationele capaciteit identificeren. De corridor kan regionale waarde hebben door specifieke handel, diensten en verbindingen, terwijl het grootste deel van de maritieme bewegingen over lange afstanden afhankelijk blijft van andere routes.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Specifieke besparingen vereisen vergelijkbare vertrekpunten, bestemmingen, ladingen, serviceniveaus en lopende kosten. Zonder deze voorwaarden kan een opvallend paar afstanden niet het antwoord voor elke zending bepalen. Wat de fysieke reis wel tot stand brengt, is een reeks gekoppelde mogelijkheden en beperkingen. De techniek heeft verbindingen door moeilijk terrein geopend. Klanten moeten nog steeds beslissen hoe ze ze moeten gebruiken. We kunnen nu terugkeren naar de eerste strook weg onder het water en de vraag beantwoorden die ons hier heeft gebracht.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "De verdronken weg bij Attabad is nog steeds een krachtig beeld omdat het een verbinding toont die de geografie onderbrak. Boven het meer toont de vervangende route wat gecoördineerde techniek kan herstellen. Breid het zicht uit naar de hele reis. Onze zending heeft een weg naar het hoogland nodig gehad, een functionerende grens, bruikbare dalverbindingen, diensten door Pakistan, een kustverbinding en regelingen in de haven. Elk deel draagt iets bij wat de anderen niet kunnen leveren. Het nut van de corridor komt naar voren uit de volledige reis, in plaats van uit de meest spectaculaire structuur erlangs.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Dus waarom zouden we een route door deze bergen naar de oceaan nemen? Omdat het een andere toegangsrichting biedt voor bepaalde plaatsen en bepaalde bewegingen, en omdat de verbindingen ook gemeenschappen en bedrijven onderweg kunnen dienen. Of een zending voordeel heeft, hangt af van de volledige service die beschikbaar is. De projecten bieden mogelijkheden om die service op te bouwen. Ze nemen niet de noodzaak weg om de weg te onderhouden, de stad te voorzien, de oversteek te exploiteren, vracht af te handelen of klanten te vinden die bereid zijn terug te keren met de volgende bestelling.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Stel je voor dat de chauffeur aan het eind van een lange dag dezelfde bevestiging controleert. De grote route is gewone beslissingen geworden: waar te stoppen, wie te contacteren en wanneer verder te gaan. Verder naar het zuiden bereidt een andere werknemer een ligplaats voor of controleert een containerbeweging. Hun taken moeten samenvallen. Betrouwbaarheid wordt opgebouwd door herhaling. Dit is wat een openingsceremonie kan beginnen maar niet kan beëindigen: een moeilijke reis betrouwbaar genoeg maken dat vreemden hun werk er omheen kunnen organiseren.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Het bewijs ondersteunt een belangrijke wegverbinding, een herstelde passage bij Attabad, voltooide corridorprojecten en een haven met echte faciliteiten. Het toont ook aan waarom afstand alleen geen universele vervanging kan zijn voor maritieme handel. Commercieel succes moet worden aangetoond door voortdurende dienstverlening en herhaalde vraag. Wanneer de vrachtwagen de tunnel verlaat, keert het turquoise meer terug naast de weg. Engineering heeft een andere reis mogelijk gemaakt. De sterkste resterende vraag is eenvoudig. Welke reizen zullen deze verbinding de moeite waard maken om open te houden?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

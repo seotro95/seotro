@@ -1,0 +1,13 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Le corridor économique Chine-Pakistan rassemble des projets d’âges, d’objectifs et d’états d’achèvement différents. Un compte rendu solide maintient ces catégories visibles. Avec le lac derrière notre expédition, la prochaine étape s’ouvre sur un pays plus vaste. La route est sur le point de rencontrer un réseau dont l’utilité dépend de bien plus qu’un passage spectaculaire à travers les montagnes.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [],
+  "numeric_review_required": true
+}

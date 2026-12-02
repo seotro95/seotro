@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Sledujte kontejner, jak připlouvá na břeh. Výtah jej umístí na čekající návěs. Nákladní vozidlo míří k přístavnímu spojení, místo aby svou cestu ukončilo u jeřábu. Gwadarská rychlostní silnice East Bay Expressway, 19 kilometrů dlouhé spojení, které bude otevřeno v červnu 2022, spojuje přístav a svobodnou zónu s pobřežní dálniční sítí. Řeší praktickou otázku: jak se přepravuje náklad mezi přístavem a silnicemi za ním? I dlouhý mezinárodní koridor může záviset na kvalitě svého konečného místního spojení.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

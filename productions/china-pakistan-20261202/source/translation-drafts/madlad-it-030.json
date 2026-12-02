@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Un ascensore lo posiziona su un rimorchio in attesa. Il camion si dirige verso la connessione del porto piuttosto che terminare il suo viaggio alla gru. L'East Bay Expressway di Gwadar, un collegamento di 19 chilometri inaugurato nel giugno 2022, collega il porto e la zona franca alla rete autostradale costiera. Risponde a una domanda pratica: come si spostano le merci tra il porto e le strade oltre esso? Anche un lungo corridoio internazionale può dipendere dalla qualità del suo collegamento locale finale.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

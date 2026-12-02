@@ -1,0 +1,490 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Musta tie katoaa turkoosin veden alle. Miksi valtamerelle johtava valtatie päättyisi järven pohjaan? Tämä on Attabad, Pohjois-Pakistan. Veden toisella puolella kuorma-autot ajavat nyt vuorenrinteen läpi kaivettuihin tunneleihin. Kun seuraa yhtä lähetystä Länsi-Kiinasta Arabianmerelle, herää suurempi kysymys. Mitä tarvitaan, jotta tämä vuoristotie olisi hyödyllinen päivästä toiseen? Vastaus alkaa joesta, joka yhtäkkiä pysähtyi.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Tammikuun 4. päivänä 2010 maanvyöry tukki Hunza-joen. Vesi kerääntyi kiven taakse ja nielaisi osia Karakoram Highwaysta, katkaisten tärkeän yhteyden Pakistanin ja Kiinan välillä. Romun raivaaminen ei koskaan riittänyt. Tie itse oli veden alla. Insinöörit lopulta palauttivat yhteyden uudella suunnittelulla, joka sisälsi viisi tunnelia. Tässä on ensimmäinen yllätys: meren saavuttaminen riippuu korkealla vuoristossa olevan järven selviytymisestä. Laaksosta oli tullut este, ja korvaavan oli löydettävä toinen tapa sen läpi.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2010",
+      "4"
+    ],
+    "numeric_review_required": true
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Kuvittele kuorma-auto, joka lähestyy vettä ennen kuin korvike on avattu. Sen lasti ei voi uida. Veneen ylitys lisää uuden siirron, uuden jonon ja uuden mahdollisuuden myöhästyneelle toimitukselle. Kaukana, laivalla on oma lähtöaika. Tätä kuljetuskäytävä todella sisältää: erillisiä matkoja, joiden on oltava sopusoinnussa keskenään. Kaunis tie ratkaisee vain osan ongelmasta. Attabadissa puuttuva yhteys teki tämän riippuvuuden näkyväksi. Yksi rikkinäinen osuus voisi pysäyttää liikkeet kauas laakson ulkopuolelle.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Onnettomuus tuhosi myös koteja ja häiritsi yhteisöjä, joiden elämä oli täällä kauan ennen viimeisimpiä kauppasuunnitelmia. Järven myöhempi suosio vierailijoiden keskuudessa ei pyyhi pois tätä menetystä. Sen ranta tarjoaa nyt poikkeuksellisen näkymän käytännölliseen insinöörivastaukseen: vanha reitti katoaa, kun taas korvaava reitti pitää linjansa kiinteän kallion läpi. Tämä onnistunut korjaus on dokumentoitu. Se ei todista, että jokainen tuleva tukos on yhtä hallittavissa. Ymmärtääksemme, miksi kukaan hyväksyy nämä vaikeudet, meidän on jätettävä vuoret hetkeksi ja katsottava merta.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Konttialus kuljettaa tuhansia teräslaatikoita. Samaa rahtia siirretään maanteitse, ja siitä tulee valtava määrä erillisiä matkoja. Merialueilla myös vilkkaat reitit kohtaavat kapeita väyliä. Malaijan niemimaan ja Sumatran välillä sijaitseva Malaccan salmi yhdistää Intian valtameren ja Tyynenmeren. Sen sijainti on tärkeä Lähi-idän ja Itä-Aasian väliselle kaupalle. Pullokalvolla on globaaleja seurauksia. Vaihtoehtoisten reittien pitäminen saatavilla herättää kysymyksiä joustavuudesta sekä etäisyydestä.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Kiinan itärannikolla on laajat merisatamat. Sen länsiosissa on erilainen maantiede. Kashgarista lähtevän lähetyksen on päästävä valtameren porttiin tai toiseen maaverkkoon asiakkaansa suuntaan. Gwadar tarjoaa mahdollisen suunnan Pakistanin Arabianmeren rannikolla. Mutta seuraa linjaa etelään. Se ylittää rajan, kiipeää korkealle solalle, kiertää kapeita laaksoja, kulkee Pakistanin läpi ja saavuttaa sataman. Jokainen muutos tuo mukanaan uuden toimintaongelman.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Aseta nyt konttiin todellinen tilaus. Ehkä asiakas tarvitsee valmistettuja osia tiettyyn viikkoon mennessä. Asiaankuuluvasta kysymyksestä tulee toimitettujen osien kokonaiskustannukset: kuljetus, käsittely, paperityöt, varastointi, vakuutus ja viivästyksen seuraukset. Etäisyys on yksi osa tätä laskelmaa. Luotettavuus voi muuttaa vastausta. Reitti voi olla arvokas joillekin länsikiinalaisille lähetyksille, mutta siitä ei tule parasta vaihtoehtoa tavaroille, jotka on valmistettu Itä-Kiinan sataman vieressä. Lähtötehdas ja vastaanottava asiakas kuuluvat samaan kuvaan kuin tie.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Siksi kahden etäisyyden dramaattinen vertailu voi olla harhaanjohtavaa. Eri lähtökohdista, eri rahdeista tai kuvitelluista putkista lasketut luvut eivät kuvaa samaa matkaa. Voimme määrittää maantieteelliset etäisyydet ja tarkastaa toteutuneet yhteydet. Jokaisen lähetyksen universaali säästö vaatii paljon enemmän näyttöä. Hyödyllinen kysymys on kapeampi ja mielenkiintoisempi: mitä liikkeitä tämä yhteys voi palvella hyvin? Selvittääksemme tämän lähetyksemme poistuu kartalta ja astuu ensimmäiseen toimivaan maisemaan, jossa tiet jo kohtaavat toisia teitä.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Kuvittele rahtiterminaali Kashgarin ulkopuolella, lähellä Kiinan länsirantaa. Aikuinen kuljettaja tarkistaa perävaunun kiinnityksen ja palaa ohjaamoon. Kuormalla on määränpää, paino ja asiakirjat. Kuorma tekee kysymyksestä konkreettisen. Ennen ensimmäistä mutkaa jonkun on päätettävä, miten se kulkee, missä se pysähtyy ja missä se voi vaihtaa omistajaa. Matka alkaa näistä käytännön päätöksistä.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Etelään päin tie johtaa Tashkurganiin ja Pakistanin rajan tuntumaan. Asutukset, laidunmaat, kalpeat rinteet ja lumiset huiput korvaavat ajatuksen kahden pisteen välisestä tyhjästä tilasta. Myös vanhempien matkailijoiden oli löydettävä toimivia kulkuväyliä näiden maisemien läpi. Silkkitiet muodostivat reittien ja pysähdyspaikkojen verkoston. Kauppiaat tarvitsivat vettä, ruokaa, suojaa, eläimiä ja sopimuksia matkan varrella olevien ihmisten kanssa. Heidän matkansa olivat riippuvaisia paikallisten yhteyksien ketjusta, aivan kuten nykyaikainen rahti riippuu päällystetyn pinnan ulkopuolella olevista palveluista.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Aseta puinen pakettisatula perävaunun kiinnityksen viereen. Molemmat kohteet vastaavat kysymykseen: miten kuorma pysyy kiinnitettynä, kun kuljettaja liikkuu? Laajenna nyt näkymää. Asuntovaunun on löydettävä seuraava pysähdyspaikka. Kuorma-auton on löydettävä polttoainetta, turvallinen pysäköintialue ja luotettava risteys. Tämä vertailu selittää toistuvan kuljetusongelman. Se ei tee nykyaikaisesta valtatiestä identtistä tietyn muinaisen polun kanssa. Laaksot voivat kanavoida liikkumista monien ajanjaksojen yli säilyttämättä yhtä katkeamatonta reittiä vuosisatojen ajan.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Historiallisesta vertailusta jää käytännön oppitunti. Porttiin saapuminen on hyödyllistä vain, jos seuraava vaihe toimii. Moderni kuorma-auto tuo mukanaan vaatimuksia, joita matkailuvaunulla ei koskaan ollut, akselikuormista polttoainevarastoihin. Voimme seurata näitä vaatimuksia olettamatta, että moderni reitti vain toistaa muinaisen reitin. Maaperä määrää omat valintansa. Edessä oleva maasto nousee kohti Khunjerabia. Rahtimme lähestyy risteystä, jossa rutiinipysähdys vaatii enemmän valmistelua ja jossa toimintapolitiikan muutos voi muuttaa koko matkan aikataulua.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Khunjerabissa tie saavuttaa rajanylityspaikan, joka sijaitsee lähes 5000 metrin korkeudessa merenpinnasta. Lumi ja paljas maa voivat viedä saman näkymän. Kuvittele astuvasi ulos pysäköidystä ajoneuvosta täällä. Ilma on ohut, tuuli ulottuu avoimien rinteiden yli ja lämmin laakso tuntuu hyvin kaukaiselta. Rekka on tuonut lastin harjalle, mutta rajalle saapuminen on vain yksi vaihe. Kuljettajien, ajoneuvojen, asiakirjojen, tullimenettelyjen ja jatkomatkan on kaikkien sovittava tämän korkean portin olosuhteisiin.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [
+      "5000"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Monien vuosien ajan rajan sulkeminen talvella oli säännöllinen piirre tällä rajanylityspaikalla. Kuljettajalle, joka suunnittelee matkaa, kalenteri saattoi päättää, onko tämä portti käytettävissä. Virallinen ilmoitus muutti kuvaa: joulukuusta 2024 lähtien Khunjerab oli tarkoitus toimia ympäri vuoden. Päivämäärä on tärkeä. Se erottaa vanhemman kausiluonteisen järjestelyn uudemmasta toimintapolitiikasta. Rajan pitäminen käytettävissä talvikauppaa varten laajentaa sitä, mitä kuljetussuunnittelijat voivat yrittää. Se myös lisää ihmisten ja laitteiden merkitystä, joita tarvitaan liikkumisen tukemiseen kylmien kuukausien aikana.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Lumenpoistoajoneuvo antaa käytännölle fyysisen muodon. Sen terä työntää materiaalia pois ajotieltä, mutta yksi raivattu osuus on vain osa reittiä. Kuljettajat ovat edelleen riippuvaisia näkyvyydestä, käytettävissä olevista palveluista ja tien varrella tehdyistä päätöksistä. Seuraava lumisateesta tulee testi. Tämän portin pitäminen käytettävissä vaatii toistuvaa työtä, laitteita ja ihmisiä, jotka pystyvät toimimaan kylmien kuukausien läpi. Ilmoitus luo tehtävän, joka on suoritettava paikan päällä.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Ympärivuotinen toiminta kuvaa hallinnollista ja operatiivista sitoutumista. Se ei voi taata keskeytymätöntä liikennettä jokaisen myrskyn läpi. Se on lyhyt raja, joka on pidettävä ilmoituksen ulkopuolella. Solan alapuolella tehtävä muuttuu jälleen. Lumi antaa tietä jyrkille laakson seinämille, ja tie alkaa selviytyä kallion ja liikkuvan veden välisestä tilasta. Harjanteen yli pääseminen on vastannut yhteen kysymykseen. Se ei ole vastannut seuraavaan: mihin insinöörit voivat sijoittaa luotettavan tien, kun laakso ei tarjoa lähes mitään varatilaa?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Laakson pohjassa virtaa joki. Sen sivuilla on jyrkät rinteet. Tien on löydettävä paikkansa niiden välissä. Korkealta katsottuna se saattaa näyttää ohuelta naarmulta kalliota pitkin. Tien tasolla tämä naarmu on sarja päätöksiä mutkista, silloista, tukirakenteista ja valuma-alueista. Siirrä sitä pois joesta, ja sinun täytyy ehkä leikata rinteisiin. Siirrä sitä kohti jokea, ja saatat altistaa sen eroosiolle. Jokainen valinta muuttaa työtä, joka tarvitaan saman päällystyskaistaleen tukemiseen.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Kuvittele suojatun huoltoalueen vieressä oleva viemäriaukko. Vesi kulkee tien alla sen sijaan, että se kulkeutuisi tien pinnan yli. Sade- ja sulavesi tarvitsevat jonnekin pääsyn; virtauksen estäminen voi vahingoittaa liikennettä kantavaa rakennetta. Putkisto tarjoaa hallitun kulkuväylän. Pienillä rakenteilla on suuri vastuu. Pitkän vuoristotien poikki kulkevien tunneleiden tavoin niiden kunnolla on merkitystä, vaikka kukaan ei pysähtyisi niitä kuvaamaan.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Katso nyt ylöspäin. Löysät kivet voivat saavuttaa reitin ylhäältä, kun taas joki voi hyökätä sen tukeen alhaalta. Insinöörit tutkivat maata, valitsevat kohdistukset ja käyttävät tietyille paikoille sopivia suojatoimenpiteitä. Huoltoryhmät tarkistavat, puhdistavat ja korjaavat. Kuljettaja kokee tuloksen avoimena, kapenevana tai tilapäisesti käytettävissä olevana tienä. Merenkulkuasiakas kokee sen toimituksena, joka saapuu ajoissa tai tarvitsee uuden suunnitelman. Geologisista prosesseista tulee osa kaupallista aikataulua hyvin suoran seurausten ketjun kautta.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Mikään yksittäinen tukiseinä tai tunneli ei ratkaise kaikkia rinteitä moottoritien varrella. Erityiset maaperän olosuhteet vaativat erityisiä arviointeja; tässä olevat kohtaukset havainnollistavat mekanismeja pikemminkin kuin sertifioituja malleja todelliselle alueelle. Laajempi näkökulma on näkyvissä teeskentelemättä ratkaista näitä malleja itse. Reitin rakentaminen luo jatkuvan suhteen veden, kiven ja sään kanssa. Attabadissa kaikki kolme muuttivat reittiä sellaisessa mittakaavassa, että tavallinen vapautus ei voinut peruuttaa. Se vie meidät takaisin järvelle ja viiteen vuorenrinteessä leikattuun aukkoon.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Syyskuussa 2015 24 kilometrin pituinen uudelleen suunnattu tie palautti Attabadin yhteyden, mukaan lukien viisi tunnelia. Järvi jäi. Tie löysi toisen tien. Insinöörit asettivat liikenteen uuteen suuntaan vuorenrinteen läpi katastrofin muuttaman laakson viereen. Tämä ero selittää saavutuksen: yhteyden mukauttamisen nykyiseen maisemaan. Suuret liikennekäytävät kasvavat sekä uudelleenrakentamisella että uudella rakentamisella.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2015",
+      "24"
+    ],
+    "numeric_review_required": true
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Kuvittele, että astut johonkin näistä tunneleista liikkuvassa ajoneuvossa. Kirkas päivänvalo muuttuu valaistuksi sisätilaksi. Reitti kulkee kallion läpi ja palaa sitten takaisin avoimelle järvenrannalle. Ulkopuolelta katsottuna portaali merkitsee kahden ympäristön kohtaamista. Sisällä tietunnelissa tarvitaan vakaa aukko, viemäröinti, sopiva tie ja sen rakenteeseen sopivat käyttömääräykset. Ajopinta on vain se osa, johon matkustaja koskee. Suuri osa suunnittelusta on olemassa, jotta käytettävissä oleva tila pysyy ajan mittaan käytettävissä.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Myös silta ja tunneli ratkaisevat eri osia kohdistuksesta. Toinen ylittää aukon, toinen kulkee esteen läpi. Niiden välillä on kuitenkin lyhyempiä avoimia osia, jotka on yhdistettävä turvallisesti ympäröivään tiehen. Ajattele lauseiden kokoamista, jossa jokaisen sanan on kohdattava seuraava sana juuri oikeassa paikassa. Puuttuva lenkki rikkoo merkityksen. Rahtireitillä puuttuva yhteys rikkoo matkan. Siksi onnistunut restaurointi on tärkeämpää kuin kaivettu kallio tai päällystetty tie.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Viisi tunnelia osoittavat täydellisen vastauksen tähän sijaintiin. Niiden olemassaolo ei tee jokaisesta pitkän aikavälin käytäväehdotuksesta valmiita laitteita. Kiinan ja Pakistanin välinen taloudellinen käytävä kokoaa yhteen eri-ikäisiä, eri tarkoituksia ja eri vaiheita saavuttaneita hankkeita. Hyvä tilinpäätös pitää nämä kategoriat näkyvissä. Kun järvi on lähetyksemme takana, seuraava vaihe avautuu laajempaan maahan. Tie on kohtaamassa verkoston, jonka hyödyllisyys riippuu paljon enemmän kuin yhdestä dramaattisesta vuorten läpi kulkemisesta.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [],
+    "numeric_review_required": true
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Tasangoilla visuaalinen mittakaava muuttuu. Leveämmät tiet ja tiheämmät asutukset luovat enemmän rahtiyhteyksiä. Yksi valmiiksi saatu käytävähanke on Multan–Sukkur-moottoritie, jonka pituus on 392 kilometriä. Toinen on Havelian–Thakot-parannus pohjoisemmassa. Nämä ovat eri yhteyksiä suuremmassa verkostossa. Ne eivät saa kaikkia lähetyksiä seuraamaan yhtä identtistä reittiä. Rahdin valitsema reitti riippuu sen lähtöpaikasta, määränpäästä, käytettävissä olevista yhteyksistä ja sen matkalla vallitsevista olosuhteista.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Seuraa havainnollistavaa konttiamme turvalliselle rahtialueelle. Työntekijät tarkistavat kuorman paperit toisen ajoneuvon odottaessa käsittelyalueen ulkopuolella. Lähetys voi tarvita varastointia, toista perävaunua tai järjestelyjä seuraavaa vaihetta varten. Nämä ovat mahdollisuuksia palveluille ja työpaikoille, mutta ne kuluttavat myös aikaa ja rahaa. Luotettavat telat, viestintä, polttoaine ja sähkö auttavat tietä toimimaan osana kaupallista järjestelmää. Päällystetty yhteys on hyödyllisempi, kun tukipalvelut voivat pysyä mukana sen houkuttelemissa liikkeissä.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Valmistuneisiin käytäväyhteyksiin kuuluu myös 820 kilometrin pituinen kuituoptinen hanke, jonka rahtina on tietoa: tilaukset, aikataulut ja asiakirjat kulkevat fyysisten tavaroiden rinnalla eri yhteydessä. Liikenne, viestintä, energia ja teollisuus ovat riippuvaisia toisistaan. Linkkien on toimittava yhdessä. Tehdas tarvitsee sähköä ja asiakkaita, kuljetus tarvitsee järjestelyjä molemmissa päissä.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Virallisessa projektiluettelossa tehdään myös ero valmiiden töiden ja vielä valmisteilla olevien töiden välillä. Pakistanin päärautatien ehdotettu parannus on erillinen hanke, jolla on määritelty reitti Pakistanin sisällä. Sitä ei pitäisi esittää valmiina rautatielinjana Khunjerabiin. Tämä ero estää kunnianhimoista karttaa muuttumasta hiljaa olemassa olevaa palvelua koskevaksi väittämäksi. Konttimme jatkaa kohti rannikkoa käyttäen siihen tosiasiallisesti saatavilla olevia yhteyksiä. Veden reunalla odottaa toinen tärkeä ero: sataman olemassaolo ja kiireisen laivaliikenteen olemassaolo ovat eri saavutuksia.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Gwadarin satamaviranomaiset ovat listanneet 3 monikäyttöistä laituripaikkaa noin 600 metriä pitkän laiturin varrelle. Kuvittele Arabianmereltä saapuva alus. Se tarvitsee sopivan kanavan, tarpeeksi vettä allaan ja tilaa kääntyäkseen ja laiturille. Sen lasti tarvitsee sitten käsittelyä ja kuljetusta eteenpäin. Rannikko tarjoaa paikan. Palvelu on rakennettava laitteilla ja ihmisillä, jotka koordinoivat varsinaisten alusten ja niiden lastien liikkeitä.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [
+      "3",
+      "600"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Seuraa konttia, kun se saapuu maalle. Hissi asettaa sen odottavaan perävaunuun. Kuorma-auto suuntaa satamayhteyteen sen sijaan, että päättäisi matkan nosturiin. Gwadarin East Bay Expressway, 19 kilometrin pituinen yhteys, joka otetaan käyttöön kesäkuussa 2022, yhdistää sataman ja vapaa-alueen rannikkomoottoritieverkostoon. Se vastaa käytännön kysymykseen: miten rahti liikkuu sataman ja sen takana olevien teiden välillä? Jopa pitkä kansainvälinen käytävä voi olla riippuvainen sen lopullisen paikallisen yhteyden laadusta.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Gwadar on myös paikka, jossa ihmiset elävät ja työskentelevät. Vesihuolto, sähkö, koulutus, pääsy ja vaikutukset olemassa oleviin elinkeinoihin kuuluvat samaan tiliin kuin uusi infrastruktuuri. Virallinen käytävän tietue listaa joulukuussa 2023 käyttöön otetun suolanpoistolaitoksen, kun taas muut vesihankkeet näkyvät eri vaiheissa. Valmiiden laitosten nimeäminen on hyödyllistä. Niin on kysymys siitä, saavuttaako toimitus sitä tarvitsevat ihmiset ja työpaikat, riittävän johdonmukaisesti päivittäisen elämän tukemiseksi.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Yleissuunnitelma kuvaa tulevaisuutta, vihkiminen merkitsee tiettyä virstanpylvästä, jatkuva palvelu edellyttää omaa todistusaineistoa. Näiden pitäisi pysyä erillään, kun arvioidaan satamaa ja kaupunkia. Lentokenttä ja vapaa-alue tuovat lisää mahdollisuuksia, mutta lähetyksemme tarvitsee silti asiakkaalle sopivan kuljetusyhteyden. Nosturin voi laittaa laatikon laituriin. Se ei voi luoda kysyntää sisällölle. Vuorien ja moottoritien jälkeen vaikein jäljellä oleva este ei ehkä ole dramaattinen muoto. Se voi olla tyhjä tila purjehdusaikataulussa.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Kahdella samanlaisella kontilla voi olla hyvin erilaiset kuljetustaloudelliset ominaisuudet. Toisessa on arvokasta tavaraa, joka painaa suhteellisen vähän, toisessa on raskas, edullinen tuote. Niiden omistajat voivat valita eri reittejä samasta kaupungista. Kuorma muuttaa vastausta. Määräaika, paluukuorma tai uusi määränpää muuttaa laskelmaa jälleen. Hyödyllinen käytävä houkuttelee asiakkaita toistuvasti. Menestys tarkoittaa, että tarpeeksi yrityksiä löytää kokonaispalvelun, joka kannattaa ostaa, sen sijaan, että yksi ajoneuvo suorittaa matkan.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Kuvittele, että lähettäjä vertailee kahta todellista tarjousta. Yhdellä reitillä on pidempi matka, mutta ennustettava yhteys. Toinen näyttää lyhyemmältä, mutta siihen sisältyy epävarma odotus siirtopaikassa. Paperilla halvempi vaihtoehto voi tulla kalliiksi, jos kuorma myöhästyy seuraavasta lähtöstään. Varastointi, lisäkäsittely ja viiveet vastaanottavassa tehtaassa voivat muuttaa tulosta. Tämä esimerkki ei laske yleistä hintaa käytävälle. Se selittää, mitä kysymyksiä oikeudenmukaisen vertailun on kysyttävä ennen kuin yksi reitti julistetaan ilmeiseksi voittajaksi.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Öljy tekee mittakaavaongelman erityisen selväksi. Säiliöalus kuljettaa valtavaa kuormaa. Öljyn kuljettaminen sisämaahan maanteitse tuo mukanaan ajoneuvoja, käsittelyä, varastointia ja vuoristomatkailua. Valtatie yksin ei tarjoa tarkoitukseen rakennettujen putkistojen jatkuvaa virtausta. Valtameren ohitusväitteissä on siksi tunnistettava todelliset kuljetuslaitteet ja niiden toimintakapasiteetti. Käytävällä voi olla alueellista arvoa tiettyjen kauppojen, palvelujen ja yhteyksien kautta, kun taas suurin osa kaukaisista meriliikenteistä on edelleen riippuvaisia muista reiteistä.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Erityiset säästöt edellyttävät vertailukelpoisia lähtökohtia, kohteita, rahteja, palvelutasoja ja nykyisiä kustannuksia. Ilman näitä ehtoja silmiinpistävä etäisyyspari ei voi päättää vastauksesta jokaiselle lähetykselle. Se, mitä fyysinen matka luo, on joukko toisiinsa liittyviä mahdollisuuksia ja rajoituksia. Suunnittelu on avannut yhteyksiä vaikean maaston läpi. Asiakkaiden on edelleen päätettävä, miten niitä käytetään. Voimme nyt palata ensimmäiseen tienkaistaleen veden alla ja vastata kysymykseen, joka toi meidät tänne.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Upotettu tie Attabadissa on edelleen voimakas kuva, koska se osoittaa yhteyden, jonka maantiede keskeytti. Järven yläpuolella korvaava reitti osoittaa, mitä koordinoitu suunnittelu voi palauttaa. Laajenna näkymää koko matkalle. Lähetys on tarvinnut tien korkeaan maahan, toimivan rajan, käytettävissä olevat laaksoyhteydet, palvelut Pakistanin läpi, rannikkoyhteyden ja järjestelyt satamassa. Jokainen osa antaa jotain, mitä muut eivät voi tarjota. Käytävän hyödyllisyys ilmenee koko matkasta, pikemminkin kuin kaikkein näyttävimmistä rakenteista sen varrella.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Joten miksi valita reitti näiden vuorten läpi kohti valtamerta? Koska se tarjoaa toisen suunnan tietyille paikoille ja tietyille liikkeille, ja koska yhteydet voivat myös palvella matkan varrella olevia yhteisöjä ja yrityksiä. Hyötyykö lähetys siitä, riippuu siitä, onko sille saatavilla täydellinen palvelu. Hankkeet tarjoavat mahdollisuuksia rakentaa tätä palvelua. Ne eivät poista tarvetta ylläpitää tietä, toimittaa kaupunkia, operoida ylityspaikkaa, käsitellä rahtia tai löytää asiakkaita, jotka ovat halukkaita palaamaan seuraavan tilauksen kanssa.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Kuvittele kuljettaja tarkastamassa samaa kiinnitystä pitkän päivän päätteeksi. Suuresta reitistä on tullut tavanomaisia päätöksiä: missä pysähtyä, kehen ottaa yhteyttä ja milloin jatkaa. Kauempana etelässä toinen työntekijä valmistelee laituripaikkaa tai tarkistaa konttiliikennettä. Heidän tehtäviensä on täytyttävä. Luotettavuus rakentuu toistolla. Tämä on se, mitä avajaisseremonia voi aloittaa, mutta ei voi lopettaa: tehdä vaikeasta matkasta riittävän luotettava, jotta tuntemattomat voivat järjestää työnsä sen ympärille.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Todisteet tukevat tärkeää tieyhteyttä, kunnostettua kulkua Attabadissa, valmiita käytäväprojekteja ja satamaa, jossa on todellisia palveluja. Se osoittaa myös, miksi etäisyys yksinään ei voi muodostaa yleistä korvausta merikaupalle. Kaupallinen menestys on osoitettava jatkuvan palvelun ja toistuvan kysynnän avulla. Kun kuorma-auto poistuu tunnelista, turkoosi järvi palaa tien viereen. Insinöörityö on tehnyt toisen matkan mahdolliseksi. Vahvin jäljellä oleva kysymys on yksinkertainen. Mitkä matkat tekevät tästä yhteydestä kannattavan pitää auki?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

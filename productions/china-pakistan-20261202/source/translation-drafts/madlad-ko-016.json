@@ -1,0 +1,15 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "연중 운영은 행정 및 운영 책임을 나타냅니다. 모든 폭풍을 통해 중단되지 않은 교통을 보장할 수 없습니다. 그것은 발표 옆에 유지하는 짧은 한계입니다. 산길 아래, 작업이 다시 바<0xEB><0x80><0x9D>니다. 눈은 가파른 계곡 벽에 길을 내주고, 도로는 바위와 움직이는 물 사이의 공간을 협상하기 시작합니다. 봉우리를 넘어서는 것은 한 가지 질문에 답했습니다. 다음 질문에 답하지 않았습니다: 계곡이 거의 예비 공간을 제공하지 않을 때 엔지니어는 어디에 신뢰할 수있는 도로를 배치 할 수 있습니까?",
+  "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [
+    "0",
+    "80",
+    "9"
+  ],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "마스터 플랜은 의도한 미래를 묘사하고, 취임식은 특정한 이정표를 기록하고, 지속적인 서비스는 그 자체의 증거를 요구합니다. 항구와 도시를 판단할 때 이것들은 별도로 유지되어야합니다. 공항과 자유 지역은 더 많은 가능성을 추가하지만, 우리의 선적은 여전히 고객에게 맞는 선적 연결이 필요합니다. 크레인은 부두에 상자를 놓을 수 있습니다. 그것은 내용물에 대한 수요를 창출 할 수 없습니다. 산과 고속도로 이후, 가장 어려운 남은 장애물은 전혀 극적인 형태가 아닐 수 있습니다. 그것은 항해 일정에 빈 공간 일 수 있습니다.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

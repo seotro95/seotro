@@ -1,0 +1,11 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "이것이 두 거리를 극적으로 비교하는 것이 오해를 일으킬 수 있는 이유입니다. 서로 다른 출발점, 서로 다른 화물, 또는 가상의 파이프라인에서 계산된 숫자는 동일한 여정을 설명하지 않습니다. 우리는 지리를 설정하고 완료 된 링크를 검사 할 수 있습니다. 모든 발송물에 대한 보편적 저장은 훨씬 더 많은 증거가 필요합니다. 유용한 질문은 더 좁고 더 흥미로운 것입니다: 이 연결이 어떤 이동을 잘 수행 할 수 있습니까?",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Due container identici possono avere economie di trasporto molto diverse. Uno trasporta merci di valore che pesano relativamente poco; un altro contiene un prodotto pesante e poco costoso. I loro proprietari possono scegliere percorsi diversi dalla stessa città. Il carico cambia la risposta. Una scadenza, un carico di ritorno o una nuova destinazione cambiano di nuovo il calcolo. Un corridoio utile attira ripetutamente i clienti. Il successo significa che un numero sufficiente di aziende trova il servizio completo che vale la pena acquistare, piuttosto che un veicolo che completa il viaggio.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

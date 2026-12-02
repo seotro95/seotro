@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "保護された保守区域の隣に排水口を想像してみてください。水は道路の表面を通る代わりに道路の下を流れます。雨や融解水はどこかへ行く必要があり、その流れを妨げると交通を支える構造物に損傷を与えます。管道は制御された通路を提供します。小さな構造物は大きな責任を負います。長い山道を横切ると、その状態は有名なトンネルと同じくらい重要です。たとえ誰も止まって写真を撮らないとしても。",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

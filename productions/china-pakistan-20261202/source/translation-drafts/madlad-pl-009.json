@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Wyobraźmy sobie plac towarowy na obrzeżach Kaszgaru, w pobliżu zachodniej granicy Chin. Dorosły kierowca sprawdza zaczep przyczepy i wraca do kabiny. Ładunek ma miejsce przeznaczenia, wagę i dokumenty. Ładunek sprawia, że pytanie staje się konkretne. Przed pierwszym zakrętem ktoś musi zdecydować, w jaki sposób pojedzie, gdzie się zatrzyma i gdzie może zmienić właściciela. Podróż zaczyna się od tych praktycznych decyzji.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

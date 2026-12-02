@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Durante muchos años, el cierre invernal fue una característica regular de este cruce. Para un conductor que planeaba un viaje, el calendario podía decidir si esta puerta estaba disponible. Un anuncio oficial cambió la imagen: a partir de diciembre de 2024, Khunjerab iba a operar durante todo el año. La fecha importa. Diferencia un arreglo estacional más antiguo de la nueva política de operación. Mantener una frontera disponible para el comercio invernal amplía lo que los planificadores de transporte pueden intentar. También aumenta la importancia de las personas y el equipo necesarios para apoyar el movimiento durante los meses fríos.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

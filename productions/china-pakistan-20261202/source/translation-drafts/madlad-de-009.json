@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Stellen Sie sich einen Güterbahnhof außerhalb von Kashgar vor, in der Nähe der westlichen Grenze Chinas. Ein erwachsener Fahrer überprüft eine Anhängerkupplung und kehrt zum Fahrerhaus zurück. Die Ladung hat ein Ziel, ein Gewicht und Dokumente. Die Ladung konkretisiert die Frage. Bevor die erste Bergkurve beginnt, muss jemand entscheiden, wie sie fahren soll, wo sie anhält und wo sie den Besitzer wechseln könnte. Die Reise beginnt mit diesen praktischen Entscheidungen.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

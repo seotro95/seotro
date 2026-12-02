@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "중국 서부 끝자락에 있는 카슈가르 외곽의 화물 창고를 상상해 보세요. 성인 운전자가 트레일러의 고정 장치를 확인하고 택시로 돌아갑니다. 화물은 목적지, 무게, 서류를 가지고 있습니다. 화물은 질문을 구체화합니다. 첫 번째 산 굽이를 밟기 전에 누군가는 어떻게 이동할 것인지, 어디에 멈출 것인지, 어디에서 소유권이 바뀔지 결정해야 합니다. 여정은 이러한 실용적인 결정으로 시작됩니다.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

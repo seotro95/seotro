@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "移動中の車両でトンネルに入ると想像してください。明るい日光が照らされた内部になります。ルートは岩を通り抜け、開けた湖岸に戻ります。外から見ると、門は二つの環境の会合を示しています。内部では、道路トンネルは安定した開口部、排水、適切な道路、そして設計に適合した運転規定を必要とします。運転面は旅行者が触れる部分のみです。長期間にわたってその利用可能な空間を維持するために多くの技術が存在します。",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

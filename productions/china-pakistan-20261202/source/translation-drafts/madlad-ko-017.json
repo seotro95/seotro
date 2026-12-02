@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "강이 계곡의 바닥을 차지합니다. 가파른 경사면이 그 양쪽을 차지합니다. 도로는 그 사이의 위치를 찾아야 합니다. 높은 관점에서 보면, 그것은 바위를 따라 얇은 스크래치처럼 보일 수 있습니다. 도로 수준에서, 그 스크래치는 곡선, 다리, 지지 구조물, 배수에 대한 결정의 순서입니다. 강에서 멀리 이동하면 경사면으로 절단해야 할 수 있습니다. 강으로 이동하면 침식에 노출될 수 있습니다. 각 선택은 동일한 포장지를 지지하는 데 필요한 작업을 바꿉니다.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Föreställ dig en speditör som jämför två faktiska erbjudanden. En rutt har ett längre avstånd men en förutsägbar anslutning. En annan verkar kortare men inkluderar osäker väntan vid en överföringspunkt. Det billigare valet på papperet kan bli dyrt om lasten missar sin nästa avgång. Lagring, ytterligare hantering och förseningar vid den mottagande fabriken kan ändra resultatet. Detta exempel beräknar inte ett universellt pris för korridoren. Det förklarar vilka frågor en rättvis jämförelse måste ställa innan man förklarar en rutt som den uppenbara vinnaren.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

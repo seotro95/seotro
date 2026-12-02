@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "除雪車は、この方針を物理的な形で表現します。そのブレードは道路から物質を押し出しますが、除雪された区間はルートの一部に過ぎません。運転者は視界、利用可能なサービス、道路沿いでの決定に依存しています。次の降雪は試練となります。このゲートを使えるようにするには、繰り返しの作業、装置、寒い月を通して運転できる人が必要です。発表は、地上で行わなければならないタスクを生み出します。",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "검은 도로가 청록색 물 아래에 사라진다. 왜 바다로 가는 고속도로가 호수 바닥에서 끝나는 것일까? 이곳은 파키스탄 북부의 아타바드이다. 물 너머로 트럭들이 이제 산을 가로질러 터널을 뚫고 들어가고 있다. 중국 서부에서 아라비아해로 가는 한 트럭을 따라가다 보면 더 큰 질문이 떠오른다. 이 산길을 하루하루 유용하게 만드는 데 무엇이 필요한가? 답은 갑자기 움직이지 않는 강에서부터 시작된다.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

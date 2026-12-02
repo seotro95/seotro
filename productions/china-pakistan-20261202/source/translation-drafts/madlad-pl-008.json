@@ -1,0 +1,11 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Dlatego dramatyczne porównanie dwóch odległości może wprowadzać w błąd. Liczby obliczone z różnych punktów wyjścia, różnych ładunków lub wyimaginowanego rurociągu nie opisują tej samej podróży. Możemy ustalić geografię i sprawdzić wykonane połączenia. Uniwersalne oszczędności dla każdej przesyłki wymagałyby znacznie więcej dowodów. Użyteczne pytanie jest węższe i bardziej interesujące: jakim ruchom może dobrze służyć to połączenie? Aby się dowiedzieć, nasza przesyłka opuszcza mapę i wkracza w pierwszy działający krajobraz, gdzie drogi już się spotykają z innymi drogami.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

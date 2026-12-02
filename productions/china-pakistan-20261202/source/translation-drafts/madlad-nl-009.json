@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Stelt u zich een vrachtterrein voor buiten Kashgar, aan de westelijke rand van China. Een volwassen chauffeur controleert een aanhangwagenbevestiging en keert terug naar de cabine. De lading heeft een bestemming, een gewicht en documenten. De lading maakt de vraag concreet. Voor de eerste bocht moet iemand beslissen hoe het zal reizen, waar het zal stoppen en waar het van eigenaar kan veranderen. De reis begint met die praktische beslissingen.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

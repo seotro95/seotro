@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Mettete una sella di legno accanto a un attacco per rimorchio. Entrambi gli oggetti rispondono a una domanda: come rimane fissato il carico mentre il trasportatore si muove? Ora allargate la visione. Una carovana deve trovare il suo prossimo luogo di sosta. Un camion deve trovare carburante, un parcheggio sicuro e un attraversamento affidabile. Questo confronto spiega un problema di trasporto ricorrente. Non rende una strada moderna identica a un particolare sentiero antico. Le valli possono canalizzare il movimento attraverso molti periodi senza preservare un percorso ininterrotto attraverso ogni secolo.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

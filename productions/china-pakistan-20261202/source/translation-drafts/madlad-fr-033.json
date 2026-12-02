@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Deux conteneurs identiques peuvent avoir des économies de transport très différentes. L'un transporte des marchandises de valeur qui pèsent relativement peu, l'autre contient un produit lourd et peu coûteux. Leurs propriétaires peuvent choisir des itinéraires différents à partir de la même ville. La charge change la réponse. Une échéance, une cargaison de retour ou une nouvelle destination change à nouveau le calcul. Un couloir utile attire des clients à plusieurs reprises.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Een containerschip vervoert duizenden stalen kisten. Verplaats dezelfde lading over de weg en het wordt een enorm aantal afzonderlijke reizen. Op zee komen drukke routes ook smalle passages tegen. Tussen het Maleisische schiereiland en Sumatra verbindt de Straat van Malacca de Indische en Stille Oceaan. De positie is belangrijk voor de handel tussen het Midden-Oosten en Oost-Azië. De knelpunt heeft wereldwijde gevolgen. Het beschikbaar houden van alternatieve routes roept vragen op over veerkracht en afstand.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

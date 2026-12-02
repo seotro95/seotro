@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Imaginez un camion chargé qui s’approche de l’eau avant que ce remplacement ne s’ouvre. Sa cargaison ne peut pas nager. Une traversée en bateau ajoute un autre transfert, une autre file d’attente et une autre chance d’une livraison manquée. Loin, un navire a sa propre heure de départ. C’est ce qu’un corridor de transport contient vraiment: des voyages séparés qui doivent convenir les uns avec les autres. Une belle route ne résout qu’une partie du problème. À Attabad, le lien manquant a rendu cette dépendance visible. Un tronçon cassé pourrait retarder les mouvements bien au-delà de la vallée.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

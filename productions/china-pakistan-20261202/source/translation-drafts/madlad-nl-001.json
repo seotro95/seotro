@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Een strook zwarte weg verdwijnt onder het turquoise water. Waarom zou een snelweg naar de oceaan op de bodem van een meer eindigen? Dit is Attabad, in het noorden van Pakistan. Aan de overkant van het water rijden vrachtwagens nu tunnels door de berghelling. Volg een zending van West-China naar de Arabische Zee, en een grotere vraag duikt op. Wat is er nodig om deze bergroute nuttig te maken, dag na dag? Het antwoord begint met een rivier die plotseling stopte met bewegen.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

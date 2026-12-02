@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dva stejné kontejnery mohou mít velmi odlišnou ekonomiku přepravy. Jeden přepravuje cenné zboží, které váží relativně málo, druhý obsahuje těžký, levný produkt. Jejich majitelé si mohou zvolit různé trasy ze stejného města. Náklad mění odpověď. Termín, zpáteční náklad nebo nová destinace mění výpočet znovu. Užitečný koridor přitahuje zákazníky opakovaně. Úspěch znamená, že dostatek podniků považuje kompletní službu za hodnou nákupu, spíše než jedno vozidlo, které dokončí cestu.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

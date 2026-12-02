@@ -1,0 +1,19 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "El 4 de enero de 2010, un deslizamiento de tierra bloqueó el río Hunza. El agua se acumuló detrás de la roca y se tragó secciones de la carretera de Karakoram, cortando una importante conexión entre Pakistán y China. La limpieza de escombros nunca sería suficiente. La carretera en sí estaba bajo el agua. Los ingenieros finalmente restauraron el enlace con una nueva alineación que incluía 5 túneles. Aquí está la primera sorpresa: llegar al mar depende de sobrevivir a un lago en lo alto de las montañas. El valle se había convertido en el obstáculo, y el reemplazo tendría que encontrar otro camino a través de él.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_review_required": false
+}

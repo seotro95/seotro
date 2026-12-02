@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Um navio de contêineres carrega milhares de caixas de aço. Mova a mesma carga por estrada e ela se torna um imenso número de viagens separadas. No mar, rotas movimentadas também encontram passagens estreitas. Entre a Península da Malásia e Sumatra, o Estreito de Malaca liga os oceanos Índico e Pacífico. Sua posição é importante para o comércio entre o Oriente Médio e a Ásia Oriental. O gargalo tem consequências globais. Manter rotas alternativas disponíveis levanta questões de resiliência, bem como distância.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

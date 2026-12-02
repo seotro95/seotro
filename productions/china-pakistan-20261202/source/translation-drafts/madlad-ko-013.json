@@ -1,0 +1,15 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "쿤제랍에서는 도로가 해발 5000m에 가까운 국경을 넘어서게 됩니다. 눈과 노출된 땅이 같은 풍경을 차지할 수 있습니다. 여기에 주차된 차량 밖으로 걸어가는 것을 상상해보세요. 공기는 희박하고, 바람은 열린 경사면을 가로질러 뻗어 있으며, 따뜻한 계곡은 매우 멀리 떨어져 있습니다. 트럭이 산봉우리에 화물을 실었지만 국경에 도착하는 것은 단지 한 단계에 불과합니다. 운전자, 차량, 서류, 세관 절차, 그리고 계속되는 여정은 모두이 높은 문의 조건에 맞춰야합니다.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5000"
+  ],
+  "numeric_values_seen": [
+    "5000"
+  ],
+  "numeric_review_required": false
+}

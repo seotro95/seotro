@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Pojazd do odśnieżania nadaje polityce fizyczną formę. Jego lemiesz odsuwa materiał z jezdni, ale jeden odśnieżony odcinek to tylko część trasy. Kierowcy nadal zależą od widoczności, dostępnych usług i decyzji podejmowanych wzdłuż drogi. Kolejne opady śniegu stają się testem. Utrzymanie tej bramy wymaga powtarzających się prac, sprzętu i ludzi zdolnych do działania przez zimne miesiące. Ogłoszenie tworzy zadanie, które musi zostać wykonane na miejscu.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Imaginez entrer dans l’un de ces tunnels à bord d’un véhicule en mouvement. La lumière du jour devient un intérieur éclairé. L’itinéraire traverse la roche, puis vous ramène à la rive ouverte du lac. De l’extérieur, le portail marque une rencontre entre deux environnements. À l’intérieur, un tunnel routier nécessite une ouverture stable, un drainage, une chaussée adéquate et des dispositions d’exploitation appropriées à sa conception. La surface de circulation n’est que la partie que le voyageur touche. Une grande partie de l’ingénierie existe pour maintenir cet espace utilisable disponible au fil du temps.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

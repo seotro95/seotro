@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Een brug en een tunnel lossen ook verschillende stukken van de uitlijning op. De ene overspant een kloof, de andere gaat door een barrière. Tussen hen moeten kortere open stukken nog veilig verbinden met de omringende weg. Denk aan het samenstellen van een zin waarin elk woord het volgende moet ontmoeten op precies de juiste plaats. Een ontbrekende schakel breekt de betekenis. Op een vrachtroute breekt een ontbrekende verbinding de reis. Daarom is het succesvolle herstel belangrijker dan de totale lengte van de uitgegraven rots of de geplaveide weg.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

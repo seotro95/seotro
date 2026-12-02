@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Un río ocupa el fondo del valle. Laderas empinadas ocupan sus lados. La carretera debe encontrar una posición entre ellos. Desde un punto de vista alto, puede parecer un rasguño delgado a lo largo de la roca. A nivel de la carretera, ese rasguño es una secuencia de decisiones sobre curvas, puentes, estructuras de retención y drenaje. Muévalo lejos del río y puede que tenga que cortar en la ladera. Muévalo hacia el río y puede que lo exponga a la erosión. Cada elección cambia el trabajo necesario para soportar la misma franja de pavimento.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

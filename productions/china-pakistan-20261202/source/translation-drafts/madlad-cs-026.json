@@ -1,0 +1,11 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Následujte náš ilustrativní kontejner do zabezpečeného nákladního nádraží. Pracovník kontroluje náklad podle jeho papírů, zatímco jiné vozidlo čeká mimo manipulační prostor. Zásilka může vyžadovat skladování, jiný přívěs nebo zajištění její další fáze. To jsou příležitosti pro služby a pracovní místa, ale také spotřebovávají čas a peníze. Spolehlivé nádraží, komunikace, palivo a energie pomáhají silnici fungovat jako součást komerčního systému. Zpevněné spojení se stává užitečnějším, když podpůrné služby mohou držet krok s pohyby, které přitahuje.",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

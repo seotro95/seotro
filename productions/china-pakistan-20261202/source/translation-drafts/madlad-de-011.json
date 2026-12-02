@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Stellen Sie einen hölzernen Packsattel neben eine Anhängerbefestigung. Beide Objekte beantworten eine Frage: Wie bleibt die Ladung befestigt, während sich der Träger bewegt? Jetzt erweitern Sie die Sicht. Ein Wohnwagen muss seinen nächsten Halteplatz finden. Ein LKW muss Treibstoff, einen sicheren Parkplatz und eine zuverlässige Überquerung finden. Dieser Vergleich erklärt ein wiederkehrendes Transportproblem. Er macht eine moderne Autobahn nicht identisch mit einem bestimmten antiken Pfad. Täler können Bewegung über viele Zeiträume hinweg kanalisieren, ohne eine ununterbrochene Route durch jedes Jahrhundert zu erhalten.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

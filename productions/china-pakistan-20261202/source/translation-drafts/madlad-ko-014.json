@@ -1,0 +1,16 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "몇 년 동안 겨울 폐쇄는이 횡단의 정기적 인 기능이었다. 여행을 계획하는 운전자를 위해, 달력이이 게이트를 사용할 수 있는지 여부를 결정할 수있다. 공식 발표는 그림을 변경: 12 월부터 2024, Khunjerab 일년 내내 운영했다. 날짜가 중요하다. 그것은 새로운 운영 정책에서 오래된 계절적 규정을 구별합니다. 겨울 무역을위한 국경을 사용할 수 유지하는 것은 교통 계획자가 시도 할 수있는 것을 확장합니다.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "12",
+    "2024"
+  ],
+  "numeric_review_required": false
+}

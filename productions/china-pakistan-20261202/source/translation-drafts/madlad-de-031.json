@@ -1,0 +1,15 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Gwadar ist auch ein Ort, an dem Menschen leben und arbeiten. Wasserversorgung, Strom, Ausbildung, Zugang und die Auswirkungen auf bestehende Lebensgrundlagen gehören in das gleiche Konto wie neue Infrastruktur. Der offizielle Korridor-Verzeichnis listet eine Entsalzungsanlage auf, die im Dezember 2023 eingeweiht wird, während andere Wasserprojekte in verschiedenen Stadien erscheinen. Es ist nützlich, eine fertiggestellte Anlage zu nennen. Ebenso ist es nützlich zu fragen, ob die Versorgung die Menschen und Arbeitsplätze erreicht, die sie benötigen, konsequent genug, um das tägliche Leben zu unterstützen.",
+  "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2023"
+  ],
+  "numeric_values_seen": [
+    "2023"
+  ],
+  "numeric_review_required": false
+}

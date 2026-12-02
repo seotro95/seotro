@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Chinas Ostküste verfügt über weitläufige Seehäfen. Die westlichen Regionen sehen sich einer anderen Geographie gegenüber. Eine Sendung von Kashgar muss ein Ozean-Tor oder ein anderes Landnetzwerk zu ihrem Kunden erreichen. Gwadar bietet eine mögliche Richtung an der pakistanischen Küste des Arabischen Meeres. Aber folgen Sie der Linie nach Süden. Sie überquert eine Grenze, klettert einen hohen Pass hinauf, durchfährt enge Täler, durchquert Pakistan und erreicht einen Hafen. Jede Änderung führt zu einem anderen Betriebsproblem.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

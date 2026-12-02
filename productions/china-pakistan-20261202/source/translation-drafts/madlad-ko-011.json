@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "트레일러 고정부 옆에 나무로 만든 안장을 놓는다. 두 개의 물체는 질문에 대한 답을 준다: 운반자가 이동하는 동안 짐이 어떻게 고정되어 있는가? 이제 시야를 넓혀보자. 캐러밴은 다음 정차 장소를 찾아야 한다. 트럭은 연료, 안전한 주차장, 그리고 신뢰할 수 있는 교차로를 찾아야 한다. 이 비교는 반복되는 교통 문제를 설명한다. 현대의 고속도로가 특정 고대의 길과 동일하게 만들지는 않는다. 계곡은 수세기에 걸쳐 끊어지지 않는 한 가지 경로를 보존하지 않고도 여러 시기에 걸쳐 움직임을 유도할 수 있다.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

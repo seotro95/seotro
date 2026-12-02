@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Na południe droga prowadzi w kierunku Tashkurgan i wysokiej krainy w pobliżu granicy z Pakistanem. Osiedla, pastwiska, blade zbocza i śnieżne szczyty zastępują ideę pustej przestrzeni między dwoma punktami. Starsi podróżnicy również musieli znaleźć wykonalne przejścia przez te krajobrazy. Jedwabne Szlaki tworzyły sieć zmieniających się tras i miejsc postoju. Kupcy potrzebowali wody, jedzenia, schronienia, zwierząt i porozumień z ludźmi po drodze. Ich podróże zależały od łańcucha lokalnych połączeń, tak jak nowoczesna wysyłka zależy od usług poza utwardzoną powierzchnią.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

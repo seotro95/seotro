@@ -1,0 +1,17 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Gwadarin satamaviranomaiset ovat listanneet 3 monikäyttöistä laituripaikkaa noin 600 metriä pitkän laiturin varrelle. Kuvittele Arabianmereltä saapuva alus. Se tarvitsee sopivan kanavan, tarpeeksi vettä allaan ja tilaa kääntyäkseen ja laiturille. Sen lasti tarvitsee sitten käsittelyä ja kuljetusta eteenpäin. Rannikko tarjoaa paikan. Palvelu on rakennettava laitteilla ja ihmisillä, jotka koordinoivat varsinaisten alusten ja niiden lastien liikkeitä.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "3",
+    "600"
+  ],
+  "numeric_values_seen": [
+    "3",
+    "600"
+  ],
+  "numeric_review_required": false
+}

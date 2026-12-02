@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Ahora mire hacia arriba. La roca suelta puede llegar a la ruta desde arriba, mientras que un río puede atacar su soporte desde abajo. Los ingenieros estudian el suelo, eligen alineaciones y usan medidas de protección adecuadas para ubicaciones particulares. Los equipos de mantenimiento inspeccionan, despejan y reparan. Un conductor experimenta el resultado como una carretera que está abierta, estrecha o temporalmente no disponible. El cliente de envío lo experimenta como una entrega que llega a tiempo o necesita un nuevo plan. Los procesos geológicos se convierten en parte de un horario comercial a través de una cadena muy directa de consecuencias.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

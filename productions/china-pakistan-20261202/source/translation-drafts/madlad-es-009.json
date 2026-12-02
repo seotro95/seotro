@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Imaginemos un almacén de cargas a las afueras de Kashgar, cerca del extremo occidental de China. Un conductor adulto revisa un enganche de remolque y vuelve a la cabina. La carga tiene un destino, un peso y documentos. La carga hace la pregunta concreta. Antes de la primera curva de la montaña, alguien debe decidir cómo viajará, dónde se detendrá y dónde podría cambiar de manos. El viaje comienza con esas decisiones prácticas.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "다리와 터널은 또한 정렬의 다른 부분을 해결합니다. 하나는 간격을 넘고, 다른 하나는 장벽을 통과합니다. 그들 사이에 짧은 열린 부분은 여전히 주변 도로와 안전하게 연결되어야합니다. 모든 단어가 정확한 위치에서 다음 단어와 만나야하는 문장을 조립하는 것을 생각해 보십시오. 누락된 연결고리가 의미를 깨뜨립니다. 화물 노선에서 누락된 연결고리가 여행을 깨뜨립니다. 그래서 성공적인 복원은 파괴된 바위의 총 길이나 포장이 놓인 길이를 넘어서 중요합니다.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

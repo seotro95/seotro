@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Un porte-conteneurs transporte des milliers de boîtes en acier. Déplacez la même cargaison par la route et cela devient un nombre immense de voyages séparés. En mer, les routes fréquentées rencontrent également des passages étroits. Entre la péninsule malaise et Sumatra, le détroit de Malacca relie les océans Indien et Pacifique. Sa position est importante pour le commerce entre le Moyen-Orient et l’Asie de l’Est. Le goulet d’étranglement a des conséquences mondiales.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

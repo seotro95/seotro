@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "이동하는 차량으로 이러한 터널 중 하나에 들어가는 것을 상상해 보십시오. 밝은 햇빛이 빛나는 내부가 됩니다. 경로는 바위를 통과하는 선을 유지하고 호수 해안으로 돌아옵니다. 외부에서 보면, 포털은 두 환경 사이의 만남을 나타냅니다. 내부에서, 도로 터널은 안정적인 개방, 배수, 적절한 도로, 그리고 설계에 적합한 운영 조항이 필요합니다. 운전면은 여행자가 만지는 부분에 불과합니다.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

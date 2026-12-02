@@ -1,0 +1,15 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "5개의 터널은 이 지역에서 완성된 대응을 보여줍니다. 그들의 존재는 모든 장기 복도 제안을 완성 된 시설로 변환하지 않습니다. 중국-파키스탄 경제 복도는 서로 다른 시대, 목적, 완성 상태의 프로젝트를 함께 모으고 있습니다. 소리 계정은이 카테고리를 눈에 보이게 유지합니다. 우리의 선적 뒤에 호수, 다음 단계는 더 넓은 나라로 열립니다. 도로는 산을 통과하는 하나의 극적인 통로 이상의 유용성에 의존하는 네트워크를 만날 것입니다.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [
+    "5"
+  ],
+  "numeric_review_required": false
+}

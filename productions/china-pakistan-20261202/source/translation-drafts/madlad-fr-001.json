@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Une bande de route noire disparaît sous l’eau turquoise. Pourquoi une autoroute menant à l’océan finirait-elle au fond d’un lac? C’est Attabad, dans le nord du Pakistan. Au-delà de l’eau, les camions entrent maintenant dans des tunnels creusés à flanc de montagne. Suivez une expédition de l’ouest de la Chine vers la mer d’Arabie, et une question plus importante se pose. Que faut-il pour rendre cette route de montagne utile, jour après jour?",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

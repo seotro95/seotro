@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Kiinan itärannikolla on laajat merisatamat. Sen länsiosissa on erilainen maantiede. Kashgarista lähtevän lähetyksen on päästävä valtameren porttiin tai toiseen maaverkkoon asiakkaansa suuntaan. Gwadar tarjoaa mahdollisen suunnan Pakistanin Arabianmeren rannikolla. Mutta seuraa linjaa etelään. Se ylittää rajan, kiipeää korkealle solalle, kiertää kapeita laaksoja, kulkee Pakistanin läpi ja saavuttaa sataman. Jokainen muutos tuo mukanaan uuden toimintaongelman.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

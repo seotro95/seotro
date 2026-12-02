@@ -1,0 +1,11 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Imagine al conductor revisando el mismo cierre al final de un largo día. La gran ruta se ha convertido en decisiones ordinarias: dónde detenerse, a quién contactar y cuándo continuar. Más al sur, otro trabajador prepara un atraque o revisa el movimiento de un contenedor. Sus tareas deben cumplirse. La confiabilidad se construye a través de la repetición. Esto es lo que una ceremonia de apertura puede comenzar pero no puede terminar: hacer que un viaje difícil sea lo suficientemente confiable como para que los extraños puedan organizar su trabajo en torno a él.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

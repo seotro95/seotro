@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Un percorso ha una distanza maggiore ma un collegamento prevedibile. Un altro sembra più breve ma include un’attesa incerta in un punto di trasferimento. La scelta più economica sulla carta può diventare costosa se il carico perde la sua prossima partenza. Lo stoccaggio, la movimentazione aggiuntiva e i ritardi presso lo stabilimento di ricezione possono cambiare il risultato. Questo esempio non calcola un prezzo universale per il corridoio. Spiega quali domande un confronto equo deve porsi prima di dichiarare una rotta l’ovvio vincitore.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

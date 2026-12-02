@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Na rovinách se vizuální měřítko mění. Širší silnice a bližší osady vytvářejí více nákladních spojení. Jedním z dokončených projektů koridoru je dálnice Multan-Sukkur, která je uvedena na 392 kilometrech. Další je zlepšení Havelian-Thakot dále na sever. Jsou to různá spojení v rámci větší sítě. Nevyžadují, aby každá zásilka sledovala stejnou trasu. Zvolená trasa pro náklad závisí na jeho výchozím bodě, cíli, dostupných spojeních a podmínkách, které platí, když cestuje.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

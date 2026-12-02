@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Les ingénieurs étudient le terrain, choisissent les alignements et utilisent des mesures de protection adaptées à des emplacements particuliers. Les équipes d’entretien inspectent, dégagent et réparent. Un conducteur ressent le résultat comme une route ouverte, rétrécie ou temporairement indisponible. Le client de l’expédition le ressent comme une livraison qui arrive à temps ou qui nécessite un nouveau plan. Les processus géologiques deviennent partie intégrante d’un calendrier commercial par une chaîne de conséquences très directe.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

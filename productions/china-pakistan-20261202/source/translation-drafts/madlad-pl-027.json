@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Ukończone połączenia korytarza obejmują również projekt światłowodowy o długości 820 kilometrów. Jego ładunek to informacje: zamówienia, harmonogramy i dokumenty podróżują obok towarów fizycznych innym połączeniem. Transport, komunikacja, energia i przemysł są od siebie zależne. Połączenia muszą współpracować. Fabryka potrzebuje energii i klientów; przesyłka wymaga uzgodnień na obu końcach.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

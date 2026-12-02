@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "En bro og en tunnel løser også forskellige dele af opstillingen. Den ene spænder over en kløft, den anden går gennem en barriere. Mellem dem skal kortere åbne sektioner stadig forbindes sikkert med den omgivende vej. Tænk på at sammensætte en sætning, hvor hvert ord skal møde det næste på præcis det rigtige sted. Et manglende led bryder meningen. På en fragtrute bryder en manglende forbindelse rejsen. Derfor er en vellykket restaurering vigtigere end den samlede længde af udgravet klippe eller lagt brolægning.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

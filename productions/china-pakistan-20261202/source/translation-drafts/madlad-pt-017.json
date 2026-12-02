@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Um rio ocupa o fundo do vale. Encostas íngremes ocupam seus lados. A estrada deve encontrar uma posição entre eles. De um ponto de vista alto, pode parecer um arranhão fino ao longo da rocha. No nível da estrada, esse arranhão é uma sequência de decisões sobre curvas, pontes, estruturas de retenção e drenagem. Afaste-o do rio e você pode ter que cortar na encosta. Mova-o em direção ao rio e você pode expô-lo à erosão. Cada escolha muda o trabalho necessário para suportar a mesma faixa de pavimento.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

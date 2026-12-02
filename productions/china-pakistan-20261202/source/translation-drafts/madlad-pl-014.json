@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Dla kierowcy planującego podróż, kalendarz mógł decydować o tym, czy ta brama była dostępna. Oficjalna zapowiedź zmieniła obraz: od grudnia 2024 r. Khunjerab miał działać przez cały rok. Data ma znaczenie. Odróżnia starszą sezonową umowę od nowszej polityki operacyjnej. Utrzymanie granicy dostępnej dla handlu zimowego rozszerza to, co planiści transportu mogą próbować. Zwiększa również znaczenie ludzi i sprzętu potrzebnego do wsparcia ruchu przez zimne miesiące.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2024"
+  ],
+  "numeric_values_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false
+}

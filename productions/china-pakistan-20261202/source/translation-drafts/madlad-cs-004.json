@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Katastrofa také zničila domy a narušila životy komunit, které zde žili dlouho před posledními obchodními plány. Pozdější popularita jezera mezi návštěvníky tuto ztrátu nevymaže. Jeho pobřeží nyní nabízí mimořádný pohled na praktickou inženýrskou reakci: stará trasa zmizí, zatímco náhrada drží svou linii přes pevnou skálu. Tato úspěšná oprava je zdokumentována. Nedokazuje, že každá budoucí blokádu bude stejně zvládnutelná. Abychom pochopili, proč někdo přijímá tyto obtíže, musíme na chvíli opustit hory a podívat se na moře.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Tammikuun 4. päivänä 2010 maanvyöry tukki Hunza-joen. Vesi kerääntyi kiven taakse ja nielaisi osia Karakoram Highwaysta, katkaisten tärkeän yhteyden Pakistanin ja Kiinan välillä. Romun raivaaminen ei koskaan riittänyt. Tie itse oli veden alla. Insinöörit lopulta palauttivat yhteyden uudella suunnittelulla, joka sisälsi viisi tunnelia. Tässä on ensimmäinen yllätys: meren saavuttaminen riippuu korkealla vuoristossa olevan järven selviytymisestä. Laaksosta oli tullut este, ja korvaavan oli löydettävä toinen tapa sen läpi.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2010",
+    "4"
+  ],
+  "numeric_review_required": true
+}

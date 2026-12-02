@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Suivez un conteneur à terre. Un ascenseur le place sur une remorque d'attente. Le camion se dirige vers la connexion portuaire plutôt que de terminer son voyage à la grue. L'autoroute de la baie Est de Gwadar, une liaison de 19 kilomètres inaugurée en juin 2022, relie le port et la zone franche au réseau autoroutier côtier. Elle répond à une question pratique : comment le fret se déplace-t-il entre le port et les routes au-delà de celui-ci? Même un long corridor international peut dépendre de la qualité de sa connexion locale finale.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

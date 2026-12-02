@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Un veicolo spazzaneve dà alla politica una forma fisica. La sua lama spinge il materiale lontano dalla carreggiata, ma una sezione spazzata è solo una parte del percorso. I conducenti dipendono ancora dalla visibilità, dai servizi disponibili e dalle decisioni prese lungo la strada. La prossima nevicata diventa la prova. Mantenere questo cancello disponibile richiede lavoro ricorrente, attrezzature e persone in grado di operare durante i mesi freddi.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

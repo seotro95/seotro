@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Föreställ dig att du går in i en av dessa tunnlar i ett fordon i rörelse. Klart dagsljus blir en upplyst interiör. Rutten håller en linje genom berget, sedan återvänder du till den öppna sjöstranden. Från utsidan markerar portalen ett möte mellan två miljöer. Inuti kräver en vägtunnel en stabil öppning, dränering, en lämplig vägbana och driftsbestämmelser som är lämpliga för dess design. Körytan är bara den del som resenären berör. Mycket av tekniken finns för att hålla det användbara utrymmet tillgängligt över tiden.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

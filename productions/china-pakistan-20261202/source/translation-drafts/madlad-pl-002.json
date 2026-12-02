@@ -1,0 +1,19 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "4 stycznia 2010 r. osunięcie ziemi zablokowało rzekę Hunza. Woda zgromadziła się za skałami i pochłonęła odcinki autostrady Karakoram, odcinając ważne połączenie między Pakistanem a Chinami. Usuwanie gruzu nigdy nie wystarczyłoby. Sama droga była pod wodą. Inżynierowie w końcu przywrócili połączenie z nowym wyrównaniem, które obejmowało 5 tuneli. Oto pierwsza niespodzianka: dotarcie do morza zależy od przetrwania jeziora wysoko w górach. Dolina stała się przeszkodą, a zastępstwo musiało znaleźć inną drogę przez nią.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_review_required": false
+}

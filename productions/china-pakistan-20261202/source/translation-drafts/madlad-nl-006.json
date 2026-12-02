@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "De oostkust van China heeft uitgebreide zeehavens. De westelijke regio's worden geconfronteerd met een andere geografie. Een zending vanuit Kashgar moet een oceaanpoort of een ander landnetwerk naar de klant bereiken. Gwadar biedt een mogelijke richting aan de kust van de Arabische Zee van Pakistan. Maar volg de lijn naar het zuiden. Het steekt een grens over, beklimt een hoge pas, doorkruist smalle valleien, doorkruist Pakistan en bereikt een haven.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

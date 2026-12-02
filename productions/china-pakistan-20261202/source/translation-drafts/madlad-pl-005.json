@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Statek kontenerowy przewozi tysiące stalowych skrzynek. Przenieś ten sam ładunek drogą lądową, a stanie się to ogromną liczbą oddzielnych podróży. Na morzu ruchliwe trasy również napotykają wąskie przejścia. Między Półwyspem Malajskim a Sumatrą, Cieśnina Malakka łączy Ocean Indyjski i Pacyfik. Jego położenie ma znaczenie dla handlu między Bliskim Wschodem a Azją Wschodnią. Wąskie gardło ma globalne konsekwencje.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

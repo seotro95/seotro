@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Südwärts führt die Straße in Richtung Tashkurgan und das Hochland nahe der pakistanischen Grenze. Siedlungen, Weideland, blasse Hänge und schneebedeckte Gipfel ersetzen die Vorstellung von einem leeren Raum zwischen zwei Punkten. Auch ältere Reisende mussten durch diese Landschaften befahrbare Passagen finden. Die Seidenstraßen bildeten ein Netz von wechselnden Routen und Zwischenstationen. Händler brauchten Wasser, Nahrung, Unterkunft, Tiere und Vereinbarungen mit den Menschen entlang des Weges. Ihre Reisen waren von einer Kette lokaler Verbindungen abhängig, genauso wie eine moderne Sendung von Dienstleistungen abhängig ist, die über die gepflasterte Oberfläche hinausgehen.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

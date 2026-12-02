@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Imagine un despachador comparando dos ofertas reales. Una ruta tiene una distancia más larga pero una conexión predecible. Otra parece más corta pero incluye una espera incierta en un punto de transferencia. La opción más barata en el papel puede volverse cara si la carga pierde su próxima salida. El almacenamiento, la manipulación adicional y los retrasos en la fábrica receptora pueden cambiar el resultado. Este ejemplo no calcula un precio universal para el corredor. Explica qué preguntas una comparación justa debe hacer antes de declarar una ruta como la ganadora obvia.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

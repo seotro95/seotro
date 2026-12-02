@@ -1,0 +1,494 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Uma faixa de estrada preta desaparece sob a água azul-turquesa. Por que uma rodovia para o oceano terminaria no fundo de um lago? Esta é Attabad, no norte do Paquistão. Além da água, os caminhões agora entram em túneis cortados pela encosta da montanha. Siga uma remessa do oeste da China para o Mar Arábico, e uma questão maior aparece. O que é preciso para tornar esta rota de montanha útil, dia após dia? A resposta começa com um rio que de repente parou de se mover.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Em 4 de janeiro de 2010, um deslizamento de terra bloqueou o rio Hunza. A água se acumulou atrás da rocha e engoliu seções da Karakoram Highway, cortando uma importante conexão entre o Paquistão e a China. Limpar os detritos nunca seria suficiente. A própria estrada estava sob a água. Os engenheiros finalmente restauraram a conexão com um novo alinhamento que incluía 5 túneis. Aqui está a primeira surpresa: chegar ao mar depende de sobreviver a um lago no alto das montanhas. O vale se tornou o obstáculo, e o substituto teria que encontrar outro caminho através dele.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Imagine um caminhão carregado se aproximando da água antes que a substituição fosse aberta. Sua carga não pode nadar. Uma travessia de barco adiciona outra transferência, outra fila e outra chance de uma entrega perdida. Longe, um navio tem seu próprio horário de partida. Isso é o que um corredor de transporte realmente contém: viagens separadas que devem concordar umas com as outras. Uma bela estrada resolve apenas parte do problema. Em Attabad, a conexão perdida tornou essa dependência visível. Um trecho quebrado poderia reter movimentos muito além do vale.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "O desastre também destruiu casas e interrompeu comunidades cujas vidas estavam aqui muito antes dos últimos planos comerciais. A popularidade posterior do lago com os visitantes não apaga essa perda. Sua costa agora oferece uma visão extraordinária de uma resposta prática de engenharia: a antiga rota desaparece, enquanto a substituição mantém sua linha através da rocha sólida.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Um navio de contêineres carrega milhares de caixas de aço. Mova a mesma carga por estrada e ela se torna um imenso número de viagens separadas. No mar, rotas movimentadas também encontram passagens estreitas. Entre a Península da Malásia e Sumatra, o Estreito de Malaca liga os oceanos Índico e Pacífico. Sua posição é importante para o comércio entre o Oriente Médio e a Ásia Oriental. O gargalo tem consequências globais. Manter rotas alternativas disponíveis levanta questões de resiliência, bem como distância.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "A costa leste da China tem extensos portos marítimos. Suas regiões ocidentais enfrentam uma geografia diferente. Uma remessa de Kashgar deve chegar a um portal oceânico ou a outra rede terrestre em direção ao seu cliente. Gwadar oferece uma direção possível na costa do Mar Arábico do Paquistão. Mas siga a linha para o sul. Ela atravessa uma fronteira, sobe uma passagem alta, passa por vales estreitos, atravessa o Paquistão e chega a um porto.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Agora coloque um pedido real dentro desse contêiner. Talvez o cliente precise de peças fabricadas em uma determinada semana. A questão relevante se torna o custo completo entregue: transporte, manuseio, papelada, armazenamento, seguro e as consequências de atraso. A distância é uma entrada nesse cálculo. A confiabilidade pode mudar a resposta. Uma rota pode ser valiosa para alguns embarques chineses ocidentais sem se tornar a melhor escolha para mercadorias feitas ao lado de um porto chinês oriental. A fábrica de partida e o cliente receptor pertencem ao mesmo quadro que a estrada.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "É por isso que uma comparação dramática entre duas distâncias pode ser enganosa. Números calculados a partir de diferentes pontos de partida, diferentes cargas ou um oleoduto imaginado não descrevem a mesma viagem. Podemos estabelecer a geografia e inspecionar os links concluídos. Uma economia universal para cada remessa exigiria muito mais evidências. A questão útil é mais estreita e mais interessante: quais movimentos essa conexão pode servir bem? Para descobrir, nossa remessa deixa o mapa e entra na primeira paisagem de trabalho, onde as estradas já se encontram com outras estradas.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Imagine um porto de cargas fora de Kashgar, perto da fronteira ocidental da China. Um motorista adulto verifica um engate de reboque e retorna ao táxi. A carga tem um destino, um peso e documentos. A carga torna a questão concreta. Antes da primeira curva da montanha, alguém deve decidir como ela viajará, onde parará e onde poderá mudar de mãos. A jornada começa com essas decisões práticas.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Para o sul, a estrada leva em direção a Tashkurgan e ao país elevado perto da fronteira com o Paquistão. Assentamentos, pastagens, encostas pálidas e picos nevados substituem a ideia de um espaço vazio entre dois pontos. Os viajantes mais velhos também tinham que encontrar passagens viáveis através dessas paisagens. As Rotas da Seda formaram uma rede de rotas de mudança e pontos de parada. Os comerciantes precisavam de água, comida, abrigo, animais e acordos com as pessoas ao longo do caminho. Suas viagens dependiam de uma cadeia de conexões locais, assim como um embarque moderno depende de serviços além da superfície pavimentada.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Coloque um selim de madeira ao lado de uma fixação de reboque. Ambos os objetos respondem a uma pergunta: como a carga permanece presa enquanto o transportador se move? Agora amplie a visão. Uma caravana deve encontrar seu próximo local de parada. Um caminhão deve encontrar combustível, uma área de estacionamento segura e uma travessia confiável. Esta comparação explica um problema de transporte recorrente. Não torna uma estrada moderna idêntica a uma trilha antiga em particular. Vales podem canalizar o movimento através de muitos períodos sem preservar uma rota ininterrupta através de cada século.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "A comparação histórica deixa uma lição prática. Chegar a uma porta de entrada só é útil se a próxima etapa funcionar. Um caminhão moderno traz requisitos que uma caravana nunca teve, desde cargas sobre os eixos até suprimentos de combustível. Podemos seguir esses requisitos sem supor que uma rota moderna simplesmente repita uma antiga. O solo impõe suas próprias escolhas. À frente, o terreno sobe em direção a Khunjerab. Nossa carga está se aproximando de uma travessia onde uma parada de rotina exige mais preparação, e onde uma mudança na política operacional pode alterar o calendário de toda uma viagem.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Em Khunjerab, a estrada chega a uma passagem fronteiriça a quase 5000 metros acima do nível do mar. Neve e solo exposto podem ocupar a mesma vista. Imagine sair de um veículo estacionado aqui. O ar é fino, o vento atinge as encostas abertas e o vale quente parece muito distante. Um caminhão trouxe sua carga para o cume, mas a chegada à fronteira é apenas uma etapa. Motoristas, veículos, documentos, procedimentos alfandegários e a viagem continuada têm que se adequar às condições nesse alto portão.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [
+      "5000"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Por muitos anos, o fechamento de inverno foi uma característica regular dessa travessia. Para um motorista planejando uma viagem, o calendário poderia decidir se esse portão estava disponível. Um anúncio oficial mudou o quadro: a partir de dezembro de 2024, Khunjerab deveria operar durante todo o ano. A data importa. Ela distingue um acordo sazonal mais antigo da nova política operacional. Manter uma fronteira disponível para o comércio de inverno expande o que os planejadores de transporte podem tentar.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Um veículo de limpeza de neve dá à política uma forma física. Sua lâmina empurra o material para longe da estrada, mas uma seção limpa é apenas parte da rota. Os motoristas ainda dependem da visibilidade, dos serviços disponíveis e das decisões tomadas ao longo da estrada. A próxima queda de neve se torna o teste. Manter esse portão disponível requer trabalho recorrente, equipamentos e pessoas capazes de operar durante os meses frios.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Operação durante todo o ano descreve um compromisso administrativo e operacional. Não pode garantir o tráfego ininterrupto através de todas as tempestades. Esse é o limite curto para manter ao lado do anúncio. Abaixo da passagem, a tarefa muda novamente. A neve dá lugar a paredes íngremes do vale, e a estrada começa a negociar o espaço entre a rocha e a água em movimento.",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Um rio ocupa o fundo do vale. Encostas íngremes ocupam seus lados. A estrada deve encontrar uma posição entre eles. De um ponto de vista alto, pode parecer um arranhão fino ao longo da rocha. No nível da estrada, esse arranhão é uma sequência de decisões sobre curvas, pontes, estruturas de retenção e drenagem. Afaste-o do rio e você pode ter que cortar na encosta. Mova-o em direção ao rio e você pode expô-lo à erosão. Cada escolha muda o trabalho necessário para suportar a mesma faixa de pavimento.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Imagine uma abertura de drenagem ao lado de uma área de manutenção protegida. A água passa por baixo da estrada em vez de através de sua superfície. A chuva e a água do derretimento precisam de algum lugar para ir; obstruir esse fluxo pode danificar a estrutura que suporta o tráfego. Uma calha fornece uma passagem controlada. Pequenas estruturas carregam grandes responsabilidades. Ao longo de uma longa estrada de montanha, sua condição é importante ao lado dos famosos túneis, mesmo quando ninguém pára para fotografá-los.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Agora olhe para cima. Rochas soltas podem atingir a rota de cima, enquanto um rio pode atacar seu suporte de baixo. Engenheiros estudam o solo, escolhem alinhamentos e usam medidas de proteção adequadas a locais específicos. Equipes de manutenção inspecionam, limpa e repara. Um motorista experimenta o resultado como uma estrada que está aberta, estreita ou temporariamente indisponível. O cliente de transporte experimenta isso como uma entrega que chega a tempo ou precisa de um novo plano. Os processos geológicos se tornam parte de um cronograma comercial através de uma cadeia muito direta de consequências.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Condições específicas do solo requerem avaliações específicas; as cenas aqui ilustram mecanismos em vez de projetos certificados para um local real. O ponto mais amplo é visível sem pretender resolver esses projetos por nós mesmos. A construção da rota cria uma relação contínua com a água, a rocha e o clima. Em Attabad, todos os três alteraram a rota em uma escala que a limpeza comum não poderia reverter. Isso nos leva de volta ao lago e a cinco aberturas cortadas na encosta da montanha.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Em setembro de 2015, 24 quilômetros de estrada realinhados restauraram a conexão de Attabad, incluindo 5 túneis. O lago permaneceu. A estrada encontrou outro caminho. Os engenheiros colocaram o tráfego em um novo alinhamento através da encosta da montanha ao lado de um vale alterado pelo desastre. Essa distinção explica a conquista: adaptar a conexão à paisagem que agora existia.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Imagine entrar em um desses túneis em um veículo em movimento. A luz do dia brilhante se torna um interior iluminado. A rota mantém uma linha através da rocha, em seguida, retorna para a margem aberta do lago. Do lado de fora, o portal marca um encontro entre dois ambientes. No interior, um túnel rodoviário requer uma abertura estável, drenagem, uma estrada adequada e disposições operacionais apropriadas ao seu projeto. A superfície de condução é apenas a parte que o viajante toca.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Uma ponte e um túnel também resolvem diferentes partes do alinhamento. Uma abrange uma lacuna; a outra passa através de uma barreira. Entre elas, seções abertas mais curtas ainda devem se conectar com segurança à estrada circundante. Pense em montar uma frase em que cada palavra tem que se encontrar com a próxima exatamente no lugar certo. Um elo ausente quebra o significado. Em uma rota de frete, uma conexão ausente quebra a viagem. É por isso que a restauração bem-sucedida importa além do comprimento total da rocha escavada ou do pavimento colocado.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Os 5 túneis demonstram uma resposta completa neste local. Sua existência não transforma todas as propostas de corredor de longo prazo em uma instalação concluída. O Corredor Econômico China-Paquistão reúne projetos de diferentes idades, propósitos e estados de conclusão. Um relato sólido mantém essas categorias visíveis. Com o lago atrás de nosso embarque, a próxima etapa se abre para um país mais amplo. A estrada está prestes a encontrar uma rede cuja utilidade depende de muito mais do que uma passagem dramática através das montanhas.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Nas planícies, a escala visual muda. Estradas mais largas e assentamentos mais próximos criam mais conexões de frete. Um projeto de corredor concluído é a rodovia Multan-Sukkur, listada em 392 quilômetros. Outro é o aprimoramento Havelian-Thakot, mais ao norte. Estes são links diferentes dentro de uma rede maior. Eles não fazem com que todos os embarques sigam um itinerário idêntico. A rota escolhida para uma carga depende de seu ponto de partida, destino, conexões disponíveis e as condições que se aplicam quando ela viaja.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Um trabalhador verifica a carga em relação à sua documentação enquanto outro veículo espera fora da área de manuseio. A remessa pode precisar de armazenamento, um reboque diferente ou arranjos para sua próxima etapa. Estas são oportunidades para serviços e empregos, mas também consomem tempo e dinheiro. Pátios, comunicações, combustível e energia confiáveis ajudam a estrada a funcionar como parte de um sistema comercial. Uma conexão pavimentada se torna mais útil quando os serviços de suporte podem acompanhar os movimentos que ela atrai.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "As ligações concluídas do corredor também incluem um projeto de fibra óptica de 820 quilômetros. Sua carga é informação: pedidos, horários e documentos que viajam ao lado de bens físicos através de uma conexão diferente. Transporte, comunicações, energia e indústria dependem uns dos outros.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "A lista oficial de projetos também distingue o trabalho concluído dos projetos ainda em preparação. A atualização proposta da principal linha ferroviária do Paquistão é um empreendimento separado, com uma rota especificada dentro do Paquistão. Não deve ser apresentada como uma ferrovia concluída através de Khunjerab. Essa distinção impede que um mapa ambicioso se torne silenciosamente uma reivindicação sobre o serviço existente. Nosso contêiner continua em direção à costa usando os links realmente disponíveis para ele. Na beira da água, outra distinção importante aguarda: ter um porto e ter um serviço de transporte movimentado são realizações diferentes.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "A autoridade portuária de Gwadar lista 3 atracadores multiúso ao longo de um cais de cerca de 600 metros de comprimento. Imagine um navio se aproximando do Mar da Arábia. Ele precisa de um canal adequado, água suficiente abaixo dele e espaço para virar e atracar. Sua carga então precisa ser manuseada e transportada. A linha costeira fornece uma posição. O serviço deve ser construído, através de equipamentos e pessoas coordenando os movimentos dos navios reais e suas cargas.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [
+      "3",
+      "600"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Acompanhe um contêiner à medida que ele chega à terra. Um elevador o coloca em um reboque de espera. O caminhão se dirige para a conexão do porto em vez de terminar sua viagem no guindaste. A East Bay Expressway de Gwadar, uma ligação de 19 quilômetros inaugurada em junho de 2022, conecta o porto e a zona franca à rede rodoviária costeira. Ela aborda uma questão prática: como o frete se move entre o porto e as estradas além dele?",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Gwadar também é um lugar onde as pessoas vivem e trabalham. O abastecimento de água, eletricidade, treinamento, acesso e os efeitos sobre os meios de subsistência existentes pertencem à mesma conta que a nova infraestrutura. O registro oficial do corredor lista uma usina de dessalinização inaugurada em dezembro de 2023, enquanto outros projetos de água aparecem em diferentes estágios. Nomear uma usina concluída é útil. Assim como perguntar se o fornecimento chega às pessoas e locais de trabalho que precisam, consistentemente o suficiente para apoiar a vida diária.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Um plano diretor descreve um futuro pretendido; uma inauguração registra um marco particular; o serviço contínuo requer sua própria evidência. Estes devem permanecer separados ao julgar o porto e a cidade. O aeroporto e a zona franca acrescentam mais possibilidades, mas nossa remessa ainda precisa de uma conexão de transporte que se adapte ao seu cliente. O guindaste pode colocar uma caixa em um cais. Não pode criar demanda pelo conteúdo. Depois das montanhas e da rodovia, o obstáculo mais difícil que resta pode não ter nenhuma forma dramática. Pode ser um espaço vazio em um horário de navegação.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Dois contêineres idênticos podem ter economias de transporte muito diferentes. Um carrega mercadorias valiosas que pesam relativamente pouco; outro carrega um produto pesado e barato. Seus proprietários podem escolher rotas diferentes a partir da mesma cidade. A carga muda a resposta. Um prazo, uma carga de retorno ou um novo destino muda o cálculo novamente. Um corredor útil atrai clientes repetidamente. Sucesso significa que empresas suficientes encontram o serviço completo que vale a pena comprar, em vez de um veículo completando a viagem.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Imagine um despachante comparando duas ofertas reais. Uma rota tem uma distância maior, mas uma conexão previsível. Outra parece mais curta, mas inclui espera incerta em um ponto de transferência. A escolha mais barata no papel pode se tornar cara se a carga perder sua próxima partida. Armazenamento, manuseio adicional e atrasos na fábrica receptora podem alterar o resultado. Este exemplo não calcula um preço universal para o corredor. Ele explica quais perguntas uma comparação justa deve fazer antes de declarar uma rota como o vencedor óbvio.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "O petróleo torna o problema de escala especialmente claro. Um petroleiro move uma carga enorme. Enviar petróleo para o interior por estrada introduz veículos, manuseio, armazenamento e viagens de montanha. Uma rodovia por si só não fornece o fluxo contínuo de um oleoduto construído para esse fim. As reivindicações sobre um desvio do oceano, portanto, precisam identificar as instalações de transporte reais e sua capacidade operacional. O corredor pode ter valor regional através de comércios, serviços e conexões particulares, enquanto a maioria dos movimentos marítimos distantes continua a depender de outras rotas.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Economias específicas precisam de pontos de partida, destinos, cargas, níveis de serviço e custos atuais comparáveis. Sem essas condições, um impressionante par de distâncias não pode decidir a resposta para cada remessa. O que a jornada física estabelece é um conjunto de possibilidades e restrições interligadas. A engenharia abriu conexões através de terrenos difíceis. Os clientes ainda devem decidir como usá-las. Agora podemos voltar à primeira faixa de estrada debaixo d'água e responder à pergunta que nos trouxe até aqui.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "A estrada afogada em Attabad ainda é uma imagem poderosa porque mostra uma conexão que a geografia interrompeu. Acima do lago, a rota de substituição mostra o que a engenharia coordenada pode restaurar. Expanda a visão para toda a viagem. Nosso carregamento precisou de uma estrada para o alto país, uma fronteira em funcionamento, ligações de vale utilizáveis, serviços através do Paquistão, uma conexão costeira e arranjos no porto. Cada parte contribui com algo que as outras não podem fornecer. A utilidade do corredor emerge da viagem completa, ao invés da estrutura mais espetacular ao longo dele.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Então, por que tomar uma rota através dessas montanhas em direção ao oceano? Porque oferece outra direção de acesso para lugares específicos e movimentos específicos, e porque as ligações também podem servir comunidades e empresas ao longo do caminho. Se um carregamento se beneficia depende do serviço completo disponível para ele. Os projetos fornecem oportunidades para construir esse serviço. Eles não removem a necessidade de manter a estrada, abastecer a cidade, operar a travessia, manusear a carga ou encontrar clientes dispostos a voltar com o próximo pedido.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Imagine o motorista checando a mesma fixação no final de um longo dia. A grande rota tornou-se decisões comuns: onde parar, quem contatar e quando prosseguir. Mais ao sul, outro trabalhador prepara um cais ou verifica um movimento de contêineres. Suas tarefas devem se encontrar. A confiabilidade é construída através da repetição. Isso é o que uma cerimônia de abertura pode começar, mas não pode terminar: tornar uma viagem difícil confiável o suficiente para que estranhos possam organizar seu trabalho em torno dela.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "A evidência apoia uma importante conexão rodoviária, uma passagem restaurada em Attabad, projetos de corredor concluídos e um porto com instalações reais. Também mostra por que a distância por si só não pode estabelecer um substituto universal para o comércio marítimo. O sucesso comercial deve ser demonstrado através de serviço contínuo e demanda repetida. À medida que o caminhão deixa o túnel, o lago azul-turquesa retorna ao lado da estrada. A engenharia tornou possível outra viagem.",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

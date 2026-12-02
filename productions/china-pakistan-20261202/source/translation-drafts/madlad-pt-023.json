@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Uma ponte e um túnel também resolvem diferentes partes do alinhamento. Uma abrange uma lacuna; a outra passa através de uma barreira. Entre elas, seções abertas mais curtas ainda devem se conectar com segurança à estrada circundante. Pense em montar uma frase em que cada palavra tem que se encontrar com a próxima exatamente no lugar certo. Um elo ausente quebra o significado. Em uma rota de frete, uma conexão ausente quebra a viagem. É por isso que a restauração bem-sucedida importa além do comprimento total da rocha escavada ou do pavimento colocado.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

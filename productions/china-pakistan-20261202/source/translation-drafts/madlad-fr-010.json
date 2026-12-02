@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Vers le sud, la route mène vers Tashkurgan et les hautes terres près de la frontière pakistanaise. Les colonies, les pâturages, les pentes pâles et les sommets enneigés remplacent l’idée d’un espace vide entre deux points. Les voyageurs plus anciens devaient également trouver des passages praticables à travers ces paysages. Les routes de la soie formaient un réseau de routes changeantes et de lieux d’arrêt. Les marchands avaient besoin d’eau, de nourriture, d’abris, d’animaux et d’accords avec les gens le long du chemin. Leurs voyages dépendaient d’une chaîne de connexions locales, tout comme une expédition moderne dépendait de services au-delà de la surface pavée.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

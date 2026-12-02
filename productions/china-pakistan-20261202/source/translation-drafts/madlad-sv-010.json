@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Söderut leder vägen mot Tashkurgan och det höga landet nära gränsen till Pakistan. Bosättningar, betesmarker, bleka sluttningar och snötäckta toppar ersätter idén om ett tomrum mellan två punkter. Även äldre resenärer var tvungna att hitta fungerande passager genom dessa landskap. Sidenvägarna bildade ett nätverk av växlande rutter och stoppplatser. Köpmännen behövde vatten, mat, skydd, djur och avtal med människorna längs vägen. Deras resor var beroende av en kedja av lokala förbindelser, precis som en modern frakt är beroende av tjänster bortom den asfalterade ytan.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

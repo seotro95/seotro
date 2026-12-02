@@ -1,0 +1,494 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "En svart vägremsa försvinner under det turkosa vattnet. Varför skulle en motorväg till havet sluta på botten av en sjö? Detta är Attabad i norra Pakistan. Bortom vattnet kör lastbilar nu in i tunnlar som skärs genom bergssluttningarna. Följ en last från västra Kina till Arabiska havet, och en större fråga dyker upp. Vad krävs för att göra denna bergsväg användbar, dag efter dag? Svaret börjar med en flod som plötsligt slutar röra sig.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Den 4 januari 2010 blockerades Hunzafloden av ett jordskred. Vatten samlades bakom berget och slukade delar av Karakoram Highway, vilket avbröt en viktig förbindelse mellan Pakistan och Kina. Att rensa bort skräp skulle aldrig räcka. Själva vägen var under vatten. Ingenjörer återställde så småningom förbindelsen med en ny inriktning som inkluderade 5 tunnlar. Här är den första överraskningen: att nå havet beror på att överleva en sjö högt uppe i bergen. Dalen hade blivit ett hinder, och ersättaren skulle behöva hitta en annan väg genom den.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Föreställ dig en lastad lastbil som närmar sig vattnet innan ersättningen öppnades. Lasten kan inte simma. En båtöverfart lägger till ytterligare en överföring, ytterligare en kö och ytterligare en chans för missad leverans. Långt borta har ett fartyg sin egen avgångstid. Detta är vad en transportkorridor verkligen innehåller: separata resor som måste överensstämma med varandra. En vacker väg löser bara en del av problemet. I Attabad gjorde den saknade länken detta beroende synligt. En bruten sträcka kunde hålla upp rörelser långt bortom dalen.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Katastrofen förstörde också hem och störde samhällen vars liv fanns här långt innan de senaste handelsplanerna. Sjöns senare popularitet bland besökare raderar inte ut denna förlust. Dess strandlinje erbjuder nu en extraordinär syn på ett praktiskt ingenjörsmässigt svar: den gamla rutten försvinner, medan ersättaren håller sin linje genom fast berg. Den framgångsrika reparationen är dokumenterad. Det bevisar inte att varje framtida blockering kommer att vara lika hanterbar. För att förstå varför någon accepterar dessa svårigheter, måste vi lämna bergen för ett ögonblick och titta på havet.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Ett containerfartyg transporterar tusentals stållådor. Flytta samma last på väg och det blir ett enormt antal separata resor. Till sjöss möter också upptagna rutter smala passager. Mellan den malaysiska halvön och Sumatra förbinder Malackasundet Indiska oceanen och Stilla havet. Dess läge är viktigt för handeln mellan Mellanöstern och Ostasien. Flaskhalsen har globala konsekvenser. Att hålla alternativa rutter tillgängliga väcker frågor om motståndskraft såväl som avstånd.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Kinas östra kust har omfattande hamnar. Dess västra regioner står inför en annan geografi. En försändelse från Kashgar måste nå en havsport eller ett annat landnät mot sin kund. Gwadar erbjuder en möjlig riktning på Pakistans kust mot Arabiska havet. Men följ linjen söderut. Den korsar en gräns, klättrar uppför ett högt pass, tränger igenom smala dalar, korsar Pakistan och når en hamn. Varje förändring introducerar ett nytt driftsproblem.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Nu lägger du en faktisk beställning i containern. Kanske behöver kunden tillverkade delar inom en viss vecka. Den relevanta frågan blir den totala kostnaden för leverans: transport, hantering, pappersarbete, lagring, försäkring och konsekvenserna av förseningar. Avståndet är en post i den beräkningen. Tillförlitlighet kan ändra svaret. En rutt kan vara värdefull för vissa västkinesiska försändelser utan att bli det bästa valet för varor som görs bredvid en östkinesisk hamn. Startfabriken och den mottagande kunden hör hemma i samma bild som vägen.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Det är därför en dramatisk jämförelse mellan två avstånd kan vara vilseledande. Siffror som beräknas från olika startpunkter, olika laster eller en imaginär rörledning beskriver inte samma resa. Vi kan fastställa geografin och inspektera slutförda länkar. En universell besparing för varje sändning skulle kräva mycket mer bevis. Den användbara frågan är smalare och mer intressant: vilka rörelser kan denna förbindelse tjäna bra? För att ta reda på det lämnar vår sändning kartan och går in i det första fungerande landskapet, där vägar redan möter andra vägar.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Föreställ dig en lastgård utanför Kashgar, nära Kinas västra gräns. En vuxen förare kontrollerar en släpvagnskoppling och återvänder till hytten. Lasten har en destination, en vikt och dokument. Lasten gör frågan konkret. Innan den första bergskröken måste någon bestämma hur den ska färdas, var den ska stanna och var den kan byta ägare. Resan börjar med dessa praktiska beslut.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Söderut leder vägen mot Tashkurgan och det höga landet nära gränsen till Pakistan. Bosättningar, betesmarker, bleka sluttningar och snötäckta toppar ersätter idén om ett tomrum mellan två punkter. Även äldre resenärer var tvungna att hitta fungerande passager genom dessa landskap. Sidenvägarna bildade ett nätverk av växlande rutter och stoppplatser. Köpmännen behövde vatten, mat, skydd, djur och avtal med människorna längs vägen. Deras resor var beroende av en kedja av lokala förbindelser, precis som en modern frakt är beroende av tjänster bortom den asfalterade ytan.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Lägg en packsadel i trä bredvid en släpvagnskoppling. Båda objekten svarar på en fråga: hur hålls lasten på plats medan släpvagnen rör sig? Vidga nu vyn. En husvagn måste hitta sin nästa stoppplats. En lastbil måste hitta bränsle, en säker parkeringsplats och en tillförlitlig korsning. Denna jämförelse förklarar ett återkommande transportproblem. Det gör inte en modern motorväg identisk med en viss forntida stig. Dalar kan kanalisera rörelse över många perioder utan att bevara en obruten rutt genom varje århundrade.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Den historiska jämförelsen lämnar en praktisk läxa. Att nå en port är bara användbart om nästa etapp fungerar. En modern lastbil medför krav som en husvagn aldrig haft, från axellaster till bränsleförsörjning. Vi kan följa dessa krav utan att anta att en modern rutt bara upprepar en gammal. Terrängen tvingar fram sina egna val. Framåt stiger terrängen mot Khunjerab. Vår last närmar sig en korsning där ett rutinstopp kräver mer förberedelser, och där en förändring i driftspolicyn kan ändra kalendern för en hel resa.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Vid Khunjerab når vägen en gränsövergång på nästan 5000 meters höjd. Snö och blottad mark kan uppta samma vy. Tänk dig att du kliver ut ur ett parkerat fordon här. Luften är tunn, vinden når över de öppna sluttningarna och den varma dalen känns väldigt långt borta. En lastbil har tagit sin last till åsen, men ankomsten till gränsen är bara ett steg. Förare, fordon, dokument, tullprocedurer och den fortsatta resan måste alla passa förhållandena vid denna höga port.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [
+      "5000"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "För en förare som planerar en resa, kan kalendern avgöra om denna grind var tillgänglig. Ett officiellt tillkännagivande förändrade bilden: från december 2024 skulle Khunjerab vara i drift året runt. Datumet är viktigt. Det skiljer ett äldre säsongsarrangemang från den nyare driftspolicyn. Att hålla en gräns tillgänglig för vinterhandel utökar vad transportplanerare kan försöka. Det ökar också betydelsen av de människor och den utrustning som behövs för att stödja rörlighet genom de kalla månaderna.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Ett snöröjningsfordon ger politiken en fysisk form. Dess blad trycker bort material från vägbanan, men en röjd sektion är bara en del av rutten. Förarna är fortfarande beroende av sikt, tillgängliga tjänster och beslut som fattas längs vägen. Nästa snöfall blir testet. Att hålla denna grind tillgänglig kräver återkommande arbete, utrustning och människor som kan arbeta genom de kalla månaderna. Ett tillkännagivande skapar en uppgift som måste utföras på marken.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Året-runt-drift beskriver ett administrativt och operativt åtagande. Det kan inte garantera oavbruten trafik genom varje storm. Det är den korta gränsen att hålla sig utanför tillkännagivandet. Nedanför passet förändras uppgiften igen. Snö ger vika för branta dalväggar, och vägen börjar förhandla utrymmet mellan berg och rörligt vatten. Att komma över åsen har besvarat en fråga. Det har inte besvarat nästa: var kan ingenjörer placera en tillförlitlig väg när dalen erbjuder nästan inget reservutrymme?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "En flod upptar botten av dalen. Branta sluttningar upptar dess sidor. Vägen måste hitta en position mellan dem. Från en hög utsiktspunkt kan det verka som en tunn repa längs berget. På vägnivå är repan en sekvens av beslut om kurvor, broar, stödkonstruktioner och dränering. Flytta den bort från floden och du kan behöva skära in i sluttningen. Flytta den mot floden och du kan utsätta den för erosion. Varje val ändrar det arbete som krävs för att stödja samma remsa av beläggning.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Föreställ dig en dräneringsöppning bredvid ett skyddat underhållsområde. Vatten passerar under vägen istället för över dess yta. Regn och smältvatten behöver någonstans att ta sig till, och om flödet hindras kan det skada den struktur som bär trafiken. En tunnlar ger en kontrollerad passage. Små strukturer har ett stort ansvar. Tvärs över en lång bergsväg är deras skick viktigt, tillsammans med de berömda tunnlarna, även när ingen stannar för att fotografera dem.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Titta nu uppåt. Löst berg kan nå rutten ovanifrån, medan en flod kan attackera dess stöd underifrån. Ingenjörer studerar marken, väljer inriktningar och använder skyddsåtgärder som är lämpliga för vissa platser. Underhållsteam inspekterar, rensar och reparerar. En förare upplever resultatet som en väg som är öppen, smal eller tillfälligt otillgänglig. Rederikunden upplever det som en leverans som kommer i tid eller behöver en ny plan. Geologiska processer blir en del av en kommersiell tidtabell genom en mycket direkt kedja av konsekvenser.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Specifika markförhållanden kräver specifika bedömningar; scenerna här illustrerar mekanismer snarare än certifierade konstruktioner för en verklig plats. Den bredare punkten är synlig utan att låtsas att lösa dessa konstruktioner själva. Att bygga rutten skapar ett kontinuerligt förhållande med vatten, berg och väder. Vid Attabad ändrade alla tre rutten i en skala som vanlig friläggning inte kunde återställa. Det tar oss tillbaka till sjön och till fem öppningar som skärs in i bergssidan.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "I september 2015 återställdes Attabad-förbindelsen med 24 kilometer ny väg, inklusive 5 tunnlar. Sjön blev kvar. Vägen hittade en annan väg. Ingenjörer placerade trafiken på en ny linje genom bergssidan bredvid en dal som förändrats av katastrofen. Den skillnaden förklarar prestation: att anpassa förbindelsen till det landskap som nu fanns. Större transportkorridorer växer genom ombyggnad såväl som nybyggnation.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Föreställ dig att du går in i en av dessa tunnlar i ett fordon i rörelse. Klart dagsljus blir en upplyst interiör. Rutten håller en linje genom berget, sedan återvänder du till den öppna sjöstranden. Från utsidan markerar portalen ett möte mellan två miljöer. Inuti kräver en vägtunnel en stabil öppning, dränering, en lämplig vägbana och driftsbestämmelser som är lämpliga för dess design. Körytan är bara den del som resenären berör. Mycket av tekniken finns för att hålla det användbara utrymmet tillgängligt över tiden.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "En bro och en tunnel löser också olika delar av inriktningen. Den ena spänner över en klyfta, den andra passerar genom en barriär. Mellan dem måste kortare öppna sektioner fortfarande ansluta säkert till den omgivande vägen. Tänk på att sätta ihop en mening där varje ord måste möta nästa på exakt rätt plats. En saknad länk bryter meningen. På en fraktrutt bryter en saknad länk resan. Därför är en lyckad restaurering viktigare än den totala längden av berg som grävts ut eller beläggningen som lagts.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "De 5 tunnlarna visar på ett fullbordat svar på denna plats. Deras existens gör inte varje långsiktigt korridorförslag till en färdig anläggning. Den ekonomiska korridoren mellan Kina och Pakistan samlar projekt av olika ålder, syfte och färdigställande. En sund redogörelse håller dessa kategorier synliga. Med sjön bakom vår leverans öppnas nästa etapp in i ett större land. Vägen är på väg att möta ett nätverk vars användbarhet beror på mycket mer än en dramatisk passage genom bergen.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "På slätterna förändras den visuella skalan. Bredare vägar och närmare bosättningar skapar fler godsförbindelser. Ett färdigställt korridorprojekt är motorvägen Multan–Sukkur, som är 392 kilometer lång. Ett annat är förbättringen Havelian–Thakot längre norrut. Dessa är olika länkar inom ett större nätverk. De gör inte att varje försändelse följer en identisk rutt. Vilken rutt som väljs för en last beror på dess utgångspunkt, destination, tillgängliga förbindelser och de förhållanden som gäller när den reser.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Följ vår illustrativa container till en säker godsplats. En arbetare kontrollerar lasten mot dess pappersarbete medan ett annat fordon väntar utanför hanteringsområdet. Sändningen kan behöva lagring, en annan släpvagn eller arrangemang för dess nästa etapp. Dessa är möjligheter för tjänster och jobb, men de förbrukar också tid och pengar. Tillförlitliga gårdar, kommunikationer, bränsle och kraft hjälper vägen att fungera som en del av ett kommersiellt system. En asfalterad förbindelse blir mer användbar när stödtjänsterna kan hålla jämna steg med de rörelser som den lockar.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "I de färdigställda korridorförbindelserna ingår också ett 820 kilometer långt fiberoptiskt projekt. Dess last är information: beställningar, tidtabeller och dokument färdas tillsammans med fysiska varor genom en annan förbindelse. Transport, kommunikation, energi och industri är beroende av varandra. Länkarna måste samarbeta. En fabrik behöver el och kunder, en transport behöver arrangemang i båda ändar.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Den föreslagna uppgraderingen av Pakistans huvudjärnväg är ett separat projekt, med en specificerad rutt inom Pakistan. Den bör inte presenteras som en färdig järnväg över Khunjerab. Denna distinktion hindrar en ambitiös karta från att tyst bli ett påstående om befintlig service. Vår container fortsätter mot kusten med de länkar som faktiskt finns tillgängliga för den. Vid vattenkanten väntar en annan viktig distinktion: att ha en hamn och att ha en upptagen sjöfart är olika prestationer.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Gwadars hamnmyndighet listar 3 multifunktionella förtöjningsplatser längs en cirka 600 meter lång kaj. Tänk dig ett fartyg som närmar sig från Arabiska havet. Det behöver en lämplig kanal, tillräckligt med vatten under den och utrymme att vända och förtöja. Dess last behöver sedan hanteras och vidarebefordras. Kustlinjen ger en position. Tjänsten måste byggas, genom utrustning och människor som samordnar rörelserna för faktiska fartyg och deras laster.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [
+      "3",
+      "600"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Följ en container när den når land. En hiss placerar den på en väntande släpvagn. Lastbilen går mot hamnanslutningen istället för att avsluta sin resa vid kranen. Gwadars East Bay Expressway, en 19 kilometer lång länk som invigs i juni 2022, förbinder hamnen och frizonen mot kustmotorvägsnätet. Den besvarar en praktisk fråga: hur förflyttas gods mellan hamnen och vägarna bortom den? Även en lång internationell korridor kan vara beroende av kvaliteten på dess slutliga lokala anslutning.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Gå sedan bort från behållarna till en vanlig vattenkran. Gwadar är också en plats där människor bor och arbetar. Vattenförsörjning, elektricitet, utbildning, tillgång och effekterna på befintliga försörjningsmöjligheter hör till samma konto som ny infrastruktur. Den officiella korridoren listar en avsaltningsanläggning som invigs i december 2023, medan andra vattenprojekt visas i olika skeden. Att namnge en färdig anläggning är användbart. Så är frågan om leveransen når de människor och arbetsplatser som behöver det, konsekvent nog för att stödja det dagliga livet.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "En masterplan skildrar en tänkt framtid; en invigning registrerar en viss milstolpe; en fortlöpande tjänst kräver sina egna bevis. Dessa bör hållas åtskilda när man bedömer hamnen och staden. Flygplatsen och frizonen lägger till ytterligare möjligheter, men vår sändning behöver fortfarande en fraktförbindelse som passar dess kund. Kranen kan lägga en låda på en kaj. Den kan inte skapa efterfrågan på innehållet. Efter bergen och motorvägen kan det svåraste återstående hindret inte ha någon dramatisk form alls. Det kan vara ett tomt utrymme på en seglingsplan.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Två identiska containrar kan ha mycket olika transportekonomi. En bär värdefulla varor som väger relativt lite, en annan rymmer en tung, billig produkt. Deras ägare kan välja olika rutter från samma stad. Lasten ändrar svaret. En deadline, en returlast eller en ny destination ändrar beräkningen igen. En användbar korridor lockar kunder upprepade gånger. Framgång innebär att tillräckligt många företag finner den kompletta tjänsten värt att köpa, snarare än ett fordon som slutför resan.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Föreställ dig en speditör som jämför två faktiska erbjudanden. En rutt har ett längre avstånd men en förutsägbar anslutning. En annan verkar kortare men inkluderar osäker väntan vid en överföringspunkt. Det billigare valet på papperet kan bli dyrt om lasten missar sin nästa avgång. Lagring, ytterligare hantering och förseningar vid den mottagande fabriken kan ändra resultatet. Detta exempel beräknar inte ett universellt pris för korridoren. Det förklarar vilka frågor en rättvis jämförelse måste ställa innan man förklarar en rutt som den uppenbara vinnaren.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Ett tankfartyg förflyttar en enorm last. Att skicka olja inåt land på väg innebär fordon, hantering, lagring och bergsresor. En motorväg ger inte det kontinuerliga flödet som en specialbyggd rörledning. Påståenden om en havsförbifart måste därför identifiera de faktiska transportmöjligheterna och deras operativa kapacitet. Korridoren kan ha regionalt värde genom särskilda handel, tjänster och förbindelser medan huvuddelen av de avlägsna sjötransporterna fortsätter att vara beroende av andra rutter.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Specifika besparingar kräver jämförbara utgångspunkter, destinationer, laster, servicenivåer och löpande kostnader. Utan dessa villkor kan ett slående par avstånd inte avgöra svaret för varje försändelse. Vad den fysiska resan gör är att etablera en uppsättning kopplade möjligheter och begränsningar. Tekniken har öppnat förbindelser genom svår terräng. Kunderna måste fortfarande bestämma hur de ska använda dem. Vi kan nu återvända till den första vägremsan under vattnet och svara på frågan som förde oss hit.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Den drunknade vägen vid Attabad är fortfarande en kraftfull bild eftersom den visar en förbindelse som geografin avbröt. Ovanför sjön visar ersättningsrutten vad samordnad ingenjörskonst kan återställa. Utöka vyn till hela resan. Vår transport har behövt en väg in i höglandet, en fungerande gräns, användbara dalförbindelser, tjänster över Pakistan, en kustförbindelse och arrangemang i hamnen. Varje del bidrar med något som de andra inte kan tillhandahålla. Korridorens användbarhet framträder från hela resan, snarare än från den mest spektakulära strukturen längs den.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Så varför ta en rutt genom dessa berg mot havet? För att det erbjuder en annan riktning av tillgång till vissa platser och vissa rörelser, och eftersom länkarna kan också tjäna samhällen och företag längs vägen. Om en sändning fördelar beror på den fullständiga service som finns tillgänglig för den. Projekten ger möjligheter att bygga den tjänsten. De tar inte bort behovet av att underhålla vägen, försörja staden, driva korsningen, hantera gods, eller hitta kunder som är villiga att återvända med nästa beställning.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Föreställ dig att föraren kontrollerar samma fästelement i slutet av en lång dag. Den stora rutten har blivit vardagliga beslut: var man ska stanna, vem man ska kontakta och när man ska fortsätta. Längre söderut förbereder en annan arbetare en kaj eller kontrollerar en containerrörelse. Deras uppgifter måste mötas. Tillförlitlighet byggs genom upprepning. Detta är vad en invigningsceremoni kan börja men inte kan slutföra: att göra en svår resa tillräckligt pålitlig så att främlingar kan organisera sitt arbete runt den.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Bevisen stödjer en viktig vägförbindelse, en återställd passage vid Attabad, genomförda korridorprojekt och en hamn med verkliga faciliteter. Det visar också varför avstånd ensamt inte kan etablera en universell ersättning för sjöfartshandel. Kommersiell framgång måste demonstreras genom kontinuerlig service och upprepad efterfrågan. När lastbilen lämnar tunneln återvänder den turkosa sjön vid sidan av vägen. Ingenjörskonst har gjort en annan resa möjlig. Den starkaste återstående frågan är enkel. Vilka resor kommer att göra denna förbindelse värd att hålla öppen?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Kuvittele kuorma-auto, joka lähestyy vettä ennen kuin korvike on avattu. Sen lasti ei voi uida. Veneen ylitys lisää uuden siirron, uuden jonon ja uuden mahdollisuuden myöhästyneelle toimitukselle. Kaukana, laivalla on oma lähtöaika. Tätä kuljetuskäytävä todella sisältää: erillisiä matkoja, joiden on oltava sopusoinnussa keskenään. Kaunis tie ratkaisee vain osan ongelmasta. Attabadissa puuttuva yhteys teki tämän riippuvuuden näkyväksi. Yksi rikkinäinen osuus voisi pysäyttää liikkeet kauas laakson ulkopuolelle.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

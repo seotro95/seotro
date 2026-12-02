@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Forestil dig en speditør, der sammenligner to faktiske tilbud. Den ene rute har en længere afstand, men en forudsigelig forbindelse. En anden ser kortere ud, men indebærer usikker ventetid ved et omstigningssted. Det billigere valg på papiret kan blive dyrt, hvis lasten går glip af sin næste afgang. Opbevaring, ekstra håndtering og forsinkelser på modtagefabrikken kan ændre resultatet. Dette eksempel beregner ikke en universel pris for korridoren. Det forklarer, hvilke spørgsmål en fair sammenligning skal stille, før den ene rute erklæres for den åbenlyse vinder.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

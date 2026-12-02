@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imaginez une ouverture de drainage à côté d’une zone d’entretien protégée. L’eau passe sous la route au lieu de traverser sa surface. La pluie et l’eau de fonte ont besoin d’un endroit où aller; obstruer ce flux peut endommager la structure qui supporte la circulation. Un ponceau fournit un passage contrôlé. Les petites structures portent de grandes responsabilités. De l’autre côté d’une longue route de montagne, leur état compte à côté des célèbres tunnels, même lorsque personne ne s’arrête pour les photographier.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

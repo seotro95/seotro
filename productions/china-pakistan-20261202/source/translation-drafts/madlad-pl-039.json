@@ -1,0 +1,11 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Wyobraź sobie kierowcę sprawdzającego to samo mocowanie pod koniec długiego dnia. Wielka trasa stała się zwykłymi decyzjami: gdzie się zatrzymać, z kim skontaktować i kiedy kontynuować. Dalej na południe, inny pracownik przygotowuje miejsce do cumowania lub sprawdza ruch kontenera. Ich zadania muszą się pokrywać. Niezawodność buduje się poprzez powtarzanie. To jest to, co ceremonia otwarcia może rozpocząć, ale nie może zakończyć: uczynić trudną podróż na tyle niezawodną, aby obcy mogli zorganizować wokół niej swoją pracę.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

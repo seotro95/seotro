@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Imaginez un répartiteur comparant deux offres réelles. Une route a une distance plus longue mais une connexion prévisible. Une autre semble plus courte mais inclut une attente incertaine à un point de transfert. Le choix le moins cher sur le papier peut devenir coûteux si la cargaison manque son prochain départ. Le stockage, la manutention supplémentaire et les retards à l'usine de réception peuvent changer le résultat. Cet exemple ne calcule pas un prix universel pour le corridor. Il explique les questions qu'une comparaison équitable doit poser avant de déclarer une route le gagnant évident.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

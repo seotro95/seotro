@@ -1,0 +1,13 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "특정한 지형 조건은 특정한 평가를 필요로 하며, 이 장면은 실제 현장에 대한 인증된 설계보다는 메커니즘을 보여줍니다. 우리가 스스로 그 설계를 해결하는 척 하지 않고도 더 넓은 점을 볼 수 있습니다. 경로를 건설하는 것은 물, 바위, 날씨와의 지속적인 관계를 만들어냅니다. 아타바드에서, 이 세 가지는 일반적인 클리어런스가 되돌릴 수 없는 규모로 경로를 변경했습니다. 이것은 우리를 호수로 돌아가게 하고, 산 옆에 5 개의 개구를 절단합니다.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [
+    "5"
+  ],
+  "numeric_review_required": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "물 공급, 전기, 교육, 접근성, 그리고 기존 생계에 미치는 영향은 새로운 인프라와 같은 계정에 속한다. 공식 회랑 기록은 2023년 12월에 개장하는 담수화 공장을 나열하고 있으며, 다른 물 프로젝트는 다른 단계에 나타납니다. 완성 된 공장의 이름은 유용합니다. 그래서 공급이 필요한 사람들과 직장에 도달하는지, 일상 생활을 지원하기에 충분히 일관되게 묻는 것입니다.",
+  "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2023"
+  ],
+  "numeric_values_seen": [
+    "12",
+    "2023"
+  ],
+  "numeric_review_required": false
+}

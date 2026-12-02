@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Eine Brücke und ein Tunnel lösen auch unterschiedliche Teile der Ausrichtung. Die eine überspannt eine Lücke, die andere durchquert eine Barriere. Dazwischen müssen noch kürzere offene Abschnitte sicher mit der umgebenden Straße verbunden werden. Denken Sie an das Zusammensetzen eines Satzes, in dem jedes Wort an genau der richtigen Stelle auf das nächste treffen muss. Ein fehlendes Glied bricht den Sinn. Auf einer Güterstrecke bricht ein fehlender Verbindungspunkt die Reise. Deshalb ist die erfolgreiche Restaurierung über die Gesamtlänge der ausgehobenen Felsen oder der verlegten Pflasterung hinaus wichtig.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

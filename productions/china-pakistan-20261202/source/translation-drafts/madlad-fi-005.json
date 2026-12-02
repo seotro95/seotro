@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Konttialus kuljettaa tuhansia teräslaatikoita. Samaa rahtia siirretään maanteitse, ja siitä tulee valtava määrä erillisiä matkoja. Merialueilla myös vilkkaat reitit kohtaavat kapeita väyliä. Malaijan niemimaan ja Sumatran välillä sijaitseva Malaccan salmi yhdistää Intian valtameren ja Tyynenmeren. Sen sijainti on tärkeä Lähi-idän ja Itä-Aasian väliselle kaupalle. Pullokalvolla on globaaleja seurauksia. Vaihtoehtoisten reittien pitäminen saatavilla herättää kysymyksiä joustavuudesta sekä etäisyydestä.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Onderdeel van de voltooide corridorverbindingen is ook een glasvezelproject van 820 kilometer. De lading is informatie: orders, schema’s en documenten reizen naast fysieke goederen via een andere verbinding. Transport, communicatie, energie en industrie zijn van elkaar afhankelijk. De verbindingen moeten samenwerken. Een fabriek heeft stroom en klanten nodig; een zending heeft regelingen aan beide uiteinden nodig.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

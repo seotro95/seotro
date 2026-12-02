@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "De færdiggjorte korridorforbindelser omfatter også et 820 kilometer langt fiberoptisk projekt, hvis last er information: ordrer, tidsplaner og dokumenter, der rejser sideløbende med fysiske varer gennem en anden forbindelse. Transport, kommunikation, energi og industri er afhængige af hinanden. Forbindelserne skal samarbejde. En fabrik har brug for strøm og kunder, en forsendelse har brug for aftaler i begge ender.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

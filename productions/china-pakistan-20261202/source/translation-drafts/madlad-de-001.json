@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Ein Streifen schwarzer Straße verschwindet unter türkisfarbenem Wasser. Warum sollte eine Autobahn zum Ozean auf dem Grund eines Sees enden? Das ist Attabad, im Norden Pakistans. Jenseits des Wassers fahren LKWs jetzt in Tunnel, die durch die Berghänge geschnitten sind. Folgt man einer Sendung von Westchina zum Arabischen Meer, stellt sich eine größere Frage. Was braucht es, um diese Bergroute Tag für Tag nützlich zu machen? Die Antwort beginnt mit einem Fluss, der plötzlich aufhörte zu fließen.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

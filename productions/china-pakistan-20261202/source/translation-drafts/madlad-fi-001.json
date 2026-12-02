@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Musta tie katoaa turkoosin veden alle. Miksi valtamerelle johtava valtatie päättyisi järven pohjaan? Tämä on Attabad, Pohjois-Pakistan. Veden toisella puolella kuorma-autot ajavat nyt vuorenrinteen läpi kaivettuihin tunneleihin. Kun seuraa yhtä lähetystä Länsi-Kiinasta Arabianmerelle, herää suurempi kysymys. Mitä tarvitaan, jotta tämä vuoristotie olisi hyödyllinen päivästä toiseen? Vastaus alkaa joesta, joka yhtäkkiä pysähtyi.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

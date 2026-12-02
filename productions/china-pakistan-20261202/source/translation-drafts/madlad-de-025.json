@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "In den Ebenen verändert sich der visuelle Maßstab. Breitere Straßen und engeren Siedlungen schaffen mehr Güterverbindungen. Ein abgeschlossenes Korridorprojekt ist die Autobahn Multan–Sukkur, die 392 Kilometer lang ist. Ein anderes ist die Verbesserung Havelian–Thakot weiter nördlich. Dies sind verschiedene Verbindungen innerhalb eines größeren Netzes. Sie lassen nicht jede Sendung eine identische Route nehmen. Die gewählte Route für eine Ladung hängt von ihrem Ausgangspunkt, ihrem Ziel, den verfügbaren Verbindungen und den Bedingungen ab, die bei ihrer Reise gelten.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

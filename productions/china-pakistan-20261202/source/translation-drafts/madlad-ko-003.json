@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "화물은 헤엄칠 수 없다. 보트를 건너는 것은 또 다른 환승, 또 다른 줄, 그리고 배달을 놓칠 수 있는 또 다른 기회를 추가한다. 멀리 떨어진 곳에 있는 선박은 자체 출발 시간을 가지고 있다. 이것이 바로 운송 복도가 실제로 포함하는 바이다: 서로 일치해야 하는 별도의 여행. 아름다운 도로는 문제의 일부만 해결한다. 아타바드에서, 누락된 연결은 그 의존성을 눈에 띄게 만들었다. 하나의 부서진 연결선은 계곡을 넘어 멀리 움직임을 멈출 수 있었다.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

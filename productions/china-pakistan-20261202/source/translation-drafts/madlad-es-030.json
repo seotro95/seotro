@@ -1,0 +1,17 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Siga un contenedor a medida que llega a tierra. Un elevador lo coloca en un remolque de espera. El camión se dirige a la conexión del puerto en lugar de terminar su viaje en la grúa. La autopista East Bay Expressway de Gwadar, un enlace de 19 kilómetros inaugurado en junio de 2022, conecta el puerto y la zona franca con la red de carreteras costeras. Aborda una pregunta práctica: ¿cómo se mueve la carga entre el puerto y las carreteras más allá de él? Incluso un largo corredor internacional puede depender de la calidad de su conexión local final.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "19",
+    "2022"
+  ],
+  "numeric_values_seen": [
+    "19",
+    "2022"
+  ],
+  "numeric_review_required": false
+}

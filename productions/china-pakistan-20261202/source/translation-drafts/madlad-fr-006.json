@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "La côte est de la Chine possède de vastes ports maritimes. Ses régions occidentales sont confrontées à une géographie différente. Une expédition de Kashgar doit atteindre une porte d'entrée océanique ou un autre réseau terrestre vers son client. Gwadar offre une direction possible sur la côte pakistanaise de la mer d'Arabie. Mais suivez la ligne sud. Il traverse une frontière, monte un col élevé, enfile des vallées étroites, traverse le Pakistan et atteint un port. Chaque changement introduit un autre problème opérationnel.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Immaginate il conducente che controlla lo stesso fissaggio alla fine di una lunga giornata. Il grande percorso è diventato decisioni ordinarie: dove fermarsi, chi contattare e quando procedere. Più a sud, un altro lavoratore prepara un ormeggio o controlla un movimento di container. I loro compiti devono incontrarsi. L'affidabilità si costruisce attraverso la ripetizione. Questo è ciò che una cerimonia di apertura può iniziare ma non può finire: rendere un viaggio difficile abbastanza affidabile che gli estranei possano organizzare il loro lavoro intorno ad esso.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

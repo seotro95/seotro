@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Un pont et un tunnel résolvent également différentes parties de l’alignement. L’un traverse une brèche, l’autre traverse une barrière. Entre eux, des sections ouvertes plus courtes doivent encore se connecter en toute sécurité à la route environnante. Pensez à assembler une phrase dans laquelle chaque mot doit rencontrer le suivant exactement au bon endroit. Un chaînon manquant brise le sens. Sur une route de fret, un lien manquant brise le voyage. C’est pourquoi la restauration réussie importe au-delà de la longueur totale de la roche excavée ou du pavage posé.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

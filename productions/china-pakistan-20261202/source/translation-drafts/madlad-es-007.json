@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Ahora coloque un pedido real dentro de ese contenedor. Tal vez el cliente necesite piezas fabricadas para una semana en particular. La pregunta relevante se convierte en el costo completo entregado: transporte, manejo, papeleo, almacenamiento, seguro y las consecuencias del retraso. La distancia es una entrada en ese cálculo. La confiabilidad puede cambiar la respuesta. Una ruta puede ser valiosa para algunos envíos chinos occidentales sin convertirse en la mejor opción para bienes hechos cerca de un puerto chino oriental. La fábrica de origen y el cliente receptor pertenecen a la misma imagen que la carretera.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

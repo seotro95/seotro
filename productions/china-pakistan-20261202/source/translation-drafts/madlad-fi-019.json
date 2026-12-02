@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Katso nyt ylöspäin. Löysät kivet voivat saavuttaa reitin ylhäältä, kun taas joki voi hyökätä sen tukeen alhaalta. Insinöörit tutkivat maata, valitsevat kohdistukset ja käyttävät tietyille paikoille sopivia suojatoimenpiteitä. Huoltoryhmät tarkistavat, puhdistavat ja korjaavat. Kuljettaja kokee tuloksen avoimena, kapenevana tai tilapäisesti käytettävissä olevana tienä. Merenkulkuasiakas kokee sen toimituksena, joka saapuu ajoissa tai tarvitsee uuden suunnitelman. Geologisista prosesseista tulee osa kaupallista aikataulua hyvin suoran seurausten ketjun kautta.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

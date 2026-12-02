@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Vozidlo na odklízení sněhu dává této politice fyzickou podobu. Jeho radlice tlačí materiál pryč z vozovky, ale jeden odklízený úsek je jen část trasy. Řidiči jsou stále závislí na viditelnosti, dostupných službách a rozhodnutích učiněných podél silnice. Další sněžení se stává zkouškou. Udržet tuto bránu dostupnou vyžaduje opakující se práci, vybavení a lidi schopné pracovat v chladných měsících. Oznámení vytváří úkol, který musí být proveden na místě.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

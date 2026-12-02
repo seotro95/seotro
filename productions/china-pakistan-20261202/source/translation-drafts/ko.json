@@ -1,0 +1,507 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "검은 도로가 청록색 물 아래에 사라진다. 왜 바다로 가는 고속도로가 호수 바닥에서 끝나는 것일까? 이곳은 파키스탄 북부의 아타바드이다. 물 너머로 트럭들이 이제 산을 가로질러 터널을 뚫고 들어가고 있다. 중국 서부에서 아라비아해로 가는 한 트럭을 따라가다 보면 더 큰 질문이 떠오른다. 이 산길을 하루하루 유용하게 만드는 데 무엇이 필요한가? 답은 갑자기 움직이지 않는 강에서부터 시작된다.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "2010년 1월 4일, 카라코람 고속도로의 일부를 삼켜버린 산사태로 인해 훈자 강이 막혔다. 바위 뒤에 쌓인 물은 카라코람 고속도로의 일부를 삼켜버려 파키스탄과 중국을 연결하는 중요한 연결고리를 끊어버렸다. 잔해를 청소하는 것만으로는 충분하지 않았다. 도로 자체가 물 속에 잠겨 있었다. 결국 엔지니어들은 5개의 터널을 포함한 새로운 라인업으로 연결고리를 복구했다. 첫 번째 놀라움은 바다에 도달하기 위해서는 산 높은 곳에 있는 호수에서 살아남아야 한다는 것이었다. 계곡이 장애물이 되어버렸고, 대체로 그곳을 통과하는 다른 길을 찾아야 했다.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "1",
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "화물은 헤엄칠 수 없다. 보트를 건너는 것은 또 다른 환승, 또 다른 줄, 그리고 배달을 놓칠 수 있는 또 다른 기회를 추가한다. 멀리 떨어진 곳에 있는 선박은 자체 출발 시간을 가지고 있다. 이것이 바로 운송 복도가 실제로 포함하는 바이다: 서로 일치해야 하는 별도의 여행. 아름다운 도로는 문제의 일부만 해결한다. 아타바드에서, 누락된 연결은 그 의존성을 눈에 띄게 만들었다. 하나의 부서진 연결선은 계곡을 넘어 멀리 움직임을 멈출 수 있었다.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "이 재난은 또한 최신의 무역 계획이 나오기 오래 전부터 이곳에 살았던 사람들의 가정과 생활을 파괴시켰다. 호수가 방문객들에게 인기를 얻게 된 후에도 이러한 손실은 사라지지 않았다. 호수의 해안선은 이제 실용적인 공학적 대응의 놀라운 모습을 보여주고 있다: 옛 경로는 사라지고, 대체 경로는 견고한 바위 속을 지나간다. 이러한 성공적인 수리가 문서화되어 있다.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "컨테이너 선박은 수천 개의 강철 상자를 운반합니다. 동일한 화물을 도로로 이동시키면 엄청난 수의 별도의 여행이 됩니다. 바다에서는 바쁜 노선도 좁은 통로에 부딪 힙니다. 말레이 반도와 수마트라 사이에 있는 말라카 해협은 인도양과 태평양을 연결합니다. 중동과 동아시아 간의 무역에 중요한 위치입니다. 이 병목 현상은 전 세계적인 영향을 미칩니다. 대체 루트를 유지하는 것은 거리뿐만 아니라 회복력에 대한 질문을 제기합니다.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "중국의 동부 해안에는 광범위한 항구가 있으며 서부 지역은 다른 지리적 특성을 가지고 있습니다. 카슈가르에서 발송되는 물품은 해양 게이트웨이 또는 다른 육상 네트워크를 통해 고객에게 도달해야 합니다. 과다르는 파키스탄의 아라비아해 해안에서 가능한 방향을 제시합니다. 그러나 남쪽 선을 따르십시오. 국경을 넘고, 고산을 오르고, 좁은 계곡을 지나고, 파키스탄을 가로질러 항구에 도착합니다.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "이제 그 컨테이너 안에 실제 주문을 넣어. 어쩌면 고객은 특정 주에 의해 제조 부품이 필요합니다. 관련된 질문은 전체 배달 비용이 된다: 운송, 취급, 서류 작업, 저장, 보험, 지연의 결과. 거리는 그 계산에 하나의 항목입니다. 신뢰성은 답변을 변경할 수 있습니다. 경로는 일부 서부 중국어 화물에 대한 가치가 될 수 있지만 동부 중국어 항구 옆에 만든 상품에 대한 최선의 선택이되지 않습니다. 출발 공장과 수신 고객은 도로와 같은 그림에 속한다.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "이것이 두 거리를 극적으로 비교하는 것이 오해를 일으킬 수 있는 이유입니다. 서로 다른 출발점, 서로 다른 화물, 또는 가상의 파이프라인에서 계산된 숫자는 동일한 여정을 설명하지 않습니다. 우리는 지리를 설정하고 완료 된 링크를 검사 할 수 있습니다. 모든 발송물에 대한 보편적 저장은 훨씬 더 많은 증거가 필요합니다. 유용한 질문은 더 좁고 더 흥미로운 것입니다: 이 연결이 어떤 이동을 잘 수행 할 수 있습니까?",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "중국 서부 끝자락에 있는 카슈가르 외곽의 화물 창고를 상상해 보세요. 성인 운전자가 트레일러의 고정 장치를 확인하고 택시로 돌아갑니다. 화물은 목적지, 무게, 서류를 가지고 있습니다. 화물은 질문을 구체화합니다. 첫 번째 산 굽이를 밟기 전에 누군가는 어떻게 이동할 것인지, 어디에 멈출 것인지, 어디에서 소유권이 바뀔지 결정해야 합니다. 여정은 이러한 실용적인 결정으로 시작됩니다.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "남쪽으로 가면 타쉬쿠르간과 파키스탄 국경 근처의 고지대로 이어집니다. 정착지, 목초지, 희미한 경사지, 눈 덮인 산봉우리가 두 지점 사이의 빈 공간을 대체합니다. 오래된 여행자들도 이러한 풍경을 통과할 수 있는 통로를 찾아야 했습니다. 실크로드는 경로를 바꾸고 정차하는 장소의 네트워크를 형성했습니다. 상인들은 물, 음식, 피난처, 동물, 그리고 길을 따라 사람들과의 합의가 필요했습니다. 그들의 여행은 현대의 선적이 포장된 표면 너머의 서비스에 의존하는 것처럼 지역 연결망에 의존했습니다.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "트레일러 고정부 옆에 나무로 만든 안장을 놓는다. 두 개의 물체는 질문에 대한 답을 준다: 운반자가 이동하는 동안 짐이 어떻게 고정되어 있는가? 이제 시야를 넓혀보자. 캐러밴은 다음 정차 장소를 찾아야 한다. 트럭은 연료, 안전한 주차장, 그리고 신뢰할 수 있는 교차로를 찾아야 한다. 이 비교는 반복되는 교통 문제를 설명한다. 현대의 고속도로가 특정 고대의 길과 동일하게 만들지는 않는다. 계곡은 수세기에 걸쳐 끊어지지 않는 한 가지 경로를 보존하지 않고도 여러 시기에 걸쳐 움직임을 유도할 수 있다.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "역사적 비교는 실용적인 교훈을 남깁니다. 게이트웨이에 도달하는 것은 다음 단계가 작동하는 경우에만 유용합니다. 현대 트럭은 축 하중에서 연료 공급에 이르기까지 캐러밴이 한 번도 없었던 요구 사항을 가져옵니다. 우리는 현대 경로가 단순히 고대 경로를 반복한다고 가정하지 않고 이러한 요구 사항을 따를 수 있습니다. 지형은 자신의 선택을 강요합니다. 앞으로, 지형은 Khunjerab를 향해 상승합니다. 우리의 화물은 일상적인 정지가 더 많은 준비를 요구하는 교차로에 다가가고 있으며, 운영 정책의 변화는 전체 여행의 일정을 변경할 수 있습니다.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "쿤제랍에서는 도로가 해발 5000m에 가까운 국경을 넘어서게 됩니다. 눈과 노출된 땅이 같은 풍경을 차지할 수 있습니다. 여기에 주차된 차량 밖으로 걸어가는 것을 상상해보세요. 공기는 희박하고, 바람은 열린 경사면을 가로질러 뻗어 있으며, 따뜻한 계곡은 매우 멀리 떨어져 있습니다. 트럭이 산봉우리에 화물을 실었지만 국경에 도착하는 것은 단지 한 단계에 불과합니다. 운전자, 차량, 서류, 세관 절차, 그리고 계속되는 여정은 모두이 높은 문의 조건에 맞춰야합니다.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [
+      "5000"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "몇 년 동안 겨울 폐쇄는이 횡단의 정기적 인 기능이었다. 여행을 계획하는 운전자를 위해, 달력이이 게이트를 사용할 수 있는지 여부를 결정할 수있다. 공식 발표는 그림을 변경: 12 월부터 2024, Khunjerab 일년 내내 운영했다. 날짜가 중요하다. 그것은 새로운 운영 정책에서 오래된 계절적 규정을 구별합니다. 겨울 무역을위한 국경을 사용할 수 유지하는 것은 교통 계획자가 시도 할 수있는 것을 확장합니다.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "12",
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "눈 청소 차량은 정책에 물리적 형태를 부여합니다. 그것의 블레이드는 차도에서 물질을 밀어,하지만 청소 한 부분은 경로의 일부에 불과합니다. 운전자는 여전히 시야, 사용 가능한 서비스, 도로를 따라 결정에 의존. 다음 눈이 시험이됩니다.이 게이트를 사용할 수 유지 반복 작업, 장비, 추운 달을 통해 작동 할 수있는 사람이 필요합니다. 발표는 지상에서 수행해야 할 작업을 만듭니다.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "연중 운영은 행정 및 운영 책임을 나타냅니다. 모든 폭풍을 통해 중단되지 않은 교통을 보장할 수 없습니다. 그것은 발표 옆에 유지하는 짧은 한계입니다. 산길 아래, 작업이 다시 바<0xEB><0x80><0x9D>니다. 눈은 가파른 계곡 벽에 길을 내주고, 도로는 바위와 움직이는 물 사이의 공간을 협상하기 시작합니다. 봉우리를 넘어서는 것은 한 가지 질문에 답했습니다. 다음 질문에 답하지 않았습니다: 계곡이 거의 예비 공간을 제공하지 않을 때 엔지니어는 어디에 신뢰할 수있는 도로를 배치 할 수 있습니까?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [
+      "0",
+      "80",
+      "9"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "강이 계곡의 바닥을 차지합니다. 가파른 경사면이 그 양쪽을 차지합니다. 도로는 그 사이의 위치를 찾아야 합니다. 높은 관점에서 보면, 그것은 바위를 따라 얇은 스크래치처럼 보일 수 있습니다. 도로 수준에서, 그 스크래치는 곡선, 다리, 지지 구조물, 배수에 대한 결정의 순서입니다. 강에서 멀리 이동하면 경사면으로 절단해야 할 수 있습니다. 강으로 이동하면 침식에 노출될 수 있습니다. 각 선택은 동일한 포장지를 지지하는 데 필요한 작업을 바꿉니다.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "보호된 유지보수 지역 옆에 배수구가 있다고 상상해 보세요. 물은 도로 표면을 통과하는 것이 아니라 도로 아래를 통과합니다. 비와 녹는 물은 어딘가로 흘러가야 하며, 그 흐름을 방해하면 교통을 담당하는 구조물에 손상을 입힐 수 있습니다. 굴뚝은 통제된 통로를 제공합니다. 작은 구조물은 큰 책임을 지고 있습니다. 긴 산악도로를 건너면 유명한 터널과 함께 그들의 상태가 중요합니다.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "엔지니어는 지형을 연구하고 정렬을 선택하며 특정 위치에 적합한 보호 조치를 사용합니다. 유지보수 팀은 검사, 청소 및 수리를 수행합니다. 운전자는 그 결과를 열려 있거나 좁아지거나 일시적으로 사용할 수 없는 도로로 경험합니다. 운송 고객은 그 결과를 정시에 도착하거나 새로운 계획이 필요한 배달로 경험합니다. 지질학적 과정은 결과의 매우 직접적인 사슬을 통해 상업적 일정의 일부가됩니다.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "특정한 지형 조건은 특정한 평가를 필요로 하며, 이 장면은 실제 현장에 대한 인증된 설계보다는 메커니즘을 보여줍니다. 우리가 스스로 그 설계를 해결하는 척 하지 않고도 더 넓은 점을 볼 수 있습니다. 경로를 건설하는 것은 물, 바위, 날씨와의 지속적인 관계를 만들어냅니다. 아타바드에서, 이 세 가지는 일반적인 클리어런스가 되돌릴 수 없는 규모로 경로를 변경했습니다. 이것은 우리를 호수로 돌아가게 하고, 산 옆에 5 개의 개구를 절단합니다.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "2015년 9월, 5개의 터널을 포함한 24킬로미터 길이의 도로가 재정비되어 아타바드와의 연결이 복원되었습니다. 호수는 남아있었습니다. 도로는 다른 길을 찾았습니다. 엔지니어들은 재해로 인해 변화된 계곡 옆의 산기<0xEC><0x8A><0xAD>을 통해 교통을 새로 정렬했습니다. 이러한 차이는 이러한 성과를 설명합니다: 현재 존재하는 풍경에 연결을 적응시켰습니다. 주요 교통 복도는 재건축과 신축을 통해 성장합니다.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "0",
+      "2015",
+      "24",
+      "5",
+      "8",
+      "9"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "이동하는 차량으로 이러한 터널 중 하나에 들어가는 것을 상상해 보십시오. 밝은 햇빛이 빛나는 내부가 됩니다. 경로는 바위를 통과하는 선을 유지하고 호수 해안으로 돌아옵니다. 외부에서 보면, 포털은 두 환경 사이의 만남을 나타냅니다. 내부에서, 도로 터널은 안정적인 개방, 배수, 적절한 도로, 그리고 설계에 적합한 운영 조항이 필요합니다. 운전면은 여행자가 만지는 부분에 불과합니다.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "다리와 터널은 또한 정렬의 다른 부분을 해결합니다. 하나는 간격을 넘고, 다른 하나는 장벽을 통과합니다. 그들 사이에 짧은 열린 부분은 여전히 주변 도로와 안전하게 연결되어야합니다. 모든 단어가 정확한 위치에서 다음 단어와 만나야하는 문장을 조립하는 것을 생각해 보십시오. 누락된 연결고리가 의미를 깨뜨립니다. 화물 노선에서 누락된 연결고리가 여행을 깨뜨립니다. 그래서 성공적인 복원은 파괴된 바위의 총 길이나 포장이 놓인 길이를 넘어서 중요합니다.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "5개의 터널은 이 지역에서 완성된 대응을 보여줍니다. 그들의 존재는 모든 장기 복도 제안을 완성 된 시설로 변환하지 않습니다. 중국-파키스탄 경제 복도는 서로 다른 시대, 목적, 완성 상태의 프로젝트를 함께 모으고 있습니다. 소리 계정은이 카테고리를 눈에 보이게 유지합니다. 우리의 선적 뒤에 호수, 다음 단계는 더 넓은 나라로 열립니다. 도로는 산을 통과하는 하나의 극적인 통로 이상의 유용성에 의존하는 네트워크를 만날 것입니다.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "평원에서는 시각적 규모가 변화합니다. 더 넓은 도로와 더 가까운 정착지는 더 많은 화물 연결을 만들어냅니다. 완성된 복도 프로젝트 중 하나는 392 킬로미터에 나열된 Multan-Sukkur 고속도로입니다. 또 다른 하나는 더 북쪽에있는 Havelian-Thakot 개선입니다. 이들은 더 큰 네트워크 내에서 다른 연결입니다. 모든 화물이 동일한 여정을 따르도록 만들지는 않습니다. 화물에 대한 선택된 경로는 출발 지점, 목적지, 사용 가능한 연결 및 여행 시 적용되는 조건에 따라 달라집니다.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "안전한 화물 창고로 가는 컨테이너를 따라가 보십시오. 다른 차량이 취급 구역 밖에서 기다리는 동안 작업자가 서류에 따라 화물을 확인합니다. 화물은 저장소, 다른 트레일러 또는 다음 단계에 대한 준비가 필요할 수 있습니다. 이러한 서비스와 작업에 대한 기회이지만 시간과 비용도 소모됩니다. 신뢰할 수있는 창고, 통신, 연료 및 전력은 상업 시스템의 일부로서 도로 기능을 돕습니다. 지원 서비스가 유치하는 움직임에 맞춰 움직일 수 있을 때 포장 연결이 더 유용해집니다.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "완성된 복도 링크에는 또한 820km의 광섬유 프로젝트가 포함되어 있습니다. 이 프로젝트의 화물은 정보입니다. 주문, 일정 및 문서가 다른 연결을 통해 물리적 상품과 함께 이동합니다. 운송, 통신, 에너지 및 산업은 서로 의존합니다. 링크는 협력해야합니다. 공장에는 전력과 고객이 필요하며, 화물은 양쪽 끝에서 준비가 필요합니다.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "공식 프로젝트 목록은 또한 준비 중인 프로젝트와 완료된 작업을 구분합니다. 파키스탄의 주요 철도 노선의 업그레이드 제안은 파키스탄 내에서 지정된 경로가있는 별도의 사업입니다. 이것은 쿤제라브를 가로질러 완성 된 철도로 제시되어서는 안됩니다. 이 구분은 야심찬 지도가 기존 서비스에 대한 주장으로 조용히 변하지 않도록 방지합니다. 우리의 컨테이너는 해안을 향해 실제로 사용할 수있는 링크를 사용하여 계속됩니다. 물의 가장자리에서 또 다른 중요한 구분이 기다리고 있습니다. 항구를 가지고 있고 바쁜 선적 서비스를 가지고있는 것은 다른 성과입니다.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Gwadar의 항만 당국은 약 600 미터 길이의 부두를 따라 3 개의 다목적 정박장을 나열합니다. 아라비아 해에서 접근하는 선박을 상상해보십시오. 적절한 운하, 충분한 물 아래, 돌아가고 정박 할 수있는 공간이 필요합니다. 화물을 취급하고 전달해야합니다. 해안선은 위치를 제공합니다. 실제 선박과 그들의 화물의 움직임을 조정하는 장비와 사람들을 통해 서비스를 구축해야합니다.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [
+      "3",
+      "600"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "컨테이너가 육지에 도착하면 리프트가 컨테이너를 기다리는 트레일러에 올려 놓습니다. 트럭은 크레인에서 여정을 끝내는 것이 아니라 항구 연결을 향해 향합니다. 2022년 6월에 개통될 19km 길이의 과다르 이스트 베이 익스프레스웨이는 항구와 자유지대를 연결하여 해안 고속도로 네트워크를 이루고 있습니다. 이는 항구와 그 너머의 도로 사이에서 화물이 어떻게 이동하는지에 대한 실질적인 문제를 해결합니다.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022",
+      "6"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "물 공급, 전기, 교육, 접근성, 그리고 기존 생계에 미치는 영향은 새로운 인프라와 같은 계정에 속한다. 공식 회랑 기록은 2023년 12월에 개장하는 담수화 공장을 나열하고 있으며, 다른 물 프로젝트는 다른 단계에 나타납니다. 완성 된 공장의 이름은 유용합니다. 그래서 공급이 필요한 사람들과 직장에 도달하는지, 일상 생활을 지원하기에 충분히 일관되게 묻는 것입니다.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "12",
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "마스터 플랜은 의도한 미래를 묘사하고, 취임식은 특정한 이정표를 기록하고, 지속적인 서비스는 그 자체의 증거를 요구합니다. 항구와 도시를 판단할 때 이것들은 별도로 유지되어야합니다. 공항과 자유 지역은 더 많은 가능성을 추가하지만, 우리의 선적은 여전히 고객에게 맞는 선적 연결이 필요합니다. 크레인은 부두에 상자를 놓을 수 있습니다. 그것은 내용물에 대한 수요를 창출 할 수 없습니다. 산과 고속도로 이후, 가장 어려운 남은 장애물은 전혀 극적인 형태가 아닐 수 있습니다. 그것은 항해 일정에 빈 공간 일 수 있습니다.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "두 개의 동일한 컨테이너는 매우 다른 운송 경제학을 가질 수 있습니다. 하나는 상대적으로 무게가 적은 가치있는 상품을 운반; 다른 하나는 무거운, 저렴한 제품을 보유하고 있습니다. 그들의 소유자는 같은 도시에서 다른 경로를 선택할 수 있습니다. 부하가 답변을 변경합니다. 마감일, 반환 하중, 또는 새로운 목적지는 계산을 다시 변경합니다. 유용한 복도는 고객을 반복적으로 유치합니다.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "하나의 경로는 더 긴 거리를 가지고 있지만 예측 가능한 연결을 가지고 있습니다. 다른 경로는 짧게 보이지만 변경 지점에서 불확실한 기다림을 포함합니다. 종이에 더 저렴한 선택은 화물이 다음 출발을 놓치면 비싸게 될 수 있습니다. 저장, 추가 처리 및 수신 공장의 지연은 결과를 변경할 수 있습니다. 이 예제는 복도에 대한 보편적인 가격을 계산하지 않습니다. 이것은 공정한 비교가 하나의 경로를 명백한 승자로 선언하기 전에 물어야하는 질문을 설명합니다.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "석유는 규모의 문제를 특히 명확하게 보여준다. 탱커는 엄청난 양의 화물을 이동시킨다. 도로를 통해 내륙으로 석유를 보내는 것은 차량, 취급, 저장, 산악 여행을 필요로 한다. 고속도로만으로는 특별히 지어진 파이프라인의 지속적인 흐름을 제공할 수 없다. 따라서 해양 우회로에 대한 주장은 실제 교통 시설과 그 운영 능력을 확인해야 한다. 복도는 특정 무역, 서비스, 연결을 통해 지역적 가치를 갖을 수 있으며, 멀리 떨어진 해상 운송의 대부분은 다른 루트에 의존한다.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "특정한 절감은 비교 가능한 출발점, 목적지, 화물, 서비스 수준, 현재 비용이 필요합니다. 이러한 조건이 없다면, 놀라운 거리의 쌍은 모든 발송물에 대한 답을 결정할 수 없습니다. 물리적 여행이 설정하는 것은 연결된 가능성과 제약의 집합입니다. 엔지니어링은 어려운 지형을 통해 연결을 열었습니다. 고객은 여전히 그것들을 어떻게 사용할지 결정해야합니다. 이제 우리는 물 아래의 첫 번째 도로 줄기로 돌아가서 우리를 여기까지 이끌어 온 질문에 답할 수 있습니다.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "아타바드의 침수된 도로는 지리적 요인으로 인해 끊어진 연결을 보여주기 때문에 여전히 강력한 이미지입니다. 호수 위에서 보이는 대체 경로는 조정된 공학이 복원할 수 있는 것을 보여줍니다. 전체 여정을 확대해 보십시오. 우리의 화물은 고지대로 가는 도로, 작동하는 국경, 사용 가능한 계곡 연결, 파키스탄을 가로지르는 서비스, 해안 연결, 항구에서의 준비가 필요했습니다. 각 부분은 다른 부분이 제공할 수 없는 것을 기여합니다. 복도의 유용성은 복도를 따라 있는 가장 멋진 구조물보다는 완전한 여정에서 나타납니다.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "그렇다면 왜 이 산들을 지나 바다로 가는 길을 택해야 하는 것일까요? 왜냐하면 이 길은 특정 지역과 특정한 이동을 위한 다른 접근 방향을 제공하기 때문이며, 이 링크는 길을 따라 지역 사회와 기업에도 서비스를 제공할 수 있기 때문입니다. 화물이 혜택을 받는지 여부는 이용 가능한 전체 서비스에 달려 있습니다. 프로젝트는 이러한 서비스를 구축할 수 있는 기회를 제공합니다.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "긴 하루가 끝나고 운전자가 같은 패스너를 확인하는 것을 상상해 보십시오. 어디서 멈추고, 누구에게 연락하고, 언제 진행해야 하는지에 대한 일상적인 결정이 큰 경로가 되었습니다. 남쪽으로 더 나아가 다른 작업자가 항구를 준비하거나 컨테이너 이동을 확인합니다. 그들의 작업은 일치해야합니다. 신뢰성은 반복을 통해 구축됩니다. 이것이 개막식이 시작할 수 있지만 끝낼 수 없는 것입니다: 낯선 사람이 그 주변에서 작업을 조직할 수 있도록 어려운 여정을 충분히 신뢰할 수 있도록 만드는 것입니다.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "증거는 중요한 도로 연결, 아타바드의 복원된 통로, 완성된 복도 프로젝트, 실제 시설을 갖춘 항구를 지지한다. 또한 왜 거리만으로는 해상 무역을 대체할 수 없는지를 보여준다. 상업적 성공은 지속적인 서비스와 반복적인 수요를 통해 입증되어야 한다. 트럭이 터널을 떠날 때, 청록색 호수는 도로 옆으로 돌아온다. 공학은 또 다른 여행을 가능하게 만들었다.",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

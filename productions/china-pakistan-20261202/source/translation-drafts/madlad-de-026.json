@@ -1,0 +1,11 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Folgen Sie unserem illustrativen Container zu einem sicheren Güterbahnhof. Ein Arbeiter überprüft die Ladung anhand der Papiere, während ein anderes Fahrzeug außerhalb des Umschlagbereichs wartet. Die Sendung benötigt möglicherweise Lagerung, einen anderen Anhänger oder Vorkehrungen für die nächste Etappe. Dies sind Möglichkeiten für Dienstleistungen und Arbeitsplätze, aber sie verbrauchen auch Zeit und Geld. Zuverlässige Bahnhöfe, Kommunikation, Kraftstoff und Strom helfen der Straße, als Teil eines kommerziellen Systems zu funktionieren. Eine gepflasterte Verbindung wird nützlicher, wenn die unterstützenden Dienstleistungen mit den Bewegungen, die sie anzieht, Schritt halten können.",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

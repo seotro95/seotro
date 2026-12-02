@@ -1,0 +1,19 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "In september 2015 werd de verbinding met Attabad hersteld met 24 kilometer weg, waaronder 5 tunnels. Het meer bleef behouden. De weg vond een andere weg. Ingenieurs plaatsten het verkeer op een nieuwe lijn door de berghelling naast een door de ramp veranderde vallei. Dat onderscheid verklaart de prestatie: het aanpassen van de verbinding aan het landschap dat nu bestond.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_review_required": false
+}

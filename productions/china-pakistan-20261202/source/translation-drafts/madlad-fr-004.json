@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "La catastrophe a également détruit des maisons et perturbé la vie des communautés qui vivaient ici bien avant les derniers plans commerciaux. La popularité du lac auprès des visiteurs n'efface pas cette perte. Son littoral offre maintenant une vue extraordinaire d'une réponse pratique de l'ingénierie: l'ancien itinéraire disparaît, tandis que le remplacement maintient sa ligne à travers la roche solide. Cette réparation réussie est documentée. Cela ne prouve pas que tous les blocages futurs seront également gérables.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

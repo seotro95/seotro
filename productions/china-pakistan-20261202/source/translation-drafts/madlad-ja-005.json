@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "コンテナ船は何千もの鋼製の箱を運ぶ。同じ荷物を道路で運ぶと、それは膨大な数の別々の旅となる。海上では、繁忙なルートも狭い航路に遭遇する。マレー半島とスマトラ島の間にあるマラッカ海峡は、インド洋と太平洋を結んでいます。その位置は中東と東アジアの間の貿易に重要です。このボトルネックは地球規模の影響をもたらします。代替ルートを維持することは、距離だけでなく、回復力の問題を引き起こします。",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

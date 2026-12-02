@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Para o sul, a estrada leva em direção a Tashkurgan e ao país elevado perto da fronteira com o Paquistão. Assentamentos, pastagens, encostas pálidas e picos nevados substituem a ideia de um espaço vazio entre dois pontos. Os viajantes mais velhos também tinham que encontrar passagens viáveis através dessas paisagens. As Rotas da Seda formaram uma rede de rotas de mudança e pontos de parada. Os comerciantes precisavam de água, comida, abrigo, animais e acordos com as pessoas ao longo do caminho. Suas viagens dependiam de uma cadeia de conexões locais, assim como um embarque moderno depende de serviços além da superfície pavimentada.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

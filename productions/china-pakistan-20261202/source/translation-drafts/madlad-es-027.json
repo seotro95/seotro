@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Los enlaces del corredor completado también incluyen un proyecto de fibra óptica de 820 kilómetros. Su carga es información: pedidos, horarios y documentos viajan junto con bienes físicos a través de una conexión diferente. El transporte, las comunicaciones, la energía y la industria dependen entre sí. Los enlaces deben cooperar. Una fábrica necesita energía y clientes; un envío necesita arreglos en ambos extremos.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

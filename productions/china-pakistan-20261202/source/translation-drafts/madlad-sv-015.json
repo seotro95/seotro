@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Ett snöröjningsfordon ger politiken en fysisk form. Dess blad trycker bort material från vägbanan, men en röjd sektion är bara en del av rutten. Förarna är fortfarande beroende av sikt, tillgängliga tjänster och beslut som fattas längs vägen. Nästa snöfall blir testet. Att hålla denna grind tillgänglig kräver återkommande arbete, utrustning och människor som kan arbeta genom de kalla månaderna. Ett tillkännagivande skapar en uppgift som måste utföras på marken.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

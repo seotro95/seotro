@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Et snerydningskøretøj giver politikken en fysisk form. Dets kniv skubber materiale væk fra kørebanen, men en ryddet sektion er kun en del af ruten. Chaufførerne er stadig afhængige af sigtbarhed, tilgængelige tjenester og beslutninger, der træffes langs vejen. Det næste snefald bliver testen. At holde denne port tilgængelig kræver tilbagevendende arbejde, udstyr og folk, der kan operere gennem de kolde måneder. En meddelelse skaber en opgave, der skal udføres på jorden.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Op de vlaktes verandert de visuele schaal. Bredere wegen en dichter bij elkaar gelegen nederzettingen zorgen voor meer vrachtverbindingen. Een voltooid corridorproject is de snelweg Multan-Sukkur, die 392 kilometer lang is. Een ander is de Havelian-Thakot-verbetering verder naar het noorden. Dit zijn verschillende verbindingen binnen een groter netwerk. Ze zorgen ervoor dat niet elke zending een identieke route volgt. De gekozen route voor een lading hangt af van het vertrekpunt, de bestemming, de beschikbare verbindingen en de omstandigheden die van toepassing zijn wanneer deze reist.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

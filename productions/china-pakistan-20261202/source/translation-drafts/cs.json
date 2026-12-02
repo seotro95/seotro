@@ -1,0 +1,487 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Pás černé silnice mizí pod tyrkysovou vodou. Proč by dálnice k oceánu měla končit na dně jezera? Tohle je Attabad v severním Pákistánu. Za vodou nyní kamiony vjíždějí do tunelů proražených horským svahem. Sledujte jednu zásilku ze západní Číny k Arabskému moři a objeví se větší otázka. Co je potřeba k tomu, aby byla tato horská trasa den co den užitečná? Odpověď začíná řekou, která se náhle zastavila.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Dne 4. ledna 2010 došlo k sesuvu půdy, který zablokoval řeku Hunza. Voda se nahromadila za skálou a pohltila části Karakoramské dálnice, čímž přerušila hlavní spojení mezi Pákistánem a Čínou. Odklízení sutin nikdy nestačilo. Silnice sama byla pod vodou. Inženýři nakonec obnovili spojení novým uspořádáním, které zahrnovalo 5 tunelů. Zde je první překvapení: dosažení moře závisí na přežití jezera vysoko v horách. Údolí se stalo překážkou a náhrada musela najít jinou cestu přes něj.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Představte si naložený kamion blížící se k vodě předtím, než se otevřela náhrada. Jeho náklad nemůže plavat. Překročení lodí přidává další přestup, další frontu a další šanci na zmeškanou dodávku. Daleko, loď má svůj vlastní čas odjezdu. To je to, co dopravní koridor skutečně obsahuje: samostatné cesty, které se musí vzájemně shodovat. Krásná silnice řeší jen část problému. V Attabadu chybějící spojení zviditelnilo tuto závislost. Jeden přerušený úsek by mohl zadržet pohyb daleko za údolím.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Katastrofa také zničila domy a narušila životy komunit, které zde žili dlouho před posledními obchodními plány. Pozdější popularita jezera mezi návštěvníky tuto ztrátu nevymaže. Jeho pobřeží nyní nabízí mimořádný pohled na praktickou inženýrskou reakci: stará trasa zmizí, zatímco náhrada drží svou linii přes pevnou skálu. Tato úspěšná oprava je zdokumentována. Nedokazuje, že každá budoucí blokádu bude stejně zvládnutelná. Abychom pochopili, proč někdo přijímá tyto obtíže, musíme na chvíli opustit hory a podívat se na moře.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Kontejnerová loď přepravuje tisíce ocelových krabic. Přesun stejného nákladu po silnici se stává obrovským počtem samostatných cest. Na moři se rušné trasy také setkávají s úzkými průchody. Mezi Malajským poloostrovem a Sumatrou spojuje Malacký průliv Indický a Tichý oceán. Jeho poloha je důležitá pro obchod mezi Středním východem a východní Asií. Úzké místo má globální důsledky. Udržování alternativních tras vyvolává otázky odolnosti i vzdálenosti.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Východní pobřeží Číny má rozsáhlé námořní přístavy. Západní regiony čelí odlišné geografii. Zásilka z Kašgaru musí dorazit k oceánské bráně nebo jiné pozemní síti směrem k zákazníkovi. Gwadar nabízí možný směr na pákistánském pobřeží Arabského moře. Ale sledujte linii na jih. Překračuje hranici, stoupá vysokým průsmykem, prochází úzkými údolími, prochází Pákistánem a dosáhne přístavu. Každá změna představuje další provozní problém.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Nyní do tohoto kontejneru vložte skutečnou objednávku. Možná zákazník potřebuje vyrobené díly do určitého týdne. Relevantní otázkou se stávají celkové náklady na dodání: doprava, manipulace, papírování, skladování, pojištění a důsledky zpoždění. Vzdálenost je jednou položkou v tomto výpočtu. Spolehlivost může změnit odpověď. Trasa může být cenná pro některé západní čínské zásilky, aniž by se stala nejlepší volbou pro zboží vyrobené vedle východního čínského přístavu. Výchozí továrna a přijímající zákazník patří do stejného obrazu jako silnice.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "To je důvod, proč dramatické srovnání mezi dvěma vzdálenostmi může být zavádějící. Čísla vypočítaná z různých výchozích bodů, různých nákladů nebo imaginárního potrubí nepopisují stejnou cestu. Můžeme zjistit geografii a zkontrolovat dokončené spoje. Univerzální úspora pro každou zásilku by vyžadovala mnohem více důkazů. Užitečná otázka je užší a zajímavější: kterým pohybům může toto spojení dobře sloužit? Abychom to zjistili, naše zásilka opouští mapu a vstupuje do první funkční krajiny, kde se silnice již setkávají s jinými cestami.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Představte si nákladní nádraží u Kašgaru, nedaleko západního okraje Číny. Dospělý řidič kontroluje připevnění přívěsu a vrací se do kabiny. Náklad má cíl, váhu a doklady. Náklad konkretizuje otázku. Před prvním zatáčením se někdo musí rozhodnout, jak se bude pohybovat, kde se zastaví a kde by mohl změnit majitele. Cesta začíná těmito praktickými rozhodnutími.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Na jih vede cesta směrem k Taškurganu a vysokohorské krajině poblíž pákistánských hranic. Osady, pastviny, bledé svahy a sněhové vrcholy nahrazují představu prázdného prostoru mezi dvěma body. Starší cestovatelé také museli najít funkční průchody touto krajinou. Hedvábné stezky tvořily síť měnících se tras a zastávek. Obchodníci potřebovali vodu, jídlo, přístřeší, zvířata a dohody s lidmi podél cesty. Jejich cesty závisely na řetězci místních spojení, stejně jako moderní přeprava závisí na službách za zpevněným povrchem.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Oba objekty odpovídají na otázku: jak zůstává náklad připevněn, zatímco se nosič pohybuje? Nyní rozšiřme pohled. Karavana musí najít své další místo zastavení. Nákladní vůz musí najít palivo, bezpečné parkovací místo a spolehlivý přechod. Toto srovnání vysvětluje opakující se dopravní problém. Moderní dálnice není totožná s konkrétní starou stezkou. Údolí mohou směrovat pohyb napříč mnoha obdobími, aniž by si zachovala nepřerušenou trasu v každém století.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Moderní kamion přináší požadavky, které karavan nikdy neměl, od zatížení náprav až po dodávky paliva. Tyto požadavky můžeme sledovat, aniž bychom předpokládali, že moderní trasa jednoduše opakuje starou. Terén diktuje své vlastní volby. Před námi stoupá terén směrem na Khunjerab. Náš náklad se blíží k přechodu, kde rutinní zastávka vyžaduje více přípravy a kde změna provozní politiky může změnit kalendář celé cesty.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Představte si, že vystoupíte ze zaparkovaného vozidla. Vzduch je řídký, vítr se valí přes otevřené svahy a teplé údolí se zdá být velmi vzdálené. Nákladní vůz přivezl svůj náklad na hřeben, ale příjezd na hranici je jen jedna etapa. Řidiči, vozidla, doklady, celní postupy a další cesta – to vše musí vyhovovat podmínkám této vysoké brány.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [],
+    "numeric_review_required": true
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Po mnoho let byla zimní uzavření pravidelným rysem tohoto přechodu. Pro řidiče plánujícího cestu mohl kalendář rozhodnout, zda je tato brána k dispozici. Oficiální oznámení změnilo obraz: od prosince 2024 měl Khunjerab fungovat po celý rok. Datum je důležité. Odlišuje starší sezónní uspořádání od novější provozní politiky. Udržení hranice k dispozici pro zimní obchod rozšiřuje to, o co se mohou pokusit plánovači dopravy. Také zvyšuje význam lidí a vybavení potřebných k podpoře pohybu v chladných měsících.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Vozidlo na odklízení sněhu dává této politice fyzickou podobu. Jeho radlice tlačí materiál pryč z vozovky, ale jeden odklízený úsek je jen část trasy. Řidiči jsou stále závislí na viditelnosti, dostupných službách a rozhodnutích učiněných podél silnice. Další sněžení se stává zkouškou. Udržet tuto bránu dostupnou vyžaduje opakující se práci, vybavení a lidi schopné pracovat v chladných měsících. Oznámení vytváří úkol, který musí být proveden na místě.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Celoroční provoz popisuje administrativní a provozní závazek. Nemůže zaručit nepřetržitý provoz při každé bouři. To je krátká hranice, kterou je třeba držet vedle oznámení. Pod průsmykem se úkol opět mění. Sníh ustupuje strmým stěnám údolí a silnice začíná vyjednávat prostor mezi skálou a pohybující se vodou. Dostání se přes hřeben zodpovědělo jednu otázku. Nezodpovědělo další: kde mohou inženýři umístit spolehlivou silnici, když údolí nenabízí téměř žádný rezervní prostor?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Řeka zabírá dno údolí. Strmé svahy zabírají jeho strany. Silnice musí najít pozici mezi nimi. Z vysokého úhlu pohledu se může zdát jako tenký škrábanec podél skály. Na úrovni silnice je tento škrábanec posloupností rozhodnutí o ohybech, mostech, opěrných konstrukcích a odvodnění. Přesuňte ji od řeky a možná budete muset řezat do svahu. Přesuňte ji směrem k řece a můžete ji vystavit erozi. Každá volba mění práci potřebnou k podpoře stejného pásu vozovky.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Představte si odvodňovací otvor vedle chráněné údržbové oblasti. Voda protéká pod silnicí, nikoli přes její povrch. Dešťová voda a voda z roztaveného sněhu potřebují někam jít; překážka tohoto toku může poškodit konstrukci nesoucí provoz. Přepad poskytuje kontrolovaný průchod. Malé konstrukce nesou velkou odpovědnost. Na druhé straně dlouhé horské silnice je jejich stav důležitý stejně jako slavné tunely, i když se nikdo nezastaví, aby je vyfotografoval.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Nyní se podívejte nahoru. Volné horniny mohou dosáhnout trasy shora, zatímco řeka může zaútočit na její podporu zespodu. Inženýři studují terén, vybírají zarovnání a používají ochranná opatření vhodná pro konkrétní místa. Údržbářské týmy provádějí kontrolu, čištění a opravy. Řidič vnímá výsledek jako otevřenou, zúženou nebo dočasně nedostupnou silnici. Zákazník přepravy to vnímá jako dodávku, která dorazí včas nebo potřebuje nový plán. Geologické procesy se stávají součástí obchodního harmonogramu prostřednictvím velmi přímého řetězce důsledků.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Žádná opěrná zeď nebo tunelový návrh nevyřeší každý svah podél dálnice. Specifické podmínky terénu vyžadují specifické posouzení; scény zde ilustrují mechanismy spíše než certifikované návrhy pro skutečné místo. Širší bod je viditelný, aniž bychom předstírali, že tyto návrhy řešíme sami. Budování trasy vytváří trvalý vztah s vodou, horninou a počasím. V Attabadu všechny tři změnily trasu v měřítku, které by běžné vyčištění nemohlo zvrátit. To nás přivádí zpět k jezeru a k pěti otvorům vyříznutým do svahu hory.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "V září 2015 bylo spojení s Attabadem obnoveno 24 kilometry nové silnice, včetně 5 tunelů. Jezero zůstalo. Silnice našla jinou cestu. Inženýři umístili dopravu na novém směru přes horskou stranu vedle údolí změněného katastrofou. Tento rozdíl vysvětluje úspěch: přizpůsobení spojení krajině, která nyní existovala. Hlavní dopravní koridory rostou díky rekonstrukci i nové výstavbě.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Představte si, že vstupujete do jednoho z těchto tunelů v jedoucím vozidle. Jasné denní světlo se stává osvětleným interiérem. Trasa vede skrz skály a poté vás vrací na otevřený břeh jezera. Zvenku portál označuje setkání dvou prostředí. Uvnitř silničního tunelu je zapotřebí stabilní otvor, odvodnění, vhodná vozovka a provozní opatření odpovídající jeho konstrukci. Jízdní plocha je pouze částí, které se cestující dotýká.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Most a tunel také řeší různé části uspořádání. Jeden překlenuje mezeru, druhý prochází bariérou. Mezi nimi musí být kratší otevřené úseky stále bezpečně spojeny s okolní silnicí. Představte si sestavení věty, ve které se každé slovo musí setkat s dalším na přesně správném místě. Chybějící článek narušuje význam. Na nákladní trase chybějící spojení přerušuje cestu. Proto je úspěšná obnova důležitější než celková délka vykopané skály nebo položené dlažby.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Pět tunelů demonstruje kompletní odpověď na tomto místě. Jejich existence nezmění každý dlouhodobý návrh koridoru v dokončené zařízení. Čínsko-pákistánský hospodářský koridor spojuje projekty různého stáří, účelu a stavu dokončení. Zdravý účet udržuje tyto kategorie viditelné. S jezerem za naší přepravou se další etapa otevírá do širší země. Silnice se chystá setkat se sítí, jejíž užitečnost závisí na mnohem více než na jednom dramatickém průchodu horami.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [],
+    "numeric_review_required": true
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Na rovinách se vizuální měřítko mění. Širší silnice a bližší osady vytvářejí více nákladních spojení. Jedním z dokončených projektů koridoru je dálnice Multan-Sukkur, která je uvedena na 392 kilometrech. Další je zlepšení Havelian-Thakot dále na sever. Jsou to různá spojení v rámci větší sítě. Nevyžadují, aby každá zásilka sledovala stejnou trasu. Zvolená trasa pro náklad závisí na jeho výchozím bodě, cíli, dostupných spojeních a podmínkách, které platí, když cestuje.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Následujte náš ilustrativní kontejner do zabezpečeného nákladního nádraží. Pracovník kontroluje náklad podle jeho papírů, zatímco jiné vozidlo čeká mimo manipulační prostor. Zásilka může vyžadovat skladování, jiný přívěs nebo zajištění její další fáze. To jsou příležitosti pro služby a pracovní místa, ale také spotřebovávají čas a peníze. Spolehlivé nádraží, komunikace, palivo a energie pomáhají silnici fungovat jako součást komerčního systému. Zpevněné spojení se stává užitečnějším, když podpůrné služby mohou držet krok s pohyby, které přitahuje.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Mezi dokončené koridorové spoje patří také 820 kilometrů dlouhý projekt optických vláken. Jeho nákladem jsou informace: objednávky, jízdní řády a dokumenty cestující vedle fyzického zboží jiným spojením. Doprava, komunikace, energetika a průmysl jsou na sobě navzájem závislé. Spoje musí spolupracovat. Továrna potřebuje energii a zákazníky; zásilka potřebuje dohody na obou koncích.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Oficiální seznam projektů také odlišuje dokončené práce od projektů, které jsou stále v přípravě. Navrhovaná modernizace pákistánské hlavní železniční trati je samostatný podnik s konkrétní trasou v Pákistánu. Neměla by být prezentována jako dokončená železnice přes Khunjerab. Toto rozlišení zabraňuje tomu, aby se ambiciózní mapa tiše stala tvrzením o stávající službě. Náš kontejner pokračuje směrem k pobřeží pomocí spojení, která jsou k němu skutečně k dispozici. Na okraji vody čeká další důležité rozlišení: mít přístav a mít rušnou lodní službu jsou různé úspěchy.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Představte si loď připlouvající z Arabského moře. Potřebuje vhodný průplav, dostatek vody pod ním a prostor k otočení a kotvení. Náklad pak potřebuje manipulaci a další přepravu. Pobřeží poskytuje pozici. Služba musí být vybudována prostřednictvím vybavení a lidí, kteří koordinují pohyby skutečných plavidel a jejich nákladu.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [],
+    "numeric_review_required": true
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Sledujte kontejner, jak připlouvá na břeh. Výtah jej umístí na čekající návěs. Nákladní vozidlo míří k přístavnímu spojení, místo aby svou cestu ukončilo u jeřábu. Gwadarská rychlostní silnice East Bay Expressway, 19 kilometrů dlouhé spojení, které bude otevřeno v červnu 2022, spojuje přístav a svobodnou zónu s pobřežní dálniční sítí. Řeší praktickou otázku: jak se přepravuje náklad mezi přístavem a silnicemi za ním? I dlouhý mezinárodní koridor může záviset na kvalitě svého konečného místního spojení.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Gwadar je také místem, kde lidé žijí a pracují. Zásobování vodou, elektřinou, školením, přístupem a dopady na stávající živobytí patří do stejného účtu jako nová infrastruktura. Oficiální záznam koridoru uvádí odsolovací zařízení slavnostně otevřené v prosinci 2023, zatímco další vodní projekty se objevují v různých fázích. Pojmenování dokončeného zařízení je užitečné. Stejně tak je užitečné se zeptat, zda se dodávky dostanou k lidem a pracovištím, která je potřebují, dostatečně konzistentně, aby podpořily každodenní život.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Hlavní plán ukazuje zamýšlenou budoucnost; slavnostní otevření zaznamenává určitý milník; pokračující provoz vyžaduje vlastní důkazy. Ty by měly zůstat odděleny při posuzování přístavu a města. Letiště a svobodná zóna přidávají další možnosti, ale naše zásilka stále potřebuje přepravní spojení, které vyhovuje jejímu zákazníkovi. Jeřáb může umístit krabici na nábřeží. Nemůže vytvořit poptávku po obsahu. Po horách a dálnici může mít nejtěžší zbývající překážka vůbec žádný dramatický tvar. Může to být prázdné místo v plavebním řádu.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Dva stejné kontejnery mohou mít velmi odlišnou ekonomiku přepravy. Jeden přepravuje cenné zboží, které váží relativně málo, druhý obsahuje těžký, levný produkt. Jejich majitelé si mohou zvolit různé trasy ze stejného města. Náklad mění odpověď. Termín, zpáteční náklad nebo nová destinace mění výpočet znovu. Užitečný koridor přitahuje zákazníky opakovaně. Úspěch znamená, že dostatek podniků považuje kompletní službu za hodnou nákupu, spíše než jedno vozidlo, které dokončí cestu.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Představte si dispečera, který porovnává dvě skutečné nabídky. Jedna trasa má delší vzdálenost, ale předvídatelné spojení. Druhá se zdá kratší, ale zahrnuje nejisté čekání v přestupním bodě. Levnější volba na papíře se může stát drahou, pokud náklad zmešká svůj další odjezd. Skladování, dodatečná manipulace a zpoždění v přijímající továrně mohou změnit výsledek. Tento příklad nepočítá univerzální cenu pro koridor. Vysvětluje, jaké otázky musí spravedlivé srovnání položit, než prohlásí jednu trasu za zřejmého vítěze.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Tanker přepravuje obrovský náklad. Přeprava ropy do vnitrozemí po silnici zahrnuje vozidla, manipulaci, skladování a horské cesty. Samotná dálnice neposkytuje nepřetržitý tok účelově postaveného potrubí. Nároky na oceánský obchvat proto musí identifikovat skutečná dopravní zařízení a jejich provozní kapacitu. Koridor může mít regionální hodnotu prostřednictvím konkrétních obchodů, služeb a spojení, zatímco většina vzdálených námořních pohybů zůstává závislá na jiných trasách.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Konkrétní úspory vyžadují srovnatelné výchozí body, destinace, náklady, úroveň služeb a současné náklady. Bez těchto podmínek nemůže rozhodnout odpověď pro každou zásilku nápadná dvojice vzdáleností. To, co fyzická cesta vytváří, je soubor propojených možností a omezení. Inženýrství otevřelo spojení přes obtížný terén. Zákazníci se stále musí rozhodnout, jak je použít. Nyní se můžeme vrátit k prvnímu pruhu silnice pod vodou a odpovědět na otázku, která nás sem přivedla.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Potopená silnice v Attabadu je stále silným obrazem, protože ukazuje spojení, které geografie přerušila. Nad jezerem ukazuje náhradní trasa, co koordinované inženýrství může obnovit. Rozšiřte pohled na celou cestu. Naše zásilka potřebovala silnici do hornaté země, fungující hranici, použitelné údolní spojení, služby přes Pákistán, pobřežní spojení a uspořádání v přístavu. Každá část přispívá něčím, co ostatní nemohou poskytnout. Užitečnost koridoru vychází z celé cesty, spíše než z nejpozoruhodnější struktury podél ní.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Proč tedy zvolit cestu přes tyto hory směrem k oceánu? Protože nabízí jiný směr přístupu pro konkrétní místa a konkrétní pohyby, a protože spojení mohou také sloužit komunitám a podnikům podél cesty. Zda bude zásilka mít prospěch, závisí na kompletní službě, která je k dispozici. Projekty poskytují příležitosti k vybudování této služby. Neodstraňují potřebu udržovat silnici, zásobovat město, provozovat přechod, manipulovat s nákladem nebo najít zákazníky ochotné se vrátit s další objednávkou.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Představte si řidiče, který na konci dlouhého dne kontroluje stejné upevnění. Velkolepá trasa se stala běžným rozhodnutím: kde zastavit, koho kontaktovat a kdy pokračovat. Dále na jihu jiný pracovník připravuje kotviště nebo kontroluje pohyb kontejneru. Jejich úkoly se musí shodovat. Spolehlivost se buduje opakováním. To je to, co zahajovací ceremoniál může začít, ale nemůže skončit: učinit obtížnou cestu dostatečně spolehlivou, aby kolem ní mohli cizí lidé organizovat svou práci.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Důkazy podporují důležité silniční spojení, obnovený průchod v Attabadu, dokončené projekty koridorů a přístav se skutečnými zařízeními. Také ukazuje, proč vzdálenost sama o sobě nemůže vytvořit univerzální náhradu za námořní obchod. Komerční úspěch musí být prokázán nepřetržitou službou a opakovanou poptávkou. Jakmile kamion opustí tunel, tyrkysové jezero se vrátí vedle silnice. Inženýrství umožnilo další cestu. Nejsilnější zbývající otázka je jednoduchá. Které cesty učiní toto spojení otevřené?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

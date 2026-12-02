@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Nas planícies, a escala visual muda. Estradas mais largas e assentamentos mais próximos criam mais conexões de frete. Um projeto de corredor concluído é a rodovia Multan-Sukkur, listada em 392 quilômetros. Outro é o aprimoramento Havelian-Thakot, mais ao norte. Estes são links diferentes dentro de uma rede maior. Eles não fazem com que todos os embarques sigam um itinerário idêntico. A rota escolhida para uma carga depende de seu ponto de partida, destino, conexões disponíveis e as condições que se aplicam quando ela viaja.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

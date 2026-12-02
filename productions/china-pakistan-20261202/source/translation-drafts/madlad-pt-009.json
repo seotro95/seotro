@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Imagine um porto de cargas fora de Kashgar, perto da fronteira ocidental da China. Um motorista adulto verifica um engate de reboque e retorna ao táxi. A carga tem um destino, um peso e documentos. A carga torna a questão concreta. Antes da primeira curva da montanha, alguém deve decidir como ela viajará, onde parará e onde poderá mudar de mãos. A jornada começa com essas decisões práticas.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,493 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Ein Streifen schwarzer Straße verschwindet unter türkisfarbenem Wasser. Warum sollte eine Autobahn zum Ozean auf dem Grund eines Sees enden? Das ist Attabad, im Norden Pakistans. Jenseits des Wassers fahren LKWs jetzt in Tunnel, die durch die Berghänge geschnitten sind. Folgt man einer Sendung von Westchina zum Arabischen Meer, stellt sich eine größere Frage. Was braucht es, um diese Bergroute Tag für Tag nützlich zu machen? Die Antwort beginnt mit einem Fluss, der plötzlich aufhörte zu fließen.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Am 4. Januar 2010 blockierte ein Erdrutsch den Hunza Fluss. Wasser sammelte sich hinter dem Felsen und verschlang Abschnitte des Karakoram Highway, wodurch eine wichtige Verbindung zwischen Pakistan und China unterbrochen wurde. Trümmer zu räumen würde nie genug sein. Die Straße selbst war unter Wasser. Ingenieure stellten schließlich die Verbindung mit einer neuen Ausrichtung wieder her, die 5 Tunnel beinhaltete. Hier ist die erste Überraschung: das Erreichen des Meeres hängt davon ab, einen See hoch in den Bergen zu überleben. Das Tal war zum Hindernis geworden, und der Ersatz musste einen anderen Weg durch ihn finden.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2010",
+      "4",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Stellen Sie sich einen beladenen LKW vor, der sich dem Wasser nähert, bevor der Ersatz geöffnet wurde. Seine Ladung kann nicht schwimmen. Eine Bootsüberfahrt fügt einen weiteren Transfer hinzu, eine weitere Schlange und eine weitere Chance für eine verpasste Lieferung. Ein Schiff hat weit weg seine eigene Abfahrtszeit. Das ist es, was ein Transportkorridor wirklich enthält: separate Reisen, die miteinander übereinstimmen müssen. Eine schöne Straße löst nur einen Teil des Problems. In Attabad machte die fehlende Verbindung diese Abhängigkeit sichtbar. Ein defekter Abschnitt könnte Bewegungen weit über das Tal hinaus aufhalten.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Die Katastrophe zerstörte auch Häuser und störte Gemeinschaften, deren Leben hier lange vor den neuesten Handelsplänen war. Die spätere Popularität des Sees bei Besuchern löscht diesen Verlust nicht aus. Seine Uferlinie bietet jetzt einen außergewöhnlichen Blick auf eine praktische technische Antwort: Die alte Route verschwindet, während der Ersatz seine Linie durch festes Gestein hält. Diese erfolgreiche Reparatur ist dokumentiert. Es beweist nicht, dass jede zukünftige Blockade gleichermaßen überschaubar sein wird. Um zu verstehen, warum jemand diese Schwierigkeiten akzeptiert, müssen wir die Berge für einen Moment verlassen und auf das Meer schauen.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Ein Containerschiff transportiert Tausende von Stahlkisten. Befördert man dieselbe Ladung auf der Straße, wird sie zu einer immensen Anzahl von separaten Reisen. Auf See treffen auch belebte Routen auf enge Passagen. Zwischen der malaysischen Halbinsel und Sumatra verbindet die Straße von Malakka den Indischen und den Pazifischen Ozean. Ihre Lage ist wichtig für den Handel zwischen dem Nahen Osten und Ostasien. Der Engpass hat globale Folgen. Die Bereitstellung alternativer Routen wirft Fragen der Widerstandsfähigkeit sowie der Entfernung auf.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Chinas Ostküste verfügt über weitläufige Seehäfen. Die westlichen Regionen sehen sich einer anderen Geographie gegenüber. Eine Sendung von Kashgar muss ein Ozean-Tor oder ein anderes Landnetzwerk zu ihrem Kunden erreichen. Gwadar bietet eine mögliche Richtung an der pakistanischen Küste des Arabischen Meeres. Aber folgen Sie der Linie nach Süden. Sie überquert eine Grenze, klettert einen hohen Pass hinauf, durchfährt enge Täler, durchquert Pakistan und erreicht einen Hafen. Jede Änderung führt zu einem anderen Betriebsproblem.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Jetzt legen Sie eine tatsächliche Bestellung in diesen Container. Vielleicht benötigt der Kunde fertige Teile bis zu einer bestimmten Woche. Die relevante Frage wird die gesamten gelieferten Kosten: Transport, Handhabung, Papierkram, Lagerung, Versicherung und die Folgen von Verzögerungen. Die Entfernung ist ein Eintrag in dieser Berechnung. Zuverlässigkeit kann die Antwort ändern. Eine Route kann für einige westchinesische Sendungen wertvoll sein, ohne die beste Wahl für Waren zu werden, die neben einem ostchinesischen Hafen hergestellt werden. Die Ausgangsfabrik und der Empfangskunde gehören in das gleiche Bild wie die Straße.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Aus diesem Grund kann ein dramatischer Vergleich zwischen zwei Entfernungen irreführend sein. Zahlen, die aus verschiedenen Ausgangspunkten, verschiedenen Ladungen oder einer imaginären Pipeline berechnet werden, beschreiben nicht die gleiche Reise. Wir können die Geographie feststellen und abgeschlossene Verbindungen überprüfen. Eine universelle Einsparung für jede Sendung würde viel mehr Nachweise erfordern. Die nützliche Frage ist enger und interessanter: Welchen Bewegungen kann diese Verbindung gut dienen? Um es herauszufinden, verlässt unsere Sendung die Karte und betritt die erste funktionierende Landschaft, in der sich Straßen bereits auf andere Straßen begegnen.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Stellen Sie sich einen Güterbahnhof außerhalb von Kashgar vor, in der Nähe der westlichen Grenze Chinas. Ein erwachsener Fahrer überprüft eine Anhängerkupplung und kehrt zum Fahrerhaus zurück. Die Ladung hat ein Ziel, ein Gewicht und Dokumente. Die Ladung konkretisiert die Frage. Bevor die erste Bergkurve beginnt, muss jemand entscheiden, wie sie fahren soll, wo sie anhält und wo sie den Besitzer wechseln könnte. Die Reise beginnt mit diesen praktischen Entscheidungen.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Südwärts führt die Straße in Richtung Tashkurgan und das Hochland nahe der pakistanischen Grenze. Siedlungen, Weideland, blasse Hänge und schneebedeckte Gipfel ersetzen die Vorstellung von einem leeren Raum zwischen zwei Punkten. Auch ältere Reisende mussten durch diese Landschaften befahrbare Passagen finden. Die Seidenstraßen bildeten ein Netz von wechselnden Routen und Zwischenstationen. Händler brauchten Wasser, Nahrung, Unterkunft, Tiere und Vereinbarungen mit den Menschen entlang des Weges. Ihre Reisen waren von einer Kette lokaler Verbindungen abhängig, genauso wie eine moderne Sendung von Dienstleistungen abhängig ist, die über die gepflasterte Oberfläche hinausgehen.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Stellen Sie einen hölzernen Packsattel neben eine Anhängerbefestigung. Beide Objekte beantworten eine Frage: Wie bleibt die Ladung befestigt, während sich der Träger bewegt? Jetzt erweitern Sie die Sicht. Ein Wohnwagen muss seinen nächsten Halteplatz finden. Ein LKW muss Treibstoff, einen sicheren Parkplatz und eine zuverlässige Überquerung finden. Dieser Vergleich erklärt ein wiederkehrendes Transportproblem. Er macht eine moderne Autobahn nicht identisch mit einem bestimmten antiken Pfad. Täler können Bewegung über viele Zeiträume hinweg kanalisieren, ohne eine ununterbrochene Route durch jedes Jahrhundert zu erhalten.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Der historische Vergleich hinterlässt eine praktische Lektion. Ein Tor zu erreichen ist nur dann sinnvoll, wenn die nächste Etappe funktioniert. Ein moderner LKW bringt Anforderungen mit sich, die ein Wohnwagen nie hatte, von Achslasten bis hin zu Kraftstoffversorgung. Wir können diesen Anforderungen folgen, ohne davon auszugehen, dass eine moderne Route einfach eine alte wiederholt. Der Boden legt seine eigenen Entscheidungen fest. Vor uns steigt das Gelände in Richtung Khunjerab an. Unsere Fracht nähert sich einer Kreuzung, an der ein Routine-Stopp mehr Vorbereitung erfordert und an der eine Änderung der Betriebspolitik den Zeitplan einer ganzen Reise verändern kann.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Bei Khunjerab erreicht die Straße einen Grenzübergang auf fast 5000 Metern über dem Meeresspiegel. Schnee und freiliegender Boden können die gleiche Aussicht einnehmen. Stellen Sie sich vor, Sie treten hier aus einem geparkten Fahrzeug heraus. Die Luft ist dünn, der Wind reicht über die offenen Hänge und das warme Tal fühlt sich sehr weit entfernt an. Ein LKW hat seine Ladung auf den Kamm gebracht, aber die Ankunft an der Grenze ist nur eine Etappe. Fahrer, Fahrzeuge, Dokumente, Zollverfahren und die weitere Reise müssen sich den Bedingungen an diesem hohen Tor anpassen.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5000"
+    ],
+    "numeric_values_seen": [
+      "5000"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Für einen Fahrer, der eine Reise plant, konnte der Kalender entscheiden, ob dieses Tor verfügbar war. Eine offizielle Ankündigung änderte das Bild: Ab Dezember 2024 sollte Khunjerab das ganze Jahr über betrieben werden. Das Datum ist wichtig. Es unterscheidet eine ältere saisonale Vereinbarung von der neueren Betriebspolitik. Eine Grenze für den Winterhandel verfügbar zu halten, erweitert das, was Transportplaner versuchen können. Es erhöht auch die Bedeutung der Menschen und der Ausrüstung, die benötigt werden, um die Bewegung durch die kalten Monate zu unterstützen.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2024"
+    ],
+    "numeric_values_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Ein Schneeräumfahrzeug gibt der Politik eine physische Form. Seine Klinge schiebt Material von der Fahrbahn weg, aber ein geräumter Abschnitt ist nur ein Teil der Route. Fahrer sind immer noch von der Sicht, den verfügbaren Dienstleistungen und den Entscheidungen abhängig, die entlang der Straße getroffen werden. Der nächste Schneefall wird zum Test. Um dieses Tor verfügbar zu halten, sind wiederkehrende Arbeiten, Ausrüstung und Menschen erforderlich, die in der Lage sind, die kalten Monate zu überstehen. Eine Ankündigung schafft eine Aufgabe, die vor Ort ausgeführt werden muss.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Ganzjähriger Betrieb beschreibt eine administrative und operative Verpflichtung. Er kann keinen ununterbrochenen Verkehr bei jedem Sturm garantieren. Das ist die kurze Grenze, um sich neben der Ankündigung zu halten. Unterhalb des Passes ändert sich die Aufgabe wieder. Schnee weicht steilen Talwänden, und die Straße beginnt, den Raum zwischen Fels und sich bewegendem Wasser zu überwinden. Die Überquerung des Kammes hat eine Frage beantwortet. Sie hat die nächste nicht beantwortet: Wo können Ingenieure eine zuverlässige Straße legen, wenn das Tal fast keinen Reserveraum bietet?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Ein Fluss nimmt den Boden des Tals ein. Steile Hänge besetzen seine Seiten. Die Straße muss eine Position zwischen ihnen finden. Von einem hohen Blickpunkt aus kann es wie ein dünner Kratzer entlang des Felsen erscheinen. Auf Straßenniveau ist dieser Kratzer eine Abfolge von Entscheidungen über Kurven, Brücken, Stützstrukturen und Entwässerung. Verschiebe es weg vom Fluss, und du musst möglicherweise in den Hang schneiden. Verschiebe es in Richtung Fluss, und du kannst es der Erosion aussetzen. Jede Entscheidung ändert die Arbeit, die erforderlich ist, um denselben Pflasterstreifen zu stützen.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Stellen Sie sich eine Entwässerungsöffnung neben einem geschützten Wartungsbereich vor. Wasser fließt unter der Straße und nicht über deren Oberfläche. Regen- und Schmelzwasser müssen irgendwohin fließen; wenn dieser Fluss behindert wird, kann es die Struktur beschädigen, die den Verkehr trägt. Ein Durchlass bietet einen kontrollierten Durchgang. Kleine Strukturen tragen große Verantwortung. Auf einer langen Bergstraße ist ihr Zustand neben den berühmten Tunneln von Bedeutung, auch wenn niemand anhält, um sie zu fotografieren.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Jetzt schauen Sie nach oben. Loses Gestein kann die Route von oben erreichen, während ein Fluss seine Unterstützung von unten angreifen kann. Ingenieure studieren den Boden, wählen Ausrichtungen und verwenden Schutzmaßnahmen, die für bestimmte Standorte geeignet sind. Wartungsteams inspizieren, räumen und reparieren. Ein Fahrer erlebt das Ergebnis als eine Straße, die offen, verengt oder vorübergehend nicht verfügbar ist. Der Reedereikunde erlebt es als eine Lieferung, die pünktlich ankommt oder einen neuen Plan benötigt. Geologische Prozesse werden Teil eines kommerziellen Zeitplans durch eine sehr direkte Kette von Konsequenzen.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Spezifische Bodenverhältnisse erfordern spezifische Bewertungen; die Szenen hier veranschaulichen Mechanismen und nicht zertifizierte Entwürfe für einen realen Standort. Der breitere Punkt ist sichtbar, ohne den Anspruch zu erheben, diese Entwürfe selbst zu lösen. Der Bau der Strecke schafft eine kontinuierliche Beziehung zu Wasser, Gestein und Wetter. In Attabad haben alle drei die Strecke in einem Maßstab verändert, den gewöhnliche Freiräume nicht rückgängig machen konnten. Das führt uns zurück zum See und zu fünf Öffnungen, die in den Berghang geschnitten wurden.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Im September 2015 wurde die Attabad-Verbindung mit 24 Kilometern neu ausgerichteter Straße, darunter 5 Tunnel, wiederhergestellt. Der See blieb erhalten. Die Straße fand einen anderen Weg. Ingenieure stellten den Verkehr auf eine neue Ausrichtung durch den Berghang neben einem durch die Katastrophe veränderten Tal. Diese Unterscheidung erklärt die Leistung: die Anpassung der Verbindung an die nun vorhandene Landschaft. Große Verkehrskorridore wachsen durch Umbau und Neubau.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_values_seen": [
+      "2015",
+      "24",
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Stellen Sie sich vor, Sie betreten einen dieser Tunnel in einem fahrenden Fahrzeug. Helles Tageslicht wird zu einem beleuchteten Innenraum. Die Route hält eine Linie durch Felsen, dann kehrt Sie zum offenen Seeufer zurück. Von außen markiert das Portal eine Begegnung zwischen zwei Umgebungen. Im Inneren erfordert ein Straßentunnel eine stabile Öffnung, Entwässerung, eine geeignete Fahrbahn und Betriebsvorkehrungen, die seinem Design entsprechen. Die Fahrbahn ist nur der Teil, den der Reisende berührt. Ein Großteil der Technik existiert, um diesen nutzbaren Raum über die Zeit verfügbar zu halten.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Eine Brücke und ein Tunnel lösen auch unterschiedliche Teile der Ausrichtung. Die eine überspannt eine Lücke, die andere durchquert eine Barriere. Dazwischen müssen noch kürzere offene Abschnitte sicher mit der umgebenden Straße verbunden werden. Denken Sie an das Zusammensetzen eines Satzes, in dem jedes Wort an genau der richtigen Stelle auf das nächste treffen muss. Ein fehlendes Glied bricht den Sinn. Auf einer Güterstrecke bricht ein fehlender Verbindungspunkt die Reise. Deshalb ist die erfolgreiche Restaurierung über die Gesamtlänge der ausgehobenen Felsen oder der verlegten Pflasterung hinaus wichtig.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Die 5 Tunnel zeigen eine vollständige Antwort an diesem Ort. Ihre Existenz macht nicht jeden langfristigen Korridorvorschlag zu einer fertigen Anlage. Der China-Pakistan-Wirtschaftskorridor vereint Projekte unterschiedlichen Alters, Zwecks und Fertigstellungsstatus. Ein solider Bericht hält diese Kategorien sichtbar. Mit dem See hinter unserer Sendung öffnet sich die nächste Etappe in ein größeres Land. Die Straße ist dabei, ein Netzwerk zu treffen, dessen Nützlichkeit von viel mehr als einer dramatischen Passage durch die Berge abhängt.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "5"
+    ],
+    "numeric_values_seen": [
+      "5"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "In den Ebenen verändert sich der visuelle Maßstab. Breitere Straßen und engeren Siedlungen schaffen mehr Güterverbindungen. Ein abgeschlossenes Korridorprojekt ist die Autobahn Multan–Sukkur, die 392 Kilometer lang ist. Ein anderes ist die Verbesserung Havelian–Thakot weiter nördlich. Dies sind verschiedene Verbindungen innerhalb eines größeren Netzes. Sie lassen nicht jede Sendung eine identische Route nehmen. Die gewählte Route für eine Ladung hängt von ihrem Ausgangspunkt, ihrem Ziel, den verfügbaren Verbindungen und den Bedingungen ab, die bei ihrer Reise gelten.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "392"
+    ],
+    "numeric_values_seen": [
+      "392"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Folgen Sie unserem illustrativen Container zu einem sicheren Güterbahnhof. Ein Arbeiter überprüft die Ladung anhand der Papiere, während ein anderes Fahrzeug außerhalb des Umschlagbereichs wartet. Die Sendung benötigt möglicherweise Lagerung, einen anderen Anhänger oder Vorkehrungen für die nächste Etappe. Dies sind Möglichkeiten für Dienstleistungen und Arbeitsplätze, aber sie verbrauchen auch Zeit und Geld. Zuverlässige Bahnhöfe, Kommunikation, Kraftstoff und Strom helfen der Straße, als Teil eines kommerziellen Systems zu funktionieren. Eine gepflasterte Verbindung wird nützlicher, wenn die unterstützenden Dienstleistungen mit den Bewegungen, die sie anzieht, Schritt halten können.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Zu den fertiggestellten Korridorverbindungen gehört auch ein 820 Kilometer langes Glasfaserprojekt, dessen Fracht Informationen sind: Aufträge, Fahrpläne und Dokumente, die neben physischen Gütern über eine andere Verbindung reisen. Verkehr, Kommunikation, Energie und Industrie hängen voneinander ab. Die Verbindungen müssen zusammenarbeiten. Eine Fabrik braucht Strom und Kunden; eine Sendung braucht Vereinbarungen an beiden Enden.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "820"
+    ],
+    "numeric_values_seen": [
+      "820"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Die offizielle Projektliste unterscheidet auch abgeschlossene Arbeiten von noch in Vorbereitung befindlichen Projekten. Der geplante Ausbau der pakistanischen Hauptbahnstrecke ist ein eigenständiges Vorhaben, mit einer spezifizierten Strecke innerhalb Pakistans. Er sollte nicht als fertige Bahnstrecke über Khunjerab präsentiert werden. Diese Unterscheidung verhindert, dass eine ehrgeizige Karte leise zu einem Anspruch auf bestehenden Service wird. Unser Container fährt mit den tatsächlich verfügbaren Verbindungen zur Küste weiter. Am Wasserrand wartet ein weiterer wichtiger Unterschied: Einen Hafen zu haben und einen geschäftigen Schiffsverkehr zu haben, sind unterschiedliche Errungenschaften.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Die Hafenbehörde von Gwadar listet drei Mehrzweck-Liegeplätze entlang eines etwa 600 Meter langen Kais auf. Stellen Sie sich ein Schiff vor, das aus dem Arabischen Meer herankommt. Es benötigt einen geeigneten Kanal, genügend Wasser darunter und Platz zum Wenden und Anlegen. Seine Ladung muss dann umgeschlagen und weitertransportiert werden. Die Küste liefert eine Position. Der Service muss aufgebaut werden, durch Ausrüstung und Menschen, die die Bewegungen der tatsächlichen Schiffe und ihrer Ladungen koordinieren.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "3",
+      "600"
+    ],
+    "numeric_values_seen": [
+      "600"
+    ],
+    "numeric_review_required": true
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Folgen Sie einem Container, während er Land erreicht. Ein Aufzug legt ihn auf einen wartenden Anhänger. Der LKW fährt zur Hafenverbindung, anstatt seine Reise am Kran zu beenden. Gwadars East Bay Expressway, eine 19 Kilometer lange Verbindung, die im Juni 2022 eingeweiht wird, verbindet den Hafen und die Freizone mit dem Küstenautobahnnetz. Sie beantwortet eine praktische Frage: Wie bewegt sich die Fracht zwischen dem Hafen und den Straßen dahinter? Selbst ein langer internationaler Korridor kann von der Qualität seiner endgültigen lokalen Verbindung abhängen.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "19",
+      "2022"
+    ],
+    "numeric_values_seen": [
+      "19",
+      "2022"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Gwadar ist auch ein Ort, an dem Menschen leben und arbeiten. Wasserversorgung, Strom, Ausbildung, Zugang und die Auswirkungen auf bestehende Lebensgrundlagen gehören in das gleiche Konto wie neue Infrastruktur. Der offizielle Korridor-Verzeichnis listet eine Entsalzungsanlage auf, die im Dezember 2023 eingeweiht wird, während andere Wasserprojekte in verschiedenen Stadien erscheinen. Es ist nützlich, eine fertiggestellte Anlage zu nennen. Ebenso ist es nützlich zu fragen, ob die Versorgung die Menschen und Arbeitsplätze erreicht, die sie benötigen, konsequent genug, um das tägliche Leben zu unterstützen.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [
+      "2023"
+    ],
+    "numeric_values_seen": [
+      "2023"
+    ],
+    "numeric_review_required": false
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Ein Masterplan zeichnet eine beabsichtigte Zukunft ab; eine Einweihung zeichnet einen bestimmten Meilenstein auf; ein fortgesetzter Dienst braucht seine eigenen Beweise. Diese sollten bei der Beurteilung von Hafen und Stadt getrennt bleiben. Der Flughafen und die Freizone bieten weitere Möglichkeiten, aber unsere Sendung braucht immer noch eine Verbindung, die ihrem Kunden entspricht. Der Kran kann eine Kiste auf einen Kai stellen. Er kann keine Nachfrage nach dem Inhalt erzeugen. Nach den Bergen und der Autobahn kann das schwierigste Hindernis überhaupt keine dramatische Form haben. Es kann eine leere Stelle auf einem Schifffahrtsplan sein.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Zwei identische Container können sehr unterschiedliche Transportökonomien haben. Einer transportiert wertvolle Güter, die relativ wenig wiegen, ein anderer enthält ein schweres, billiges Produkt. Ihre Besitzer können verschiedene Routen aus derselben Stadt wählen. Die Ladung ändert die Antwort. Eine Frist, eine Rückführung oder ein neues Ziel ändern die Berechnung erneut. Ein nützlicher Korridor zieht Kunden wiederholt an. Erfolg bedeutet, dass genügend Unternehmen den kompletten Service für den Kauf wert finden, anstatt dass ein Fahrzeug die Reise abschließt.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Stellen Sie sich einen Disponenten vor, der zwei tatsächliche Angebote vergleicht. Eine Strecke hat eine längere Entfernung, aber eine vorhersagbare Verbindung. Eine andere scheint kürzer zu sein, beinhaltet aber ein ungewisses Warten an einem Umschlagpunkt. Die billigere Wahl auf dem Papier kann teuer werden, wenn die Ladung ihre nächste Abfahrt verpasst. Lagerung, zusätzliche Handhabung und Verzögerungen in der Empfangsfabrik können das Ergebnis ändern. Dieses Beispiel berechnet keinen universellen Preis für den Korridor. Es erklärt, welche Fragen ein fairer Vergleich stellen muss, bevor er eine Strecke zum offensichtlichen Sieger erklärt.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Ein Tanker bewegt eine enorme Ladung. Der Transport von Öl auf der Straße ins Landesinnere erfordert Fahrzeuge, Handhabung, Lagerung und Bergreisen. Eine Autobahn allein bietet nicht den kontinuierlichen Fluss einer speziell gebauten Pipeline. Ansprüche auf eine Ozeanumgehung müssen daher die tatsächlichen Transporteinrichtungen und deren Betriebskapazitäten identifizieren. Der Korridor kann durch bestimmte Handels-, Dienstleistungs- und Verbindungswege einen regionalen Wert haben, während der Großteil der Fernseebewegungen weiterhin von anderen Routen abhängig ist.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Spezifische Einsparungen erfordern vergleichbare Ausgangspunkte, Ziele, Ladungen, Serviceniveaus und laufende Kosten. Ohne diese Bedingungen kann ein auffallendes Paar von Entfernungen nicht für jede Sendung die Antwort entscheiden. Was die physische Reise herstellt, ist eine Reihe von miteinander verbundenen Möglichkeiten und Einschränkungen. Die Technik hat Verbindungen durch schwieriges Gelände eröffnet. Kunden müssen immer noch entscheiden, wie sie sie nutzen. Wir können jetzt zum ersten Straßenstreifen unter dem Wasser zurückkehren und die Frage beantworten, die uns hierher gebracht hat.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Die versunkene Straße bei Attabad ist immer noch ein eindrucksvolles Bild, weil sie eine Verbindung zeigt, die die Geographie unterbrochen hat. Über dem See zeigt die Ersatzroute, was koordiniertes Engineering wiederherstellen kann. Erweitern Sie die Sicht auf die gesamte Reise. Unsere Sendung benötigte eine Straße ins Hochland, eine funktionierende Grenze, nutzbare Talverbindungen, Dienstleistungen durch Pakistan, eine Küstenverbindung und Vorkehrungen am Hafen. Jeder Teil trägt etwas bei, was die anderen nicht bieten können. Der Nutzen des Korridors ergibt sich aus der gesamten Reise, anstatt aus der spektakulärsten Struktur entlang seiner Strecke.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Warum also eine Route durch diese Berge in Richtung Ozean nehmen? Weil sie eine andere Zugangsrichtung für bestimmte Orte und bestimmte Bewegungen bietet und weil die Verbindungen auch Gemeinden und Unternehmen entlang des Weges dienen können. Ob eine Sendung Nutzen hat, hängt von dem vollständigen Service ab, der ihr zur Verfügung steht. Die Projekte bieten Möglichkeiten, diesen Service aufzubauen. Sie beseitigen nicht die Notwendigkeit, die Straße zu warten, die Stadt zu versorgen, die Überquerung zu betreiben, Fracht abzuwickeln oder Kunden zu finden, die bereit sind, mit der nächsten Bestellung zurückzukehren.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Stellen Sie sich vor, der Fahrer überprüft am Ende eines langen Tages die gleiche Befestigung. Die große Route ist zu gewöhnlichen Entscheidungen geworden: Wo man anhält, wen man kontaktiert und wann man weiterfährt. Weiter südlich bereitet ein anderer Arbeiter einen Liegeplatz vor oder überprüft eine Containerbewegung. Ihre Aufgaben müssen übereinstimmen. Zuverlässigkeit wird durch Wiederholung aufgebaut. Das ist es, was eine Eröffnungszeremonie beginnen kann, aber nicht beenden kann: eine schwierige Reise so zuverlässig zu machen, dass Fremde ihre Arbeit um sie herum organisieren können.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Der Beweis stützt eine wichtige Straßenverbindung, eine wiederhergestellte Passage bei Attabad, abgeschlossene Korridorprojekte und einen Hafen mit echten Einrichtungen. Er zeigt auch, warum Entfernung allein keinen universellen Ersatz für den Seehandel schaffen kann. Kommerzieller Erfolg muss durch kontinuierlichen Service und wiederholte Nachfrage demonstriert werden. Wenn der LKW den Tunnel verlässt, kehrt der türkisfarbene See neben der Straße zurück. Ingenieurwesen hat eine weitere Reise ermöglicht. Die stärkste verbleibende Frage ist einfach. Welche Reisen werden es wert machen, diese Verbindung offen zu halten?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+    "expected_numeric_values": [],
+    "numeric_values_seen": [],
+    "numeric_review_required": false
+  }
+]

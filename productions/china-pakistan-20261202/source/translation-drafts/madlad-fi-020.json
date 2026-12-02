@@ -1,0 +1,11 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Mikään yksittäinen tukiseinä tai tunneli ei ratkaise kaikkia rinteitä moottoritien varrella. Erityiset maaperän olosuhteet vaativat erityisiä arviointeja; tässä olevat kohtaukset havainnollistavat mekanismeja pikemminkin kuin sertifioituja malleja todelliselle alueelle. Laajempi näkökulma on näkyvissä teeskentelemättä ratkaista näitä malleja itse. Reitin rakentaminen luo jatkuvan suhteen veden, kiven ja sään kanssa. Attabadissa kaikki kolme muuttivat reittiä sellaisessa mittakaavassa, että tavallinen vapautus ei voinut peruuttaa. Se vie meidät takaisin järvelle ja viiteen vuorenrinteessä leikattuun aukkoon.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

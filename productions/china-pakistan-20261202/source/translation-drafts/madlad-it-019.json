@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Gli ingegneri studiano il terreno, scelgono gli allineamenti e utilizzano misure protettive adatte a particolari posizioni. Le squadre di manutenzione ispezionano, liberano e riparano. Un autista percepisce il risultato come una strada aperta, stretta o temporaneamente non disponibile. Il cliente di spedizione lo percepisce come una consegna che arriva in tempo o ha bisogno di un nuovo piano. I processi geologici diventano parte di un programma commerciale attraverso una catena molto diretta di conseguenze.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Porównanie historyczne pozostawia praktyczną lekcję. Dotarcie do bramy jest przydatne tylko wtedy, gdy następny etap działa. Nowoczesny samochód ciężarowy niesie wymagania, których karawana nigdy nie miała, od obciążeń osi po zaopatrzenie w paliwo. Możemy podążać za tymi wymaganiami, nie zakładając, że nowoczesna trasa po prostu powtarza starożytną. Teren narzuca swoje własne wybory. Przed nami teren wznosi się w kierunku Khunjerab. Nasz ładunek zbliża się do przejścia, gdzie rutynowy przystanek wymaga większego przygotowania, a zmiana polityki operacyjnej może zmienić kalendarz całej podróży.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

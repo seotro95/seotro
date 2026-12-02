@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "中国の東海岸には広大な海港があり、西部は地理的に異なります。カシュガルからの輸送は海上ゲートウェイまたは他の陸上ネットワークを経由して顧客に到着する必要があります。グワダーはパキスタンのアラビア海沿岸にある可能性のある方向です。しかし、南に向かって進みます。国境を越え、高い峠を登り、狭い谷を通り、パキスタンを横断し、港に到着します。それぞれの変更は別の運営問題を引き起こします。",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

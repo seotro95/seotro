@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Kahdella samanlaisella kontilla voi olla hyvin erilaiset kuljetustaloudelliset ominaisuudet. Toisessa on arvokasta tavaraa, joka painaa suhteellisen vähän, toisessa on raskas, edullinen tuote. Niiden omistajat voivat valita eri reittejä samasta kaupungista. Kuorma muuttaa vastausta. Määräaika, paluukuorma tai uusi määränpää muuttaa laskelmaa jälleen. Hyödyllinen käytävä houkuttelee asiakkaita toistuvasti. Menestys tarkoittaa, että tarpeeksi yrityksiä löytää kokonaispalvelun, joka kannattaa ostaa, sen sijaan, että yksi ajoneuvo suorittaa matkan.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

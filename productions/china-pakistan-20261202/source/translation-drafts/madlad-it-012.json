@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Il confronto storico lascia una lezione pratica. Raggiungere un gateway è utile solo se la tappa successiva funziona. Un camion moderno porta con sé requisiti che una roulotte non ha mai avuto, dai carichi sugli assi alle scorte di carburante. Possiamo seguire questi requisiti senza presumere che un percorso moderno sembri semplicemente ripetere uno antico. Il terreno impone le sue scelte. Davanti, il terreno sale verso Khunjerab. Il nostro carico si avvicina a un incrocio dove una sosta di routine richiede più preparazione, e dove un cambiamento nella politica operativa può alterare il calendario di un intero viaggio.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

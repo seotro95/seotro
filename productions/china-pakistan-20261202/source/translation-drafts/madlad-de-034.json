@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Stellen Sie sich einen Disponenten vor, der zwei tatsächliche Angebote vergleicht. Eine Strecke hat eine längere Entfernung, aber eine vorhersagbare Verbindung. Eine andere scheint kürzer zu sein, beinhaltet aber ein ungewisses Warten an einem Umschlagpunkt. Die billigere Wahl auf dem Papier kann teuer werden, wenn die Ladung ihre nächste Abfahrt verpasst. Lagerung, zusätzliche Handhabung und Verzögerungen in der Empfangsfabrik können das Ergebnis ändern. Dieses Beispiel berechnet keinen universellen Preis für den Korridor. Es erklärt, welche Fragen ein fairer Vergleich stellen muss, bevor er eine Strecke zum offensichtlichen Sieger erklärt.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

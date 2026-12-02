@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "보호된 유지보수 지역 옆에 배수구가 있다고 상상해 보세요. 물은 도로 표면을 통과하는 것이 아니라 도로 아래를 통과합니다. 비와 녹는 물은 어딘가로 흘러가야 하며, 그 흐름을 방해하면 교통을 담당하는 구조물에 손상을 입힐 수 있습니다. 굴뚝은 통제된 통로를 제공합니다. 작은 구조물은 큰 책임을 지고 있습니다. 긴 산악도로를 건너면 유명한 터널과 함께 그들의 상태가 중요합니다.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

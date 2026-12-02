@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "엔지니어는 지형을 연구하고 정렬을 선택하며 특정 위치에 적합한 보호 조치를 사용합니다. 유지보수 팀은 검사, 청소 및 수리를 수행합니다. 운전자는 그 결과를 열려 있거나 좁아지거나 일시적으로 사용할 수 없는 도로로 경험합니다. 운송 고객은 그 결과를 정시에 도착하거나 새로운 계획이 필요한 배달로 경험합니다. 지질학적 과정은 결과의 매우 직접적인 사슬을 통해 상업적 일정의 일부가됩니다.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

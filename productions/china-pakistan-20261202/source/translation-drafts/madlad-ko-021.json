@@ -1,0 +1,22 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "2015년 9월, 5개의 터널을 포함한 24킬로미터 길이의 도로가 재정비되어 아타바드와의 연결이 복원되었습니다. 호수는 남아있었습니다. 도로는 다른 길을 찾았습니다. 엔지니어들은 재해로 인해 변화된 계곡 옆의 산기<0xEC><0x8A><0xAD>을 통해 교통을 새로 정렬했습니다. 이러한 차이는 이러한 성과를 설명합니다: 현재 존재하는 풍경에 연결을 적응시켰습니다. 주요 교통 복도는 재건축과 신축을 통해 성장합니다.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "0",
+    "2015",
+    "24",
+    "5",
+    "8",
+    "9"
+  ],
+  "numeric_review_required": false
+}

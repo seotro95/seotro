@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "역사적 비교는 실용적인 교훈을 남깁니다. 게이트웨이에 도달하는 것은 다음 단계가 작동하는 경우에만 유용합니다. 현대 트럭은 축 하중에서 연료 공급에 이르기까지 캐러밴이 한 번도 없었던 요구 사항을 가져옵니다. 우리는 현대 경로가 단순히 고대 경로를 반복한다고 가정하지 않고 이러한 요구 사항을 따를 수 있습니다. 지형은 자신의 선택을 강요합니다. 앞으로, 지형은 Khunjerab를 향해 상승합니다. 우리의 화물은 일상적인 정지가 더 많은 준비를 요구하는 교차로에 다가가고 있으며, 운영 정책의 변화는 전체 여행의 일정을 변경할 수 있습니다.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

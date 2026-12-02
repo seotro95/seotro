@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Agora coloque um pedido real dentro desse contêiner. Talvez o cliente precise de peças fabricadas em uma determinada semana. A questão relevante se torna o custo completo entregue: transporte, manuseio, papelada, armazenamento, seguro e as consequências de atraso. A distância é uma entrada nesse cálculo. A confiabilidade pode mudar a resposta. Uma rota pode ser valiosa para alguns embarques chineses ocidentais sem se tornar a melhor escolha para mercadorias feitas ao lado de um porto chinês oriental. A fábrica de partida e o cliente receptor pertencem ao mesmo quadro que a estrada.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

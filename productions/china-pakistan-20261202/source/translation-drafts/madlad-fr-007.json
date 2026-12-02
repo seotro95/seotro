@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Maintenant, placez une commande réelle dans ce conteneur. Peut-être que le client a besoin de pièces fabriquées d’ici une semaine en particulier. La question pertinente devient le coût complet de livraison: transport, manutention, paperasserie, stockage, assurance et les conséquences du retard. La distance est une entrée dans ce calcul. La fiabilité peut changer la réponse. Un itinéraire peut être précieux pour certaines expéditions chinoises de l’ouest sans devenir le meilleur choix pour les marchandises fabriquées à côté d’un port chinois de l’est.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "La costa oriental de China tiene extensos puertos marítimos. Sus regiones occidentales se enfrentan a una geografía diferente. Un envío desde Kashgar debe llegar a una puerta de entrada oceánica u otra red terrestre hacia su cliente. Gwadar ofrece una posible dirección en la costa del Mar Arábigo de Pakistán. Pero siga la línea hacia el sur. Cruza una frontera, sube un paso elevado, pasa por valles estrechos, atraviesa Pakistán y llega a un puerto.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

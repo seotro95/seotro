@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imagine uma abertura de drenagem ao lado de uma área de manutenção protegida. A água passa por baixo da estrada em vez de através de sua superfície. A chuva e a água do derretimento precisam de algum lugar para ir; obstruir esse fluxo pode danificar a estrutura que suporta o tráfego. Uma calha fornece uma passagem controlada. Pequenas estruturas carregam grandes responsabilidades. Ao longo de uma longa estrada de montanha, sua condição é importante ao lado dos famosos túneis, mesmo quando ninguém pára para fotografá-los.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

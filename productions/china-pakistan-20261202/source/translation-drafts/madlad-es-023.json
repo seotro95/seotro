@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Un puente y un túnel también resuelven diferentes partes de la alineación. Uno cubre una brecha; el otro pasa a través de una barrera. Entre ellos, secciones abiertas más cortas aún deben conectarse de manera segura con la carretera circundante. Piense en armar una oración en la que cada palabra tiene que encontrarse con la siguiente en el lugar exacto. Un eslabón que falta rompe el significado. En una ruta de carga, una conexión que falta rompe el viaje. Es por eso que la restauración exitosa importa más allá de la longitud total de roca excavada o pavimento colocado.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

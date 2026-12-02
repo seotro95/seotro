@@ -1,0 +1,19 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Im September 2015 wurde die Attabad-Verbindung mit 24 Kilometern neu ausgerichteter Straße, darunter 5 Tunnel, wiederhergestellt. Der See blieb erhalten. Die Straße fand einen anderen Weg. Ingenieure stellten den Verkehr auf eine neue Ausrichtung durch den Berghang neben einem durch die Katastrophe veränderten Tal. Diese Unterscheidung erklärt die Leistung: die Anpassung der Verbindung an die nun vorhandene Landschaft. Große Verkehrskorridore wachsen durch Umbau und Neubau.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_review_required": false
+}

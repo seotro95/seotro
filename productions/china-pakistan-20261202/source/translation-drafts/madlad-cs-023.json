@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Most a tunel také řeší různé části uspořádání. Jeden překlenuje mezeru, druhý prochází bariérou. Mezi nimi musí být kratší otevřené úseky stále bezpečně spojeny s okolní silnicí. Představte si sestavení věty, ve které se každé slovo musí setkat s dalším na přesně správném místě. Chybějící článek narušuje význam. Na nákladní trase chybějící spojení přerušuje cestu. Proto je úspěšná obnova důležitější než celková délka vykopané skály nebo položené dlažby.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

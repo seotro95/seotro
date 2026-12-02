@@ -1,0 +1,19 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Il 4 gennaio 2010, una frana ha bloccato il fiume Hunza. L’acqua si è accumulata dietro la roccia e ha inghiottito sezioni della Karakoram Highway, tagliando un importante collegamento tra Pakistan e Cina. Sgombrare i detriti non sarebbe mai stato sufficiente. La strada stessa era sotto l’acqua. Gli ingegneri alla fine hanno ripristinato il collegamento con un nuovo allineamento che includeva 5 gallerie. Ecco la prima sorpresa: raggiungere il mare dipende dalla sopravvivenza di un lago in alta montagna. La valle era diventata l’ostacolo, e il sostituto avrebbe dovuto trovare un’altra via attraverso di essa.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2010",
+    "4",
+    "5"
+  ],
+  "numeric_review_required": false
+}

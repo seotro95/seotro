@@ -1,0 +1,11 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Ett tankfartyg förflyttar en enorm last. Att skicka olja inåt land på väg innebär fordon, hantering, lagring och bergsresor. En motorväg ger inte det kontinuerliga flödet som en specialbyggd rörledning. Påståenden om en havsförbifart måste därför identifiera de faktiska transportmöjligheterna och deras operativa kapacitet. Korridoren kan ha regionalt värde genom särskilda handel, tjänster och förbindelser medan huvuddelen av de avlägsna sjötransporterna fortsätter att vara beroende av andra rutter.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

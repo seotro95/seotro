@@ -1,0 +1,11 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "年中無休の運用は行政と運用の責任を表しています。それは嵐の中でも交通を中断しないことを保証することはできません。それは宣言を守るための短い限界です。峠の下では、再びタスクが変わります。雪は急な谷壁に道を譲り、道路は岩と流れる水の間の空間を交渉し始めます。稜線を越えることは一つの質問に答えました。しかし、次の質問には答えていません。谷の余裕がほとんどないとき、技術者はどこに信頼できる道路を敷くことができますか？",
+  "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

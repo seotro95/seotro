@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Immaginate di entrare in uno di questi tunnel in un veicolo in movimento. La luce del giorno diventa un interno illuminato. Il percorso mantiene una linea attraverso la roccia, quindi vi riporta alla riva aperta del lago. Dall'esterno, il portale segna un incontro tra due ambienti. All'interno, un tunnel stradale richiede un'apertura stabile, drenaggio, una carreggiata adatta e disposizioni operative appropriate al suo design. La superficie di guida è solo la parte che il viaggiatore tocca. Gran parte dell'ingegneria esiste per mantenere quello spazio utilizzabile disponibile nel tempo.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "In zuidelijke richting leidt de weg naar Tashkurgan en het hoogland bij de Pakistaanse grens. Nederzettingen, weilanden, bleke hellingen en besneeuwde bergtoppen vervangen het idee van een lege ruimte tussen twee punten. Oudere reizigers moesten ook werkbare doorgangen door deze landschappen vinden. De zijderoutes vormden een netwerk van veranderende routes en tussenstops. Handelaren hadden water, voedsel, onderdak, dieren en overeenkomsten met de mensen onderweg nodig. Hun reizen waren afhankelijk van een keten van lokale verbindingen, net zoals een moderne zending afhankelijk is van diensten buiten het verharde oppervlak.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "I collegamenti del corridoio completato includono anche un progetto di fibra ottica di 820 chilometri. Il suo carico è l'informazione: ordini, orari e documenti viaggiano accanto a beni fisici attraverso un collegamento diverso. Trasporti, comunicazioni, energia e industria dipendono l'uno dall'altro. I collegamenti devono cooperare. Una fabbrica ha bisogno di energia e clienti; una spedizione ha bisogno di accordi a entrambe le estremità.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "820"
+  ],
+  "numeric_values_seen": [
+    "820"
+  ],
+  "numeric_review_required": false
+}

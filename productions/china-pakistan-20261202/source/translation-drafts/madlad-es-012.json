@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "La comparación histórica deja una lección práctica. Llegar a una puerta de entrada solo es útil si la siguiente etapa funciona. Un camión moderno trae requisitos que una caravana nunca tuvo, desde cargas sobre el eje hasta suministros de combustible. Podemos seguir esos requisitos sin asumir que una ruta moderna simplemente repita una antigua. El terreno impone sus propias elecciones. Por delante, el terreno sube hacia Khunjerab. Nuestra carga se acerca a un cruce donde una parada de rutina exige más preparación, y donde un cambio en la política de operación puede alterar el calendario de todo un viaje.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

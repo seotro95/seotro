@@ -1,0 +1,15 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "De 5 tunneller demonstrerer en afsluttet reaktion på dette sted. Deres eksistens gør ikke alle langsigtede korridorforslag til en afsluttet facilitet. Den kinesisk-pakistanske økonomiske korridor samler projekter af forskellig alder, formål og færdiggørelsesstadier. En sund konto holder disse kategorier synlige. Med søen bag vores forsendelse åbner den næste etape ind i et bredere land. Vejen er ved at møde et netværk, hvis nytte afhænger af meget mere end en dramatisk passage gennem bjergene.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [
+    "5"
+  ],
+  "numeric_review_required": false
+}

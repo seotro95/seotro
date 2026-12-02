@@ -1,0 +1,11 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Představte si dispečera, který porovnává dvě skutečné nabídky. Jedna trasa má delší vzdálenost, ale předvídatelné spojení. Druhá se zdá kratší, ale zahrnuje nejisté čekání v přestupním bodě. Levnější volba na papíře se může stát drahou, pokud náklad zmešká svůj další odjezd. Skladování, dodatečná manipulace a zpoždění v přijímající továrně mohou změnit výsledek. Tento příklad nepočítá univerzální cenu pro koridor. Vysvětluje, jaké otázky musí spravedlivé srovnání položit, než prohlásí jednu trasu za zřejmého vítěze.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

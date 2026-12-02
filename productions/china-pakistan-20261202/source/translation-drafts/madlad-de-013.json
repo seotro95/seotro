@@ -1,0 +1,15 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Bei Khunjerab erreicht die Straße einen Grenzübergang auf fast 5000 Metern über dem Meeresspiegel. Schnee und freiliegender Boden können die gleiche Aussicht einnehmen. Stellen Sie sich vor, Sie treten hier aus einem geparkten Fahrzeug heraus. Die Luft ist dünn, der Wind reicht über die offenen Hänge und das warme Tal fühlt sich sehr weit entfernt an. Ein LKW hat seine Ladung auf den Kamm gebracht, aber die Ankunft an der Grenze ist nur eine Etappe. Fahrer, Fahrzeuge, Dokumente, Zollverfahren und die weitere Reise müssen sich den Bedingungen an diesem hohen Tor anpassen.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5000"
+  ],
+  "numeric_values_seen": [
+    "5000"
+  ],
+  "numeric_review_required": false
+}

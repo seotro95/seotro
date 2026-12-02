@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "A costa leste da China tem extensos portos marítimos. Suas regiões ocidentais enfrentam uma geografia diferente. Uma remessa de Kashgar deve chegar a um portal oceânico ou a outra rede terrestre em direção ao seu cliente. Gwadar oferece uma direção possível na costa do Mar Arábico do Paquistão. Mas siga a linha para o sul. Ela atravessa uma fronteira, sobe uma passagem alta, passa por vales estreitos, atravessa o Paquistão e chega a um porto.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

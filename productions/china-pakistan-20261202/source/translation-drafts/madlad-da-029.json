@@ -1,0 +1,17 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Gwadars havnemyndighed har opført 3 multifunktionelle kajpladser langs en cirka 600 meter lang kaj. Forestil dig et skib, der nærmer sig fra Det Arabiske Hav. Det har brug for en egnet kanal, tilstrækkeligt vand under det og plads til at vende og lægge til kaj. Dets last skal derefter håndteres og transporteres videre. Kystlinjen giver en position.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "3",
+    "600"
+  ],
+  "numeric_values_seen": [
+    "3",
+    "600"
+  ],
+  "numeric_review_required": false
+}

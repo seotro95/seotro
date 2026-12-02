@@ -1,0 +1,19 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "I september 2015 blev Attabad-forbindelsen genoprettet med 24 kilometer ny vej, herunder 5 tunneler. Søen blev bevaret. Vejen fandt en anden vej. Ingeniører placerede trafikken på en ny linje gennem bjergsiden ved siden af en dal, der var ændret af katastrofen. Denne forskel forklarer præstationen: tilpasning af forbindelsen til det landskab, der nu eksisterede. Større transportkorridorer vokser gennem genopbygning såvel som nybyggeri.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_values_seen": [
+    "2015",
+    "24",
+    "5"
+  ],
+  "numeric_review_required": false
+}

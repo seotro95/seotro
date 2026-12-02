@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Imaginen un camión cargado acercándose al agua antes de que se abriera ese reemplazo. Su carga no puede nadar. Un cruce en barco añade otro traslado, otra cola y otra oportunidad de una entrega perdida. Lejos, un barco tiene su propia hora de salida. Esto es lo que realmente contiene un corredor de transporte: viajes separados que deben coincidir entre sí. Una hermosa carretera resuelve solo parte del problema. En Attabad, la conexión que faltaba hizo visible esa dependencia. Un tramo roto podría detener los movimientos mucho más allá del valle.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

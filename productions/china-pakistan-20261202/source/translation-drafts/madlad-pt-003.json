@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Imagine um caminhão carregado se aproximando da água antes que a substituição fosse aberta. Sua carga não pode nadar. Uma travessia de barco adiciona outra transferência, outra fila e outra chance de uma entrega perdida. Longe, um navio tem seu próprio horário de partida. Isso é o que um corredor de transporte realmente contém: viagens separadas que devem concordar umas com as outras. Uma bela estrada resolve apenas parte do problema. Em Attabad, a conexão perdida tornou essa dependência visível. Um trecho quebrado poderia reter movimentos muito além do vale.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Imagine entrar em um desses túneis em um veículo em movimento. A luz do dia brilhante se torna um interior iluminado. A rota mantém uma linha através da rocha, em seguida, retorna para a margem aberta do lago. Do lado de fora, o portal marca um encontro entre dois ambientes. No interior, um túnel rodoviário requer uma abertura estável, drenagem, uma estrada adequada e disposições operacionais apropriadas ao seu projeto. A superfície de condução é apenas a parte que o viajante toca.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

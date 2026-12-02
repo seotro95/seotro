@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Een sneeuwruimvoertuig geeft het beleid een fysieke vorm. Het blad duwt materiaal van de rijbaan, maar een geruimd gedeelte is slechts een deel van de route. Chauffeurs zijn nog steeds afhankelijk van het zicht, de beschikbare diensten en de beslissingen die langs de weg worden genomen. De volgende sneeuwval wordt de test. Het beschikbaar houden van deze poort vereist terugkerend werk, apparatuur en mensen die de koude maanden door kunnen werken. Een aankondiging creëert een taak die ter plaatse moet worden uitgevoerd.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

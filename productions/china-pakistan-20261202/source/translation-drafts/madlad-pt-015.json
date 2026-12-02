@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Um veículo de limpeza de neve dá à política uma forma física. Sua lâmina empurra o material para longe da estrada, mas uma seção limpa é apenas parte da rota. Os motoristas ainda dependem da visibilidade, dos serviços disponíveis e das decisões tomadas ao longo da estrada. A próxima queda de neve se torna o teste. Manter esse portão disponível requer trabalho recorrente, equipamentos e pessoas capazes de operar durante os meses frios.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

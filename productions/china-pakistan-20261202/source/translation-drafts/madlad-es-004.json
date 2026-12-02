@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "El desastre también destruyó hogares e interrumpió las comunidades cuyas vidas estaban aquí mucho antes de los últimos planes comerciales. La popularidad posterior del lago entre los visitantes no borra esa pérdida. Su costa ahora ofrece una extraordinaria vista de una respuesta práctica de ingeniería: la vieja ruta desaparece, mientras que el reemplazo mantiene su línea a través de la roca sólida. Esa reparación exitosa está documentada. No prueba que todos los bloqueos futuros serán igualmente manejables. Para entender por qué alguien acepta estas dificultades, tenemos que dejar las montañas por un momento y mirar al mar.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

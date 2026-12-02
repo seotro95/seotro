@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "평원에서는 시각적 규모가 변화합니다. 더 넓은 도로와 더 가까운 정착지는 더 많은 화물 연결을 만들어냅니다. 완성된 복도 프로젝트 중 하나는 392 킬로미터에 나열된 Multan-Sukkur 고속도로입니다. 또 다른 하나는 더 북쪽에있는 Havelian-Thakot 개선입니다. 이들은 더 큰 네트워크 내에서 다른 연결입니다. 모든 화물이 동일한 여정을 따르도록 만들지는 않습니다. 화물에 대한 선택된 경로는 출발 지점, 목적지, 사용 가능한 연결 및 여행 시 적용되는 조건에 따라 달라집니다.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "392"
+  ],
+  "numeric_values_seen": [
+    "392"
+  ],
+  "numeric_review_required": false
+}

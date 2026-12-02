@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Un vehículo de limpieza de nieve le da a la política una forma física. Su cuchilla empuja el material fuera de la calzada, pero una sección limpiada es solo parte de la ruta. Los conductores todavía dependen de la visibilidad, los servicios disponibles y las decisiones tomadas a lo largo de la carretera. La próxima nevada se convierte en la prueba. Mantener esta puerta disponible requiere trabajo recurrente, equipo y personas capaces de operar durante los meses fríos. Un anuncio crea una tarea que debe llevarse a cabo en el terreno.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [],
+  "numeric_values_seen": [],
+  "numeric_review_required": false
+}

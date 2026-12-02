@@ -1,0 +1,13 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Pět tunelů demonstruje kompletní odpověď na tomto místě. Jejich existence nezmění každý dlouhodobý návrh koridoru v dokončené zařízení. Čínsko-pákistánský hospodářský koridor spojuje projekty různého stáří, účelu a stavu dokončení. Zdravý účet udržuje tyto kategorie viditelné. S jezerem za naší přepravou se další etapa otevírá do širší země. Silnice se chystá setkat se sítí, jejíž užitečnost závisí na mnohem více než na jednom dramatickém průchodu horami.",
+  "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+  "provider": "MADLAD-400-3B-MT CT2 int8; editorial draft",
+  "expected_numeric_values": [
+    "5"
+  ],
+  "numeric_values_seen": [],
+  "numeric_review_required": true
+}
