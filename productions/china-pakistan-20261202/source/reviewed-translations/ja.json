@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "黒い道路が緑色の水の下に消えていく。 なぜ海に向かう高速道路が 湖の底で終わるのか？ パキスタン北部のアッタバードです 水の向こう側では、トラックは山の斜面を切り開いたトンネルに入る。 中国西部からアラビア海への一つの輸送を追跡すると、より大きな疑問が現れる。 この山のルートを日々有用にするには 何が必要なのか？ 答えは突然流れを止めた川から始まる。",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A strip of black road disappears beneath turquoise water.",
+        "黒い道路が緑色の水の下に消えていく。"
+      ],
+      [
+        "Why would a highway to the ocean end at the bottom of a lake?",
+        "なぜ海に向かう高速道路が 湖の底で終わるのか？"
+      ],
+      [
+        "This is Attabad, in northern Pakistan.",
+        "パキスタン北部のアッタバードです"
+      ],
+      [
+        "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+        "水の向こう側では、トラックは山の斜面を切り開いたトンネルに入る。"
+      ],
+      [
+        "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+        "中国西部からアラビア海への一つの輸送を追跡すると、より大きな疑問が現れる。"
+      ],
+      [
+        "What does it take to make this mountain route useful, day after day?",
+        "この山のルートを日々有用にするには 何が必要なのか？"
+      ],
+      [
+        "The answer begins with a river that suddenly stopped moving.",
+        "答えは突然流れを止めた川から始まる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "二千十年一月四日、地滑りがフンザ川をせき止めました。 水は岩の後ろに集まり、カラコルム高速道路の一部を飲み込み、パキスタンと中国の間の主要な連絡路を切断した。 破片を取り除くだけでは 十分じゃない 道路自体が水没していた。 技術者たちは最終的に5つのトンネルを含む新しいアラインメントでリンクを復元した。 最初の意外な事実です。海へ向かうには、まず高い山の湖を避ける道路が必要なのです。 谷は障害となり、代替は別の道を見つけなければならなかった。",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+        "二千十年一月四日、地滑りがフンザ川をせき止めました。"
+      ],
+      [
+        "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+        "水は岩の後ろに集まり、カラコルム高速道路の一部を飲み込み、パキスタンと中国の間の主要な連絡路を切断した。"
+      ],
+      [
+        "Clearing debris would never be enough.",
+        "破片を取り除くだけでは 十分じゃない"
+      ],
+      [
+        "The road itself was under water.",
+        "道路自体が水没していた。"
+      ],
+      [
+        "Engineers eventually restored the link with a new alignment that included five tunnels.",
+        "技術者たちは最終的に5つのトンネルを含む新しいアラインメントでリンクを復元した。"
+      ],
+      [
+        "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+        "最初の意外な事実です。海へ向かうには、まず高い山の湖を避ける道路が必要なのです。"
+      ],
+      [
+        "The valley had become the obstacle, and the replacement would have to find another way through it.",
+        "谷は障害となり、代替は別の道を見つけなければならなかった。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "荷物を積んだトラックが 水に近づくのを想像してみて その荷物は泳げない。 ボートで渡るには 別の乗り換えと 別の列と 別の配達ミスの可能性が 遠く離れたところでは、船にはそれぞれの出発時間がある。 これが輸送回廊が本当に含むものである：互いに合意しなければならない別々の旅行。 美しい道路は問題の一部しか解決しない。 アッタバードでは、欠けた接続がその依存性を明らかにした。 一つの断片的な伸びは 谷を越えた動きを止めることができた",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Picture a loaded truck approaching the water before that replacement opened.",
+        "荷物を積んだトラックが 水に近づくのを想像してみて"
+      ],
+      [
+        "Its cargo cannot swim.",
+        "その荷物は泳げない。"
+      ],
+      [
+        "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+        "ボートで渡るには 別の乗り換えと 別の列と 別の配達ミスの可能性が"
+      ],
+      [
+        "Far away, a ship has its own departure time.",
+        "遠く離れたところでは、船にはそれぞれの出発時間がある。"
+      ],
+      [
+        "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+        "これが輸送回廊が本当に含むものである：互いに合意しなければならない別々の旅行。"
+      ],
+      [
+        "A beautiful road solves only part of the problem.",
+        "美しい道路は問題の一部しか解決しない。"
+      ],
+      [
+        "At Attabad, the missing connection made that dependence visible.",
+        "アッタバードでは、欠けた接続がその依存性を明らかにした。"
+      ],
+      [
+        "One broken stretch could hold up movements far beyond the valley.",
+        "一つの断片的な伸びは 谷を越えた動きを止めることができた"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "この災害はまた、住宅を破壊し、最近の貿易計画よりもずっと前からここで生活していたコミュニティを混乱させた。 後に観光客の人気が高まっても、その損失は消えていない。 その海岸線は現在，実用的な工学的応答の異常な視点を提供している：古いルートは消え去り，代替ルートは固い岩石を通ってその線を保持している。 その修復が成功したことを記録した。 これは，将来の全てのブロックが同様に管理可能であることを証明するものではない。 なぜ誰もがこのような困難を受け入れるのかを理解するために、私たちはしばらく山を離れ、海を見なければならない。",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+        "この災害はまた、住宅を破壊し、最近の貿易計画よりもずっと前からここで生活していたコミュニティを混乱させた。"
+      ],
+      [
+        "The lake's later popularity with visitors does not erase that loss.",
+        "後に観光客の人気が高まっても、その損失は消えていない。"
+      ],
+      [
+        "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+        "その海岸線は現在，実用的な工学的応答の異常な視点を提供している：古いルートは消え去り，代替ルートは固い岩石を通ってその線を保持している。"
+      ],
+      [
+        "That successful repair is documented.",
+        "その修復が成功したことを記録した。"
+      ],
+      [
+        "It does not prove that every future blockage will be equally manageable.",
+        "これは，将来の全てのブロックが同様に管理可能であることを証明するものではない。"
+      ],
+      [
+        "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+        "なぜ誰もがこのような困難を受け入れるのかを理解するために、私たちはしばらく山を離れ、海を見なければならない。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "コンテナ船は何千もの鋼製箱を運んでいる。 同じ貨物を道路で運ぶと，それは膨大な数の別々の旅となる。 海上では，繁忙な航路も狭い航路に遭遇する。 マレー半島とスマトラ島の間にあるマラッカ海峡は，インド洋と太平洋を結んでいる。 その位置は中東と東アジアの間の貿易に重要である。 このボトルネックは地球規模の影響をもたらす。 代替ルートを利用可能にするには，距離だけでなく，耐久性の問題が生じる。",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A container ship carries thousands of steel boxes.",
+        "コンテナ船は何千もの鋼製箱を運んでいる。"
+      ],
+      [
+        "Move the same cargo by road and it becomes an immense number of separate trips.",
+        "同じ貨物を道路で運ぶと，それは膨大な数の別々の旅となる。"
+      ],
+      [
+        "At sea, busy routes also encounter narrow passages.",
+        "海上では，繁忙な航路も狭い航路に遭遇する。"
+      ],
+      [
+        "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+        "マレー半島とスマトラ島の間にあるマラッカ海峡は，インド洋と太平洋を結んでいる。"
+      ],
+      [
+        "Its position matters to trade between the Middle East and East Asia.",
+        "その位置は中東と東アジアの間の貿易に重要である。"
+      ],
+      [
+        "The bottleneck has global consequences.",
+        "このボトルネックは地球規模の影響をもたらす。"
+      ],
+      [
+        "Keeping alternative routes available raises questions of resilience as well as distance.",
+        "代替ルートを利用可能にするには，距離だけでなく，耐久性の問題が生じる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "中国の東海岸には広大な海港がある。 西部地域は異なる地理に直面している。 カシュガルからの出荷は海上ゲートウェイまたは他の陸上ネットワークを経由して顧客に到着しなければならない。 Ｇｗａｄａｒはパキスタンのアラビア海沿岸における可能な方向を示している。 しかし南の線に従え 国境を越え，高い峠を登り，狭い谷を貫き，パキスタンを横断し，港に到着する。 それぞれの変更は別の操作問題を導入する。",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "China's eastern coast has extensive seaports.",
+        "中国の東海岸には広大な海港がある。"
+      ],
+      [
+        "Its western regions face different geography.",
+        "西部地域は異なる地理に直面している。"
+      ],
+      [
+        "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+        "カシュガルからの出荷は海上ゲートウェイまたは他の陸上ネットワークを経由して顧客に到着しなければならない。"
+      ],
+      [
+        "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+        "Ｇｗａｄａｒはパキスタンのアラビア海沿岸における可能な方向を示している。"
+      ],
+      [
+        "But follow the line south.",
+        "しかし南の線に従え"
+      ],
+      [
+        "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+        "国境を越え，高い峠を登り，狭い谷を貫き，パキスタンを横断し，港に到着する。"
+      ],
+      [
+        "Each change introduces another operating problem.",
+        "それぞれの変更は別の操作問題を導入する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "実際の注文を入れろ 顧客が特定の週までに製造部品を必要とするかもしれない。 関連する問題は，輸送，取扱い，文書作業，貯蔵，保険，遅延の結果などの全ての納入コストとなる。 距離はその計算における一つのエントリです。 信頼性は答えを変えるかもしれない。 中国東部の港に隣接して製造された商品にとって最良の選択肢となることなく，ある経路は西部中国のいくつかの輸送にとって価値がある。 出発工場と受け取る顧客は道路と同じ画像に属する。",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Now put an actual order inside that container.",
+        "実際の注文を入れろ"
+      ],
+      [
+        "Perhaps the customer needs manufactured parts by a particular week.",
+        "顧客が特定の週までに製造部品を必要とするかもしれない。"
+      ],
+      [
+        "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+        "関連する問題は，輸送，取扱い，文書作業，貯蔵，保険，遅延の結果などの全ての納入コストとなる。"
+      ],
+      [
+        "Distance is one entry in that calculation.",
+        "距離はその計算における一つのエントリです。"
+      ],
+      [
+        "Reliability may change the answer.",
+        "信頼性は答えを変えるかもしれない。"
+      ],
+      [
+        "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+        "中国東部の港に隣接して製造された商品にとって最良の選択肢となることなく，ある経路は西部中国のいくつかの輸送にとって価値がある。"
+      ],
+      [
+        "The starting factory and the receiving customer belong in the same picture as the road.",
+        "出発工場と受け取る顧客は道路と同じ画像に属する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "２つの距離間の劇的な比較が誤解を招く理由である。 異なる出発点，異なる貨物，あるいは想像されたパイプラインから計算された数値は同じ旅行を記述しない。 これにより，地理的位置を確立し，完成したリンクを検査できる。 すべての輸送に対する普遍的な節約は，より多くの証拠が必要である。 有用な問いはより狭く，より興味深いものである：この結合がどのような運動に役立つか。 それを見つけるために、我々の船は地図を離れ、道路がすでに他の道路と交わっている最初の作業景観に入る。",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "This is why a dramatic comparison between two distances can mislead.",
+        "２つの距離間の劇的な比較が誤解を招く理由である。"
+      ],
+      [
+        "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+        "異なる出発点，異なる貨物，あるいは想像されたパイプラインから計算された数値は同じ旅行を記述しない。"
+      ],
+      [
+        "We can establish the geography and inspect completed links.",
+        "これにより，地理的位置を確立し，完成したリンクを検査できる。"
+      ],
+      [
+        "A universal saving for every shipment would require much more evidence.",
+        "すべての輸送に対する普遍的な節約は，より多くの証拠が必要である。"
+      ],
+      [
+        "The useful question is narrower and more interesting: which movements can this connection serve well?",
+        "有用な問いはより狭く，より興味深いものである：この結合がどのような運動に役立つか。"
+      ],
+      [
+        "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+        "それを見つけるために、我々の船は地図を離れ、道路がすでに他の道路と交わっている最初の作業景観に入る。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "中国の西端に近い カシュガルの外にある 貨物倉庫を想像してください 成人の運転手がトレーラーの固定金具を確認し、運転席へ戻ります。 荷物には目的地，重量，文書がある。 貨物は質問を具体的にする。 最初の山道のカーブに入る前に、誰かが輸送方法、停車場所、積み替え地点を決めなければなりません。 旅はその実践的な決断から始まる。",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a freight yard outside Kashgar, near China's western edge.",
+        "中国の西端に近い カシュガルの外にある 貨物倉庫を想像してください"
+      ],
+      [
+        "An adult driver checks a trailer fastening and returns to the cab.",
+        "成人の運転手がトレーラーの固定金具を確認し、運転席へ戻ります。"
+      ],
+      [
+        "The load has a destination, a weight, and documents.",
+        "荷物には目的地，重量，文書がある。"
+      ],
+      [
+        "The cargo makes the question concrete.",
+        "貨物は質問を具体的にする。"
+      ],
+      [
+        "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+        "最初の山道のカーブに入る前に、誰かが輸送方法、停車場所、積み替え地点を決めなければなりません。"
+      ],
+      [
+        "The journey begins with those practical decisions.",
+        "旅はその実践的な決断から始まる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "南はタシュクルガンとパキスタン国境付近の高地に向かう。 定住地，牧草地，淡い斜面，雪山が２点間の空間の概念に取って代わった。 高齢者の旅行者もこれらの景観を通る実用的な通路を見つけなければならなかった。 シルクロードは経路を変え、停留所のネットワークを形成した。 商人は水、食料、住居、動物、そして途中の人々との合意が必要だった。 彼らの旅行は、現代の輸送が舗装された表面を越えたサービスに依存するように、地元の接続の連鎖に依存していた。",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+        "南はタシュクルガンとパキスタン国境付近の高地に向かう。"
+      ],
+      [
+        "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+        "定住地，牧草地，淡い斜面，雪山が２点間の空間の概念に取って代わった。"
+      ],
+      [
+        "Older travellers also had to find workable passages through these landscapes.",
+        "高齢者の旅行者もこれらの景観を通る実用的な通路を見つけなければならなかった。"
+      ],
+      [
+        "The Silk Roads formed a network of changing routes and stopping places.",
+        "シルクロードは経路を変え、停留所のネットワークを形成した。"
+      ],
+      [
+        "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+        "商人は水、食料、住居、動物、そして途中の人々との合意が必要だった。"
+      ],
+      [
+        "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+        "彼らの旅行は、現代の輸送が舗装された表面を越えたサービスに依存するように、地元の接続の連鎖に依存していた。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "ラバの背で荷物を支える木製の荷鞍と、トレーラーの固定金具を比べてください。 ２つのオブジェクトは，キャリアが移動している間，どのように荷重が付着しているのかという疑問に答える。 さて　視野を広げて キャラバンは次の停車場所を見つけなければならない。 トラックは燃料を見つける必要があり 安全な駐車場と信頼できる渡りを見つける必要がある この比較は繰り返される輸送問題を説明する。 現代の高速道路を特定の古代の道路と同一にするわけではない。 谷は，何世紀にもわたって一つの連続した経路を保持することなく，多くの時代にわたって移動を導くことができる。",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Put a wooden pack saddle beside a trailer fastening.",
+        "ラバの背で荷物を支える木製の荷鞍と、トレーラーの固定金具を比べてください。"
+      ],
+      [
+        "Both objects answer a question: how does the load stay attached while the carrier moves?",
+        "２つのオブジェクトは，キャリアが移動している間，どのように荷重が付着しているのかという疑問に答える。"
+      ],
+      [
+        "Now widen the view.",
+        "さて　視野を広げて"
+      ],
+      [
+        "A caravan must find its next stopping place.",
+        "キャラバンは次の停車場所を見つけなければならない。"
+      ],
+      [
+        "A truck must find fuel, a safe parking area, and a reliable crossing.",
+        "トラックは燃料を見つける必要があり 安全な駐車場と信頼できる渡りを見つける必要がある"
+      ],
+      [
+        "This comparison explains a recurring transport problem.",
+        "この比較は繰り返される輸送問題を説明する。"
+      ],
+      [
+        "It does not make a modern highway identical to a particular ancient trail.",
+        "現代の高速道路を特定の古代の道路と同一にするわけではない。"
+      ],
+      [
+        "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+        "谷は，何世紀にもわたって一つの連続した経路を保持することなく，多くの時代にわたって移動を導くことができる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "歴史的な比較は実践的な教訓を残している。 ゲートウェイに到達することは，次の段階が機能する場合にのみ有用である。 近代的なトラックは，車軸荷重から燃料供給まで，トレーラバンにはなかった要求をもたらした。 近代的なルートが古代のルートを単純に繰り返すと仮定せずに，これらの要求を満たすことができる。 地面は自分の選択を強制する。 前方はクンジェラブに向かって地形が高くなっている。 私たちの貨物は、ルーチン停止がより多くの準備を必要とする交差点に近づいています。 そして、運行方針の変更は、全ての旅行のスケジュールを変更することができる。",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The historical comparison leaves a practical lesson.",
+        "歴史的な比較は実践的な教訓を残している。"
+      ],
+      [
+        "Reaching a gateway is useful only if the next stage works.",
+        "ゲートウェイに到達することは，次の段階が機能する場合にのみ有用である。"
+      ],
+      [
+        "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+        "近代的なトラックは，車軸荷重から燃料供給まで，トレーラバンにはなかった要求をもたらした。"
+      ],
+      [
+        "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+        "近代的なルートが古代のルートを単純に繰り返すと仮定せずに，これらの要求を満たすことができる。"
+      ],
+      [
+        "The ground imposes its own choices.",
+        "地面は自分の選択を強制する。"
+      ],
+      [
+        "Ahead, the terrain rises towards Khunjerab.",
+        "前方はクンジェラブに向かって地形が高くなっている。"
+      ],
+      [
+        "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+        "私たちの貨物は、ルーチン停止がより多くの準備を必要とする交差点に近づいています。 そして、運行方針の変更は、全ての旅行のスケジュールを変更することができる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "クンジェラブでは，道路は海抜約５０００ｍの国境を越える。 雪と露地は同じ視点を占めることができる。 ここに駐車してる車の外に 足を踏み出すと想像して 空気は薄く、風は開けた斜面を越え、暖かい谷はとても遠いように感じる。 トラックが貨物を山頂に運んできたが、国境に到着するのは一段階に過ぎない。 運転手，車両，文書，関税手続き，そしてその後の旅行は，すべてこの高いゲートの条件に適合する必要がある。",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+        "クンジェラブでは，道路は海抜約５０００ｍの国境を越える。"
+      ],
+      [
+        "Snow and exposed ground can occupy the same view.",
+        "雪と露地は同じ視点を占めることができる。"
+      ],
+      [
+        "Imagine stepping outside a parked vehicle here.",
+        "ここに駐車してる車の外に 足を踏み出すと想像して"
+      ],
+      [
+        "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+        "空気は薄く、風は開けた斜面を越え、暖かい谷はとても遠いように感じる。"
+      ],
+      [
+        "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+        "トラックが貨物を山頂に運んできたが、国境に到着するのは一段階に過ぎない。"
+      ],
+      [
+        "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+        "運転手，車両，文書，関税手続き，そしてその後の旅行は，すべてこの高いゲートの条件に適合する必要がある。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "長年にわたり冬季閉鎖が定期的に行われていた。 運転者が旅行を計画する場合，カレンダーはこのゲートが利用可能かどうかを判断できる。 公式発表で状況が変わりました。二千二十四年十二月から、クンジュラブ峠の国境施設は通年運用されることになったのです。 日付は重要だ これは，新しい運営方針と古い季節的な運営方針を区別する。 冬の貿易のために国境を利用可能に保つことは、輸送計画者が試みることができることを拡張する。 また，寒い季節を通して移動を支援するために必要な人員と装備の重要性も増加する。",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "For many years, winter closure was a regular feature of this crossing.",
+        "長年にわたり冬季閉鎖が定期的に行われていた。"
+      ],
+      [
+        "For a driver planning a journey, the calendar could decide whether this gate was available.",
+        "運転者が旅行を計画する場合，カレンダーはこのゲートが利用可能かどうかを判断できる。"
+      ],
+      [
+        "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
+        "公式発表で状況が変わりました。二千二十四年十二月から、クンジュラブ峠の国境施設は通年運用されることになったのです。"
+      ],
+      [
+        "The date matters.",
+        "日付は重要だ"
+      ],
+      [
+        "It distinguishes an older seasonal arrangement from the newer operating policy.",
+        "これは，新しい運営方針と古い季節的な運営方針を区別する。"
+      ],
+      [
+        "Keeping a border available for winter trade expands what transport planners can attempt.",
+        "冬の貿易のために国境を利用可能に保つことは、輸送計画者が試みることができることを拡張する。"
+      ],
+      [
+        "It also increases the importance of the people and equipment needed to support movement through the cold months.",
+        "また，寒い季節を通して移動を支援するために必要な人員と装備の重要性も増加する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "除雪車はこの方針を物理的な形にする。 ブレードは車道から物質を押し出すが，１区間の除雪は路線の一部に過ぎない。 運転者はまだ視界，利用可能なサービス，および道路沿いで行われた決定に依存している。 次の降雪が試練となる。 このゲートを使える状態に保つには，寒い月を通して運転できるような，繰り返しの作業，装置，人員が必要である。 発表は地上で行わなければならないタスクを生成する。",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A snow-clearing vehicle gives the policy a physical form.",
+        "除雪車はこの方針を物理的な形にする。"
+      ],
+      [
+        "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+        "ブレードは車道から物質を押し出すが，１区間の除雪は路線の一部に過ぎない。"
+      ],
+      [
+        "Drivers still depend on visibility, available services, and decisions made along the road.",
+        "運転者はまだ視界，利用可能なサービス，および道路沿いで行われた決定に依存している。"
+      ],
+      [
+        "The next snowfall becomes the test.",
+        "次の降雪が試練となる。"
+      ],
+      [
+        "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+        "このゲートを使える状態に保つには，寒い月を通して運転できるような，繰り返しの作業，装置，人員が必要である。"
+      ],
+      [
+        "An announcement creates a task that must be carried out on the ground.",
+        "発表は地上で行わなければならないタスクを生成する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "年中運営とは，行政的・運営的な取り組みを指す。 嵐の中でも交通の中断を保証することはできない。 それは発表の傍らに保持するための短い限界です。 パスの下では再びタスクが変わる。 雪は急峻な谷壁に道を譲り、道路は岩石と動く水の間の空間を交渉し始める。 頂上を越えることで １つの質問に答えた また，道路の構造上の問題点を明らかにした。",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Year-round operation describes an administrative and operational commitment.",
+        "年中運営とは，行政的・運営的な取り組みを指す。"
+      ],
+      [
+        "It cannot guarantee uninterrupted traffic through every storm.",
+        "嵐の中でも交通の中断を保証することはできない。"
+      ],
+      [
+        "That is the short limit to keep beside the announcement.",
+        "それは発表の傍らに保持するための短い限界です。"
+      ],
+      [
+        "Below the pass, the task changes again.",
+        "パスの下では再びタスクが変わる。"
+      ],
+      [
+        "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+        "雪は急峻な谷壁に道を譲り、道路は岩石と動く水の間の空間を交渉し始める。"
+      ],
+      [
+        "Getting over the crest has answered one question.",
+        "頂上を越えることで １つの質問に答えた"
+      ],
+      [
+        "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+        "また，道路の構造上の問題点を明らかにした。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "川が谷底を占めている。 急な斜面がその両側を占める。 道路はそれらの間の位置を見つけなければならない。 高いところから見ると、岩に沿った細いスクラッチのように見えるかもしれない。 道路レベルでは，そのスクラッチは曲線，橋梁，支保構造，排水に関する決定の一連である。 川から遠ざければ 斜面を切る必要があるかもしれない 川に向かって移動すると 侵食される可能性がある 各選択は同じ舗装帯を支えるために必要な作業を変えた。",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A river occupies the bottom of the valley.",
+        "川が谷底を占めている。"
+      ],
+      [
+        "Steep slopes occupy its sides.",
+        "急な斜面がその両側を占める。"
+      ],
+      [
+        "The road must find a position between them.",
+        "道路はそれらの間の位置を見つけなければならない。"
+      ],
+      [
+        "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+        "高いところから見ると、岩に沿った細いスクラッチのように見えるかもしれない。"
+      ],
+      [
+        "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+        "道路レベルでは，そのスクラッチは曲線，橋梁，支保構造，排水に関する決定の一連である。"
+      ],
+      [
+        "Move it away from the river and you may have to cut into the slope.",
+        "川から遠ざければ 斜面を切る必要があるかもしれない"
+      ],
+      [
+        "Move it towards the river and you may expose it to erosion.",
+        "川に向かって移動すると 侵食される可能性がある"
+      ],
+      [
+        "Each choice changes the work needed to support the same strip of pavement.",
+        "各選択は同じ舗装帯を支えるために必要な作業を変えた。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "保護された保守区域の隣に排水開口を想像する。 水は道路の表面を通る代わりに道路の下を流れる。 雨水と融解水はどこかへ行く必要があり，その流れを妨げると交通を支える構造物が損傷する。 カルバートは制御された通路を提供する。 小さな構造は大きな責任を負う。 長い山道を越えて、有名なトンネルと並んで、誰も止まって写真を撮らない場合でも、その状態は重要である。",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a drainage opening beside a protected maintenance area.",
+        "保護された保守区域の隣に排水開口を想像する。"
+      ],
+      [
+        "Water passes beneath the road instead of across its surface.",
+        "水は道路の表面を通る代わりに道路の下を流れる。"
+      ],
+      [
+        "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+        "雨水と融解水はどこかへ行く必要があり，その流れを妨げると交通を支える構造物が損傷する。"
+      ],
+      [
+        "A culvert provides a controlled passage.",
+        "カルバートは制御された通路を提供する。"
+      ],
+      [
+        "Small structures carry large responsibilities.",
+        "小さな構造は大きな責任を負う。"
+      ],
+      [
+        "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+        "長い山道を越えて、有名なトンネルと並んで、誰も止まって写真を撮らない場合でも、その状態は重要である。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "目を上げて 緩い岩石は上部から経路に到達し，川は下部から支えを攻撃する。 技術者は地盤を研究し，配置を選び，特定の場所に適した保護対策を行う。 メンテナンスクルーが検査・清掃・修理を行う。 運転者はその結果を開けた道路，狭い道路，あるいは一時的に利用できない道路として経験する。 海運顧客は，時間通りに到着したり，新しい計画を必要とするような配達としてそれを経験する。 地質学的過程は非常に直接的な結果の連鎖を通して商業的スケジュールの一部となる。",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Now look upwards.",
+        "目を上げて"
+      ],
+      [
+        "Loose rock can reach the route from above, while a river can attack its support from below.",
+        "緩い岩石は上部から経路に到達し，川は下部から支えを攻撃する。"
+      ],
+      [
+        "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+        "技術者は地盤を研究し，配置を選び，特定の場所に適した保護対策を行う。"
+      ],
+      [
+        "Maintenance crews inspect, clear, and repair.",
+        "メンテナンスクルーが検査・清掃・修理を行う。"
+      ],
+      [
+        "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+        "運転者はその結果を開けた道路，狭い道路，あるいは一時的に利用できない道路として経験する。"
+      ],
+      [
+        "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+        "海運顧客は，時間通りに到着したり，新しい計画を必要とするような配達としてそれを経験する。"
+      ],
+      [
+        "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+        "地質学的過程は非常に直接的な結果の連鎖を通して商業的スケジュールの一部となる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "高速道路に沿ったすべての斜面を解決するための単一の補強壁やトンネル設計はない。 特定の地盤条件は特定の評価を必要とする。 これらの設計を自分たちで解決するふりをせずに，より広い点が見える。 ルートの構築は水，岩石，天候との継続的な関係を作り出す。 アッタバードで、3人は通常のクリアランスが逆転できない規模で経路を変更した。 湖に戻り 山の斜面に 5つの開口部がある",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "No single retaining wall or tunnel design resolves every slope along the highway.",
+        "高速道路に沿ったすべての斜面を解決するための単一の補強壁やトンネル設計はない。"
+      ],
+      [
+        "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+        "特定の地盤条件は特定の評価を必要とする。"
+      ],
+      [
+        "The broader point is visible without pretending to solve those designs ourselves.",
+        "これらの設計を自分たちで解決するふりをせずに，より広い点が見える。"
+      ],
+      [
+        "Building the route creates a continuing relationship with water, rock, and weather.",
+        "ルートの構築は水，岩石，天候との継続的な関係を作り出す。"
+      ],
+      [
+        "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+        "アッタバードで、3人は通常のクリアランスが逆転できない規模で経路を変更した。"
+      ],
+      [
+        "That takes us back to the lake, and to five openings cut into the mountainside.",
+        "湖に戻り 山の斜面に 5つの開口部がある"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "二千十五年九月、五つのトンネルを含む二十四キロメートルの新しい道路が、アッタバードで途切れた交通を回復させました。 湖は残った。 道は別の道を見つけた。 技術者は災害によって変化した谷の隣の山麓を通る新しい交通線に交通を配置した。 この区別は，既存の景観に接続を適応させるという成果を説明する。 主要な輸送回廊は，新規建設と同様に改修を通じて成長している。",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+        "二千十五年九月、五つのトンネルを含む二十四キロメートルの新しい道路が、アッタバードで途切れた交通を回復させました。"
+      ],
+      [
+        "The lake remained.",
+        "湖は残った。"
+      ],
+      [
+        "The road found another way.",
+        "道は別の道を見つけた。"
+      ],
+      [
+        "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+        "技術者は災害によって変化した谷の隣の山麓を通る新しい交通線に交通を配置した。"
+      ],
+      [
+        "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+        "この区別は，既存の景観に接続を適応させるという成果を説明する。"
+      ],
+      [
+        "Major transport corridors grow through rebuilding as well as new construction.",
+        "主要な輸送回廊は，新規建設と同様に改修を通じて成長している。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "移動中の車で トンネルに入るなんて 明るい日光が照らされた室内となる。 このルートは岩を通って線を保ち、その後は開けた湖岸に戻る。 外から見ると，門は二つの環境の会合を示している。 道路トンネルの内部には，設計に適合した安定した開口部，排水，適切な道路，運転規定が必要である。 走行面は旅行者が触れる部分のみである。 多くのエンジニアリングは，その利用可能な空間を長期間利用可能に保つために存在する。",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine entering one of those tunnels in a moving vehicle.",
+        "移動中の車で トンネルに入るなんて"
+      ],
+      [
+        "Bright daylight becomes an illuminated interior.",
+        "明るい日光が照らされた室内となる。"
+      ],
+      [
+        "The route holds a line through rock, then returns you to the open lake shore.",
+        "このルートは岩を通って線を保ち、その後は開けた湖岸に戻る。"
+      ],
+      [
+        "From outside, the portal marks a meeting between two environments.",
+        "外から見ると，門は二つの環境の会合を示している。"
+      ],
+      [
+        "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+        "道路トンネルの内部には，設計に適合した安定した開口部，排水，適切な道路，運転規定が必要である。"
+      ],
+      [
+        "The driving surface is only the part the traveller touches.",
+        "走行面は旅行者が触れる部分のみである。"
+      ],
+      [
+        "Much of the engineering exists to keep that usable space available over time.",
+        "多くのエンジニアリングは，その利用可能な空間を長期間利用可能に保つために存在する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "橋梁とトンネルもアライメントの異なる部分を解く。 １つはギャップを横切り，もう１つは障壁を通過する。 これらの間には，より短い開口部が周辺道路に安全に接続されなければならない。 すべての単語が次の単語と まさに正しい場所で 出会う文を作ろう 欠けたリンクは意味を破壊する。 貨物路線においては，欠けている接続が旅を中断させる。 そのため，復元の成功は，掘削した岩石の全長や舗装した路面の長さ以上に重要である。",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A bridge and a tunnel also solve different pieces of the alignment.",
+        "橋梁とトンネルもアライメントの異なる部分を解く。"
+      ],
+      [
+        "One spans a gap; the other passes through a barrier.",
+        "１つはギャップを横切り，もう１つは障壁を通過する。"
+      ],
+      [
+        "Between them, shorter open sections must still connect safely to the surrounding road.",
+        "これらの間には，より短い開口部が周辺道路に安全に接続されなければならない。"
+      ],
+      [
+        "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+        "すべての単語が次の単語と まさに正しい場所で 出会う文を作ろう"
+      ],
+      [
+        "A missing link breaks the meaning.",
+        "欠けたリンクは意味を破壊する。"
+      ],
+      [
+        "On a freight route, a missing connection breaks the journey.",
+        "貨物路線においては，欠けている接続が旅を中断させる。"
+      ],
+      [
+        "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+        "そのため，復元の成功は，掘削した岩石の全長や舗装した路面の長さ以上に重要である。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "５つのトンネルはこの位置における完全な応答を示した。 これらの存在は，すべての長期的な回廊提案を完成した施設に変えるわけではない。 中国‐パキスタン経済回廊は，異なる年代，目的，完成状態のプロジェクトを集めている。 正確に説明するには、こうした事業の段階を区別する必要があります。 我々の船の後ろに湖がある 次のステージは より広い国に開かれる この道路は，山間部を通る劇的な通路よりも多くのものに依存するネットワークに出会うことになる。",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The five tunnels demonstrate a completed response at this location.",
+        "５つのトンネルはこの位置における完全な応答を示した。"
+      ],
+      [
+        "Their existence does not turn every long-term corridor proposal into a completed facility.",
+        "これらの存在は，すべての長期的な回廊提案を完成した施設に変えるわけではない。"
+      ],
+      [
+        "The China–Pakistan Economic Corridor brings together projects of different ages, purposes, and states of completion.",
+        "中国‐パキスタン経済回廊は，異なる年代，目的，完成状態のプロジェクトを集めている。"
+      ],
+      [
+        "A sound account keeps those categories visible.",
+        "正確に説明するには、こうした事業の段階を区別する必要があります。"
+      ],
+      [
+        "With the lake behind our shipment, the next stage opens into a wider country.",
+        "我々の船の後ろに湖がある 次のステージは より広い国に開かれる"
+      ],
+      [
+        "The road is about to meet a network whose usefulness depends on much more than one dramatic passage through the mountains.",
+        "この道路は，山間部を通る劇的な通路よりも多くのものに依存するネットワークに出会うことになる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "平原では視覚的スケールが変化する。 より広い道路とより近い集落はより多くの貨物連絡を生み出す。 完成した回廊プロジェクトの一つは、392キロメートルにリストされているムルタン・スッカール高速道路である。 もう一つは北にあるハヴェリアン・タコット改良である。 これらはより大きなネットワーク内の異なるリンクである。 彼らは全ての輸送を 同じ経路に従わせない 荷物が選択する経路は，その出発点，目的地，利用可能な接続，および移動時に適用される条件に依存する。",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "On the plains, the visual scale changes.",
+        "平原では視覚的スケールが変化する。"
+      ],
+      [
+        "Broader roads and closer settlements create more freight connections.",
+        "より広い道路とより近い集落はより多くの貨物連絡を生み出す。"
+      ],
+      [
+        "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+        "完成した回廊プロジェクトの一つは、392キロメートルにリストされているムルタン・スッカール高速道路である。"
+      ],
+      [
+        "Another is the Havelian–Thakot improvement farther north.",
+        "もう一つは北にあるハヴェリアン・タコット改良である。"
+      ],
+      [
+        "These are different links within a larger network.",
+        "これらはより大きなネットワーク内の異なるリンクである。"
+      ],
+      [
+        "They do not make every shipment follow one identical itinerary.",
+        "彼らは全ての輸送を 同じ経路に従わせない"
+      ],
+      [
+        "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+        "荷物が選択する経路は，その出発点，目的地，利用可能な接続，および移動時に適用される条件に依存する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "コンテナに従って 安全な貨物倉庫へ 作業者は荷物の書類を確認し，他の車両は操作エリアの外で待っている。 荷物は保管が必要かもしれない 別のトレーラーか 次の段階の準備が必要かもしれない これらはサービスや仕事の機会であるが，時間とコストも消費する。 信頼できるヤード，通信，燃料，電力が商業システムの一部として道路機能を支援する。 支援サービスが移動に追従できると，舗装された接続はより有用になる。",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Follow our illustrative container into a secure freight yard.",
+        "コンテナに従って 安全な貨物倉庫へ"
+      ],
+      [
+        "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+        "作業者は荷物の書類を確認し，他の車両は操作エリアの外で待っている。"
+      ],
+      [
+        "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+        "荷物は保管が必要かもしれない 別のトレーラーか 次の段階の準備が必要かもしれない"
+      ],
+      [
+        "These are opportunities for services and jobs, but they also consume time and money.",
+        "これらはサービスや仕事の機会であるが，時間とコストも消費する。"
+      ],
+      [
+        "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+        "信頼できるヤード，通信，燃料，電力が商業システムの一部として道路機能を支援する。"
+      ],
+      [
+        "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+        "支援サービスが移動に追従できると，舗装された接続はより有用になる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "完成した回廊リンクには８２０ｋｍの光ファイバプロジェクトも含まれている。 その荷物は情報である：異なる接続を通して物理的な商品と共に移動するオーダー，スケジュール，文書。 交通，通信，エネルギー，産業は互いに依存している。 リンクは協力しなければならない。 工場には電力と顧客が必要であり，輸送には両端の調整が必要である。",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+        "完成した回廊リンクには８２０ｋｍの光ファイバプロジェクトも含まれている。"
+      ],
+      [
+        "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+        "その荷物は情報である：異なる接続を通して物理的な商品と共に移動するオーダー，スケジュール，文書。"
+      ],
+      [
+        "Transport, communications, energy, and industry depend on one another.",
+        "交通，通信，エネルギー，産業は互いに依存している。"
+      ],
+      [
+        "The links have to cooperate.",
+        "リンクは協力しなければならない。"
+      ],
+      [
+        "A factory needs power and customers; a shipment needs arrangements at both ends.",
+        "工場には電力と顧客が必要であり，輸送には両端の調整が必要である。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "また、公式プロジェクトリストでは完成したプロジェクトと準備中のプロジェクトを区別している。 パキスタンの主な鉄道路線の提案された更新は，パキスタン内の特定の経路を持つ別の事業である。 クンジェラブを横断する完成した鉄道として提示すべきではない。 この区別は，野心的な地図が，既存のサービスに対する要求となるのを静かに防いでいる。 実際に利用可能なリンクを利用して，我々のコンテナは海岸に向かって進む。 水辺では，もう一つの重要な区別が待ち受けている：港を持つことと，繁忙な船舶サービスを持つことは，異なる成果である。",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The official project list also distinguishes completed work from projects still in preparation.",
+        "また、公式プロジェクトリストでは完成したプロジェクトと準備中のプロジェクトを区別している。"
+      ],
+      [
+        "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+        "パキスタンの主な鉄道路線の提案された更新は，パキスタン内の特定の経路を持つ別の事業である。"
+      ],
+      [
+        "It should not be presented as a finished railway across Khunjerab.",
+        "クンジェラブを横断する完成した鉄道として提示すべきではない。"
+      ],
+      [
+        "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+        "この区別は，野心的な地図が，既存のサービスに対する要求となるのを静かに防いでいる。"
+      ],
+      [
+        "Our container continues towards the coast using the links actually available to it.",
+        "実際に利用可能なリンクを利用して，我々のコンテナは海岸に向かって進む。"
+      ],
+      [
+        "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+        "水辺では，もう一つの重要な区別が待ち受けている：港を持つことと，繁忙な船舶サービスを持つことは，異なる成果である。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "グワダルの港湾当局は約600メートルの埠頭に沿って3つの多目的泊地をリストアップしている。 アラビア海から近づいてくる船を想像してみて 適切な水路，十分な水が下にある，回転と停泊のためのスペースが必要である。 その後，荷物の取り扱いとその後の輸送が必要となる。 海岸線が位置を示す。 実際の船舶とその荷物の動きを調整する装置と人員を通して，サービスを構築しなければならない。",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+        "グワダルの港湾当局は約600メートルの埠頭に沿って3つの多目的泊地をリストアップしている。"
+      ],
+      [
+        "Imagine a ship approaching from the Arabian Sea.",
+        "アラビア海から近づいてくる船を想像してみて"
+      ],
+      [
+        "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+        "適切な水路，十分な水が下にある，回転と停泊のためのスペースが必要である。"
+      ],
+      [
+        "Its cargo then needs handling and onward transport.",
+        "その後，荷物の取り扱いとその後の輸送が必要となる。"
+      ],
+      [
+        "The coastline supplies a position.",
+        "海岸線が位置を示す。"
+      ],
+      [
+        "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+        "実際の船舶とその荷物の動きを調整する装置と人員を通して，サービスを構築しなければならない。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "コンテナが陸地に到達するまで追跡する。 クレーンがコンテナを待機中のトレーラーに載せます。 トラックはクレーンで終了するのではなく，港湾接続に向かう。 二千二十二年六月に開通した十九キロメートルのイーストベイ高速道路は、グワダル港と自由貿易区を沿岸の道路網へ結びます。 港湾と道路の間で貨物がどのように移動するかという実用的な問題に取り組んでいる。 長い国際回廊であっても，その最終的な地域接続の質に依存する。",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Follow a container as it reaches land.",
+        "コンテナが陸地に到達するまで追跡する。"
+      ],
+      [
+        "A lift places it on a waiting trailer.",
+        "クレーンがコンテナを待機中のトレーラーに載せます。"
+      ],
+      [
+        "The truck heads for the port connection rather than ending its journey at the crane.",
+        "トラックはクレーンで終了するのではなく，港湾接続に向かう。"
+      ],
+      [
+        "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+        "二千二十二年六月に開通した十九キロメートルのイーストベイ高速道路は、グワダル港と自由貿易区を沿岸の道路網へ結びます。"
+      ],
+      [
+        "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+        "港湾と道路の間で貨物がどのように移動するかという実用的な問題に取り組んでいる。"
+      ],
+      [
+        "Even a long international corridor can depend on the quality of its final local connection.",
+        "長い国際回廊であっても，その最終的な地域接続の質に依存する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "それから容器から離れて普通の水道水に移動する。 グワダルはまた、人々が暮らし、働く場所でもある。 水供給，電力，訓練，アクセス，既存の生活に対する影響は新しいインフラと同じ会計に属する。 公式の事業記録には、二千二十三年十二月に開所した海水淡水化施設が載っています。他の水関連事業は、それぞれ異なる段階にあります。 完成したプラントに名前を付けることは有用である。 また、日常生活を維持するのに十分な程度に供給が必要な人々や職場に届くかどうかを問うこともある。",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Then move away from the containers to an ordinary water tap.",
+        "それから容器から離れて普通の水道水に移動する。"
+      ],
+      [
+        "Gwadar is also a place where people live and work.",
+        "グワダルはまた、人々が暮らし、働く場所でもある。"
+      ],
+      [
+        "Water supply, electricity, training, access, and the effects on existing livelihoods belong in the same account as new infrastructure.",
+        "水供給，電力，訓練，アクセス，既存の生活に対する影響は新しいインフラと同じ会計に属する。"
+      ],
+      [
+        "The official corridor record lists a desalination plant inaugurated in December two thousand twenty-three, while other water projects appear in different stages.",
+        "公式の事業記録には、二千二十三年十二月に開所した海水淡水化施設が載っています。他の水関連事業は、それぞれ異なる段階にあります。"
+      ],
+      [
+        "Naming a completed plant is useful.",
+        "完成したプラントに名前を付けることは有用である。"
+      ],
+      [
+        "So is asking whether supply reaches the people and workplaces that need it, consistently enough to support daily life.",
+        "また、日常生活を維持するのに十分な程度に供給が必要な人々や職場に届くかどうかを問うこともある。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "マスタープランは期待される未来を描き，開業は特定のマイルストーンを記録し，継続的なサービスはそれ自身の証拠を必要とする。 港湾と都市を判断するとき，これらは別々に保たなければならない。 空港やフリーゾーンはさらなる可能性をもたらすが，我々の輸送には依然として顧客に適した輸送連絡が必要である。 クレーンはボックスを埠頭に置くことができる。 内容に対する需要を生み出せない。 山と高速道路の後に残る最も難しい障害物は、全く劇的な形を持たないかもしれない。 航海スケジュールに空白があるかもしれない。",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+        "マスタープランは期待される未来を描き，開業は特定のマイルストーンを記録し，継続的なサービスはそれ自身の証拠を必要とする。"
+      ],
+      [
+        "These should remain separate when judging the port and city.",
+        "港湾と都市を判断するとき，これらは別々に保たなければならない。"
+      ],
+      [
+        "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+        "空港やフリーゾーンはさらなる可能性をもたらすが，我々の輸送には依然として顧客に適した輸送連絡が必要である。"
+      ],
+      [
+        "The crane can put a box on a quay.",
+        "クレーンはボックスを埠頭に置くことができる。"
+      ],
+      [
+        "It cannot create demand for the contents.",
+        "内容に対する需要を生み出せない。"
+      ],
+      [
+        "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+        "山と高速道路の後に残る最も難しい障害物は、全く劇的な形を持たないかもしれない。"
+      ],
+      [
+        "It may be an empty space on a sailing schedule.",
+        "航海スケジュールに空白があるかもしれない。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "２つの同一のコンテナは非常に異なる輸送経済性を持つことができる。 １つは比較的軽い価値のある商品を運ぶもので，もう１つは重い安価な商品を運ぶものである。 同じ都市から異なるルートを選ぶこともある。 負荷は答えを変える。 期限，返品荷重，新しい目的地は計算を再び変更する。 有用な回廊は顧客を繰り返し引きつける。 成功とは，１台の車両が旅を完了するよりも，買う価値のある完全なサービスを見つける十分な企業を意味する。",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Two identical containers can have very different transport economics.",
+        "２つの同一のコンテナは非常に異なる輸送経済性を持つことができる。"
+      ],
+      [
+        "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+        "１つは比較的軽い価値のある商品を運ぶもので，もう１つは重い安価な商品を運ぶものである。"
+      ],
+      [
+        "Their owners may choose different routes from the same city.",
+        "同じ都市から異なるルートを選ぶこともある。"
+      ],
+      [
+        "The load changes the answer.",
+        "負荷は答えを変える。"
+      ],
+      [
+        "A deadline, a return load, or a new destination changes the calculation again.",
+        "期限，返品荷重，新しい目的地は計算を再び変更する。"
+      ],
+      [
+        "A useful corridor attracts customers repeatedly.",
+        "有用な回廊は顧客を繰り返し引きつける。"
+      ],
+      [
+        "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+        "成功とは，１台の車両が旅を完了するよりも，買う価値のある完全なサービスを見つける十分な企業を意味する。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "ディスペンサーが２つの実際のオファーを比較していると想像してください。 １つのルートはより長い距離を持つが，予測可能な接続である。 もう一つは短く見えるが，転換点での不確実な待ち時間を含んでいる。 紙上の安い選択は，荷物が次の出発を見逃すと高価になる。 貯蔵，追加の取り扱い，受取工場での遅延は結果を変える。 この例では回廊に対するユニバーサル価格を計算しない。 公平な比較は，あるルートを明らかな勝者と宣言する前に何を問うべきかを説明した。",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a dispatcher comparing two actual offers.",
+        "ディスペンサーが２つの実際のオファーを比較していると想像してください。"
+      ],
+      [
+        "One route has a longer distance but a predictable connection.",
+        "１つのルートはより長い距離を持つが，予測可能な接続である。"
+      ],
+      [
+        "Another looks shorter but includes uncertain waiting at a transfer point.",
+        "もう一つは短く見えるが，転換点での不確実な待ち時間を含んでいる。"
+      ],
+      [
+        "The cheaper choice on paper can become expensive if the load misses its next departure.",
+        "紙上の安い選択は，荷物が次の出発を見逃すと高価になる。"
+      ],
+      [
+        "Storage, additional handling, and delays at the receiving factory can change the result.",
+        "貯蔵，追加の取り扱い，受取工場での遅延は結果を変える。"
+      ],
+      [
+        "This example does not calculate a universal price for the corridor.",
+        "この例では回廊に対するユニバーサル価格を計算しない。"
+      ],
+      [
+        "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+        "公平な比較は，あるルートを明らかな勝者と宣言する前に何を問うべきかを説明した。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "石油輸送を見ると、大量の貨物を運ぶ難しさがよく分かります。 タンカーは巨大な荷物を運ぶ。 道路輸送は車両，搬送，貯蔵，山間移動が必要である。 高速道路のみでは，特別に建設されたパイプラインのような連続的な流れを提供できない。 海洋バイパスについての主張は，実際の輸送設備とその運用能力を同定する必要がある。 この回廊は特定の貿易，サービスおよび接続を通じて地域的価値を持つことができるが，遠距離海上移動の大部分は他のルートに依存し続けている。",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Oil makes the scale problem especially clear.",
+        "石油輸送を見ると、大量の貨物を運ぶ難しさがよく分かります。"
+      ],
+      [
+        "A tanker moves an enormous load.",
+        "タンカーは巨大な荷物を運ぶ。"
+      ],
+      [
+        "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+        "道路輸送は車両，搬送，貯蔵，山間移動が必要である。"
+      ],
+      [
+        "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+        "高速道路のみでは，特別に建設されたパイプラインのような連続的な流れを提供できない。"
+      ],
+      [
+        "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+        "海洋バイパスについての主張は，実際の輸送設備とその運用能力を同定する必要がある。"
+      ],
+      [
+        "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+        "この回廊は特定の貿易，サービスおよび接続を通じて地域的価値を持つことができるが，遠距離海上移動の大部分は他のルートに依存し続けている。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "具体的な節約には，比較可能な出発点，目的地，貨物，サービスレベル，および現在のコストが必要である。 これらの条件がなければ，衝撃的な距離の対は，すべての発送に対して答えを決めることができない。 物理的な旅行が確立するのは，連結された可能性と制約の集合である。 工事は難易度の高い地形を通して接続を開通させた。 顧客はまだそれらをどのように使用するかを決めなければならない。 水の下の最初の道路に戻って ここに連れてきた質問に答えよう",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
+        "具体的な節約には，比較可能な出発点，目的地，貨物，サービスレベル，および現在のコストが必要である。"
+      ],
+      [
+        "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
+        "これらの条件がなければ，衝撃的な距離の対は，すべての発送に対して答えを決めることができない。"
+      ],
+      [
+        "What the physical journey does establish is a set of linked possibilities and constraints.",
+        "物理的な旅行が確立するのは，連結された可能性と制約の集合である。"
+      ],
+      [
+        "The engineering has opened connections through difficult terrain.",
+        "工事は難易度の高い地形を通して接続を開通させた。"
+      ],
+      [
+        "Customers must still decide how to use them.",
+        "顧客はまだそれらをどのように使用するかを決めなければならない。"
+      ],
+      [
+        "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
+        "水の下の最初の道路に戻って ここに連れてきた質問に答えよう"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "アッタバードの浸水した道路は，地理的に断絶した連絡を示すため，今でも強いイメージである。 湖の上では，代替ルートが協調した工学がどのように復元できるかを示している。 旅の全体像を拡大する 我々の輸送には高地への道路，機能する国境，利用可能な谷間のリンク，パキスタンを横断するサービス，沿岸の接続，港の整備が必要である。 それぞれの部分は他の部分が提供できないものを提供する。 回廊の有用性は，それに沿った最も壮観な構造よりも，全体の旅行から生じる。",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The drowned road at Attabad is still a powerful image because it shows a connection that geography interrupted.",
+        "アッタバードの浸水した道路は，地理的に断絶した連絡を示すため，今でも強いイメージである。"
+      ],
+      [
+        "Above the lake, the replacement route shows what coordinated engineering can restore.",
+        "湖の上では，代替ルートが協調した工学がどのように復元できるかを示している。"
+      ],
+      [
+        "Expand the view to the whole journey.",
+        "旅の全体像を拡大する"
+      ],
+      [
+        "Our shipment has needed a road into the high country, a functioning border, usable valley links, services across Pakistan, a coastal connection, and arrangements at the port.",
+        "我々の輸送には高地への道路，機能する国境，利用可能な谷間のリンク，パキスタンを横断するサービス，沿岸の接続，港の整備が必要である。"
+      ],
+      [
+        "Each part contributes something the others cannot supply.",
+        "それぞれの部分は他の部分が提供できないものを提供する。"
+      ],
+      [
+        "The corridor's usefulness emerges from the complete journey, rather than from the most spectacular structure along it.",
+        "回廊の有用性は，それに沿った最も壮観な構造よりも，全体の旅行から生じる。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "なぜ海に向かって 山を越えて行くのか？ 特定の場所や特定の移動に対して別のアクセス方向を提供し，その経路上のコミュニティやビジネスにも役立つ。 輸送が利益をもたらすかどうかは，利用可能なフルサービスに依存する。 プロジェクトはそのようなサービスを構築する機会を提供する。 道路を維持し，都市を供給し，交差点を運営し，貨物を取り扱い，次の注文で戻ってくる顧客を見つける必要性を取り除かない。",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "So why take a route through these mountains towards the ocean?",
+        "なぜ海に向かって 山を越えて行くのか？"
+      ],
+      [
+        "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+        "特定の場所や特定の移動に対して別のアクセス方向を提供し，その経路上のコミュニティやビジネスにも役立つ。"
+      ],
+      [
+        "Whether a shipment benefits depends on the full service available to it.",
+        "輸送が利益をもたらすかどうかは，利用可能なフルサービスに依存する。"
+      ],
+      [
+        "The projects provide opportunities to build that service.",
+        "プロジェクトはそのようなサービスを構築する機会を提供する。"
+      ],
+      [
+        "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+        "道路を維持し，都市を供給し，交差点を運営し，貨物を取り扱い，次の注文で戻ってくる顧客を見つける必要性を取り除かない。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "運転手が長い一日の終わりに 同じ締め付けをチェックしていると想像してください。 どこで止まるか、誰に連絡するか、いつ進むかという大路線は日常的な決断となっている。 もっと南では、別の労働者が泊地を準備したり、コンテナの移動をチェックしたりしている。 彼らの任務は一致しなければならない。 信頼性は繰り返しによって構築される。 これが開幕式が始めることができるが、終わらせることができないことである： 難しい旅を十分に信頼できるものにし、見知らぬ人々がその周りで仕事を組織化できるようにする。",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine the driver checking the same fastening at the end of a long day.",
+        "運転手が長い一日の終わりに 同じ締め付けをチェックしていると想像してください。"
+      ],
+      [
+        "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+        "どこで止まるか、誰に連絡するか、いつ進むかという大路線は日常的な決断となっている。"
+      ],
+      [
+        "Farther south, another worker prepares a berth or checks a container movement.",
+        "もっと南では、別の労働者が泊地を準備したり、コンテナの移動をチェックしたりしている。"
+      ],
+      [
+        "Their tasks must meet.",
+        "彼らの任務は一致しなければならない。"
+      ],
+      [
+        "Reliability is built through repetition.",
+        "信頼性は繰り返しによって構築される。"
+      ],
+      [
+        "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+        "これが開幕式が始めることができるが、終わらせることができないことである： 難しい旅を十分に信頼できるものにし、見知らぬ人々がその周りで仕事を組織化できるようにする。"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "重要な道路連絡，アッタバードでの通路の修復，完成した回廊プロジェクト，実際の施設を備えた港を支持する証拠がある。 また，なぜ距離だけでは海上貿易の普遍的な代替を確立できないのかを示した。 商業的成功は，継続的なサービスと繰り返しの需要を通して証明されなければならない。 トラックがトンネルを出るとき、ターコイズ湖は道の脇に戻ってくる。 エンジニアリングは別の旅を可能にした。 最も強い疑問は単純だ。 どのような旅行が この接続を開ける価値を持つでしょうか？",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+        "重要な道路連絡，アッタバードでの通路の修復，完成した回廊プロジェクト，実際の施設を備えた港を支持する証拠がある。"
+      ],
+      [
+        "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+        "また，なぜ距離だけでは海上貿易の普遍的な代替を確立できないのかを示した。"
+      ],
+      [
+        "Commercial success must be demonstrated through continuing service and repeat demand.",
+        "商業的成功は，継続的なサービスと繰り返しの需要を通して証明されなければならない。"
+      ],
+      [
+        "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+        "トラックがトンネルを出るとき、ターコイズ湖は道の脇に戻ってくる。"
+      ],
+      [
+        "Engineering has made another journey possible.",
+        "エンジニアリングは別の旅を可能にした。"
+      ],
+      [
+        "The strongest remaining question is simple.",
+        "最も強い疑問は単純だ。"
+      ],
+      [
+        "Which journeys will make this connection worth keeping open?",
+        "どのような旅行が この接続を開ける価値を持つでしょうか？"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  }
+]

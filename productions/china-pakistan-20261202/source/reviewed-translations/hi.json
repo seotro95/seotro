@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "एक काले रंग की पट्टी टर्की के पानी के नीचे गायब हो जाती है। क्यों महासागर के लिए एक राजमार्ग एक झील के तल पर समाप्त हो जाएगा? यह उत्तरी पाकिस्तान में अताबाद है। इसके अलावा, ट्रक अब पहाड़ी के किनारे से कटने वाली सुरंगों में प्रवेश करते हैं। पश्चिमी चीन से अरब सागर तक एक शिपिंग का अनुसरण करें, और एक बड़ा सवाल प्रकट होता है। इस पहाड़ी मार्ग को दिन-प्रतिदिन उपयोगी बनाने के लिए क्या करना पड़ता है? उत्तर एक नदी के साथ शुरू होता है जो अचानक चलना बंद कर देती है।",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A strip of black road disappears beneath turquoise water.",
+        "एक काले रंग की पट्टी टर्की के पानी के नीचे गायब हो जाती है।"
+      ],
+      [
+        "Why would a highway to the ocean end at the bottom of a lake?",
+        "क्यों महासागर के लिए एक राजमार्ग एक झील के तल पर समाप्त हो जाएगा?"
+      ],
+      [
+        "This is Attabad, in northern Pakistan.",
+        "यह उत्तरी पाकिस्तान में अताबाद है।"
+      ],
+      [
+        "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+        "इसके अलावा, ट्रक अब पहाड़ी के किनारे से कटने वाली सुरंगों में प्रवेश करते हैं।"
+      ],
+      [
+        "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+        "पश्चिमी चीन से अरब सागर तक एक शिपिंग का अनुसरण करें, और एक बड़ा सवाल प्रकट होता है।"
+      ],
+      [
+        "What does it take to make this mountain route useful, day after day?",
+        "इस पहाड़ी मार्ग को दिन-प्रतिदिन उपयोगी बनाने के लिए क्या करना पड़ता है?"
+      ],
+      [
+        "The answer begins with a river that suddenly stopped moving.",
+        "उत्तर एक नदी के साथ शुरू होता है जो अचानक चलना बंद कर देती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "चार जनवरी दो हज़ार दस को एक भूस्खलन ने हुंजा नदी का बहाव रोक दिया। चट्टान के पीछे पानी जमा हो गया और काराकोरम राजमार्ग के हिस्से को निगल गया, जिससे पाकिस्तान और चीन के बीच एक प्रमुख संपर्क टूट गया। अवशेषों को साफ करना कभी भी पर्याप्त नहीं होगा. यह सड़क भी पानी के नीचे थी। इंजीनियरों ने अंततः एक नई पंक्तिबद्धता के साथ लिंक को पुनर्स्थापित किया, जिसमें पांच सुरंग शामिल थे। पहला आश्चर्य यही है। समुद्र तक पहुँचने के लिए सड़क को पहले पहाड़ों के बीच बनी इस झील से होकर नहीं, उसके किनारे से रास्ता बनाना पड़ता है। इसका कारण यह था कि इसका वजन कम हो गया था और इसे बदलने के लिए एक नया मार्ग ढूंढना पड़ा।",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+        "चार जनवरी दो हज़ार दस को एक भूस्खलन ने हुंजा नदी का बहाव रोक दिया।"
+      ],
+      [
+        "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+        "चट्टान के पीछे पानी जमा हो गया और काराकोरम राजमार्ग के हिस्से को निगल गया, जिससे पाकिस्तान और चीन के बीच एक प्रमुख संपर्क टूट गया।"
+      ],
+      [
+        "Clearing debris would never be enough.",
+        "अवशेषों को साफ करना कभी भी पर्याप्त नहीं होगा."
+      ],
+      [
+        "The road itself was under water.",
+        "यह सड़क भी पानी के नीचे थी।"
+      ],
+      [
+        "Engineers eventually restored the link with a new alignment that included five tunnels.",
+        "इंजीनियरों ने अंततः एक नई पंक्तिबद्धता के साथ लिंक को पुनर्स्थापित किया, जिसमें पांच सुरंग शामिल थे।"
+      ],
+      [
+        "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+        "पहला आश्चर्य यही है। समुद्र तक पहुँचने के लिए सड़क को पहले पहाड़ों के बीच बनी इस झील से होकर नहीं, उसके किनारे से रास्ता बनाना पड़ता है।"
+      ],
+      [
+        "The valley had become the obstacle, and the replacement would have to find another way through it.",
+        "इसका कारण यह था कि इसका वजन कम हो गया था और इसे बदलने के लिए एक नया मार्ग ढूंढना पड़ा।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "एक लोड ट्रक की कल्पना करें जो पानी के पास आ रहा है उस प्रतिस्थापन को खोलने से पहले. इसकी पत्तियाँ तैर नहीं सकतीं। एक नौका पार एक और स्थानांतरण जोड़ता है, एक और कतार, और एक लापता वितरण के लिए एक और मौका। दूर, एक जहाज का अपना छुट्टी का समय होता है. एक परिवहन गलियारे में वास्तव में यही होता है: अलग-अलग यात्राएं जो एक-दूसरे से सहमत होनी चाहिए। एक सुंदर सड़क समस्या का केवल एक हिस्सा हल करता है। अटाबाद में, लापता कनेक्शन ने इस निर्भरता को स्पष्ट कर दिया। एक टूटी हुई रेखा घाटी से बहुत दूर तक आंदोलनों को रोक सकती है।",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Picture a loaded truck approaching the water before that replacement opened.",
+        "एक लोड ट्रक की कल्पना करें जो पानी के पास आ रहा है उस प्रतिस्थापन को खोलने से पहले."
+      ],
+      [
+        "Its cargo cannot swim.",
+        "इसकी पत्तियाँ तैर नहीं सकतीं।"
+      ],
+      [
+        "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+        "एक नौका पार एक और स्थानांतरण जोड़ता है, एक और कतार, और एक लापता वितरण के लिए एक और मौका।"
+      ],
+      [
+        "Far away, a ship has its own departure time.",
+        "दूर, एक जहाज का अपना छुट्टी का समय होता है."
+      ],
+      [
+        "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+        "एक परिवहन गलियारे में वास्तव में यही होता है: अलग-अलग यात्राएं जो एक-दूसरे से सहमत होनी चाहिए।"
+      ],
+      [
+        "A beautiful road solves only part of the problem.",
+        "एक सुंदर सड़क समस्या का केवल एक हिस्सा हल करता है।"
+      ],
+      [
+        "At Attabad, the missing connection made that dependence visible.",
+        "अटाबाद में, लापता कनेक्शन ने इस निर्भरता को स्पष्ट कर दिया।"
+      ],
+      [
+        "One broken stretch could hold up movements far beyond the valley.",
+        "एक टूटी हुई रेखा घाटी से बहुत दूर तक आंदोलनों को रोक सकती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "इस घटना ने उन लोगों के घरों को भी नष्ट कर दिया, जिनके जीवन नवीनतम व्यापार योजनाओं से पहले ही यहां थे। इसके बाद से इस झील की लोकप्रियता इस घाटे को मिटाने के लिए नहीं है। इसकी तटरेखा अब एक व्यावहारिक इंजीनियरिंग प्रतिक्रिया का एक असाधारण दृश्य प्रदान करती है: पुराना मार्ग गायब हो जाता है, जबकि प्रतिस्थापन ठोस चट्टान के माध्यम से अपनी लाइन रखता है। इसका सफल परीक्षण किया गया है। यह साबित नहीं करता है कि भविष्य में सभी अवरोध समान रूप से प्रबंधनीय होंगे। यह समझने के लिए कि कोई इन कठिनाइयों को क्यों स्वीकार करता है, हमें एक पल के लिए पहाड़ों को छोड़ना होगा और समुद्र को देखना होगा।",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+        "इस घटना ने उन लोगों के घरों को भी नष्ट कर दिया, जिनके जीवन नवीनतम व्यापार योजनाओं से पहले ही यहां थे।"
+      ],
+      [
+        "The lake's later popularity with visitors does not erase that loss.",
+        "इसके बाद से इस झील की लोकप्रियता इस घाटे को मिटाने के लिए नहीं है।"
+      ],
+      [
+        "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+        "इसकी तटरेखा अब एक व्यावहारिक इंजीनियरिंग प्रतिक्रिया का एक असाधारण दृश्य प्रदान करती है: पुराना मार्ग गायब हो जाता है, जबकि प्रतिस्थापन ठोस चट्टान के माध्यम से अपनी लाइन रखता है।"
+      ],
+      [
+        "That successful repair is documented.",
+        "इसका सफल परीक्षण किया गया है।"
+      ],
+      [
+        "It does not prove that every future blockage will be equally manageable.",
+        "यह साबित नहीं करता है कि भविष्य में सभी अवरोध समान रूप से प्रबंधनीय होंगे।"
+      ],
+      [
+        "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+        "यह समझने के लिए कि कोई इन कठिनाइयों को क्यों स्वीकार करता है, हमें एक पल के लिए पहाड़ों को छोड़ना होगा और समुद्र को देखना होगा।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "एक कंटेनर जहाज हजारों स्टील के बक्से ले जाता है। एक ही माल को सड़क से ले जाएं और यह अलग-अलग यात्राओं की एक विशाल संख्या बन जाता है। समुद्र में, व्यस्त मार्गों को भी संकीर्ण मार्गों का सामना करना पड़ता है। मलेशियाई प्रायद्वीप और सुमात्रा के बीच, मलक्का की खाड़ी भारतीय और प्रशांत महासागरों को जोड़ती है। इसकी स्थिति मध्य पूर्व और पूर्वी एशिया के बीच व्यापार के लिए महत्वपूर्ण है। इस बाधा के वैश्विक परिणाम हैं। वैकल्पिक मार्गों को उपलब्ध रखना दूरी के साथ-साथ लचीलापन के प्रश्नों को भी उठाता है।",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A container ship carries thousands of steel boxes.",
+        "एक कंटेनर जहाज हजारों स्टील के बक्से ले जाता है।"
+      ],
+      [
+        "Move the same cargo by road and it becomes an immense number of separate trips.",
+        "एक ही माल को सड़क से ले जाएं और यह अलग-अलग यात्राओं की एक विशाल संख्या बन जाता है।"
+      ],
+      [
+        "At sea, busy routes also encounter narrow passages.",
+        "समुद्र में, व्यस्त मार्गों को भी संकीर्ण मार्गों का सामना करना पड़ता है।"
+      ],
+      [
+        "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+        "मलेशियाई प्रायद्वीप और सुमात्रा के बीच, मलक्का की खाड़ी भारतीय और प्रशांत महासागरों को जोड़ती है।"
+      ],
+      [
+        "Its position matters to trade between the Middle East and East Asia.",
+        "इसकी स्थिति मध्य पूर्व और पूर्वी एशिया के बीच व्यापार के लिए महत्वपूर्ण है।"
+      ],
+      [
+        "The bottleneck has global consequences.",
+        "इस बाधा के वैश्विक परिणाम हैं।"
+      ],
+      [
+        "Keeping alternative routes available raises questions of resilience as well as distance.",
+        "वैकल्पिक मार्गों को उपलब्ध रखना दूरी के साथ-साथ लचीलापन के प्रश्नों को भी उठाता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "चीन के पूर्वी तट पर विस्तृत बंदरगाह हैं। इसके पश्चिमी क्षेत्रों में अलग-अलग भौगोलिक स्थिति है। काश्गर से एक शिपिंग को अपने ग्राहक के लिए एक समुद्री गेटवे या अन्य भूमि नेटवर्क तक पहुंचना चाहिए। यह पाकिस्तान के अरब सागर तट पर स्थित है। लेकिन दक्षिणी रेखा का पालन करें. यह एक सीमा पार करता है, एक उच्च पास पर चढ़ता है, संकीर्ण घाटियों को पार करता है, पाकिस्तान को पार करता है और एक बंदरगाह तक पहुंचता है। प्रत्येक परिवर्तन एक नई कार्यात्मक समस्या पेश करता है।",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "China's eastern coast has extensive seaports.",
+        "चीन के पूर्वी तट पर विस्तृत बंदरगाह हैं।"
+      ],
+      [
+        "Its western regions face different geography.",
+        "इसके पश्चिमी क्षेत्रों में अलग-अलग भौगोलिक स्थिति है।"
+      ],
+      [
+        "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+        "काश्गर से एक शिपिंग को अपने ग्राहक के लिए एक समुद्री गेटवे या अन्य भूमि नेटवर्क तक पहुंचना चाहिए।"
+      ],
+      [
+        "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+        "यह पाकिस्तान के अरब सागर तट पर स्थित है।"
+      ],
+      [
+        "But follow the line south.",
+        "लेकिन दक्षिणी रेखा का पालन करें."
+      ],
+      [
+        "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+        "यह एक सीमा पार करता है, एक उच्च पास पर चढ़ता है, संकीर्ण घाटियों को पार करता है, पाकिस्तान को पार करता है और एक बंदरगाह तक पहुंचता है।"
+      ],
+      [
+        "Each change introduces another operating problem.",
+        "प्रत्येक परिवर्तन एक नई कार्यात्मक समस्या पेश करता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "अब उस कंटेनर के अंदर एक वास्तविक आदेश डालो. इसका उपयोग किसी विशेष वस्तु को एक निश्चित समय के लिए रखने के लिए किया जाता है। प्रासंगिक प्रश्न पूर्ण वितरित लागत बन जाता है: परिवहन, निपटान, कागजी कार्रवाई, भंडारण, बीमा और देरी के परिणाम। दूरी इस गणना में एक प्रविष्टि है. इसका अर्थ यह हो सकता है कि उत्तर बदल सकता है। एक मार्ग कुछ पश्चिमी चीनी शिपिंग के लिए मूल्यवान हो सकता है, बिना किसी पूर्वी चीनी बंदरगाह के पास किए गए माल के लिए सबसे अच्छा विकल्प बनने के लिए। इसकी शुरुआती दुकान और प्राप्त करने वाला ग्राहक सड़क के समान ही चित्र में हैं।",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Now put an actual order inside that container.",
+        "अब उस कंटेनर के अंदर एक वास्तविक आदेश डालो."
+      ],
+      [
+        "Perhaps the customer needs manufactured parts by a particular week.",
+        "इसका उपयोग किसी विशेष वस्तु को एक निश्चित समय के लिए रखने के लिए किया जाता है।"
+      ],
+      [
+        "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+        "प्रासंगिक प्रश्न पूर्ण वितरित लागत बन जाता है: परिवहन, निपटान, कागजी कार्रवाई, भंडारण, बीमा और देरी के परिणाम।"
+      ],
+      [
+        "Distance is one entry in that calculation.",
+        "दूरी इस गणना में एक प्रविष्टि है."
+      ],
+      [
+        "Reliability may change the answer.",
+        "इसका अर्थ यह हो सकता है कि उत्तर बदल सकता है।"
+      ],
+      [
+        "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+        "एक मार्ग कुछ पश्चिमी चीनी शिपिंग के लिए मूल्यवान हो सकता है, बिना किसी पूर्वी चीनी बंदरगाह के पास किए गए माल के लिए सबसे अच्छा विकल्प बनने के लिए।"
+      ],
+      [
+        "The starting factory and the receiving customer belong in the same picture as the road.",
+        "इसकी शुरुआती दुकान और प्राप्त करने वाला ग्राहक सड़क के समान ही चित्र में हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "इसीलिए दो दूरियों के बीच नाटकीय तुलना गलतफहमी पैदा कर सकती है। विभिन्न प्रारंभिक बिंदुओं, विभिन्न कार्गो या एक काल्पनिक पाइपलाइन से गणना की गई संख्याएं एक ही यात्रा का वर्णन नहीं करती हैं। हम भूगोल स्थापित कर सकते हैं और पूर्ण लिंक की जांच कर सकते हैं। किसी भी वस्तु के लिए एक सार्वभौमिक बचत के लिए बहुत अधिक सबूत की आवश्यकता होगी। इस प्रकार के प्रश्नों के उत्तर निम्नलिखित हैं :- किस प्रकार के कार्यों के लिये इस प्रकार के संसाधनों की आवश्यकता होती है? यह पता लगाने के लिए, हमारा शिपमेंट नक्शे को छोड़ देता है और पहले कार्यशील परिदृश्य में प्रवेश करता है, जहां सड़कें पहले से ही अन्य सड़कों से मिलती हैं।",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "This is why a dramatic comparison between two distances can mislead.",
+        "इसीलिए दो दूरियों के बीच नाटकीय तुलना गलतफहमी पैदा कर सकती है।"
+      ],
+      [
+        "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+        "विभिन्न प्रारंभिक बिंदुओं, विभिन्न कार्गो या एक काल्पनिक पाइपलाइन से गणना की गई संख्याएं एक ही यात्रा का वर्णन नहीं करती हैं।"
+      ],
+      [
+        "We can establish the geography and inspect completed links.",
+        "हम भूगोल स्थापित कर सकते हैं और पूर्ण लिंक की जांच कर सकते हैं।"
+      ],
+      [
+        "A universal saving for every shipment would require much more evidence.",
+        "किसी भी वस्तु के लिए एक सार्वभौमिक बचत के लिए बहुत अधिक सबूत की आवश्यकता होगी।"
+      ],
+      [
+        "The useful question is narrower and more interesting: which movements can this connection serve well?",
+        "इस प्रकार के प्रश्नों के उत्तर निम्नलिखित हैं :- किस प्रकार के कार्यों के लिये इस प्रकार के संसाधनों की आवश्यकता होती है?"
+      ],
+      [
+        "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+        "यह पता लगाने के लिए, हमारा शिपमेंट नक्शे को छोड़ देता है और पहले कार्यशील परिदृश्य में प्रवेश करता है, जहां सड़कें पहले से ही अन्य सड़कों से मिलती हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "चीन के पश्चिमी किनारे के पास काश्गर के बाहर एक कार्गो यार्ड की कल्पना करें। एक वयस्क ड्राइवर एक ट्रेलर फिक्सिंग की जांच करता है और कैब में लौटता है। इसका एक लक्ष्य, एक वजन और दस्तावेज़ होते हैं। इस माल को सामने रखने से सवाल ठोस हो जाता है। पहली पहाड़ी झुकने से पहले, किसी को यह तय करना होगा कि यह कैसे यात्रा करेगा, यह कहाँ रुकेगा और यह किसके हाथों में बदल सकता है। यात्रा इन व्यावहारिक निर्णयों से शुरू होती है।",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a freight yard outside Kashgar, near China's western edge.",
+        "चीन के पश्चिमी किनारे के पास काश्गर के बाहर एक कार्गो यार्ड की कल्पना करें।"
+      ],
+      [
+        "An adult driver checks a trailer fastening and returns to the cab.",
+        "एक वयस्क ड्राइवर एक ट्रेलर फिक्सिंग की जांच करता है और कैब में लौटता है।"
+      ],
+      [
+        "The load has a destination, a weight, and documents.",
+        "इसका एक लक्ष्य, एक वजन और दस्तावेज़ होते हैं।"
+      ],
+      [
+        "The cargo makes the question concrete.",
+        "इस माल को सामने रखने से सवाल ठोस हो जाता है।"
+      ],
+      [
+        "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+        "पहली पहाड़ी झुकने से पहले, किसी को यह तय करना होगा कि यह कैसे यात्रा करेगा, यह कहाँ रुकेगा और यह किसके हाथों में बदल सकता है।"
+      ],
+      [
+        "The journey begins with those practical decisions.",
+        "यात्रा इन व्यावहारिक निर्णयों से शुरू होती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "दक्षिण की ओर, सड़क ताशकुर्गन और पाकिस्तान की सीमा के पास उच्च देश की ओर जाती है। बस्तियों, चरने वाली भूमि, हल्की ढलानों और बर्फ की चोटियों ने दो बिंदुओं के बीच खाली स्थान के विचार को बदल दिया है। इन यात्रियों को भी इन यात्रियों के साथ यात्रा करने का अवसर मिलता है। सिल्क रोड ने बदलते मार्गों और रुकने के स्थानों का एक नेटवर्क बनाया। व्यापारियों को पानी, भोजन, शरण, जानवरों और रास्ते में लोगों के साथ समझौतों की आवश्यकता थी। उनकी यात्राएं स्थानीय संपर्कों की एक श्रृंखला पर निर्भर करती थीं, ठीक वैसे ही जैसे एक आधुनिक शिपिंग पैदल सतह से परे सेवाओं पर निर्भर करती है।",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+        "दक्षिण की ओर, सड़क ताशकुर्गन और पाकिस्तान की सीमा के पास उच्च देश की ओर जाती है।"
+      ],
+      [
+        "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+        "बस्तियों, चरने वाली भूमि, हल्की ढलानों और बर्फ की चोटियों ने दो बिंदुओं के बीच खाली स्थान के विचार को बदल दिया है।"
+      ],
+      [
+        "Older travellers also had to find workable passages through these landscapes.",
+        "इन यात्रियों को भी इन यात्रियों के साथ यात्रा करने का अवसर मिलता है।"
+      ],
+      [
+        "The Silk Roads formed a network of changing routes and stopping places.",
+        "सिल्क रोड ने बदलते मार्गों और रुकने के स्थानों का एक नेटवर्क बनाया।"
+      ],
+      [
+        "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+        "व्यापारियों को पानी, भोजन, शरण, जानवरों और रास्ते में लोगों के साथ समझौतों की आवश्यकता थी।"
+      ],
+      [
+        "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+        "उनकी यात्राएं स्थानीय संपर्कों की एक श्रृंखला पर निर्भर करती थीं, ठीक वैसे ही जैसे एक आधुनिक शिपिंग पैदल सतह से परे सेवाओं पर निर्भर करती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "खच्चर की पीठ पर सामान बाँधने वाला लकड़ी का ढाँचा और ट्रेलर का धातु का ताला साथ रखकर देखिए। दोनों वस्तुएँ एक प्रश्न का उत्तर देती हैं: जब वाहक चल रहा होता है तो भार कैसे जुड़ा रहता है? अब दृश्य का विस्तार करें. एक कैरेबियन अपने अगले ठहरने का स्थान ढूंढना होगा। एक ट्रक को ईंधन, एक सुरक्षित पार्किंग क्षेत्र और एक विश्वसनीय क्रॉसिंग मिलना चाहिए। यह तुलना एक बार फिर से परिवहन की समस्या को स्पष्ट करती है। यह एक आधुनिक राजमार्ग को एक विशिष्ट प्राचीन पथ के समान नहीं बनाता है। घाटियाँ हर सदी के दौरान एक अखंड मार्ग को संरक्षित किए बिना कई अवधियों में आंदोलन को चैनल कर सकती हैं।",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Put a wooden pack saddle beside a trailer fastening.",
+        "खच्चर की पीठ पर सामान बाँधने वाला लकड़ी का ढाँचा और ट्रेलर का धातु का ताला साथ रखकर देखिए।"
+      ],
+      [
+        "Both objects answer a question: how does the load stay attached while the carrier moves?",
+        "दोनों वस्तुएँ एक प्रश्न का उत्तर देती हैं: जब वाहक चल रहा होता है तो भार कैसे जुड़ा रहता है?"
+      ],
+      [
+        "Now widen the view.",
+        "अब दृश्य का विस्तार करें."
+      ],
+      [
+        "A caravan must find its next stopping place.",
+        "एक कैरेबियन अपने अगले ठहरने का स्थान ढूंढना होगा।"
+      ],
+      [
+        "A truck must find fuel, a safe parking area, and a reliable crossing.",
+        "एक ट्रक को ईंधन, एक सुरक्षित पार्किंग क्षेत्र और एक विश्वसनीय क्रॉसिंग मिलना चाहिए।"
+      ],
+      [
+        "This comparison explains a recurring transport problem.",
+        "यह तुलना एक बार फिर से परिवहन की समस्या को स्पष्ट करती है।"
+      ],
+      [
+        "It does not make a modern highway identical to a particular ancient trail.",
+        "यह एक आधुनिक राजमार्ग को एक विशिष्ट प्राचीन पथ के समान नहीं बनाता है।"
+      ],
+      [
+        "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+        "घाटियाँ हर सदी के दौरान एक अखंड मार्ग को संरक्षित किए बिना कई अवधियों में आंदोलन को चैनल कर सकती हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "ऐतिहासिक तुलना एक व्यावहारिक पाठ छोड़ती है। एक गेटवे तक पहुंचना केवल तभी उपयोगी है जब अगला चरण काम करता है। एक आधुनिक ट्रक उन आवश्यकताओं को लाता है जो एक कैरेवन के पास कभी नहीं थीं, एक्सल लोड से लेकर ईंधन आपूर्ति तक। हम यह मानने के बिना इन आवश्यकताओं का पालन कर सकते हैं कि एक आधुनिक मार्ग केवल एक प्राचीन मार्ग को दोहराता है। इसकी अपनी विशेषताएँ होती हैं। आगे चलकर यह क्षेत्र कुमाऊँ के अंतर्गत आ गया। हमारा कार्गो एक क्रॉसिंग के करीब आ रहा है जहां एक नियमित ठहराव की अधिक तैयारी की आवश्यकता होती है, और जहां संचालन नीति में परिवर्तन पूरी यात्रा के कैलेंडर को बदल सकता है।",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The historical comparison leaves a practical lesson.",
+        "ऐतिहासिक तुलना एक व्यावहारिक पाठ छोड़ती है।"
+      ],
+      [
+        "Reaching a gateway is useful only if the next stage works.",
+        "एक गेटवे तक पहुंचना केवल तभी उपयोगी है जब अगला चरण काम करता है।"
+      ],
+      [
+        "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+        "एक आधुनिक ट्रक उन आवश्यकताओं को लाता है जो एक कैरेवन के पास कभी नहीं थीं, एक्सल लोड से लेकर ईंधन आपूर्ति तक।"
+      ],
+      [
+        "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+        "हम यह मानने के बिना इन आवश्यकताओं का पालन कर सकते हैं कि एक आधुनिक मार्ग केवल एक प्राचीन मार्ग को दोहराता है।"
+      ],
+      [
+        "The ground imposes its own choices.",
+        "इसकी अपनी विशेषताएँ होती हैं।"
+      ],
+      [
+        "Ahead, the terrain rises towards Khunjerab.",
+        "आगे चलकर यह क्षेत्र कुमाऊँ के अंतर्गत आ गया।"
+      ],
+      [
+        "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+        "हमारा कार्गो एक क्रॉसिंग के करीब आ रहा है जहां एक नियमित ठहराव की अधिक तैयारी की आवश्यकता होती है, और जहां संचालन नीति में परिवर्तन पूरी यात्रा के कैलेंडर को बदल सकता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "खांजरेब में, सड़क समुद्र तल से लगभग पांच हजार मीटर की ऊंचाई पर एक सीमा पार कर जाती है। बर्फ और खुले मैदान एक ही दृश्य को घेर सकते हैं। यहाँ पार्क किए गए वाहन के बाहर कदम की कल्पना करें. हवा पतली है, हवा खुली ढलानों तक पहुंचती है और गर्म घाटी बहुत दूर लगती है। एक ट्रक ने अपना माल चोटी तक ले जाया है, लेकिन सीमा पर पहुंचना केवल एक चरण है। चालक, वाहन, दस्तावेज़, सीमा शुल्क प्रक्रियाएं और आगे की यात्रा सभी को इस उच्च गेट पर स्थितियों में फिट होना चाहिए।",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+        "खांजरेब में, सड़क समुद्र तल से लगभग पांच हजार मीटर की ऊंचाई पर एक सीमा पार कर जाती है।"
+      ],
+      [
+        "Snow and exposed ground can occupy the same view.",
+        "बर्फ और खुले मैदान एक ही दृश्य को घेर सकते हैं।"
+      ],
+      [
+        "Imagine stepping outside a parked vehicle here.",
+        "यहाँ पार्क किए गए वाहन के बाहर कदम की कल्पना करें."
+      ],
+      [
+        "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+        "हवा पतली है, हवा खुली ढलानों तक पहुंचती है और गर्म घाटी बहुत दूर लगती है।"
+      ],
+      [
+        "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+        "एक ट्रक ने अपना माल चोटी तक ले जाया है, लेकिन सीमा पर पहुंचना केवल एक चरण है।"
+      ],
+      [
+        "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+        "चालक, वाहन, दस्तावेज़, सीमा शुल्क प्रक्रियाएं और आगे की यात्रा सभी को इस उच्च गेट पर स्थितियों में फिट होना चाहिए।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "कई वर्षों तक, शीतकालीन बंद इस पारगमन की एक नियमित विशेषता थी। एक चालक के लिए एक यात्रा की योजना बनाने के लिए, कैलेंडर यह तय कर सकता है कि यह गेट उपलब्ध है या नहीं। एक आधिकारिक घोषणा ने स्थिति बदली। दिसंबर दो हज़ार चौबीस से खुनजराब सीमा चौकी को पूरे साल चालू रखने की व्यवस्था घोषित हुई। तिथि मायने रखती है. यह एक पुरानी मौसमी व्यवस्था को नई संचालन नीति से अलग करता है। शीतकालीन व्यापार के लिए एक सीमा उपलब्ध रखना, परिवहन योजनाकारों द्वारा किये जा सकने वाले प्रयासों का विस्तार करता है। यह भी ठंडे महीनों के माध्यम से आंदोलन का समर्थन करने के लिए लोगों और उपकरणों की आवश्यकता का महत्व बढ़ाता है।",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "For many years, winter closure was a regular feature of this crossing.",
+        "कई वर्षों तक, शीतकालीन बंद इस पारगमन की एक नियमित विशेषता थी।"
+      ],
+      [
+        "For a driver planning a journey, the calendar could decide whether this gate was available.",
+        "एक चालक के लिए एक यात्रा की योजना बनाने के लिए, कैलेंडर यह तय कर सकता है कि यह गेट उपलब्ध है या नहीं।"
+      ],
+      [
+        "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
+        "एक आधिकारिक घोषणा ने स्थिति बदली। दिसंबर दो हज़ार चौबीस से खुनजराब सीमा चौकी को पूरे साल चालू रखने की व्यवस्था घोषित हुई।"
+      ],
+      [
+        "The date matters.",
+        "तिथि मायने रखती है."
+      ],
+      [
+        "It distinguishes an older seasonal arrangement from the newer operating policy.",
+        "यह एक पुरानी मौसमी व्यवस्था को नई संचालन नीति से अलग करता है।"
+      ],
+      [
+        "Keeping a border available for winter trade expands what transport planners can attempt.",
+        "शीतकालीन व्यापार के लिए एक सीमा उपलब्ध रखना, परिवहन योजनाकारों द्वारा किये जा सकने वाले प्रयासों का विस्तार करता है।"
+      ],
+      [
+        "It also increases the importance of the people and equipment needed to support movement through the cold months.",
+        "यह भी ठंडे महीनों के माध्यम से आंदोलन का समर्थन करने के लिए लोगों और उपकरणों की आवश्यकता का महत्व बढ़ाता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "इस प्रकार का वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडल इसका ब्लेड कारवे से सामग्री को दूर धकेलता है, लेकिन एक साफ खंड केवल मार्ग का एक हिस्सा है। चालक अभी भी दृश्यता, उपलब्ध सेवाओं और सड़क के साथ किए गए निर्णयों पर निर्भर करते हैं। अगली बर्फबारी परीक्षा बन जाती है। इस गेट को उपलब्ध रखने के लिए बार-बार काम करने, उपकरणों और ठंडे महीनों के दौरान काम करने में सक्षम लोगों की आवश्यकता होती है। एक घोषणा एक कार्य का निर्माण करती है जिसे जमीन पर किया जाना चाहिए।",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A snow-clearing vehicle gives the policy a physical form.",
+        "इस प्रकार का वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडलीय वायुमंडल"
+      ],
+      [
+        "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+        "इसका ब्लेड कारवे से सामग्री को दूर धकेलता है, लेकिन एक साफ खंड केवल मार्ग का एक हिस्सा है।"
+      ],
+      [
+        "Drivers still depend on visibility, available services, and decisions made along the road.",
+        "चालक अभी भी दृश्यता, उपलब्ध सेवाओं और सड़क के साथ किए गए निर्णयों पर निर्भर करते हैं।"
+      ],
+      [
+        "The next snowfall becomes the test.",
+        "अगली बर्फबारी परीक्षा बन जाती है।"
+      ],
+      [
+        "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+        "इस गेट को उपलब्ध रखने के लिए बार-बार काम करने, उपकरणों और ठंडे महीनों के दौरान काम करने में सक्षम लोगों की आवश्यकता होती है।"
+      ],
+      [
+        "An announcement creates a task that must be carried out on the ground.",
+        "एक घोषणा एक कार्य का निर्माण करती है जिसे जमीन पर किया जाना चाहिए।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "इसका अर्थ होता है एक प्रशासनिक और कार्यकारी इकाई। यह हर तूफान के माध्यम से अखंड यातायात की गारंटी नहीं दे सकता है. यह घोषणा के बगल में रखने के लिए छोटी सीमा है. इसके बाद से इसकी स्थिति फिर से बदल गई है। बर्फ घाटी की ऊँची दीवारों को मार्ग देती है और सड़क चट्टान और चलने वाले पानी के बीच की जगह पर समझौता करना शुरू कर देती है। इस प्रश्न का उत्तर देने के लिए एक सूत्र दिया गया है। इसका उत्तर नहीं दिया गया है: इंजीनियर कैसे एक विश्वसनीय सड़क बना सकते हैं जब घाटी लगभग कोई अतिरिक्त जगह प्रदान नहीं करती है?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Year-round operation describes an administrative and operational commitment.",
+        "इसका अर्थ होता है एक प्रशासनिक और कार्यकारी इकाई।"
+      ],
+      [
+        "It cannot guarantee uninterrupted traffic through every storm.",
+        "यह हर तूफान के माध्यम से अखंड यातायात की गारंटी नहीं दे सकता है."
+      ],
+      [
+        "That is the short limit to keep beside the announcement.",
+        "यह घोषणा के बगल में रखने के लिए छोटी सीमा है."
+      ],
+      [
+        "Below the pass, the task changes again.",
+        "इसके बाद से इसकी स्थिति फिर से बदल गई है।"
+      ],
+      [
+        "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+        "बर्फ घाटी की ऊँची दीवारों को मार्ग देती है और सड़क चट्टान और चलने वाले पानी के बीच की जगह पर समझौता करना शुरू कर देती है।"
+      ],
+      [
+        "Getting over the crest has answered one question.",
+        "इस प्रश्न का उत्तर देने के लिए एक सूत्र दिया गया है।"
+      ],
+      [
+        "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+        "इसका उत्तर नहीं दिया गया है: इंजीनियर कैसे एक विश्वसनीय सड़क बना सकते हैं जब घाटी लगभग कोई अतिरिक्त जगह प्रदान नहीं करती है?"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "यह नदी घाटी के नीचे बहती है। इसके किनारों पर हरे-भरे पेड़ हैं। इनके बीच में एक द्वार है। इसकी एक विशेषता यह भी है कि यह चट्टान के किनारे एक छोटी सी चोटी के रूप में दिखाई देती है। सड़क स्तर पर, यह स्कैच मोड़ों, पुलों, संरक्षित संरचनाओं और जल निकासी के बारे में निर्णयों की एक श्रृंखला है। यह नदी से दूर ले जाएं और आप ढलान में कटौती करनी पड़ सकती है. इसे नदी की ओर ले जाओ और आप इसे क्षरण के लिए खुला कर सकते हैं. प्रत्येक विकल्प एक ही पक्की सड़क की पट्टी के समर्थन के लिए आवश्यक कार्य को बदलता है।",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A river occupies the bottom of the valley.",
+        "यह नदी घाटी के नीचे बहती है।"
+      ],
+      [
+        "Steep slopes occupy its sides.",
+        "इसके किनारों पर हरे-भरे पेड़ हैं।"
+      ],
+      [
+        "The road must find a position between them.",
+        "इनके बीच में एक द्वार है।"
+      ],
+      [
+        "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+        "इसकी एक विशेषता यह भी है कि यह चट्टान के किनारे एक छोटी सी चोटी के रूप में दिखाई देती है।"
+      ],
+      [
+        "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+        "सड़क स्तर पर, यह स्कैच मोड़ों, पुलों, संरक्षित संरचनाओं और जल निकासी के बारे में निर्णयों की एक श्रृंखला है।"
+      ],
+      [
+        "Move it away from the river and you may have to cut into the slope.",
+        "यह नदी से दूर ले जाएं और आप ढलान में कटौती करनी पड़ सकती है."
+      ],
+      [
+        "Move it towards the river and you may expose it to erosion.",
+        "इसे नदी की ओर ले जाओ और आप इसे क्षरण के लिए खुला कर सकते हैं."
+      ],
+      [
+        "Each choice changes the work needed to support the same strip of pavement.",
+        "प्रत्येक विकल्प एक ही पक्की सड़क की पट्टी के समर्थन के लिए आवश्यक कार्य को बदलता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "इसका निर्माण एक संरक्षित क्षेत्र के रूप में किया गया है। इसकी सतह के नीचे से पानी बहता है, न कि सतह के ऊपर से। बारिश और पिघलने वाले पानी को कहीं जाने की जरूरत होती है; उस प्रवाह को बाधित करना, परिवहन को ले जाने वाली संरचना को नुकसान पहुंचा सकता है। एक टर्मिनल एक नियंत्रित मार्ग प्रदान करता है। छोटी-छोटी संरचनाएं बड़ी-बड़ी जिम्मेदारियां उठाती हैं। एक लंबी पहाड़ी सड़क के पार, उनकी स्थिति प्रसिद्ध सुरंगों के साथ महत्वपूर्ण है, यहां तक ​​कि जब कोई भी उनकी तस्वीर लेने के लिए रुकता नहीं है।",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a drainage opening beside a protected maintenance area.",
+        "इसका निर्माण एक संरक्षित क्षेत्र के रूप में किया गया है।"
+      ],
+      [
+        "Water passes beneath the road instead of across its surface.",
+        "इसकी सतह के नीचे से पानी बहता है, न कि सतह के ऊपर से।"
+      ],
+      [
+        "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+        "बारिश और पिघलने वाले पानी को कहीं जाने की जरूरत होती है; उस प्रवाह को बाधित करना, परिवहन को ले जाने वाली संरचना को नुकसान पहुंचा सकता है।"
+      ],
+      [
+        "A culvert provides a controlled passage.",
+        "एक टर्मिनल एक नियंत्रित मार्ग प्रदान करता है।"
+      ],
+      [
+        "Small structures carry large responsibilities.",
+        "छोटी-छोटी संरचनाएं बड़ी-बड़ी जिम्मेदारियां उठाती हैं।"
+      ],
+      [
+        "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+        "एक लंबी पहाड़ी सड़क के पार, उनकी स्थिति प्रसिद्ध सुरंगों के साथ महत्वपूर्ण है, यहां तक ​​कि जब कोई भी उनकी तस्वीर लेने के लिए रुकता नहीं है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "अब ऊपर देखो. ऊपर की ढलानों से ढीले पत्थर सड़क पर गिर सकते हैं, और नीचे बहती नदी सड़क की नींव काट सकती है। इंजीनियर जमीन का अध्ययन करते हैं, संरेखण चुनते हैं और विशिष्ट स्थानों के लिए उपयुक्त सुरक्षात्मक उपायों का उपयोग करते हैं। चालक दल की जांच, साफ और मरम्मत करते हैं। एक ड्राइवर को परिणाम के रूप में एक सड़क का अनुभव होता है जो खुली, संकीर्ण या अस्थायी रूप से अनुपलब्ध है। शिपिंग ग्राहक इसे एक डिलीवरी के रूप में अनुभव करता है जो समय पर आती है या एक नई योजना की आवश्यकता होती है। भूवैज्ञानिक प्रक्रियाएं परिणामों की एक बहुत सीधी श्रृंखला के माध्यम से एक वाणिज्यिक समय सारणी का हिस्सा बन जाती हैं।",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Now look upwards.",
+        "अब ऊपर देखो."
+      ],
+      [
+        "Loose rock can reach the route from above, while a river can attack its support from below.",
+        "ऊपर की ढलानों से ढीले पत्थर सड़क पर गिर सकते हैं, और नीचे बहती नदी सड़क की नींव काट सकती है।"
+      ],
+      [
+        "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+        "इंजीनियर जमीन का अध्ययन करते हैं, संरेखण चुनते हैं और विशिष्ट स्थानों के लिए उपयुक्त सुरक्षात्मक उपायों का उपयोग करते हैं।"
+      ],
+      [
+        "Maintenance crews inspect, clear, and repair.",
+        "चालक दल की जांच, साफ और मरम्मत करते हैं।"
+      ],
+      [
+        "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+        "एक ड्राइवर को परिणाम के रूप में एक सड़क का अनुभव होता है जो खुली, संकीर्ण या अस्थायी रूप से अनुपलब्ध है।"
+      ],
+      [
+        "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+        "शिपिंग ग्राहक इसे एक डिलीवरी के रूप में अनुभव करता है जो समय पर आती है या एक नई योजना की आवश्यकता होती है।"
+      ],
+      [
+        "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+        "भूवैज्ञानिक प्रक्रियाएं परिणामों की एक बहुत सीधी श्रृंखला के माध्यम से एक वाणिज्यिक समय सारणी का हिस्सा बन जाती हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "कोई एकल संरक्षक दीवार या सुरंग डिजाइन राजमार्ग के साथ हर ढाल को हल नहीं करता है। विशिष्ट भूमि परिस्थितियों के लिए विशिष्ट मूल्यांकन की आवश्यकता होती है; यहाँ के दृश्य वास्तविक साइट के लिए प्रमाणित डिजाइनों के बजाय तंत्रों को दर्शाते हैं। इस प्रकार की रचनाओं को हम अपने विचारों को व्यक्त करने के लिए प्रयोग नहीं करते हैं। इस मार्ग का निर्माण पानी, चट्टान और मौसम के साथ एक निरंतर संबंध बनाता है। अताबाद में, सभी तीनों ने एक ऐसे पैमाने पर मार्ग को बदल दिया कि सामान्य क्लीयरेंस इसे उलट नहीं सकता था। यह मंदिर पांच मंजिला है और मंदिर के चारों ओर चारों ओर से पहाड़ियों से घिरा हुआ है।",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "No single retaining wall or tunnel design resolves every slope along the highway.",
+        "कोई एकल संरक्षक दीवार या सुरंग डिजाइन राजमार्ग के साथ हर ढाल को हल नहीं करता है।"
+      ],
+      [
+        "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+        "विशिष्ट भूमि परिस्थितियों के लिए विशिष्ट मूल्यांकन की आवश्यकता होती है; यहाँ के दृश्य वास्तविक साइट के लिए प्रमाणित डिजाइनों के बजाय तंत्रों को दर्शाते हैं।"
+      ],
+      [
+        "The broader point is visible without pretending to solve those designs ourselves.",
+        "इस प्रकार की रचनाओं को हम अपने विचारों को व्यक्त करने के लिए प्रयोग नहीं करते हैं।"
+      ],
+      [
+        "Building the route creates a continuing relationship with water, rock, and weather.",
+        "इस मार्ग का निर्माण पानी, चट्टान और मौसम के साथ एक निरंतर संबंध बनाता है।"
+      ],
+      [
+        "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+        "अताबाद में, सभी तीनों ने एक ऐसे पैमाने पर मार्ग को बदल दिया कि सामान्य क्लीयरेंस इसे उलट नहीं सकता था।"
+      ],
+      [
+        "That takes us back to the lake, and to five openings cut into the mountainside.",
+        "यह मंदिर पांच मंजिला है और मंदिर के चारों ओर चारों ओर से पहाड़ियों से घिरा हुआ है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "सितंबर दो हज़ार पंद्रह में चौबीस किलोमीटर लंबे नए मार्ग ने अटाबाद का संपर्क बहाल किया। इसमें पाँच सुरंगें शामिल थीं। झील अभी भी मौजूद है। रास्ता एक और रास्ता मिल गया। इंजीनियरों ने एक घाटी के पास एक पहाड़ी के माध्यम से एक नई पंक्ति पर ट्रैफिक को बदल दिया। इसका अर्थ यह है कि उस समय की परिस्थितियों को ध्यान में रखते हुए इसका निर्माण किया गया था। मुख्य परिवहन गलियारे पुनर्निर्माण के साथ-साथ नए निर्माण के माध्यम से बढ़ते हैं।",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+        "सितंबर दो हज़ार पंद्रह में चौबीस किलोमीटर लंबे नए मार्ग ने अटाबाद का संपर्क बहाल किया। इसमें पाँच सुरंगें शामिल थीं।"
+      ],
+      [
+        "The lake remained.",
+        "झील अभी भी मौजूद है।"
+      ],
+      [
+        "The road found another way.",
+        "रास्ता एक और रास्ता मिल गया।"
+      ],
+      [
+        "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+        "इंजीनियरों ने एक घाटी के पास एक पहाड़ी के माध्यम से एक नई पंक्ति पर ट्रैफिक को बदल दिया।"
+      ],
+      [
+        "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+        "इसका अर्थ यह है कि उस समय की परिस्थितियों को ध्यान में रखते हुए इसका निर्माण किया गया था।"
+      ],
+      [
+        "Major transport corridors grow through rebuilding as well as new construction.",
+        "मुख्य परिवहन गलियारे पुनर्निर्माण के साथ-साथ नए निर्माण के माध्यम से बढ़ते हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "एक चलने वाले वाहन में उन सुरंगों में से एक में प्रवेश की कल्पना करें. प्रकाश की तीव्रता प्रकाश की तीव्रता के अनुपात में होती है। यह मार्ग चट्टान के माध्यम से एक रेखा रखता है, फिर आपको खुले झील तट पर लौटाता है। इसके अलावा, पोर्टल दो वातावरणों के बीच एक बैठक को चिह्नित करता है। अंदर, एक सड़क सुरंग के लिए एक स्थिर उद्घाटन, निकासी, एक उपयुक्त सड़क और इसके डिजाइन के लिए उपयुक्त संचालन प्रावधानों की आवश्यकता होती है। इसका मुख्य आकर्षण यह है कि यह केवल यात्रियों के लिए ही खुला है। अधिकतर इंजीनियरिंग इस उपयोगी स्थान को समय के साथ उपलब्ध रखने के लिए मौजूद है।",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine entering one of those tunnels in a moving vehicle.",
+        "एक चलने वाले वाहन में उन सुरंगों में से एक में प्रवेश की कल्पना करें."
+      ],
+      [
+        "Bright daylight becomes an illuminated interior.",
+        "प्रकाश की तीव्रता प्रकाश की तीव्रता के अनुपात में होती है।"
+      ],
+      [
+        "The route holds a line through rock, then returns you to the open lake shore.",
+        "यह मार्ग चट्टान के माध्यम से एक रेखा रखता है, फिर आपको खुले झील तट पर लौटाता है।"
+      ],
+      [
+        "From outside, the portal marks a meeting between two environments.",
+        "इसके अलावा, पोर्टल दो वातावरणों के बीच एक बैठक को चिह्नित करता है।"
+      ],
+      [
+        "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+        "अंदर, एक सड़क सुरंग के लिए एक स्थिर उद्घाटन, निकासी, एक उपयुक्त सड़क और इसके डिजाइन के लिए उपयुक्त संचालन प्रावधानों की आवश्यकता होती है।"
+      ],
+      [
+        "The driving surface is only the part the traveller touches.",
+        "इसका मुख्य आकर्षण यह है कि यह केवल यात्रियों के लिए ही खुला है।"
+      ],
+      [
+        "Much of the engineering exists to keep that usable space available over time.",
+        "अधिकतर इंजीनियरिंग इस उपयोगी स्थान को समय के साथ उपलब्ध रखने के लिए मौजूद है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "एक पुल और एक सुरंग भी संरेखण के विभिन्न टुकड़ों को हल करते हैं। एक एक द्वार से गुजरता है और दूसरा एक द्वार से गुजरता है। इनमें से छोटे खुले खंडों को अभी भी आसपास की सड़कों से सुरक्षित रूप से जुड़ना चाहिए। एक वाक्य के निर्माण के बारे में सोचिए जिसमें प्रत्येक शब्द को अगले शब्द से ठीक ठीक ठीक जगह पर मिलना है। इसका अर्थ होता है खंडित होना। एक माल के मार्ग पर, एक लापता कनेक्शन यात्रा को तोड़ देता है। इस कारण से सफल पुनर्निर्माण की बात खदान से निकाले गए चट्टान की कुल लंबाई या सड़क के निर्माण से परे है।",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A bridge and a tunnel also solve different pieces of the alignment.",
+        "एक पुल और एक सुरंग भी संरेखण के विभिन्न टुकड़ों को हल करते हैं।"
+      ],
+      [
+        "One spans a gap; the other passes through a barrier.",
+        "एक एक द्वार से गुजरता है और दूसरा एक द्वार से गुजरता है।"
+      ],
+      [
+        "Between them, shorter open sections must still connect safely to the surrounding road.",
+        "इनमें से छोटे खुले खंडों को अभी भी आसपास की सड़कों से सुरक्षित रूप से जुड़ना चाहिए।"
+      ],
+      [
+        "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+        "एक वाक्य के निर्माण के बारे में सोचिए जिसमें प्रत्येक शब्द को अगले शब्द से ठीक ठीक ठीक जगह पर मिलना है।"
+      ],
+      [
+        "A missing link breaks the meaning.",
+        "इसका अर्थ होता है खंडित होना।"
+      ],
+      [
+        "On a freight route, a missing connection breaks the journey.",
+        "एक माल के मार्ग पर, एक लापता कनेक्शन यात्रा को तोड़ देता है।"
+      ],
+      [
+        "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+        "इस कारण से सफल पुनर्निर्माण की बात खदान से निकाले गए चट्टान की कुल लंबाई या सड़क के निर्माण से परे है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "इन पांचों स्थानों पर एक-एक स्तूप बनाया गया है। इनका अस्तित्व हर दीर्घकालिक गलियारे के प्रस्ताव को एक पूर्ण सुविधा में नहीं बदलता है। चीन-पाकिस्तान आर्थिक गलियारा अलग-अलग उम्र, उद्देश्य और पूर्णता की स्थिति की परियोजनाओं को एक साथ लाता है। सही विवरण इन अलग-अलग स्थितियों को स्पष्ट रखता है। हमारे शिपिंग के पीछे झील के साथ, अगला चरण एक व्यापक देश में खुलता है. यह सड़क एक ऐसे नेटवर्क से मिलने जा रही है जिसकी उपयोगिता पहाड़ों के माध्यम से एक नाटकीय मार्ग से कहीं अधिक पर निर्भर करती है।",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The five tunnels demonstrate a completed response at this location.",
+        "इन पांचों स्थानों पर एक-एक स्तूप बनाया गया है।"
+      ],
+      [
+        "Their existence does not turn every long-term corridor proposal into a completed facility.",
+        "इनका अस्तित्व हर दीर्घकालिक गलियारे के प्रस्ताव को एक पूर्ण सुविधा में नहीं बदलता है।"
+      ],
+      [
+        "The China–Pakistan Economic Corridor brings together projects of different ages, purposes, and states of completion.",
+        "चीन-पाकिस्तान आर्थिक गलियारा अलग-अलग उम्र, उद्देश्य और पूर्णता की स्थिति की परियोजनाओं को एक साथ लाता है।"
+      ],
+      [
+        "A sound account keeps those categories visible.",
+        "सही विवरण इन अलग-अलग स्थितियों को स्पष्ट रखता है।"
+      ],
+      [
+        "With the lake behind our shipment, the next stage opens into a wider country.",
+        "हमारे शिपिंग के पीछे झील के साथ, अगला चरण एक व्यापक देश में खुलता है."
+      ],
+      [
+        "The road is about to meet a network whose usefulness depends on much more than one dramatic passage through the mountains.",
+        "यह सड़क एक ऐसे नेटवर्क से मिलने जा रही है जिसकी उपयोगिता पहाड़ों के माध्यम से एक नाटकीय मार्ग से कहीं अधिक पर निर्भर करती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "वायुमंडल के तापमान में परिवर्तन के कारण वायुमंडलीय दबाव में परिवर्तन होता है। अधिक विस्तृत सड़कें और निकटतम बस्तियों से अधिक माल के कनेक्शन बनते हैं। एक पूरा हुआ गलियारा परियोजना मुल्टन-सुकुर राजमार्ग है, जो तीन सौ नब्बे दो किलोमीटर पर सूचीबद्ध है। इसके अलावा उत्तर में हैवलियन-थाकोट सुधार भी है। ये एक बड़े नेटवर्क के भीतर अलग-अलग लिंक हैं। प्रत्येक रेखा एक ही दिशा में चलती है। एक लोड के लिए चुना गया मार्ग इसके प्रारंभिक बिंदु, गंतव्य, उपलब्ध कनेक्शन और यात्रा के दौरान लागू होने वाली परिस्थितियों पर निर्भर करता है।",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "On the plains, the visual scale changes.",
+        "वायुमंडल के तापमान में परिवर्तन के कारण वायुमंडलीय दबाव में परिवर्तन होता है।"
+      ],
+      [
+        "Broader roads and closer settlements create more freight connections.",
+        "अधिक विस्तृत सड़कें और निकटतम बस्तियों से अधिक माल के कनेक्शन बनते हैं।"
+      ],
+      [
+        "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+        "एक पूरा हुआ गलियारा परियोजना मुल्टन-सुकुर राजमार्ग है, जो तीन सौ नब्बे दो किलोमीटर पर सूचीबद्ध है।"
+      ],
+      [
+        "Another is the Havelian–Thakot improvement farther north.",
+        "इसके अलावा उत्तर में हैवलियन-थाकोट सुधार भी है।"
+      ],
+      [
+        "These are different links within a larger network.",
+        "ये एक बड़े नेटवर्क के भीतर अलग-अलग लिंक हैं।"
+      ],
+      [
+        "They do not make every shipment follow one identical itinerary.",
+        "प्रत्येक रेखा एक ही दिशा में चलती है।"
+      ],
+      [
+        "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+        "एक लोड के लिए चुना गया मार्ग इसके प्रारंभिक बिंदु, गंतव्य, उपलब्ध कनेक्शन और यात्रा के दौरान लागू होने वाली परिस्थितियों पर निर्भर करता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "एक सुरक्षित माल यार्ड में हमारे स्पष्ट कंटेनर का पालन करें. एक कर्मचारी अपने कागजात के खिलाफ लोड की जांच करता है, जबकि एक अन्य वाहन हैंडलिंग क्षेत्र के बाहर इंतजार करता है। शिपिंग को भंडारण, एक अलग ट्रेलर या अगले चरण के लिए व्यवस्था की आवश्यकता हो सकती है। ये सेवाओं और नौकरियों के लिए अवसर हैं, लेकिन ये समय और पैसे का भी उपभोग करते हैं। विश्वसनीय यार्ड, संचार, ईंधन और बिजली, एक वाणिज्यिक प्रणाली के हिस्से के रूप में सड़क के कार्य में मदद करते हैं। एक सपाट कनेक्शन अधिक उपयोगी हो जाता है जब सहायक सेवाएं इसकी आकर्षित गतिविधियों के साथ गति बनाए रख सकती हैं।",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Follow our illustrative container into a secure freight yard.",
+        "एक सुरक्षित माल यार्ड में हमारे स्पष्ट कंटेनर का पालन करें."
+      ],
+      [
+        "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+        "एक कर्मचारी अपने कागजात के खिलाफ लोड की जांच करता है, जबकि एक अन्य वाहन हैंडलिंग क्षेत्र के बाहर इंतजार करता है।"
+      ],
+      [
+        "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+        "शिपिंग को भंडारण, एक अलग ट्रेलर या अगले चरण के लिए व्यवस्था की आवश्यकता हो सकती है।"
+      ],
+      [
+        "These are opportunities for services and jobs, but they also consume time and money.",
+        "ये सेवाओं और नौकरियों के लिए अवसर हैं, लेकिन ये समय और पैसे का भी उपभोग करते हैं।"
+      ],
+      [
+        "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+        "विश्वसनीय यार्ड, संचार, ईंधन और बिजली, एक वाणिज्यिक प्रणाली के हिस्से के रूप में सड़क के कार्य में मदद करते हैं।"
+      ],
+      [
+        "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+        "एक सपाट कनेक्शन अधिक उपयोगी हो जाता है जब सहायक सेवाएं इसकी आकर्षित गतिविधियों के साथ गति बनाए रख सकती हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "पूरा हो चुके गलियारे के लिंक में 820 किलोमीटर लंबी फाइबर ऑप्टिक परियोजना भी शामिल है। इसका कार्गो सूचना है: आदेश, समय सारणी और दस्तावेज़ एक अलग कनेक्शन के माध्यम से भौतिक वस्तुओं के साथ यात्रा करते हैं। परिवहन, संचार, ऊर्जा और उद्योग एक दूसरे पर निर्भर हैं। लिंक सहयोग करना होगा. एक कारखाने को बिजली और ग्राहकों की ज़रूरत होती है; एक शिपिंग को दोनों तरफ से व्यवस्था की ज़रूरत होती है।",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+        "पूरा हो चुके गलियारे के लिंक में 820 किलोमीटर लंबी फाइबर ऑप्टिक परियोजना भी शामिल है।"
+      ],
+      [
+        "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+        "इसका कार्गो सूचना है: आदेश, समय सारणी और दस्तावेज़ एक अलग कनेक्शन के माध्यम से भौतिक वस्तुओं के साथ यात्रा करते हैं।"
+      ],
+      [
+        "Transport, communications, energy, and industry depend on one another.",
+        "परिवहन, संचार, ऊर्जा और उद्योग एक दूसरे पर निर्भर हैं।"
+      ],
+      [
+        "The links have to cooperate.",
+        "लिंक सहयोग करना होगा."
+      ],
+      [
+        "A factory needs power and customers; a shipment needs arrangements at both ends.",
+        "एक कारखाने को बिजली और ग्राहकों की ज़रूरत होती है; एक शिपिंग को दोनों तरफ से व्यवस्था की ज़रूरत होती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "आधिकारिक परियोजना सूची अभी भी तैयारी में परियोजनाओं से पूर्ण कार्य को भी अलग करती है। पाकिस्तान के मुख्य रेलवे लाइन का प्रस्तावित उन्नयन एक अलग उद्यम है, जिसमें पाकिस्तान के भीतर एक निर्दिष्ट मार्ग है। इसे खंजरेब के माध्यम से एक पूर्ण रेलवे के रूप में प्रस्तुत नहीं किया जाना चाहिए। इस प्रकार की धारणा से यह स्पष्ट होता है कि किसी भी प्रकार की नैतिकता के लिए एक निश्चित मूल्य निर्धारण की आवश्यकता है। हमारा कंटेनर तट की ओर आगे बढ़ रहा है, उस लिंक का उपयोग कर जो वास्तव में उपलब्ध है। जल के किनारे पर, एक और महत्वपूर्ण अंतर का इंतजार है: एक बंदरगाह होने और एक व्यस्त शिपिंग सेवा होने की अलग-अलग उपलब्धियां हैं।",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The official project list also distinguishes completed work from projects still in preparation.",
+        "आधिकारिक परियोजना सूची अभी भी तैयारी में परियोजनाओं से पूर्ण कार्य को भी अलग करती है।"
+      ],
+      [
+        "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+        "पाकिस्तान के मुख्य रेलवे लाइन का प्रस्तावित उन्नयन एक अलग उद्यम है, जिसमें पाकिस्तान के भीतर एक निर्दिष्ट मार्ग है।"
+      ],
+      [
+        "It should not be presented as a finished railway across Khunjerab.",
+        "इसे खंजरेब के माध्यम से एक पूर्ण रेलवे के रूप में प्रस्तुत नहीं किया जाना चाहिए।"
+      ],
+      [
+        "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+        "इस प्रकार की धारणा से यह स्पष्ट होता है कि किसी भी प्रकार की नैतिकता के लिए एक निश्चित मूल्य निर्धारण की आवश्यकता है।"
+      ],
+      [
+        "Our container continues towards the coast using the links actually available to it.",
+        "हमारा कंटेनर तट की ओर आगे बढ़ रहा है, उस लिंक का उपयोग कर जो वास्तव में उपलब्ध है।"
+      ],
+      [
+        "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+        "जल के किनारे पर, एक और महत्वपूर्ण अंतर का इंतजार है: एक बंदरगाह होने और एक व्यस्त शिपिंग सेवा होने की अलग-अलग उपलब्धियां हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "ग्वादर बंदरगाह प्राधिकरण के अनुसार, लगभग छह सौ मीटर लंबे घाट पर तीन बहुउद्देशीय जहाज़ खड़े करने के स्थान हैं। एक जहाज़ अरब सागर में डूब जाता है। इसके लिए एक उपयुक्त चैनल, इसके नीचे पर्याप्त पानी और घूमने और ठहरने के लिए जगह की आवश्यकता होती है। इसका उपयोग परिवहन और परिवहन के लिए किया जाता है। समुद्री तट एक स्थान प्रदान करता है। इस सेवा का निर्माण उपकरणों और लोगों के माध्यम से किया जाना चाहिए जो वास्तविक जहाजों और उनके भार की गति को समन्वित करते हैं।",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+        "ग्वादर बंदरगाह प्राधिकरण के अनुसार, लगभग छह सौ मीटर लंबे घाट पर तीन बहुउद्देशीय जहाज़ खड़े करने के स्थान हैं।"
+      ],
+      [
+        "Imagine a ship approaching from the Arabian Sea.",
+        "एक जहाज़ अरब सागर में डूब जाता है।"
+      ],
+      [
+        "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+        "इसके लिए एक उपयुक्त चैनल, इसके नीचे पर्याप्त पानी और घूमने और ठहरने के लिए जगह की आवश्यकता होती है।"
+      ],
+      [
+        "Its cargo then needs handling and onward transport.",
+        "इसका उपयोग परिवहन और परिवहन के लिए किया जाता है।"
+      ],
+      [
+        "The coastline supplies a position.",
+        "समुद्री तट एक स्थान प्रदान करता है।"
+      ],
+      [
+        "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+        "इस सेवा का निर्माण उपकरणों और लोगों के माध्यम से किया जाना चाहिए जो वास्तविक जहाजों और उनके भार की गति को समन्वित करते हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "जब एक जहाज समुद्र में पहुंचता है तो उसे डुबो दिया जाता है। एक क्रेन कंटेनर को इंतज़ार कर रहे ट्रेलर पर रखती है। ट्रक क्रेन पर अपनी यात्रा को समाप्त करने के बजाय बंदरगाह कनेक्शन के लिए जाता है। ग्वदर की पूर्वी खाड़ी एक्सप्रेसवे, जून दो हजार बीस-दो में उद्घाटन किया गया एक उन्नीस किलोमीटर का लिंक, बंदरगाह और मुक्त क्षेत्र को तटीय राजमार्ग नेटवर्क की ओर जोड़ता है। यह एक व्यावहारिक प्रश्न का समाधान करता है: माल बंदरगाह और इसके परे सड़कों के बीच कैसे जाता है? यहां तक कि एक लंबा अंतरराष्ट्रीय गलियारा भी अपने अंतिम स्थानीय कनेक्शन की गुणवत्ता पर निर्भर कर सकता है।",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Follow a container as it reaches land.",
+        "जब एक जहाज समुद्र में पहुंचता है तो उसे डुबो दिया जाता है।"
+      ],
+      [
+        "A lift places it on a waiting trailer.",
+        "एक क्रेन कंटेनर को इंतज़ार कर रहे ट्रेलर पर रखती है।"
+      ],
+      [
+        "The truck heads for the port connection rather than ending its journey at the crane.",
+        "ट्रक क्रेन पर अपनी यात्रा को समाप्त करने के बजाय बंदरगाह कनेक्शन के लिए जाता है।"
+      ],
+      [
+        "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+        "ग्वदर की पूर्वी खाड़ी एक्सप्रेसवे, जून दो हजार बीस-दो में उद्घाटन किया गया एक उन्नीस किलोमीटर का लिंक, बंदरगाह और मुक्त क्षेत्र को तटीय राजमार्ग नेटवर्क की ओर जोड़ता है।"
+      ],
+      [
+        "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+        "यह एक व्यावहारिक प्रश्न का समाधान करता है: माल बंदरगाह और इसके परे सड़कों के बीच कैसे जाता है?"
+      ],
+      [
+        "Even a long international corridor can depend on the quality of its final local connection.",
+        "यहां तक कि एक लंबा अंतरराष्ट्रीय गलियारा भी अपने अंतिम स्थानीय कनेक्शन की गुणवत्ता पर निर्भर कर सकता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "इसके पश्चात पानी को एक साधारण नल के माध्यम से बाहर निकाला जाता है। गुवाहाटी एक ऐसा शहर है जहाँ लोग रहते हैं और काम करते हैं। पानी की आपूर्ति, बिजली, प्रशिक्षण, पहुंच और मौजूदा आजीविका पर प्रभाव नए बुनियादी ढांचे के समान ही हैं। आधिकारिक परियोजना सूची में दिसंबर दो हज़ार तेईस में उद्घाटन किए गए समुद्री पानी से मीठा पानी बनाने वाले संयंत्र का उल्लेख है। बाकी जल परियोजनाएँ अलग-अलग चरणों में हैं। एक पूर्ण संयंत्र का नामकरण करना उपयोगी है। इसी तरह यह भी पूछा जाना चाहिए कि क्या आपूर्ति उन लोगों और कार्यस्थलों तक पहुंचती है जिन्हें इसकी ज़रूरत होती है और दैनिक जीवन का समर्थन करने के लिए पर्याप्त रूप से स्थिर होती है।",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Then move away from the containers to an ordinary water tap.",
+        "इसके पश्चात पानी को एक साधारण नल के माध्यम से बाहर निकाला जाता है।"
+      ],
+      [
+        "Gwadar is also a place where people live and work.",
+        "गुवाहाटी एक ऐसा शहर है जहाँ लोग रहते हैं और काम करते हैं।"
+      ],
+      [
+        "Water supply, electricity, training, access, and the effects on existing livelihoods belong in the same account as new infrastructure.",
+        "पानी की आपूर्ति, बिजली, प्रशिक्षण, पहुंच और मौजूदा आजीविका पर प्रभाव नए बुनियादी ढांचे के समान ही हैं।"
+      ],
+      [
+        "The official corridor record lists a desalination plant inaugurated in December two thousand twenty-three, while other water projects appear in different stages.",
+        "आधिकारिक परियोजना सूची में दिसंबर दो हज़ार तेईस में उद्घाटन किए गए समुद्री पानी से मीठा पानी बनाने वाले संयंत्र का उल्लेख है। बाकी जल परियोजनाएँ अलग-अलग चरणों में हैं।"
+      ],
+      [
+        "Naming a completed plant is useful.",
+        "एक पूर्ण संयंत्र का नामकरण करना उपयोगी है।"
+      ],
+      [
+        "So is asking whether supply reaches the people and workplaces that need it, consistently enough to support daily life.",
+        "इसी तरह यह भी पूछा जाना चाहिए कि क्या आपूर्ति उन लोगों और कार्यस्थलों तक पहुंचती है जिन्हें इसकी ज़रूरत होती है और दैनिक जीवन का समर्थन करने के लिए पर्याप्त रूप से स्थिर होती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "एक मास्टर प्लान एक इच्छित भविष्य को दर्शाता है; एक उद्घाटन एक विशेष मील का पत्थर दर्ज करता है; निरंतर सेवा के लिए अपने स्वयं के सबूत की आवश्यकता होती है। यह शहर और बंदरगाह के बीच स्थित है। हवाई अड्डा और फ्री जोन और भी संभावनाएं जोड़ते हैं, लेकिन हमारे शिपिंग को अभी भी एक शिपिंग कनेक्शन की जरूरत है जो उसके ग्राहक के अनुकूल हो। एक क्रेनों एक कुएं पर एक बॉक्स रख सकता है। इसका अर्थ यह नहीं है कि यह सामग्री के लिए मांग पैदा नहीं करता है। पहाड़ों और राजमार्ग के बाद, सबसे कठिन शेष बाधा का कोई नाटकीय रूप नहीं हो सकता है। यह एक खाली स्थान पर एक नौकायन कार्यक्रम हो सकता है।",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+        "एक मास्टर प्लान एक इच्छित भविष्य को दर्शाता है; एक उद्घाटन एक विशेष मील का पत्थर दर्ज करता है; निरंतर सेवा के लिए अपने स्वयं के सबूत की आवश्यकता होती है।"
+      ],
+      [
+        "These should remain separate when judging the port and city.",
+        "यह शहर और बंदरगाह के बीच स्थित है।"
+      ],
+      [
+        "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+        "हवाई अड्डा और फ्री जोन और भी संभावनाएं जोड़ते हैं, लेकिन हमारे शिपिंग को अभी भी एक शिपिंग कनेक्शन की जरूरत है जो उसके ग्राहक के अनुकूल हो।"
+      ],
+      [
+        "The crane can put a box on a quay.",
+        "एक क्रेनों एक कुएं पर एक बॉक्स रख सकता है।"
+      ],
+      [
+        "It cannot create demand for the contents.",
+        "इसका अर्थ यह नहीं है कि यह सामग्री के लिए मांग पैदा नहीं करता है।"
+      ],
+      [
+        "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+        "पहाड़ों और राजमार्ग के बाद, सबसे कठिन शेष बाधा का कोई नाटकीय रूप नहीं हो सकता है।"
+      ],
+      [
+        "It may be an empty space on a sailing schedule.",
+        "यह एक खाली स्थान पर एक नौकायन कार्यक्रम हो सकता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "दो समान कंटेनरों में बहुत अलग परिवहन अर्थव्यवस्था हो सकती है। एक मूल्यवान वस्तुओं को ले जाता है जिनका वजन अपेक्षाकृत कम होता है; दूसरा भारी, सस्ता उत्पाद रखता है। इनके मालिक एक ही शहर से विभिन्न मार्गों का चयन कर सकते हैं। लोड जवाब बदलता है. एक समय सीमा, एक वापसी लोड, या एक नया गंतव्य गणना को फिर से बदल देता है। एक उपयोगी गलियारा ग्राहकों को बार-बार आकर्षित करता है। सफलता का अर्थ है कि एक वाहन की यात्रा पूरी करने के बजाय पर्याप्त व्यवसायों को खरीदने के लायक पूरी सेवा मिलती है।",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Two identical containers can have very different transport economics.",
+        "दो समान कंटेनरों में बहुत अलग परिवहन अर्थव्यवस्था हो सकती है।"
+      ],
+      [
+        "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+        "एक मूल्यवान वस्तुओं को ले जाता है जिनका वजन अपेक्षाकृत कम होता है; दूसरा भारी, सस्ता उत्पाद रखता है।"
+      ],
+      [
+        "Their owners may choose different routes from the same city.",
+        "इनके मालिक एक ही शहर से विभिन्न मार्गों का चयन कर सकते हैं।"
+      ],
+      [
+        "The load changes the answer.",
+        "लोड जवाब बदलता है."
+      ],
+      [
+        "A deadline, a return load, or a new destination changes the calculation again.",
+        "एक समय सीमा, एक वापसी लोड, या एक नया गंतव्य गणना को फिर से बदल देता है।"
+      ],
+      [
+        "A useful corridor attracts customers repeatedly.",
+        "एक उपयोगी गलियारा ग्राहकों को बार-बार आकर्षित करता है।"
+      ],
+      [
+        "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+        "सफलता का अर्थ है कि एक वाहन की यात्रा पूरी करने के बजाय पर्याप्त व्यवसायों को खरीदने के लायक पूरी सेवा मिलती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "इस प्रकार दो वास्तविक संख्याओं की तुलना की जाती है। एक मार्ग लंबी दूरी पर है, लेकिन एक पूर्वानुमानित कनेक्शन है। एक और छोटा दिखता है, लेकिन एक स्थानांतरण बिंदु पर अनिश्चित प्रतीक्षा शामिल है। कागज पर सस्ता विकल्प महंगा हो सकता है यदि लोड अपने अगले प्रस्थान को भुला देता है। भंडारण, अतिरिक्त निपटान और प्राप्त करने वाले कारखाने में देरी परिणाम को बदल सकती है। यह उदाहरण कॉरिडोर के लिए एक सार्वभौमिक मूल्य की गणना नहीं करता है। यह स्पष्ट करता है कि एक स्पष्ट विजेता को घोषित करने से पहले एक न्यायसंगत तुलना के लिए कौन से प्रश्न पूछने चाहिए।",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a dispatcher comparing two actual offers.",
+        "इस प्रकार दो वास्तविक संख्याओं की तुलना की जाती है।"
+      ],
+      [
+        "One route has a longer distance but a predictable connection.",
+        "एक मार्ग लंबी दूरी पर है, लेकिन एक पूर्वानुमानित कनेक्शन है।"
+      ],
+      [
+        "Another looks shorter but includes uncertain waiting at a transfer point.",
+        "एक और छोटा दिखता है, लेकिन एक स्थानांतरण बिंदु पर अनिश्चित प्रतीक्षा शामिल है।"
+      ],
+      [
+        "The cheaper choice on paper can become expensive if the load misses its next departure.",
+        "कागज पर सस्ता विकल्प महंगा हो सकता है यदि लोड अपने अगले प्रस्थान को भुला देता है।"
+      ],
+      [
+        "Storage, additional handling, and delays at the receiving factory can change the result.",
+        "भंडारण, अतिरिक्त निपटान और प्राप्त करने वाले कारखाने में देरी परिणाम को बदल सकती है।"
+      ],
+      [
+        "This example does not calculate a universal price for the corridor.",
+        "यह उदाहरण कॉरिडोर के लिए एक सार्वभौमिक मूल्य की गणना नहीं करता है।"
+      ],
+      [
+        "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+        "यह स्पष्ट करता है कि एक स्पष्ट विजेता को घोषित करने से पहले एक न्यायसंगत तुलना के लिए कौन से प्रश्न पूछने चाहिए।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "कच्चे तेल का परिवहन बताता है कि बहुत बड़ी मात्रा में माल ढोना कितनी अलग चुनौती है। एक टैंकर एक भारी बोझ ले जाता है. सड़क मार्ग से तेल देश के भीतर भेजने के लिए वाहनों, निपटान, भंडारण और पहाड़ी यात्रा की शुरुआत की जाती है। एक राजमार्ग अकेले एक उद्देश्य-निर्मित पाइपलाइन के निरंतर प्रवाह को प्रदान नहीं करता है। इसलिए एक महासागर बायपास के बारे में दावों को वास्तविक परिवहन सुविधाओं और उनकी संचालन क्षमता की पहचान करने की आवश्यकता है। इस गलियारे में विशेष व्यापार, सेवाओं और संपर्कों के माध्यम से क्षेत्रीय मूल्य हो सकता है, जबकि दूरस्थ समुद्री आंदोलनों का अधिकांश भाग अन्य मार्गों पर निर्भर रहता है।",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Oil makes the scale problem especially clear.",
+        "कच्चे तेल का परिवहन बताता है कि बहुत बड़ी मात्रा में माल ढोना कितनी अलग चुनौती है।"
+      ],
+      [
+        "A tanker moves an enormous load.",
+        "एक टैंकर एक भारी बोझ ले जाता है."
+      ],
+      [
+        "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+        "सड़क मार्ग से तेल देश के भीतर भेजने के लिए वाहनों, निपटान, भंडारण और पहाड़ी यात्रा की शुरुआत की जाती है।"
+      ],
+      [
+        "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+        "एक राजमार्ग अकेले एक उद्देश्य-निर्मित पाइपलाइन के निरंतर प्रवाह को प्रदान नहीं करता है।"
+      ],
+      [
+        "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+        "इसलिए एक महासागर बायपास के बारे में दावों को वास्तविक परिवहन सुविधाओं और उनकी संचालन क्षमता की पहचान करने की आवश्यकता है।"
+      ],
+      [
+        "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+        "इस गलियारे में विशेष व्यापार, सेवाओं और संपर्कों के माध्यम से क्षेत्रीय मूल्य हो सकता है, जबकि दूरस्थ समुद्री आंदोलनों का अधिकांश भाग अन्य मार्गों पर निर्भर रहता है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "विशिष्ट बचत के लिए तुलनात्मक प्रारंभिक बिंदुओं, गंतव्यों, कार्गो, सेवा स्तरों और वर्तमान लागतों की आवश्यकता होती है। इन परिस्थितियों के बिना, दूरियों की एक प्रभावशाली जोड़ी हर शिपिंग के लिए जवाब नहीं तय कर सकती है। भौतिक यात्रा जो स्थापित करती है वह जुड़ी हुई संभावनाओं और प्रतिबंधों का एक सेट है। इंजीनियरिंग ने कठिन क्षेत्रों के माध्यम से कनेक्शन खोले हैं। ग्राहकों को अभी भी उन्हें इस्तेमाल करने के लिए तय करना होगा। हम अब पानी के नीचे सड़क की पहली पट्टिका पर वापस जा सकते हैं और उस सवाल का जवाब दे सकते हैं जिसने हमें यहाँ लाया।",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
+        "विशिष्ट बचत के लिए तुलनात्मक प्रारंभिक बिंदुओं, गंतव्यों, कार्गो, सेवा स्तरों और वर्तमान लागतों की आवश्यकता होती है।"
+      ],
+      [
+        "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
+        "इन परिस्थितियों के बिना, दूरियों की एक प्रभावशाली जोड़ी हर शिपिंग के लिए जवाब नहीं तय कर सकती है।"
+      ],
+      [
+        "What the physical journey does establish is a set of linked possibilities and constraints.",
+        "भौतिक यात्रा जो स्थापित करती है वह जुड़ी हुई संभावनाओं और प्रतिबंधों का एक सेट है।"
+      ],
+      [
+        "The engineering has opened connections through difficult terrain.",
+        "इंजीनियरिंग ने कठिन क्षेत्रों के माध्यम से कनेक्शन खोले हैं।"
+      ],
+      [
+        "Customers must still decide how to use them.",
+        "ग्राहकों को अभी भी उन्हें इस्तेमाल करने के लिए तय करना होगा।"
+      ],
+      [
+        "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
+        "हम अब पानी के नीचे सड़क की पहली पट्टिका पर वापस जा सकते हैं और उस सवाल का जवाब दे सकते हैं जिसने हमें यहाँ लाया।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "अताबाद में डूबने वाली सड़क अभी भी एक शक्तिशाली छवि है क्योंकि यह एक ऐसा कनेक्शन दिखाता है जिसे भूगोल ने अवरुद्ध कर दिया है। इस प्रकार के परिवर्तनों के परिणामस्वरूप, वायुमंडल के तापमान में परिवर्तन होता रहता है। पूरी यात्रा के लिए दृश्य को विस्तारित करें. हमारी शिपिंग के लिए उच्च देश में एक सड़क, एक कार्यशील सीमा, उपयोगी घाटी लिंक, पाकिस्तान भर में सेवाएं, एक तटीय कनेक्शन और बंदरगाह पर व्यवस्था की जरूरत है। प्रत्येक भाग कुछ योगदान करता है जो अन्य भाग प्रदान नहीं कर सकते। इस मार्ग की उपयोगिता पूरी यात्रा से सामने आती है, न कि इसके साथ सबसे शानदार संरचना से।",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The drowned road at Attabad is still a powerful image because it shows a connection that geography interrupted.",
+        "अताबाद में डूबने वाली सड़क अभी भी एक शक्तिशाली छवि है क्योंकि यह एक ऐसा कनेक्शन दिखाता है जिसे भूगोल ने अवरुद्ध कर दिया है।"
+      ],
+      [
+        "Above the lake, the replacement route shows what coordinated engineering can restore.",
+        "इस प्रकार के परिवर्तनों के परिणामस्वरूप, वायुमंडल के तापमान में परिवर्तन होता रहता है।"
+      ],
+      [
+        "Expand the view to the whole journey.",
+        "पूरी यात्रा के लिए दृश्य को विस्तारित करें."
+      ],
+      [
+        "Our shipment has needed a road into the high country, a functioning border, usable valley links, services across Pakistan, a coastal connection, and arrangements at the port.",
+        "हमारी शिपिंग के लिए उच्च देश में एक सड़क, एक कार्यशील सीमा, उपयोगी घाटी लिंक, पाकिस्तान भर में सेवाएं, एक तटीय कनेक्शन और बंदरगाह पर व्यवस्था की जरूरत है।"
+      ],
+      [
+        "Each part contributes something the others cannot supply.",
+        "प्रत्येक भाग कुछ योगदान करता है जो अन्य भाग प्रदान नहीं कर सकते।"
+      ],
+      [
+        "The corridor's usefulness emerges from the complete journey, rather than from the most spectacular structure along it.",
+        "इस मार्ग की उपयोगिता पूरी यात्रा से सामने आती है, न कि इसके साथ सबसे शानदार संरचना से।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "तो क्यों समुद्र की ओर इन पहाड़ों के माध्यम से एक रास्ता ले? क्योंकि यह विशेष स्थानों और विशेष आंदोलनों के लिए पहुंच की एक और दिशा प्रदान करता है, और क्योंकि लिंक भी मार्ग पर समुदायों और व्यवसायों की सेवा कर सकते हैं। इसका लाभ यह है कि इसका उपयोग सभी प्रकार की सेवाओं के लिए किया जा सकता है। ये परियोजनाएं इस सेवा का निर्माण करने के अवसर प्रदान करती हैं। वे सड़क को बनाए रखने, शहर को आपूर्ति करने, क्रॉसिंग को संचालित करने, माल को संभालने या अगले आदेश के साथ लौटने के लिए तैयार ग्राहकों को ढूंढने की आवश्यकता को दूर नहीं करते हैं।",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "So why take a route through these mountains towards the ocean?",
+        "तो क्यों समुद्र की ओर इन पहाड़ों के माध्यम से एक रास्ता ले?"
+      ],
+      [
+        "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+        "क्योंकि यह विशेष स्थानों और विशेष आंदोलनों के लिए पहुंच की एक और दिशा प्रदान करता है, और क्योंकि लिंक भी मार्ग पर समुदायों और व्यवसायों की सेवा कर सकते हैं।"
+      ],
+      [
+        "Whether a shipment benefits depends on the full service available to it.",
+        "इसका लाभ यह है कि इसका उपयोग सभी प्रकार की सेवाओं के लिए किया जा सकता है।"
+      ],
+      [
+        "The projects provide opportunities to build that service.",
+        "ये परियोजनाएं इस सेवा का निर्माण करने के अवसर प्रदान करती हैं।"
+      ],
+      [
+        "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+        "वे सड़क को बनाए रखने, शहर को आपूर्ति करने, क्रॉसिंग को संचालित करने, माल को संभालने या अगले आदेश के साथ लौटने के लिए तैयार ग्राहकों को ढूंढने की आवश्यकता को दूर नहीं करते हैं।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "एक दिन के अंत में चालक एक ही फिक्सिंग की जांच कर रहा है। इसका मुख्य उद्देश्य यह निर्धारित करना होता है कि कौन-कौन से कार्य कितने समय में किये जाएँगे, कितने समय तक किये जाएँगे और किस प्रकार किये जाएँगे। दक्षिण में, एक और कर्मचारी एक बेड तैयार करता है या एक कंटेनर की गति की जांच करता है। इनके कार्य निम्नलिखित हैं। इसका निर्माण पुनरुद्धार के माध्यम से किया गया है। इसका अर्थ यह नहीं है कि किसी भी प्रकार की यात्रा करना असंभव है, बल्कि यह है कि किसी भी प्रकार की यात्रा करने के लिए किसी भी प्रकार की योग्यता की आवश्यकता होती है।",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine the driver checking the same fastening at the end of a long day.",
+        "एक दिन के अंत में चालक एक ही फिक्सिंग की जांच कर रहा है।"
+      ],
+      [
+        "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+        "इसका मुख्य उद्देश्य यह निर्धारित करना होता है कि कौन-कौन से कार्य कितने समय में किये जाएँगे, कितने समय तक किये जाएँगे और किस प्रकार किये जाएँगे।"
+      ],
+      [
+        "Farther south, another worker prepares a berth or checks a container movement.",
+        "दक्षिण में, एक और कर्मचारी एक बेड तैयार करता है या एक कंटेनर की गति की जांच करता है।"
+      ],
+      [
+        "Their tasks must meet.",
+        "इनके कार्य निम्नलिखित हैं।"
+      ],
+      [
+        "Reliability is built through repetition.",
+        "इसका निर्माण पुनरुद्धार के माध्यम से किया गया है।"
+      ],
+      [
+        "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+        "इसका अर्थ यह नहीं है कि किसी भी प्रकार की यात्रा करना असंभव है, बल्कि यह है कि किसी भी प्रकार की यात्रा करने के लिए किसी भी प्रकार की योग्यता की आवश्यकता होती है।"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "सबूत एक महत्वपूर्ण सड़क कनेक्शन, अताबाद में एक बहाल मार्ग, पूर्ण कॉरिडोर परियोजनाओं और वास्तविक सुविधाओं के साथ एक बंदरगाह का समर्थन करते हैं। यह भी दिखाता है कि दूरी अकेले समुद्री व्यापार के लिए एक सार्वभौमिक प्रतिस्थापन स्थापित नहीं कर सकता है। वाणिज्यिक सफलता को निरंतर सेवा और बार-बार मांग के माध्यम से प्रदर्शित किया जाना चाहिए। जब ट्रक सुरंग छोड़ता है, तो टर्की झील सड़क के पास वापस आ जाती है। इंजीनियरिंग ने एक और यात्रा संभव बना दी है। इसका सबसे सरल उदाहरण निम्नलिखित है। कौन सी यात्राएं इस कनेक्शन को खुले रखने के लायक बनाएंगी?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+        "सबूत एक महत्वपूर्ण सड़क कनेक्शन, अताबाद में एक बहाल मार्ग, पूर्ण कॉरिडोर परियोजनाओं और वास्तविक सुविधाओं के साथ एक बंदरगाह का समर्थन करते हैं।"
+      ],
+      [
+        "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+        "यह भी दिखाता है कि दूरी अकेले समुद्री व्यापार के लिए एक सार्वभौमिक प्रतिस्थापन स्थापित नहीं कर सकता है।"
+      ],
+      [
+        "Commercial success must be demonstrated through continuing service and repeat demand.",
+        "वाणिज्यिक सफलता को निरंतर सेवा और बार-बार मांग के माध्यम से प्रदर्शित किया जाना चाहिए।"
+      ],
+      [
+        "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+        "जब ट्रक सुरंग छोड़ता है, तो टर्की झील सड़क के पास वापस आ जाती है।"
+      ],
+      [
+        "Engineering has made another journey possible.",
+        "इंजीनियरिंग ने एक और यात्रा संभव बना दी है।"
+      ],
+      [
+        "The strongest remaining question is simple.",
+        "इसका सबसे सरल उदाहरण निम्नलिखित है।"
+      ],
+      [
+        "Which journeys will make this connection worth keeping open?",
+        "कौन सी यात्राएं इस कनेक्शन को खुले रखने के लायक बनाएंगी?"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  }
+]

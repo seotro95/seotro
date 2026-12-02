@@ -1,0 +1,64 @@
+name: Karakoram exact remaining fifteen voices
+on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261203-voices.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        language: [es, fr, pt, fi, ja, ko, de, it, nl, pl, sv, da, no, cs, hi]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare original Melo backend modules and exact approved translations
+        run: |
+          python productions/china-pakistan-20261202/source/extract_source.py
+          cp productions/china-pakistan-20261202/source/reviewed-translations/*.json productions/china-pakistan-20261202/source/translations/
+          python -m pip install edge-tts==7.3.1 imageio-ffmpeg==0.6.0 numpy==2.2.6 soundfile==0.13.1 piper-tts==1.8.0 onnxruntime==1.23.2 sherpa-onnx==2.0.1 sherpa-onnx-core==2.0.1
+          mkdir -p "$RUNNER_TEMP/karakoram-bin"
+          python -c "import imageio_ffmpeg,os; os.symlink(imageio_ffmpeg.get_ffmpeg_exe(),os.environ['RUNNER_TEMP']+'/karakoram-bin/ffmpeg')"
+          echo "$RUNNER_TEMP/karakoram-bin" >> "$GITHUB_PATH"
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            productions/china-pakistan-20261202/source/runtime/models
+            productions/china-pakistan-20261202/source/audio/${{ matrix.language }}
+          key: karakoram-voice-${{ matrix.language }}-${{ github.sha }}
+          restore-keys: karakoram-voice-${{ matrix.language }}-
+      - name: Render exact voice and verify duration without pitch shift
+        env:
+          VOICE_THREADS: '3'
+        run: |
+          set -o pipefail
+          python -u productions/china-pakistan-20261202/source/render_country.py '${{ matrix.language }}' 2>&1 | tee productions/china-pakistan-20261202/source/voice-${{ matrix.language }}.log
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            productions/china-pakistan-20261202/source/runtime/models
+            productions/china-pakistan-20261202/source/audio/${{ matrix.language }}
+          key: karakoram-voice-${{ matrix.language }}-${{ github.sha }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: karakoram-voice-review-${{ matrix.language }}
+          path: |
+            productions/china-pakistan-20261202/source/audio/${{ matrix.language }}/*.json
+            productions/china-pakistan-20261202/source/delivery/REPORTS/${{ matrix.language }}.json
+            productions/china-pakistan-20261202/source/voice-${{ matrix.language }}.log
+          retention-days: 30
+      - name: Publish only successfully verified voice
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python productions/china-pakistan-20261202/source/publish_country.py '${{ matrix.language }}'

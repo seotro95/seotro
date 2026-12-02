@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Musta tie katoaa turkoosin veden alle. Miksi valtatie valtamerelle päättyisi järven pohjaan? Tämä on Attabad, Pohjois-Pakistanissa. Veden toisella puolella kuorma-autot ajavat nyt vuorenrinteen läpi kaivettuihin tunneleihin. Seuraa yhden lähetyksen Länsi-Kiinasta Arabianmerelle, ja suurempi kysymys tulee esiin. Mitä tarvitaan, jotta tämä vuoristoreitti olisi hyödyllinen päivästä toiseen? Vastaus alkaa joesta, joka yhtäkkiä lakkasi liikkumasta.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A strip of black road disappears beneath turquoise water.",
+        "Musta tie katoaa turkoosin veden alle."
+      ],
+      [
+        "Why would a highway to the ocean end at the bottom of a lake?",
+        "Miksi valtatie valtamerelle päättyisi järven pohjaan?"
+      ],
+      [
+        "This is Attabad, in northern Pakistan.",
+        "Tämä on Attabad, Pohjois-Pakistanissa."
+      ],
+      [
+        "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+        "Veden toisella puolella kuorma-autot ajavat nyt vuorenrinteen läpi kaivettuihin tunneleihin."
+      ],
+      [
+        "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+        "Seuraa yhden lähetyksen Länsi-Kiinasta Arabianmerelle, ja suurempi kysymys tulee esiin."
+      ],
+      [
+        "What does it take to make this mountain route useful, day after day?",
+        "Mitä tarvitaan, jotta tämä vuoristoreitti olisi hyödyllinen päivästä toiseen?"
+      ],
+      [
+        "The answer begins with a river that suddenly stopped moving.",
+        "Vastaus alkaa joesta, joka yhtäkkiä lakkasi liikkumasta."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Tammikuun neljäntenä päivänä vuonna kaksituhatta kymmenen maanvyöry tukki Hunza-joen. Vesi kerääntyi kiven taakse ja nielaisi osia Karakoram Highwaysta, katkaisten tärkeän yhteyden Pakistanin ja Kiinan välillä. Roskien raivaus ei koskaan riitä. Itse tie oli veden alla. Insinöörit lopulta palauttivat yhteyden uudella linjalla, joka sisälsi viisi tunnelia. Ensimmäinen yllätys on tämä: merelle päästäkseen tien on kierrettävä korkealla vuoristossa oleva järvi. Laakso oli muuttunut esteeksi, ja korvaajan oli löydettävä toinen tie sen läpi.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+        "Tammikuun neljäntenä päivänä vuonna kaksituhatta kymmenen maanvyöry tukki Hunza-joen."
+      ],
+      [
+        "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+        "Vesi kerääntyi kiven taakse ja nielaisi osia Karakoram Highwaysta, katkaisten tärkeän yhteyden Pakistanin ja Kiinan välillä."
+      ],
+      [
+        "Clearing debris would never be enough.",
+        "Roskien raivaus ei koskaan riitä."
+      ],
+      [
+        "The road itself was under water.",
+        "Itse tie oli veden alla."
+      ],
+      [
+        "Engineers eventually restored the link with a new alignment that included five tunnels.",
+        "Insinöörit lopulta palauttivat yhteyden uudella linjalla, joka sisälsi viisi tunnelia."
+      ],
+      [
+        "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+        "Ensimmäinen yllätys on tämä: merelle päästäkseen tien on kierrettävä korkealla vuoristossa oleva järvi."
+      ],
+      [
+        "The valley had become the obstacle, and the replacement would have to find another way through it.",
+        "Laakso oli muuttunut esteeksi, ja korvaajan oli löydettävä toinen tie sen läpi."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Kuvittele kuorma-auto, joka lähestyy vettä ennen kuin korvaaminen avautuu. Sen lasti ei voi uida. Veneen ylitys lisää toisen siirron, toisen jonon ja toisen mahdollisuuden myöhästyneelle toimitukselle. Kaukana, laivalla on oma lähtöaika. Tätä liikennekäytävä todellisuudessa sisältää: erillisiä matkoja, joiden on oltava sopusoinnussa keskenään. Kaunis tie ratkaisee vain osan ongelmasta. Attabadissa puuttuva yhteys teki tämän riippuvuuden näkyväksi. Yksi katkeamaton venymä saattoi pysäyttää liikkeet kauas laakson ulkopuolelle.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Picture a loaded truck approaching the water before that replacement opened.",
+        "Kuvittele kuorma-auto, joka lähestyy vettä ennen kuin korvaaminen avautuu."
+      ],
+      [
+        "Its cargo cannot swim.",
+        "Sen lasti ei voi uida."
+      ],
+      [
+        "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+        "Veneen ylitys lisää toisen siirron, toisen jonon ja toisen mahdollisuuden myöhästyneelle toimitukselle."
+      ],
+      [
+        "Far away, a ship has its own departure time.",
+        "Kaukana, laivalla on oma lähtöaika."
+      ],
+      [
+        "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+        "Tätä liikennekäytävä todellisuudessa sisältää: erillisiä matkoja, joiden on oltava sopusoinnussa keskenään."
+      ],
+      [
+        "A beautiful road solves only part of the problem.",
+        "Kaunis tie ratkaisee vain osan ongelmasta."
+      ],
+      [
+        "At Attabad, the missing connection made that dependence visible.",
+        "Attabadissa puuttuva yhteys teki tämän riippuvuuden näkyväksi."
+      ],
+      [
+        "One broken stretch could hold up movements far beyond the valley.",
+        "Yksi katkeamaton venymä saattoi pysäyttää liikkeet kauas laakson ulkopuolelle."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Katastrofi tuhosi myös koteja ja häiritsi yhteisöjä, joiden elämä oli täällä kauan ennen viimeisimpiä kauppasuunnitelmia. Järven myöhempi suosio vierailijoiden keskuudessa ei kuitenkaan korvaa tätä menetystä. Sen rannikko tarjoaa nyt poikkeuksellisen näkymän käytännölliseen insinööriratkaisuun: vanha reitti katoaa, kun taas korvaava reitti pitää linjansa kiinteän kallion läpi. Onnistunut korjaus on dokumentoitu. Se ei osoita, että kaikki tulevat esteet olisivat yhtä helposti hallittavissa. Jotta ymmärtäisimme, miksi kukaan hyväksyy nämä vaikeudet, meidän on poistuttava hetkeksi vuorilta ja katsottava merelle.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+        "Katastrofi tuhosi myös koteja ja häiritsi yhteisöjä, joiden elämä oli täällä kauan ennen viimeisimpiä kauppasuunnitelmia."
+      ],
+      [
+        "The lake's later popularity with visitors does not erase that loss.",
+        "Järven myöhempi suosio vierailijoiden keskuudessa ei kuitenkaan korvaa tätä menetystä."
+      ],
+      [
+        "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+        "Sen rannikko tarjoaa nyt poikkeuksellisen näkymän käytännölliseen insinööriratkaisuun: vanha reitti katoaa, kun taas korvaava reitti pitää linjansa kiinteän kallion läpi."
+      ],
+      [
+        "That successful repair is documented.",
+        "Onnistunut korjaus on dokumentoitu."
+      ],
+      [
+        "It does not prove that every future blockage will be equally manageable.",
+        "Se ei osoita, että kaikki tulevat esteet olisivat yhtä helposti hallittavissa."
+      ],
+      [
+        "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+        "Jotta ymmärtäisimme, miksi kukaan hyväksyy nämä vaikeudet, meidän on poistuttava hetkeksi vuorilta ja katsottava merelle."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Konttilaiva kuljettaa tuhansia teräslaatikoita. Jos samaa rahtia kuljetetaan maanteitse, siitä tulee valtava määrä erillisiä matkoja. Merellä vilkkaat reitit kohtaavat myös kapeita väyliä. Malaijan niemimaan ja Sumatran välissä sijaitseva Malakkasalmi yhdistää Intian valtameren Tyyneen valtamereen. Sen sijainnilla on merkitystä Lähi-idän ja Itä-Aasian väliselle kaupalle. Tällä pullonkaulalla on maailmanlaajuisia seurauksia. Vaihtoehtoisten reittien saatavilla pitäminen herättää kysymyksiä kestävyydestä sekä etäisyydestä.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A container ship carries thousands of steel boxes.",
+        "Konttilaiva kuljettaa tuhansia teräslaatikoita."
+      ],
+      [
+        "Move the same cargo by road and it becomes an immense number of separate trips.",
+        "Jos samaa rahtia kuljetetaan maanteitse, siitä tulee valtava määrä erillisiä matkoja."
+      ],
+      [
+        "At sea, busy routes also encounter narrow passages.",
+        "Merellä vilkkaat reitit kohtaavat myös kapeita väyliä."
+      ],
+      [
+        "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+        "Malaijan niemimaan ja Sumatran välissä sijaitseva Malakkasalmi yhdistää Intian valtameren Tyyneen valtamereen."
+      ],
+      [
+        "Its position matters to trade between the Middle East and East Asia.",
+        "Sen sijainnilla on merkitystä Lähi-idän ja Itä-Aasian väliselle kaupalle."
+      ],
+      [
+        "The bottleneck has global consequences.",
+        "Tällä pullonkaulalla on maailmanlaajuisia seurauksia."
+      ],
+      [
+        "Keeping alternative routes available raises questions of resilience as well as distance.",
+        "Vaihtoehtoisten reittien saatavilla pitäminen herättää kysymyksiä kestävyydestä sekä etäisyydestä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Kiinan itärannikolla on laajoja satamia. Sen läntiset alueet kohtaavat erilaisen maantieteelliset olosuhteet. Kashgarista lähtevän lähetyksen on saavutettava meriportti tai muu maaverkosto kohti sen asiakasta. Gwadar tarjoaa mahdollisen suunnan Pakistanin Arabianmeren rannikolla. Mutta seuraa linjaa etelään. Se ylittää rajan, kiipeää korkean solan, kiertää kapeita laaksoja, kulkee Pakistanin läpi ja saapuu satamaan. Jokainen muutos tuo mukanaan uuden toimintaongelman.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "China's eastern coast has extensive seaports.",
+        "Kiinan itärannikolla on laajoja satamia."
+      ],
+      [
+        "Its western regions face different geography.",
+        "Sen läntiset alueet kohtaavat erilaisen maantieteelliset olosuhteet."
+      ],
+      [
+        "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+        "Kashgarista lähtevän lähetyksen on saavutettava meriportti tai muu maaverkosto kohti sen asiakasta."
+      ],
+      [
+        "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+        "Gwadar tarjoaa mahdollisen suunnan Pakistanin Arabianmeren rannikolla."
+      ],
+      [
+        "But follow the line south.",
+        "Mutta seuraa linjaa etelään."
+      ],
+      [
+        "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+        "Se ylittää rajan, kiipeää korkean solan, kiertää kapeita laaksoja, kulkee Pakistanin läpi ja saapuu satamaan."
+      ],
+      [
+        "Each change introduces another operating problem.",
+        "Jokainen muutos tuo mukanaan uuden toimintaongelman."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Nyt laita todellinen tilaus tuon säiliön sisälle. Ehkä asiakas tarvitsee valmistettuja osia tiettyyn viikkoon mennessä. Asiaankuuluvasta kysymyksestä tulee toimitettujen tuotteiden kokonaiskustannus: kuljetus, käsittely, paperityöt, varastointi, vakuutus ja viivästyksen seuraukset. Etäisyys on yksi merkintä tässä laskelmassa. Luotettavuus voi muuttaa vastausta. Reitti voi olla arvokas joillekin Länsi-Kiinan lähetyksille, mutta siitä ei tule parasta vaihtoehtoa tavaroille, jotka on valmistettu Itä-Kiinan sataman vieressä. Lähtevä tehdas ja vastaanottava asiakas kuuluvat samaan kuvaan kuin tie.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Now put an actual order inside that container.",
+        "Nyt laita todellinen tilaus tuon säiliön sisälle."
+      ],
+      [
+        "Perhaps the customer needs manufactured parts by a particular week.",
+        "Ehkä asiakas tarvitsee valmistettuja osia tiettyyn viikkoon mennessä."
+      ],
+      [
+        "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+        "Asiaankuuluvasta kysymyksestä tulee toimitettujen tuotteiden kokonaiskustannus: kuljetus, käsittely, paperityöt, varastointi, vakuutus ja viivästyksen seuraukset."
+      ],
+      [
+        "Distance is one entry in that calculation.",
+        "Etäisyys on yksi merkintä tässä laskelmassa."
+      ],
+      [
+        "Reliability may change the answer.",
+        "Luotettavuus voi muuttaa vastausta."
+      ],
+      [
+        "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+        "Reitti voi olla arvokas joillekin Länsi-Kiinan lähetyksille, mutta siitä ei tule parasta vaihtoehtoa tavaroille, jotka on valmistettu Itä-Kiinan sataman vieressä."
+      ],
+      [
+        "The starting factory and the receiving customer belong in the same picture as the road.",
+        "Lähtevä tehdas ja vastaanottava asiakas kuuluvat samaan kuvaan kuin tie."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Tämän vuoksi kahden etäisyyden dramaattinen vertailu voi olla harhaanjohtavaa. Eri lähtökohdista, eri lasteista tai kuvitelluista putkista lasketut luvut eivät kuvaa samaa matkaa. Voimme määrittää maantieteelliset rajat ja tarkastaa valmiit linkit. Yleinen säästö jokaisen kuljetuksen osalta edellyttäisi paljon enemmän todisteita. Hyödyllinen kysymys on kapeampi ja mielenkiintoisempi: mitä liikkeitä tämä yhteys voi palvella hyvin? Selvittääksemme tämän, lähetyksemme poistuu kartalta ja astuu ensimmäiseen toimivaan maisemaan, jossa tiet jo kohtaavat toisia teitä.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "This is why a dramatic comparison between two distances can mislead.",
+        "Tämän vuoksi kahden etäisyyden dramaattinen vertailu voi olla harhaanjohtavaa."
+      ],
+      [
+        "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+        "Eri lähtökohdista, eri lasteista tai kuvitelluista putkista lasketut luvut eivät kuvaa samaa matkaa."
+      ],
+      [
+        "We can establish the geography and inspect completed links.",
+        "Voimme määrittää maantieteelliset rajat ja tarkastaa valmiit linkit."
+      ],
+      [
+        "A universal saving for every shipment would require much more evidence.",
+        "Yleinen säästö jokaisen kuljetuksen osalta edellyttäisi paljon enemmän todisteita."
+      ],
+      [
+        "The useful question is narrower and more interesting: which movements can this connection serve well?",
+        "Hyödyllinen kysymys on kapeampi ja mielenkiintoisempi: mitä liikkeitä tämä yhteys voi palvella hyvin?"
+      ],
+      [
+        "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+        "Selvittääksemme tämän, lähetyksemme poistuu kartalta ja astuu ensimmäiseen toimivaan maisemaan, jossa tiet jo kohtaavat toisia teitä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Kuvittele rahtiterminaali Kashgarin ulkopuolella, lähellä Kiinan länsirantaa. Aikuinen kuljettaja tarkistaa perävaunun kiinnityksen ja palaa ohjaamossa. Rahdilla on määränpää, paino ja asiakirjat. Rahti tekee kysymyksestä konkreettisen. Ennen ensimmäistä mutkaa jonkun on päätettävä, miten se kulkee, missä se pysähtyy ja missä se voi vaihtaa omistajaa. Matka alkaa näistä käytännön päätöksistä.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a freight yard outside Kashgar, near China's western edge.",
+        "Kuvittele rahtiterminaali Kashgarin ulkopuolella, lähellä Kiinan länsirantaa."
+      ],
+      [
+        "An adult driver checks a trailer fastening and returns to the cab.",
+        "Aikuinen kuljettaja tarkistaa perävaunun kiinnityksen ja palaa ohjaamossa."
+      ],
+      [
+        "The load has a destination, a weight, and documents.",
+        "Rahdilla on määränpää, paino ja asiakirjat."
+      ],
+      [
+        "The cargo makes the question concrete.",
+        "Rahti tekee kysymyksestä konkreettisen."
+      ],
+      [
+        "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+        "Ennen ensimmäistä mutkaa jonkun on päätettävä, miten se kulkee, missä se pysähtyy ja missä se voi vaihtaa omistajaa."
+      ],
+      [
+        "The journey begins with those practical decisions.",
+        "Matka alkaa näistä käytännön päätöksistä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Etelään päin tie johtaa Tashkurganiin ja korkeaan maahan lähellä Pakistanin rajaa. Asutukset, laidunmaat, kalpeat rinteet ja lumihuiput korvaavat ajatuksen kahden pisteen välisestä tyhjästä tilasta. Myös vanhempien matkustajien oli löydettävä kulkukelpoisia reittejä näiden maisemien läpi. Silkkitiet muodostivat reittien ja pysähdyspaikkojen vaihtelevan verkoston. Kauppiaat tarvitsivat vettä, ruokaa, suojaa, eläimiä ja sopimuksia matkan varrella olevien ihmisten kanssa. Heidän matkansa olivat riippuvaisia paikallisten yhteyksien ketjusta, aivan kuten nykyaikainen kuljetus on riippuvainen päällystetyn pinnan ulkopuolisista palveluista.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+        "Etelään päin tie johtaa Tashkurganiin ja korkeaan maahan lähellä Pakistanin rajaa."
+      ],
+      [
+        "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+        "Asutukset, laidunmaat, kalpeat rinteet ja lumihuiput korvaavat ajatuksen kahden pisteen välisestä tyhjästä tilasta."
+      ],
+      [
+        "Older travellers also had to find workable passages through these landscapes.",
+        "Myös vanhempien matkustajien oli löydettävä kulkukelpoisia reittejä näiden maisemien läpi."
+      ],
+      [
+        "The Silk Roads formed a network of changing routes and stopping places.",
+        "Silkkitiet muodostivat reittien ja pysähdyspaikkojen vaihtelevan verkoston."
+      ],
+      [
+        "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+        "Kauppiaat tarvitsivat vettä, ruokaa, suojaa, eläimiä ja sopimuksia matkan varrella olevien ihmisten kanssa."
+      ],
+      [
+        "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+        "Heidän matkansa olivat riippuvaisia paikallisten yhteyksien ketjusta, aivan kuten nykyaikainen kuljetus on riippuvainen päällystetyn pinnan ulkopuolisista palveluista."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Vertaa muulin selässä kuormaa kantavaa puista runkoa perävaunun kiinnikkeeseen. Molemmat kohteet vastaavat kysymykseen: miten kuorma pysyy kiinni, kun kantaja liikkuu? Nyt laajenna näkymää. Karavaanin on löydettävä seuraava pysähdyspaikkansa. Kuorma-auton on löydettävä polttoainetta, turvallinen pysäköintialue ja luotettava ylitys. Tämä vertailu selittää toistuvan kuljetusongelman. Se ei tee nykyaikaisesta valtatiestä identtistä tietyn muinaisen polun kanssa. Laaksot voivat kanavoida liikettä monien ajanjaksojen läpi säilyttämättä yhtä katkeamatonta reittiä vuosisatojen ajan.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Put a wooden pack saddle beside a trailer fastening.",
+        "Vertaa muulin selässä kuormaa kantavaa puista runkoa perävaunun kiinnikkeeseen."
+      ],
+      [
+        "Both objects answer a question: how does the load stay attached while the carrier moves?",
+        "Molemmat kohteet vastaavat kysymykseen: miten kuorma pysyy kiinni, kun kantaja liikkuu?"
+      ],
+      [
+        "Now widen the view.",
+        "Nyt laajenna näkymää."
+      ],
+      [
+        "A caravan must find its next stopping place.",
+        "Karavaanin on löydettävä seuraava pysähdyspaikkansa."
+      ],
+      [
+        "A truck must find fuel, a safe parking area, and a reliable crossing.",
+        "Kuorma-auton on löydettävä polttoainetta, turvallinen pysäköintialue ja luotettava ylitys."
+      ],
+      [
+        "This comparison explains a recurring transport problem.",
+        "Tämä vertailu selittää toistuvan kuljetusongelman."
+      ],
+      [
+        "It does not make a modern highway identical to a particular ancient trail.",
+        "Se ei tee nykyaikaisesta valtatiestä identtistä tietyn muinaisen polun kanssa."
+      ],
+      [
+        "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+        "Laaksot voivat kanavoida liikettä monien ajanjaksojen läpi säilyttämättä yhtä katkeamatonta reittiä vuosisatojen ajan."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Historiallinen vertailu jättää käytännön oppitunnin. Yhdyskäytävän saavuttaminen on hyödyllistä vain, jos seuraava vaihe toimii. Nykyaikainen kuorma-auto asettaa vaatimuksia, joita matkailuautolla ei ole koskaan ollut, aina akselikuormista polttoaineen syöttöihin. Voimme noudattaa näitä vaatimuksia olettamatta, että nykyaikainen reitti vain toistaa muinaista reittiä. Maaperä määrää omat valintansa. Edessä maasto nousee kohti Khunjerabia. Rahtimme lähestyy rajanylityspaikkaa, jossa rutiininomainen pysähdys vaatii enemmän valmistelua ja jossa toimintapolitiikan muutos voi muuttaa koko matkan aikataulua.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The historical comparison leaves a practical lesson.",
+        "Historiallinen vertailu jättää käytännön oppitunnin."
+      ],
+      [
+        "Reaching a gateway is useful only if the next stage works.",
+        "Yhdyskäytävän saavuttaminen on hyödyllistä vain, jos seuraava vaihe toimii."
+      ],
+      [
+        "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+        "Nykyaikainen kuorma-auto asettaa vaatimuksia, joita matkailuautolla ei ole koskaan ollut, aina akselikuormista polttoaineen syöttöihin."
+      ],
+      [
+        "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+        "Voimme noudattaa näitä vaatimuksia olettamatta, että nykyaikainen reitti vain toistaa muinaista reittiä."
+      ],
+      [
+        "The ground imposes its own choices.",
+        "Maaperä määrää omat valintansa."
+      ],
+      [
+        "Ahead, the terrain rises towards Khunjerab.",
+        "Edessä maasto nousee kohti Khunjerabia."
+      ],
+      [
+        "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+        "Rahtimme lähestyy rajanylityspaikkaa, jossa rutiininomainen pysähdys vaatii enemmän valmistelua ja jossa toimintapolitiikan muutos voi muuttaa koko matkan aikataulua."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Khunjerabissa tie saavuttaa rajanylityspaikan, joka sijaitsee lähes viiden tuhannen metrin korkeudessa merenpinnasta. Lumi ja paljas maa voivat olla samassa näkymässä. Kuvittele astuvasi ulos täällä pysäköidystä autosta. Ilma on ohut, tuuli puhaltaa avoimien rinteiden yli ja lämmin laakso tuntuu hyvin kaukaiselta. Kuorma-auto on tuonut lastinsa harjanteelle, mutta rajalle saapuminen on vain yksi vaihe. Kuljettajien, ajoneuvojen, asiakirjojen, tullimenettelyjen ja jatkomatkan on kaikkien täytettävä tämän korkean portin edellytykset.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+        "Khunjerabissa tie saavuttaa rajanylityspaikan, joka sijaitsee lähes viiden tuhannen metrin korkeudessa merenpinnasta."
+      ],
+      [
+        "Snow and exposed ground can occupy the same view.",
+        "Lumi ja paljas maa voivat olla samassa näkymässä."
+      ],
+      [
+        "Imagine stepping outside a parked vehicle here.",
+        "Kuvittele astuvasi ulos täällä pysäköidystä autosta."
+      ],
+      [
+        "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+        "Ilma on ohut, tuuli puhaltaa avoimien rinteiden yli ja lämmin laakso tuntuu hyvin kaukaiselta."
+      ],
+      [
+        "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+        "Kuorma-auto on tuonut lastinsa harjanteelle, mutta rajalle saapuminen on vain yksi vaihe."
+      ],
+      [
+        "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+        "Kuljettajien, ajoneuvojen, asiakirjojen, tullimenettelyjen ja jatkomatkan on kaikkien täytettävä tämän korkean portin edellytykset."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Monien vuosien ajan talvisulkeminen oli säännöllinen piirre tällä ylityksellä. Jos kuljettaja suunnittelee matkaa, kalenteri voi päättää, onko tämä portti vapaa. Virallinen ilmoitus muutti kuvaa: joulukuusta kaksi tuhatta kaksikymmentäneljä, Khunjerab oli tarkoitus toimia ympäri vuoden. Päivämäärällä on merkitystä. Se erottaa toisistaan vanhemman kausiluonteisen järjestelyn ja uudemman toimintapolitiikan. Rajan pitäminen käytettävissä talvikauppaa varten laajentaa sitä, mitä kuljetussuunnittelijat voivat yrittää. Se lisää myös niiden ihmisten ja laitteiden merkitystä, joita tarvitaan liikkumisen tukemiseen kylmien kuukausien aikana.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "For many years, winter closure was a regular feature of this crossing.",
+        "Monien vuosien ajan talvisulkeminen oli säännöllinen piirre tällä ylityksellä."
+      ],
+      [
+        "For a driver planning a journey, the calendar could decide whether this gate was available.",
+        "Jos kuljettaja suunnittelee matkaa, kalenteri voi päättää, onko tämä portti vapaa."
+      ],
+      [
+        "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
+        "Virallinen ilmoitus muutti kuvaa: joulukuusta kaksi tuhatta kaksikymmentäneljä, Khunjerab oli tarkoitus toimia ympäri vuoden."
+      ],
+      [
+        "The date matters.",
+        "Päivämäärällä on merkitystä."
+      ],
+      [
+        "It distinguishes an older seasonal arrangement from the newer operating policy.",
+        "Se erottaa toisistaan vanhemman kausiluonteisen järjestelyn ja uudemman toimintapolitiikan."
+      ],
+      [
+        "Keeping a border available for winter trade expands what transport planners can attempt.",
+        "Rajan pitäminen käytettävissä talvikauppaa varten laajentaa sitä, mitä kuljetussuunnittelijat voivat yrittää."
+      ],
+      [
+        "It also increases the importance of the people and equipment needed to support movement through the cold months.",
+        "Se lisää myös niiden ihmisten ja laitteiden merkitystä, joita tarvitaan liikkumisen tukemiseen kylmien kuukausien aikana."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Lumenpoistoauto antaa vakuutukselle fyysisen muodon. Sen terä työntää materiaalia pois ajotieltä, mutta yksi raivattu osuus on vain osa reittiä. Kuljettajat ovat edelleen riippuvaisia näkyvyydestä, käytettävissä olevista palveluista ja tien varrella tehdyistä päätöksistä. Seuraava lumisateesta tulee testi. Tämän portin pitäminen käytettävissä vaatii toistuvaa työtä, laitteita ja ihmisiä, jotka pystyvät toimimaan kylminä kuukausina. Ilmoitus luo tehtävän, joka on suoritettava paikan päällä.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A snow-clearing vehicle gives the policy a physical form.",
+        "Lumenpoistoauto antaa vakuutukselle fyysisen muodon."
+      ],
+      [
+        "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+        "Sen terä työntää materiaalia pois ajotieltä, mutta yksi raivattu osuus on vain osa reittiä."
+      ],
+      [
+        "Drivers still depend on visibility, available services, and decisions made along the road.",
+        "Kuljettajat ovat edelleen riippuvaisia näkyvyydestä, käytettävissä olevista palveluista ja tien varrella tehdyistä päätöksistä."
+      ],
+      [
+        "The next snowfall becomes the test.",
+        "Seuraava lumisateesta tulee testi."
+      ],
+      [
+        "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+        "Tämän portin pitäminen käytettävissä vaatii toistuvaa työtä, laitteita ja ihmisiä, jotka pystyvät toimimaan kylminä kuukausina."
+      ],
+      [
+        "An announcement creates a task that must be carried out on the ground.",
+        "Ilmoitus luo tehtävän, joka on suoritettava paikan päällä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Ympärivuotisella toiminnalla tarkoitetaan hallinnollista ja operatiivista sitoutumista. Se ei voi taata keskeytymätöntä liikennettä jokaisen myrskyn läpi. Se on lyhyt raja, joka on pidettävä ilmoituksen vieressä. Passin alapuolella tehtävä muuttuu jälleen. Lumi antaa tietä jyrkille laakson seinämille, ja tie alkaa kulkea kallion ja liikkuvan veden välissä. Harjanteen yli pääseminen on vastannut yhteen kysymykseen. Se ei ole vastannut seuraavaan kysymykseen: mihin insinöörit voivat sijoittaa luotettavan tien, kun laaksossa ei ole juurikaan varatilaa?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Year-round operation describes an administrative and operational commitment.",
+        "Ympärivuotisella toiminnalla tarkoitetaan hallinnollista ja operatiivista sitoutumista."
+      ],
+      [
+        "It cannot guarantee uninterrupted traffic through every storm.",
+        "Se ei voi taata keskeytymätöntä liikennettä jokaisen myrskyn läpi."
+      ],
+      [
+        "That is the short limit to keep beside the announcement.",
+        "Se on lyhyt raja, joka on pidettävä ilmoituksen vieressä."
+      ],
+      [
+        "Below the pass, the task changes again.",
+        "Passin alapuolella tehtävä muuttuu jälleen."
+      ],
+      [
+        "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+        "Lumi antaa tietä jyrkille laakson seinämille, ja tie alkaa kulkea kallion ja liikkuvan veden välissä."
+      ],
+      [
+        "Getting over the crest has answered one question.",
+        "Harjanteen yli pääseminen on vastannut yhteen kysymykseen."
+      ],
+      [
+        "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+        "Se ei ole vastannut seuraavaan kysymykseen: mihin insinöörit voivat sijoittaa luotettavan tien, kun laaksossa ei ole juurikaan varatilaa?"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Laakson pohjassa virtaa joki. Jyrkät rinteet miehittävät sen sivut. Tien on löydettävä paikkansa niiden välistä. Korkealla olevasta näkökulmasta se saattaa näyttää vain ohuelta naarmulta kalliota pitkin. Tietasolla tämä naarmu on sarja päätöksiä, jotka koskevat mutkia, siltoja, tukirakenteita ja vedenpoistoa. Siirrä se poispäin joesta ja sinun täytyy ehkä leikata rinteessä. Siirrä sitä kohti jokea ja saatat altistaa sen eroosiolle. Jokainen valinta muuttaa työtä, jota tarvitaan saman päällystyskaistaleen tukemiseen.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A river occupies the bottom of the valley.",
+        "Laakson pohjassa virtaa joki."
+      ],
+      [
+        "Steep slopes occupy its sides.",
+        "Jyrkät rinteet miehittävät sen sivut."
+      ],
+      [
+        "The road must find a position between them.",
+        "Tien on löydettävä paikkansa niiden välistä."
+      ],
+      [
+        "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+        "Korkealla olevasta näkökulmasta se saattaa näyttää vain ohuelta naarmulta kalliota pitkin."
+      ],
+      [
+        "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+        "Tietasolla tämä naarmu on sarja päätöksiä, jotka koskevat mutkia, siltoja, tukirakenteita ja vedenpoistoa."
+      ],
+      [
+        "Move it away from the river and you may have to cut into the slope.",
+        "Siirrä se poispäin joesta ja sinun täytyy ehkä leikata rinteessä."
+      ],
+      [
+        "Move it towards the river and you may expose it to erosion.",
+        "Siirrä sitä kohti jokea ja saatat altistaa sen eroosiolle."
+      ],
+      [
+        "Each choice changes the work needed to support the same strip of pavement.",
+        "Jokainen valinta muuttaa työtä, jota tarvitaan saman päällystyskaistaleen tukemiseen."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Kuvittele viemäriaukko suojatun huoltoalueen vieressä. Vesi kulkee tien alla sen sijaan, että se kulkeutuisi tien pinnan yli. Sateen ja sulamisveden on päästävä jonnekin; virtauksen estäminen voi vahingoittaa liikennettä kantavaa rakennetta. Putki tarjoaa kontrolloidun kulkuväylän. Pienillä rakenteilla on suuri vastuu. Pitkän vuoristotien toisella puolella niiden kunnolla on merkitystä kuuluisten tunnelien rinnalla, vaikka kukaan ei pysähtyisi kuvaamaan niitä.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a drainage opening beside a protected maintenance area.",
+        "Kuvittele viemäriaukko suojatun huoltoalueen vieressä."
+      ],
+      [
+        "Water passes beneath the road instead of across its surface.",
+        "Vesi kulkee tien alla sen sijaan, että se kulkeutuisi tien pinnan yli."
+      ],
+      [
+        "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+        "Sateen ja sulamisveden on päästävä jonnekin; virtauksen estäminen voi vahingoittaa liikennettä kantavaa rakennetta."
+      ],
+      [
+        "A culvert provides a controlled passage.",
+        "Putki tarjoaa kontrolloidun kulkuväylän."
+      ],
+      [
+        "Small structures carry large responsibilities.",
+        "Pienillä rakenteilla on suuri vastuu."
+      ],
+      [
+        "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+        "Pitkän vuoristotien toisella puolella niiden kunnolla on merkitystä kuuluisten tunnelien rinnalla, vaikka kukaan ei pysähtyisi kuvaamaan niitä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Katso nyt ylöspäin. Löysä kivi voi saavuttaa reitin ylhäältä, kun taas joki voi hyökätä sen tukeen alhaalta. Insinöörit tutkivat maaperää, valitsevat kohdistukset ja käyttävät tietyille paikoille sopivia suojatoimenpiteitä. Huoltohenkilöstö tarkastaa, puhdistaa ja korjaa. Kuljettaja kokee tämän seurauksena, että tie on avoin, kapea tai tilapäisesti estetty. Lähetysasiakas kokee sen toimituksena, joka saapuu ajoissa tai tarvitsee uuden suunnitelman. Geologisista prosesseista tulee osa kaupallista aikataulua hyvin suoran seurausten ketjun kautta.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Now look upwards.",
+        "Katso nyt ylöspäin."
+      ],
+      [
+        "Loose rock can reach the route from above, while a river can attack its support from below.",
+        "Löysä kivi voi saavuttaa reitin ylhäältä, kun taas joki voi hyökätä sen tukeen alhaalta."
+      ],
+      [
+        "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+        "Insinöörit tutkivat maaperää, valitsevat kohdistukset ja käyttävät tietyille paikoille sopivia suojatoimenpiteitä."
+      ],
+      [
+        "Maintenance crews inspect, clear, and repair.",
+        "Huoltohenkilöstö tarkastaa, puhdistaa ja korjaa."
+      ],
+      [
+        "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+        "Kuljettaja kokee tämän seurauksena, että tie on avoin, kapea tai tilapäisesti estetty."
+      ],
+      [
+        "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+        "Lähetysasiakas kokee sen toimituksena, joka saapuu ajoissa tai tarvitsee uuden suunnitelman."
+      ],
+      [
+        "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+        "Geologisista prosesseista tulee osa kaupallista aikataulua hyvin suoran seurausten ketjun kautta."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Mikään yksittäinen tukiseinä tai tunneli ei ratkaise kaikkia rinteitä moottoritien varrella. Erityiset maaperän olosuhteet vaativat erityisiä arviointeja; tässä olevat kohtaukset kuvaavat mekanismeja pikemminkin kuin sertifioituja malleja todelliselle työmaalle. Laajempi näkökulma on näkyvissä ilman, että teeskentelemme ratkaisevamme näitä malleja itse. Reitin rakentaminen luo jatkuvan suhteen veteen, kallioon ja säähän. Attabadissa kaikki kolme muuttivat reittiä sellaisessa mittakaavassa, että tavallinen rauhoittelu ei voinut peruuttaa sitä. Se vie meidät takaisin järvelle, ja viidelle vuorenrinteessä olevalle aukolle.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "No single retaining wall or tunnel design resolves every slope along the highway.",
+        "Mikään yksittäinen tukiseinä tai tunneli ei ratkaise kaikkia rinteitä moottoritien varrella."
+      ],
+      [
+        "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+        "Erityiset maaperän olosuhteet vaativat erityisiä arviointeja; tässä olevat kohtaukset kuvaavat mekanismeja pikemminkin kuin sertifioituja malleja todelliselle työmaalle."
+      ],
+      [
+        "The broader point is visible without pretending to solve those designs ourselves.",
+        "Laajempi näkökulma on näkyvissä ilman, että teeskentelemme ratkaisevamme näitä malleja itse."
+      ],
+      [
+        "Building the route creates a continuing relationship with water, rock, and weather.",
+        "Reitin rakentaminen luo jatkuvan suhteen veteen, kallioon ja säähän."
+      ],
+      [
+        "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+        "Attabadissa kaikki kolme muuttivat reittiä sellaisessa mittakaavassa, että tavallinen rauhoittelu ei voinut peruuttaa sitä."
+      ],
+      [
+        "That takes us back to the lake, and to five openings cut into the mountainside.",
+        "Se vie meidät takaisin järvelle, ja viidelle vuorenrinteessä olevalle aukolle."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Syyskuussa kaksituhattaviisitoista Attabadin yhteys palautettiin uudella, kaksikymmentäneljä kilometriä pitkällä tielinjauksella, johon kuuluu viisi tunnelia. Järvi jäi. Tie löysi toisen tien. Insinöörit asettivat liikenteen uudelle linjalle vuorenrinteen läpi katastrofin muuttaman laakson viereen. Tämä erottelu selittää saavutuksen: yhteyden mukauttamisen siihen maisemaan, joka nyt oli olemassa. Suuret liikennekäytävät kasvavat sekä uudisrakentamisen että uudisrakentamisen myötä.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+        "Syyskuussa kaksituhattaviisitoista Attabadin yhteys palautettiin uudella, kaksikymmentäneljä kilometriä pitkällä tielinjauksella, johon kuuluu viisi tunnelia."
+      ],
+      [
+        "The lake remained.",
+        "Järvi jäi."
+      ],
+      [
+        "The road found another way.",
+        "Tie löysi toisen tien."
+      ],
+      [
+        "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+        "Insinöörit asettivat liikenteen uudelle linjalle vuorenrinteen läpi katastrofin muuttaman laakson viereen."
+      ],
+      [
+        "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+        "Tämä erottelu selittää saavutuksen: yhteyden mukauttamisen siihen maisemaan, joka nyt oli olemassa."
+      ],
+      [
+        "Major transport corridors grow through rebuilding as well as new construction.",
+        "Suuret liikennekäytävät kasvavat sekä uudisrakentamisen että uudisrakentamisen myötä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Kuvittele, että astuisit johonkin noista tunneleista liikkuvassa ajoneuvossa. Kirkas päivänvalo valaisee sisätilat. Reitti pitää linjaa kallion läpi ja palaa sitten takaisin avoimeen järven rannalle. Ulkopuolelta katsottuna portaali merkitsee kahden ympäristön kohtaamista. Tietunnelin sisäpuolella tarvitaan vakaa aukko, viemäröinti, sopiva tiepinta ja tunnelin rakenteeseen sopivat käyttömääräykset. Ajopinta on vain se osa, johon matkustaja koskee. Suuri osa suunnittelusta on olemassa, jotta käytettävissä oleva tila olisi käytettävissä ajan mittaan.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine entering one of those tunnels in a moving vehicle.",
+        "Kuvittele, että astuisit johonkin noista tunneleista liikkuvassa ajoneuvossa."
+      ],
+      [
+        "Bright daylight becomes an illuminated interior.",
+        "Kirkas päivänvalo valaisee sisätilat."
+      ],
+      [
+        "The route holds a line through rock, then returns you to the open lake shore.",
+        "Reitti pitää linjaa kallion läpi ja palaa sitten takaisin avoimeen järven rannalle."
+      ],
+      [
+        "From outside, the portal marks a meeting between two environments.",
+        "Ulkopuolelta katsottuna portaali merkitsee kahden ympäristön kohtaamista."
+      ],
+      [
+        "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+        "Tietunnelin sisäpuolella tarvitaan vakaa aukko, viemäröinti, sopiva tiepinta ja tunnelin rakenteeseen sopivat käyttömääräykset."
+      ],
+      [
+        "The driving surface is only the part the traveller touches.",
+        "Ajopinta on vain se osa, johon matkustaja koskee."
+      ],
+      [
+        "Much of the engineering exists to keep that usable space available over time.",
+        "Suuri osa suunnittelusta on olemassa, jotta käytettävissä oleva tila olisi käytettävissä ajan mittaan."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Myös silta ja tunneli ratkaisevat eri osia linjauksesta. Yksi ylittää aukon, toinen kulkee esteen läpi. Niiden välissä on kuitenkin oltava lyhyempiä avoimia osia, jotka yhdistyvät turvallisesti ympäröivään tiehen. Ajattele sellaisen lauseen kokoamista, jossa jokaisen sanan täytyy kohdata seuraava sana juuri oikeassa kohdassa. Puuttuva linkki rikkoo merkityksen. Rahtireitillä puuttuva yhteys katkaisee matkan. Siksi onnistuneella kunnostuksella on enemmän merkitystä kuin kaivetun kallion kokonaispituudella tai lasketulla päällysteellä.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A bridge and a tunnel also solve different pieces of the alignment.",
+        "Myös silta ja tunneli ratkaisevat eri osia linjauksesta."
+      ],
+      [
+        "One spans a gap; the other passes through a barrier.",
+        "Yksi ylittää aukon, toinen kulkee esteen läpi."
+      ],
+      [
+        "Between them, shorter open sections must still connect safely to the surrounding road.",
+        "Niiden välissä on kuitenkin oltava lyhyempiä avoimia osia, jotka yhdistyvät turvallisesti ympäröivään tiehen."
+      ],
+      [
+        "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+        "Ajattele sellaisen lauseen kokoamista, jossa jokaisen sanan täytyy kohdata seuraava sana juuri oikeassa kohdassa."
+      ],
+      [
+        "A missing link breaks the meaning.",
+        "Puuttuva linkki rikkoo merkityksen."
+      ],
+      [
+        "On a freight route, a missing connection breaks the journey.",
+        "Rahtireitillä puuttuva yhteys katkaisee matkan."
+      ],
+      [
+        "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+        "Siksi onnistuneella kunnostuksella on enemmän merkitystä kuin kaivetun kallion kokonaispituudella tai lasketulla päällysteellä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Nämä viisi tunnelia osoittavat täydellisen vastauksen tällä alueella. Niiden olemassaolo ei tee jokaisesta pitkän aikavälin käytävää koskevasta ehdotuksesta valmiita rakennelmia. Kiinan ja Pakistanin välinen talouskäytävä kokoaa yhteen eri-ikäisiä, eri tarkoituksia palvelevia ja eri vaiheissa olevia hankkeita. Luotettava selostus erottaa nämä hankkeiden vaiheet toisistaan. Kun järvi on lähetyksemme takana, seuraava vaihe avautuu laajempaan maahan. Tie on kohtaamassa verkoston, jonka hyödyllisyys riippuu paljon enemmästä kuin yhdestä dramaattisesta vuorten läpi kulkevasta reitistä.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The five tunnels demonstrate a completed response at this location.",
+        "Nämä viisi tunnelia osoittavat täydellisen vastauksen tällä alueella."
+      ],
+      [
+        "Their existence does not turn every long-term corridor proposal into a completed facility.",
+        "Niiden olemassaolo ei tee jokaisesta pitkän aikavälin käytävää koskevasta ehdotuksesta valmiita rakennelmia."
+      ],
+      [
+        "The China–Pakistan Economic Corridor brings together projects of different ages, purposes, and states of completion.",
+        "Kiinan ja Pakistanin välinen talouskäytävä kokoaa yhteen eri-ikäisiä, eri tarkoituksia palvelevia ja eri vaiheissa olevia hankkeita."
+      ],
+      [
+        "A sound account keeps those categories visible.",
+        "Luotettava selostus erottaa nämä hankkeiden vaiheet toisistaan."
+      ],
+      [
+        "With the lake behind our shipment, the next stage opens into a wider country.",
+        "Kun järvi on lähetyksemme takana, seuraava vaihe avautuu laajempaan maahan."
+      ],
+      [
+        "The road is about to meet a network whose usefulness depends on much more than one dramatic passage through the mountains.",
+        "Tie on kohtaamassa verkoston, jonka hyödyllisyys riippuu paljon enemmästä kuin yhdestä dramaattisesta vuorten läpi kulkevasta reitistä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Tasangoilla visuaalinen mittakaava muuttuu. Leveämmät tiet ja tiheämmät asutuskeskukset luovat enemmän tavaraliikenteen yhteyksiä. Yksi valmistunut käytävähanke on Multan–Sukkur-moottoritie, jonka pituus on 392 kilometriä. Toinen on Havelian–Thakot-parannus kauempana pohjoisessa. Nämä ovat eri linkkejä suuremman verkoston sisällä. Ne eivät pakota kaikkia lähetyksiä kulkemaan samaa reittiä. Kuorman valitsema reitti riippuu sen lähtöpaikasta, määränpäästä, käytettävissä olevista yhteyksistä ja niistä olosuhteista, jotka koskevat sen matkaa.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "On the plains, the visual scale changes.",
+        "Tasangoilla visuaalinen mittakaava muuttuu."
+      ],
+      [
+        "Broader roads and closer settlements create more freight connections.",
+        "Leveämmät tiet ja tiheämmät asutuskeskukset luovat enemmän tavaraliikenteen yhteyksiä."
+      ],
+      [
+        "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+        "Yksi valmistunut käytävähanke on Multan–Sukkur-moottoritie, jonka pituus on 392 kilometriä."
+      ],
+      [
+        "Another is the Havelian–Thakot improvement farther north.",
+        "Toinen on Havelian–Thakot-parannus kauempana pohjoisessa."
+      ],
+      [
+        "These are different links within a larger network.",
+        "Nämä ovat eri linkkejä suuremman verkoston sisällä."
+      ],
+      [
+        "They do not make every shipment follow one identical itinerary.",
+        "Ne eivät pakota kaikkia lähetyksiä kulkemaan samaa reittiä."
+      ],
+      [
+        "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+        "Kuorman valitsema reitti riippuu sen lähtöpaikasta, määränpäästä, käytettävissä olevista yhteyksistä ja niistä olosuhteista, jotka koskevat sen matkaa."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Seuraa havainnollistavaa konttiamme turvalliselle rahtialueelle. Työntekijät tarkistavat kuorman paperit, kun taas toinen ajoneuvo odottaa käsittelyalueen ulkopuolella. Lähetys saattaa vaatia varastointia, eri perävaunua tai järjestelyjä sen seuraavaa vaihetta varten. Nämä ovat mahdollisuuksia palveluille ja työpaikoille, mutta ne kuluttavat myös aikaa ja rahaa. Luotettavat telakat, viestintä, polttoaine ja sähkö auttavat tietä toimimaan osana kaupallista järjestelmää. Päällystetystä yhteydestä tulee hyödyllisempi, kun sitä tukevat palvelut pystyvät pysymään sen houkuttelemien liikkeiden vauhdissa.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Follow our illustrative container into a secure freight yard.",
+        "Seuraa havainnollistavaa konttiamme turvalliselle rahtialueelle."
+      ],
+      [
+        "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+        "Työntekijät tarkistavat kuorman paperit, kun taas toinen ajoneuvo odottaa käsittelyalueen ulkopuolella."
+      ],
+      [
+        "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+        "Lähetys saattaa vaatia varastointia, eri perävaunua tai järjestelyjä sen seuraavaa vaihetta varten."
+      ],
+      [
+        "These are opportunities for services and jobs, but they also consume time and money.",
+        "Nämä ovat mahdollisuuksia palveluille ja työpaikoille, mutta ne kuluttavat myös aikaa ja rahaa."
+      ],
+      [
+        "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+        "Luotettavat telakat, viestintä, polttoaine ja sähkö auttavat tietä toimimaan osana kaupallista järjestelmää."
+      ],
+      [
+        "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+        "Päällystetystä yhteydestä tulee hyödyllisempi, kun sitä tukevat palvelut pystyvät pysymään sen houkuttelemien liikkeiden vauhdissa."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Valmistuneisiin käytäväyhteyksiin kuuluu myös kahdeksansataa kaksikymmentä kilometriä pitkä kuituoptinen hanke. Sen lasti on tietoa: tilaukset, aikataulut ja asiakirjat kulkevat fyysisten tavaroiden rinnalla eri yhteyden kautta. Liikenne, viestintä, energia ja teollisuus ovat riippuvaisia toisistaan. Linkkien on tehtävä yhteistyötä. Tehdas tarvitsee voimaa ja asiakkaita; lähetys tarvitsee järjestelyjä molemmissa päissä.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+        "Valmistuneisiin käytäväyhteyksiin kuuluu myös kahdeksansataa kaksikymmentä kilometriä pitkä kuituoptinen hanke."
+      ],
+      [
+        "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+        "Sen lasti on tietoa: tilaukset, aikataulut ja asiakirjat kulkevat fyysisten tavaroiden rinnalla eri yhteyden kautta."
+      ],
+      [
+        "Transport, communications, energy, and industry depend on one another.",
+        "Liikenne, viestintä, energia ja teollisuus ovat riippuvaisia toisistaan."
+      ],
+      [
+        "The links have to cooperate.",
+        "Linkkien on tehtävä yhteistyötä."
+      ],
+      [
+        "A factory needs power and customers; a shipment needs arrangements at both ends.",
+        "Tehdas tarvitsee voimaa ja asiakkaita; lähetys tarvitsee järjestelyjä molemmissa päissä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Virallisessa projektiluettelossa erotetaan myös valmistuneet työt vielä valmisteilla olevista projekteista. Pakistanin päärautatielinjan ehdotettu parantaminen on erillinen hanke, johon kuuluu tietty reitti Pakistanin sisällä. Sitä ei pitäisi esittää valmiina rautatielinjana, joka kulkee Khunjerabin läpi. Tämä erottelu estää kunnianhimoista karttaa muuttumasta hiljaa olemassa olevaa palvelua koskevaksi väitteeksi. Meidän konttimme jatkaa matkaansa kohti rannikkoa käyttäen siihen todellisuudessa käytettävissä olevia linkkejä. Veden äärellä odottaa toinenkin tärkeä ero: sataman olemassaolo ja kiireisen laivaliikenteen olemassaolo ovat eri asioita.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The official project list also distinguishes completed work from projects still in preparation.",
+        "Virallisessa projektiluettelossa erotetaan myös valmistuneet työt vielä valmisteilla olevista projekteista."
+      ],
+      [
+        "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+        "Pakistanin päärautatielinjan ehdotettu parantaminen on erillinen hanke, johon kuuluu tietty reitti Pakistanin sisällä."
+      ],
+      [
+        "It should not be presented as a finished railway across Khunjerab.",
+        "Sitä ei pitäisi esittää valmiina rautatielinjana, joka kulkee Khunjerabin läpi."
+      ],
+      [
+        "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+        "Tämä erottelu estää kunnianhimoista karttaa muuttumasta hiljaa olemassa olevaa palvelua koskevaksi väitteeksi."
+      ],
+      [
+        "Our container continues towards the coast using the links actually available to it.",
+        "Meidän konttimme jatkaa matkaansa kohti rannikkoa käyttäen siihen todellisuudessa käytettävissä olevia linkkejä."
+      ],
+      [
+        "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+        "Veden äärellä odottaa toinenkin tärkeä ero: sataman olemassaolo ja kiireisen laivaliikenteen olemassaolo ovat eri asioita."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Gwadarin satamaviranomaiset listaavat kolme monikäyttöistä laituripaikkaa noin kuusisataa metriä pitkän laiturin varrella. Kuvittele laiva, joka lähestyy Arabianmereltä. Se tarvitsee sopivan kanavan, tarpeeksi vettä sen alla, ja tilaa kääntyä ja kiinnittää. Sen lasti tarvitsee sitten käsittelyä ja jatkokuljetusta. Rannikko tarjoaa paikan. Palvelu on rakennettava laitteilla ja ihmisillä, jotka koordinoivat varsinaisten alusten ja niiden lastien liikkeitä.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+        "Gwadarin satamaviranomaiset listaavat kolme monikäyttöistä laituripaikkaa noin kuusisataa metriä pitkän laiturin varrella."
+      ],
+      [
+        "Imagine a ship approaching from the Arabian Sea.",
+        "Kuvittele laiva, joka lähestyy Arabianmereltä."
+      ],
+      [
+        "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+        "Se tarvitsee sopivan kanavan, tarpeeksi vettä sen alla, ja tilaa kääntyä ja kiinnittää."
+      ],
+      [
+        "Its cargo then needs handling and onward transport.",
+        "Sen lasti tarvitsee sitten käsittelyä ja jatkokuljetusta."
+      ],
+      [
+        "The coastline supplies a position.",
+        "Rannikko tarjoaa paikan."
+      ],
+      [
+        "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+        "Palvelu on rakennettava laitteilla ja ihmisillä, jotka koordinoivat varsinaisten alusten ja niiden lastien liikkeitä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Seuraa kontti, kun se saavuttaa maahan. Nosturi laskee kontin odottavalle perävaunulle. Kuorma-auto jatkaa matkaansa kohti satamaa sen sijaan, että se päättäisi matkan nosturilla. Gwadarin East Bay Expressway, yhdeksäntoista kilometrin pituinen yhteys, joka vihittiin käyttöön kesäkuussa kaksi tuhatta kaksikymmentäkaksi, yhdistää sataman ja vapaa-alueen kohti rannikkomoottoritieverkkoa. Siinä käsitellään käytännön kysymystä: miten rahti liikkuu sataman ja sen ulkopuolella olevien teiden välillä? Jopa pitkä kansainvälinen käytävä voi olla riippuvainen sen lopullisen paikallisen yhteyden laadusta.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Follow a container as it reaches land.",
+        "Seuraa kontti, kun se saavuttaa maahan."
+      ],
+      [
+        "A lift places it on a waiting trailer.",
+        "Nosturi laskee kontin odottavalle perävaunulle."
+      ],
+      [
+        "The truck heads for the port connection rather than ending its journey at the crane.",
+        "Kuorma-auto jatkaa matkaansa kohti satamaa sen sijaan, että se päättäisi matkan nosturilla."
+      ],
+      [
+        "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+        "Gwadarin East Bay Expressway, yhdeksäntoista kilometrin pituinen yhteys, joka vihittiin käyttöön kesäkuussa kaksi tuhatta kaksikymmentäkaksi, yhdistää sataman ja vapaa-alueen kohti rannikkomoottoritieverkkoa."
+      ],
+      [
+        "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+        "Siinä käsitellään käytännön kysymystä: miten rahti liikkuu sataman ja sen ulkopuolella olevien teiden välillä?"
+      ],
+      [
+        "Even a long international corridor can depend on the quality of its final local connection.",
+        "Jopa pitkä kansainvälinen käytävä voi olla riippuvainen sen lopullisen paikallisen yhteyden laadusta."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Sitten siirry pois säiliöistä tavalliseen vesihanaan. Gwadar on myös paikka, jossa ihmiset elävät ja työskentelevät. Vesihuolto, sähkö, koulutus, pääsy ja vaikutukset olemassa oleviin elinkeinoihin kuuluvat samaan tiliin kuin uusi infrastruktuuri. Virallisessa käytävän rekisterissä luetellaan joulukuussa kaksituhatta kaksikymmentäkolme avattu suolanpoistolaitos, kun taas muut vesihankkeet näkyvät eri vaiheissa. Valmiin laitoksen nimeäminen on hyödyllistä. Niin on myös kysymys siitä, saavuttaako vesi sitä tarvitsevia ihmisiä ja työpaikkoja riittävän johdonmukaisesti päivittäisen elämän tukemiseksi.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Then move away from the containers to an ordinary water tap.",
+        "Sitten siirry pois säiliöistä tavalliseen vesihanaan."
+      ],
+      [
+        "Gwadar is also a place where people live and work.",
+        "Gwadar on myös paikka, jossa ihmiset elävät ja työskentelevät."
+      ],
+      [
+        "Water supply, electricity, training, access, and the effects on existing livelihoods belong in the same account as new infrastructure.",
+        "Vesihuolto, sähkö, koulutus, pääsy ja vaikutukset olemassa oleviin elinkeinoihin kuuluvat samaan tiliin kuin uusi infrastruktuuri."
+      ],
+      [
+        "The official corridor record lists a desalination plant inaugurated in December two thousand twenty-three, while other water projects appear in different stages.",
+        "Virallisessa käytävän rekisterissä luetellaan joulukuussa kaksituhatta kaksikymmentäkolme avattu suolanpoistolaitos, kun taas muut vesihankkeet näkyvät eri vaiheissa."
+      ],
+      [
+        "Naming a completed plant is useful.",
+        "Valmiin laitoksen nimeäminen on hyödyllistä."
+      ],
+      [
+        "So is asking whether supply reaches the people and workplaces that need it, consistently enough to support daily life.",
+        "Niin on myös kysymys siitä, saavuttaako vesi sitä tarvitsevia ihmisiä ja työpaikkoja riittävän johdonmukaisesti päivittäisen elämän tukemiseksi."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Yleissuunnitelma kuvaa tarkoitettua tulevaisuutta; vihkiminen merkitsee tiettyä virstanpylvästä; jatkuva palvelu edellyttää omaa todistusaineistoaan. Näiden pitäisi pysyä erillään, kun arvioidaan satamaa ja kaupunkia. Lentokenttä ja vapaa-alue lisäävät mahdollisuuksia, mutta lähetyksemme tarvitsee silti asiakkaalle sopivan kuljetusyhteyden. Nosturi voi laittaa laatikon laituriin. Se ei voi luoda kysyntää sisällölle. Vuoristojen ja moottoritien jälkeen vaikein jäljellä oleva este ei ehkä ole ollenkaan dramaattinen. Se voi olla tyhjä tila purjehdusaikataulussa.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+        "Yleissuunnitelma kuvaa tarkoitettua tulevaisuutta; vihkiminen merkitsee tiettyä virstanpylvästä; jatkuva palvelu edellyttää omaa todistusaineistoaan."
+      ],
+      [
+        "These should remain separate when judging the port and city.",
+        "Näiden pitäisi pysyä erillään, kun arvioidaan satamaa ja kaupunkia."
+      ],
+      [
+        "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+        "Lentokenttä ja vapaa-alue lisäävät mahdollisuuksia, mutta lähetyksemme tarvitsee silti asiakkaalle sopivan kuljetusyhteyden."
+      ],
+      [
+        "The crane can put a box on a quay.",
+        "Nosturi voi laittaa laatikon laituriin."
+      ],
+      [
+        "It cannot create demand for the contents.",
+        "Se ei voi luoda kysyntää sisällölle."
+      ],
+      [
+        "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+        "Vuoristojen ja moottoritien jälkeen vaikein jäljellä oleva este ei ehkä ole ollenkaan dramaattinen."
+      ],
+      [
+        "It may be an empty space on a sailing schedule.",
+        "Se voi olla tyhjä tila purjehdusaikataulussa."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Kahdella samanlaisella säiliöllä voi olla hyvin erilainen kuljetustaloudellisuus. Yksi kuljettaa arvokkaita tavaroita, jotka painavat suhteellisen vähän; toinen pitää raskasta, halpaa tuotetta. Niiden omistajat voivat valita eri reittejä samasta kaupungista. Kuormitus muuttaa vastausta. Määräaika, palautuskuorma tai uusi määränpää muuttavat laskelmaa jälleen kerran. Hyödyllinen käytävä houkuttelee asiakkaita toistuvasti. Menestys tarkoittaa sitä, että riittävästi yrityksiä löytää kokonaisvaltaisen palvelun, joka kannattaa ostaa, eikä vain yhtä ajoneuvoa, joka suorittaa matkan loppuun.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Two identical containers can have very different transport economics.",
+        "Kahdella samanlaisella säiliöllä voi olla hyvin erilainen kuljetustaloudellisuus."
+      ],
+      [
+        "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+        "Yksi kuljettaa arvokkaita tavaroita, jotka painavat suhteellisen vähän; toinen pitää raskasta, halpaa tuotetta."
+      ],
+      [
+        "Their owners may choose different routes from the same city.",
+        "Niiden omistajat voivat valita eri reittejä samasta kaupungista."
+      ],
+      [
+        "The load changes the answer.",
+        "Kuormitus muuttaa vastausta."
+      ],
+      [
+        "A deadline, a return load, or a new destination changes the calculation again.",
+        "Määräaika, palautuskuorma tai uusi määränpää muuttavat laskelmaa jälleen kerran."
+      ],
+      [
+        "A useful corridor attracts customers repeatedly.",
+        "Hyödyllinen käytävä houkuttelee asiakkaita toistuvasti."
+      ],
+      [
+        "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+        "Menestys tarkoittaa sitä, että riittävästi yrityksiä löytää kokonaisvaltaisen palvelun, joka kannattaa ostaa, eikä vain yhtä ajoneuvoa, joka suorittaa matkan loppuun."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Kuvittele, että lähettäjä vertailee kahta todellista tarjousta. Yhdellä reitillä on pidempi matka, mutta ennustettavissa oleva yhteys. Toinen näyttää lyhyemmältä, mutta siihen sisältyy epävarmaa odottelua vaihtopisteessä. Paperilla edullisemmasta vaihtoehdosta voi tulla kallis, jos lasti jää seuraavasta lähtöstään jälkeen. Varastointi, ylimääräinen käsittely ja viiveet vastaanottavassa tehtaassa voivat muuttaa tulosta. Tässä esimerkissä ei lasketa käytävän yleistä hintaa. Siinä selitetään, mitä kysymyksiä oikeudenmukaisessa vertailussa on esitettävä, ennen kuin yksi reitti julistetaan selväksi voittajaksi.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine a dispatcher comparing two actual offers.",
+        "Kuvittele, että lähettäjä vertailee kahta todellista tarjousta."
+      ],
+      [
+        "One route has a longer distance but a predictable connection.",
+        "Yhdellä reitillä on pidempi matka, mutta ennustettavissa oleva yhteys."
+      ],
+      [
+        "Another looks shorter but includes uncertain waiting at a transfer point.",
+        "Toinen näyttää lyhyemmältä, mutta siihen sisältyy epävarmaa odottelua vaihtopisteessä."
+      ],
+      [
+        "The cheaper choice on paper can become expensive if the load misses its next departure.",
+        "Paperilla edullisemmasta vaihtoehdosta voi tulla kallis, jos lasti jää seuraavasta lähtöstään jälkeen."
+      ],
+      [
+        "Storage, additional handling, and delays at the receiving factory can change the result.",
+        "Varastointi, ylimääräinen käsittely ja viiveet vastaanottavassa tehtaassa voivat muuttaa tulosta."
+      ],
+      [
+        "This example does not calculate a universal price for the corridor.",
+        "Tässä esimerkissä ei lasketa käytävän yleistä hintaa."
+      ],
+      [
+        "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+        "Siinä selitetään, mitä kysymyksiä oikeudenmukaisessa vertailussa on esitettävä, ennen kuin yksi reitti julistetaan selväksi voittajaksi."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Öljyn kuljetus havainnollistaa erityisen hyvin suurten rahtimäärien ongelmaa. Säiliöauto kuljettaa valtavaa kuormaa. Öljyn kuljettaminen sisämaahan maanteitse edellyttää ajoneuvoja, käsittelyä, varastointia ja vuoristomatkailua. Pelkästään valtatie ei pysty tarjoamaan samaa jatkuvaa virtausta kuin tarkoitukseen rakennettu putkisto. Valtameren ohituskaistaa koskevissa väitteissä on näin ollen tunnistettava todelliset kuljetusvälineet ja niiden toimintakapasiteetti. Käytävällä voi olla alueellista arvoa tiettyjen kaupankäyntien, palvelujen ja yhteyksien kautta, kun taas suurin osa kaukaisista meriliikenteistä on edelleen riippuvaisia muista reiteistä.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Oil makes the scale problem especially clear.",
+        "Öljyn kuljetus havainnollistaa erityisen hyvin suurten rahtimäärien ongelmaa."
+      ],
+      [
+        "A tanker moves an enormous load.",
+        "Säiliöauto kuljettaa valtavaa kuormaa."
+      ],
+      [
+        "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+        "Öljyn kuljettaminen sisämaahan maanteitse edellyttää ajoneuvoja, käsittelyä, varastointia ja vuoristomatkailua."
+      ],
+      [
+        "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+        "Pelkästään valtatie ei pysty tarjoamaan samaa jatkuvaa virtausta kuin tarkoitukseen rakennettu putkisto."
+      ],
+      [
+        "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+        "Valtameren ohituskaistaa koskevissa väitteissä on näin ollen tunnistettava todelliset kuljetusvälineet ja niiden toimintakapasiteetti."
+      ],
+      [
+        "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+        "Käytävällä voi olla alueellista arvoa tiettyjen kaupankäyntien, palvelujen ja yhteyksien kautta, kun taas suurin osa kaukaisista meriliikenteistä on edelleen riippuvaisia muista reiteistä."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Konkreettiset säästöt edellyttävät vertailukelpoisia lähtöpaikkoja, määräpaikkoja, rahteja, palvelutasoja ja nykyisiä kustannuksia. Ilman näitä ehtoja etäisyyksien vaikuttava pari ei voi päättää jokaisen lähetyksen vastauksesta. Fyysinen matka luo kuitenkin joukon toisiinsa liittyviä mahdollisuuksia ja rajoituksia. Tekniikka on avannut yhteyksiä vaikean maaston läpi. Asiakkaiden on edelleen päätettävä, miten he käyttävät niitä. Voimme nyt palata ensimmäiselle veden alla olevalle tienkaistaleelle ja vastata kysymykseen, joka toi meidät tänne.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
+        "Konkreettiset säästöt edellyttävät vertailukelpoisia lähtöpaikkoja, määräpaikkoja, rahteja, palvelutasoja ja nykyisiä kustannuksia."
+      ],
+      [
+        "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
+        "Ilman näitä ehtoja etäisyyksien vaikuttava pari ei voi päättää jokaisen lähetyksen vastauksesta."
+      ],
+      [
+        "What the physical journey does establish is a set of linked possibilities and constraints.",
+        "Fyysinen matka luo kuitenkin joukon toisiinsa liittyviä mahdollisuuksia ja rajoituksia."
+      ],
+      [
+        "The engineering has opened connections through difficult terrain.",
+        "Tekniikka on avannut yhteyksiä vaikean maaston läpi."
+      ],
+      [
+        "Customers must still decide how to use them.",
+        "Asiakkaiden on edelleen päätettävä, miten he käyttävät niitä."
+      ],
+      [
+        "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
+        "Voimme nyt palata ensimmäiselle veden alla olevalle tienkaistaleelle ja vastata kysymykseen, joka toi meidät tänne."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Upotettu tie Attabadissa on edelleen voimakas kuva, koska se osoittaa yhteyden, jonka maantiede katkaisi. Järven yläpuolella sijaitseva korvaava reitti osoittaa, mitä koordinoidulla suunnittelulla voidaan palauttaa. Laajenna näkymä koko matkalle. Kuljetuksemme on tarvinnut tien korkealle maahan, toimivan rajan, käytettävissä olevat laaksoyhteydet, palvelut Pakistanin halki, rannikkoyhteyden ja järjestelyt satamassa. Jokainen osa antaa jotain, mitä muut eivät voi tarjota. Käytävän hyödyllisyys ilmenee pikemminkin kokonaisesta matkasta kuin sen varrella olevasta kaikkein näyttävimmästä rakenteesta.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The drowned road at Attabad is still a powerful image because it shows a connection that geography interrupted.",
+        "Upotettu tie Attabadissa on edelleen voimakas kuva, koska se osoittaa yhteyden, jonka maantiede katkaisi."
+      ],
+      [
+        "Above the lake, the replacement route shows what coordinated engineering can restore.",
+        "Järven yläpuolella sijaitseva korvaava reitti osoittaa, mitä koordinoidulla suunnittelulla voidaan palauttaa."
+      ],
+      [
+        "Expand the view to the whole journey.",
+        "Laajenna näkymä koko matkalle."
+      ],
+      [
+        "Our shipment has needed a road into the high country, a functioning border, usable valley links, services across Pakistan, a coastal connection, and arrangements at the port.",
+        "Kuljetuksemme on tarvinnut tien korkealle maahan, toimivan rajan, käytettävissä olevat laaksoyhteydet, palvelut Pakistanin halki, rannikkoyhteyden ja järjestelyt satamassa."
+      ],
+      [
+        "Each part contributes something the others cannot supply.",
+        "Jokainen osa antaa jotain, mitä muut eivät voi tarjota."
+      ],
+      [
+        "The corridor's usefulness emerges from the complete journey, rather than from the most spectacular structure along it.",
+        "Käytävän hyödyllisyys ilmenee pikemminkin kokonaisesta matkasta kuin sen varrella olevasta kaikkein näyttävimmästä rakenteesta."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Joten miksi valita reitti näiden vuorten läpi kohti valtamerta? Siksi, että se tarjoaa toisen suunnan tietyille paikoille ja tietyille liikkeille, ja koska yhteydet voivat myös palvella matkan varrella olevia yhteisöjä ja yrityksiä. Se, hyötyykö lähetys, riippuu siitä, onko sille tarjolla täydellistä palvelua. Hankkeet tarjoavat mahdollisuuksia rakentaa tällaista palvelua. Ne eivät poista tarvetta ylläpitää tietä, toimittaa kaupunkia, operoida ylityspaikkaa, käsitellä rahtia tai löytää asiakkaita, jotka ovat halukkaita palaamaan seuraavan tilauksen kanssa.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "So why take a route through these mountains towards the ocean?",
+        "Joten miksi valita reitti näiden vuorten läpi kohti valtamerta?"
+      ],
+      [
+        "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+        "Siksi, että se tarjoaa toisen suunnan tietyille paikoille ja tietyille liikkeille, ja koska yhteydet voivat myös palvella matkan varrella olevia yhteisöjä ja yrityksiä."
+      ],
+      [
+        "Whether a shipment benefits depends on the full service available to it.",
+        "Se, hyötyykö lähetys, riippuu siitä, onko sille tarjolla täydellistä palvelua."
+      ],
+      [
+        "The projects provide opportunities to build that service.",
+        "Hankkeet tarjoavat mahdollisuuksia rakentaa tällaista palvelua."
+      ],
+      [
+        "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+        "Ne eivät poista tarvetta ylläpitää tietä, toimittaa kaupunkia, operoida ylityspaikkaa, käsitellä rahtia tai löytää asiakkaita, jotka ovat halukkaita palaamaan seuraavan tilauksen kanssa."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Kuvittele, että kuljettaja tarkastaa saman kiinnityksen pitkän työpäivän päätteeksi. Suuresta reitistä on tullut tavallisia päätöksiä: missä pysähtyä, kehen ottaa yhteyttä ja milloin jatkaa. Kauempana etelässä toinen työntekijä valmistelee laituripaikkaa tai tarkastaa konttiliikennettä. Niiden tehtävien on täytettävä. Luotettavuus rakentuu toistolla. Tämä on se, mitä avajaiset voivat aloittaa, mutta eivät voi lopettaa: tehdä vaikeasta matkasta niin luotettava, että tuntemattomat voivat järjestää työnsä sen ympärille.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "Imagine the driver checking the same fastening at the end of a long day.",
+        "Kuvittele, että kuljettaja tarkastaa saman kiinnityksen pitkän työpäivän päätteeksi."
+      ],
+      [
+        "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+        "Suuresta reitistä on tullut tavallisia päätöksiä: missä pysähtyä, kehen ottaa yhteyttä ja milloin jatkaa."
+      ],
+      [
+        "Farther south, another worker prepares a berth or checks a container movement.",
+        "Kauempana etelässä toinen työntekijä valmistelee laituripaikkaa tai tarkastaa konttiliikennettä."
+      ],
+      [
+        "Their tasks must meet.",
+        "Niiden tehtävien on täytettävä."
+      ],
+      [
+        "Reliability is built through repetition.",
+        "Luotettavuus rakentuu toistolla."
+      ],
+      [
+        "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+        "Tämä on se, mitä avajaiset voivat aloittaa, mutta eivät voi lopettaa: tehdä vaikeasta matkasta niin luotettava, että tuntemattomat voivat järjestää työnsä sen ympärille."
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Todisteet tukevat tärkeää tieyhteyttä, kunnostettua kulkua Attabadissa, valmiiksi saatettuja käytävähankkeita ja satamaa, jossa on todelliset tilat. Se osoittaa myös, miksi etäisyys ei yksinään voi korvata meriliikennettä yleisesti. Kaupallinen menestys on osoitettava jatkuvalla palvelulla ja toistuvalla kysynnällä. Kun kuorma-auto poistuu tunnelista, turkoosi järvi palaa takaisin tien viereen. Suunnittelu on mahdollistanut uuden matkan. Vahvin jäljellä oleva kysymys on yksinkertainen. Mitkä matkat tekevät tästä yhteydestä avoimen pitämisen arvoisen?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": true,
+    "sentence_pairs": [
+      [
+        "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+        "Todisteet tukevat tärkeää tieyhteyttä, kunnostettua kulkua Attabadissa, valmiiksi saatettuja käytävähankkeita ja satamaa, jossa on todelliset tilat."
+      ],
+      [
+        "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+        "Se osoittaa myös, miksi etäisyys ei yksinään voi korvata meriliikennettä yleisesti."
+      ],
+      [
+        "Commercial success must be demonstrated through continuing service and repeat demand.",
+        "Kaupallinen menestys on osoitettava jatkuvalla palvelulla ja toistuvalla kysynnällä."
+      ],
+      [
+        "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+        "Kun kuorma-auto poistuu tunnelista, turkoosi järvi palaa takaisin tien viereen."
+      ],
+      [
+        "Engineering has made another journey possible.",
+        "Suunnittelu on mahdollistanut uuden matkan."
+      ],
+      [
+        "The strongest remaining question is simple.",
+        "Vahvin jäljellä oleva kysymys on yksinkertainen."
+      ],
+      [
+        "Which journeys will make this connection worth keeping open?",
+        "Mitkä matkat tekevät tästä yhteydestä avoimen pitämisen arvoisen?"
+      ]
+    ],
+    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+  }
+]
