@@ -1,0 +1,22 @@
+name: Publish requested Sanaa twenty minute documentary materials
+on:
+  push:
+    branches: [codex/sanaa-21m42s-20261203]
+    paths: ['deliveries/sanaa_20261203/READY.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /deliveries/sanaa_20261203/
+      - name: Verify completed files and publish authorized downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python deliveries/sanaa_20261203/publish_release.py

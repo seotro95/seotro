@@ -1,0 +1,274 @@
+[
+  {
+    "locale": "en-US",
+    "voice_id": "en-US-AndrewNeural",
+    "engine": "edge",
+    "backend_language": "en-US",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_My_Tieng_Anh_21m42s.mp3",
+    "reference_full_audio_sha256": "df27784a383f6386a0c2f7e9d943fb525ca7e0bfc3b448b36a38482f93389b0c",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/en-US.mp3",
+    "reference_excerpt_sha256": "63fe2c3e48a0ee0af3ae6eec6dc743caa23b0f888c027134501af1358d513555",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "vi-VN",
+    "voice_id": "vi-VN-NamMinhNeural",
+    "engine": "edge",
+    "backend_language": "vi-VN",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Viet_Nam_Nam_Minh_21m42s.mp3",
+    "reference_full_audio_sha256": "9bc731c82d51cbe2fd5c93db42145fec2dd459e9aef16a67b3bafd42176a054c",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/vi-VN.mp3",
+    "reference_excerpt_sha256": "c6c45c1b42e95b738d4ace9ad4dea2be76fc914a19f68f6d1903445c4f69bf64",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "es-ES",
+    "voice_id": "es-ES-AlvaroNeural",
+    "engine": "edge",
+    "backend_language": "es-ES",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Tay_Ban_Nha_21m42s.mp3",
+    "reference_full_audio_sha256": "12ed930bc19677beb35e8e3198182879eaf788ef16892675f4c9be6b2537e019",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/es-ES.mp3",
+    "reference_excerpt_sha256": "467296acaaf067a445b0eabdf66c6b1db06912cb63593a198ea48932f7eb3895",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fr-FR",
+    "voice_id": "fr-FR-YvesNeural",
+    "engine": "edge",
+    "backend_language": "fr-FR",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Phap_Yves_21m42s.mp3",
+    "reference_full_audio_sha256": "2b1357c755bf12eb4a86291e53d8419d6a289038f40ab3767391363016e08ce4",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/fr-FR.mp3",
+    "reference_excerpt_sha256": "3bf6dfb7d3a68dbfe73cd533efba284f4a8bae25ccd537ddb9392f9a3d222915",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ja-JP",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "JP",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Nhat_Ban_21m42s.mp3",
+    "reference_full_audio_sha256": "edbb336a46238a7fec2a6ef4bbde02ac9c69f467e7480c299f67070ab5631028",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/ja-JP.mp3",
+    "reference_excerpt_sha256": "ae0cf67fc47f6bb6638e0e70cc8813d90bc4458c02f5c67a46bc81fb25852ffa",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ko-KR",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "KR",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Han_Quoc_21m42s.mp3",
+    "reference_full_audio_sha256": "e6860b2a110b1e3b681650a5419337feb55af1ebbbe73bb39f896fb6a5cd0958",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/ko-KR.mp3",
+    "reference_excerpt_sha256": "14a858e392e5e0e77305376674f6d913091e107cd796ea3a22e79d8017203598",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "de-DE",
+    "voice_id": "piper:de_DE-thorsten-medium:0",
+    "engine": "piper",
+    "backend_language": "DE",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Duc_21m42s.mp3",
+    "reference_full_audio_sha256": "51749ac22d473684a6bb632af820dc6829cede853f78c63a630d9885bc27f57c",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/de-DE.mp3",
+    "reference_excerpt_sha256": "8310cb8dd4908cd09fe11ace31d3561d289445b718843c837a18ec08683e1d7a",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "it-IT",
+    "voice_id": "piper:it_IT-riccardo-x_low:0",
+    "engine": "piper",
+    "backend_language": "IT",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Y_21m42s.mp3",
+    "reference_full_audio_sha256": "b980522975d9f83feb49ac844c2fee1df004457c6a1282a29ad6326704ff682b",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/it-IT.mp3",
+    "reference_excerpt_sha256": "2109f4046685d06bb938e3a4e2632bc0cfd8a888805883f03015b5f5a5573568",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pt-PT",
+    "voice_id": "pt-PT-DuarteNeural",
+    "engine": "edge",
+    "backend_language": "pt-PT",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Bo_Dao_Nha_21m42s.mp3",
+    "reference_full_audio_sha256": "cf7ab294df1f3eb10233d3d9dae3adcc4859bacf127fbcf722fc103b6f9938b1",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/pt-PT.mp3",
+    "reference_excerpt_sha256": "11e7f40b0160fcb106ad7025c6bdc4042d24c5ad315dd36f8a02568037136c44",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nl-NL",
+    "voice_id": "piper:nl_NL-pim-medium:0",
+    "engine": "piper",
+    "backend_language": "NL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Ha_Lan_21m42s.mp3",
+    "reference_full_audio_sha256": "a4a4711c8cec95104e7ddb0c6ef76706b17e9ec8d1c3444927e36615ae5e8c75",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/nl-NL.mp3",
+    "reference_excerpt_sha256": "3b7e999a3f3ab1cfb200aef5ce1a2b9d121295ac22ba5282003e37c5915d6aaa",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pl-PL",
+    "voice_id": "piper:pl_PL-mc_speech-medium:0",
+    "engine": "piper",
+    "backend_language": "PL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Ba_Lan_21m42s.mp3",
+    "reference_full_audio_sha256": "587558a064b72ca01322aaf8348d489e2078b65d0e69766c7d65d4aa930e38b8",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/pl-PL.mp3",
+    "reference_excerpt_sha256": "9532ab302b03031ed067a518bc6ca8baf400afb742e64cdfb2ba2f565de94009",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "sv-SE",
+    "voice_id": "piper:sv_SE-nst-medium:0",
+    "engine": "piper",
+    "backend_language": "SV",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Thuy_Dien_21m42s.mp3",
+    "reference_full_audio_sha256": "e091773505604b2dc06b88b453e5b9287f19521d74e8de3deef1731c6683a711",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/sv-SE.mp3",
+    "reference_excerpt_sha256": "dbcc4c74909bafc660b319f49b653c87baa60613f3e5bd1ae0eb50a6fb82de87",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "da-DK",
+    "voice_id": "piper:da_DK-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "DA",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Dan_Mach_21m42s.mp3",
+    "reference_full_audio_sha256": "f80655fb61dcb756eeb367aee4504e026accd1413012c418bc4eaafb1007ded4",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/da-DK.mp3",
+    "reference_excerpt_sha256": "7521bc92a94c45b5187a724819830608bca35d87231ff7c8ac2a5da29ae9da57",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fi-FI",
+    "voice_id": "fi-FI-HarriNeural",
+    "engine": "edge",
+    "backend_language": "fi-FI",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Phan_Lan_21m42s.mp3",
+    "reference_full_audio_sha256": "5a7c74360160c0f7d9ebdc4c7ab96d04a43cf027752ff6c473f9b3f64c553fc4",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/fi-FI.mp3",
+    "reference_excerpt_sha256": "be4e23721265555d70d33710126ce464c305c36ffecc6c95fcf6933167fc94b0",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nb-NO",
+    "voice_id": "piper:no_NO-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "NO",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Na_Uy_21m42s.mp3",
+    "reference_full_audio_sha256": "6482ee671d867ab9d447e2b35052aac625c5152becdee4599cc2abb588b7de68",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/nb-NO.mp3",
+    "reference_excerpt_sha256": "1fdcbcc9b76c97ee8e8044377e225c88da72070bb992219e3be2d7a965521288",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "cs-CZ",
+    "voice_id": "piper:cs_CZ-jirka-medium:0",
+    "engine": "piper",
+    "backend_language": "CS",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_Sec_21m42s.mp3",
+    "reference_full_audio_sha256": "728fbd8cf659d1fc099fbc7f6eb7c11c590255d151b1ae4bfa5d6af1bcc1c0bf",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/cs-CZ.mp3",
+    "reference_excerpt_sha256": "ea240ba619376d2b96b68da94b27751e4ce720149478ae45469010d942e7dbd2",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "hi-IN",
+    "voice_id": "piper:hi_IN-rohan-medium:0",
+    "engine": "piper",
+    "backend_language": "HI",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/sanaa-21m42s-20261203/SANAA_An_Do_21m42s.mp3",
+    "reference_full_audio_sha256": "012b8c084d104ef3d0991333ea851245aee73da7865f5590c20a8c55c59ba876",
+    "reference_excerpt_local": "/workspace/series_current/SANAA_REFERENCE_15S/hi-IN.mp3",
+    "reference_excerpt_sha256": "c3ea4bfcef6849d3ef23119216d31d3f853de922a6c7b9ab40c379c9e64de6a8",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  }
+]

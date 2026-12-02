@@ -1,0 +1,17 @@
+{
+  "locale": "en-US",
+  "voice_id": "en-US-AndrewNeural",
+  "base_speed": 0.98,
+  "alignment_speed": 1.0,
+  "pitch_shift": false,
+  "target_seconds": 1302,
+  "decoded_samples_48000": 62496000,
+  "source_commit": "4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043",
+  "mp3_filename": "SANAA_My_Tieng_Anh_21m42s.mp3",
+  "mp3_bytes": 15624620,
+  "mp3_sha256": "df27784a383f6386a0c2f7e9d943fb525ca7e0bfc3b448b36a38482f93389b0c",
+  "narration_cues": 179,
+  "provider_text_all_selected_units_match": true,
+  "provider_boundary_mode": "Word or sentence metadata as available; any estimated caption split logged; speech is never cut",
+  "independent_native_listening_review": false
+}

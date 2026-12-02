@@ -1,0 +1,557 @@
+{
+  "publication_attempt": 1,
+  "target_seconds": 1302,
+  "voices": [
+    {
+      "path": "voices/SANAA_An_Do_21m42s.mp3",
+      "sha256": "012b8c084d104ef3d0991333ea851245aee73da7865f5590c20a8c55c59ba876",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Ba_Lan_21m42s.mp3",
+      "sha256": "587558a064b72ca01322aaf8348d489e2078b65d0e69766c7d65d4aa930e38b8",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Bo_Dao_Nha_21m42s.mp3",
+      "sha256": "cf7ab294df1f3eb10233d3d9dae3adcc4859bacf127fbcf722fc103b6f9938b1",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Dan_Mach_21m42s.mp3",
+      "sha256": "f80655fb61dcb756eeb367aee4504e026accd1413012c418bc4eaafb1007ded4",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Duc_21m42s.mp3",
+      "sha256": "51749ac22d473684a6bb632af820dc6829cede853f78c63a630d9885bc27f57c",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Ha_Lan_21m42s.mp3",
+      "sha256": "a4a4711c8cec95104e7ddb0c6ef76706b17e9ec8d1c3444927e36615ae5e8c75",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Han_Quoc_21m42s.mp3",
+      "sha256": "e6860b2a110b1e3b681650a5419337feb55af1ebbbe73bb39f896fb6a5cd0958",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_My_Tieng_Anh_21m42s.mp3",
+      "sha256": "df27784a383f6386a0c2f7e9d943fb525ca7e0bfc3b448b36a38482f93389b0c",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Na_Uy_21m42s.mp3",
+      "sha256": "6482ee671d867ab9d447e2b35052aac625c5152becdee4599cc2abb588b7de68",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Nhat_Ban_21m42s.mp3",
+      "sha256": "edbb336a46238a7fec2a6ef4bbde02ac9c69f467e7480c299f67070ab5631028",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Phan_Lan_21m42s.mp3",
+      "sha256": "5a7c74360160c0f7d9ebdc4c7ab96d04a43cf027752ff6c473f9b3f64c553fc4",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Phap_Yves_21m42s.mp3",
+      "sha256": "2b1357c755bf12eb4a86291e53d8419d6a289038f40ab3767391363016e08ce4",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Sec_21m42s.mp3",
+      "sha256": "728fbd8cf659d1fc099fbc7f6eb7c11c590255d151b1ae4bfa5d6af1bcc1c0bf",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Tay_Ban_Nha_21m42s.mp3",
+      "sha256": "12ed930bc19677beb35e8e3198182879eaf788ef16892675f4c9be6b2537e019",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Thuy_Dien_21m42s.mp3",
+      "sha256": "e091773505604b2dc06b88b453e5b9287f19521d74e8de3deef1731c6683a711",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Viet_Nam_Nam_Minh_21m42s.mp3",
+      "sha256": "9bc731c82d51cbe2fd5c93db42145fec2dd459e9aef16a67b3bafd42176a054c",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Y_21m42s.mp3",
+      "sha256": "b980522975d9f83feb49ac844c2fee1df004457c6a1282a29ad6326704ff682b",
+      "bytes": 15624620
+    }
+  ],
+  "files": [
+    {
+      "path": "voices/SANAA_An_Do_21m42s.mp3",
+      "sha256": "012b8c084d104ef3d0991333ea851245aee73da7865f5590c20a8c55c59ba876",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Ba_Lan_21m42s.mp3",
+      "sha256": "587558a064b72ca01322aaf8348d489e2078b65d0e69766c7d65d4aa930e38b8",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Bo_Dao_Nha_21m42s.mp3",
+      "sha256": "cf7ab294df1f3eb10233d3d9dae3adcc4859bacf127fbcf722fc103b6f9938b1",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Dan_Mach_21m42s.mp3",
+      "sha256": "f80655fb61dcb756eeb367aee4504e026accd1413012c418bc4eaafb1007ded4",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Duc_21m42s.mp3",
+      "sha256": "51749ac22d473684a6bb632af820dc6829cede853f78c63a630d9885bc27f57c",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Ha_Lan_21m42s.mp3",
+      "sha256": "a4a4711c8cec95104e7ddb0c6ef76706b17e9ec8d1c3444927e36615ae5e8c75",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Han_Quoc_21m42s.mp3",
+      "sha256": "e6860b2a110b1e3b681650a5419337feb55af1ebbbe73bb39f896fb6a5cd0958",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_My_Tieng_Anh_21m42s.mp3",
+      "sha256": "df27784a383f6386a0c2f7e9d943fb525ca7e0bfc3b448b36a38482f93389b0c",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Na_Uy_21m42s.mp3",
+      "sha256": "6482ee671d867ab9d447e2b35052aac625c5152becdee4599cc2abb588b7de68",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Nhat_Ban_21m42s.mp3",
+      "sha256": "edbb336a46238a7fec2a6ef4bbde02ac9c69f467e7480c299f67070ab5631028",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Phan_Lan_21m42s.mp3",
+      "sha256": "5a7c74360160c0f7d9ebdc4c7ab96d04a43cf027752ff6c473f9b3f64c553fc4",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Phap_Yves_21m42s.mp3",
+      "sha256": "2b1357c755bf12eb4a86291e53d8419d6a289038f40ab3767391363016e08ce4",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Sec_21m42s.mp3",
+      "sha256": "728fbd8cf659d1fc099fbc7f6eb7c11c590255d151b1ae4bfa5d6af1bcc1c0bf",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Tay_Ban_Nha_21m42s.mp3",
+      "sha256": "12ed930bc19677beb35e8e3198182879eaf788ef16892675f4c9be6b2537e019",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Thuy_Dien_21m42s.mp3",
+      "sha256": "e091773505604b2dc06b88b453e5b9287f19521d74e8de3deef1731c6683a711",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Viet_Nam_Nam_Minh_21m42s.mp3",
+      "sha256": "9bc731c82d51cbe2fd5c93db42145fec2dd459e9aef16a67b3bafd42176a054c",
+      "bytes": 15624620
+    },
+    {
+      "path": "voices/SANAA_Y_21m42s.mp3",
+      "sha256": "b980522975d9f83feb49ac844c2fee1df004457c6a1282a29ad6326704ff682b",
+      "bytes": 15624620
+    },
+    {
+      "path": "documents/5_TIEU_DE_5_PROMPT_THUMBNAIL.txt",
+      "sha256": "58f5eabb08e8de46633ef95e4d096c70be612426a3d1c4feb7f9d02a9faad977",
+      "bytes": 5619
+    },
+    {
+      "path": "documents/BANG_CHUNG_THEO_CHU_DE.csv",
+      "sha256": "f99cdcd6386be2f60768318152da1798be7281b84c8cc0b9937d5cbdd7a4e2cb",
+      "bytes": 1793
+    },
+    {
+      "path": "documents/DANH_SACH_TAI_VOICE.txt",
+      "sha256": "1f4514755f7c321a90f24d0a57c95202f862b00be3eba65f3ce02a28083196fa",
+      "bytes": 3910
+    },
+    {
+      "path": "documents/DOI_CHIEU_BAI_NGUON.csv",
+      "sha256": "72667df26fa0629d606ab8bc7b4f710c33c6b0e2ed01bacd14097127aa10194b",
+      "bytes": 941
+    },
+    {
+      "path": "documents/DU_PHONG_132_140.csv",
+      "sha256": "2274eff48219ac1b0398f137d2c28e9e2fc2aa179f9628348b029e3cfb8d3d87",
+      "bytes": 589
+    },
+    {
+      "path": "documents/EDL_131_CANH.csv",
+      "sha256": "0b90e632e2df2164dd621f846cab62b573de7f80883972e142639ad53822c867",
+      "bytes": 10514
+    },
+    {
+      "path": "documents/GHI_CHU_TAI_SU_DUNG_GIONG.txt",
+      "sha256": "9bc7a2cb100cd4c86be3cae1cac6a7e803ebc7d574b1abefbf61617a18504987",
+      "bytes": 790
+    },
+    {
+      "path": "documents/KICH_BAN_ANH_21m42s.txt",
+      "sha256": "4be68c6ebfe7d1f62766ef460d02e1f09d12d4a686d34090fa74d4a8ceb8e9fe",
+      "bytes": 20907
+    },
+    {
+      "path": "documents/KICH_BAN_ANH_CO_MOC.txt",
+      "sha256": "3d61477511494a5363e5d47c877eff9e3a8e42d1e22bf2126c69e640fd058f8c",
+      "bytes": 27340
+    },
+    {
+      "path": "documents/LOI_DAN_ANH_CUES.srt",
+      "sha256": "7f058def1cd5b2547a778bf1dbcf89d2ecf1dce052bb201b7bbad95a6ac8afaf",
+      "bytes": 27054
+    },
+    {
+      "path": "documents/MODEL_FINGERPRINTS.json",
+      "sha256": "7cb967156adba7ac4bfd915447f4584e8787912f553d0807a06c3a1effc1a963",
+      "bytes": 4658
+    },
+    {
+      "path": "documents/NARRATION_CUES.csv",
+      "sha256": "6be3085c2e9b3f541c9c4aa2c30443b8d8f98b7474e722265dd55598eebe6158",
+      "bytes": 27446
+    },
+    {
+      "path": "documents/NGUON_VA_GIOI_HAN.txt",
+      "sha256": "335d715897f867e2d13968202dc162d64f5b94ec62a57c4492c37e1967e424e2",
+      "bytes": 7794
+    },
+    {
+      "path": "documents/PHAN_TICH_BAI_NGUON.txt",
+      "sha256": "c70a5a969d15d2630e3fa0fd10c8f0064bcca2104d1c84f469927d34eb758799",
+      "bytes": 4384
+    },
+    {
+      "path": "documents/PRODUCTION_QA.json",
+      "sha256": "dc200a73e80d34a8c359c26dfaf0e377b7dde3bb987cb3374554ed4bdbe815a2",
+      "bytes": 352
+    },
+    {
+      "path": "documents/PROMPTS/01_PROMPTS_001_010.txt",
+      "sha256": "1d6c0821d93934ef0e96219de214639ae2c930354244605e6315e9007fbcd487",
+      "bytes": 28202
+    },
+    {
+      "path": "documents/PROMPTS/02_PROMPTS_011_020.txt",
+      "sha256": "abd7c61e6126d5e593a57e499a6bc07c31ae559d682f9a06dd1afa093fc8005c",
+      "bytes": 27866
+    },
+    {
+      "path": "documents/PROMPTS/03_PROMPTS_021_030.txt",
+      "sha256": "cca9e2d364edfed9d5956fd9b5f9c993cc010c131e8c9d725acf79bf9acec89a",
+      "bytes": 28027
+    },
+    {
+      "path": "documents/PROMPTS/04_PROMPTS_031_040.txt",
+      "sha256": "d29b3510bfe711d842dc92188fa07ca910374ef5fe0e92ebc989e268762228b2",
+      "bytes": 28401
+    },
+    {
+      "path": "documents/PROMPTS/05_PROMPTS_041_050.txt",
+      "sha256": "8438677df490203590438021e4cd92f8feb9ef6f9ddd285dda19b51bdaaeb893",
+      "bytes": 27579
+    },
+    {
+      "path": "documents/PROMPTS/06_PROMPTS_051_060.txt",
+      "sha256": "53ac4509146cd2db3ba9bb4ffaa8748da43148fb87ae2404a5beb4406b2a3fec",
+      "bytes": 27672
+    },
+    {
+      "path": "documents/PROMPTS/07_PROMPTS_061_070.txt",
+      "sha256": "17366ae0cedcbd1da73772e945f336833e5efc4582b9f5f723e7e748e9c29ff8",
+      "bytes": 28002
+    },
+    {
+      "path": "documents/PROMPTS/08_PROMPTS_071_080.txt",
+      "sha256": "6d61b3e4dd52a03b6f9db9ec5f4b38673630f2c61e5e0e9dc2b73f179083d990",
+      "bytes": 27535
+    },
+    {
+      "path": "documents/PROMPTS/09_PROMPTS_081_090.txt",
+      "sha256": "707490806c339241d1e5d9b65c36f77494803bcfeb7a7bc016af7912575d0bb8",
+      "bytes": 27884
+    },
+    {
+      "path": "documents/PROMPTS/10_PROMPTS_091_100.txt",
+      "sha256": "1ed112b96917df4078e63b1dffbd969f4255508f47d333ee77a24db6bde22f3f",
+      "bytes": 27986
+    },
+    {
+      "path": "documents/PROMPTS/11_PROMPTS_101_110.txt",
+      "sha256": "37cce2dcfe433408078465cc3eefb4111462ef6b9a07e13c3bf15c498dd15a5c",
+      "bytes": 27711
+    },
+    {
+      "path": "documents/PROMPTS/12_PROMPTS_111_120.txt",
+      "sha256": "7edff60a63b5e62bec5be2f3f6db4b3c9c26d98f7573ef0067c0a52a180be300",
+      "bytes": 27784
+    },
+    {
+      "path": "documents/PROMPTS/13_PROMPTS_121_130.txt",
+      "sha256": "7cc0025ecbe2c8135b89074302df16ebb39cbbb0c88f60e15cf06557a43e7eaa",
+      "bytes": 27978
+    },
+    {
+      "path": "documents/PROMPTS/14_PROMPTS_131_140.txt",
+      "sha256": "a20121d7535bb555b43bae6266d4b16ae83a028db7c0d103a55c5129b1912478",
+      "bytes": 27632
+    },
+    {
+      "path": "documents/README.txt",
+      "sha256": "2e9806031a4726688e2cb2922f4ff532258360c4706935fa1f9bf45103718ad6",
+      "bytes": 4894
+    },
+    {
+      "path": "documents/REHOOKS_VA_CAVEATS.csv",
+      "sha256": "80472e07c3c96c31679a80e1592bbc585038ae9586cc35fd3a34a45530f7e046",
+      "bytes": 4419
+    },
+    {
+      "path": "documents/RETENTION_PLAN.json",
+      "sha256": "5fd4cdf7f56f6298232e892a95bbc56cc7b013cbb5b2a0eb5b7055ed3cdb0574",
+      "bytes": 4828
+    },
+    {
+      "path": "documents/SHA256SUMS.txt",
+      "sha256": "fbd026c5040882868f0f06d92cf358c10b73194efb3d496e29e8017a930aa5e5",
+      "bytes": 6456
+    },
+    {
+      "path": "documents/TIMELINE_131_CANH.csv",
+      "sha256": "d378a21909234a6275b5baa81902d7d8309af72cf0ca456ff21f98f4af14c1eb",
+      "bytes": 55916
+    },
+    {
+      "path": "documents/TRANSLATION_MODEL.json",
+      "sha256": "5cf249734ddf1d62a3783224cefce74db885533aa6c333e7bc99aa93c9439938",
+      "bytes": 945
+    },
+    {
+      "path": "documents/VOICE_PROFILES_LOCKED.json",
+      "sha256": "2a9deb7f7eec4221da4abace1f2537d431b7e593c5b631e72285efbb33afb5dc",
+      "bytes": 9417
+    },
+    {
+      "path": "documents/VOICE_QA.json",
+      "sha256": "47d44e8c0c5f868b84e27079af1b855ca98d8e6a3d9b777ecd94974da8796e6d",
+      "bytes": 11610
+    },
+    {
+      "path": "documents/VOICE_REFERENCE_INDEX.json",
+      "sha256": "43a7700b5bc3e19c75bbb87a74b461ceae7a62e0ca62fcf3d1da74569771d7a9",
+      "bytes": 12150
+    },
+    {
+      "path": "documents/VOICE_REPORT_cs-CZ.json",
+      "sha256": "31c0b7e87afbabf33381c124636f43333ca9ab13f3f861d37088ee82fd24e96b",
+      "bytes": 3248
+    },
+    {
+      "path": "documents/VOICE_REPORT_da-DK.json",
+      "sha256": "54e5678ea74a4871e84a6517d5bbfc630a67adf2e469f0f2a956caffa6a04068",
+      "bytes": 3283
+    },
+    {
+      "path": "documents/VOICE_REPORT_de-DE.json",
+      "sha256": "8bd0ce2090ba27cf6ebd14cbd8f3373daaa3555b3c311b4590ded7ad5a0dede9",
+      "bytes": 3331
+    },
+    {
+      "path": "documents/VOICE_REPORT_en-US.json",
+      "sha256": "924f535cc6a23e10d46d7f81445ea36644dbaf188999340563031a6503fbdaf4",
+      "bytes": 667
+    },
+    {
+      "path": "documents/VOICE_REPORT_es-ES.json",
+      "sha256": "c11f92d26eb84a2b1bd923ba1fbe9b2160268833755c105043a18d95ce2e6b8c",
+      "bytes": 5550
+    },
+    {
+      "path": "documents/VOICE_REPORT_fi-FI.json",
+      "sha256": "33e6031b20043dd30f795c8ff4afc513e1c8171af856f31e272a9cd2918c01a7",
+      "bytes": 5626
+    },
+    {
+      "path": "documents/VOICE_REPORT_fr-FR.json",
+      "sha256": "d786a9d63e3260dbb011c30a40565814c7f983631f5ec343df004b81d9356f37",
+      "bytes": 5572
+    },
+    {
+      "path": "documents/VOICE_REPORT_hi-IN.json",
+      "sha256": "fa2c999c45fd4489745b7c01e6b19289c2fccc5973b0f89a1b142cd128152164",
+      "bytes": 3315
+    },
+    {
+      "path": "documents/VOICE_REPORT_it-IT.json",
+      "sha256": "4ff3bdea5c9d90bcea3886b29c6c7fbe75d767dc85e4b1037ebf63a18ea7106e",
+      "bytes": 3160
+    },
+    {
+      "path": "documents/VOICE_REPORT_ja-JP.json",
+      "sha256": "603b5508c674d291245370d3019cfb087a81ddda53c929caac9d2942a8f63046",
+      "bytes": 3235
+    },
+    {
+      "path": "documents/VOICE_REPORT_ko-KR.json",
+      "sha256": "baa15fcfd8351d448c9617b7f16fe9e0fa1a846617d78fb5c9efa8e0c63f17fa",
+      "bytes": 3218
+    },
+    {
+      "path": "documents/VOICE_REPORT_nb-NO.json",
+      "sha256": "c3bb41c2e09d4865b4838a7be99c87193616d9b6d710ee80ea32a36c3826466e",
+      "bytes": 3279
+    },
+    {
+      "path": "documents/VOICE_REPORT_nl-NL.json",
+      "sha256": "c48181538aa8346fb657c3e3f55806a8101a07403966e342f1c9fe1418bf8808",
+      "bytes": 3278
+    },
+    {
+      "path": "documents/VOICE_REPORT_pl-PL.json",
+      "sha256": "f492a1dc025cfcbb221f6af6aace28289f896b218c9de3e5668dff7c1ade7801",
+      "bytes": 3277
+    },
+    {
+      "path": "documents/VOICE_REPORT_pt-PT.json",
+      "sha256": "79b5eb93fe9913e8ef4c656303f51badce6936ea62bfaf5609a590223b9f2bd6",
+      "bytes": 5609
+    },
+    {
+      "path": "documents/VOICE_REPORT_sv-SE.json",
+      "sha256": "3147fa73e5ac2585b5780896ac6fdde8d1120f579c96f4f5596f1e58ca455714",
+      "bytes": 3281
+    },
+    {
+      "path": "documents/VOICE_REPORT_vi-VN.json",
+      "sha256": "9f11632c92d0ce22c3ea7ca8a25ca527b6694fe49a80e560d31cf5b19f9065ca",
+      "bytes": 3207
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/cs-CZ.txt",
+      "sha256": "b6241a727e6b61e7d9c7ff070ff1f80b415a8a4ddc1f147b73f834d332f36881",
+      "bytes": 23619
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/da-DK.txt",
+      "sha256": "8ce0ea556cd5275471fa956d75f39ab0a2d5237ae997e98019175c7f213d2f19",
+      "bytes": 23179
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/de-DE.txt",
+      "sha256": "fcbff60aa459ca9eb5273bc19e0b21dd65782fddb41a257325c828a5fc6c27ba",
+      "bytes": 26468
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/en-US.txt",
+      "sha256": "ac6ee697b720828a1539d3fe4c4454da8e2c95c2e27220ec16f91230293e9807",
+      "bytes": 26445
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/es-ES.txt",
+      "sha256": "7ce09e11c20d3c90546241ce31f2cfb0faf83d7e7bfcee40a9dea3e87cd53221",
+      "bytes": 20649
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/fi-FI.txt",
+      "sha256": "997692ac6c42cc924ee6ee49de3deb3c412f749e6459cb6a21432c6dc1081879",
+      "bytes": 18910
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/fr-FR.txt",
+      "sha256": "ab4e36729e0804116b9df041bcf42d2bf8d095cdd9dcd6767f91da78bc202ee0",
+      "bytes": 23495
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/hi-IN.txt",
+      "sha256": "8565156c7d1a40fe3275ef1cfafba35d29506e2341362fce5db78e12980658d7",
+      "bytes": 40986
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/it-IT.txt",
+      "sha256": "42f19e18077295e31f957bf47df4f588241b285000e422b4522a1b91586582ca",
+      "bytes": 25026
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/ja-JP.txt",
+      "sha256": "ffa333103e5c7689c5df242f8d1438f47cfe3a3ff84ac022de4775f9ac217386",
+      "bytes": 25670
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/ko-KR.txt",
+      "sha256": "d162cc996eb25c30da3651257997b803f4a243f01651cda3e7775657c2ded00c",
+      "bytes": 26593
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/nb-NO.txt",
+      "sha256": "5ab6a73e8635cc5005b93d4b4ac9a1d36223361684b2bbb66017b3029f1fb79f",
+      "bytes": 22573
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/nl-NL.txt",
+      "sha256": "37a9db8b05dfa188a616d9d9fdeda4cbbf4619e0817688087e0c72fe31f11cda",
+      "bytes": 24813
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/pl-PL.txt",
+      "sha256": "7035ae9601f76f7773ece7be55996d519eac53084e8a2be98afc00d5ce8df226",
+      "bytes": 24028
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/pt-PT.txt",
+      "sha256": "0bcb0a9f7e10867ad86c90a7319cdf2fc0fde830f4e718cc7862bc851fd3c830",
+      "bytes": 22843
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/sv-SE.txt",
+      "sha256": "fb9781c5ae2e3bcca90fefee342cae2e6cea503912250b37b8555f4df40005ad",
+      "bytes": 23681
+    },
+    {
+      "path": "documents/VOICE_SCRIPTS/vi-VN.txt",
+      "sha256": "f252670cbea7530ee74b91b4f1ecb57b1a597160ffd457bf1e5cc0adbef57d0d",
+      "bytes": 25272
+    },
+    {
+      "path": "publish_release.py",
+      "sha256": "f6574458111f4d2fd43e1672e76beee07f941f7cc4099b66ed38bc651821a490",
+      "bytes": 2642
+    }
+  ],
+  "production_qa": {
+    "status": "PASS",
+    "target_seconds": 1302,
+    "main_scenes": 131,
+    "optional_replacements": 9,
+    "prompt_files": 14,
+    "prompts_per_file": 10,
+    "voice_files": 17,
+    "full_mp3_decodes_verified": true,
+    "retention_numeric_checks_pass": true,
+    "independent_native_editorial_listening_review": false,
+    "actual_video_or_thumbnail_rendered": false
+  },
+  "publication_authorized": true
+}
