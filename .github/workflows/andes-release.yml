@@ -1,0 +1,41 @@
+name: Publish Andes 20m04 package
+on:
+  push:
+    branches:
+      - delivery/andes-20m04-17voices-v1
+    paths:
+      - delivery/andes-20m04/**
+      - .github/workflows/andes-release.yml
+permissions:
+  contents: write
+concurrency:
+  group: andes-20m04-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify production package
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat delivery/andes-20m04/Andes-Day-Du-20m04-17-Voice.zip.part-* > "$RUNNER_TEMP/Andes-Day-Du-20m04-17-Voice.zip"
+          cp delivery/andes-20m04/Andes-SHA256SUMS.txt "$RUNNER_TEMP/"
+          cd "$RUNNER_TEMP"
+          sha256sum --check Andes-SHA256SUMS.txt
+          python - <<'PY'
+          import zipfile
+          with zipfile.ZipFile("Andes-Day-Du-20m04-17-Voice.zip") as archive:
+              assert archive.testzip() is None
+              assert sum(name.endswith(".flac") for name in archive.namelist()) == 17
+          PY
+      - name: Upload and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release upload andes-20m04-17voices-v1 "$RUNNER_TEMP/Andes-Day-Du-20m04-17-Voice.zip" "$RUNNER_TEMP/Andes-SHA256SUMS.txt" --clobber
+          gh release edit andes-20m04-17voices-v1 --draft=false
