@@ -3,7 +3,7 @@ import json,subprocess,hashlib,zipfile,os
 R=Path(__file__).resolve().parent;repo='seotro95/seotro';tag='kailash-20m42s-20261202';assets=R/'assets';assets.mkdir(exist_ok=True)
 inv=json.loads((R/'READY.json').read_text());assert len(inv['voices'])==17
 for rec in inv['files']:
- p=R/rec['path'];assert p.stat().st_size==rec['bytes'];assert hashlib.sha256(p.read_bytes()).hexdigest()==rec['sha256']
+ p=R/rec['path'];assert p.stat().st_size==rec['bytes'],(rec['path'],p.stat().st_size,rec['bytes']);assert hashlib.sha256(p.read_bytes()).hexdigest()==rec['sha256'],rec['path']
 for fname,folder,compression in [('KAILASH_Kich_Ban_Prompt_20m42s.zip','documents',zipfile.ZIP_DEFLATED),('KAILASH_17_Voice_20m42s.zip','voices',zipfile.ZIP_STORED)]:
  with zipfile.ZipFile(assets/fname,'w',compression=compression) as z:
   for p in sorted((R/folder).rglob('*')):
