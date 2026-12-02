@@ -1,0 +1,40 @@
+name: Verify complete provider text for released Edge voices
+on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261203-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            productions/china-pakistan-20261202/source/runtime/models
+            productions/china-pakistan-20261202/source/audio/es
+          key: karakoram-voice-es-4240c769091ed1388f49321c072f69a72eae8555
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            productions/china-pakistan-20261202/source/runtime/models
+            productions/china-pakistan-20261202/source/audio/fr
+          key: karakoram-voice-fr-11f93d74b9dd984d47181dd05d19feb605367fe5
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            productions/china-pakistan-20261202/source/runtime/models
+            productions/china-pakistan-20261202/source/audio/pt
+          key: karakoram-voice-pt-1b2fc67b14a0084bb9283d09543ec247dfc35629
+      - name: Compare every provider word against released script
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python productions/china-pakistan-20261202/source/audit_edge_text.py
+      - name: Publish completeness report
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload china-pakistan-20m42s-20261202 productions/china-pakistan-20261202/source/AUDIT_EDGE_TEXT_COMPLETENESS.json --repo seotro95/seotro --clobber
