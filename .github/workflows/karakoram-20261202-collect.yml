@@ -16,9 +16,9 @@ jobs:
           ref: codex/china-pakistan-20m42s-20261202
       - uses: actions/download-artifact@v4
         with:
-          run-id: 46850482614
+          run-id: 46903335672
           github-token: ${{ github.token }}
-          pattern: karakoram-translation-*
+          pattern: karakoram-sentencewise-*
           path: collected
       - name: Save translation checkpoints
         shell: bash
@@ -26,7 +26,7 @@ jobs:
           python - <<'PY'
           import shutil
           from pathlib import Path
-          out=Path('productions/china-pakistan-20261202/source/translation-drafts')
+          out=Path('productions/china-pakistan-20261202/source/sentence-drafts')
           out.mkdir(exist_ok=True)
           for f in Path('collected').rglob('*.json'):
               shutil.copyfile(f,out/f.name)
@@ -34,6 +34,6 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add productions/china-pakistan-20261202/source/translation-drafts
-          git diff --cached --quiet || git commit -m "Save Karakoram translation drafts and failed-job checkpoints"
+          git add productions/china-pakistan-20261202/source/sentence-drafts
+          git diff --cached --quiet || git commit -m "Save repaired Karakoram sentence translation drafts and failed-job checkpoints"
           git push origin HEAD:codex/china-pakistan-20m42s-20261202
