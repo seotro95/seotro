@@ -4,6 +4,11 @@ on:
     branches: [codex/china-pakistan-20m42s-20261202]
     paths: [.github/workflows/karakoram-20261203-voices.yml]
   workflow_dispatch:
+    inputs:
+      languages:
+        description: JSON array of language codes
+        required: false
+        default: '["es","fr","pt","fi","de","it","nl","pl","sv","da","no","cs"]'
 permissions:
   contents: write
 jobs:
@@ -14,7 +19,7 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
-        language: [es, fr, pt, fi, ja, ko, de, it, nl, pl, sv, da, no, cs, hi]
+        language: ${{ fromJSON(inputs.languages || '["es","fr","pt","fi","de","it","nl","pl","sv","da","no","cs"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
