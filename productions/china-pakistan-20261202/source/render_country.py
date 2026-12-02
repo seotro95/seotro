@@ -32,7 +32,7 @@ def main(lang):
  if profile['voice_id'].startswith('piper:'):import fast_backend as backend
  elif profile['voice_id'].startswith('supertonic:'):import multilingual_backend as backend
  def one(row):
-  parts=pieces(row['text'],170) if lang=='fi' else ([row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170))
+  parts=[row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170)
   files=[];words=[] if edge else None
   for i,text in enumerate(parts):
    path=out/f'raw-{row["id"]:03}-{i+1:02}.wav';meta=path.with_suffix('.json');sig=hashlib.sha256((text+'\0'+profile['voice_id']).encode()).hexdigest()
@@ -96,7 +96,7 @@ def main(lang):
  ff(['-i',wav,'-c:a','libmp3lame','-b:a','128k',mp3]);decoded=out/'decode.wav';ff(['-i',mp3,'-ar',SR,'-ac',1,'-c:a','pcm_s16le',decoded]);assert secs(decoded)==1242;decoded.unlink();wav.unlink()
  (D/'SCRIPTS').mkdir(exist_ok=True);(D/'REPORTS').mkdir(exist_ok=True);(D/'CAPTION_EVENTS').mkdir(exist_ok=True)
  (D/'SCRIPTS'/f'SCRIPT_{lang}.txt').write_text('\n\n'.join(r['text'] for r in rows)+'\n',encoding='utf-8')
- report=dict(status='passed',language=lang,voice_id=profile['voice_id'],backend_language=profile['backend_language'],target_seconds=1242,frames_at_48000=59616000,fixed_tempo=fixed,pitch_shift_applied=False,paragraphs=plans,filename=mp3.name,sha256=sha(mp3),independent_native_listening_review=False,caption_method='provider word metadata' if edge else 'measured separately synthesized phrase audio',source_backend_commit='4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043')
+ report=dict(status='passed',language=lang,voice_id=profile['voice_id'],backend_language=profile['backend_language'],target_seconds=1242,frames_at_48000=59616000,fixed_tempo=fixed,pitch_shift_applied=False,paragraphs=plans,filename=mp3.name,sha256=sha(mp3),independent_native_listening_review=False,caption_method=('provider sentence metadata' if lang=='fi' else 'provider word metadata') if edge else 'measured separately synthesized phrase audio',source_backend_commit='4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043')
  (D/'REPORTS'/f'{lang}.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));(D/'CAPTION_EVENTS'/f'{lang}.json').write_text(json.dumps(cues,ensure_ascii=False,indent=2))
  for p in prepared:p.unlink()
  print('COUNTRY_VOICE_COMPLETE',lang,1242,profile['voice_id'],flush=True);return 0

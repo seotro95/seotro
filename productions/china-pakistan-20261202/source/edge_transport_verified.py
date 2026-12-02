@@ -14,18 +14,18 @@ async def download(text,voice,output):
  for module in [edge_tts.communicate,edge_tts.voices]:
   if os.environ.get('SSL_CERT_FILE'):module._SSL_CTX.load_verify_locations(cafile=os.environ['SSL_CERT_FILE'])
  words=[]
- speech=edge_tts.Communicate(text,voice,rate='+0%',volume='+0%',pitch='+0Hz',boundary='WordBoundary',proxy=os.environ.get('HTTPS_PROXY'),connect_timeout=20,receive_timeout=50)
+ speech=edge_tts.Communicate(text,voice,rate='+0%',volume='+0%',pitch='+0Hz',boundary='SentenceBoundary' if voice=='fi-FI-HarriNeural' else 'WordBoundary',proxy=os.environ.get('HTTPS_PROXY'),connect_timeout=20,receive_timeout=50)
  with Path(output).open('wb') as f:
   async for item in speech.stream():
    if item['type']=='audio':f.write(item['data'])
-   elif item['type']=='WordBoundary':words.append(item)
+   elif item['type'] in ['WordBoundary','SentenceBoundary']:words.append(item)
  if not words or not Path(output).stat().st_size:raise RuntimeError('No complete audio returned')
  if voice.startswith('en-') and norm(''.join(x['text'] for x in words))!=norm(text):raise RuntimeError('English word metadata differs from script')
  Path(output).with_suffix('.words.json').write_text(json.dumps(words,ensure_ascii=False))
 
 def render(text,voice,path,locale,attempts=4):
  path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
- sig=hashlib.sha256((text+'\0'+voice+'\0native-rate0-pitch0').encode()).hexdigest();mp=path.with_suffix('.request.json')
+ sig=hashlib.sha256((text+'\0'+voice+'\0native-rate0-pitch0'+('\0sentence-boundary-v1' if voice=='fi-FI-HarriNeural' else '')).encode()).hexdigest();mp=path.with_suffix('.request.json')
  if path.exists() and mp.exists():
   m=json.loads(mp.read_text())
   if m['signature']==sig and m['sha256']==hashlib.sha256(path.read_bytes()).hexdigest():return m
