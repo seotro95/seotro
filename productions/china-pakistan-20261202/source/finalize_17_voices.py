@@ -35,4 +35,6 @@ for name,files in [('KARAKORAM_17_VOICE_20m42s.zip',list(D.glob('*.mp3'))+[D/'LI
  with zipfile.ZipFile(D/name) as z:assert z.testzip() is None
  upload(D/name)
 for name in ['RELEASE_STATE.json','QA_17_VOICES.json','LINK_TAI_17_VOICE.txt','VOICE_PROFILES_LOCKED.json','DOC_TRUOC_KHI_DUNG.txt']:upload(D/name)
+(D/'CONTINUE_HERE.txt').write_text('COMPLETE: 17 exact approved voices, all 1242 seconds; each fully decoded to 59616000 mono samples at 48kHz. See QA_17_VOICES.json and VOICE_PROFILES_LOCKED.json.\nFixed en/es/fr/pt/fi tempo .98; original pitch. Remaining voices aligned by English paragraph. Japanese/Korean/Hindi fully rewritten against English. Other translations received factual/technical and pacing edits; independent native-language listening has not been performed.\nPublic release china-pakistan-20m42s-20261202. All audio, 17 scripts, profiles, checksums and download links available there. Preserve existing completed master audio and use these exact profiles for next productions.\n',encoding='utf-8')
+upload(D/'CONTINUE_HERE.txt')
 print('ALL_SEVENTEEN_VERIFIED_PUBLISHED',flush=True)

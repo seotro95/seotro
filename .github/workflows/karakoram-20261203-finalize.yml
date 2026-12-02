@@ -22,8 +22,10 @@ jobs:
           cp productions/china-pakistan-20261202/source/final_delivery/QA_17_VOICES.json productions/china-pakistan-20261202/source/
           cp productions/china-pakistan-20261202/source/final_delivery/RELEASE_STATE.json productions/china-pakistan-20261202/source/
           cp productions/china-pakistan-20261202/source/final_delivery/LINK_TAI_17_VOICE.txt productions/china-pakistan-20261202/source/
+          cp productions/china-pakistan-20261202/source/final_delivery/CONTINUE_HERE.txt productions/china-pakistan-20261202/source/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add productions/china-pakistan-20261202/source/QA_17_VOICES.json productions/china-pakistan-20261202/source/RELEASE_STATE.json productions/china-pakistan-20261202/source/LINK_TAI_17_VOICE.txt
+          git add productions/china-pakistan-20261202/source/CONTINUE_HERE.txt
           git diff --cached --quiet || git commit -m "Verify all seventeen exact voices at 20m42s and save download manifest"
           git push origin HEAD:codex/china-pakistan-20m42s-20261202
