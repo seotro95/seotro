@@ -1,0 +1,37 @@
+name: Publish completed Finnish Piper Harri and verify all seventeen voices
+on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261203-publish-fi.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install imageio-ffmpeg==0.6.0
+      - name: Verify completed Finnish master without regenerating speech
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u productions/china-pakistan-20261202/source/publish_finnish.py
+      - name: Verify every full audio and publish seventeen-voice packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u productions/china-pakistan-20261202/source/finalize_17_voices.py
+      - name: Save complete state and updated Finnish voice for next episode
+        run: |
+          cp productions/china-pakistan-20261202/source/final_delivery/QA_17_VOICES.json productions/china-pakistan-20261202/source/
+          cp productions/china-pakistan-20261202/source/final_delivery/RELEASE_STATE.json productions/china-pakistan-20261202/source/
+          cp productions/china-pakistan-20261202/source/final_delivery/LINK_TAI_17_VOICE.txt productions/china-pakistan-20261202/source/
+          cp productions/china-pakistan-20261202/source/final_delivery/CONTINUE_HERE.txt productions/china-pakistan-20261202/source/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add productions/china-pakistan-20261202/source/QA_17_VOICES.json productions/china-pakistan-20261202/source/RELEASE_STATE.json productions/china-pakistan-20261202/source/LINK_TAI_17_VOICE.txt productions/china-pakistan-20261202/source/CONTINUE_HERE.txt
+          git diff --cached --quiet || git commit -m "Complete and verify all seventeen voices at 20m42s with Finnish Piper Harri"
+          git push origin HEAD:codex/china-pakistan-20m42s-20261202

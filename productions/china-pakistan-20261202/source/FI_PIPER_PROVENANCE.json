@@ -1,0 +1,36 @@
+{
+  "voice_id": "piper:fi_FI-harri-medium:0",
+  "backend": "Original Melo fast_backend.py / Piper 1.8.0 CPU FP32",
+  "voice_model": {
+    "id": "fi_FI-harri-medium",
+    "language": "FI",
+    "label": "Phần Lan",
+    "sample_rate": 22050,
+    "quality": "medium",
+    "speaker_map": {
+      "default": 0
+    },
+    "num_speakers": 1,
+    "archive_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fi_FI-harri-medium.tar.bz2",
+    "archive_sha256": "a7fd608e73983c366a5e0bcd13382e6529a6749f67efc406b5a7f9021e3a8b1d",
+    "archive_bytes": 67205198,
+    "files": {
+      "model.onnx": "d6a42383b3c3386dd867ea5c5ed45904f7d08e50436a5cb114c0c2c520b6b696",
+      "config.json": "3f9c9f76f74adf1fbe7279e41eea17d6610757e45effd6808bbea6be74b8916d",
+      "MODEL_CARD": "a0a7fa3f046f1e582689db76f93099735530343a3126f3f40ed64380c419a0b2"
+    },
+    "model_card_url": "https://huggingface.co/rhasspy/piper-voices/tree/main/fi",
+    "bundled": true,
+    "gender": "Male",
+    "gender_source": "Curated speaker/dataset metadata; unknown where not established"
+  },
+  "model_checks": {
+    "model.onnx": true,
+    "config.json": true,
+    "MODEL_CARD": true
+  },
+  "original_requested_voice": "fi-FI-HarriNeural",
+  "reason": "Original online voice persistently closed connection before audio; fallback proposed, user requested continuation",
+  "native_tempo": 0.98,
+  "pitch_shift": false
+}

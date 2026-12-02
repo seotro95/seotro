@@ -14,5 +14,8 @@
   ],
   "sample_probes": "Some short probes succeed; other short and full paragraphs repeatedly fail. No complete Finnish audio produced.",
   "voice_substitution_applied": false,
-  "user_alternative_selection_pending": true
+  "user_alternative_selection_pending": false,
+  "resolution": "User requested continuation after Piper fallback proposal; Finnish generated with Piper Harri at fixed .98 tempo",
+  "resolved_with_voice_id": "piper:fi_FI-harri-medium:0",
+  "final_duration": 1242
 }

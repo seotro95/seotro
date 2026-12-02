@@ -32,7 +32,7 @@ def main(lang):
  if profile['voice_id'].startswith('piper:'):import fast_backend as backend
  elif profile['voice_id'].startswith('supertonic:'):import multilingual_backend as backend
  def one(row):
-  parts=pieces(row['text'],90) if lang=='fi' else ([row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170))
+  parts=[row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170)
   files=[];words=[] if edge else None
   for i,text in enumerate(parts):
    path=out/f'raw-{row["id"]:03}-{i+1:02}.wav';meta=path.with_suffix('.json');sig=hashlib.sha256((text+'\0'+profile['voice_id']).encode()).hexdigest()

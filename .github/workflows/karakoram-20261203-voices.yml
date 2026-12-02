@@ -25,6 +25,7 @@ jobs:
       - name: Prepare original Melo backend modules and exact approved translations
         run: |
           python productions/china-pakistan-20261202/source/extract_source.py
+          cp productions/china-pakistan-20261202/source/VOICE_PROFILES_CURRENT.json productions/china-pakistan-20261202/source/VOICE_PROFILES_LOCKED.json
           cp productions/china-pakistan-20261202/source/edge_transport_verified.py productions/china-pakistan-20261202/source/edge_transport.py
           cp productions/china-pakistan-20261202/source/reviewed-translations/*.json productions/china-pakistan-20261202/source/translations/
           python -m pip install edge-tts==7.3.1 imageio-ffmpeg==0.6.0 numpy==2.2.6 soundfile==0.13.1 piper-tts==1.8.0 onnxruntime==1.23.2 sherpa-onnx==2.0.1 sherpa-onnx-core==2.0.1

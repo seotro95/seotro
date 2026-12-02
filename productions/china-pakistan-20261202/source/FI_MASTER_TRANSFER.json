@@ -1,0 +1,57 @@
+{
+  "filename": "KARAKORAM_Phan_Lan.mp3",
+  "bytes": 19872812,
+  "sha256": "22362c13872b529dfed88ec9800175c33be343efd05751f97abd1f9db71e699a",
+  "parts": [
+    {
+      "name": "FI_001.bin",
+      "bytes": 2097152,
+      "sha256": "92cec4be48b9e293eda2be5a4a6dd43610c268003529c37c7d9310622a7c92c0"
+    },
+    {
+      "name": "FI_002.bin",
+      "bytes": 2097152,
+      "sha256": "e21d0994ae4c0430722e6e9e70764dc189da5613699d8ae0c92554bf31495590"
+    },
+    {
+      "name": "FI_003.bin",
+      "bytes": 2097152,
+      "sha256": "384bbfb071a02fa2a9cfdf8a8879c2198ab9ad26b51fecd9b27306d7c5a11637"
+    },
+    {
+      "name": "FI_004.bin",
+      "bytes": 2097152,
+      "sha256": "480eefe9adf105aa521c8d44f31bff419f3b2000f3e215bc5d9968341e8f0f50"
+    },
+    {
+      "name": "FI_005.bin",
+      "bytes": 2097152,
+      "sha256": "a33a5b2fe5fbe0c3f507b823cb07faee853150459571be6914d3ffff1d981083"
+    },
+    {
+      "name": "FI_006.bin",
+      "bytes": 2097152,
+      "sha256": "d7c9547376d110f3c7f0aea6bab6aa7f7955c4b252bea34f1aa0ec70c7707390"
+    },
+    {
+      "name": "FI_007.bin",
+      "bytes": 2097152,
+      "sha256": "d49012941e81053cd712ae20a93ab8201e289bcb6de9d94901efd131572f1729"
+    },
+    {
+      "name": "FI_008.bin",
+      "bytes": 2097152,
+      "sha256": "fb734e36e1e7aebe48d7921c6fcfe383d3264faa8e8925eca5b97d37f5a22cf6"
+    },
+    {
+      "name": "FI_009.bin",
+      "bytes": 2097152,
+      "sha256": "f95242b151e712ab2dec6f4121178d7d9b8ebceb372432a5523293298555726d"
+    },
+    {
+      "name": "FI_010.bin",
+      "bytes": 998444,
+      "sha256": "9df166b48014a1084054cec14b96d031acdebd52a31df5f3975261c5bd8c5230"
+    }
+  ]
+}
