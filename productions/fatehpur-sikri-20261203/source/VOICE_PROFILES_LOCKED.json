@@ -1,5 +1,5 @@
 {
-  "profile_id": "fatehpur-sikri-user17-098-22m42",
+  "profile_id": "fatehpur-sikri-user17-fi-piper-098-22m42",
   "source_commit": "4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043",
   "profiles": [
     {
@@ -147,14 +147,15 @@
     },
     {
       "country": "Phần Lan",
-      "name": "Harri Neural",
+      "name": "Harri (Piper)",
       "language": "fi",
-      "voice_id": "fi-FI-HarriNeural",
+      "voice_id": "piper:fi_FI-harri-medium:0",
       "backend_language": "FI",
       "fixed_tempo": 0.98,
       "pitch": "original",
-      "selection": "Exact user-specified ID",
-      "gender_requested": "Male"
+      "selection": "User explicitly selected Harri Piper in async reply for this episode",
+      "gender_requested": "Male",
+      "previous_voice_id": "fi-FI-HarriNeural"
     },
     {
       "country": "Na Uy",

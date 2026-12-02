@@ -1,0 +1,75 @@
+name: Fatehpur Sikri exact localized voices22m42s
+on:
+  push:
+    branches: [codex/fatehpur-sikri-22m42s-20261203]
+    paths: [.github/workflows/fatehpur-20261203-voices.yml]
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: JSON array of reviewed language scripts to render
+        required: false
+        default: '["ja"]'
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        language: ${{ fromJSON(inputs.languages || '["ja"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Melo backend dependencies and prepare current reviewed script
+        run: |
+          mkdir -p productions/fatehpur-sikri-20261203/source/translations
+          cp productions/fatehpur-sikri-20261203/source/reviewed-translations/*.json productions/fatehpur-sikri-20261203/source/translations/
+          cp productions/fatehpur-sikri-20261203/source/edge_transport_verified.py productions/fatehpur-sikri-20261203/source/edge_transport.py
+          python -m pip install edge-tts==7.4.2 imageio-ffmpeg==0.6.0 numpy==2.2.6 soundfile==0.13.1 piper-tts==1.8.0 onnxruntime==1.23.2 sherpa-onnx==2.0.1 sherpa-onnx-core==2.0.1
+          mkdir -p "$RUNNER_TEMP/fatehpur-bin"
+          python -c "import imageio_ffmpeg,os; os.symlink(imageio_ffmpeg.get_ffmpeg_exe(),os.environ['RUNNER_TEMP']+'/fatehpur-bin/ffmpeg')"
+          echo "$RUNNER_TEMP/fatehpur-bin" >> "$GITHUB_PATH"
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            productions/fatehpur-sikri-20261203/source/runtime/models
+            productions/fatehpur-sikri-20261203/source/audio/${{ matrix.language }}
+          key: fatehpur-voice-${{ matrix.language }}-${{ github.sha }}
+          restore-keys: fatehpur-voice-${{ matrix.language }}-
+      - name: Render exact voice, fixed star tempo, full duration verification
+        env:
+          VOICE_THREADS: '3'
+        run: |
+          set -o pipefail
+          python -u productions/fatehpur-sikri-20261203/source/render_country.py '${{ matrix.language }}' 2>&1 | tee productions/fatehpur-sikri-20261203/source/voice-${{ matrix.language }}.log
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            productions/fatehpur-sikri-20261203/source/runtime/models
+            productions/fatehpur-sikri-20261203/source/audio/${{ matrix.language }}
+          key: fatehpur-voice-${{ matrix.language }}-${{ github.sha }}
+      - name: Publish editorial pacing checkpoint if needed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python productions/fatehpur-sikri-20261203/source/publish_review.py '${{ matrix.language }}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fatehpur-voice-review-${{ matrix.language }}
+          path: |
+            productions/fatehpur-sikri-20261203/source/audio/${{ matrix.language }}/*.json
+            productions/fatehpur-sikri-20261203/source/delivery/REPORTS/${{ matrix.language }}.json
+            productions/fatehpur-sikri-20261203/source/voice-${{ matrix.language }}.log
+          retention-days: 30
+      - name: Publish only a passed voice and its actual script
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python productions/fatehpur-sikri-20261203/source/publish_country.py '${{ matrix.language }}'
