@@ -1,0 +1,469 @@
+{
+  "target_seconds": 1362,
+  "voice": "en-US-AndrewNeural",
+  "fixed_tempo": 0.98,
+  "sections": [
+    {
+      "id": 1,
+      "title": "The bridge above the empty room",
+      "paragraph_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Why build on this ridge?",
+      "paragraph_ids": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Water has to reach the court",
+      "paragraph_ids": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 4,
+      "title": "A palace made of shade",
+      "paragraph_ids": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The architecture of approaching power",
+      "paragraph_ids": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": 6,
+      "title": "What happened when ideas entered the palace?",
+      "paragraph_ids": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": 7,
+      "title": "When the government travelled",
+      "paragraph_ids": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The city after its supposed ending",
+      "paragraph_ids": [
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Putting the water story to a test",
+      "paragraph_ids": [
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "id": 10,
+      "title": "What the empty room really tells us",
+      "paragraph_ids": [
+        37,
+        38,
+        39,
+        40
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 1,
+      "section": 1,
+      "paragraph": 1,
+      "text": "A narrow stone bridge ends above an empty room. Why does it lead to a platform on one carved column? Outside stands an entire city of red stone, built for an emperor whose court moved away. This is Fatehpur Sikri. The bigger question waits outside. Did the city die when Akbar left, or have we confused an empty palace with an empty town? Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "paragraph": 2,
+      "text": "Imagine standing beneath that column. Carved brackets spread towards the platform overhead, while four bridges connect it to the corners. Now walk outside. Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape. But our first firm turning point is a date, not a collapse. In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest. The government was moving. Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "paragraph": 3,
+      "text": "Here is the first discovery. The departure did not close the place to later Mughal rulers. They returned for temporary stays. The sacred centre also continued to draw people. At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution. Put those movements beside the empty palace courts. Different parts of the same place have different histories. A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere. We already need a more precise meaning for the word abandoned.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "paragraph": 4,
+      "text": "Look across the ridge from the open court. The stone buildings dominate our view because they are substantial, memorable, and protected. Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water. Those needs connect the beautiful surfaces to a working settlement. The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure. But they give us a route through the problem. Before asking why Akbar left, we need to understand why this particular ridge became worth building on. Look down towards the former lake basin.",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 5,
+      "section": 2,
+      "paragraph": 1,
+      "text": "Fatehpur Sikri stands near Agra in northern India. Its palace buildings occupy a rocky ridge beside the basin of a former lake. This was not empty ground waiting for an emperor to invent its history. Archaeological finds and older remains place human activity here long before the Mughal court arrived. Akbar's grandfather Babur also knew Sikri. The new city therefore joined an existing landscape of movement, settlement, and memory. The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "paragraph": 2,
+      "text": "One connection was personal and religious. Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri. In fifteen sixty-nine, the emperor's son Salim was born here; he would later rule as Jahangir. Accounts of the saint's blessing belong to the story of Akbar's attachment to this place. Imagine a court messenger climbing towards the settlement, carrying news that matters to the dynasty. A location can acquire political weight through such associations. Building near the saint linked the emperor's future to a place already important to others.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "paragraph": 3,
+      "text": "Then stone began to multiply. During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge. The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two. Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory. Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials. The red colour ties the buildings together, while the work draws on different regional building traditions. An imperial centre is taking physical form.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "paragraph": 4,
+      "text": "The enormous Buland Darwaza makes that ambition visible from below. A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards. Beyond the scale is another requirement: buildings that can actually be used. The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure. What matters here is the change of level beneath your feet. People can climb the steps. Water cannot climb with them. How do you supply a court above the lake?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 9,
+      "section": 3,
+      "paragraph": 1,
+      "text": "Stand beside a stone channel and follow its slope with your eye. Once water reaches the right height, gravity can guide it towards a destination. Getting it to that height is a different job. At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge. The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks. These were different ways of obtaining and holding water. They were not copies of a decorative pool.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 10,
+      "section": 3,
+      "paragraph": 2,
+      "text": "Imagine a worker filling a vessel below the palace level. Every upward movement takes effort. In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward. The principle is straightforward: lift, store, distribute. It also creates practical tasks. Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow. A beautiful fountain is the visible end of a much less glamorous chain. The court receives the water; workers make that arrival possible.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "paragraph": 3,
+      "text": "A stepped well makes another part of the system tangible. Descend towards a lower water level, passing stone steps rather than looking only at the surface from above. Storage, access, and seasonal change become physical experiences. Elsewhere, a tank can hold a reserve while channels connect separate spaces. This city clearly had water engineering. The question becomes how those arrangements served different users, at different heights, through changes in supply and demand. The network has to perform, not merely exist.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "paragraph": 4,
+      "text": "Follow the water towards a palace pool. The same resource supports drinking, cooking, cleaning, animals, gardens, and display. A court can concentrate many demands within a small area. Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century. A working well today cannot settle that historical calculation by itself. Keep that limit beside the evidence. The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 13,
+      "section": 4,
+      "paragraph": 1,
+      "text": "The Panch Mahal rises through five diminishing levels. Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top. From the courtyard, you see space between supports rather than one massive enclosed block. Imagine crossing from the exposed paving into that shade. The roof interrupts direct sunlight. Open sides allow contact with moving air. Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "paragraph": 2,
+      "text": "Now look closely at one carved support. Stone carries weight, but it also carries the marks of skilled work. Rows of columns and beams organize the floors, while the upper levels become smaller. Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement. Look from the pavilion towards neighbouring courts and private apartments. Movement through these connections could control who approached, who looked out, and who remained apart. A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "paragraph": 3,
+      "text": "A pierced stone screen offers another way to experience that environment. Hold your view on the pattern as sunlight travels across the ground. Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall. At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone. The materials create contrast, but the useful lesson is physical. Architecture can shape light, sight, shade, and movement at once. Decoration is doing more than covering a surface with expensive detail.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "paragraph": 4,
+      "text": "Step back towards the edge of the court. The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere. Exposure and privacy both matter here. Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance. We should therefore distinguish what its structure shows from a complete story about everyone who used it. One connection leads us away from comfort and towards authority. Who was allowed to approach the ruler, and what did the building make them see?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 17,
+      "section": 5,
+      "paragraph": 1,
+      "text": "In the public audience area, architecture gives a meeting a direction. People approach from one space while the ruler occupies a position set apart from them. Imagine arriving with a petition. The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter. Government is not just an idea inside an emperor's mind. It needs places where messages arrive, decisions are heard, and people know where to wait. Stone can turn a difference in status into a route that the body must follow.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 18,
+      "section": 5,
+      "paragraph": 2,
+      "text": "Return to the square building with the central column. From outside, the arrangement inside is difficult to anticipate. Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners. The geometry draws attention to the centre. Even without placing a throne there, the room produces a powerful visual effect. Its scale, connections, and surrounding buildings are evidence to inspect. A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 19,
+      "section": 5,
+      "paragraph": 3,
+      "text": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal. Their familiar names help visitors remember the route. The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces. Imagine an attendant passing through a controlled doorway with a covered tray. The tray needs a destination. That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "paragraph": 4,
+      "text": "The palace is therefore both a place of display and a place of work. Paths guide a visitor towards some spaces and away from others. The central-column building's precise purpose remains contested, as do some traditional associations attached to residences. Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact. We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation. The next important room is remembered partly through words and pictures, not simply through its walls.",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 21,
+      "section": 6,
+      "paragraph": 1,
+      "text": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion. What began with Muslim participants expanded to include people from other traditions. Imagine an evening gathering of scholars. Someone finishes an argument, another objects, and the emperor asks a question. Voices rise, questions interrupt, and the ruler must decide whom to hear next. What matters is the encounter itself. People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 22,
+      "section": 6,
+      "paragraph": 2,
+      "text": "A more specific arrival gives the story a date. In fifteen eighty, the first Jesuit mission reached Fatehpur Sikri. The missionaries brought their own hopes and interpretations, and their reports preserve another view of the court. Put their written accounts beside Mughal chronicles and surviving images. These are different kinds of testimony, produced for different audiences. They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards. The city becomes more than a collection of red buildings. It becomes a place where people tried to explain one another.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 23,
+      "section": 6,
+      "paragraph": 3,
+      "text": "Then follow a manuscript into an imagined workshop. One person reads, another explains, and another writes. Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two. Known as the Razmnama, that work belonged to a wider culture of translation and illustration. A surviving page is a concrete object, made through labour, material, interpretation, and patronage. Its existence shows an organized project crossing a language boundary. The task was not solved by placing two books beside each other. People had to make choices about how one text would speak in another language.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "paragraph": 4,
+      "text": "These encounters reveal the ambition of Akbar's court and his principle of peace with all. They should not turn the emperor's city into a simple picture of modern equality. Imperial authority remained. The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening. Keep those limits together. The books and accounts still reveal a court able to gather people, skills, and resources. What happens to the place supplying them when that court changes location?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 25,
+      "section": 7,
+      "paragraph": 1,
+      "text": "The decisive date returns: fifteen eighty-five. Akbar's residence and court moved towards Lahore as the northwest demanded attention. Political geography had changed the practical problem of ruling. A location useful for one phase of an empire's affairs could become less useful for another. The stone city could not move, but the emperor and many of the people serving him could. Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment. A packed load turns departure into work that someone has to do.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 26,
+      "section": 7,
+      "paragraph": 2,
+      "text": "A travelling court carries more than luggage. It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop. People paid to provide those things may travel with it. Other people may follow the opportunities it creates. Now look back at a courtyard after the movement has passed. Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers. That does not require every inhabitant to leave at once. An important customer has moved. Different households now face different decisions about whether to stay.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 27,
+      "section": 7,
+      "paragraph": 3,
+      "text": "A roof gives those decisions a material consequence. Buildings need attention even when their main occupant is absent. Water must be directed away, surfaces repaired, and spaces kept usable. In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet. The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building. Applied to this city, it suggests questions to investigate about particular spaces. It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 28,
+      "section": 7,
+      "paragraph": 4,
+      "text": "The move towards Lahore is supported by the historical sequence. That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision. Follow each building's later condition separately. Next, listen to people who encountered the city after Akbar's departure. Their descriptions do not all produce the same picture. To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 29,
+      "section": 8,
+      "paragraph": 1,
+      "text": "Look towards the marble shrine inside the mosque court. Its visitors give the place a purpose that does not depend on an emperor holding audience nearby. Imagine pilgrims moving quietly through the entrance while another person attends to the space. The shrine and the palace belong to one historic landscape, but their users can follow different rhythms. This is the first reason a deserted royal room cannot stand for the whole settlement. A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 30,
+      "section": 8,
+      "paragraph": 2,
+      "text": "Historical descriptions also require a viewpoint. A traveller who finds a neglected residence may describe loss very vividly. Another account may emphasize activity in other parts of the place, or an imperial visit at a different date. The words deserted and thriving are powerful, but their subjects matter. Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town? Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque. The two impressions can coexist without describing two different cities.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 31,
+      "section": 8,
+      "paragraph": 3,
+      "text": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence. That continued use provides a concrete correction to the idea of a place instantly removed from imperial life. It also changes how we read the surviving architecture. A building might be used, neglected, altered, repaired, and used again. Its history need not fit a single downward line from splendour to silence. Walk past a threshold . Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them. The doorway remains; its daily role changes.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 32,
+      "section": 8,
+      "paragraph": 4,
+      "text": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged. Those are the limits to keep together. What they do establish is that the story continued after fifteen eighty-five. Now the water explanation needs the same discipline. If a modern visitor sees an empty tank, what does that prove about the year Akbar left? To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 33,
+      "section": 9,
+      "paragraph": 1,
+      "text": "Stand above a dry pool today. Stone steps descend towards a floor where water once stood. The image is persuasive because it looks like an answer. But the present condition has a date of its own. It cannot automatically describe the supply available when the court departed centuries earlier. Our first task is to identify what the pool did, what supplied it, and how its condition changed. A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence. Otherwise, we have turned a photograph into a calendar it never contained.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 34,
+      "section": 9,
+      "paragraph": 2,
+      "text": "Now put three kinds of evidence beside that basin. Surviving wells, tanks, and channels show physical arrangements. Written descriptions can give dates, users, or complaints. Evidence from different areas can show that a city did not change everywhere in the same way. Imagine tracing a channel across open ground while keeping those questions in mind. Where does it lead? Which level does it serve? What maintenance would it need? A channel connects real places. Its turns, levels, and outlets give the search a direction.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 35,
+      "section": 9,
+      "paragraph": 3,
+      "text": "A large water network also creates dependence. Equipment must work, storage must be managed, and distribution needs people. If those arrangements change, a city can experience difficulties even while some sources remain usable. Conversely, the presence of a problem does not establish that it caused an emperor's relocation. Political priorities and operating pressures can act together. Think of the court and the waterworks as related systems, rather than rival answers in a guessing game. The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 36,
+      "section": 9,
+      "paragraph": 4,
+      "text": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five. The exact contribution of supply conditions needs evidence tied to that period. The political relocation is firmer ground; complete abandonment is a much larger claim. We can now return to the narrow bridge and answer the question that started the journey. What survives is not simply the shell of a failed dream. It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 37,
+      "section": 10,
+      "paragraph": 1,
+      "text": "Back beneath the carved column, the bridge has a different meaning. At the start, it seemed to belong to a city with a single ending. Now it belongs to a place with several overlapping histories. The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it. Imagine a visitor crossing the threshold today. The view frames the platform above, then opens towards the courtyard beyond. One building attracts our attention. The larger question asks us to follow the connections outside its walls.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 38,
+      "section": 10,
+      "paragraph": 2,
+      "text": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association. Water engineering, skilled construction, services, and administration helped support its use. In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs. Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction. The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working. We can explain that much without inventing a secret final order from the emperor.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 39,
+      "section": 10,
+      "paragraph": 3,
+      "text": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life. They do not need to predict an abandoned capital to remain powerful. Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation. Fatehpur Sikri entered the World Heritage List in nineteen eighty-six. Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings. The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 40,
+      "section": 10,
+      "paragraph": 4,
+      "text": "The evidence does not give every resident's decision or settle the water available in every season. It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre. The stone bridge still leads towards its raised platform. Outside, light reaches the courtyard and the route towards the mosque. What we have recovered is a more precise ending to a capital, and a less complete ending to a city. How much everyday life continued outside the imperial record?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    }
+  ]
+}
