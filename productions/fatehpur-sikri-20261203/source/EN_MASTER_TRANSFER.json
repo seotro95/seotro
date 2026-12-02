@@ -1,0 +1,64 @@
+{
+  "filename": "FATEHPUR_SIKRI_My_Tieng_Anh.mp3",
+  "bytes": 21792812,
+  "sha256": "9249746628900cdc45db08a463bbf48ecc87b0e7f4b2a9067aa53144f6d2b033",
+  "frames_48000": 65376000,
+  "target_seconds": 1362,
+  "parts": [
+    {
+      "name": "EN_001.bin",
+      "bytes": 2097152,
+      "sha256": "dadbe1524113d03c6120064e41c82f3f53f41a5443543618dc764aa381832560"
+    },
+    {
+      "name": "EN_002.bin",
+      "bytes": 2097152,
+      "sha256": "33b4830b6604963052f0c18b5c9c87520c4bb039260a045c288af4dcc2a4032e"
+    },
+    {
+      "name": "EN_003.bin",
+      "bytes": 2097152,
+      "sha256": "055f9ed0005e23122f826b828d0931d3641cfcbd9855e6c6d57cee26f8a74351"
+    },
+    {
+      "name": "EN_004.bin",
+      "bytes": 2097152,
+      "sha256": "39dac0c518e23024a456f383bcc6c65c7733425b3b46b31f87252a31e8e33b93"
+    },
+    {
+      "name": "EN_005.bin",
+      "bytes": 2097152,
+      "sha256": "7761d36878dbf94b36e08830971132fc92a9ee4bd7622020cbd3d8d5bf5586e0"
+    },
+    {
+      "name": "EN_006.bin",
+      "bytes": 2097152,
+      "sha256": "033138de62fea88544c65dba4e9ea9b9c2f1c59ec910d15da594b1a496280628"
+    },
+    {
+      "name": "EN_007.bin",
+      "bytes": 2097152,
+      "sha256": "3e66f9fb82a5c82a0a98aa156294b2ef0cb3aeeff02fdeabf3f7fd570893b7cd"
+    },
+    {
+      "name": "EN_008.bin",
+      "bytes": 2097152,
+      "sha256": "67013c125fa88e867aa39466aea130c8cd0f965cdbff11d294ae021dbd7294cf"
+    },
+    {
+      "name": "EN_009.bin",
+      "bytes": 2097152,
+      "sha256": "bcd2572a17003e0a88cfca478b53d66ba8fd315e4b9d58be65818f940353776d"
+    },
+    {
+      "name": "EN_010.bin",
+      "bytes": 2097152,
+      "sha256": "599239e4851bf6a0430e0f44e406c953e78de112e32942fd32f6eddc8cea7e95"
+    },
+    {
+      "name": "EN_011.bin",
+      "bytes": 821292,
+      "sha256": "cd687ab44e2c9748c02ed231fafb38f92b5ca240935e3ac245d61c39e3abfae8"
+    }
+  ]
+}

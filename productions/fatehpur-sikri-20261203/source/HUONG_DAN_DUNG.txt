@@ -1,0 +1,24 @@
+HƯỚNG DẪN SẢN XUẤT — FATEHPUR SIKRI 22:42
+Voice tiếng Anh Andrew là trục thời gian chính. Năm giọng có dấu sao giữ tốc độ 0,98× và cao độ gốc. Không tự đổi các mã giọng đã chốt. Các giọng còn lại căn từng đoạn theo tiếng Anh; các bản cố định tốc độ được viết gọn hoặc bổ sung diễn đạt đúng nội dung để vừa chương, không ép đổi tốc độ.
+
+Có 137 prompt khác nhau, mỗi prompt tạo một clip mười giây. Mười ba TXT đầu có mười prompt; TXT số mười bốn có bảy prompt. Tổng cảnh nguồn là 1.370 giây; dựng 136 cảnh đầu mười giây và cảnh cuối hai giây, tổng đúng 1.362 giây =22:42. Có thể điều chỉnh ranh giới cắt nhỏ theo lời đọc, nhưng cần bù phần chồng hình của chuyển cảnh để không rút ngắn thời lượng toàn phim.
+Mốc thời gian và đoạn lời thực tương ứng nằm ở TIMELINE_137_CANH.csv. Các TXT chỉ chứa prompt để dễ đưa vào công cụ tạo video. Voice tham chiếu nằm trong CSV; không biến thành chữ trong hình hoặc thêm âm thanh vào clip nguồn.
+137 cảnh đều được dùng. Một số địa điểm trở lại với góc máy, hành động hoặc thời điểm khác để giữ mạch kể; không có prompt giống hệt nhau. Cảnh mở và cảnh kết cùng cột–cầu đá nhưng chuyển động máy và ý nghĩa kể chuyện khác nhau.
+
+Dùng KICH_BAN_EN_22m42s.txt để đọc; bản CO_MOC và THEO_NHIP_3_10S dùng để dựng, không đọc tiêu đề phần, số thứ tự hoặc mốc giờ vào audio. SRT và các nhịp ba đến mười giây dựa trên metadata từ dịch vụ giọng đọc; thời lượng được kiểm bằng giải mã audio.
+
+MỞ ĐẦU
+Mười giây đầu chỉ tập trung cột–bệ–cầu đá và một câu hỏi. Sau đó mở ra thành phố đá đỏ, rồi người trưởng thành tới thánh địa để khán giả hiểu câu hỏi cung điện vắng hay cả thành phố vắng. Không logo/giới thiệu kênh trước hook.
+Trong bản dựng có thể lấy các góc tốt nhất trong ba clip đầu để cắt theo nhịp câu, nhưng không thêm cảnh hỗn loạn, trẻ em, thảm họa hay hình AI giả làm chứng cứ.
+
+PHÂN BIỆT HÌNH ẢNH
+present_day: minh họa diện mạo ngày nay, không tự nhận là ảnh khảo sát thật.
+historical_reconstruction: phục dựng có cơ sở, không khẳng định đúng một sự kiện được chứng kiến hoặc mọi căn phòng đã xác định công năng.
+mechanism_illustration: giải thích cấu trúc/cơ chế, không phải bản vẽ thi công, mô hình đo đạc hay chứng minh nguyên nhân rời đi.
+Có thể thêm một nhãn biên tập nhỏ để nhận diện phục dựng/mô hình trong video cuối; các clip nguồn không tự sinh chữ. Không có phòng thí nghiệm.
+Không hiển thị trẻ em ở bất cứ hình thức nào: người thật giả lập, nền xa, tranh, tượng, phản chiếu. Nhắc sự ra đời của Salim bằng người đưa tin trưởng thành và không gian, không tạo hình trẻ sơ sinh.
+
+ÂM THANH VÀ KIỂM TRA
+Clip nguồn không tiếng, không nhạc, không lời nói. Nếu nguồn có track âm thanh thì bỏ trước khi dựng. Video chính chỉ dùng voice tiếng Anh; các ngôn ngữ là track/tệp riêng.
+Kiểm tra tổng thời lượng, audio đọc đủ lời, đúng mã giọng, checksum, file MP3 giải mã được và ZIP không lỗi CRC. Các kiểm tra kỹ thuật không thay cho kiểm âm độc lập bởi người bản ngữ từng nước.
+Mô-đun backend của Melo-Viet Studio 1.3.1 được sử dụng trên Linux; không khẳng định đã chạy giao diện Windows. Lưu mã giọng, mô hình, cấu hình tốc độ và bản dịch thực đã đọc để tập sau nhất quán.
