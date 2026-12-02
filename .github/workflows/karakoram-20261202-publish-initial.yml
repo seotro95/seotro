@@ -19,6 +19,7 @@ jobs:
           python-version: '3.12'
       - run: |
           python productions/china-pakistan-20261202/source/extract_source.py
+          python -m pip install imageio-ffmpeg==0.6.0
           python -u productions/china-pakistan-20261202/source/publish_initial.py
         env:
           GH_TOKEN: ${{ github.token }}

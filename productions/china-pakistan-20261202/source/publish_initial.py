@@ -6,7 +6,8 @@ with audio.open('wb') as out:
  for p in manifest['parts']:
   b=(R/'master-parts'/p['name']).read_bytes();assert len(b)==p['bytes'] and hashlib.sha256(b).hexdigest()==p['sha256'];out.write(b)
 assert audio.stat().st_size==manifest['bytes'] and hashlib.sha256(audio.read_bytes()).hexdigest()==manifest['sha256']
-decoded=R/'english_decode_check.wav';subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',str(audio),'-ar','48000','-ac','1','-c:a','pcm_s16le',str(decoded)],check=True)
+ffmpeg=shutil.which('ffmpeg') or __import__('imageio_ffmpeg').get_ffmpeg_exe()
+decoded=R/'english_decode_check.wav';subprocess.run([ffmpeg,'-v','error','-nostdin','-y','-i',str(audio),'-ar','48000','-ac','1','-c:a','pcm_s16le',str(decoded)],check=True)
 with wave.open(str(decoded)) as w:assert w.getnframes()==59616000 and w.getframerate()==48000
 decoded.unlink()
 subprocess.run(['python',str(R/'build_documents.py')],check=True)
