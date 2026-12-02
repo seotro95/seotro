@@ -75,3 +75,5 @@ jobs:
           git diff --cached --quiet || git commit -m "Save Fatehpur sentence-complete translation drafts for editorial review"
           git pull --rebase origin codex/fatehpur-sikri-22m42s-20261203
           git push origin HEAD:codex/fatehpur-sikri-22m42s-20261203
+
+# Terminology preprocessing uses whole words to preserve courtyard references.

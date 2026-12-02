@@ -7,7 +7,7 @@ VERSION='fatehpur-sentencewise-facts-v1'
 def mt_source(t):
  table={'fifteen eighty-five':'1585','fifteen eighty-two':'1582','fifteen eighty':'1580','fifteen seventy-five':'1575','fifteen seventy-two':'1572','fifteen seventy-one':'1571','fifteen sixty-nine':'1569','nineteen eighty-six':'1986','fifteen seventies':'1570s','sixteenth century':'16th century','seventeenth-century':'17th-century','sixteenth-century':'16th-century'}
  for a,b in sorted(table.items(),key=lambda x:-len(x[0])):t=t.replace(a,b)
- t=t.replace('Akbar\'s court','Akbar\'s imperial court').replace('the court','the imperial court').replace('a court','an imperial court').replace('palace courts','palace courtyards').replace('empty court','empty courtyard').replace('open court','open courtyard').replace('public court','public courtyard')
+ t=re.sub(r"Akbar's court\b","Akbar's imperial court",t);t=re.sub(r'\bthe court\b','the imperial court',t);t=re.sub(r'\ba court\b','an imperial court',t);t=re.sub(r'\bpalace courts\b','palace courtyards',t);t=re.sub(r'\b(empty|open|public) court\b',r'\1 courtyard',t)
  return t
 def numbers(t):
  t=''.join(str(unicodedata.digit(c)) if c.isdigit() else c for c in t);return sorted(set(re.findall(r'\d{2,}',t)))
