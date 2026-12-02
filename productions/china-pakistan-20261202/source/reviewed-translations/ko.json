@@ -3,1520 +3,400 @@
     "id": 1,
     "section": 1,
     "paragraph": 1,
-    "text": "검은 도로의 스트립은 청록색 물 아래에 사라집니다. 왜 바다로 가는 고속도로가 호수 바닥에서 끝나는 거죠? 이곳은 파키스탄 북부의 아타바드입니다. 물 너머로, 트럭은 이제 산을 가로지르는 터널로 들어갑니다. 중국 서부에서 아라비아 해까지 한 척의 선박을 따라가면 더 큰 질문이 나타납니다. 이 산악 루트를 매일매일 유용하게 만들기 위해서는 무엇이 필요합니까? 답은 갑자기 움직임을 멈춘 강으로부터 시작됩니다.",
+    "text": "검은 아스팔트 도로가 청록색 물속으로 사라집니다. 바다로 향하던 길이 왜 호수 바닥에 잠겨 있을까요? 파키스탄 북부의 아타바드입니다. 지금은 물 건너편에서 트럭들이 산을 뚫은 터널로 들어갑니다. 중국 서부에서 아라비아해까지 화물 하나를 따라가 보겠습니다. 이 산악 경로를 날마다 쓸모 있는 길로 만들려면 무엇이 필요할까요? 답은 흐름이 갑자기 막힌 강에서 시작됩니다.",
     "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "A strip of black road disappears beneath turquoise water.",
-        "검은 도로의 스트립은 청록색 물 아래에 사라집니다."
-      ],
-      [
-        "Why would a highway to the ocean end at the bottom of a lake?",
-        "왜 바다로 가는 고속도로가 호수 바닥에서 끝나는 거죠?"
-      ],
-      [
-        "This is Attabad, in northern Pakistan.",
-        "이곳은 파키스탄 북부의 아타바드입니다."
-      ],
-      [
-        "Beyond the water, trucks now enter tunnels cut through the mountainside.",
-        "물 너머로, 트럭은 이제 산을 가로지르는 터널로 들어갑니다."
-      ],
-      [
-        "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
-        "중국 서부에서 아라비아 해까지 한 척의 선박을 따라가면 더 큰 질문이 나타납니다."
-      ],
-      [
-        "What does it take to make this mountain route useful, day after day?",
-        "이 산악 루트를 매일매일 유용하게 만들기 위해서는 무엇이 필요합니까?"
-      ],
-      [
-        "The answer begins with a river that suddenly stopped moving.",
-        "답은 갑자기 움직임을 멈춘 강으로부터 시작됩니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 2,
     "section": 1,
     "paragraph": 2,
-    "text": "이천십 년 일월 사일, 산사태가 훈자강을 막았습니다。 물은 바위 뒤에 축적되어 카라코람 고속도로의 일부를 삼켜 파키스탄과 중국 사이의 주요 연결고리를 끊었다. 쓰레기를 치우는 것만으로는 충분하지 않을 거야 도로 자체는 물 속에 있었다. 엔지니어들은 결국 다섯 개의 터널을 포함한 새로운 정렬로 연결을 복원했다. 첫 번째 의외의 사실입니다. 바다로 가려면 먼저 높은 산속 호수를 우회하는 도로가 필요합니다. 계곡이 장애물이 되었고, 대체자는 그것을 통과하는 다른 길을 찾아야 했다.",
+    "text": "이천십 년 일월 사일, 산사태가 훈자강을 막았습니다. 바위 뒤로 물이 차오르면서 카라코람 하이웨이 일부가 잠겼고 중국과 파키스탄을 잇던 중요한 연결이 끊어졌습니다. 잔해만 치워서는 해결할 수 없었습니다. 도로 자체가 물 아래 있었기 때문입니다. 이후 다섯 터널을 포함한 새 경로가 연결을 복구했습니다. 바다로 가려면 먼저 높은 산속에 생긴 호수를 우회해야 했습니다. 달라진 계곡에 맞는 새 길이 필요했습니다.",
     "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
-        "이천십 년 일월 사일, 산사태가 훈자강을 막았습니다。"
-      ],
-      [
-        "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
-        "물은 바위 뒤에 축적되어 카라코람 고속도로의 일부를 삼켜 파키스탄과 중국 사이의 주요 연결고리를 끊었다."
-      ],
-      [
-        "Clearing debris would never be enough.",
-        "쓰레기를 치우는 것만으로는 충분하지 않을 거야"
-      ],
-      [
-        "The road itself was under water.",
-        "도로 자체는 물 속에 있었다."
-      ],
-      [
-        "Engineers eventually restored the link with a new alignment that included five tunnels.",
-        "엔지니어들은 결국 다섯 개의 터널을 포함한 새로운 정렬로 연결을 복원했다."
-      ],
-      [
-        "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
-        "첫 번째 의외의 사실입니다. 바다로 가려면 먼저 높은 산속 호수를 우회하는 도로가 필요합니다."
-      ],
-      [
-        "The valley had become the obstacle, and the replacement would have to find another way through it.",
-        "계곡이 장애물이 되었고, 대체자는 그것을 통과하는 다른 길을 찾아야 했다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 3,
     "section": 1,
     "paragraph": 3,
-    "text": "그 교체가 열리기 전에 물에 접근하는 트럭을 상상해보세요. 수영을 할 수 없다. 보트 횡단은 또 다른 환승, 또 다른 대기열, 그리고 배달을 놓칠 수있는 또 다른 기회를 추가합니다. 멀리 떨어진 곳에서 배는 자기만의 출발 시간이 있다. 이것이 바로 교통 복도가 실제로 포함하고 있는 것입니다: 서로 일치해야 하는 별도의 여행. 아름다운 도로는 문제의 일부만 해결합니다. 아타바드에서, 누락된 연결은 그 의존성을 눈에 띄게 만들었다. 한 번 끊어지면 계곡 너머로 움직임을 막을 수 있어요",
+    "text": "새 도로가 열리기 전, 물가에 도착한 화물 트럭을 상상해 보세요. 짐은 헤엄칠 수 없습니다. 배로 건너려면 다시 옮겨 싣고, 줄을 서고, 배송 시간을 놓칠 위험을 감수해야 합니다. 멀리 떨어진 항구의 배에도 정해진 출항 시간이 있습니다. 운송 회랑은 따로 움직이는 여러 여정의 시간을 맞추는 체계입니다. 멋진 도로만으로는 부족합니다. 아타바드의 끊어진 한 구간은 계곡 밖에서 이뤄지는 운송까지 지연시킬 수 있었습니다.",
     "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Picture a loaded truck approaching the water before that replacement opened.",
-        "그 교체가 열리기 전에 물에 접근하는 트럭을 상상해보세요."
-      ],
-      [
-        "Its cargo cannot swim.",
-        "수영을 할 수 없다."
-      ],
-      [
-        "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
-        "보트 횡단은 또 다른 환승, 또 다른 대기열, 그리고 배달을 놓칠 수있는 또 다른 기회를 추가합니다."
-      ],
-      [
-        "Far away, a ship has its own departure time.",
-        "멀리 떨어진 곳에서 배는 자기만의 출발 시간이 있다."
-      ],
-      [
-        "This is what a transport corridor really contains: separate journeys that must agree with one another.",
-        "이것이 바로 교통 복도가 실제로 포함하고 있는 것입니다: 서로 일치해야 하는 별도의 여행."
-      ],
-      [
-        "A beautiful road solves only part of the problem.",
-        "아름다운 도로는 문제의 일부만 해결합니다."
-      ],
-      [
-        "At Attabad, the missing connection made that dependence visible.",
-        "아타바드에서, 누락된 연결은 그 의존성을 눈에 띄게 만들었다."
-      ],
-      [
-        "One broken stretch could hold up movements far beyond the valley.",
-        "한 번 끊어지면 계곡 너머로 움직임을 막을 수 있어요"
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 4,
     "section": 1,
     "paragraph": 4,
-    "text": "이 재난은 또한 최신 무역 계획 이전에 이곳에 살았던 주택과 지역 사회를 파괴시켰습니다. 호수가 방문자들에게 인기를 얻은 후에도 이러한 손실은 지워지지 않았다. 해안선은 이제 실용적인 엔지니어링 대응의 특별한 보기를 제공합니다 : 오래된 경로가 사라지는 동안 대체는 단단한 바위를 통해 라인을 유지합니다. 성공적인 수리가 문서화되어 있습니다. 이것은 모든 미래의 차단이 동등하게 관리 가능하다는 것을 증명하지는 않는다. 누군가가 이러한 어려움을 받아들이는 이유를 이해하려면 산을 잠시 떠나 바다를 보아야 합니다.",
+    "text": "재난은 집을 무너뜨리고, 새로운 무역 계획보다 훨씬 오래전부터 이곳에 살던 공동체의 삶을 흔들었습니다. 나중에 관광객이 찾는 호수가 됐다고 그 손실이 사라지지는 않습니다. 지금 물가에서는 잠긴 옛길과 바위 속으로 이어지는 새길이 함께 보입니다. 이 복구의 성공은 기록으로 확인됩니다. 하지만 미래의 모든 장애도 같은 방식으로 해결된다는 뜻은 아닙니다. 왜 이런 어려운 길을 선택할까요? 잠시 산을 떠나 바다를 보겠습니다.",
     "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
-        "이 재난은 또한 최신 무역 계획 이전에 이곳에 살았던 주택과 지역 사회를 파괴시켰습니다."
-      ],
-      [
-        "The lake's later popularity with visitors does not erase that loss.",
-        "호수가 방문자들에게 인기를 얻은 후에도 이러한 손실은 지워지지 않았다."
-      ],
-      [
-        "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
-        "해안선은 이제 실용적인 엔지니어링 대응의 특별한 보기를 제공합니다 : 오래된 경로가 사라지는 동안 대체는 단단한 바위를 통해 라인을 유지합니다."
-      ],
-      [
-        "That successful repair is documented.",
-        "성공적인 수리가 문서화되어 있습니다."
-      ],
-      [
-        "It does not prove that every future blockage will be equally manageable.",
-        "이것은 모든 미래의 차단이 동등하게 관리 가능하다는 것을 증명하지는 않는다."
-      ],
-      [
-        "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
-        "누군가가 이러한 어려움을 받아들이는 이유를 이해하려면 산을 잠시 떠나 바다를 보아야 합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 5,
     "section": 2,
     "paragraph": 1,
-    "text": "컨테이너 선박은 수천 개의 강철 상자를 운반합니다. 도로로 동일한 화물을 이동하면 엄청난 수의 별도의 여행이 됩니다. 바다에서는 바쁜 노선도 좁은 통로를 만납니다. 말레이 반도와 수마트라 사이에 있는 말라카 해협은 인도양과 태평양을 연결합니다. 중동과 동아시아 사이의 무역에 중요한 위치를 차지하고 있다. 이 병목 현상은 전 세계적인 영향을 미칩니다. 대체 경로를 유지하는 것은 거리뿐만 아니라 탄력성에 대한 질문을 제기합니다.",
+    "text": "컨테이너선 한 척은 수천 개의 강철 상자를 운반합니다. 같은 화물을 도로로 옮기려면 아주 많은 차량 운행이 필요합니다. 바다에도 좁은 통과 지점이 있습니다. 말레이반도와 수마트라섬 사이의 말라카해협은 인도양과 태평양을 연결합니다. 중동과 동아시아 무역에서 중요한 위치입니다. 이곳의 차질은 세계로 번질 수 있습니다. 대체 경로를 마련하는 문제는 거리뿐 아니라, 한쪽이 막혀도 운송을 계속할 수 있느냐는 문제이기도 합니다.",
     "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "A container ship carries thousands of steel boxes.",
-        "컨테이너 선박은 수천 개의 강철 상자를 운반합니다."
-      ],
-      [
-        "Move the same cargo by road and it becomes an immense number of separate trips.",
-        "도로로 동일한 화물을 이동하면 엄청난 수의 별도의 여행이 됩니다."
-      ],
-      [
-        "At sea, busy routes also encounter narrow passages.",
-        "바다에서는 바쁜 노선도 좁은 통로를 만납니다."
-      ],
-      [
-        "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
-        "말레이 반도와 수마트라 사이에 있는 말라카 해협은 인도양과 태평양을 연결합니다."
-      ],
-      [
-        "Its position matters to trade between the Middle East and East Asia.",
-        "중동과 동아시아 사이의 무역에 중요한 위치를 차지하고 있다."
-      ],
-      [
-        "The bottleneck has global consequences.",
-        "이 병목 현상은 전 세계적인 영향을 미칩니다."
-      ],
-      [
-        "Keeping alternative routes available raises questions of resilience as well as distance.",
-        "대체 경로를 유지하는 것은 거리뿐만 아니라 탄력성에 대한 질문을 제기합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "중국의 동부 해안에는 광범위한 항구가 있다. 서부 지역은 다양한 지리에 직면하고 있습니다. 카슈가르에서 발송되는 화물은 해양 게이트웨이 또는 다른 육상 네트워크를 통해 고객에게 도달해야 합니다. 구아다르는 파키스탄의 아라비아 해 연안에서 가능한 방향을 제시한다. 그러나 남쪽 선을 따르세요. 국경을 넘고, 높은 고개를 올라가고, 좁은 계곡을 지나고, 파키스탄을 가로질러 항구에 도착합니다. 각각의 변화는 다른 운영 문제를 소개합니다.",
+    "text": "중국 동부 해안에는 큰 항구들이 있습니다. 서부의 지리적 조건은 다릅니다. 카슈가르에서 출발한 화물은 고객에게 가기 위해 바다로 나가는 관문이나 다른 육상 교통망을 찾아야 합니다. 파키스탄의 아라비아해 연안에 있는 과다르가 한 방향을 제공합니다. 하지만 남쪽으로 그은 선을 따라가 보세요. 국경을 넘고, 높은 고개를 오르고, 좁은 계곡을 통과하고, 파키스탄을 가로질러 항구에 도착합니다. 단계마다 새로운 운영 문제가 붙습니다.",
     "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "China's eastern coast has extensive seaports.",
-        "중국의 동부 해안에는 광범위한 항구가 있다."
-      ],
-      [
-        "Its western regions face different geography.",
-        "서부 지역은 다양한 지리에 직면하고 있습니다."
-      ],
-      [
-        "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
-        "카슈가르에서 발송되는 화물은 해양 게이트웨이 또는 다른 육상 네트워크를 통해 고객에게 도달해야 합니다."
-      ],
-      [
-        "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
-        "구아다르는 파키스탄의 아라비아 해 연안에서 가능한 방향을 제시한다."
-      ],
-      [
-        "But follow the line south.",
-        "그러나 남쪽 선을 따르세요."
-      ],
-      [
-        "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
-        "국경을 넘고, 높은 고개를 올라가고, 좁은 계곡을 지나고, 파키스탄을 가로질러 항구에 도착합니다."
-      ],
-      [
-        "Each change introduces another operating problem.",
-        "각각의 변화는 다른 운영 문제를 소개합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 7,
     "section": 2,
     "paragraph": 3,
-    "text": "이제 그 컨테이너 안에 실제 주문을 넣어. 어쩌면 고객은 특정 주에 의해 제조 부품이 필요합니다. 관련된 질문은 운송, 취급, 서류 작업, 보관, 보험 및 지연의 결과와 같은 전체 납품 비용이 됩니다. 거리는 그 계산에서 하나의 항목입니다. 신뢰성은 답변을 바꿀 수 있습니다. 경로는 중국 동부 항구 옆에 만들어진 상품에 대한 최선의 선택이되지 않고 일부 서부 중국 발송물에 대한 가치가있을 수 있습니다. 출발 공장과 수신 고객은 도로와 동일한 그림에 속합니다.",
+    "text": "이제 컨테이너에 실제 주문을 넣어 봅시다. 고객은 특정 주까지 기계 부품을 받아야 할지도 모릅니다. 중요한 것은 도착할 때까지 드는 총비용입니다. 운송비와 하역비, 서류, 보관, 보험, 지연의 손실까지 포함됩니다. 거리는 그 계산의 한 항목입니다. 신뢰성이 답을 바꿀 수 있습니다. 중국 서부의 어떤 화물에 유리한 경로라도 동부 항구 근처에서 생산한 물건에는 최선이 아닐 수 있습니다. 출발 공장과 받는 고객을 함께 봐야 합니다.",
     "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Now put an actual order inside that container.",
-        "이제 그 컨테이너 안에 실제 주문을 넣어."
-      ],
-      [
-        "Perhaps the customer needs manufactured parts by a particular week.",
-        "어쩌면 고객은 특정 주에 의해 제조 부품이 필요합니다."
-      ],
-      [
-        "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
-        "관련된 질문은 운송, 취급, 서류 작업, 보관, 보험 및 지연의 결과와 같은 전체 납품 비용이 됩니다."
-      ],
-      [
-        "Distance is one entry in that calculation.",
-        "거리는 그 계산에서 하나의 항목입니다."
-      ],
-      [
-        "Reliability may change the answer.",
-        "신뢰성은 답변을 바꿀 수 있습니다."
-      ],
-      [
-        "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
-        "경로는 중국 동부 항구 옆에 만들어진 상품에 대한 최선의 선택이되지 않고 일부 서부 중국 발송물에 대한 가치가있을 수 있습니다."
-      ],
-      [
-        "The starting factory and the receiving customer belong in the same picture as the road.",
-        "출발 공장과 수신 고객은 도로와 동일한 그림에 속합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 8,
     "section": 2,
     "paragraph": 4,
-    "text": "이것이 두 거리 사이의 극적인 비교가 오해를 일으킬 수 있는 이유입니다. 다른 출발점, 다른 화물 또는 가상 파이프라인에서 계산된 숫자는 동일한 여정을 설명하지 않습니다. 우리는 지리를 설정하고 완성 된 링크를 검사 할 수 있습니다. 모든 화물에 대한 보편적인 저축은 훨씬 더 많은 증거가 필요합니다. 유용한 질문은 더 좁고 더 흥미로운 것이다: 어떤 운동이 이 연결을 잘 수행할 수 있는가? 그것을 알아내기 위해, 우리의 화물은 지도를 떠나 첫 번째 작업 풍경에 들어갑니다, 도로가 이미 다른 도로를 만나는.",
+    "text": "그래서 두 거리만 극적으로 비교하면 오해가 생깁니다. 출발지나 화물이 다르거나 아직 없는 파이프라인을 가정한다면 같은 여정을 비교한 것이 아닙니다. 지형과 완공된 연결은 확인할 수 있습니다. 모든 화물에 공통되는 절감 효과를 입증하려면 훨씬 많은 자료가 필요합니다. 질문을 좁혀 보겠습니다. 이 연결은 어떤 운송에 좋은 서비스를 제공할 수 있을까요? 우리 화물은 지도를 떠나 실제 도로들이 만나는 현장으로 들어갑니다.",
     "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "This is why a dramatic comparison between two distances can mislead.",
-        "이것이 두 거리 사이의 극적인 비교가 오해를 일으킬 수 있는 이유입니다."
-      ],
-      [
-        "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
-        "다른 출발점, 다른 화물 또는 가상 파이프라인에서 계산된 숫자는 동일한 여정을 설명하지 않습니다."
-      ],
-      [
-        "We can establish the geography and inspect completed links.",
-        "우리는 지리를 설정하고 완성 된 링크를 검사 할 수 있습니다."
-      ],
-      [
-        "A universal saving for every shipment would require much more evidence.",
-        "모든 화물에 대한 보편적인 저축은 훨씬 더 많은 증거가 필요합니다."
-      ],
-      [
-        "The useful question is narrower and more interesting: which movements can this connection serve well?",
-        "유용한 질문은 더 좁고 더 흥미로운 것이다: 어떤 운동이 이 연결을 잘 수행할 수 있는가?"
-      ],
-      [
-        "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
-        "그것을 알아내기 위해, 우리의 화물은 지도를 떠나 첫 번째 작업 풍경에 들어갑니다, 도로가 이미 다른 도로를 만나는."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 9,
     "section": 3,
     "paragraph": 1,
-    "text": "중국의 서쪽 가장자리에 있는 카슈가르 외곽의 화물 창고를 상상해 보세요. 성인 운전자가 트레일러 고정 장치를 확인하고 운전석으로 돌아갑니다. 화물에는 목적지, 무게 및 문서가 있습니다. 화물은 질문을 구체화시킨다. 첫 번째 산길 굽이에 이르기 전에 운송 방법과 정차할 곳, 짐을 인계할 곳을 정해야 합니다. 여정은 이러한 실용적인 결정으로 시작됩니다.",
+    "text": "중국 서쪽 끝에 가까운 카슈가르 외곽의 화물 야드를 상상해 보세요. 성인 운전자가 트레일러의 고정 장치를 확인하고 운전석으로 돌아갑니다. 화물에는 목적지와 무게, 서류가 있습니다. 추상적인 질문이 구체적으로 바뀝니다. 첫 번째 산길 굽이에 닿기도 전에 누군가는 운송 방법과 정차 장소, 인계 지점을 정해야 합니다. 긴 여정은 이런 실무적인 선택에서 시작됩니다. 지도 위의 선 안에는 이미 여러 사람의 판단이 들어 있습니다.",
     "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Imagine a freight yard outside Kashgar, near China's western edge.",
-        "중국의 서쪽 가장자리에 있는 카슈가르 외곽의 화물 창고를 상상해 보세요."
-      ],
-      [
-        "An adult driver checks a trailer fastening and returns to the cab.",
-        "성인 운전자가 트레일러 고정 장치를 확인하고 운전석으로 돌아갑니다."
-      ],
-      [
-        "The load has a destination, a weight, and documents.",
-        "화물에는 목적지, 무게 및 문서가 있습니다."
-      ],
-      [
-        "The cargo makes the question concrete.",
-        "화물은 질문을 구체화시킨다."
-      ],
-      [
-        "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
-        "첫 번째 산길 굽이에 이르기 전에 운송 방법과 정차할 곳, 짐을 인계할 곳을 정해야 합니다."
-      ],
-      [
-        "The journey begins with those practical decisions.",
-        "여정은 이러한 실용적인 결정으로 시작됩니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 10,
     "section": 3,
     "paragraph": 2,
-    "text": "남쪽으로, 도로는 타슈쿠르간과 파키스탄 국경 근처의 높은 나라를 향해 이끈다. 정착지, 목초지, 창백한 경사지, 눈봉우리가 두 지점 사이의 빈 공간의 개념을 대체합니다. 또한 이러한 여행자들은 이러한 풍경을 통과하는 실용적인 통로를 찾아야 했다. 실크로드는 변화하는 경로와 중지 장소의 네트워크를 형성했다. 상인들은 물, 음식, 피난처, 동물, 그리고 길을 따라 사람들과의 합의가 필요했다. 그들의 여행은 현대의 화물이 포장된 표면 너머의 서비스에 의존하는 것처럼 지역 연결망에 의존했습니다.",
+    "text": "남쪽으로 가는 길은 타슈쿠르간과 파키스탄 국경 근처 고지대로 이어집니다. 마을과 목초지, 메마른 비탈, 눈 덮인 봉우리들이 보입니다. 두 점 사이는 빈 공간이 아닙니다. 옛 여행자들도 이 지형에서 통과할 길을 찾아야 했습니다. 실크로드는 변하는 길과 숙박 장소들의 연결망이었습니다. 상인에게는 물과 식량, 쉼터, 동물, 길가 사람들과의 합의가 필요했습니다. 당시에도 지역별 연결이 여정을 지탱했습니다. 지금도 포장도로 밖의 서비스가 중요합니다.",
     "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
-        "남쪽으로, 도로는 타슈쿠르간과 파키스탄 국경 근처의 높은 나라를 향해 이끈다."
-      ],
-      [
-        "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
-        "정착지, 목초지, 창백한 경사지, 눈봉우리가 두 지점 사이의 빈 공간의 개념을 대체합니다."
-      ],
-      [
-        "Older travellers also had to find workable passages through these landscapes.",
-        "또한 이러한 여행자들은 이러한 풍경을 통과하는 실용적인 통로를 찾아야 했다."
-      ],
-      [
-        "The Silk Roads formed a network of changing routes and stopping places.",
-        "실크로드는 변화하는 경로와 중지 장소의 네트워크를 형성했다."
-      ],
-      [
-        "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
-        "상인들은 물, 음식, 피난처, 동물, 그리고 길을 따라 사람들과의 합의가 필요했다."
-      ],
-      [
-        "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
-        "그들의 여행은 현대의 화물이 포장된 표면 너머의 서비스에 의존하는 것처럼 지역 연결망에 의존했습니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 11,
     "section": 3,
     "paragraph": 3,
-    "text": "노새 등에 짐을 고정하는 나무 길마와 트레일러 고정 장치를 나란히 비교해 보세요. 이 두 개체는 질문에 대한 답변을 제공합니다: 캐리어가 이동하는 동안 하중이 어떻게 고정되어 있습니까? 이제 보기를 넓히세요. 카라반은 다음 목적지를 찾아야 합니다. 트럭은 연료, 안전한 주차 공간, 신뢰할 수있는 교차로를 찾아야합니다. 이 비교는 반복적인 교통 문제를 설명한다. 현대의 고속도로는 특정한 고대의 길과 동일한 것이 아니다. 계곡은 각 세기에 걸쳐 하나의 끊임없는 경로를 보존하지 않고 여러 시기에 걸쳐 움직일 수 있다.",
+    "text": "노새 등에 짐을 고정하는 나무 길마와 트레일러 고정 장치를 나란히 비교해 보세요. 움직이는 운반 수단에 짐을 어떻게 붙잡아 둘까요? 두 물건은 같은 질문에 답합니다. 더 넓게 보면 대상 행렬에는 다음 숙영지가, 트럭에는 연료와 안전한 주차장, 통과 가능한 국경이 필요합니다. 그렇다고 현대 도로가 특정 고대 길과 같다는 뜻은 아닙니다. 계곡이 여러 시대의 이동을 이끌어도 수백 년 내내 같은 노선이 이어졌다고 단정할 수는 없습니다.",
     "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Put a wooden pack saddle beside a trailer fastening.",
-        "노새 등에 짐을 고정하는 나무 길마와 트레일러 고정 장치를 나란히 비교해 보세요."
-      ],
-      [
-        "Both objects answer a question: how does the load stay attached while the carrier moves?",
-        "이 두 개체는 질문에 대한 답변을 제공합니다: 캐리어가 이동하는 동안 하중이 어떻게 고정되어 있습니까?"
-      ],
-      [
-        "Now widen the view.",
-        "이제 보기를 넓히세요."
-      ],
-      [
-        "A caravan must find its next stopping place.",
-        "카라반은 다음 목적지를 찾아야 합니다."
-      ],
-      [
-        "A truck must find fuel, a safe parking area, and a reliable crossing.",
-        "트럭은 연료, 안전한 주차 공간, 신뢰할 수있는 교차로를 찾아야합니다."
-      ],
-      [
-        "This comparison explains a recurring transport problem.",
-        "이 비교는 반복적인 교통 문제를 설명한다."
-      ],
-      [
-        "It does not make a modern highway identical to a particular ancient trail.",
-        "현대의 고속도로는 특정한 고대의 길과 동일한 것이 아니다."
-      ],
-      [
-        "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
-        "계곡은 각 세기에 걸쳐 하나의 끊임없는 경로를 보존하지 않고 여러 시기에 걸쳐 움직일 수 있다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 12,
     "section": 3,
     "paragraph": 4,
-    "text": "역사적 비교는 실용적인 교훈을 남긴다. 게이트웨이에 도달하는 것은 다음 단계가 작동하는 경우에만 유용합니다. 현대 트럭은 축 하중에서 연료 공급에 이르기까지 트레일러에 없었던 요구 사항을 가져옵니다. 우리는 현대 경로가 단순히 고대 경로를 반복한다고 가정하지 않고 그 요구 사항을 따를 수 있습니다. 땅은 자신의 선택을 강요합니다. 앞으로, 지형은 Khunjerab을 향해 올라갑니다. 우리의 화물은 일상적인 정지가 더 많은 준비를 요구하고, 운영 정책의 변화가 전체 여행의 일정을 변경할 수있는 교차로에 접근하고 있습니다.",
+    "text": "역사에서 얻는 교훈은 실용적입니다. 관문에 도착해도 다음 단계가 작동하지 않으면 소용없습니다. 현대 트럭에는 차축 하중과 연료 공급처럼 옛 대상 행렬과 다른 조건이 있습니다. 현대 길을 옛길의 단순한 반복으로 보지 않고도 이 조건들을 살펴볼 수 있습니다. 땅이 선택지를 제한합니다. 앞에는 쿤제라브 고개가 있습니다. 평범한 정차에도 준비가 필요하고, 국경 운영 방침 하나가 전체 운송 일정을 바꿀 수 있는 곳으로 다가갑니다.",
     "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The historical comparison leaves a practical lesson.",
-        "역사적 비교는 실용적인 교훈을 남긴다."
-      ],
-      [
-        "Reaching a gateway is useful only if the next stage works.",
-        "게이트웨이에 도달하는 것은 다음 단계가 작동하는 경우에만 유용합니다."
-      ],
-      [
-        "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
-        "현대 트럭은 축 하중에서 연료 공급에 이르기까지 트레일러에 없었던 요구 사항을 가져옵니다."
-      ],
-      [
-        "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
-        "우리는 현대 경로가 단순히 고대 경로를 반복한다고 가정하지 않고 그 요구 사항을 따를 수 있습니다."
-      ],
-      [
-        "The ground imposes its own choices.",
-        "땅은 자신의 선택을 강요합니다."
-      ],
-      [
-        "Ahead, the terrain rises towards Khunjerab.",
-        "앞으로, 지형은 Khunjerab을 향해 올라갑니다."
-      ],
-      [
-        "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
-        "우리의 화물은 일상적인 정지가 더 많은 준비를 요구하고, 운영 정책의 변화가 전체 여행의 일정을 변경할 수있는 교차로에 접근하고 있습니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 13,
     "section": 4,
     "paragraph": 1,
-    "text": "쿠네예랍에서 도로는 해발 약 5,000m의 국경을 넘는다. 눈과 노출된 땅은 동일한 보기를 차지할 수 있습니다. 여기에 주차된 차량 밖으로 걸어가는 것을 상상해보세요. 공기는 희박하고, 바람은 열린 경사면을 가로지르며, 따뜻한 계곡은 아주 멀리 느껴집니다. 트럭이 화물을 봉우리까지 운반했지만, 국경에 도착하는 것은 단지 한 단계에 불과하다. 드라이버, 차량, 서류, 세관 절차, 그리고 계속 여행 모두이 높은 게이트에서 조건에 맞게해야합니다.",
+    "text": "쿤제라브에서 도로는 해발 약 오천 미터의 국경 시설에 도착합니다. 눈과 드러난 땅이 한눈에 들어옵니다. 주차한 차 밖으로 나선다고 상상해 보세요. 공기는 희박하고, 열린 비탈로 바람이 불어옵니다. 따뜻한 계곡은 아주 멀게 느껴집니다. 트럭은 화물을 정상부까지 가져왔지만 국경 도착은 한 단계일 뿐입니다. 운전자와 차량, 서류, 통관 절차, 이후 운송이 모두 이 높은 곳의 조건에 맞아야 합니다.",
     "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
-        "쿠네예랍에서 도로는 해발 약 5,000m의 국경을 넘는다."
-      ],
-      [
-        "Snow and exposed ground can occupy the same view.",
-        "눈과 노출된 땅은 동일한 보기를 차지할 수 있습니다."
-      ],
-      [
-        "Imagine stepping outside a parked vehicle here.",
-        "여기에 주차된 차량 밖으로 걸어가는 것을 상상해보세요."
-      ],
-      [
-        "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
-        "공기는 희박하고, 바람은 열린 경사면을 가로지르며, 따뜻한 계곡은 아주 멀리 느껴집니다."
-      ],
-      [
-        "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
-        "트럭이 화물을 봉우리까지 운반했지만, 국경에 도착하는 것은 단지 한 단계에 불과하다."
-      ],
-      [
-        "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
-        "드라이버, 차량, 서류, 세관 절차, 그리고 계속 여행 모두이 높은 게이트에서 조건에 맞게해야합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 14,
     "section": 4,
     "paragraph": 2,
-    "text": "몇 년 동안, 겨울 폐쇄는이 횡단의 정기적인 특징이었다. 여행을 계획하는 운전자에게 달력은 이 게이트가 사용 가능한지 여부를 결정할 수 있었다. 공식 발표는 그림을 변경했습니다 : 12 월 이천 이십사에서 Khunjerab은 일년 내내 운영되었습니다. 날짜가 중요해요 그것은 새로운 운영 정책에서 오래된 계절적 배열을 구별합니다. 겨울 무역을 위한 국경을 유지하는 것은 운송 계획자들이 시도할 수 있는 것을 확장시킨다. 또한 추운 달 동안 운동을 지원하는 데 필요한 사람과 장비의 중요성을 증가시킵니다.",
+    "text": "오랫동안 이 국경은 겨울마다 닫혔습니다. 운전자에게는 달력이 통과 가능 여부를 좌우했습니다. 공식 발표가 상황을 바꿨습니다. 이천이십사 년 십이월부터 쿤제라브를 연중 운영한다는 방침이 나왔습니다. 이 날짜는 예전의 계절 운영과 새로운 정책을 구분해 줍니다. 겨울 무역을 계획할 여지가 넓어졌습니다. 동시에 추운 달에도 이동을 뒷받침할 인력과 장비의 중요성도 커졌습니다. 문을 연다는 말 뒤에는 계속 수행해야 할 일이 따라옵니다.",
     "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "For many years, winter closure was a regular feature of this crossing.",
-        "몇 년 동안, 겨울 폐쇄는이 횡단의 정기적인 특징이었다."
-      ],
-      [
-        "For a driver planning a journey, the calendar could decide whether this gate was available.",
-        "여행을 계획하는 운전자에게 달력은 이 게이트가 사용 가능한지 여부를 결정할 수 있었다."
-      ],
-      [
-        "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
-        "공식 발표는 그림을 변경했습니다 : 12 월 이천 이십사에서 Khunjerab은 일년 내내 운영되었습니다."
-      ],
-      [
-        "The date matters.",
-        "날짜가 중요해요"
-      ],
-      [
-        "It distinguishes an older seasonal arrangement from the newer operating policy.",
-        "그것은 새로운 운영 정책에서 오래된 계절적 배열을 구별합니다."
-      ],
-      [
-        "Keeping a border available for winter trade expands what transport planners can attempt.",
-        "겨울 무역을 위한 국경을 유지하는 것은 운송 계획자들이 시도할 수 있는 것을 확장시킨다."
-      ],
-      [
-        "It also increases the importance of the people and equipment needed to support movement through the cold months.",
-        "또한 추운 달 동안 운동을 지원하는 데 필요한 사람과 장비의 중요성을 증가시킵니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 15,
     "section": 4,
     "paragraph": 3,
-    "text": "눈 청소 차량은 정책에 물리적 형태를 제공합니다. 이 블레이드는 차도에서 물질을 밀어내지만, 한 개의 청소된 부분은 경로의 일부에 불과합니다. 운전자는 여전히 가시성, 사용 가능한 서비스 및 도로에서 내리는 결정에 의존합니다. 다음 눈이 시험이 된다. 이 게이트를 사용할 수 있도록 유지하는 것은 반복적인 작업, 장비 및 추운 달 동안 작동 할 수있는 사람들이 필요합니다. 발표는 지상에서 수행해야 하는 작업을 만듭니다.",
+    "text": "제설차는 정책을 현장의 작업으로 바꿉니다. 앞날이 차도에서 눈을 밀어냅니다. 하지만 한 구간을 치웠다고 전체 길이 열리는 것은 아닙니다. 운전자는 시야와 이용 가능한 서비스, 도로 현장에서 내려지는 판단에도 의존합니다. 다음 눈이 시험입니다. 이 관문을 계속 쓸 수 있게 하려면 반복 작업과 장비, 추위 속에서 일할 사람들이 필요합니다. 발표는 끝이 아닙니다. 현장에서 실행해야 할 과제를 만드는 시작입니다.",
     "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "A snow-clearing vehicle gives the policy a physical form.",
-        "눈 청소 차량은 정책에 물리적 형태를 제공합니다."
-      ],
-      [
-        "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
-        "이 블레이드는 차도에서 물질을 밀어내지만, 한 개의 청소된 부분은 경로의 일부에 불과합니다."
-      ],
-      [
-        "Drivers still depend on visibility, available services, and decisions made along the road.",
-        "운전자는 여전히 가시성, 사용 가능한 서비스 및 도로에서 내리는 결정에 의존합니다."
-      ],
-      [
-        "The next snowfall becomes the test.",
-        "다음 눈이 시험이 된다."
-      ],
-      [
-        "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
-        "이 게이트를 사용할 수 있도록 유지하는 것은 반복적인 작업, 장비 및 추운 달 동안 작동 할 수있는 사람들이 필요합니다."
-      ],
-      [
-        "An announcement creates a task that must be carried out on the ground.",
-        "발표는 지상에서 수행해야 하는 작업을 만듭니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 16,
     "section": 4,
     "paragraph": 4,
-    "text": "연간 운영은 행정 및 운영 약속을 설명합니다. 모든 폭풍을 통해 중단없는 교통을 보장할 수 없습니다. 그것은 발표 옆에 유지하는 짧은 한계입니다. 패스 아래, 작업이 다시 변경됩니다. 눈은 가파른 계곡 벽에 길을 내주고, 도로는 바위와 움직이는 물 사이의 공간을 협상하기 시작합니다. 봉우리를 넘으면 한 가지 질문에 답이 나온다. 그것은 다음에 대답하지 않았다: 어디에 엔지니어는 계곡이 거의 예비 공간을 제공하지 않을 때 신뢰할 수있는 도로를 배치 할 수 있습니까?",
+    "text": "연중 운영은 행정과 운영상의 약속입니다. 모든 폭풍 속에서도 교통이 끊기지 않는다는 보장은 아닙니다. 이 한계는 구분해야 합니다. 고개 아래에서는 문제가 다시 바뀝니다. 눈 대신 가파른 계곡 벽이 나타나고, 도로는 바위와 흐르는 물 사이에서 자리를 찾습니다. 고개를 넘으며 한 질문에 답했지만 다음 질문은 남습니다. 여유 공간이 거의 없는 계곡에서 엔지니어는 어디에 안정적인 도로를 놓을 수 있을까요?",
     "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Year-round operation describes an administrative and operational commitment.",
-        "연간 운영은 행정 및 운영 약속을 설명합니다."
-      ],
-      [
-        "It cannot guarantee uninterrupted traffic through every storm.",
-        "모든 폭풍을 통해 중단없는 교통을 보장할 수 없습니다."
-      ],
-      [
-        "That is the short limit to keep beside the announcement.",
-        "그것은 발표 옆에 유지하는 짧은 한계입니다."
-      ],
-      [
-        "Below the pass, the task changes again.",
-        "패스 아래, 작업이 다시 변경됩니다."
-      ],
-      [
-        "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
-        "눈은 가파른 계곡 벽에 길을 내주고, 도로는 바위와 움직이는 물 사이의 공간을 협상하기 시작합니다."
-      ],
-      [
-        "Getting over the crest has answered one question.",
-        "봉우리를 넘으면 한 가지 질문에 답이 나온다."
-      ],
-      [
-        "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
-        "그것은 다음에 대답하지 않았다: 어디에 엔지니어는 계곡이 거의 예비 공간을 제공하지 않을 때 신뢰할 수있는 도로를 배치 할 수 있습니까?"
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 17,
     "section": 5,
     "paragraph": 1,
-    "text": "강은 계곡의 바닥을 차지한다. 가파른 경사면이 그 측면을 차지한다. 도로는 그들 사이의 위치를 찾아야합니다. 높은 관점에서, 그것은 바위를 따라 얇은 긁힘으로 보일 수 있습니다. 도로 수준에서, 그 스크래치는 곡선, 다리, 지지 구조물 및 배수에 대한 결정의 순서입니다. 강에서 멀리 이동하면 경사면으로 잘라야 할 수도 있습니다. 강을 향해 이동하면 침식에 노출될 수 있습니다. 각각의 선택은 동일한 포장지를 지원하는 데 필요한 작업을 변경합니다.",
+    "text": "계곡 바닥에는 강이 있고 양옆에는 가파른 경사가 있습니다. 도로는 그 사이에 들어가야 합니다. 높은 곳에서는 바위에 난 가느다란 흠집처럼 보일 수 있습니다. 현장에서 그 선은 굽이와 다리, 옹벽, 배수 시설의 선택으로 바뀝니다. 강에서 멀어지면 비탈을 깎아야 하고, 강 쪽으로 붙이면 침식에 노출될 수 있습니다. 같은 포장을 지탱하는 일도 위치에 따라 달라집니다. 지도에 선을 긋는 것만으로 설계가 끝나지 않습니다.",
     "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "A river occupies the bottom of the valley.",
-        "강은 계곡의 바닥을 차지한다."
-      ],
-      [
-        "Steep slopes occupy its sides.",
-        "가파른 경사면이 그 측면을 차지한다."
-      ],
-      [
-        "The road must find a position between them.",
-        "도로는 그들 사이의 위치를 찾아야합니다."
-      ],
-      [
-        "From a high viewpoint, it may appear to be a thin scratch along the rock.",
-        "높은 관점에서, 그것은 바위를 따라 얇은 긁힘으로 보일 수 있습니다."
-      ],
-      [
-        "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
-        "도로 수준에서, 그 스크래치는 곡선, 다리, 지지 구조물 및 배수에 대한 결정의 순서입니다."
-      ],
-      [
-        "Move it away from the river and you may have to cut into the slope.",
-        "강에서 멀리 이동하면 경사면으로 잘라야 할 수도 있습니다."
-      ],
-      [
-        "Move it towards the river and you may expose it to erosion.",
-        "강을 향해 이동하면 침식에 노출될 수 있습니다."
-      ],
-      [
-        "Each choice changes the work needed to support the same strip of pavement.",
-        "각각의 선택은 동일한 포장지를 지원하는 데 필요한 작업을 변경합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 18,
     "section": 5,
     "paragraph": 2,
-    "text": "보호된 유지보수 구역 옆에 배수구가 있다고 상상해 보세요. 물은 도로 표면 대신 아래로 흐른다. 비와 녹는 물은 어딘가로 가야 합니다; 그 흐름을 방해하면 교통을 운반하는 구조물을 손상시킬 수 있습니다. 통제된 통로를 제공하는 굴뚝. 작은 구조물은 큰 책임을 지고 있습니다. 긴 산길을 가로질러 유명한 터널과 맞닿아 있으며, 아무도 사진을 찍기 위해 멈추지 않더라도 그들의 상태는 중요합니다.",
+    "text": "보호된 작업 구역 옆에 배수구가 있다고 상상해 보세요. 물은 노면을 가로지르는 대신 도로 아래로 빠져나갑니다. 빗물과 녹은 눈에는 나갈 곳이 필요합니다. 흐름을 막으면 차량을 받치는 구조가 손상될 수 있습니다. 배수 통로는 물이 지나갈 길을 마련합니다. 작은 시설에 큰 책임이 있습니다. 긴 산악 도로에서는 아무도 사진을 찍지 않는 이런 시설의 상태가 유명한 터널 못지않게 중요합니다.",
     "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Imagine a drainage opening beside a protected maintenance area.",
-        "보호된 유지보수 구역 옆에 배수구가 있다고 상상해 보세요."
-      ],
-      [
-        "Water passes beneath the road instead of across its surface.",
-        "물은 도로 표면 대신 아래로 흐른다."
-      ],
-      [
-        "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
-        "비와 녹는 물은 어딘가로 가야 합니다; 그 흐름을 방해하면 교통을 운반하는 구조물을 손상시킬 수 있습니다."
-      ],
-      [
-        "A culvert provides a controlled passage.",
-        "통제된 통로를 제공하는 굴뚝."
-      ],
-      [
-        "Small structures carry large responsibilities.",
-        "작은 구조물은 큰 책임을 지고 있습니다."
-      ],
-      [
-        "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
-        "긴 산길을 가로질러 유명한 터널과 맞닿아 있으며, 아무도 사진을 찍기 위해 멈추지 않더라도 그들의 상태는 중요합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 19,
     "section": 5,
     "paragraph": 3,
-    "text": "이제 위를 보세요. 느슨한 바위는 위에서 경로에 도달할 수 있으며, 강은 아래에서 지지대를 공격할 수 있습니다. 엔지니어는 지형을 연구하고 정렬을 선택하며 특정 위치에 적합한 보호 조치를 사용합니다. 유지보수 팀은 검사, 청소 및 수리합니다. 운전자는 열린 도로, 좁은 도로 또는 일시적으로 사용할 수 없는 도로로 결과를 경험합니다. 배송 고객은 정시에 도착하거나 새로운 계획이 필요한 배송으로 경험합니다. 지질학적 과정은 결과의 매우 직접적인 사슬을 통해 상업적 일정의 일부가 된다.",
+    "text": "이제 위를 보세요. 느슨한 돌은 도로로 떨어지고, 강은 아래에서 도로의 지지부를 깎을 수 있습니다. 엔지니어는 지반을 조사하고 노선을 정하고 장소에 맞는 보호 조치를 씁니다. 유지보수 인력은 점검하고 치우고 고칩니다. 운전자에게 결과는 열린 도로, 좁아진 구간, 일시적인 통제로 나타납니다. 고객에게는 정시 도착이나 계획 변경으로 나타납니다. 지질학적 변화가 이렇게 구체적인 연결을 거쳐 상업 일정의 일부가 됩니다.",
     "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Now look upwards.",
-        "이제 위를 보세요."
-      ],
-      [
-        "Loose rock can reach the route from above, while a river can attack its support from below.",
-        "느슨한 바위는 위에서 경로에 도달할 수 있으며, 강은 아래에서 지지대를 공격할 수 있습니다."
-      ],
-      [
-        "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
-        "엔지니어는 지형을 연구하고 정렬을 선택하며 특정 위치에 적합한 보호 조치를 사용합니다."
-      ],
-      [
-        "Maintenance crews inspect, clear, and repair.",
-        "유지보수 팀은 검사, 청소 및 수리합니다."
-      ],
-      [
-        "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
-        "운전자는 열린 도로, 좁은 도로 또는 일시적으로 사용할 수 없는 도로로 결과를 경험합니다."
-      ],
-      [
-        "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
-        "배송 고객은 정시에 도착하거나 새로운 계획이 필요한 배송으로 경험합니다."
-      ],
-      [
-        "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
-        "지질학적 과정은 결과의 매우 직접적인 사슬을 통해 상업적 일정의 일부가 된다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 20,
     "section": 5,
     "paragraph": 4,
-    "text": "단일 지지벽 또는 터널 설계는 고속도로를 따라 모든 경사를 해결하지 않습니다. 특정 지상 조건은 특정한 평가를 필요로 하며, 여기의 장면은 실제 사이트에 대한 인증된 설계가 아닌 메커니즘을 보여줍니다. 보다 넓은 점은 우리 스스로 그 디자인을 해결하는 척하지 않고도 볼 수 있습니다. 경로를 구축하는 것은 물, 바위, 날씨와의 지속적인 관계를 만듭니다. 아타바드에서 3명 모두 경로를 변경했으며, 보통의 철수로는 되돌릴 수 없는 규모였다. 이것은 우리를 호수로 돌아가게 하고, 산기<0xEC><0x8A><0xAD>에 절단된 다섯 개의 개구로 이끌어 줍니다.",
+    "text": "옹벽이나 터널 설계 하나로 모든 비탈을 해결할 수는 없습니다. 지반마다 별도 평가가 필요합니다. 여기의 장면은 원리를 설명하는 것이며 실제 현장의 공인 설계가 아닙니다. 그래도 핵심은 분명합니다. 길을 만든다는 것은 물과 바위, 날씨를 계속 상대하는 관계를 시작한다는 뜻입니다. 아타바드에서는 이 조건들이 평범한 정리 작업으로 되돌릴 수 없는 규모로 길을 바꿨습니다. 다시 호수로 돌아갑니다. 산비탈의 다섯 터널 입구를 볼 차례입니다.",
     "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "No single retaining wall or tunnel design resolves every slope along the highway.",
-        "단일 지지벽 또는 터널 설계는 고속도로를 따라 모든 경사를 해결하지 않습니다."
-      ],
-      [
-        "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
-        "특정 지상 조건은 특정한 평가를 필요로 하며, 여기의 장면은 실제 사이트에 대한 인증된 설계가 아닌 메커니즘을 보여줍니다."
-      ],
-      [
-        "The broader point is visible without pretending to solve those designs ourselves.",
-        "보다 넓은 점은 우리 스스로 그 디자인을 해결하는 척하지 않고도 볼 수 있습니다."
-      ],
-      [
-        "Building the route creates a continuing relationship with water, rock, and weather.",
-        "경로를 구축하는 것은 물, 바위, 날씨와의 지속적인 관계를 만듭니다."
-      ],
-      [
-        "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
-        "아타바드에서 3명 모두 경로를 변경했으며, 보통의 철수로는 되돌릴 수 없는 규모였다."
-      ],
-      [
-        "That takes us back to the lake, and to five openings cut into the mountainside.",
-        "이것은 우리를 호수로 돌아가게 하고, 산기<0xEC><0x8A><0xAD>에 절단된 다섯 개의 개구로 이끌어 줍니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 21,
     "section": 6,
     "paragraph": 1,
-    "text": "이천십오 년 구월, 다섯 개의 터널을 포함한 이십사 킬로미터의 새 도로가 아타바드의 교통 연결을 복구했습니다. 호수는 남아있다. 도로는 다른 방법을 찾았다. 엔지니어들은 재해에 의해 변화된 계곡 옆의 산악지대를 통과하는 새로운 정렬에 교통을 배치했습니다. 이러한 구분은 이러한 성과를 설명해 줍니다: 이제 존재하는 풍경에 연결을 적응시키는 것입니다. 주요 교통 복도는 재건축 뿐만 아니라 새로운 건설을 통해 성장합니다.",
+    "text": "이천십오 년 구월, 다섯 터널을 포함한 이십사 킬로미터의 새 도로가 아타바드 연결을 복구했습니다. 호수는 남았습니다. 길이 다른 경로를 찾았습니다. 재난으로 바뀐 계곡 옆에서 차량은 산속을 통과하게 됐습니다. 이제 존재하는 지형에 연결을 맞춘 것입니다. 큰 운송 회랑은 새 건설로만 커지지 않습니다. 잃어버린 연결을 다시 만드는 과정도 중요합니다. 복구는 예전 풍경을 그대로 되돌리는 일이 아니라 새 조건에 적응하는 일이었습니다.",
     "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
-        "이천십오 년 구월, 다섯 개의 터널을 포함한 이십사 킬로미터의 새 도로가 아타바드의 교통 연결을 복구했습니다."
-      ],
-      [
-        "The lake remained.",
-        "호수는 남아있다."
-      ],
-      [
-        "The road found another way.",
-        "도로는 다른 방법을 찾았다."
-      ],
-      [
-        "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
-        "엔지니어들은 재해에 의해 변화된 계곡 옆의 산악지대를 통과하는 새로운 정렬에 교통을 배치했습니다."
-      ],
-      [
-        "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
-        "이러한 구분은 이러한 성과를 설명해 줍니다: 이제 존재하는 풍경에 연결을 적응시키는 것입니다."
-      ],
-      [
-        "Major transport corridors grow through rebuilding as well as new construction.",
-        "주요 교통 복도는 재건축 뿐만 아니라 새로운 건설을 통해 성장합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "움직이는 차량으로 그 터널 중 하나에 들어가는 것을 상상해보세요. 밝은 일광이 밝은 인테리어가 됩니다. 이 루트는 바위 사이를 지나가는 선을 따라 펼쳐진 호수 해안으로 돌아갑니다. 외부에서 보면, 포털은 두 환경 사이의 만남을 나타냅니다. 도로 터널 내부에는 안정적인 개구, 배수, 적절한 도로, 설계에 적합한 운영 조치가 필요합니다. 운전 표면은 여행자가 만지는 부분일 뿐입니다. 엔지니어링의 대부분은 시간이 지남에 따라 사용 가능한 공간을 유지하기 위해 존재합니다.",
+    "text": "달리는 차로 터널에 들어가는 장면을 상상해 보세요. 밝은 낮이 조명 있는 내부로 바뀝니다. 길은 바위 속을 지나 다시 열린 호숫가로 나옵니다. 입구는 두 환경이 만나는 경계입니다. 내부에는 안정된 공간과 배수, 적절한 노면, 설계에 맞는 운영 시설이 필요합니다. 여행자가 직접 닿는 것은 노면뿐입니다. 많은 공학적 작업은 그 공간을 오랫동안 쓸 수 있게 유지하는 데 들어갑니다. 눈에 보이는 부분이 공사의 전부는 아닙니다.",
     "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Imagine entering one of those tunnels in a moving vehicle.",
-        "움직이는 차량으로 그 터널 중 하나에 들어가는 것을 상상해보세요."
-      ],
-      [
-        "Bright daylight becomes an illuminated interior.",
-        "밝은 일광이 밝은 인테리어가 됩니다."
-      ],
-      [
-        "The route holds a line through rock, then returns you to the open lake shore.",
-        "이 루트는 바위 사이를 지나가는 선을 따라 펼쳐진 호수 해안으로 돌아갑니다."
-      ],
-      [
-        "From outside, the portal marks a meeting between two environments.",
-        "외부에서 보면, 포털은 두 환경 사이의 만남을 나타냅니다."
-      ],
-      [
-        "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
-        "도로 터널 내부에는 안정적인 개구, 배수, 적절한 도로, 설계에 적합한 운영 조치가 필요합니다."
-      ],
-      [
-        "The driving surface is only the part the traveller touches.",
-        "운전 표면은 여행자가 만지는 부분일 뿐입니다."
-      ],
-      [
-        "Much of the engineering exists to keep that usable space available over time.",
-        "엔지니어링의 대부분은 시간이 지남에 따라 사용 가능한 공간을 유지하기 위해 존재합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 23,
     "section": 6,
     "paragraph": 3,
-    "text": "다리와 터널은 또한 정렬의 다른 부분을 해결합니다. 하나는 간격을 가로지르고, 다른 하나는 장벽을 통과한다. 그 사이에 짧은 개방된 구간은 여전히 주변 도로와 안전하게 연결되어야 합니다. 각 단어가 정확히 올바른 위치에서 다음 단어를 만나야 하는 문장을 조립하는 것을 생각해 보십시오. 누락된 링크는 의미를 깨뜨립니다. 화물 노선에서 누락된 연결은 여행을 중단시킵니다. 그래서 성공적인 복원은 발굴된 바위의 총 길이나 놓인 포장을 넘어서 중요합니다.",
+    "text": "다리와 터널은 노선의 다른 문제를 풉니다. 하나는 빈틈을 건너고, 다른 하나는 장애물 속을 통과합니다. 사이에 있는 짧은 노출 구간들도 주변 도로와 안전하게 이어져야 합니다. 단어 하나하나가 제자리에 있어야 하는 문장을 떠올려 보세요. 연결이 빠지면 뜻이 끊깁니다. 화물 노선에서도 연결 하나가 빠지면 여정이 멈춥니다. 그래서 성공적인 복구의 의미는 깎아낸 바위와 깔아놓은 포장의 길이보다 큽니다.",
     "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "A bridge and a tunnel also solve different pieces of the alignment.",
-        "다리와 터널은 또한 정렬의 다른 부분을 해결합니다."
-      ],
-      [
-        "One spans a gap; the other passes through a barrier.",
-        "하나는 간격을 가로지르고, 다른 하나는 장벽을 통과한다."
-      ],
-      [
-        "Between them, shorter open sections must still connect safely to the surrounding road.",
-        "그 사이에 짧은 개방된 구간은 여전히 주변 도로와 안전하게 연결되어야 합니다."
-      ],
-      [
-        "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
-        "각 단어가 정확히 올바른 위치에서 다음 단어를 만나야 하는 문장을 조립하는 것을 생각해 보십시오."
-      ],
-      [
-        "A missing link breaks the meaning.",
-        "누락된 링크는 의미를 깨뜨립니다."
-      ],
-      [
-        "On a freight route, a missing connection breaks the journey.",
-        "화물 노선에서 누락된 연결은 여행을 중단시킵니다."
-      ],
-      [
-        "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
-        "그래서 성공적인 복원은 발굴된 바위의 총 길이나 놓인 포장을 넘어서 중요합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 24,
     "section": 6,
     "paragraph": 4,
-    "text": "다섯 개의 터널은 이 위치에서 완성된 반응을 보여준다. 그들의 존재는 모든 장기 복도 제안을 완성된 시설로 바꾸지 않습니다. 중국-파키스탄 경제 복도는 서로 다른 시기, 목적, 완성 상태의 프로젝트를 한데 모았다. 정확한 설명은 사업의 이런 단계들을 구분합니다. 우리 선박 뒤에 호수가 있으면 다음 단계는 더 넓은 나라로 열립니다. 도로는 산을 통과하는 극적인 통로 하나 이상에 의존하는 유용성의 네트워크를 충족시키고 있습니다.",
+    "text": "다섯 터널은 이 장소에서 완성한 대응입니다. 이 시설이 있다고 모든 장기 구상이 이미 완공된 것은 아닙니다. 중국 파키스탄 경제회랑에는 시기와 목적, 진행 단계가 다른 사업들이 있습니다. 정확한 설명은 이를 구분합니다. 호수가 우리 화물 뒤로 멀어지고 더 넓은 국토가 열립니다. 도로는 큰 교통망과 만납니다. 그 효용은 산을 통과하는 극적인 장면 하나보다 훨씬 많은 조건에 달려 있습니다.",
     "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The five tunnels demonstrate a completed response at this location.",
-        "다섯 개의 터널은 이 위치에서 완성된 반응을 보여준다."
-      ],
-      [
-        "Their existence does not turn every long-term corridor proposal into a completed facility.",
-        "그들의 존재는 모든 장기 복도 제안을 완성된 시설로 바꾸지 않습니다."
-      ],
-      [
-        "The China–Pakistan Economic Corridor brings together projects of different ages, purposes, and states of completion.",
-        "중국-파키스탄 경제 복도는 서로 다른 시기, 목적, 완성 상태의 프로젝트를 한데 모았다."
-      ],
-      [
-        "A sound account keeps those categories visible.",
-        "정확한 설명은 사업의 이런 단계들을 구분합니다."
-      ],
-      [
-        "With the lake behind our shipment, the next stage opens into a wider country.",
-        "우리 선박 뒤에 호수가 있으면 다음 단계는 더 넓은 나라로 열립니다."
-      ],
-      [
-        "The road is about to meet a network whose usefulness depends on much more than one dramatic passage through the mountains.",
-        "도로는 산을 통과하는 극적인 통로 하나 이상에 의존하는 유용성의 네트워크를 충족시키고 있습니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 25,
     "section": 7,
     "paragraph": 1,
-    "text": "평원에서는 시각적 규모가 변화합니다. 더 넓은 도로와 가까운 정착지는 더 많은 화물 연결을 만듭니다. 완성된 복도 프로젝트 중 하나는 392km의 멀탄-수쿠르 고속도로이다. 또다른 예로는 하벨리안-타코트 개선이 있다. 이들은 더 큰 네트워크 내의 다른 링크입니다. 그들은 모든 발송물이 동일한 여정을 따르도록 만들지 않습니다. 하중에 대해 선택된 경로는 출발 지점, 목적지, 사용 가능한 연결 및 이동 시 적용되는 조건에 따라 달라집니다.",
+    "text": "평원에 나오면 풍경의 규모가 달라집니다. 넓어진 도로와 가까운 마을들이 더 많은 화물 연결을 만듭니다. 완공된 사업 가운데 하나는 길이가 삼백구십이 킬로미터로 기재된 물탄 수쿠르 고속도로입니다. 북쪽의 하벨리안 타코트 개선 구간은 다른 연결입니다. 모든 화물이 같은 순서로 지나가는 것은 아닙니다. 출발지와 목적지, 이용 가능한 길, 운송 당시의 상황이 각 화물의 경로를 정합니다.",
     "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "On the plains, the visual scale changes.",
-        "평원에서는 시각적 규모가 변화합니다."
-      ],
-      [
-        "Broader roads and closer settlements create more freight connections.",
-        "더 넓은 도로와 가까운 정착지는 더 많은 화물 연결을 만듭니다."
-      ],
-      [
-        "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
-        "완성된 복도 프로젝트 중 하나는 392km의 멀탄-수쿠르 고속도로이다."
-      ],
-      [
-        "Another is the Havelian–Thakot improvement farther north.",
-        "또다른 예로는 하벨리안-타코트 개선이 있다."
-      ],
-      [
-        "These are different links within a larger network.",
-        "이들은 더 큰 네트워크 내의 다른 링크입니다."
-      ],
-      [
-        "They do not make every shipment follow one identical itinerary.",
-        "그들은 모든 발송물이 동일한 여정을 따르도록 만들지 않습니다."
-      ],
-      [
-        "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
-        "하중에 대해 선택된 경로는 출발 지점, 목적지, 사용 가능한 연결 및 이동 시 적용되는 조건에 따라 달라집니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 26,
     "section": 7,
     "paragraph": 2,
-    "text": "안전한 화물 야드로 우리의 설명 컨테이너를 따르십시오. 다른 차량이 취급 구역 외부에서 기다리는 동안 작업자가 서류에 따라 하중을 확인합니다. 발송물은 보관, 다른 트레일러 또는 다음 단계의 준비가 필요할 수 있습니다. 이러한 서비스와 일자리를위한 기회이지만, 그들은 또한 시간과 돈을 소비. 신뢰할 수 있는 야드, 통신, 연료 및 전력은 상업 시스템의 일부로서 도로 기능을 돕습니다. 포장된 연결은 지원 서비스가 끌어당기는 움직임에 맞춰 움직일 수 있을 때 더 유용해집니다.",
+    "text": "예시의 컨테이너를 따라 안전 관리된 화물 야드에 들어갑니다. 직원이 서류와 짐을 대조하고, 다른 차는 작업 구역 밖에서 기다립니다. 화물에 보관 공간이나 다른 트레일러, 다음 구간의 준비가 필요할 수 있습니다. 서비스와 일자리가 생기는 기회지만 시간과 비용도 듭니다. 믿을 수 있는 야드와 통신, 연료, 전력이 도로를 상업 체계의 일부로 만듭니다. 늘어나는 운송을 주변 서비스가 뒷받침할 때 연결은 더 유용해집니다.",
     "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Follow our illustrative container into a secure freight yard.",
-        "안전한 화물 야드로 우리의 설명 컨테이너를 따르십시오."
-      ],
-      [
-        "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
-        "다른 차량이 취급 구역 외부에서 기다리는 동안 작업자가 서류에 따라 하중을 확인합니다."
-      ],
-      [
-        "The shipment may need storage, a different trailer, or arrangements for its next stage.",
-        "발송물은 보관, 다른 트레일러 또는 다음 단계의 준비가 필요할 수 있습니다."
-      ],
-      [
-        "These are opportunities for services and jobs, but they also consume time and money.",
-        "이러한 서비스와 일자리를위한 기회이지만, 그들은 또한 시간과 돈을 소비."
-      ],
-      [
-        "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
-        "신뢰할 수 있는 야드, 통신, 연료 및 전력은 상업 시스템의 일부로서 도로 기능을 돕습니다."
-      ],
-      [
-        "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
-        "포장된 연결은 지원 서비스가 끌어당기는 움직임에 맞춰 움직일 수 있을 때 더 유용해집니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 27,
     "section": 7,
     "paragraph": 3,
-    "text": "완성된 복도 링크에는 820km의 광섬유 프로젝트도 포함되어 있습니다. 화물은 정보입니다: 주문, 일정 및 문서가 다른 연결을 통해 물리적 상품과 함께 이동합니다. 교통, 통신, 에너지, 산업은 서로 의존합니다. 링크는 협력해야 합니다. 공장은 전력과 고객이 필요하며, 화물은 양쪽에서 배치가 필요합니다.",
+    "text": "완공된 연결에는 팔백이십 킬로미터의 광섬유 사업도 있습니다. 여기서 움직이는 짐은 정보입니다. 주문과 일정, 문서가 실제 상품과 나란히 다른 회선을 따라갑니다. 운송과 통신, 에너지, 산업은 서로를 필요로 합니다. 연결끼리도 협력해야 합니다. 공장에는 전력과 고객이 필요하고, 화물에는 양쪽 끝의 준비가 필요합니다. 도로가 제 기능을 하려면 도로 밖의 연결도 함께 작동해야 합니다.",
     "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
-        "완성된 복도 링크에는 820km의 광섬유 프로젝트도 포함되어 있습니다."
-      ],
-      [
-        "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
-        "화물은 정보입니다: 주문, 일정 및 문서가 다른 연결을 통해 물리적 상품과 함께 이동합니다."
-      ],
-      [
-        "Transport, communications, energy, and industry depend on one another.",
-        "교통, 통신, 에너지, 산업은 서로 의존합니다."
-      ],
-      [
-        "The links have to cooperate.",
-        "링크는 협력해야 합니다."
-      ],
-      [
-        "A factory needs power and customers; a shipment needs arrangements at both ends.",
-        "공장은 전력과 고객이 필요하며, 화물은 양쪽에서 배치가 필요합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 28,
     "section": 7,
     "paragraph": 4,
-    "text": "공식 프로젝트 목록은 또한 완료된 작업과 아직 준비 중인 프로젝트를 구분합니다. 파키스탄의 주요 철도 노선의 제안된 업그레이드는 파키스탄 내에서 지정된 경로와 함께 별도의 사업이다. 이 사업을 쿤제라브 고개를 가로지르는 완공된 철도로 소개해서는 안 됩니다. 이러한 구분은 야심찬 지도가 기존 서비스에 대한 주장이 되는 것을 막아줍니다. 우리의 컨테이너는 실제로 사용할 수있는 링크를 사용하여 해안을 향해 계속됩니다. 물의 가장자리에서, 또 다른 중요한 구별은 기다리고 있다: 항구를 가진 것과 바쁜 선적 서비스를 가진 것은 다른 업적이다.",
+    "text": "공식 사업 목록은 완공된 일과 준비 중인 계획을 구분합니다. 파키스탄 주요 철도 개량은 국내에 지정된 노선을 가진 별도 사업입니다. 이를 쿤제라브를 가로지르는 완공 철도처럼 소개해서는 안 됩니다. 야심 찬 지도를 현재 이용 가능한 서비스로 오해하지 않기 위한 구분입니다. 컨테이너는 실제로 쓸 수 있는 길을 따라 해안으로 갑니다. 그곳에서도 차이가 기다립니다. 항구가 있는 것과 활발한 선박 서비스를 갖는 것은 다른 성과입니다.",
     "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The official project list also distinguishes completed work from projects still in preparation.",
-        "공식 프로젝트 목록은 또한 완료된 작업과 아직 준비 중인 프로젝트를 구분합니다."
-      ],
-      [
-        "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
-        "파키스탄의 주요 철도 노선의 제안된 업그레이드는 파키스탄 내에서 지정된 경로와 함께 별도의 사업이다."
-      ],
-      [
-        "It should not be presented as a finished railway across Khunjerab.",
-        "이 사업을 쿤제라브 고개를 가로지르는 완공된 철도로 소개해서는 안 됩니다."
-      ],
-      [
-        "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
-        "이러한 구분은 야심찬 지도가 기존 서비스에 대한 주장이 되는 것을 막아줍니다."
-      ],
-      [
-        "Our container continues towards the coast using the links actually available to it.",
-        "우리의 컨테이너는 실제로 사용할 수있는 링크를 사용하여 해안을 향해 계속됩니다."
-      ],
-      [
-        "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
-        "물의 가장자리에서, 또 다른 중요한 구별은 기다리고 있다: 항구를 가진 것과 바쁜 선적 서비스를 가진 것은 다른 업적이다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 29,
     "section": 8,
     "paragraph": 1,
-    "text": "구아다르의 항구 당국은 약 600m 길이의 부두를 따라 세 개의 다목적 부두를 나열하고 있다. 아라비아 해에서 접근하는 배를 상상해보세요. 그것은 적절한 채널, 그 아래에 충분한 물, 그리고 돌아와 항구 공간이 필요합니다. 화물을 취급하고 운송하는 업무를 담당한다. 해안선은 위치를 제공합니다. 서비스는 실제 선박과 그 화물의 이동을 조정하는 장비와 사람들을 통해 구축되어야합니다.",
+    "text": "과다르 항만 당국은 약 육백 미터의 안벽에 세 개의 다목적 선석을 기재합니다. 아라비아해에서 배가 다가오는 장면을 상상해 보세요. 적절한 항로와 선체 아래의 수심, 회전하고 접안할 공간이 필요합니다. 그다음에는 하역과 육상 운송이 이어집니다. 해안이 주는 것은 위치입니다. 실제 서비스는 장비와 사람, 그리고 실제 선박과 화물의 움직임을 맞추는 일로 만들어야 합니다.",
     "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
-        "구아다르의 항구 당국은 약 600m 길이의 부두를 따라 세 개의 다목적 부두를 나열하고 있다."
-      ],
-      [
-        "Imagine a ship approaching from the Arabian Sea.",
-        "아라비아 해에서 접근하는 배를 상상해보세요."
-      ],
-      [
-        "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
-        "그것은 적절한 채널, 그 아래에 충분한 물, 그리고 돌아와 항구 공간이 필요합니다."
-      ],
-      [
-        "Its cargo then needs handling and onward transport.",
-        "화물을 취급하고 운송하는 업무를 담당한다."
-      ],
-      [
-        "The coastline supplies a position.",
-        "해안선은 위치를 제공합니다."
-      ],
-      [
-        "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
-        "서비스는 실제 선박과 그 화물의 이동을 조정하는 장비와 사람들을 통해 구축되어야합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 30,
     "section": 8,
     "paragraph": 2,
-    "text": "컨테이너를 따라 육지에 도달합니다. 크레인이 컨테이너를 대기 중인 트레일러 위에 올립니다. 트럭은 크레인에서 여정을 끝내는 대신 항구 연결로 향합니다. 이천이십이 년 유월에 개통한 십구 킬로미터 길이의 이스트베이 고속도로는 과다르항과 자유무역지대를 해안 도로망에 연결합니다. 실질적인 질문을 다루고 있습니다: 어떻게 화물이 항구와 그 밖의 도로 사이를 이동합니까? 심지어 긴 국제 복도는 최종 지역 연결의 품질에 달려 있습니다.",
+    "text": "컨테이너가 육지에 도착합니다. 크레인이 기다리는 트레일러 위에 올립니다. 트럭의 여정은 크레인 아래에서 끝나지 않습니다. 이천이십이 년 유월에 개통한 십구 킬로미터의 이스트베이 고속도로는 과다르항과 자유무역지대를 해안 도로망에 잇습니다. 항구의 화물을 바깥 도로로 어떻게 옮길 것인가. 이 실용적인 질문을 해결하는 연결입니다. 긴 국제 회랑도 마지막 지역 구간의 품질에 의존할 수 있습니다.",
     "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Follow a container as it reaches land.",
-        "컨테이너를 따라 육지에 도달합니다."
-      ],
-      [
-        "A lift places it on a waiting trailer.",
-        "크레인이 컨테이너를 대기 중인 트레일러 위에 올립니다."
-      ],
-      [
-        "The truck heads for the port connection rather than ending its journey at the crane.",
-        "트럭은 크레인에서 여정을 끝내는 대신 항구 연결로 향합니다."
-      ],
-      [
-        "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
-        "이천이십이 년 유월에 개통한 십구 킬로미터 길이의 이스트베이 고속도로는 과다르항과 자유무역지대를 해안 도로망에 연결합니다."
-      ],
-      [
-        "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
-        "실질적인 질문을 다루고 있습니다: 어떻게 화물이 항구와 그 밖의 도로 사이를 이동합니까?"
-      ],
-      [
-        "Even a long international corridor can depend on the quality of its final local connection.",
-        "심지어 긴 국제 복도는 최종 지역 연결의 품질에 달려 있습니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 31,
     "section": 8,
     "paragraph": 3,
-    "text": "그런 다음 컨테이너에서 일반 수도꼭지로 이동하십시오. 구아다르는 또한 사람들이 살고 일하는 장소입니다. 물 공급, 전기, 교육, 접근성, 기존 생계에 미치는 영향은 새로운 인프라와 동일한 계정에 속한다. 공식 사업 기록에는 이천이십삼 년 십이월에 준공된 해수 담수화 시설이 나옵니다. 다른 물 공급 사업들은 각각 다른 단계에 있습니다. 완성된 플랜트의 이름을 붙이는 것은 유용하다. 그래서 공급이 일상 생활을 지원하기에 충분히 일관되게 필요한 사람들과 직장에 도달하는지 묻는 것입니다.",
+    "text": "컨테이너에서 벗어나 평범한 수도꼭지를 봅시다. 과다르는 사람이 살고 일하는 곳이기도 합니다. 물과 전기, 교육과 접근성, 기존 생계에 미치는 영향도 새 시설과 같은 이야기 안에 있습니다. 공식 기록에는 이천이십삼 년 십이월에 준공한 해수 담수화 시설이 나옵니다. 다른 물 사업은 각각 다른 단계에 있습니다. 완공을 확인하는 일도 중요하고, 필요한 가정과 일터에 물이 안정적으로 도달하는지 묻는 일도 중요합니다.",
     "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Then move away from the containers to an ordinary water tap.",
-        "그런 다음 컨테이너에서 일반 수도꼭지로 이동하십시오."
-      ],
-      [
-        "Gwadar is also a place where people live and work.",
-        "구아다르는 또한 사람들이 살고 일하는 장소입니다."
-      ],
-      [
-        "Water supply, electricity, training, access, and the effects on existing livelihoods belong in the same account as new infrastructure.",
-        "물 공급, 전기, 교육, 접근성, 기존 생계에 미치는 영향은 새로운 인프라와 동일한 계정에 속한다."
-      ],
-      [
-        "The official corridor record lists a desalination plant inaugurated in December two thousand twenty-three, while other water projects appear in different stages.",
-        "공식 사업 기록에는 이천이십삼 년 십이월에 준공된 해수 담수화 시설이 나옵니다. 다른 물 공급 사업들은 각각 다른 단계에 있습니다."
-      ],
-      [
-        "Naming a completed plant is useful.",
-        "완성된 플랜트의 이름을 붙이는 것은 유용하다."
-      ],
-      [
-        "So is asking whether supply reaches the people and workplaces that need it, consistently enough to support daily life.",
-        "그래서 공급이 일상 생활을 지원하기에 충분히 일관되게 필요한 사람들과 직장에 도달하는지 묻는 것입니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 32,
     "section": 8,
     "paragraph": 4,
-    "text": "주요 계획은 의도된 미래를 묘사하며, 취임식은 특정한 이정표를 기록하며, 계속되는 봉사는 그 자체의 증거를 요구한다. 이들은 항구와 도시를 판단할 때 별도로 유지되어야합니다. 공항과 자유 무역 지대는 더 많은 가능성을 추가하지만, 우리의 발송물은 여전히 고객에게 맞는 운송 연결이 필요합니다. 크레인은 부두에 상자를 놓을 수 있습니다. 그것은 내용에 대한 수요를 만들 수 없습니다. 산과 고속도로 이후, 가장 어려운 남은 장애물은 전혀 극적인 모양이 없을 수 있습니다. 그것은 항해 일정에 빈 공간이 될 수 있습니다.",
+    "text": "종합 계획은 의도한 미래를 그립니다. 개관식은 특정 이정표를 기록합니다. 지속되는 서비스에는 별도 증거가 필요합니다. 항구와 도시를 평가할 때 이 차이를 유지해야 합니다. 공항과 자유무역지대가 가능성을 넓혀도 우리 화물에는 고객에게 맞는 배편이 필요합니다. 크레인은 상자를 안벽 위에 놓을 수 있지만 내용물의 수요까지 만들지는 못합니다. 산과 고속도로 다음의 난관은 선박 일정표의 빈칸일지도 모릅니다.",
     "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
-        "주요 계획은 의도된 미래를 묘사하며, 취임식은 특정한 이정표를 기록하며, 계속되는 봉사는 그 자체의 증거를 요구한다."
-      ],
-      [
-        "These should remain separate when judging the port and city.",
-        "이들은 항구와 도시를 판단할 때 별도로 유지되어야합니다."
-      ],
-      [
-        "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
-        "공항과 자유 무역 지대는 더 많은 가능성을 추가하지만, 우리의 발송물은 여전히 고객에게 맞는 운송 연결이 필요합니다."
-      ],
-      [
-        "The crane can put a box on a quay.",
-        "크레인은 부두에 상자를 놓을 수 있습니다."
-      ],
-      [
-        "It cannot create demand for the contents.",
-        "그것은 내용에 대한 수요를 만들 수 없습니다."
-      ],
-      [
-        "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
-        "산과 고속도로 이후, 가장 어려운 남은 장애물은 전혀 극적인 모양이 없을 수 있습니다."
-      ],
-      [
-        "It may be an empty space on a sailing schedule.",
-        "그것은 항해 일정에 빈 공간이 될 수 있습니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 33,
     "section": 9,
     "paragraph": 1,
-    "text": "두 개의 동일한 컨테이너는 매우 다른 운송 경제를 가질 수 있습니다. 하나는 상대적으로 무게가 적은 귀중한 상품을 운반하며 다른 하나는 무거운 저렴한 제품을 보관합니다. 그들의 소유자는 같은 도시에서 다른 경로를 선택할 수 있습니다. 부하가 답을 바꿉니다. 마감일, 반품 하중 또는 새로운 목적지는 계산을 다시 변경합니다. 유용한 복도는 고객을 반복적으로 유치합니다. 성공은 여행을 완료하는 하나의 차량보다는 구입할 가치가있는 완전한 서비스를 찾는 충분한 기업을 의미합니다.",
+    "text": "겉모양이 같은 두 컨테이너도 운송 경제는 크게 다를 수 있습니다. 하나에는 가볍고 비싼 물건이, 다른 하나에는 무겁고 값싼 물건이 있습니다. 같은 도시에서 다른 길을 고를 수 있습니다. 짐이 답을 바꿉니다. 마감일과 돌아갈 때 실을 화물, 새 목적지도 계산을 바꿉니다. 유용한 회랑은 고객을 반복해서 끌어들입니다. 차량 한 대가 완주하는 것만으로는 부족합니다. 충분한 기업이 전체 서비스를 다시 살 가치가 있다고 느껴야 합니다.",
     "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Two identical containers can have very different transport economics.",
-        "두 개의 동일한 컨테이너는 매우 다른 운송 경제를 가질 수 있습니다."
-      ],
-      [
-        "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
-        "하나는 상대적으로 무게가 적은 귀중한 상품을 운반하며 다른 하나는 무거운 저렴한 제품을 보관합니다."
-      ],
-      [
-        "Their owners may choose different routes from the same city.",
-        "그들의 소유자는 같은 도시에서 다른 경로를 선택할 수 있습니다."
-      ],
-      [
-        "The load changes the answer.",
-        "부하가 답을 바꿉니다."
-      ],
-      [
-        "A deadline, a return load, or a new destination changes the calculation again.",
-        "마감일, 반품 하중 또는 새로운 목적지는 계산을 다시 변경합니다."
-      ],
-      [
-        "A useful corridor attracts customers repeatedly.",
-        "유용한 복도는 고객을 반복적으로 유치합니다."
-      ],
-      [
-        "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
-        "성공은 여행을 완료하는 하나의 차량보다는 구입할 가치가있는 완전한 서비스를 찾는 충분한 기업을 의미합니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 34,
     "section": 9,
     "paragraph": 2,
-    "text": "두 개의 실제 제안을 비교하는 배송원을 상상해 보십시오. 하나의 경로는 더 긴 거리를 가지고 있지만 예측 가능한 연결입니다. 다른 하나는 짧게 보이지만 변경 지점에서 불확실한 기다림을 포함합니다. 종이에 더 저렴한 선택은 하중이 다음 출발을 놓치면 비싸게 될 수 있습니다. 수령 공장에서의 보관, 추가 취급 및 지연은 결과를 변경할 수 있습니다. 이 예제는 복도에 대한 보편적인 가격을 계산하지 않습니다. 그것은 공정한 비교가 어떤 질문을 해야 하는지 설명 한 경로를 명백한 승자를 선언하기 전에.",
+    "text": "운송 담당자가 실제 견적 두 개를 비교한다고 상상해 보세요. 한 경로는 길지만 다음 연결을 예측할 수 있습니다. 다른 경로는 짧아 보여도 환적 지점의 대기가 불확실합니다. 다음 출발을 놓치면 서류상 싼 선택이 비싸질 수 있습니다. 보관과 추가 하역, 받는 공장의 지연이 결과를 바꿉니다. 이 예시는 회랑의 보편적인 가격을 계산하지 않습니다. 어느 길을 승자로 정하기 전에 공정하게 비교할 조건이 무엇인지 보여 줍니다.",
     "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Imagine a dispatcher comparing two actual offers.",
-        "두 개의 실제 제안을 비교하는 배송원을 상상해 보십시오."
-      ],
-      [
-        "One route has a longer distance but a predictable connection.",
-        "하나의 경로는 더 긴 거리를 가지고 있지만 예측 가능한 연결입니다."
-      ],
-      [
-        "Another looks shorter but includes uncertain waiting at a transfer point.",
-        "다른 하나는 짧게 보이지만 변경 지점에서 불확실한 기다림을 포함합니다."
-      ],
-      [
-        "The cheaper choice on paper can become expensive if the load misses its next departure.",
-        "종이에 더 저렴한 선택은 하중이 다음 출발을 놓치면 비싸게 될 수 있습니다."
-      ],
-      [
-        "Storage, additional handling, and delays at the receiving factory can change the result.",
-        "수령 공장에서의 보관, 추가 취급 및 지연은 결과를 변경할 수 있습니다."
-      ],
-      [
-        "This example does not calculate a universal price for the corridor.",
-        "이 예제는 복도에 대한 보편적인 가격을 계산하지 않습니다."
-      ],
-      [
-        "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
-        "그것은 공정한 비교가 어떤 질문을 해야 하는지 설명 한 경로를 명백한 승자를 선언하기 전에."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 35,
     "section": 9,
     "paragraph": 3,
-    "text": "석유 운송은 대량의 화물을 옮기는 문제를 분명하게 보여 줍니다. 탱커는 엄청난 하중을 옮깁니다. 도로로 내륙으로 석유를 보내는 것은 차량, 취급, 저장, 산악 여행을 소개합니다. 고속도로만으로는 목적에 맞게 지어진 파이프라인의 지속적인 흐름을 제공할 수 없습니다. 따라서 바다 우회로에 대한 주장은 실제 교통 시설과 그 운영 능력을 식별해야 한다. 복도는 특정 무역, 서비스, 연결을 통해 지역적 가치를 가질 수 있으며, 동시에 멀리 떨어진 해상 운송의 대부분은 다른 경로에 의존한다.",
+    "text": "석유 운송은 엄청난 양을 옮기는 문제를 뚜렷하게 보여 줍니다. 유조선 한 척은 막대한 화물을 운반합니다. 이를 도로로 내륙에 보내려면 차량과 하역, 저장, 산악 운행이 더해집니다. 도로만으로는 전용 송유관 같은 지속적인 흐름을 만들 수 없습니다. 바닷길의 대안을 말하려면 실제 시설과 처리 능력을 밝혀야 합니다. 특정 무역과 서비스에서 회랑이 지역적 가치를 가지면서도, 대규모 장거리 해상 운송은 다른 경로에 계속 의존할 수 있습니다.",
     "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Oil makes the scale problem especially clear.",
-        "석유 운송은 대량의 화물을 옮기는 문제를 분명하게 보여 줍니다."
-      ],
-      [
-        "A tanker moves an enormous load.",
-        "탱커는 엄청난 하중을 옮깁니다."
-      ],
-      [
-        "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
-        "도로로 내륙으로 석유를 보내는 것은 차량, 취급, 저장, 산악 여행을 소개합니다."
-      ],
-      [
-        "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
-        "고속도로만으로는 목적에 맞게 지어진 파이프라인의 지속적인 흐름을 제공할 수 없습니다."
-      ],
-      [
-        "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
-        "따라서 바다 우회로에 대한 주장은 실제 교통 시설과 그 운영 능력을 식별해야 한다."
-      ],
-      [
-        "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
-        "복도는 특정 무역, 서비스, 연결을 통해 지역적 가치를 가질 수 있으며, 동시에 멀리 떨어진 해상 운송의 대부분은 다른 경로에 의존한다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 36,
     "section": 9,
     "paragraph": 4,
-    "text": "특정한 절감은 비교 가능한 출발점, 목적지, 화물, 서비스 수준 및 현재 비용이 필요합니다. 이러한 조건이 없다면, 눈에 띄는 거리의 쌍은 모든 발송물에 대한 답을 결정할 수 없습니다. 물리적 여행이 설립하는 것은 연결된 가능성과 제약의 집합이다. 엔지니어링은 어려운 지형을 통해 연결을 열었습니다. 고객은 여전히 그들을 사용하는 방법을 결정해야합니다. 우리는 이제 물 아래의 첫 번째 도로 줄기로 돌아가서 우리를 여기로 데려온 질문에 답할 수 있습니다.",
+    "text": "절감액을 말하려면 출발지와 목적지, 화물, 서비스 수준, 현재 비용을 같은 기준으로 비교해야 합니다. 그 조건 없이 두 개의 인상적인 거리가 모든 화물의 답을 결정할 수는 없습니다. 실제 여정이 보여 주는 것은 연결된 가능성과 제약입니다. 공학은 어려운 지형에 길을 열었습니다. 어떻게 이용할지는 여전히 고객이 정합니다. 이제 처음의 물속 도로로 돌아가, 이 여정을 시작한 질문에 답해 보겠습니다.",
     "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
-        "특정한 절감은 비교 가능한 출발점, 목적지, 화물, 서비스 수준 및 현재 비용이 필요합니다."
-      ],
-      [
-        "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
-        "이러한 조건이 없다면, 눈에 띄는 거리의 쌍은 모든 발송물에 대한 답을 결정할 수 없습니다."
-      ],
-      [
-        "What the physical journey does establish is a set of linked possibilities and constraints.",
-        "물리적 여행이 설립하는 것은 연결된 가능성과 제약의 집합이다."
-      ],
-      [
-        "The engineering has opened connections through difficult terrain.",
-        "엔지니어링은 어려운 지형을 통해 연결을 열었습니다."
-      ],
-      [
-        "Customers must still decide how to use them.",
-        "고객은 여전히 그들을 사용하는 방법을 결정해야합니다."
-      ],
-      [
-        "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
-        "우리는 이제 물 아래의 첫 번째 도로 줄기로 돌아가서 우리를 여기로 데려온 질문에 답할 수 있습니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 37,
     "section": 10,
     "paragraph": 1,
-    "text": "아타바드의 침수된 도로는 여전히 강력한 이미지이며, 지리학이 끊어버린 연결고리를 보여주기 때문이다. 호수 위의 교체 경로는 조정된 엔지니어링이 무엇을 복원할 수 있는지 보여줍니다. 전체 여정에 대한 보기를 확장합니다. 우리의 화물은 높은 나라로 도로, 기능 국경, 사용할 수있는 계곡 링크, 파키스탄을 가로질러 서비스, 해안 연결, 그리고 항구에서 준비가 필요했습니다. 각 부분은 다른 부분이 공급할 수 없는 무언가를 기여합니다. 복도의 유용성은 복도를 따라 있는 가장 장관적인 구조물보다는 완전한 여행에서 나타난다.",
+    "text": "아타바드의 잠긴 도로가 기억에 남는 것은 지형이 끊어놓은 연결을 보여 주기 때문입니다. 호수 위의 새길은 협력한 공학이 무엇을 복구할 수 있는지 보여 줍니다. 전체 여정을 보세요. 고지대까지의 도로, 작동하는 국경, 계곡의 연결, 파키스탄 곳곳의 서비스, 해안 도로, 항구의 준비가 필요했습니다. 각각은 다른 부분이 대신할 수 없는 일을 합니다. 회랑의 효용은 가장 멋진 구조물보다 전체 여정이 작동하는 데서 나옵니다.",
     "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The drowned road at Attabad is still a powerful image because it shows a connection that geography interrupted.",
-        "아타바드의 침수된 도로는 여전히 강력한 이미지이며, 지리학이 끊어버린 연결고리를 보여주기 때문이다."
-      ],
-      [
-        "Above the lake, the replacement route shows what coordinated engineering can restore.",
-        "호수 위의 교체 경로는 조정된 엔지니어링이 무엇을 복원할 수 있는지 보여줍니다."
-      ],
-      [
-        "Expand the view to the whole journey.",
-        "전체 여정에 대한 보기를 확장합니다."
-      ],
-      [
-        "Our shipment has needed a road into the high country, a functioning border, usable valley links, services across Pakistan, a coastal connection, and arrangements at the port.",
-        "우리의 화물은 높은 나라로 도로, 기능 국경, 사용할 수있는 계곡 링크, 파키스탄을 가로질러 서비스, 해안 연결, 그리고 항구에서 준비가 필요했습니다."
-      ],
-      [
-        "Each part contributes something the others cannot supply.",
-        "각 부분은 다른 부분이 공급할 수 없는 무언가를 기여합니다."
-      ],
-      [
-        "The corridor's usefulness emerges from the complete journey, rather than from the most spectacular structure along it.",
-        "복도의 유용성은 복도를 따라 있는 가장 장관적인 구조물보다는 완전한 여행에서 나타난다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 38,
     "section": 10,
     "paragraph": 2,
-    "text": "그렇다면 왜 이 산들을 지나 바다로 가는 길을 택했을까요? 왜냐하면 그것은 특정 장소와 특정 운동에 대한 액세스의 다른 방향을 제공하기 때문이며, 왜냐하면 링크는 또한 길을 따라 지역 사회와 기업에 봉사 할 수 있기 때문입니다. 발송물이 혜택을 받는지 여부는 해당 발송물에 제공되는 전체 서비스에 따라 달라집니다. 이 프로젝트는 이러한 서비스를 구축할 수 있는 기회를 제공합니다. 그들은 도로를 유지하는 필요성을 제거하지 않습니다, 도시를 공급, 교차로를 운영, 화물을 처리, 또는 다음 주문으로 돌아올 기꺼이 고객을 찾을.",
+    "text": "그렇다면 왜 이 산을 넘어 바다로 향할까요? 특정 지역과 화물에 접근의 다른 방향을 제공하기 때문입니다. 길을 따라 사는 공동체와 기업에도 도움이 될 수 있습니다. 화물이 이익을 얻는지는 이용 가능한 전체 서비스가 결정합니다. 사업들은 그 서비스를 만드는 기회를 줍니다. 하지만 도로를 관리하고 도시를 지원하고 국경을 운영하고 짐을 다루며 다음 주문에도 돌아올 고객을 찾는 필요까지 없애지는 못합니다.",
     "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "So why take a route through these mountains towards the ocean?",
-        "그렇다면 왜 이 산들을 지나 바다로 가는 길을 택했을까요?"
-      ],
-      [
-        "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
-        "왜냐하면 그것은 특정 장소와 특정 운동에 대한 액세스의 다른 방향을 제공하기 때문이며, 왜냐하면 링크는 또한 길을 따라 지역 사회와 기업에 봉사 할 수 있기 때문입니다."
-      ],
-      [
-        "Whether a shipment benefits depends on the full service available to it.",
-        "발송물이 혜택을 받는지 여부는 해당 발송물에 제공되는 전체 서비스에 따라 달라집니다."
-      ],
-      [
-        "The projects provide opportunities to build that service.",
-        "이 프로젝트는 이러한 서비스를 구축할 수 있는 기회를 제공합니다."
-      ],
-      [
-        "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
-        "그들은 도로를 유지하는 필요성을 제거하지 않습니다, 도시를 공급, 교차로를 운영, 화물을 처리, 또는 다음 주문으로 돌아올 기꺼이 고객을 찾을."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 39,
     "section": 10,
     "paragraph": 3,
-    "text": "운전자가 긴 하루를 마치고 동일한 패스너를 확인하는 것을 상상해 보십시오. 어디서 멈추고, 누구에게 연락해야 하고, 언제 진행해야 하는가? 남쪽으로 더 나아가면 또 다른 노동자가 선착장을 준비하거나 컨테이너 이동을 확인합니다. 그들의 임무는 반드시 만나야 한다. 신뢰성은 반복을 통해 구축됩니다. 이것은 개막식이 시작할 수 있지만 끝낼 수 없는 것입니다: 낯선 이들이 그 주위에서 자신의 작업을 조직할 수 있도록 어려운 여정을 충분히 신뢰할 수 있도록 만드는 것입니다.",
+    "text": "긴 하루 끝에 운전자가 같은 고정 장치를 확인합니다. 거대한 경로가 일상의 결정으로 바뀌었습니다. 어디서 멈추고, 누구에게 연락하고, 언제 출발할까요? 남쪽에서는 다른 직원이 선석을 준비하거나 컨테이너 이동을 점검합니다. 두 사람의 일이 맞아야 합니다. 신뢰성은 반복으로 만들어집니다. 개통식이 시작할 수는 있지만 완성할 수는 없는 일입니다. 서로 모르는 사람들이 그 여정을 믿고 자기 일을 계획할 수 있게 만드는 것입니다.",
     "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "Imagine the driver checking the same fastening at the end of a long day.",
-        "운전자가 긴 하루를 마치고 동일한 패스너를 확인하는 것을 상상해 보십시오."
-      ],
-      [
-        "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
-        "어디서 멈추고, 누구에게 연락해야 하고, 언제 진행해야 하는가?"
-      ],
-      [
-        "Farther south, another worker prepares a berth or checks a container movement.",
-        "남쪽으로 더 나아가면 또 다른 노동자가 선착장을 준비하거나 컨테이너 이동을 확인합니다."
-      ],
-      [
-        "Their tasks must meet.",
-        "그들의 임무는 반드시 만나야 한다."
-      ],
-      [
-        "Reliability is built through repetition.",
-        "신뢰성은 반복을 통해 구축됩니다."
-      ],
-      [
-        "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
-        "이것은 개막식이 시작할 수 있지만 끝낼 수 없는 것입니다: 낯선 이들이 그 주위에서 자신의 작업을 조직할 수 있도록 어려운 여정을 충분히 신뢰할 수 있도록 만드는 것입니다."
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   },
   {
     "id": 40,
     "section": 10,
     "paragraph": 4,
-    "text": "증거는 중요한 도로 연결, 아타바드의 복원된 통로, 완성된 복도 프로젝트, 그리고 실제 시설을 갖춘 항구를 지지한다. 또한 왜 거리만으로는 해상 무역을 보편적으로 대체할 수 없는지를 보여준다. 상업적 성공은 지속적인 서비스와 반복적인 수요를 통해 입증되어야 합니다. 트럭이 터널을 벗어나자 청록색 호수가 도로 옆으로 돌아옵니다. 엔지니어링은 또 다른 여행을 가능하게 만들었습니다. 가장 강력한 남은 질문은 간단합니다. 어떤 여행이 이러한 연결을 유지할 가치가 있게 할까요?",
+    "text": "증거는 중요한 도로 연결과 아타바드의 복구, 완공 사업들, 실제 시설을 갖춘 항구를 보여 줍니다. 동시에 거리만으로 해상 무역 전체의 대체를 입증할 수 없다는 점도 드러납니다. 상업적 성공은 지속되는 서비스와 반복 수요로 확인해야 합니다. 트럭이 터널을 나오자 청록색 호수가 다시 도로 옆에 나타납니다. 공학은 또 한 번의 여정을 가능하게 했습니다. 어떤 여정이 이 연결을 계속 열어둘 가치를 만들어 낼까요?",
     "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
     "provider": "MADLAD sentencewise revision fd0b557",
     "editorial_reviewed": true,
-    "sentence_pairs": [
-      [
-        "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
-        "증거는 중요한 도로 연결, 아타바드의 복원된 통로, 완성된 복도 프로젝트, 그리고 실제 시설을 갖춘 항구를 지지한다."
-      ],
-      [
-        "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
-        "또한 왜 거리만으로는 해상 무역을 보편적으로 대체할 수 없는지를 보여준다."
-      ],
-      [
-        "Commercial success must be demonstrated through continuing service and repeat demand.",
-        "상업적 성공은 지속적인 서비스와 반복적인 수요를 통해 입증되어야 합니다."
-      ],
-      [
-        "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
-        "트럭이 터널을 벗어나자 청록색 호수가 도로 옆으로 돌아옵니다."
-      ],
-      [
-        "Engineering has made another journey possible.",
-        "엔지니어링은 또 다른 여행을 가능하게 만들었습니다."
-      ],
-      [
-        "The strongest remaining question is simple.",
-        "가장 강력한 남은 질문은 간단합니다."
-      ],
-      [
-        "Which journeys will make this connection worth keeping open?",
-        "어떤 여행이 이러한 연결을 유지할 가치가 있게 할까요?"
-      ]
-    ],
-    "review_scope": "Source sentence completeness, central facts/dates and identified technical mistranslations; no independent native-language listening review"
+    "review_scope": "Full assistant editorial rewrite against English source; independent native listening not performed"
   }
 ]
