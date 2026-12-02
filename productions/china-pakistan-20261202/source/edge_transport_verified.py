@@ -5,14 +5,14 @@ sys.path.insert(0,str(ROOT/'vendor'))
 import online_backend
 import edge_tts.communicate,edge_tts.voices
 for module in [edge_tts.communicate,edge_tts.voices]:
- if os.environ.get('SSL_CERT_FILE'):module._SSL_CTX.load_verify_locations(cafile=os.environ['SSL_CERT_FILE'])
+ if os.environ.get('SSL_CERT_FILE'):(getattr(module,'_SSL_CTX',None) or getattr(module,'SSL_CTX')).load_verify_locations(cafile=os.environ['SSL_CERT_FILE'])
 
 def norm(text):return ''.join(c for c in unicodedata.normalize('NFKC',html.unescape(text)).casefold() if c.isalnum())
 
 async def download(text,voice,output):
  import edge_tts,edge_tts.communicate,edge_tts.voices
  for module in [edge_tts.communicate,edge_tts.voices]:
-  if os.environ.get('SSL_CERT_FILE'):module._SSL_CTX.load_verify_locations(cafile=os.environ['SSL_CERT_FILE'])
+  if os.environ.get('SSL_CERT_FILE'):(getattr(module,'_SSL_CTX',None) or getattr(module,'SSL_CTX')).load_verify_locations(cafile=os.environ['SSL_CERT_FILE'])
  words=[]
  speech=edge_tts.Communicate(text,voice,rate='+0%',volume='+0%',pitch='+0Hz',boundary='SentenceBoundary' if voice=='fi-FI-HarriNeural' else 'WordBoundary',proxy=os.environ.get('HTTPS_PROXY'),connect_timeout=20,receive_timeout=50)
  with Path(output).open('wb') as f:

@@ -32,7 +32,7 @@ def main(lang):
  if profile['voice_id'].startswith('piper:'):import fast_backend as backend
  elif profile['voice_id'].startswith('supertonic:'):import multilingual_backend as backend
  def one(row):
-  parts=[row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170)
+  parts=pieces(row['text'],90) if lang=='fi' else ([row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170))
   files=[];words=[] if edge else None
   for i,text in enumerate(parts):
    path=out/f'raw-{row["id"]:03}-{i+1:02}.wav';meta=path.with_suffix('.json');sig=hashlib.sha256((text+'\0'+profile['voice_id']).encode()).hexdigest()
@@ -50,7 +50,7 @@ def main(lang):
  pending=[]
  # Local model instances are used sequentially; Edge has at most two requests.
  if edge:
-  with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+  with concurrent.futures.ThreadPoolExecutor(max_workers=1 if lang=='fi' else 2) as ex:
    futures={ex.submit(one,r):r['id'] for r in rows}
    for f in concurrent.futures.as_completed(futures):
     try:k,files,words=f.result();raws[k]=(files,words)

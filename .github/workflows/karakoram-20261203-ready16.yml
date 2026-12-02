@@ -1,0 +1,19 @@
+name: Package sixteen completed Karakoram voices
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install imageio-ffmpeg==0.6.0
+      - name: Fully decode sixteen MP3 files and publish ready audio ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u productions/china-pakistan-20261202/source/package_16_ready.py
