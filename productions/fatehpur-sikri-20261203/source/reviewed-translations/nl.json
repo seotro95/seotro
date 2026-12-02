@@ -1,0 +1,2171 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Een smalle stenen brug eindigt boven een lege kamer. Waarom leidt het naar een platform op een gebeeldhouwde kolom? Buiten staat een hele stad van rode steen, gebouwd voor een keizer wiens hof verhuisde. Dit is Fatehpur Sikri. De grotere vraag wacht buiten. Is de stad gestorven toen Akbar vertrok, of hebben we een leeg paleis verward met een lege stad? Volg de gebouwen, het water en de mensen die zijn gebleven, en het bekende verhaal begint te veranderen.",
+    "source_sha256": "ab6843580ce48a437229993459196da33d56f71ef531de4f8cdca1b450a4b660",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "91461b8b50ed0fc6188fefdd4ca7a0489136947e3713e1a91972e23bd1007ad4",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A narrow stone bridge ends above an empty room.",
+        "mt_input": "A narrow stone bridge ends above an empty room.",
+        "translation": "Een smalle stenen brug eindigt boven een lege kamer."
+      },
+      {
+        "source": "Why does it lead to a platform on one carved column?",
+        "mt_input": "Why does it lead to a platform on one carved column?",
+        "translation": "Waarom leidt het naar een platform op een gebeeldhouwde kolom?"
+      },
+      {
+        "source": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+        "mt_input": "Outside stands an entire city of red stone, built for an emperor whose court moved away.",
+        "translation": "Buiten staat een hele stad van rode steen, gebouwd voor een keizer wiens hof verhuisde."
+      },
+      {
+        "source": "This is Fatehpur Sikri.",
+        "mt_input": "This is Fatehpur Sikri.",
+        "translation": "Dit is Fatehpur Sikri."
+      },
+      {
+        "source": "The bigger question waits outside.",
+        "mt_input": "The bigger question waits outside.",
+        "translation": "De grotere vraag wacht buiten."
+      },
+      {
+        "source": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+        "mt_input": "Did the city die when Akbar left, or have we confused an empty palace with an empty town?",
+        "translation": "Is de stad gestorven toen Akbar vertrok, of hebben we een leeg paleis verward met een lege stad?"
+      },
+      {
+        "source": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+        "mt_input": "Follow the buildings, the water, and the people who remained, and the familiar story starts to change.",
+        "translation": "Volg de gebouwen, het water en de mensen die zijn gebleven, en het bekende verhaal begint te veranderen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Stel je voor dat je onder die kolom staat. Gesneden beugels spreiden zich uit naar het platform boven het hoofd, terwijl vier bruggen het verbinden met de hoeken. Loop nu naar buiten. Binnenplaatsen, passages, terrassen en de grote moskee geven de heuvelrug nog steeds een buitengewone vorm. Maar ons eerste stevige keerpunt is een datum, geen ineenstorting. In 1585 verplaatste Akbar zijn hof naar Lahore toen de keizerlijke aandacht naar het noordwesten verschoof. De overheid was in beweging. Volg de straten voorbij het paleis, en dat vertrek begint minder op één universeel einde te lijken.",
+    "source_sha256": "f7957111bba5d1b9b0ab7f94f7fdcbda0748131555a98c43ef6775de781538fb",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bd2390d4c3c0e21340b11e3f71396d43a77188c730e671c4cfdce8ca36169b78",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine standing beneath that column.",
+        "mt_input": "Imagine standing beneath that column.",
+        "translation": "Stel je voor dat je onder die kolom staat."
+      },
+      {
+        "source": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+        "mt_input": "Carved brackets spread towards the platform overhead, while four bridges connect it to the corners.",
+        "translation": "Gesneden beugels spreiden zich uit naar het platform boven het hoofd, terwijl vier bruggen het verbinden met de hoeken."
+      },
+      {
+        "source": "Now walk outside.",
+        "mt_input": "Now walk outside.",
+        "translation": "Loop nu naar buiten."
+      },
+      {
+        "source": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+        "mt_input": "Courts, passages, terraces, and the great mosque still give the ridge an extraordinary shape.",
+        "translation": "Binnenplaatsen, passages, terrassen en de grote moskee geven de heuvelrug nog steeds een buitengewone vorm."
+      },
+      {
+        "source": "But our first firm turning point is a date, not a collapse.",
+        "mt_input": "But our first firm turning point is a date, not a collapse.",
+        "translation": "Maar ons eerste stevige keerpunt is een datum, geen ineenstorting."
+      },
+      {
+        "source": "In fifteen eighty-five, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+        "mt_input": "In 1585, Akbar moved his court towards Lahore as imperial attention shifted to the northwest.",
+        "translation": "In 1585 verplaatste Akbar zijn hof naar Lahore toen de keizerlijke aandacht naar het noordwesten verschoof."
+      },
+      {
+        "source": "The government was moving.",
+        "mt_input": "The government was moving.",
+        "translation": "De overheid was in beweging."
+      },
+      {
+        "source": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+        "mt_input": "Follow the streets beyond the palace, and that departure begins to look less like one universal ending.",
+        "translation": "Volg de straten voorbij het paleis, en dat vertrek begint minder op één universeel einde te lijken."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Hier is de eerste ontdekking. Het vertrek sloot de plaats niet af voor latere Mogolheersers. Ze keerden terug voor een tijdelijk verblijf. Het heilige centrum bleef ook mensen aantrekken. Bij het graf van Shaikh Salim Chishti benaderen bezoekers van vandaag een levend heiligdom, niet alleen de overblijfselen van een uitgestorven instelling. Zet die bewegingen naast de lege binnenplaatsen van het paleis. Verschillende delen van dezelfde plaats hebben verschillende geschiedenissen. Een heerser kan stoppen met het gebruik van een kamer terwijl aanbidding, werk en gewone verblijfplaats elders doorgaan. We hebben al een preciezere betekenis nodig voor het woord verlaten.",
+    "source_sha256": "22f202a804cad29f52d42e1c5632d9c8f73632a02bbb72ab3ec47a7a979e5e9b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ca07066f82adf0b85e205e7f8f886be02355cf103d438a60f7b00f15999feeea",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Here is the first discovery.",
+        "mt_input": "Here is the first discovery.",
+        "translation": "Hier is de eerste ontdekking."
+      },
+      {
+        "source": "The departure did not close the place to later Mughal rulers.",
+        "mt_input": "The departure did not close the place to later Mughal rulers.",
+        "translation": "Het vertrek sloot de plaats niet af voor latere Mogolheersers."
+      },
+      {
+        "source": "They returned for temporary stays.",
+        "mt_input": "They returned for temporary stays.",
+        "translation": "Ze keerden terug voor een tijdelijk verblijf."
+      },
+      {
+        "source": "The sacred centre also continued to draw people.",
+        "mt_input": "The sacred centre also continued to draw people.",
+        "translation": "Het heilige centrum bleef ook mensen aantrekken."
+      },
+      {
+        "source": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+        "mt_input": "At the tomb of Shaikh Salim Chishti, present-day visitors approach a living shrine, not simply the remains of an extinguished institution.",
+        "translation": "Bij het graf van Shaikh Salim Chishti benaderen bezoekers van vandaag een levend heiligdom, niet alleen de overblijfselen van een uitgestorven instelling."
+      },
+      {
+        "source": "Put those movements beside the empty palace courts.",
+        "mt_input": "Put those movements beside the empty palace courtyards.",
+        "translation": "Zet die bewegingen naast de lege binnenplaatsen van het paleis."
+      },
+      {
+        "source": "Different parts of the same place have different histories.",
+        "mt_input": "Different parts of the same place have different histories.",
+        "translation": "Verschillende delen van dezelfde plaats hebben verschillende geschiedenissen."
+      },
+      {
+        "source": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+        "mt_input": "A ruler can stop using a room while worship, work, and ordinary residence continue elsewhere.",
+        "translation": "Een heerser kan stoppen met het gebruik van een kamer terwijl aanbidding, werk en gewone verblijfplaats elders doorgaan."
+      },
+      {
+        "source": "We already need a more precise meaning for the word abandoned.",
+        "mt_input": "We already need a more precise meaning for the word abandoned.",
+        "translation": "We hebben al een preciezere betekenis nodig voor het woord verlaten."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Kijk over de nok van de open binnenplaats. De stenen gebouwen domineren ons uitzicht omdat ze substantieel, gedenkwaardig en beschermd zijn. Veel van het dagelijkse leven had minder indrukwekkende ruimtes nodig: plaatsen om te koken, voorraden op te slaan, dieren onderdak te bieden en water te leveren. Die behoeften verbinden de mooie oppervlakken met een werkende nederzetting. De overgebleven monumenten alleen kunnen niet meten hoeveel mensen er bleven, of alle redenen voor het vertrek van het keizerlijk hof beschrijven. Maar ze geven ons een route door het probleem. Voordat we vragen waarom Akbar vertrok, moeten we begrijpen waarom deze bepaalde heuvelrug de moeite waard werd om op te bouwen. Kijk naar beneden richting het voormalige meerbekken.",
+    "source_sha256": "1d6dcc07a95d2e623e727012e832e8765d8e6aa69e58bde460bfd07525f61ac2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3dc25e0c3d1d528f5799327114bf3dde7a013d77923d1467382727e325024f05",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look across the ridge from the open court.",
+        "mt_input": "Look across the ridge from the open courtyard.",
+        "translation": "Kijk over de nok van de open binnenplaats."
+      },
+      {
+        "source": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+        "mt_input": "The stone buildings dominate our view because they are substantial, memorable, and protected.",
+        "translation": "De stenen gebouwen domineren ons uitzicht omdat ze substantieel, gedenkwaardig en beschermd zijn."
+      },
+      {
+        "source": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+        "mt_input": "Much of daily life needed less impressive spaces: places to cook, store supplies, shelter animals, and deliver water.",
+        "translation": "Veel van het dagelijkse leven had minder indrukwekkende ruimtes nodig: plaatsen om te koken, voorraden op te slaan, dieren onderdak te bieden en water te leveren."
+      },
+      {
+        "source": "Those needs connect the beautiful surfaces to a working settlement.",
+        "mt_input": "Those needs connect the beautiful surfaces to a working settlement.",
+        "translation": "Die behoeften verbinden de mooie oppervlakken met een werkende nederzetting."
+      },
+      {
+        "source": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the court's departure.",
+        "mt_input": "The surviving monuments alone cannot measure how many people stayed, or describe every reason for the imperial court's departure.",
+        "translation": "De overgebleven monumenten alleen kunnen niet meten hoeveel mensen er bleven, of alle redenen voor het vertrek van het keizerlijk hof beschrijven."
+      },
+      {
+        "source": "But they give us a route through the problem.",
+        "mt_input": "But they give us a route through the problem.",
+        "translation": "Maar ze geven ons een route door het probleem."
+      },
+      {
+        "source": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+        "mt_input": "Before asking why Akbar left, we need to understand why this particular ridge became worth building on.",
+        "translation": "Voordat we vragen waarom Akbar vertrok, moeten we begrijpen waarom deze bepaalde heuvelrug de moeite waard werd om op te bouwen."
+      },
+      {
+        "source": "Look down towards the former lake basin.",
+        "mt_input": "Look down towards the former lake basin.",
+        "translation": "Kijk naar beneden richting het voormalige meerbekken."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Fatehpur Sikri staat in de buurt van Agra in Noord-India. De paleisgebouwen bevinden zich op een rotsachtige heuvelrug naast het bekken van een voormalig meer. Dit was geen lege grond die wachtte op een keizer om zijn geschiedenis te verzinnen. Archeologische vondsten en oudere overblijfselen plaatsen menselijke activiteit hier lang voordat het Mogol hof arriveerde. Ook Akbars grootvader Babur kende Sikri. De nieuwe stad sloot zich dus aan bij een bestaand landschap van beweging, nederzetting en herinnering. De heuvelrug bood een commanderende positie, maar het gebruik van die positie betekende dat een veeleisend keizerlijk huishouden op verhoogde grond moest worden gebracht.",
+    "source_sha256": "2e5f38752840221fcc1c2b95ad78c6fa559e1b16ec9b39250feb5d2c26551591",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7116824d3c751bcf30898f516f1b4a55898303418663e8f9aa3da989dc56a67b",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Fatehpur Sikri stands near Agra in northern India.",
+        "mt_input": "Fatehpur Sikri stands near Agra in northern India.",
+        "translation": "Fatehpur Sikri staat in de buurt van Agra in Noord-India."
+      },
+      {
+        "source": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+        "mt_input": "Its palace buildings occupy a rocky ridge beside the basin of a former lake.",
+        "translation": "De paleisgebouwen bevinden zich op een rotsachtige heuvelrug naast het bekken van een voormalig meer."
+      },
+      {
+        "source": "This was not empty ground waiting for an emperor to invent its history.",
+        "mt_input": "This was not empty ground waiting for an emperor to invent its history.",
+        "translation": "Dit was geen lege grond die wachtte op een keizer om zijn geschiedenis te verzinnen."
+      },
+      {
+        "source": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+        "mt_input": "Archaeological finds and older remains place human activity here long before the Mughal court arrived.",
+        "translation": "Archeologische vondsten en oudere overblijfselen plaatsen menselijke activiteit hier lang voordat het Mogol hof arriveerde."
+      },
+      {
+        "source": "Akbar's grandfather Babur also knew Sikri.",
+        "mt_input": "Akbar's grandfather Babur also knew Sikri.",
+        "translation": "Ook Akbars grootvader Babur kende Sikri."
+      },
+      {
+        "source": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+        "mt_input": "The new city therefore joined an existing landscape of movement, settlement, and memory.",
+        "translation": "De nieuwe stad sloot zich dus aan bij een bestaand landschap van beweging, nederzetting en herinnering."
+      },
+      {
+        "source": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+        "mt_input": "The ridge offered a commanding position, but using that position meant bringing a demanding imperial household onto elevated ground.",
+        "translation": "De heuvelrug bood een commanderende positie, maar het gebruik van die positie betekende dat een veeleisend keizerlijk huishouden op verhoogde grond moest worden gebracht."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Een verbinding was persoonlijk en religieus. Akbar vereerde de soefi leraar Shaikh Salim Chishti, die in Sikri woonde. In 1569 werd hier de zoon van de keizer Salim geboren, die later zou regeren als Jahangir. Verslagen van de zegen van de heilige behoren tot het verhaal van Akbar's gehechtheid aan deze plaats. Stel je een keizerlijke hofbode voor die naar de nederzetting klimt en nieuws brengt dat belangrijk is voor de dynastie. Een locatie kan door dergelijke associaties politiek gewicht verwerven. Het bouwen in de buurt van de heilige verbond de toekomst van de keizer met een plaats die al belangrijk was voor anderen.",
+    "source_sha256": "f238423b5aed290ac1be01cda3124b75986281b0cb842e86ce56f09579f3d94f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "45ae2fa6d9c6f8887b529e6f0f372f4bfb3f5d4598843aadced5052725131ba8",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1569"
+    ],
+    "numeric_seen": [
+      "1569"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "One connection was personal and religious.",
+        "mt_input": "One connection was personal and religious.",
+        "translation": "Een verbinding was persoonlijk en religieus."
+      },
+      {
+        "source": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+        "mt_input": "Akbar revered the Sufi teacher Shaikh Salim Chishti, who lived at Sikri.",
+        "translation": "Akbar vereerde de soefi leraar Shaikh Salim Chishti, die in Sikri woonde."
+      },
+      {
+        "source": "In fifteen sixty-nine, the emperor's son Salim was born here; he would later rule as Jahangir.",
+        "mt_input": "In 1569, the emperor's son Salim was born here; he would later rule as Jahangir.",
+        "translation": "In 1569 werd hier de zoon van de keizer Salim geboren, die later zou regeren als Jahangir."
+      },
+      {
+        "source": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+        "mt_input": "Accounts of the saint's blessing belong to the story of Akbar's attachment to this place.",
+        "translation": "Verslagen van de zegen van de heilige behoren tot het verhaal van Akbar's gehechtheid aan deze plaats."
+      },
+      {
+        "source": "Imagine a court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+        "mt_input": "Imagine an imperial court messenger climbing towards the settlement, carrying news that matters to the dynasty.",
+        "translation": "Stel je een keizerlijke hofbode voor die naar de nederzetting klimt en nieuws brengt dat belangrijk is voor de dynastie."
+      },
+      {
+        "source": "A location can acquire political weight through such associations.",
+        "mt_input": "A location can acquire political weight through such associations.",
+        "translation": "Een locatie kan door dergelijke associaties politiek gewicht verwerven."
+      },
+      {
+        "source": "Building near the saint linked the emperor's future to a place already important to others.",
+        "mt_input": "Building near the saint linked the emperor's future to a place already important to others.",
+        "translation": "Het bouwen in de buurt van de heilige verbond de toekomst van de keizer met een plaats die al belangrijk was voor anderen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Toen begon steen zich te vermenigvuldigen. In de vroege jaren 1570 werden op de heuvelrug belangrijke religieuze, woon- en administratieve gebouwen gebouwd. De grote vrijdagmoskee werd voltooid rond 1571 tot 1572. De overwinning in Gujarat werd ook onderdeel van de identiteit van de stad, weerspiegeld in de naam Fatehpur, de stad van de overwinning. Loop door een bouwwerf : bewerkte zandsteen, ruwe blokken, gereedschap, schaduw en volwassenen die materialen verplaatsen. De rode kleur bindt de gebouwen aan elkaar, terwijl het werk zich baseert op verschillende regionale bouwtradities. Een imperiaal centrum neemt fysieke vorm aan.",
+    "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1570",
+      "1571",
+      "1572"
+    ],
+    "numeric_seen": [
+      "1570",
+      "1571",
+      "1572"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Then stone began to multiply.",
+        "mt_input": "Then stone began to multiply.",
+        "translation": "Toen begon steen zich te vermenigvuldigen."
+      },
+      {
+        "source": "During the early fifteen seventies, major religious, residential, and administrative buildings rose on the ridge.",
+        "mt_input": "During the early 1570s, major religious, residential, and administrative buildings rose on the ridge.",
+        "translation": "In de vroege jaren 1570 werden op de heuvelrug belangrijke religieuze, woon- en administratieve gebouwen gebouwd."
+      },
+      {
+        "source": "The great congregational mosque was completed around fifteen seventy-one to fifteen seventy-two.",
+        "mt_input": "The great congregational mosque was completed around 1571 to 1572.",
+        "translation": "De grote vrijdagmoskee werd voltooid rond 1571 tot 1572."
+      },
+      {
+        "source": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+        "mt_input": "Victory in Gujarat also became part of the city's identity, reflected in the name Fatehpur, the city of victory.",
+        "translation": "De overwinning in Gujarat werd ook onderdeel van de identiteit van de stad, weerspiegeld in de naam Fatehpur, de stad van de overwinning."
+      },
+      {
+        "source": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+        "mt_input": "Walk through a construction yard : dressed sandstone, rough blocks, tools, shade, and adults moving materials.",
+        "translation": "Loop door een bouwwerf : bewerkte zandsteen, ruwe blokken, gereedschap, schaduw en volwassenen die materialen verplaatsen."
+      },
+      {
+        "source": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+        "mt_input": "The red colour ties the buildings together, while the work draws on different regional building traditions.",
+        "translation": "De rode kleur bindt de gebouwen aan elkaar, terwijl het werk zich baseert op verschillende regionale bouwtradities."
+      },
+      {
+        "source": "An imperial centre is taking physical form.",
+        "mt_input": "An imperial centre is taking physical form.",
+        "translation": "Een imperiaal centrum neemt fysieke vorm aan."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "De enorme Buland Darwaza maakt die ambitie van onderaf zichtbaar. Een brede trap leidt naar de hoge ingang en trekt de benaderende bezoeker naar boven. Buiten de schaal ligt nog een andere eis: gebouwen die daadwerkelijk gebruikt kunnen worden. De datum en interpretatie van bepaalde toevoegingen moeten zorgvuldig worden behandeld, zodat de poort niet een voorspelling wordt van het vertrek van het keizerlijke hof. Waar het hier om gaat is de verandering van niveau onder je voeten. Mensen kunnen de trappen beklimmen. Water kan er niet mee klimmen. Hoe voorzie je een keizerlijk hof boven het meer?",
+    "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The enormous Buland Darwaza makes that ambition visible from below.",
+        "mt_input": "The enormous Buland Darwaza makes that ambition visible from below.",
+        "translation": "De enorme Buland Darwaza maakt die ambitie van onderaf zichtbaar."
+      },
+      {
+        "source": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+        "mt_input": "A broad flight of steps leads towards its high entrance, drawing the approaching visitor upwards.",
+        "translation": "Een brede trap leidt naar de hoge ingang en trekt de benaderende bezoeker naar boven."
+      },
+      {
+        "source": "Beyond the scale is another requirement: buildings that can actually be used.",
+        "mt_input": "Beyond the scale is another requirement: buildings that can actually be used.",
+        "translation": "Buiten de schaal ligt nog een andere eis: gebouwen die daadwerkelijk gebruikt kunnen worden."
+      },
+      {
+        "source": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the court's departure.",
+        "mt_input": "The date and interpretation of particular additions need careful treatment, so the gateway should not become a conveniently timed prophecy of the imperial court's departure.",
+        "translation": "De datum en interpretatie van bepaalde toevoegingen moeten zorgvuldig worden behandeld, zodat de poort niet een voorspelling wordt van het vertrek van het keizerlijke hof."
+      },
+      {
+        "source": "What matters here is the change of level beneath your feet.",
+        "mt_input": "What matters here is the change of level beneath your feet.",
+        "translation": "Waar het hier om gaat is de verandering van niveau onder je voeten."
+      },
+      {
+        "source": "People can climb the steps.",
+        "mt_input": "People can climb the steps.",
+        "translation": "Mensen kunnen de trappen beklimmen."
+      },
+      {
+        "source": "Water cannot climb with them.",
+        "mt_input": "Water cannot climb with them.",
+        "translation": "Water kan er niet mee klimmen."
+      },
+      {
+        "source": "How do you supply a court above the lake?",
+        "mt_input": "How do you supply an imperial court above the lake?",
+        "translation": "Hoe voorzie je een keizerlijk hof boven het meer?"
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Ga naast een stenen kanaal staan en volg de helling met je oog. Zodra het water de juiste hoogte heeft bereikt, kan de zwaartekracht het naar een bestemming leiden. Het op die hoogte krijgen is een andere klus. Bij Fatehpur Sikri ondersteunde een netwerk van waterbronnen, opslagplaatsen en distributiepunten het leven op en rond de bergkam. Het landschap omvatte een meer gereguleerd door barrières, evenals putten, getrapte putten en tanks. Dit waren verschillende manieren om water te verkrijgen en vast te houden. Het waren geen kopieën van een decoratief zwembad.",
+    "source_sha256": "1558ac078fe74546cd6a580a7badf85e52fb3c47f1fad6eb76142a01fd1d3202",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "2cd50662abb305a48ca030ee8ace4d8d5d4e32dbea08ac7ca1b8d9bf01753528",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Stand beside a stone channel and follow its slope with your eye.",
+        "mt_input": "Stand beside a stone channel and follow its slope with your eye.",
+        "translation": "Ga naast een stenen kanaal staan en volg de helling met je oog."
+      },
+      {
+        "source": "Once water reaches the right height, gravity can guide it towards a destination.",
+        "mt_input": "Once water reaches the right height, gravity can guide it towards a destination.",
+        "translation": "Zodra het water de juiste hoogte heeft bereikt, kan de zwaartekracht het naar een bestemming leiden."
+      },
+      {
+        "source": "Getting it to that height is a different job.",
+        "mt_input": "Getting it to that height is a different job.",
+        "translation": "Het op die hoogte krijgen is een andere klus."
+      },
+      {
+        "source": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+        "mt_input": "At Fatehpur Sikri, a network of water sources, storage places, and distribution features supported life on and around the ridge.",
+        "translation": "Bij Fatehpur Sikri ondersteunde een netwerk van waterbronnen, opslagplaatsen en distributiepunten het leven op en rond de bergkam."
+      },
+      {
+        "source": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+        "mt_input": "The landscape included a lake regulated by barriers, as well as wells, stepped wells, and tanks.",
+        "translation": "Het landschap omvatte een meer gereguleerd door barrières, evenals putten, getrapte putten en tanks."
+      },
+      {
+        "source": "These were different ways of obtaining and holding water.",
+        "mt_input": "These were different ways of obtaining and holding water.",
+        "translation": "Dit waren verschillende manieren om water te verkrijgen en vast te houden."
+      },
+      {
+        "source": "They were not copies of a decorative pool.",
+        "mt_input": "They were not copies of a decorative pool.",
+        "translation": "Het waren geen kopieën van een decoratief zwembad."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Stel je een arbeider voor die een vat vult onder het paleisniveau. Elke opwaartse beweging vergt inspanning. In een historische illustratie kan een hefmechanisme laten zien hoe menselijk of dierlijk werk water omhoog brengt voordat kanalen het verder dragen. Het principe is eenvoudig: optillen, opslaan, verdelen. Het creëert ook praktische taken. Iemand moet de apparatuur bedienen, de route inspecteren en opmerken wanneer een verstopping de stroom onderbreekt. Een mooie fontein is het zichtbare einde van een veel minder glamoureuze ketting. Het hof ontvangt het water; arbeiders maken die aankomst mogelijk.",
+    "source_sha256": "4f349c650c1eb7d60a9f58f7cc0c846dfc831ce4ac66c462b7fea52cade47ca8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f8ce8707477ffb01d576953bc6454af79cbc7b190d673bd311f7484ebf6bbf97",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine a worker filling a vessel below the palace level.",
+        "mt_input": "Imagine a worker filling a vessel below the palace level.",
+        "translation": "Stel je een arbeider voor die een vat vult onder het paleisniveau."
+      },
+      {
+        "source": "Every upward movement takes effort.",
+        "mt_input": "Every upward movement takes effort.",
+        "translation": "Elke opwaartse beweging vergt inspanning."
+      },
+      {
+        "source": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+        "mt_input": "In a historical illustration, a lifting mechanism can show how human or animal work raises water before channels carry it onward.",
+        "translation": "In een historische illustratie kan een hefmechanisme laten zien hoe menselijk of dierlijk werk water omhoog brengt voordat kanalen het verder dragen."
+      },
+      {
+        "source": "The principle is straightforward: lift, store, distribute.",
+        "mt_input": "The principle is straightforward: lift, store, distribute.",
+        "translation": "Het principe is eenvoudig: optillen, opslaan, verdelen."
+      },
+      {
+        "source": "It also creates practical tasks.",
+        "mt_input": "It also creates practical tasks.",
+        "translation": "Het creëert ook praktische taken."
+      },
+      {
+        "source": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+        "mt_input": "Someone must operate the equipment, inspect the route, and notice when a blockage interrupts the flow.",
+        "translation": "Iemand moet de apparatuur bedienen, de route inspecteren en opmerken wanneer een verstopping de stroom onderbreekt."
+      },
+      {
+        "source": "A beautiful fountain is the visible end of a much less glamorous chain.",
+        "mt_input": "A beautiful fountain is the visible end of a much less glamorous chain.",
+        "translation": "Een mooie fontein is het zichtbare einde van een veel minder glamoureuze ketting."
+      },
+      {
+        "source": "The court receives the water; workers make that arrival possible.",
+        "mt_input": "The court receives the water; workers make that arrival possible.",
+        "translation": "Het hof ontvangt het water; arbeiders maken die aankomst mogelijk."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Een getrapte put maakt een ander deel van het systeem tastbaar. Daal af naar een lager waterniveau, langs stenen treden in plaats van alleen naar het oppervlak van bovenaf te kijken. Opslag, toegang en seizoensgebonden veranderingen worden fysieke ervaringen. Elders kan een tank een reserve bevatten terwijl kanalen afzonderlijke ruimtes met elkaar verbinden. Deze stad had duidelijk watertechniek. De vraag wordt hoe die regelingen verschillende gebruikers dienden, op verschillende hoogtes, door veranderingen in vraag en aanbod. Het netwerk moet presteren, niet alleen bestaan.",
+    "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A stepped well makes another part of the system tangible.",
+        "mt_input": "A stepped well makes another part of the system tangible.",
+        "translation": "Een getrapte put maakt een ander deel van het systeem tastbaar."
+      },
+      {
+        "source": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+        "mt_input": "Descend towards a lower water level, passing stone steps rather than looking only at the surface from above.",
+        "translation": "Daal af naar een lager waterniveau, langs stenen treden in plaats van alleen naar het oppervlak van bovenaf te kijken."
+      },
+      {
+        "source": "Storage, access, and seasonal change become physical experiences.",
+        "mt_input": "Storage, access, and seasonal change become physical experiences.",
+        "translation": "Opslag, toegang en seizoensgebonden veranderingen worden fysieke ervaringen."
+      },
+      {
+        "source": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+        "mt_input": "Elsewhere, a tank can hold a reserve while channels connect separate spaces.",
+        "translation": "Elders kan een tank een reserve bevatten terwijl kanalen afzonderlijke ruimtes met elkaar verbinden."
+      },
+      {
+        "source": "This city clearly had water engineering.",
+        "mt_input": "This city clearly had water engineering.",
+        "translation": "Deze stad had duidelijk watertechniek."
+      },
+      {
+        "source": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+        "mt_input": "The question becomes how those arrangements served different users, at different heights, through changes in supply and demand.",
+        "translation": "De vraag wordt hoe die regelingen verschillende gebruikers dienden, op verschillende hoogtes, door veranderingen in vraag en aanbod."
+      },
+      {
+        "source": "The network has to perform, not merely exist.",
+        "mt_input": "The network has to perform, not merely exist.",
+        "translation": "Het netwerk moet presteren, niet alleen bestaan."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Volg het water naar een paleisbassin. Dezelfde bron ondersteunt drinken, koken, schoonmaken, dieren, tuinen en sierbassins. Een keizerlijk hof kan veel eisen concentreren binnen een klein gebied. De overgebleven bouwwerken getuigen van planning en investeringen, maar ze meten niet het beschikbare water op elke dag van de 16e eeuw. Een werkende bron van vandaag kan die historische berekening niet op zichzelf afhandelen. Houd die grens naast het bewijs. De volgende aanwijzing is bovengronds: een gebouw dat het hete landschap ontmoet met zuilen, schaduw en een opmerkelijke afwezigheid van stevige muren.",
+    "source_sha256": "05c9d7871980b974ca7b3d3972082d5fe28f76493caf40df9802892d03591b79",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0afcb781c276d994d7055dc195058be985e1ad9b064e1706a70fee90b6f6aebe",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "16"
+    ],
+    "numeric_seen": [
+      "16"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Follow the water towards a palace pool.",
+        "mt_input": "Follow the water towards a palace pool.",
+        "translation": "Volg het water naar een paleisbassin."
+      },
+      {
+        "source": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+        "mt_input": "The same resource supports drinking, cooking, cleaning, animals, gardens, and display.",
+        "translation": "Dezelfde bron ondersteunt drinken, koken, schoonmaken, dieren, tuinen en sierbassins."
+      },
+      {
+        "source": "A court can concentrate many demands within a small area.",
+        "mt_input": "A court can concentrate many demands within a small area.",
+        "translation": "Een keizerlijk hof kan veel eisen concentreren binnen een klein gebied."
+      },
+      {
+        "source": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the sixteenth century.",
+        "mt_input": "Surviving structures demonstrate planning and investment, but they do not measure the water available on every day of the 16th century.",
+        "translation": "De overgebleven bouwwerken getuigen van planning en investeringen, maar ze meten niet het beschikbare water op elke dag van de 16e eeuw."
+      },
+      {
+        "source": "A working well today cannot settle that historical calculation by itself.",
+        "mt_input": "A working well today cannot settle that historical calculation by itself.",
+        "translation": "Een werkende bron van vandaag kan die historische berekening niet op zichzelf afhandelen."
+      },
+      {
+        "source": "Keep that limit beside the evidence.",
+        "mt_input": "Keep that limit beside the evidence.",
+        "translation": "Houd die grens naast het bewijs."
+      },
+      {
+        "source": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+        "mt_input": "The next clue is above ground: a building that meets the hot landscape with columns, shade, and a remarkable absence of solid walls.",
+        "translation": "De volgende aanwijzing is bovengronds: een gebouw dat het hete landschap ontmoet met zuilen, schaduw en een opmerkelijke afwezigheid van stevige muren."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "De Panch Mahal stijgt door vijf afnemende niveaus. De open zandstenen structuur verandert van karakter als je oog van de brede onderste verdiepingen naar het kleine paviljoen op de top gaat. Vanaf de binnenplaats zie je ruimte tussen steunpilaren in plaats van één massief omsloten blok. Stel je voor dat je van de zichtbare bestrating naar die schaduw loopt. Het dak onderbreekt direct zonlicht. Open zijden zorgen voor contact met bewegende lucht. Alvorens een koninklijke bewoner aan elk niveau toe te wijzen, maakt de structuur een fundamentele architectonische reactie op zijn omgeving zichtbaar: comfort is naast het spektakel overwogen.",
+    "source_sha256": "8c0dafe806382a192eadc8c07458c36056e51332734d4cf25b73f0d02a284387",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8f1cbae8b6bb037e59d6514f6107aea6fe456f134da00c712ad2f8ba8d133ac3",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The Panch Mahal rises through five diminishing levels.",
+        "mt_input": "The Panch Mahal rises through five diminishing levels.",
+        "translation": "De Panch Mahal stijgt door vijf afnemende niveaus."
+      },
+      {
+        "source": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+        "mt_input": "Its open sandstone structure changes character as your eye travels from the broad lower floors towards the small pavilion at the top.",
+        "translation": "De open zandstenen structuur verandert van karakter als je oog van de brede onderste verdiepingen naar het kleine paviljoen op de top gaat."
+      },
+      {
+        "source": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+        "mt_input": "From the courtyard, you see space between supports rather than one massive enclosed block.",
+        "translation": "Vanaf de binnenplaats zie je ruimte tussen steunpilaren in plaats van één massief omsloten blok."
+      },
+      {
+        "source": "Imagine crossing from the exposed paving into that shade.",
+        "mt_input": "Imagine crossing from the exposed paving into that shade.",
+        "translation": "Stel je voor dat je van de zichtbare bestrating naar die schaduw loopt."
+      },
+      {
+        "source": "The roof interrupts direct sunlight.",
+        "mt_input": "The roof interrupts direct sunlight.",
+        "translation": "Het dak onderbreekt direct zonlicht."
+      },
+      {
+        "source": "Open sides allow contact with moving air.",
+        "mt_input": "Open sides allow contact with moving air.",
+        "translation": "Open zijden zorgen voor contact met bewegende lucht."
+      },
+      {
+        "source": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+        "mt_input": "Before assigning a royal occupant to every level, the structure makes a basic architectural response to its environment visible: comfort has been considered alongside spectacle.",
+        "translation": "Alvorens een koninklijke bewoner aan elk niveau toe te wijzen, maakt de structuur een fundamentele architectonische reactie op zijn omgeving zichtbaar: comfort is naast het spektakel overwogen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Kijk nu goed naar een gesneden steun. Steen draagt gewicht, maar het draagt ook de sporen van vakmanschap. Rijen van kolommen en balken organiseren de verdiepingen, terwijl de bovenste niveaus kleiner worden. Sommige openingen waren vroeger met stenen traliewerk afgesloten; de openheid die we nu zien, toont dus niet de volledige oorspronkelijke indeling. Kijk vanuit het paviljoen naar de naburige hoven en privé-appartementen. Beweging door deze verbindingen kon controleren wie naderde, wie uitkeek en wie apart bleef. Een schijnbaar luchtig gebouw behoorde nog tot een georganiseerde paleisomgeving met grenzen en toegangswegen.",
+    "source_sha256": "f05893e78858821aa39765eaf0489ceff33f1b90593b651dbfc387eb521cd682",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4c4fd83953a68c685c5da062f016ce8b4137d6311640d1cc46c4004b6352caa8",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now look closely at one carved support.",
+        "mt_input": "Now look closely at one carved support.",
+        "translation": "Kijk nu goed naar een gesneden steun."
+      },
+      {
+        "source": "Stone carries weight, but it also carries the marks of skilled work.",
+        "mt_input": "Stone carries weight, but it also carries the marks of skilled work.",
+        "translation": "Steen draagt gewicht, maar het draagt ook de sporen van vakmanschap."
+      },
+      {
+        "source": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+        "mt_input": "Rows of columns and beams organize the floors, while the upper levels become smaller.",
+        "translation": "Rijen van kolommen en balken organiseren de verdiepingen, terwijl de bovenste niveaus kleiner worden."
+      },
+      {
+        "source": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+        "mt_input": "Screens once occupied some openings; the building's present openness is therefore not a complete photograph of its original arrangement.",
+        "translation": "Sommige openingen waren vroeger met stenen traliewerk afgesloten; de openheid die we nu zien, toont dus niet de volledige oorspronkelijke indeling."
+      },
+      {
+        "source": "Look from the pavilion towards neighbouring courts and private apartments.",
+        "mt_input": "Look from the pavilion towards neighbouring courts and private apartments.",
+        "translation": "Kijk vanuit het paviljoen naar de naburige hoven en privé-appartementen."
+      },
+      {
+        "source": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+        "mt_input": "Movement through these connections could control who approached, who looked out, and who remained apart.",
+        "translation": "Beweging door deze verbindingen kon controleren wie naderde, wie uitkeek en wie apart bleef."
+      },
+      {
+        "source": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+        "mt_input": "A seemingly airy building still belonged to an organized palace environment with boundaries and access routes.",
+        "translation": "Een schijnbaar luchtig gebouw behoorde nog tot een georganiseerde paleisomgeving met grenzen en toegangswegen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Een doorboorde stenen scherm biedt een andere manier om die omgeving te ervaren. Houd je blik op het patroon terwijl het zonlicht over de grond reist. Het licht komt binnen via vele kleine openingen en het scherm scheidt ruimtes zonder een volledig lege muur te worden. Bij het heiligdom van Salim Chishti geeft fijn bewerkt marmer deze techniek een opvallend ander uiterlijk dan het omringende zandsteen. De materialen creëren contrast, maar de nuttige les is fysiek. Architectuur kan licht, zicht, schaduw en beweging tegelijk vormgeven. Decoratie is meer dan het bedekken van een oppervlak met dure details.",
+    "source_sha256": "5eea3595150a0ed9d95aa70a610faf8c856f24f077be335f63ce6b3908fb3296",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e92d9f6fca220dedc291303153c3aba8fe09caeb77d80a427f466d5f328d2f3c",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A pierced stone screen offers another way to experience that environment.",
+        "mt_input": "A pierced stone screen offers another way to experience that environment.",
+        "translation": "Een doorboorde stenen scherm biedt een andere manier om die omgeving te ervaren."
+      },
+      {
+        "source": "Hold your view on the pattern as sunlight travels across the ground.",
+        "mt_input": "Hold your view on the pattern as sunlight travels across the ground.",
+        "translation": "Houd je blik op het patroon terwijl het zonlicht over de grond reist."
+      },
+      {
+        "source": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+        "mt_input": "Light enters through many small openings, and the screen separates spaces without becoming a completely blank wall.",
+        "translation": "Het licht komt binnen via vele kleine openingen en het scherm scheidt ruimtes zonder een volledig lege muur te worden."
+      },
+      {
+        "source": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+        "mt_input": "At the shrine of Salim Chishti, finely worked marble gives this technique a strikingly different appearance from the surrounding sandstone.",
+        "translation": "Bij het heiligdom van Salim Chishti geeft fijn bewerkt marmer deze techniek een opvallend ander uiterlijk dan het omringende zandsteen."
+      },
+      {
+        "source": "The materials create contrast, but the useful lesson is physical.",
+        "mt_input": "The materials create contrast, but the useful lesson is physical.",
+        "translation": "De materialen creëren contrast, maar de nuttige les is fysiek."
+      },
+      {
+        "source": "Architecture can shape light, sight, shade, and movement at once.",
+        "mt_input": "Architecture can shape light, sight, shade, and movement at once.",
+        "translation": "Architectuur kan licht, zicht, schaduw en beweging tegelijk vormgeven."
+      },
+      {
+        "source": "Decoration is doing more than covering a surface with expensive detail.",
+        "mt_input": "Decoration is doing more than covering a surface with expensive detail.",
+        "translation": "Decoratie is meer dan het bedekken van een oppervlak met dure details."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Stap terug naar de rand van de binnenplaats. Het paleis combineert open terrassen, beschermde kamers, schermen en doorgangen in plaats van overal op één oplossing te vertrouwen. Blootstelling en privacy zijn hier beide van belang. Het exacte oorspronkelijke gebruik van de Panch Mahal blijft omstreden, en latere restauratie heeft het uiterlijk veranderd. We moeten daarom onderscheid maken tussen wat de structuur ervan laat zien en een compleet verhaal over iedereen die het gebruikte. Eén verbinding leidt ons weg van comfort en naar autoriteit. Wie mocht de heerser benaderen, en wat liet het gebouw hen zien?",
+    "source_sha256": "14fd32f39ee3dc5bd45f77a9dcdf3b12a2e810952d8a05a0f9ce45c5d6a0c40b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "cdeabb6911b3cd4a835f156029b4b9a59656fc887fb2416951847533a3fcda4c",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Step back towards the edge of the court.",
+        "mt_input": "Step back towards the edge of the imperial court.",
+        "translation": "Stap terug naar de rand van de binnenplaats."
+      },
+      {
+        "source": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+        "mt_input": "The palace combines open terraces, protected rooms, screens, and passageways rather than relying on one solution everywhere.",
+        "translation": "Het paleis combineert open terrassen, beschermde kamers, schermen en doorgangen in plaats van overal op één oplossing te vertrouwen."
+      },
+      {
+        "source": "Exposure and privacy both matter here.",
+        "mt_input": "Exposure and privacy both matter here.",
+        "translation": "Blootstelling en privacy zijn hier beide van belang."
+      },
+      {
+        "source": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+        "mt_input": "Exact original uses of the Panch Mahal remain debated, and later restoration has changed its appearance.",
+        "translation": "Het exacte oorspronkelijke gebruik van de Panch Mahal blijft omstreden, en latere restauratie heeft het uiterlijk veranderd."
+      },
+      {
+        "source": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+        "mt_input": "We should therefore distinguish what its structure shows from a complete story about everyone who used it.",
+        "translation": "We moeten daarom onderscheid maken tussen wat de structuur ervan laat zien en een compleet verhaal over iedereen die het gebruikte."
+      },
+      {
+        "source": "One connection leads us away from comfort and towards authority.",
+        "mt_input": "One connection leads us away from comfort and towards authority.",
+        "translation": "Eén verbinding leidt ons weg van comfort en naar autoriteit."
+      },
+      {
+        "source": "Who was allowed to approach the ruler, and what did the building make them see?",
+        "mt_input": "Who was allowed to approach the ruler, and what did the building make them see?",
+        "translation": "Wie mocht de heerser benaderen, en wat liet het gebouw hen zien?"
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "In de publieksruimte geeft architectuur richting aan een bijeenkomst. Mensen benaderen elkaar vanuit één ruimte, terwijl de heerser zich op een afstand van hen bevindt. Stel je voor dat je aankomt met een petitie. De afstand die je moet overbruggen, de opening waar je naar kijkt en de mensen die de toegang controleren, helpen allemaal bij het organiseren van de ontmoeting. Overheid is niet alleen een idee in de geest van een keizer. Het heeft plaatsen nodig waar berichten binnenkomen, beslissingen worden gehoord en mensen weten waar ze moeten wachten. Steen kan een verschil in status veranderen in een route die het lichaam moet volgen.",
+    "source_sha256": "72d68b41c8829c5beb10bd7881f8207df183656fc1f201d1626e949dcf0798dd",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d8f2f08d03ab40d78190fb82c674e76b0bb7f713373ee0bd17e765347d581260",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In the public audience area, architecture gives a meeting a direction.",
+        "mt_input": "In the public audience area, architecture gives a meeting a direction.",
+        "translation": "In de publieksruimte geeft architectuur richting aan een bijeenkomst."
+      },
+      {
+        "source": "People approach from one space while the ruler occupies a position set apart from them.",
+        "mt_input": "People approach from one space while the ruler occupies a position set apart from them.",
+        "translation": "Mensen benaderen elkaar vanuit één ruimte, terwijl de heerser zich op een afstand van hen bevindt."
+      },
+      {
+        "source": "Imagine arriving with a petition.",
+        "mt_input": "Imagine arriving with a petition.",
+        "translation": "Stel je voor dat je aankomt met een petitie."
+      },
+      {
+        "source": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+        "mt_input": "The distance you must cross, the opening you look towards, and the people controlling access all help organize the encounter.",
+        "translation": "De afstand die je moet overbruggen, de opening waar je naar kijkt en de mensen die de toegang controleren, helpen allemaal bij het organiseren van de ontmoeting."
+      },
+      {
+        "source": "Government is not just an idea inside an emperor's mind.",
+        "mt_input": "Government is not just an idea inside an emperor's mind.",
+        "translation": "Overheid is niet alleen een idee in de geest van een keizer."
+      },
+      {
+        "source": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+        "mt_input": "It needs places where messages arrive, decisions are heard, and people know where to wait.",
+        "translation": "Het heeft plaatsen nodig waar berichten binnenkomen, beslissingen worden gehoord en mensen weten waar ze moeten wachten."
+      },
+      {
+        "source": "Stone can turn a difference in status into a route that the body must follow.",
+        "mt_input": "Stone can turn a difference in status into a route that the body must follow.",
+        "translation": "Steen kan een verschil in status veranderen in een route die het lichaam moet volgen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Keer terug naar het vierkante gebouw met de centrale zuil. Van buitenaf is de opstelling binnenin moeilijk te voorspellen. Steek de drempel over en het platform verschijnt boven u, gedragen door een rijk gesneden kapiteel, met smalle diagonale bruggen die naar de hoeken reiken. De geometrie trekt de aandacht naar het midden. Zelfs zonder een troon te plaatsen, produceert de kamer een krachtig visueel effect. De schaal, de verbindingen en de omliggende gebouwen zijn bewijs om te inspecteren. Een verhaal over wie er op elke brug stond is een volgende stap, die meer vereist dan een aantrekkelijk architectonisch beeld.",
+    "source_sha256": "0eb36cd84e17d33a6ab23a2b7f4cfba1c8e3fc4553f63607bdfd4225901bc6e2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "648e8675c26159b0084fcd363653ef37e08a006fb2a1645c5af8aaa6ef0483b5",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the square building with the central column.",
+        "mt_input": "Return to the square building with the central column.",
+        "translation": "Keer terug naar het vierkante gebouw met de centrale zuil."
+      },
+      {
+        "source": "From outside, the arrangement inside is difficult to anticipate.",
+        "mt_input": "From outside, the arrangement inside is difficult to anticipate.",
+        "translation": "Van buitenaf is de opstelling binnenin moeilijk te voorspellen."
+      },
+      {
+        "source": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+        "mt_input": "Cross the threshold and the platform appears above you, carried by a richly carved capital, with narrow diagonal bridges reaching towards the corners.",
+        "translation": "Steek de drempel over en het platform verschijnt boven u, gedragen door een rijk gesneden kapiteel, met smalle diagonale bruggen die naar de hoeken reiken."
+      },
+      {
+        "source": "The geometry draws attention to the centre.",
+        "mt_input": "The geometry draws attention to the centre.",
+        "translation": "De geometrie trekt de aandacht naar het midden."
+      },
+      {
+        "source": "Even without placing a throne there, the room produces a powerful visual effect.",
+        "mt_input": "Even without placing a throne there, the room produces a powerful visual effect.",
+        "translation": "Zelfs zonder een troon te plaatsen, produceert de kamer een krachtig visueel effect."
+      },
+      {
+        "source": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+        "mt_input": "Its scale, connections, and surrounding buildings are evidence to inspect.",
+        "translation": "De schaal, de verbindingen en de omliggende gebouwen zijn bewijs om te inspecteren."
+      },
+      {
+        "source": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+        "mt_input": "A story about who stood on each bridge is a further step, requiring more than an attractive architectural image.",
+        "translation": "Een verhaal over wie er op elke brug stond is een volgende stap, die meer vereist dan een aantrekkelijk architectonisch beeld."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Loop nu langs een residentiële binnenplaats die traditioneel wordt geassocieerd met Jodha Bai, dan naar het gebouw dat in de volksmond wordt geassocieerd met Birbal. Hun vertrouwde namen helpen bezoekers de route te onthouden. De eigenlijke overblijfselen bieden een andere reeks aanwijzingen: gesneden beugels, balkons, ingangen, dakvormen en relaties tussen ruimtes. Stelt u zich een medewerker voor die door een gecontroleerde deuropening gaat met een afgedekt dienblad. De lade heeft een bestemming nodig. Die kleine reis herinnert ons eraan dat een residentie afhankelijk was van herhaalde bewegingen van mensen wier namen minder zichtbaar zijn dan die van keizers en adviseurs.",
+    "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+        "mt_input": "Now walk past a residential courtyard traditionally associated with Jodha Bai, then towards the building popularly linked with Birbal.",
+        "translation": "Loop nu langs een residentiële binnenplaats die traditioneel wordt geassocieerd met Jodha Bai, dan naar het gebouw dat in de volksmond wordt geassocieerd met Birbal."
+      },
+      {
+        "source": "Their familiar names help visitors remember the route.",
+        "mt_input": "Their familiar names help visitors remember the route.",
+        "translation": "Hun vertrouwde namen helpen bezoekers de route te onthouden."
+      },
+      {
+        "source": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+        "mt_input": "The actual remains offer another set of clues: carved brackets, balconies, entrances, roof forms, and relationships between spaces.",
+        "translation": "De eigenlijke overblijfselen bieden een andere reeks aanwijzingen: gesneden beugels, balkons, ingangen, dakvormen en relaties tussen ruimtes."
+      },
+      {
+        "source": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+        "mt_input": "Imagine an attendant passing through a controlled doorway with a covered tray.",
+        "translation": "Stelt u zich een medewerker voor die door een gecontroleerde deuropening gaat met een afgedekt dienblad."
+      },
+      {
+        "source": "The tray needs a destination.",
+        "mt_input": "The tray needs a destination.",
+        "translation": "De lade heeft een bestemming nodig."
+      },
+      {
+        "source": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+        "mt_input": "That small journey reminds us that a residence depended on repeated movements by people whose names are less visible than those of emperors and advisers.",
+        "translation": "Die kleine reis herinnert ons eraan dat een residentie afhankelijk was van herhaalde bewegingen van mensen wier namen minder zichtbaar zijn dan die van keizers en adviseurs."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Het paleis is dus zowel een tentoonstellings- als een werkplaats. Paden leiden de bezoeker naar bepaalde ruimtes en weg van andere. Het precieze doel van het gebouw met de centrale zuilen blijft omstreden, net als sommige traditionele associaties met woningen. Die vragen mogen niet worden vermomd door een zelfverzekerde reconstructie te tonen alsof het een vastgelegd feit was. We kunnen nog steeds een gedocumenteerd deel van Akbars keizerlijk hof volgen: mensen kwamen bijeen om over religie te discussiëren, en boeken overschreden grenzen door middel van vertaling. De volgende belangrijke ruimte wordt deels herinnerd door woorden en beelden, niet alleen door de muren.",
+    "source_sha256": "6862449a735cde7f8fbf74543630ef824198900f301b10c995adeff6c17ce400",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7df4b567c58df8c0e6ad7b035f9a214111ee837c0da1abae734510ae38e19ecf",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The palace is therefore both a place of display and a place of work.",
+        "mt_input": "The palace is therefore both a place of display and a place of work.",
+        "translation": "Het paleis is dus zowel een tentoonstellings- als een werkplaats."
+      },
+      {
+        "source": "Paths guide a visitor towards some spaces and away from others.",
+        "mt_input": "Paths guide a visitor towards some spaces and away from others.",
+        "translation": "Paden leiden de bezoeker naar bepaalde ruimtes en weg van andere."
+      },
+      {
+        "source": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+        "mt_input": "The central-column building's precise purpose remains contested, as do some traditional associations attached to residences.",
+        "translation": "Het precieze doel van het gebouw met de centrale zuilen blijft omstreden, net als sommige traditionele associaties met woningen."
+      },
+      {
+        "source": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+        "mt_input": "Those questions should not be disguised by showing a confident reconstruction as if it were recorded fact.",
+        "translation": "Die vragen mogen niet worden vermomd door een zelfverzekerde reconstructie te tonen alsof het een vastgelegd feit was."
+      },
+      {
+        "source": "We can still follow a documented part of Akbar's court: people assembled to argue about religion, and books crossed boundaries through translation.",
+        "mt_input": "We can still follow a documented part of Akbar's imperial court: people assembled to argue about religion, and books crossed boundaries through translation.",
+        "translation": "We kunnen nog steeds een gedocumenteerd deel van Akbars keizerlijk hof volgen: mensen kwamen bijeen om over religie te discussiëren, en boeken overschreden grenzen door middel van vertaling."
+      },
+      {
+        "source": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+        "mt_input": "The next important room is remembered partly through words and pictures, not simply through its walls.",
+        "translation": "De volgende belangrijke ruimte wordt deels herinnerd door woorden en beelden, niet alleen door de muren."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "In 1575 stichtte Akbar de Ibadat Khana, het huis van aanbidding, voor religieuze discussies. Wat begon met moslimdeelnemers breidde zich uit naar mensen uit andere tradities. Stel je een avondbijeenkomst van geleerden voor. Iemand eindigt een argument, een ander bezwaar, en de keizer stelt een vraag. Stemmen stijgen, vragen onderbreken en de heerser moet beslissen wie hij als volgende moet horen. Wat telt is de ontmoeting zelf. Mensen met concurrerende verklaringen van de wereld werden in een keizerlijke setting gebracht, waar ook discussie plaatsvond binnen machtsverhoudingen.",
+    "source_sha256": "7aabf60a3350040030602c5b19ffc879ad4b10494274031d92e52aa45054e617",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e8388418f5cb271c57281c3ef6de8bc27a06464e134d32eac1d1d200e4818eb7",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1575"
+    ],
+    "numeric_seen": [
+      "1575"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In fifteen seventy-five, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+        "mt_input": "In 1575, Akbar established the Ibadat Khana, the house of worship, for religious discussion.",
+        "translation": "In 1575 stichtte Akbar de Ibadat Khana, het huis van aanbidding, voor religieuze discussies."
+      },
+      {
+        "source": "What began with Muslim participants expanded to include people from other traditions.",
+        "mt_input": "What began with Muslim participants expanded to include people from other traditions.",
+        "translation": "Wat begon met moslimdeelnemers breidde zich uit naar mensen uit andere tradities."
+      },
+      {
+        "source": "Imagine an evening gathering of scholars.",
+        "mt_input": "Imagine an evening gathering of scholars.",
+        "translation": "Stel je een avondbijeenkomst van geleerden voor."
+      },
+      {
+        "source": "Someone finishes an argument, another objects, and the emperor asks a question.",
+        "mt_input": "Someone finishes an argument, another objects, and the emperor asks a question.",
+        "translation": "Iemand eindigt een argument, een ander bezwaar, en de keizer stelt een vraag."
+      },
+      {
+        "source": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+        "mt_input": "Voices rise, questions interrupt, and the ruler must decide whom to hear next.",
+        "translation": "Stemmen stijgen, vragen onderbreken en de heerser moet beslissen wie hij als volgende moet horen."
+      },
+      {
+        "source": "What matters is the encounter itself.",
+        "mt_input": "What matters is the encounter itself.",
+        "translation": "Wat telt is de ontmoeting zelf."
+      },
+      {
+        "source": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+        "mt_input": "People with competing explanations of the world were brought into an imperial setting, where discussion also took place within relationships of power.",
+        "translation": "Mensen met concurrerende verklaringen van de wereld werden in een keizerlijke setting gebracht, waar ook discussie plaatsvond binnen machtsverhoudingen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Een meer specifieke aankomst geeft het verhaal een datum. In 1580 bereikte de eerste jezuïetenmissie Fatehpur Sikri. De missionarissen brachten hun eigen hoop en interpretaties mee, en hun verslagen bewaren een ander beeld van het keizerlijke hof. Zet hun geschreven verslagen naast Mogol kronieken en overgebleven beelden. Dit zijn verschillende soorten getuigenissen, geproduceerd voor verschillende doelgroepen. Ze stellen ons in staat om te vragen wie sprak, wie luisterde en wie de vergadering nadien beschreef. De stad wordt meer dan een verzameling rode gebouwen. Het wordt een plek waar mensen elkaar proberen uit te leggen.",
+    "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1580"
+    ],
+    "numeric_seen": [
+      "1580"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A more specific arrival gives the story a date.",
+        "mt_input": "A more specific arrival gives the story a date.",
+        "translation": "Een meer specifieke aankomst geeft het verhaal een datum."
+      },
+      {
+        "source": "In fifteen eighty, the first Jesuit mission reached Fatehpur Sikri.",
+        "mt_input": "In 1580, the first Jesuit mission reached Fatehpur Sikri.",
+        "translation": "In 1580 bereikte de eerste jezuïetenmissie Fatehpur Sikri."
+      },
+      {
+        "source": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the court.",
+        "mt_input": "The missionaries brought their own hopes and interpretations, and their reports preserve another view of the imperial court.",
+        "translation": "De missionarissen brachten hun eigen hoop en interpretaties mee, en hun verslagen bewaren een ander beeld van het keizerlijke hof."
+      },
+      {
+        "source": "Put their written accounts beside Mughal chronicles and surviving images.",
+        "mt_input": "Put their written accounts beside Mughal chronicles and surviving images.",
+        "translation": "Zet hun geschreven verslagen naast Mogol kronieken en overgebleven beelden."
+      },
+      {
+        "source": "These are different kinds of testimony, produced for different audiences.",
+        "mt_input": "These are different kinds of testimony, produced for different audiences.",
+        "translation": "Dit zijn verschillende soorten getuigenissen, geproduceerd voor verschillende doelgroepen."
+      },
+      {
+        "source": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+        "mt_input": "They allow us to ask who was speaking, who was listening, and who was describing the meeting afterwards.",
+        "translation": "Ze stellen ons in staat om te vragen wie sprak, wie luisterde en wie de vergadering nadien beschreef."
+      },
+      {
+        "source": "The city becomes more than a collection of red buildings.",
+        "mt_input": "The city becomes more than a collection of red buildings.",
+        "translation": "De stad wordt meer dan een verzameling rode gebouwen."
+      },
+      {
+        "source": "It becomes a place where people tried to explain one another.",
+        "mt_input": "It becomes a place where people tried to explain one another.",
+        "translation": "Het wordt een plek waar mensen elkaar proberen uit te leggen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Volg vervolgens een manuscript in een denkbeeldige werkplaats. De een leest, de ander legt uit en de derde schrijft. Akbar gaf in 1582 opdracht tot een Perzische vertaling van de Sanskriet Mahabharata. Dat werk, bekend als de Razmnama, behoorde tot een bredere cultuur van vertaling en illustratie. Een overlevende pagina is een concreet object, gemaakt door arbeid, materiaal, interpretatie en patronage. Het bestaan ervan toont een georganiseerd project dat een taalgrens overschrijdt. De taak werd niet opgelost door twee boeken naast elkaar te plaatsen. Mensen moesten keuzes maken over hoe een tekst in een andere taal zou spreken.",
+    "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1582"
+    ],
+    "numeric_seen": [
+      "1582"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Then follow a manuscript into an imagined workshop.",
+        "mt_input": "Then follow a manuscript into an imagined workshop.",
+        "translation": "Volg vervolgens een manuscript in een denkbeeldige werkplaats."
+      },
+      {
+        "source": "One person reads, another explains, and another writes.",
+        "mt_input": "One person reads, another explains, and another writes.",
+        "translation": "De een leest, de ander legt uit en de derde schrijft."
+      },
+      {
+        "source": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in fifteen eighty-two.",
+        "mt_input": "Akbar commissioned a Persian translation of the Sanskrit Mahabharata in 1582.",
+        "translation": "Akbar gaf in 1582 opdracht tot een Perzische vertaling van de Sanskriet Mahabharata."
+      },
+      {
+        "source": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+        "mt_input": "Known as the Razmnama, that work belonged to a wider culture of translation and illustration.",
+        "translation": "Dat werk, bekend als de Razmnama, behoorde tot een bredere cultuur van vertaling en illustratie."
+      },
+      {
+        "source": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+        "mt_input": "A surviving page is a concrete object, made through labour, material, interpretation, and patronage.",
+        "translation": "Een overlevende pagina is een concreet object, gemaakt door arbeid, materiaal, interpretatie en patronage."
+      },
+      {
+        "source": "Its existence shows an organized project crossing a language boundary.",
+        "mt_input": "Its existence shows an organized project crossing a language boundary.",
+        "translation": "Het bestaan ervan toont een georganiseerd project dat een taalgrens overschrijdt."
+      },
+      {
+        "source": "The task was not solved by placing two books beside each other.",
+        "mt_input": "The task was not solved by placing two books beside each other.",
+        "translation": "De taak werd niet opgelost door twee boeken naast elkaar te plaatsen."
+      },
+      {
+        "source": "People had to make choices about how one text would speak in another language.",
+        "mt_input": "People had to make choices about how one text would speak in another language.",
+        "translation": "Mensen moesten keuzes maken over hoe een tekst in een andere taal zou spreken."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Deze ontmoetingen onthullen de ambitie van Akbars keizerlijk hof en zijn principe van vrede met allen. Ze mogen de stad van de keizer niet veranderen in een eenvoudig beeld van moderne gelijkheid. Het keizerlijke gezag bleef bestaan. Ook de exacte identificatie en reconstructie van het debatgebouw vergt zorg; een latere illustratie is geen ongerept beeld van één avond. Houd die grenzen bij elkaar. De boeken en verslagen onthullen nog steeds een keizerlijk hof dat in staat was om mensen, vaardigheden en middelen te verzamelen. Wat gebeurt er met de plaats die ze levert als dat hof van locatie verandert?",
+    "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "These encounters reveal the ambition of Akbar's court and his principle of peace with all.",
+        "mt_input": "These encounters reveal the ambition of Akbar's imperial court and his principle of peace with all.",
+        "translation": "Deze ontmoetingen onthullen de ambitie van Akbars keizerlijk hof en zijn principe van vrede met allen."
+      },
+      {
+        "source": "They should not turn the emperor's city into a simple picture of modern equality.",
+        "mt_input": "They should not turn the emperor's city into a simple picture of modern equality.",
+        "translation": "Ze mogen de stad van de keizer niet veranderen in een eenvoudig beeld van moderne gelijkheid."
+      },
+      {
+        "source": "Imperial authority remained.",
+        "mt_input": "Imperial authority remained.",
+        "translation": "Het keizerlijke gezag bleef bestaan."
+      },
+      {
+        "source": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+        "mt_input": "The exact identification and reconstruction of the debate building also need care; a later illustration is not an untouched view of one evening.",
+        "translation": "Ook de exacte identificatie en reconstructie van het debatgebouw vergt zorg; een latere illustratie is geen ongerept beeld van één avond."
+      },
+      {
+        "source": "Keep those limits together.",
+        "mt_input": "Keep those limits together.",
+        "translation": "Houd die grenzen bij elkaar."
+      },
+      {
+        "source": "The books and accounts still reveal a court able to gather people, skills, and resources.",
+        "mt_input": "The books and accounts still reveal an imperial court able to gather people, skills, and resources.",
+        "translation": "De boeken en verslagen onthullen nog steeds een keizerlijk hof dat in staat was om mensen, vaardigheden en middelen te verzamelen."
+      },
+      {
+        "source": "What happens to the place supplying them when that court changes location?",
+        "mt_input": "What happens to the place supplying them when that court changes location?",
+        "translation": "Wat gebeurt er met de plaats die ze levert als dat hof van locatie verandert?"
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "De beslissende datum keert terug: 1585. Akbars residentie en hof verplaatsten zich naar Lahore omdat het noordwesten meer aandacht eiste. De politieke geografie had het praktische probleem van het regeren veranderd. Een locatie die nuttig was voor de ene fase van de zaken van een rijk kon minder nuttig worden voor een andere. De stenen stad kon niet bewegen, maar de keizer en veel van de mensen die hem dienden wel. Stel je een vertrek bij daglicht voor: handlers zetten ladingen vast, ambtenaren bereiden papieren voor en dieren wachten naast ingepakte uitrusting. Een ingepakte lading maakt van vertrek werk dat iemand moet doen.",
+    "source_sha256": "c09671c9c099f607b64d9294b766802fb5448341395af6e617b0fb59abe3504a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "52d2d3a45971098c590ed0c68445550a48d0d9183f1e3ed64749d9e1b57e3b17",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The decisive date returns: fifteen eighty-five.",
+        "mt_input": "The decisive date returns: 1585.",
+        "translation": "De beslissende datum keert terug: 1585."
+      },
+      {
+        "source": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+        "mt_input": "Akbar's residence and court moved towards Lahore as the northwest demanded attention.",
+        "translation": "Akbars residentie en hof verplaatsten zich naar Lahore omdat het noordwesten meer aandacht eiste."
+      },
+      {
+        "source": "Political geography had changed the practical problem of ruling.",
+        "mt_input": "Political geography had changed the practical problem of ruling.",
+        "translation": "De politieke geografie had het praktische probleem van het regeren veranderd."
+      },
+      {
+        "source": "A location useful for one phase of an empire's affairs could become less useful for another.",
+        "mt_input": "A location useful for one phase of an empire's affairs could become less useful for another.",
+        "translation": "Een locatie die nuttig was voor de ene fase van de zaken van een rijk kon minder nuttig worden voor een andere."
+      },
+      {
+        "source": "The stone city could not move, but the emperor and many of the people serving him could.",
+        "mt_input": "The stone city could not move, but the emperor and many of the people serving him could.",
+        "translation": "De stenen stad kon niet bewegen, maar de keizer en veel van de mensen die hem dienden wel."
+      },
+      {
+        "source": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+        "mt_input": "Imagine a departure in daylight: handlers secure loads, officials prepare papers, and animals wait beside packed equipment.",
+        "translation": "Stel je een vertrek bij daglicht voor: handlers zetten ladingen vast, ambtenaren bereiden papieren voor en dieren wachten naast ingepakte uitrusting."
+      },
+      {
+        "source": "A packed load turns departure into work that someone has to do.",
+        "mt_input": "A packed load turns departure into work that someone has to do.",
+        "translation": "Een ingepakte lading maakt van vertrek werk dat iemand moet doen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Een rondreizend hof vervoert meer dan bagage. Het heeft voedsel nodig, rekeningen, correspondentie, bescherming, accommodatie en manieren om beslissingen te nemen bij de volgende stop. Mensen die betaald worden om die dingen te leveren mogen ermee reizen. Andere mensen kunnen de kansen volgen die het creëert. Kijk nu terug naar een binnenplaats nadat de beweging voorbij is. Minder aankomsten betekenen minder aankopen bij sommige leveranciers en minder werk voor sommige dienstverleners. Dat vereist niet dat iedere bewoner in één keer vertrekt. Een belangrijke klant is verhuisd. Verschillende huishoudens worden nu geconfronteerd met verschillende beslissingen over het al dan niet blijven.",
+    "source_sha256": "094dbb085fd16ce15896bacbbaa34a9149c0e13d0533ea3a4584e3aa72f9d386",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ca14bb47c00951c94ce3c12aef60c89d7e4c2b54963e262a7bb8f37278e8c7ff",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A travelling court carries more than luggage.",
+        "mt_input": "A travelling court carries more than luggage.",
+        "translation": "Een rondreizend hof vervoert meer dan bagage."
+      },
+      {
+        "source": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+        "mt_input": "It needs food, accounts, correspondence, protection, accommodation, and ways to make decisions at the next stop.",
+        "translation": "Het heeft voedsel nodig, rekeningen, correspondentie, bescherming, accommodatie en manieren om beslissingen te nemen bij de volgende stop."
+      },
+      {
+        "source": "People paid to provide those things may travel with it.",
+        "mt_input": "People paid to provide those things may travel with it.",
+        "translation": "Mensen die betaald worden om die dingen te leveren mogen ermee reizen."
+      },
+      {
+        "source": "Other people may follow the opportunities it creates.",
+        "mt_input": "Other people may follow the opportunities it creates.",
+        "translation": "Andere mensen kunnen de kansen volgen die het creëert."
+      },
+      {
+        "source": "Now look back at a courtyard after the movement has passed.",
+        "mt_input": "Now look back at a courtyard after the movement has passed.",
+        "translation": "Kijk nu terug naar een binnenplaats nadat de beweging voorbij is."
+      },
+      {
+        "source": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+        "mt_input": "Fewer arrivals mean fewer purchases from some suppliers and less work for some service providers.",
+        "translation": "Minder aankomsten betekenen minder aankopen bij sommige leveranciers en minder werk voor sommige dienstverleners."
+      },
+      {
+        "source": "That does not require every inhabitant to leave at once.",
+        "mt_input": "That does not require every inhabitant to leave at once.",
+        "translation": "Dat vereist niet dat iedere bewoner in één keer vertrekt."
+      },
+      {
+        "source": "An important customer has moved.",
+        "mt_input": "An important customer has moved.",
+        "translation": "Een belangrijke klant is verhuisd."
+      },
+      {
+        "source": "Different households now face different decisions about whether to stay.",
+        "mt_input": "Different households now face different decisions about whether to stay.",
+        "translation": "Verschillende huishoudens worden nu geconfronteerd met verschillende beslissingen over het al dan niet blijven."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Een dak geeft die beslissingen een materieel gevolg. Gebouwen hebben aandacht nodig, ook als de hoofdbewoner afwezig is. Water moet worden afgevoerd, oppervlakken moeten worden gerepareerd en ruimtes moeten bruikbaar blijven. In een illustratieve scène onderzoekt een werknemer een beschadigde afvoeropening terwijl een aangrenzende binnenplaats stil staat. Het mechanisme is bekend: een verandering in gebruik kan het onderhoud veranderen, wat de staat van een gebouw kan veranderen. Toegepast op deze stad stelt het vragen om te onderzoeken over bepaalde ruimtes. We hoeven ons geen enkele dramatische nacht voor te stellen waarin alle deuren permanent gesloten waren.",
+    "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A roof gives those decisions a material consequence.",
+        "mt_input": "A roof gives those decisions a material consequence.",
+        "translation": "Een dak geeft die beslissingen een materieel gevolg."
+      },
+      {
+        "source": "Buildings need attention even when their main occupant is absent.",
+        "mt_input": "Buildings need attention even when their main occupant is absent.",
+        "translation": "Gebouwen hebben aandacht nodig, ook als de hoofdbewoner afwezig is."
+      },
+      {
+        "source": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+        "mt_input": "Water must be directed away, surfaces repaired, and spaces kept usable.",
+        "translation": "Water moet worden afgevoerd, oppervlakken moeten worden gerepareerd en ruimtes moeten bruikbaar blijven."
+      },
+      {
+        "source": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+        "mt_input": "In an illustrative scene, a worker examines a damaged drainage opening while an adjoining court stands quiet.",
+        "translation": "In een illustratieve scène onderzoekt een werknemer een beschadigde afvoeropening terwijl een aangrenzende binnenplaats stil staat."
+      },
+      {
+        "source": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+        "mt_input": "The mechanism is familiar: a change in use can change maintenance, which can change the condition of a building.",
+        "translation": "Het mechanisme is bekend: een verandering in gebruik kan het onderhoud veranderen, wat de staat van een gebouw kan veranderen."
+      },
+      {
+        "source": "Applied to this city, it suggests questions to investigate about particular spaces.",
+        "mt_input": "Applied to this city, it suggests questions to investigate about particular spaces.",
+        "translation": "Toegepast op deze stad stelt het vragen om te onderzoeken over bepaalde ruimtes."
+      },
+      {
+        "source": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+        "mt_input": "It does not require us to imagine a single dramatic night when all the doors were permanently closed.",
+        "translation": "We hoeven ons geen enkele dramatische nacht voor te stellen waarin alle deuren permanent gesloten waren."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "De beweging naar Lahore wordt ondersteund door de historische volgorde. Dat stelt een grote politieke verandering vast; het levert geen exacte bevolkingstelling voor elke wijk op of bewijst dat water geen rol heeft gespeeld in enige beslissing. Volg de latere staat van elk gebouw afzonderlijk. Luister vervolgens naar mensen die de stad tegenkwamen na Akbar's vertrek. Hun beschrijvingen geven niet allemaal hetzelfde beeld. Om dat verschil te begrijpen, moeten we een bedrieglijk eenvoudige vraag stellen: welk deel van Fatehpur Sikri zag elke waarnemer eigenlijk?",
+    "source_sha256": "f0a86124dfd8fb13f64673be17fff48fb870d8b528972ac2751e90119340502c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bbc78783d4ba05f33887dc613370104ad1fbfcc3ac751b6f14d24ceb83ef2605",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The move towards Lahore is supported by the historical sequence.",
+        "mt_input": "The move towards Lahore is supported by the historical sequence.",
+        "translation": "De beweging naar Lahore wordt ondersteund door de historische volgorde."
+      },
+      {
+        "source": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+        "mt_input": "That establishes a major political change; it does not supply an exact headcount for every neighbourhood or prove that water played no part in any decision.",
+        "translation": "Dat stelt een grote politieke verandering vast; het levert geen exacte bevolkingstelling voor elke wijk op of bewijst dat water geen rol heeft gespeeld in enige beslissing."
+      },
+      {
+        "source": "Follow each building's later condition separately.",
+        "mt_input": "Follow each building's later condition separately.",
+        "translation": "Volg de latere staat van elk gebouw afzonderlijk."
+      },
+      {
+        "source": "Next, listen to people who encountered the city after Akbar's departure.",
+        "mt_input": "Next, listen to people who encountered the city after Akbar's departure.",
+        "translation": "Luister vervolgens naar mensen die de stad tegenkwamen na Akbar's vertrek."
+      },
+      {
+        "source": "Their descriptions do not all produce the same picture.",
+        "mt_input": "Their descriptions do not all produce the same picture.",
+        "translation": "Hun beschrijvingen geven niet allemaal hetzelfde beeld."
+      },
+      {
+        "source": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+        "mt_input": "To understand that difference, we must ask a deceptively simple question: which part of Fatehpur Sikri was each observer actually seeing?",
+        "translation": "Om dat verschil te begrijpen, moeten we een bedrieglijk eenvoudige vraag stellen: welk deel van Fatehpur Sikri zag elke waarnemer eigenlijk?"
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "Kijk naar het marmeren heiligdom in de binnenplaats van de moskee. Zijn bezoekers geven de plaats een doel dat niet afhankelijk is van een keizer die vlakbij audiëntie houdt. Stel je voor dat pelgrims zich rustig door de ingang bewegen terwijl een andere persoon de ruimte verzorgt. Het heiligdom en het paleis behoren tot één historisch landschap, maar hun gebruikers kunnen verschillende ritmes volgen. Dit is de eerste reden waarom een verlaten koninklijke kamer niet voor de hele nederzetting kan staan. Een religieuze bestemming kan beweging, steun en werk blijven aantrekken nadat de dagelijkse zaken van een heerser elders zijn verplaatst.",
+    "source_sha256": "f6fbde001d61c071e5533c972e8f1d05afbac2c4685d6d0f7d02d88849d94c9e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bc442be3df97d1a88d6d30842ca720eb3bbf43622e3b09c7ec4bc2bd8dd68f37",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look towards the marble shrine inside the mosque court.",
+        "mt_input": "Look towards the marble shrine inside the mosque court.",
+        "translation": "Kijk naar het marmeren heiligdom in de binnenplaats van de moskee."
+      },
+      {
+        "source": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+        "mt_input": "Its visitors give the place a purpose that does not depend on an emperor holding audience nearby.",
+        "translation": "Zijn bezoekers geven de plaats een doel dat niet afhankelijk is van een keizer die vlakbij audiëntie houdt."
+      },
+      {
+        "source": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+        "mt_input": "Imagine pilgrims moving quietly through the entrance while another person attends to the space.",
+        "translation": "Stel je voor dat pelgrims zich rustig door de ingang bewegen terwijl een andere persoon de ruimte verzorgt."
+      },
+      {
+        "source": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+        "mt_input": "The shrine and the palace belong to one historic landscape, but their users can follow different rhythms.",
+        "translation": "Het heiligdom en het paleis behoren tot één historisch landschap, maar hun gebruikers kunnen verschillende ritmes volgen."
+      },
+      {
+        "source": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+        "mt_input": "This is the first reason a deserted royal room cannot stand for the whole settlement.",
+        "translation": "Dit is de eerste reden waarom een verlaten koninklijke kamer niet voor de hele nederzetting kan staan."
+      },
+      {
+        "source": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+        "mt_input": "A religious destination can continue attracting movement, support, and work after a ruler's daily business has moved elsewhere.",
+        "translation": "Een religieuze bestemming kan beweging, steun en werk blijven aantrekken nadat de dagelijkse zaken van een heerser elders zijn verplaatst."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Historische beschrijvingen vereisen ook een gezichtspunt. Een reiziger die een verwaarloosde woning vindt, kan het verlies heel levendig beschrijven. Een ander verslag benadrukt activiteit in andere delen van de plaats, of een keizerlijk bezoek op een andere datum. De woorden verlaten en bloeiend zijn krachtig, maar hun onderwerpen zijn belangrijk. Hebben we het over de appartementen van de keizer, adellijke huizen, een markt, een heiligdom of de bredere stad? Stel je voor dat je twee keer dezelfde route volgt, een keer door een lege binnenplaats van het paleis en een keer naar mensen die zich verzamelen bij de moskee. De twee indrukken kunnen naast elkaar bestaan zonder twee verschillende steden te beschrijven.",
+    "source_sha256": "6ad3120f5e2579b2d65a3370c962a3c76304bffffec1e419268129b618b40299",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1a0a4b484b8fea22e63982cbf543250a85cb778406851e8623edcd794e4ce2a7",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Historical descriptions also require a viewpoint.",
+        "mt_input": "Historical descriptions also require a viewpoint.",
+        "translation": "Historische beschrijvingen vereisen ook een gezichtspunt."
+      },
+      {
+        "source": "A traveller who finds a neglected residence may describe loss very vividly.",
+        "mt_input": "A traveller who finds a neglected residence may describe loss very vividly.",
+        "translation": "Een reiziger die een verwaarloosde woning vindt, kan het verlies heel levendig beschrijven."
+      },
+      {
+        "source": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+        "mt_input": "Another account may emphasize activity in other parts of the place, or an imperial visit at a different date.",
+        "translation": "Een ander verslag benadrukt activiteit in andere delen van de plaats, of een keizerlijk bezoek op een andere datum."
+      },
+      {
+        "source": "The words deserted and thriving are powerful, but their subjects matter.",
+        "mt_input": "The words deserted and thriving are powerful, but their subjects matter.",
+        "translation": "De woorden verlaten en bloeiend zijn krachtig, maar hun onderwerpen zijn belangrijk."
+      },
+      {
+        "source": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+        "mt_input": "Are we talking about the emperor's apartments, noble houses, a market, a shrine, or the wider town?",
+        "translation": "Hebben we het over de appartementen van de keizer, adellijke huizen, een markt, een heiligdom of de bredere stad?"
+      },
+      {
+        "source": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+        "mt_input": "Imagine following the same route twice, once through an empty palace court and once towards people gathering at the mosque.",
+        "translation": "Stel je voor dat je twee keer dezelfde route volgt, een keer door een lege binnenplaats van het paleis en een keer naar mensen die zich verzamelen bij de moskee."
+      },
+      {
+        "source": "The two impressions can coexist without describing two different cities.",
+        "mt_input": "The two impressions can coexist without describing two different cities.",
+        "translation": "De twee indrukken kunnen naast elkaar bestaan zonder twee verschillende steden te beschrijven."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Later keerden Mogolheersers terug naar Fatehpur Sikri voor een tijdelijke verblijfplaats. Dat voortgezette gebruik biedt een concrete correctie op het idee van een plaats die onmiddellijk verwijderd is van het keizerlijke leven. Het verandert ook hoe we de overlevende architectuur lezen. Een gebouw kan gebruikt, verwaarloosd, veranderd, gerepareerd en opnieuw gebruikt worden. Haar geschiedenis hoeft niet te passen in een enkele neerwaartse lijn van pracht naar stilte. Loop voorbij een drempel. Verschillende bezoekers kunnen dezelfde steen op verschillende momenten oversteken, ieder vindt een plek gevormd door wat er voor hen gebeurde. De deuropening blijft, de dagelijkse rol verandert.",
+    "source_sha256": "7c9b57f437d2e2145b3e357a8c6462bfb5c27adb92de13e06ece6c2205b6cd02",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8bc1ac7cd9cb0c9bbd3e97e4dda0cebde5098230d3acbd631561a628df0bc762",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+        "mt_input": "Later Mughal rulers returned to Fatehpur Sikri for temporary residence.",
+        "translation": "Later keerden Mogolheersers terug naar Fatehpur Sikri voor een tijdelijke verblijfplaats."
+      },
+      {
+        "source": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+        "mt_input": "That continued use provides a concrete correction to the idea of a place instantly removed from imperial life.",
+        "translation": "Dat voortgezette gebruik biedt een concrete correctie op het idee van een plaats die onmiddellijk verwijderd is van het keizerlijke leven."
+      },
+      {
+        "source": "It also changes how we read the surviving architecture.",
+        "mt_input": "It also changes how we read the surviving architecture.",
+        "translation": "Het verandert ook hoe we de overlevende architectuur lezen."
+      },
+      {
+        "source": "A building might be used, neglected, altered, repaired, and used again.",
+        "mt_input": "A building might be used, neglected, altered, repaired, and used again.",
+        "translation": "Een gebouw kan gebruikt, verwaarloosd, veranderd, gerepareerd en opnieuw gebruikt worden."
+      },
+      {
+        "source": "Its history need not fit a single downward line from splendour to silence.",
+        "mt_input": "Its history need not fit a single downward line from splendour to silence.",
+        "translation": "Haar geschiedenis hoeft niet te passen in een enkele neerwaartse lijn van pracht naar stilte."
+      },
+      {
+        "source": "Walk past a threshold .",
+        "mt_input": "Walk past a threshold .",
+        "translation": "Loop voorbij een drempel."
+      },
+      {
+        "source": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+        "mt_input": "Different visitors can cross the same stone at different moments, each finding a place shaped by what happened before them.",
+        "translation": "Verschillende bezoekers kunnen dezelfde steen op verschillende momenten oversteken, ieder vindt een plek gevormd door wat er voor hen gebeurde."
+      },
+      {
+        "source": "The doorway remains; its daily role changes.",
+        "mt_input": "The doorway remains; its daily role changes.",
+        "translation": "De deuropening blijft, de dagelijkse rol verandert."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Een hedendaagse pelgrim kan de bevolking van een 17e-eeuwse stad niet reconstrueren, en latere koninklijke bezoeken betekenen niet dat de schaal van de activiteiten van het oude hof ongewijzigd bleef. Dat zijn de grenzen om bij elkaar te houden. Wat ze wel vaststellen is dat het verhaal na 1585 is voortgezet. Nu heeft de waterverklaring dezelfde discipline nodig. Als een moderne bezoeker een lege tank ziet, wat bewijst dat dan over het jaar dat Akbar vertrok? Om een instortingsverhaal te testen, moeten we het bestaan van een watersysteem scheiden van de prestaties ervan en de beslissingen die erover worden genomen.",
+    "source_sha256": "702febeb62c59aed654dc0babc5f19fd1a427818703d7555189ae25b0f50a3db",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "2783d050c168f6fe20fba5dd9934285b4e54f221b33897caf64a683d483a8e96",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1585",
+      "17"
+    ],
+    "numeric_seen": [
+      "1585",
+      "17"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A present-day pilgrim cannot reconstruct the population of a seventeenth-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+        "mt_input": "A present-day pilgrim cannot reconstruct the population of a 17th-century town, and later royal visits do not mean that the old court's scale of activity continued unchanged.",
+        "translation": "Een hedendaagse pelgrim kan de bevolking van een 17e-eeuwse stad niet reconstrueren, en latere koninklijke bezoeken betekenen niet dat de schaal van de activiteiten van het oude hof ongewijzigd bleef."
+      },
+      {
+        "source": "Those are the limits to keep together.",
+        "mt_input": "Those are the limits to keep together.",
+        "translation": "Dat zijn de grenzen om bij elkaar te houden."
+      },
+      {
+        "source": "What they do establish is that the story continued after fifteen eighty-five.",
+        "mt_input": "What they do establish is that the story continued after 1585.",
+        "translation": "Wat ze wel vaststellen is dat het verhaal na 1585 is voortgezet."
+      },
+      {
+        "source": "Now the water explanation needs the same discipline.",
+        "mt_input": "Now the water explanation needs the same discipline.",
+        "translation": "Nu heeft de waterverklaring dezelfde discipline nodig."
+      },
+      {
+        "source": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+        "mt_input": "If a modern visitor sees an empty tank, what does that prove about the year Akbar left?",
+        "translation": "Als een moderne bezoeker een lege tank ziet, wat bewijst dat dan over het jaar dat Akbar vertrok?"
+      },
+      {
+        "source": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+        "mt_input": "To test a collapse story, we need to separate the existence of a water system, its performance, and the decisions made around it.",
+        "translation": "Om een instortingsverhaal te testen, moeten we het bestaan van een watersysteem scheiden van de prestaties ervan en de beslissingen die erover worden genomen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Sta vandaag boven een droog zwembad. Stenen treden dalen af naar een vloer waar ooit water stond. Het beeld is overtuigend omdat het lijkt op een antwoord. Maar de huidige toestand heeft een eigen datum. Het kan niet automatisch het aanbod beschrijven dat beschikbaar was toen het keizerlijke hof eeuwen eerder vertrok. Onze eerste taak is om te identificeren wat het zwembad deed, wat het bevoorraadde en hoe de toestand ervan veranderde. Een dramatisch leeg bassin wordt pas bruikbaar bewijs als het verbonden is met een historische opeenvolging. Anders hebben we een foto veranderd in een kalender die het nooit bevatte.",
+    "source_sha256": "e7bb7b04daa542cdcb8ad69a969baa5ec1f27af5d589401f700b3c6288cc679f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "641a0da68a1d11b15f1dae4b359d6d0e95164269d2ac28cb0ce358e9f73c34ae",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Stand above a dry pool today.",
+        "mt_input": "Stand above a dry pool today.",
+        "translation": "Sta vandaag boven een droog zwembad."
+      },
+      {
+        "source": "Stone steps descend towards a floor where water once stood.",
+        "mt_input": "Stone steps descend towards a floor where water once stood.",
+        "translation": "Stenen treden dalen af naar een vloer waar ooit water stond."
+      },
+      {
+        "source": "The image is persuasive because it looks like an answer.",
+        "mt_input": "The image is persuasive because it looks like an answer.",
+        "translation": "Het beeld is overtuigend omdat het lijkt op een antwoord."
+      },
+      {
+        "source": "But the present condition has a date of its own.",
+        "mt_input": "But the present condition has a date of its own.",
+        "translation": "Maar de huidige toestand heeft een eigen datum."
+      },
+      {
+        "source": "It cannot automatically describe the supply available when the court departed centuries earlier.",
+        "mt_input": "It cannot automatically describe the supply available when the imperial court departed centuries earlier.",
+        "translation": "Het kan niet automatisch het aanbod beschrijven dat beschikbaar was toen het keizerlijke hof eeuwen eerder vertrok."
+      },
+      {
+        "source": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+        "mt_input": "Our first task is to identify what the pool did, what supplied it, and how its condition changed.",
+        "translation": "Onze eerste taak is om te identificeren wat het zwembad deed, wat het bevoorraadde en hoe de toestand ervan veranderde."
+      },
+      {
+        "source": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+        "mt_input": "A dramatic empty basin becomes useful evidence only when it is connected to a historical sequence.",
+        "translation": "Een dramatisch leeg bassin wordt pas bruikbaar bewijs als het verbonden is met een historische opeenvolging."
+      },
+      {
+        "source": "Otherwise, we have turned a photograph into a calendar it never contained.",
+        "mt_input": "Otherwise, we have turned a photograph into a calendar it never contained.",
+        "translation": "Anders hebben we een foto veranderd in een kalender die het nooit bevatte."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Zet nu drie soorten bewijs naast dat bekken. Overlevende putten, tanks en kanalen tonen fysieke regelingen. Schriftelijke beschrijvingen kunnen data, gebruikers of klachten bevatten. Bewijs uit verschillende gebieden kan aantonen dat een stad niet overal op dezelfde manier veranderde. Stel je voor dat je een kanaal over open terrein trekt terwijl je die vragen in gedachten houdt. Waar leidt het naartoe? Welk niveau bedient het? Welk onderhoud zou het nodig hebben? Een kanaal verbindt echte plaatsen. De bochten, niveaus en uitgangen geven de zoektocht een richting.",
+    "source_sha256": "2e19729c3972d9c5020d60792c24342ddc212a91aeb912d3cd95e0f6aa43f48a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b3a22ea39c9df8338b553eb4a640c1ef094a5ffbe74ed8b4505ff9d972470137",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now put three kinds of evidence beside that basin.",
+        "mt_input": "Now put three kinds of evidence beside that basin.",
+        "translation": "Zet nu drie soorten bewijs naast dat bekken."
+      },
+      {
+        "source": "Surviving wells, tanks, and channels show physical arrangements.",
+        "mt_input": "Surviving wells, tanks, and channels show physical arrangements.",
+        "translation": "Overlevende putten, tanks en kanalen tonen fysieke regelingen."
+      },
+      {
+        "source": "Written descriptions can give dates, users, or complaints.",
+        "mt_input": "Written descriptions can give dates, users, or complaints.",
+        "translation": "Schriftelijke beschrijvingen kunnen data, gebruikers of klachten bevatten."
+      },
+      {
+        "source": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+        "mt_input": "Evidence from different areas can show that a city did not change everywhere in the same way.",
+        "translation": "Bewijs uit verschillende gebieden kan aantonen dat een stad niet overal op dezelfde manier veranderde."
+      },
+      {
+        "source": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+        "mt_input": "Imagine tracing a channel across open ground while keeping those questions in mind.",
+        "translation": "Stel je voor dat je een kanaal over open terrein trekt terwijl je die vragen in gedachten houdt."
+      },
+      {
+        "source": "Where does it lead?",
+        "mt_input": "Where does it lead?",
+        "translation": "Waar leidt het naartoe?"
+      },
+      {
+        "source": "Which level does it serve?",
+        "mt_input": "Which level does it serve?",
+        "translation": "Welk niveau bedient het?"
+      },
+      {
+        "source": "What maintenance would it need?",
+        "mt_input": "What maintenance would it need?",
+        "translation": "Welk onderhoud zou het nodig hebben?"
+      },
+      {
+        "source": "A channel connects real places.",
+        "mt_input": "A channel connects real places.",
+        "translation": "Een kanaal verbindt echte plaatsen."
+      },
+      {
+        "source": "Its turns, levels, and outlets give the search a direction.",
+        "mt_input": "Its turns, levels, and outlets give the search a direction.",
+        "translation": "De bochten, niveaus en uitgangen geven de zoektocht een richting."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Een groot waternetwerk creëert ook afhankelijkheid. Apparatuur moet werken, opslag moet worden beheerd en distributie heeft mensen nodig. Als die regelingen veranderen, kan een stad moeilijkheden ondervinden, zelfs als sommige bronnen bruikbaar blijven. Omgekeerd bewijst de aanwezigheid van een probleem niet dat het de verhuizing van een keizer veroorzaakte. Politieke prioriteiten en operationele druk kunnen samenwerken. Denk aan het keizerlijk hof en de waterwerken als gerelateerde systemen, in plaats van rivaliserende antwoorden in een gokspel. De mensen die een lading bergopwaarts verplaatsen en de mensen die keizerlijke beslissingen nemen horen bij hetzelfde historische onderzoek.",
+    "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A large water network also creates dependence.",
+        "mt_input": "A large water network also creates dependence.",
+        "translation": "Een groot waternetwerk creëert ook afhankelijkheid."
+      },
+      {
+        "source": "Equipment must work, storage must be managed, and distribution needs people.",
+        "mt_input": "Equipment must work, storage must be managed, and distribution needs people.",
+        "translation": "Apparatuur moet werken, opslag moet worden beheerd en distributie heeft mensen nodig."
+      },
+      {
+        "source": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+        "mt_input": "If those arrangements change, a city can experience difficulties even while some sources remain usable.",
+        "translation": "Als die regelingen veranderen, kan een stad moeilijkheden ondervinden, zelfs als sommige bronnen bruikbaar blijven."
+      },
+      {
+        "source": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+        "mt_input": "Conversely, the presence of a problem does not establish that it caused an emperor's relocation.",
+        "translation": "Omgekeerd bewijst de aanwezigheid van een probleem niet dat het de verhuizing van een keizer veroorzaakte."
+      },
+      {
+        "source": "Political priorities and operating pressures can act together.",
+        "mt_input": "Political priorities and operating pressures can act together.",
+        "translation": "Politieke prioriteiten en operationele druk kunnen samenwerken."
+      },
+      {
+        "source": "Think of the court and the waterworks as related systems, rather than rival answers in a guessing game.",
+        "mt_input": "Think of the imperial court and the waterworks as related systems, rather than rival answers in a guessing game.",
+        "translation": "Denk aan het keizerlijk hof en de waterwerken als gerelateerde systemen, in plaats van rivaliserende antwoorden in een gokspel."
+      },
+      {
+        "source": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+        "mt_input": "The people moving a load uphill and the people making imperial decisions belong in the same historical investigation.",
+        "translation": "De mensen die een lading bergopwaarts verplaatsen en de mensen die keizerlijke beslissingen nemen horen bij hetzelfde historische onderzoek."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Water blijft een serieuze vraag over hoe de plaats functioneerde, maar de overgebleven structuren bewijzen noch een permanente overvloed noch een enkele beslissende mislukking in 1585. De exacte bijdrage van de leveringsvoorwaarden moet aan die periode worden gekoppeld. De politieke verhuizing is steviger grond; volledige verlating is een veel grotere eis. We kunnen nu terugkeren naar de smalle brug en de vraag beantwoorden die de reis begon. Wat overleeft is niet zomaar de schelp van een mislukte droom. Het is een verzameling van ruimtes waarvan het gebruik veranderde toen het centrum van de keizerlijke aandacht verhuisde.",
+    "source_sha256": "b72c8ec48e32463ebb965cecfcb187231b80b000354a73522d10d09723249d9c",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a1cdf0b6a5beee035595e35068e2d9ebea1857cedc9044a1e5d7b8e0bf4d0a65",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in fifteen eighty-five.",
+        "mt_input": "Water remains a serious question about how the place functioned, but the surviving structures do not prove either permanent abundance or a single decisive failure in 1585.",
+        "translation": "Water blijft een serieuze vraag over hoe de plaats functioneerde, maar de overgebleven structuren bewijzen noch een permanente overvloed noch een enkele beslissende mislukking in 1585."
+      },
+      {
+        "source": "The exact contribution of supply conditions needs evidence tied to that period.",
+        "mt_input": "The exact contribution of supply conditions needs evidence tied to that period.",
+        "translation": "De exacte bijdrage van de leveringsvoorwaarden moet aan die periode worden gekoppeld."
+      },
+      {
+        "source": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+        "mt_input": "The political relocation is firmer ground; complete abandonment is a much larger claim.",
+        "translation": "De politieke verhuizing is steviger grond; volledige verlating is een veel grotere eis."
+      },
+      {
+        "source": "We can now return to the narrow bridge and answer the question that started the journey.",
+        "mt_input": "We can now return to the narrow bridge and answer the question that started the journey.",
+        "translation": "We kunnen nu terugkeren naar de smalle brug en de vraag beantwoorden die de reis begon."
+      },
+      {
+        "source": "What survives is not simply the shell of a failed dream.",
+        "mt_input": "What survives is not simply the shell of a failed dream.",
+        "translation": "Wat overleeft is niet zomaar de schelp van een mislukte droom."
+      },
+      {
+        "source": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+        "mt_input": "It is a collection of spaces whose uses changed when the centre of imperial attention moved.",
+        "translation": "Het is een verzameling van ruimtes waarvan het gebruik veranderde toen het centrum van de keizerlijke aandacht verhuisde."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Terug onder de gebeeldhouwde zuil heeft de brug een andere betekenis. In het begin leek het bij een stad met één einde te horen. Nu behoort het tot een plaats met meerdere overlappende geschiedenissen. De oorspronkelijke functie van de ruimte nodigt nog steeds uit tot interpretatie, maar de stilte vertelt ons niet langer dat elke straat buiten stil werd. Stel je voor dat een bezoeker vandaag de drempel oversteekt. Het uitzicht omlijst het platform boven, opent dan naar de binnenplaats daarbuiten. Eén gebouw trekt onze aandacht. De grotere vraag vraagt ons om de verbindingen buiten de muren te volgen.",
+    "source_sha256": "60b1adf9a59f0a1c2242f5cffd175f557eadf2732b82afbbb35bbe2a8538ba7f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "eeb82bb6e415d621b6f9d93a10267cfe85d07beba25ea8cb854d3c2e914c7d5f",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Back beneath the carved column, the bridge has a different meaning.",
+        "mt_input": "Back beneath the carved column, the bridge has a different meaning.",
+        "translation": "Terug onder de gebeeldhouwde zuil heeft de brug een andere betekenis."
+      },
+      {
+        "source": "At the start, it seemed to belong to a city with a single ending.",
+        "mt_input": "At the start, it seemed to belong to a city with a single ending.",
+        "translation": "In het begin leek het bij een stad met één einde te horen."
+      },
+      {
+        "source": "Now it belongs to a place with several overlapping histories.",
+        "mt_input": "Now it belongs to a place with several overlapping histories.",
+        "translation": "Nu behoort het tot een plaats met meerdere overlappende geschiedenissen."
+      },
+      {
+        "source": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+        "mt_input": "The room's original function still invites interpretation, but its silence no longer tells us that every street outside fell silent with it.",
+        "translation": "De oorspronkelijke functie van de ruimte nodigt nog steeds uit tot interpretatie, maar de stilte vertelt ons niet langer dat elke straat buiten stil werd."
+      },
+      {
+        "source": "Imagine a visitor crossing the threshold today.",
+        "mt_input": "Imagine a visitor crossing the threshold today.",
+        "translation": "Stel je voor dat een bezoeker vandaag de drempel oversteekt."
+      },
+      {
+        "source": "The view frames the platform above, then opens towards the courtyard beyond.",
+        "mt_input": "The view frames the platform above, then opens towards the courtyard beyond.",
+        "translation": "Het uitzicht omlijst het platform boven, opent dan naar de binnenplaats daarbuiten."
+      },
+      {
+        "source": "One building attracts our attention.",
+        "mt_input": "One building attracts our attention.",
+        "translation": "Eén gebouw trekt onze aandacht."
+      },
+      {
+        "source": "The larger question asks us to follow the connections outside its walls.",
+        "mt_input": "The larger question asks us to follow the connections outside its walls.",
+        "translation": "De grotere vraag vraagt ons om de verbindingen buiten de muren te volgen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Akbar bouwde een buitengewoon keizerlijk centrum in een oudere nederzetting met een krachtige religieuze associatie. Waterbouwkunde, vakkundige bouw, diensten en administratie hielpen het gebruik ervan te ondersteunen. In 1585 verhuisde het keizerlijk hof naar Lahore voor de veranderende zaken van het rijk. Latere bezoeken en voortgezet religieus leven tonen aan waarom de hele plaats niet één moment van uitsterven zou moeten worden toegewezen. Het antwoord is een verandering van rol met ongelijke gevolgen, niet een gedemonstreerd moment waarop elk deel van de stad stopte met werken. Dat kunnen we uitleggen zonder een geheim eindbevel van de keizer te verzinnen.",
+    "source_sha256": "97051d0bff9dd8eb556a6346cc51fe8213e97ae79353f60957251a4b19e736b5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "73120098250400ac17308c412ed5361198c9a24fe80382bb0185e2abc4cd61a1",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1585"
+    ],
+    "numeric_seen": [
+      "1585"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+        "mt_input": "Akbar built an extraordinary imperial centre in an older settlement with a powerful religious association.",
+        "translation": "Akbar bouwde een buitengewoon keizerlijk centrum in een oudere nederzetting met een krachtige religieuze associatie."
+      },
+      {
+        "source": "Water engineering, skilled construction, services, and administration helped support its use.",
+        "mt_input": "Water engineering, skilled construction, services, and administration helped support its use.",
+        "translation": "Waterbouwkunde, vakkundige bouw, diensten en administratie hielpen het gebruik ervan te ondersteunen."
+      },
+      {
+        "source": "In fifteen eighty-five, the court moved towards Lahore for the empire's changing affairs.",
+        "mt_input": "In 1585, the imperial court moved towards Lahore for the empire's changing affairs.",
+        "translation": "In 1585 verhuisde het keizerlijk hof naar Lahore voor de veranderende zaken van het rijk."
+      },
+      {
+        "source": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+        "mt_input": "Later visits and continuing religious life show why the entire place should not be assigned one instant of extinction.",
+        "translation": "Latere bezoeken en voortgezet religieus leven tonen aan waarom de hele plaats niet één moment van uitsterven zou moeten worden toegewezen."
+      },
+      {
+        "source": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+        "mt_input": "The answer is a change of role with uneven consequences, not a demonstrated moment when every part of the city stopped working.",
+        "translation": "Het antwoord is een verandering van rol met ongelijke gevolgen, niet een gedemonstreerd moment waarop elk deel van de stad stopte met werken."
+      },
+      {
+        "source": "We can explain that much without inventing a secret final order from the emperor.",
+        "mt_input": "We can explain that much without inventing a secret final order from the emperor.",
+        "translation": "Dat kunnen we uitleggen zonder een geheim eindbevel van de keizer te verzinnen."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Bij de grote poort nodigen de vertrouwde woorden over de wereld als brug uit tot reflectie over het doorlopen van het leven. Ze hoeven geen verlaten hoofdstad te voorspellen om machtig te blijven. Nabijgelegen, geconserveerd steenwerk herinnert ons eraan dat het uitzicht ook behoort tot latere verzorging, reparatie en interpretatie. Fatehpur Sikri staat sinds 1986 op de Werelderfgoedlijst. Bescherming behoudt plaatsen die we kunnen inspecteren, maar onze vragen moeten verder reiken dan de meest fotogenieke gebouwen. De mensen die dit landschap voorzagen, onderhielden, bezochten en bewoonden, waren belangrijk naast de heerser wiens naam het verhaal domineert.",
+    "source_sha256": "9104b12c906f99bedec889871a9c2bd012aec7a28fb0949266d9de870cde611f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7ed18ccba8da16cc08b276f5ecb2b1d421d10811e3a4869c71d34122cd9850ae",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1986"
+    ],
+    "numeric_seen": [
+      "1986"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+        "mt_input": "At the great gateway, the familiar words about the world as a bridge invite reflection on passing through life.",
+        "translation": "Bij de grote poort nodigen de vertrouwde woorden over de wereld als brug uit tot reflectie over het doorlopen van het leven."
+      },
+      {
+        "source": "They do not need to predict an abandoned capital to remain powerful.",
+        "mt_input": "They do not need to predict an abandoned capital to remain powerful.",
+        "translation": "Ze hoeven geen verlaten hoofdstad te voorspellen om machtig te blijven."
+      },
+      {
+        "source": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+        "mt_input": "Nearby, conserved stonework reminds us that the view also belongs to later care, repair, and interpretation.",
+        "translation": "Nabijgelegen, geconserveerd steenwerk herinnert ons eraan dat het uitzicht ook behoort tot latere verzorging, reparatie en interpretatie."
+      },
+      {
+        "source": "Fatehpur Sikri entered the World Heritage List in nineteen eighty-six.",
+        "mt_input": "Fatehpur Sikri entered the World Heritage List in 1986.",
+        "translation": "Fatehpur Sikri staat sinds 1986 op de Werelderfgoedlijst."
+      },
+      {
+        "source": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+        "mt_input": "Protection preserves places we can inspect, but our questions should extend beyond the most photogenic buildings.",
+        "translation": "Bescherming behoudt plaatsen die we kunnen inspecteren, maar onze vragen moeten verder reiken dan de meest fotogenieke gebouwen."
+      },
+      {
+        "source": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+        "mt_input": "The people who supplied, maintained, visited, and inhabited this landscape mattered alongside the ruler whose name dominates its story.",
+        "translation": "De mensen die dit landschap voorzagen, onderhielden, bezochten en bewoonden, waren belangrijk naast de heerser wiens naam het verhaal domineert."
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Het bewijs geeft niet de beslissing van elke bewoner of het vaststellen van het beschikbare water in elk seizoen. Het geeft wel een duidelijker antwoord op de centrale vraag: het keizerlijk hof van Akbar vertrok, terwijl de plaats doorging met verschillende gebruiksvormen, latere bezoeken en een levend heilig centrum. De stenen brug leidt nog steeds naar het verhoogde platform. Buiten bereikt het licht de binnenplaats en de route naar de moskee. Wat we hebben teruggevonden is een meer precieze afsluiting van een hoofdstad, en een minder volledige afsluiting van een stad. Hoeveel van het dagelijks leven ging verder buiten het keizerlijke archief?",
+    "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The evidence does not give every resident's decision or settle the water available in every season.",
+        "mt_input": "The evidence does not give every resident's decision or settle the water available in every season.",
+        "translation": "Het bewijs geeft niet de beslissing van elke bewoner of het vaststellen van het beschikbare water in elk seizoen."
+      },
+      {
+        "source": "It does give a clearer answer to the central question: Akbar's court left, while the place continued through different uses, later visits, and a living sacred centre.",
+        "mt_input": "It does give a clearer answer to the central question: Akbar's imperial court left, while the place continued through different uses, later visits, and a living sacred centre.",
+        "translation": "Het geeft wel een duidelijker antwoord op de centrale vraag: het keizerlijk hof van Akbar vertrok, terwijl de plaats doorging met verschillende gebruiksvormen, latere bezoeken en een levend heilig centrum."
+      },
+      {
+        "source": "The stone bridge still leads towards its raised platform.",
+        "mt_input": "The stone bridge still leads towards its raised platform.",
+        "translation": "De stenen brug leidt nog steeds naar het verhoogde platform."
+      },
+      {
+        "source": "Outside, light reaches the courtyard and the route towards the mosque.",
+        "mt_input": "Outside, light reaches the courtyard and the route towards the mosque.",
+        "translation": "Buiten bereikt het licht de binnenplaats en de route naar de moskee."
+      },
+      {
+        "source": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+        "mt_input": "What we have recovered is a more precise ending to a capital, and a less complete ending to a city.",
+        "translation": "Wat we hebben teruggevonden is een meer precieze afsluiting van een hoofdstad, en een minder volledige afsluiting van een stad."
+      },
+      {
+        "source": "How much everyday life continued outside the imperial record?",
+        "mt_input": "How much everyday life continued outside the imperial record?",
+        "translation": "Hoeveel van het dagelijks leven ging verder buiten het keizerlijke archief?"
+      }
+    ],
+    "review_scope": "Source-sentence coverage and core facts checked; court/ruler/architectural terminology and century rendering corrected. No independent native-language listening review.",
+    "numeric_review_note": "Localized century expressions checked: 1570s=sixteenth century; 1500s=sixteenth; 1600s=seventeenth. Source-year set retained; Polish century corrected."
+  }
+]
