@@ -1,0 +1,39 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Bevisen stödjer en viktig vägförbindelse, en återställd passage vid Attabad, genomförda korridorprojekt och en hamn med verkliga anläggningar. Det visar också varför enbart avståndet inte kan utgöra en universell ersättning för sjöfarten. Kommersiell framgång måste påvisas genom kontinuerlig service och upprepad efterfrågan. När lastbilen lämnar tunneln återvänder den turkosa sjön till vägkanten. Ingenjörskonsten har gjort en annan resa möjlig. Den starkaste återstående frågan är enkel. Vilka resor kommer att göra denna förbindelse värd att hålla öppen?",
+  "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+      "Bevisen stödjer en viktig vägförbindelse, en återställd passage vid Attabad, genomförda korridorprojekt och en hamn med verkliga anläggningar."
+    ],
+    [
+      "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+      "Det visar också varför enbart avståndet inte kan utgöra en universell ersättning för sjöfarten."
+    ],
+    [
+      "Commercial success must be demonstrated through continuing service and repeat demand.",
+      "Kommersiell framgång måste påvisas genom kontinuerlig service och upprepad efterfrågan."
+    ],
+    [
+      "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+      "När lastbilen lämnar tunneln återvänder den turkosa sjön till vägkanten."
+    ],
+    [
+      "Engineering has made another journey possible.",
+      "Ingenjörskonsten har gjort en annan resa möjlig."
+    ],
+    [
+      "The strongest remaining question is simple.",
+      "Den starkaste återstående frågan är enkel."
+    ],
+    [
+      "Which journeys will make this connection worth keeping open?",
+      "Vilka resor kommer att göra denna förbindelse värd att hålla öppen?"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Kuvittele, että lähettäjä vertailee kahta todellista tarjousta. Yhdellä reitillä on pidempi matka, mutta ennustettavissa oleva yhteys. Toinen näyttää lyhyemmältä, mutta siihen sisältyy epävarmaa odottelua vaihtopisteessä. Paperilla edullisemmasta vaihtoehdosta voi tulla kallis, jos lasti jää seuraavasta lähtöstään jälkeen. Varastointi, ylimääräinen käsittely ja viiveet vastaanottavassa tehtaassa voivat muuttaa tulosta. Tässä esimerkissä ei lasketa käytävän yleistä hintaa. Siinä selitetään, mitä kysymyksiä oikeudenmukaisessa vertailussa on esitettävä, ennen kuin yksi reitti julistetaan selväksi voittajaksi.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Kuvittele, että lähettäjä vertailee kahta todellista tarjousta."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Yhdellä reitillä on pidempi matka, mutta ennustettavissa oleva yhteys."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Toinen näyttää lyhyemmältä, mutta siihen sisältyy epävarmaa odottelua vaihtopisteessä."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Paperilla edullisemmasta vaihtoehdosta voi tulla kallis, jos lasti jää seuraavasta lähtöstään jälkeen."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Varastointi, ylimääräinen käsittely ja viiveet vastaanottavassa tehtaassa voivat muuttaa tulosta."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Tässä esimerkissä ei lasketa käytävän yleistä hintaa."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Siinä selitetään, mitä kysymyksiä oikeudenmukaisessa vertailussa on esitettävä, ennen kuin yksi reitti julistetaan selväksi voittajaksi."
+    ]
+  ]
+}

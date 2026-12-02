@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Hacia el sur, la carretera conduce hacia Tashkurgan y el país alto cerca de la frontera con Pakistán. Asentamientos, pastizales, laderas pálidas y picos nevados reemplazan la idea de un espacio vacío entre dos puntos. Los viajeros mayores también tuvieron que encontrar pasajes viables a través de estos paisajes. Las Rutas de la Seda formaron una red de rutas cambiantes y lugares de parada. Los comerciantes necesitaban agua, comida, refugio, animales y acuerdos con la gente a lo largo del camino. Sus viajes dependían de una cadena de conexiones locales, al igual que un envío moderno depende de servicios más allá de la superficie pavimentada.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Hacia el sur, la carretera conduce hacia Tashkurgan y el país alto cerca de la frontera con Pakistán."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Asentamientos, pastizales, laderas pálidas y picos nevados reemplazan la idea de un espacio vacío entre dos puntos."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Los viajeros mayores también tuvieron que encontrar pasajes viables a través de estos paisajes."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Las Rutas de la Seda formaron una red de rutas cambiantes y lugares de parada."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Los comerciantes necesitaban agua, comida, refugio, animales y acuerdos con la gente a lo largo del camino."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Sus viajes dependían de una cadena de conexiones locales, al igual que un envío moderno depende de servicios más allá de la superficie pavimentada."
+    ]
+  ]
+}

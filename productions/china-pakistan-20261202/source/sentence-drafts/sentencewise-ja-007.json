@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "実際の注文を入れろ 顧客が特定の週までに製造部品を必要とするかもしれない。 関連する問題は，輸送，取扱い，文書作業，貯蔵，保険，遅延の結果などの全ての納入コストとなる。 距離はその計算における一つのエントリです。 信頼性は答えを変えるかもしれない。 中国東部の港に隣接して製造された商品にとって最良の選択肢となることなく，ある経路は西部中国のいくつかの輸送にとって価値がある。 出発工場と受け取る顧客は道路と同じ画像に属する。",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "実際の注文を入れろ"
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "顧客が特定の週までに製造部品を必要とするかもしれない。"
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "関連する問題は，輸送，取扱い，文書作業，貯蔵，保険，遅延の結果などの全ての納入コストとなる。"
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "距離はその計算における一つのエントリです。"
+    ],
+    [
+      "Reliability may change the answer.",
+      "信頼性は答えを変えるかもしれない。"
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "中国東部の港に隣接して製造された商品にとって最良の選択肢となることなく，ある経路は西部中国のいくつかの輸送にとって価値がある。"
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "出発工場と受け取る顧客は道路と同じ画像に属する。"
+    ]
+  ]
+}

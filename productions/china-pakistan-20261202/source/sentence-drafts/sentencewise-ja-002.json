@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "2000年（平成12年）1月4日、フンザ川に土砂崩れが発生した。 水は岩の後ろに集まり、カラコルム高速道路の一部を飲み込み、パキスタンと中国の間の主要な連絡路を切断した。 破片を取り除くだけでは 十分じゃない 道路自体が水没していた。 技術者たちは最終的に5つのトンネルを含む新しいアラインメントでリンクを復元した。 最初の驚きは 海に到達するには 山の高い湖を生き延びなければならない 谷は障害となり、代替は別の道を見つけなければならなかった。",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "2000年（平成12年）1月4日、フンザ川に土砂崩れが発生した。"
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "水は岩の後ろに集まり、カラコルム高速道路の一部を飲み込み、パキスタンと中国の間の主要な連絡路を切断した。"
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "破片を取り除くだけでは 十分じゃない"
+    ],
+    [
+      "The road itself was under water.",
+      "道路自体が水没していた。"
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "技術者たちは最終的に5つのトンネルを含む新しいアラインメントでリンクを復元した。"
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "最初の驚きは 海に到達するには 山の高い湖を生き延びなければならない"
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "谷は障害となり、代替は別の道を見つけなければならなかった。"
+    ]
+  ]
+}

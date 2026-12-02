@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "De oostkust van China heeft uitgebreide zeehavens. De westelijke regio's worden geconfronteerd met verschillende geografie. Een zending vanuit Kashgar moet een oceaangateway of een ander landnetwerk naar de klant bereiken. Gwadar biedt een mogelijke richting aan de Arabische Zeekust van Pakistan. Maar volg de lijn naar het zuiden. Hij steekt een grens over, beklimt een hoge pas, doorkruist smalle valleien, doorkruist Pakistan en bereikt een haven. Elke verandering introduceert een ander operationeel probleem.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "De oostkust van China heeft uitgebreide zeehavens."
+    ],
+    [
+      "Its western regions face different geography.",
+      "De westelijke regio's worden geconfronteerd met verschillende geografie."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "Een zending vanuit Kashgar moet een oceaangateway of een ander landnetwerk naar de klant bereiken."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar biedt een mogelijke richting aan de Arabische Zeekust van Pakistan."
+    ],
+    [
+      "But follow the line south.",
+      "Maar volg de lijn naar het zuiden."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Hij steekt een grens over, beklimt een hoge pas, doorkruist smalle valleien, doorkruist Pakistan en bereikt een haven."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Elke verandering introduceert een ander operationeel probleem."
+    ]
+  ]
+}

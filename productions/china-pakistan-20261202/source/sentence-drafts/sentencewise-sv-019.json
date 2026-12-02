@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Titta nu uppåt. Lös sten kan nå rutten ovanifrån, medan en flod kan attackera sitt stöd underifrån. Ingenjörer studerar marken, väljer inriktningar och använder skyddsåtgärder som är lämpliga för särskilda platser. Underhållspersonal inspekterar, rensar och reparerar. En förare upplever resultatet som en väg som är öppen, smal eller tillfälligt otillgänglig. Fraktkunden upplever det som en leverans som kommer i tid eller behöver en ny plan. Geologiska processer blir en del av en kommersiell tidtabell genom en mycket direkt kedja av konsekvenser.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Titta nu uppåt."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Lös sten kan nå rutten ovanifrån, medan en flod kan attackera sitt stöd underifrån."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Ingenjörer studerar marken, väljer inriktningar och använder skyddsåtgärder som är lämpliga för särskilda platser."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Underhållspersonal inspekterar, rensar och reparerar."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "En förare upplever resultatet som en väg som är öppen, smal eller tillfälligt otillgänglig."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Fraktkunden upplever det som en leverans som kommer i tid eller behöver en ny plan."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Geologiska processer blir en del av en kommersiell tidtabell genom en mycket direkt kedja av konsekvenser."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Nyní vložte do tohoto kontejneru skutečnou objednávku. Možná zákazník potřebuje vyrobené díly do určitého týdne. Relevantní otázkou se stávají celkové dodané náklady: doprava, manipulace, papírování, skladování, pojištění a důsledky zpoždění. Vzdálenost je v tomto výpočtu jednou položkou. Spolehlivost může změnit odpověď. Trasa může být cenná pro některé západní čínské zásilky, aniž by se stala nejlepší volbou pro zboží vyrobené vedle východního čínského přístavu. Výchozí továrna a přijímající zákazník patří do stejného obrazu jako silnice.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Nyní vložte do tohoto kontejneru skutečnou objednávku."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Možná zákazník potřebuje vyrobené díly do určitého týdne."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "Relevantní otázkou se stávají celkové dodané náklady: doprava, manipulace, papírování, skladování, pojištění a důsledky zpoždění."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "Vzdálenost je v tomto výpočtu jednou položkou."
+    ],
+    [
+      "Reliability may change the answer.",
+      "Spolehlivost může změnit odpověď."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Trasa může být cenná pro některé západní čínské zásilky, aniž by se stala nejlepší volbou pro zboží vyrobené vedle východního čínského přístavu."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "Výchozí továrna a přijímající zákazník patří do stejného obrazu jako silnice."
+    ]
+  ]
+}

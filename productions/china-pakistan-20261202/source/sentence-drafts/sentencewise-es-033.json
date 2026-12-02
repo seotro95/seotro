@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dos contenedores idénticos pueden tener economías de transporte muy diferentes. Uno lleva mercancías valiosas que pesan relativamente poco; otro sostiene un producto pesado y barato. Sus propietarios pueden elegir diferentes rutas desde la misma ciudad. La carga cambia la respuesta. Una fecha límite, una carga de retorno o un nuevo destino cambian de nuevo el cálculo. Un pasillo útil atrae a los clientes repetidamente. El éxito significa que suficientes empresas encuentran el servicio completo que vale la pena comprar, en lugar de un vehículo que completa el viaje.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Dos contenedores idénticos pueden tener economías de transporte muy diferentes."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Uno lleva mercancías valiosas que pesan relativamente poco; otro sostiene un producto pesado y barato."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Sus propietarios pueden elegir diferentes rutas desde la misma ciudad."
+    ],
+    [
+      "The load changes the answer.",
+      "La carga cambia la respuesta."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Una fecha límite, una carga de retorno o un nuevo destino cambian de nuevo el cálculo."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Un pasillo útil atrae a los clientes repetidamente."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "El éxito significa que suficientes empresas encuentran el servicio completo que vale la pena comprar, en lugar de un vehículo que completa el viaje."
+    ]
+  ]
+}

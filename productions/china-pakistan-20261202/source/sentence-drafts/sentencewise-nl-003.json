@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Stel je een geladen vrachtwagen voor die het water nadert voordat die vervanging opengaat. De lading kan niet zwemmen. Een boot oversteken voegt nog een overstap toe, nog een wachtrij en nog een kans op een gemiste levering. Ver weg heeft een schip zijn eigen vertrektijd. Dat is wat een vervoerscorridor eigenlijk inhoudt: afzonderlijke reizen die met elkaar moeten overeenstemmen. Een mooie weg lost slechts een deel van het probleem op. In Attabad maakte de ontbrekende verbinding die afhankelijkheid zichtbaar. Eén gebroken stuk kon bewegingen ver voorbij de vallei tegenhouden.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Stel je een geladen vrachtwagen voor die het water nadert voordat die vervanging opengaat."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "De lading kan niet zwemmen."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Een boot oversteken voegt nog een overstap toe, nog een wachtrij en nog een kans op een gemiste levering."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Ver weg heeft een schip zijn eigen vertrektijd."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Dat is wat een vervoerscorridor eigenlijk inhoudt: afzonderlijke reizen die met elkaar moeten overeenstemmen."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Een mooie weg lost slechts een deel van het probleem op."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "In Attabad maakte de ontbrekende verbinding die afhankelijkheid zichtbaar."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Eén gebroken stuk kon bewegingen ver voorbij de vallei tegenhouden."
+    ]
+  ]
+}

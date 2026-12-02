@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "El desastre también destruyó hogares e interrumpió comunidades cuyas vidas estaban aquí mucho antes de los últimos planes comerciales. La popularidad posterior del lago entre los visitantes no borra esa pérdida. Su costa ofrece ahora una extraordinaria vista de una respuesta práctica de ingeniería: la antigua ruta desaparece, mientras que el reemplazo mantiene su línea a través de la roca sólida. Esa reparación exitosa está documentada. No demuestra que todos los bloqueos futuros serán igualmente manejables. Para entender por qué alguien acepta estas dificultades, tenemos que dejar las montañas por un momento y mirar al mar.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+      "El desastre también destruyó hogares e interrumpió comunidades cuyas vidas estaban aquí mucho antes de los últimos planes comerciales."
+    ],
+    [
+      "The lake's later popularity with visitors does not erase that loss.",
+      "La popularidad posterior del lago entre los visitantes no borra esa pérdida."
+    ],
+    [
+      "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+      "Su costa ofrece ahora una extraordinaria vista de una respuesta práctica de ingeniería: la antigua ruta desaparece, mientras que el reemplazo mantiene su línea a través de la roca sólida."
+    ],
+    [
+      "That successful repair is documented.",
+      "Esa reparación exitosa está documentada."
+    ],
+    [
+      "It does not prove that every future blockage will be equally manageable.",
+      "No demuestra que todos los bloqueos futuros serán igualmente manejables."
+    ],
+    [
+      "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+      "Para entender por qué alguien acepta estas dificultades, tenemos que dejar las montañas por un momento y mirar al mar."
+    ]
+  ]
+}

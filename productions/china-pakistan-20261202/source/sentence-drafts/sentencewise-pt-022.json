@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Imagine entrar em um desses túneis em um veículo em movimento. A luz do dia torna-se um interior iluminado. A rota mantém uma linha através da rocha, em seguida, retorna para a margem do lago aberto. Do lado de fora, o portal marca um encontro entre dois ambientes. No interior, um túnel rodoviário requer uma abertura estável, drenagem, uma calçada adequada e disposições operacionais apropriadas ao seu projeto. A superfície de condução é apenas a parte que o viajante toca. Grande parte da engenharia existe para manter esse espaço utilizável disponível ao longo do tempo.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Imagine entrar em um desses túneis em um veículo em movimento."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "A luz do dia torna-se um interior iluminado."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "A rota mantém uma linha através da rocha, em seguida, retorna para a margem do lago aberto."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Do lado de fora, o portal marca um encontro entre dois ambientes."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "No interior, um túnel rodoviário requer uma abertura estável, drenagem, uma calçada adequada e disposições operacionais apropriadas ao seu projeto."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "A superfície de condução é apenas a parte que o viajante toca."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "Grande parte da engenharia existe para manter esse espaço utilizável disponível ao longo do tempo."
+    ]
+  ]
+}

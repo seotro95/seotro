@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Sørover fører veien mot Tashkurgan og det høye landet nær grensen til Pakistan. Bosetninger, beitemarker, bleke skråninger og snødekte topper erstatter ideen om et tomrom mellom to punkter. Eldre reisende måtte også finne brukbare passasjer gjennom disse landskapene. Silkeveien dannet et nettverk av skiftende ruter og stoppesteder. Kjøpmennene trengte vann, mat, ly, dyr og avtaler med menneskene langs veien. Reisene deres var avhengige av en kjede av lokale forbindelser, akkurat som en moderne forsendelse er avhengig av tjenester utenfor den asfalterte overflaten.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Sørover fører veien mot Tashkurgan og det høye landet nær grensen til Pakistan."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Bosetninger, beitemarker, bleke skråninger og snødekte topper erstatter ideen om et tomrom mellom to punkter."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Eldre reisende måtte også finne brukbare passasjer gjennom disse landskapene."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Silkeveien dannet et nettverk av skiftende ruter og stoppesteder."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Kjøpmennene trengte vann, mat, ly, dyr og avtaler med menneskene langs veien."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Reisene deres var avhengige av en kjede av lokale forbindelser, akkurat som en moderne forsendelse er avhengig av tjenester utenfor den asfalterte overflaten."
+    ]
+  ]
+}

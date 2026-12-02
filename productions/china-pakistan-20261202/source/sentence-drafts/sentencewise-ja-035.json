@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "油は特にスケール問題を明らかにする。 タンカーは巨大な荷物を運ぶ。 道路輸送は車両，搬送，貯蔵，山間移動が必要である。 高速道路のみでは，特別に建設されたパイプラインのような連続的な流れを提供できない。 海洋バイパスについての主張は，実際の輸送設備とその運用能力を同定する必要がある。 この回廊は特定の貿易，サービスおよび接続を通じて地域的価値を持つことができるが，遠距離海上移動の大部分は他のルートに依存し続けている。",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "油は特にスケール問題を明らかにする。"
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "タンカーは巨大な荷物を運ぶ。"
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "道路輸送は車両，搬送，貯蔵，山間移動が必要である。"
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "高速道路のみでは，特別に建設されたパイプラインのような連続的な流れを提供できない。"
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "海洋バイパスについての主張は，実際の輸送設備とその運用能力を同定する必要がある。"
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "この回廊は特定の貿易，サービスおよび接続を通じて地域的価値を持つことができるが，遠距離海上移動の大部分は他のルートに依存し続けている。"
+    ]
+  ]
+}

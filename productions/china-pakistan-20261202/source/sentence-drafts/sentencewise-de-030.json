@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Folgen Sie einem Container, wenn er Land erreicht. Ein Aufzug stellt ihn auf einen wartenden Anhänger. Der Lkw fährt zur Hafenverbindung, anstatt seine Fahrt am Kran zu beenden. Der East Bay Expressway von Gwadar, eine neunzehn Kilometer lange Verbindung, die im Juni zweitausendzweiundzwanzig eingeweiht wurde, verbindet den Hafen und die Freizone mit dem Küstenstraßennetz. Es beantwortet eine praktische Frage: Wie bewegt sich Güter zwischen dem Hafen und den Straßen dahinter? Selbst ein langer internationaler Korridor kann von der Qualität seiner endgültigen lokalen Verbindung abhängen.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Folgen Sie einem Container, wenn er Land erreicht."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "Ein Aufzug stellt ihn auf einen wartenden Anhänger."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "Der Lkw fährt zur Hafenverbindung, anstatt seine Fahrt am Kran zu beenden."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "Der East Bay Expressway von Gwadar, eine neunzehn Kilometer lange Verbindung, die im Juni zweitausendzweiundzwanzig eingeweiht wurde, verbindet den Hafen und die Freizone mit dem Küstenstraßennetz."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Es beantwortet eine praktische Frage: Wie bewegt sich Güter zwischen dem Hafen und den Straßen dahinter?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "Selbst ein langer internationaler Korridor kann von der Qualität seiner endgültigen lokalen Verbindung abhängen."
+    ]
+  ]
+}

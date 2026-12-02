@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Kuvittele, että kuljettaja tarkastaa saman kiinnityksen pitkän työpäivän päätteeksi. Suuresta reitistä on tullut tavallisia päätöksiä: missä pysähtyä, kehen ottaa yhteyttä ja milloin jatkaa. Kauempana etelässä toinen työntekijä valmistelee laituripaikkaa tai tarkastaa konttiliikennettä. Niiden tehtävien on täytettävä. Luotettavuus rakentuu toistolla. Tämä on se, mitä avajaiset voivat aloittaa, mutta eivät voi lopettaa: tehdä vaikeasta matkasta niin luotettava, että tuntemattomat voivat järjestää työnsä sen ympärille.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Kuvittele, että kuljettaja tarkastaa saman kiinnityksen pitkän työpäivän päätteeksi."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "Suuresta reitistä on tullut tavallisia päätöksiä: missä pysähtyä, kehen ottaa yhteyttä ja milloin jatkaa."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Kauempana etelässä toinen työntekijä valmistelee laituripaikkaa tai tarkastaa konttiliikennettä."
+    ],
+    [
+      "Their tasks must meet.",
+      "Niiden tehtävien on täytettävä."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Luotettavuus rakentuu toistolla."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "Tämä on se, mitä avajaiset voivat aloittaa, mutta eivät voi lopettaa: tehdä vaikeasta matkasta niin luotettava, että tuntemattomat voivat järjestää työnsä sen ympärille."
+    ]
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "De ferdigstilte korridorforbindelsene omfatter også et åtte hundre og tjue kilometer langt fiberoptisk prosjekt. Lasten er informasjon: bestillinger, tidsplaner og dokumenter som reiser sammen med fysiske varer gjennom en annen forbindelse. Transport, kommunikasjon, energi og industri er avhengig av hverandre. Lenker må samarbeide. En fabrikk trenger strøm og kunder; en forsendelse trenger ordninger i begge ender.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "De ferdigstilte korridorforbindelsene omfatter også et åtte hundre og tjue kilometer langt fiberoptisk prosjekt."
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "Lasten er informasjon: bestillinger, tidsplaner og dokumenter som reiser sammen med fysiske varer gjennom en annen forbindelse."
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "Transport, kommunikasjon, energi og industri er avhengig av hverandre."
+    ],
+    [
+      "The links have to cooperate.",
+      "Lenker må samarbeide."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "En fabrikk trenger strøm og kunder; en forsendelse trenger ordninger i begge ender."
+    ]
+  ]
+}

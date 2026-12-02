@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "एक पुल और एक सुरंग भी संरेखण के विभिन्न टुकड़ों को हल करते हैं। एक एक द्वार से गुजरता है और दूसरा एक द्वार से गुजरता है। इनमें से छोटे खुले खंडों को अभी भी आसपास की सड़कों से सुरक्षित रूप से जुड़ना चाहिए। एक वाक्य के निर्माण के बारे में सोचिए जिसमें प्रत्येक शब्द को अगले शब्द से ठीक ठीक ठीक जगह पर मिलना है। इसका अर्थ होता है खंडित होना। एक माल के मार्ग पर, एक लापता कनेक्शन यात्रा को तोड़ देता है। इस कारण से सफल पुनर्निर्माण की बात खदान से निकाले गए चट्टान की कुल लंबाई या सड़क के निर्माण से परे है।",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "एक पुल और एक सुरंग भी संरेखण के विभिन्न टुकड़ों को हल करते हैं।"
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "एक एक द्वार से गुजरता है और दूसरा एक द्वार से गुजरता है।"
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "इनमें से छोटे खुले खंडों को अभी भी आसपास की सड़कों से सुरक्षित रूप से जुड़ना चाहिए।"
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "एक वाक्य के निर्माण के बारे में सोचिए जिसमें प्रत्येक शब्द को अगले शब्द से ठीक ठीक ठीक जगह पर मिलना है।"
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "इसका अर्थ होता है खंडित होना।"
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "एक माल के मार्ग पर, एक लापता कनेक्शन यात्रा को तोड़ देता है।"
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "इस कारण से सफल पुनर्निर्माण की बात खदान से निकाले गए चट्टान की कुल लंबाई या सड़क के निर्माण से परे है।"
+    ]
+  ]
+}

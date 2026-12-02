@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Stellen Sie sich einen beladenen LKW vor, der sich dem Wasser nähert, bevor sich der Ersatz öffnet. Seine Ladung kann nicht schwimmen. Eine Bootsüberfahrt fügt einen weiteren Transfer, eine weitere Warteschlange und eine weitere Chance für eine verpasste Lieferung hinzu. In der Ferne hat ein Schiff seine eigene Abfahrtszeit. Das ist es, was ein Verkehrskorridor wirklich beinhaltet: getrennte Fahrten, die miteinander übereinstimmen müssen. Eine schöne Straße löst nur einen Teil des Problems. In Attabad machte die fehlende Verbindung diese Abhängigkeit sichtbar. Eine unterbrochene Strecke könnte Bewegungen weit über das Tal hinaus aufhalten.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Stellen Sie sich einen beladenen LKW vor, der sich dem Wasser nähert, bevor sich der Ersatz öffnet."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Seine Ladung kann nicht schwimmen."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Eine Bootsüberfahrt fügt einen weiteren Transfer, eine weitere Warteschlange und eine weitere Chance für eine verpasste Lieferung hinzu."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "In der Ferne hat ein Schiff seine eigene Abfahrtszeit."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Das ist es, was ein Verkehrskorridor wirklich beinhaltet: getrennte Fahrten, die miteinander übereinstimmen müssen."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Eine schöne Straße löst nur einen Teil des Problems."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "In Attabad machte die fehlende Verbindung diese Abhängigkeit sichtbar."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Eine unterbrochene Strecke könnte Bewegungen weit über das Tal hinaus aufhalten."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "चीन के पूर्वी तट पर विस्तृत बंदरगाह हैं। इसके पश्चिमी क्षेत्रों में अलग-अलग भौगोलिक स्थिति है। काश्गर से एक शिपिंग को अपने ग्राहक के लिए एक समुद्री गेटवे या अन्य भूमि नेटवर्क तक पहुंचना चाहिए। यह पाकिस्तान के अरब सागर तट पर स्थित है। लेकिन दक्षिणी रेखा का पालन करें. यह एक सीमा पार करता है, एक उच्च पास पर चढ़ता है, संकीर्ण घाटियों को पार करता है, पाकिस्तान को पार करता है और एक बंदरगाह तक पहुंचता है। प्रत्येक परिवर्तन एक नई कार्यात्मक समस्या पेश करता है।",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "चीन के पूर्वी तट पर विस्तृत बंदरगाह हैं।"
+    ],
+    [
+      "Its western regions face different geography.",
+      "इसके पश्चिमी क्षेत्रों में अलग-अलग भौगोलिक स्थिति है।"
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "काश्गर से एक शिपिंग को अपने ग्राहक के लिए एक समुद्री गेटवे या अन्य भूमि नेटवर्क तक पहुंचना चाहिए।"
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "यह पाकिस्तान के अरब सागर तट पर स्थित है।"
+    ],
+    [
+      "But follow the line south.",
+      "लेकिन दक्षिणी रेखा का पालन करें."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "यह एक सीमा पार करता है, एक उच्च पास पर चढ़ता है, संकीर्ण घाटियों को पार करता है, पाकिस्तान को पार करता है और एक बंदरगाह तक पहुंचता है।"
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "प्रत्येक परिवर्तन एक नई कार्यात्मक समस्या पेश करता है।"
+    ]
+  ]
+}

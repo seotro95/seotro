@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Gwadars havnemyndighed har opført tre multifunktionelle kajpladser langs en omkring 600 meter lang kaj. Forestil dig et skib, der nærmer sig fra Det Arabiske Hav. Den har brug for en egnet kanal, tilstrækkeligt vand under den og plads til at vende og lægge til. Lasten skal derefter håndteres og transporteres videre. Kystlinjen giver en position. Tjenesten skal opbygges gennem udstyr og mennesker, der koordinerer bevægelserne af faktiske skibe og deres last.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "Gwadars havnemyndighed har opført tre multifunktionelle kajpladser langs en omkring 600 meter lang kaj."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Forestil dig et skib, der nærmer sig fra Det Arabiske Hav."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Den har brug for en egnet kanal, tilstrækkeligt vand under den og plads til at vende og lægge til."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "Lasten skal derefter håndteres og transporteres videre."
+    ],
+    [
+      "The coastline supplies a position.",
+      "Kystlinjen giver en position."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "Tjenesten skal opbygges gennem udstyr og mennesker, der koordinerer bevægelserne af faktiske skibe og deres last."
+    ]
+  ]
+}

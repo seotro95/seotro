@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Na południe droga prowadzi w kierunku Tashkurgan i wysokiego kraju w pobliżu granicy z Pakistanem. Osiedla, pastwiska, blade zbocza i śnieżne szczyty zastępują ideę pustej przestrzeni pomiędzy dwoma punktami. Starsi podróżnicy również musieli znaleźć wykonalne przejścia przez te krajobrazy. Jedwabne Szlaki tworzyły sieć zmieniających się tras i przystanków. Kupcy potrzebowali wody, pożywienia, schronienia, zwierząt i umów z ludźmi po drodze. Ich podróże zależały od łańcucha lokalnych połączeń, podobnie jak nowoczesna wysyłka zależy od usług poza utwardzoną powierzchnią.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Na południe droga prowadzi w kierunku Tashkurgan i wysokiego kraju w pobliżu granicy z Pakistanem."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Osiedla, pastwiska, blade zbocza i śnieżne szczyty zastępują ideę pustej przestrzeni pomiędzy dwoma punktami."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Starsi podróżnicy również musieli znaleźć wykonalne przejścia przez te krajobrazy."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Jedwabne Szlaki tworzyły sieć zmieniających się tras i przystanków."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Kupcy potrzebowali wody, pożywienia, schronienia, zwierząt i umów z ludźmi po drodze."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Ich podróże zależały od łańcucha lokalnych połączeń, podobnie jak nowoczesna wysyłka zależy od usług poza utwardzoną powierzchnią."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Východní pobřeží Číny má rozsáhlé námořní přístavy. Jeho západní regiony čelí odlišné geografii. Zásilka z Kašgaru musí dorazit k námořní bráně nebo jiné pozemní síti směrem k zákazníkovi. Gwadar nabízí možný směr na pákistánském pobřeží Arabského moře. Ale sledujte linii na jih. Překračuje hranici, stoupá po vysokém průsmyku, prochází úzkými údolími, prochází Pákistánem a končí v přístavu. Každá změna představuje další provozní problém.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "Východní pobřeží Číny má rozsáhlé námořní přístavy."
+    ],
+    [
+      "Its western regions face different geography.",
+      "Jeho západní regiony čelí odlišné geografii."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "Zásilka z Kašgaru musí dorazit k námořní bráně nebo jiné pozemní síti směrem k zákazníkovi."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar nabízí možný směr na pákistánském pobřeží Arabského moře."
+    ],
+    [
+      "But follow the line south.",
+      "Ale sledujte linii na jih."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Překračuje hranici, stoupá po vysokém průsmyku, prochází úzkými údolími, prochází Pákistánem a končí v přístavu."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Každá změna představuje další provozní problém."
+    ]
+  ]
+}

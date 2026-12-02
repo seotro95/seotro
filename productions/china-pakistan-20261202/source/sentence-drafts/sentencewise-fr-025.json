@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Dans les plaines, l’échelle visuelle change. Des routes plus larges et des établissements plus rapprochés créent davantage de liaisons de fret. Un projet de corridor achevé est l'autoroute Multan-Sukkur, répertorié à trois cent quatre-vingt-douze kilomètres. Une autre est l'amélioration Havelian-Thakot plus au nord. Ce sont des liens différents au sein d'un réseau plus large. Ils ne font pas suivre à chaque expédition un itinéraire identique. L’itinéraire choisi pour une charge dépend de son point de départ, de sa destination, des connexions disponibles et des conditions qui s’appliquent au moment où elle se déplace.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "Dans les plaines, l’échelle visuelle change."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Des routes plus larges et des établissements plus rapprochés créent davantage de liaisons de fret."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Un projet de corridor achevé est l'autoroute Multan-Sukkur, répertorié à trois cent quatre-vingt-douze kilomètres."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Une autre est l'amélioration Havelian-Thakot plus au nord."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Ce sont des liens différents au sein d'un réseau plus large."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Ils ne font pas suivre à chaque expédition un itinéraire identique."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "L’itinéraire choisi pour une charge dépend de son point de départ, de sa destination, des connexions disponibles et des conditions qui s’appliquent au moment où elle se déplace."
+    ]
+  ]
+}

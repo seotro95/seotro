@@ -1,0 +1,1482 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Una franja de carretera negra desaparece bajo el agua turquesa. ¿Por qué una carretera hacia el océano terminaría en el fondo de un lago? Esta es Attabad, en el norte de Pakistán. Más allá del agua, los camiones ahora entran en túneles cortados a través de la ladera de la montaña. Siguiendo un envío desde el oeste de China hasta el mar Arábigo, aparece una pregunta más grande. ¿Qué se necesita para que esta ruta de montaña sea útil, día tras día? La respuesta comienza con un río que de repente dejó de moverse.",
+    "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "A strip of black road disappears beneath turquoise water.",
+        "Una franja de carretera negra desaparece bajo el agua turquesa."
+      ],
+      [
+        "Why would a highway to the ocean end at the bottom of a lake?",
+        "¿Por qué una carretera hacia el océano terminaría en el fondo de un lago?"
+      ],
+      [
+        "This is Attabad, in northern Pakistan.",
+        "Esta es Attabad, en el norte de Pakistán."
+      ],
+      [
+        "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+        "Más allá del agua, los camiones ahora entran en túneles cortados a través de la ladera de la montaña."
+      ],
+      [
+        "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+        "Siguiendo un envío desde el oeste de China hasta el mar Arábigo, aparece una pregunta más grande."
+      ],
+      [
+        "What does it take to make this mountain route useful, day after day?",
+        "¿Qué se necesita para que esta ruta de montaña sea útil, día tras día?"
+      ],
+      [
+        "The answer begins with a river that suddenly stopped moving.",
+        "La respuesta comienza con un río que de repente dejó de moverse."
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "El cuatro de enero de dos mil diez, un deslizamiento de tierra bloqueó el río Hunza. El agua se acumuló detrás de la roca y se tragó secciones de la carretera del Karakoram, cortando una importante conexión entre Pakistán y China. Eliminar los escombros nunca sería suficiente. La carretera en sí estaba bajo el agua. Los ingenieros finalmente restauraron el enlace con una nueva alineación que incluía cinco túneles. Aquí está la primera sorpresa: llegar al mar depende de sobrevivir a un lago en lo alto de las montañas. El valle se había convertido en el obstáculo, y el reemplazo tendría que encontrar otro camino a través de él.",
+    "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+        "El cuatro de enero de dos mil diez, un deslizamiento de tierra bloqueó el río Hunza."
+      ],
+      [
+        "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+        "El agua se acumuló detrás de la roca y se tragó secciones de la carretera del Karakoram, cortando una importante conexión entre Pakistán y China."
+      ],
+      [
+        "Clearing debris would never be enough.",
+        "Eliminar los escombros nunca sería suficiente."
+      ],
+      [
+        "The road itself was under water.",
+        "La carretera en sí estaba bajo el agua."
+      ],
+      [
+        "Engineers eventually restored the link with a new alignment that included five tunnels.",
+        "Los ingenieros finalmente restauraron el enlace con una nueva alineación que incluía cinco túneles."
+      ],
+      [
+        "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+        "Aquí está la primera sorpresa: llegar al mar depende de sobrevivir a un lago en lo alto de las montañas."
+      ],
+      [
+        "The valley had become the obstacle, and the replacement would have to find another way through it.",
+        "El valle se había convertido en el obstáculo, y el reemplazo tendría que encontrar otro camino a través de él."
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Imagínese un camión cargado acercándose al agua antes de que se abriera ese reemplazo. Su carga no puede nadar. Un cruce en barco añade otro traslado, otra cola y otra posibilidad de que se pierda una entrega. Lejos, un barco tiene su propia hora de salida. Esto es lo que realmente contiene un corredor de transporte: trayectos separados que deben coincidir entre sí. Un camino hermoso resuelve solo una parte del problema. En Attabad, la conexión que faltaba hizo visible esa dependencia. Un tramo roto podría detener los movimientos mucho más allá del valle.",
+    "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Picture a loaded truck approaching the water before that replacement opened.",
+        "Imagínese un camión cargado acercándose al agua antes de que se abriera ese reemplazo."
+      ],
+      [
+        "Its cargo cannot swim.",
+        "Su carga no puede nadar."
+      ],
+      [
+        "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+        "Un cruce en barco añade otro traslado, otra cola y otra posibilidad de que se pierda una entrega."
+      ],
+      [
+        "Far away, a ship has its own departure time.",
+        "Lejos, un barco tiene su propia hora de salida."
+      ],
+      [
+        "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+        "Esto es lo que realmente contiene un corredor de transporte: trayectos separados que deben coincidir entre sí."
+      ],
+      [
+        "A beautiful road solves only part of the problem.",
+        "Un camino hermoso resuelve solo una parte del problema."
+      ],
+      [
+        "At Attabad, the missing connection made that dependence visible.",
+        "En Attabad, la conexión que faltaba hizo visible esa dependencia."
+      ],
+      [
+        "One broken stretch could hold up movements far beyond the valley.",
+        "Un tramo roto podría detener los movimientos mucho más allá del valle."
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "El desastre también destruyó hogares e interrumpió comunidades cuyas vidas estaban aquí mucho antes de los últimos planes comerciales. La popularidad posterior del lago entre los visitantes no borra esa pérdida. Su costa ofrece ahora una extraordinaria vista de una respuesta práctica de ingeniería: la antigua ruta desaparece, mientras que el reemplazo mantiene su línea a través de la roca sólida. Esa reparación exitosa está documentada. No demuestra que todos los bloqueos futuros serán igualmente manejables. Para entender por qué alguien acepta estas dificultades, tenemos que dejar las montañas por un momento y mirar al mar.",
+    "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+        "El desastre también destruyó hogares e interrumpió comunidades cuyas vidas estaban aquí mucho antes de los últimos planes comerciales."
+      ],
+      [
+        "The lake's later popularity with visitors does not erase that loss.",
+        "La popularidad posterior del lago entre los visitantes no borra esa pérdida."
+      ],
+      [
+        "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+        "Su costa ofrece ahora una extraordinaria vista de una respuesta práctica de ingeniería: la antigua ruta desaparece, mientras que el reemplazo mantiene su línea a través de la roca sólida."
+      ],
+      [
+        "That successful repair is documented.",
+        "Esa reparación exitosa está documentada."
+      ],
+      [
+        "It does not prove that every future blockage will be equally manageable.",
+        "No demuestra que todos los bloqueos futuros serán igualmente manejables."
+      ],
+      [
+        "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+        "Para entender por qué alguien acepta estas dificultades, tenemos que dejar las montañas por un momento y mirar al mar."
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Un buque portacontenedores lleva miles de cajas de acero. Mueve la misma carga por carretera y se convierte en un inmenso número de viajes separados. En el mar, las rutas concurridas también encuentran pasajes estrechos. Entre la península de Malasia y Sumatra, el estrecho de Malaca une los océanos Índico y Pacífico. Su posición es importante para el comercio entre Oriente Medio y Asia Oriental. El cuello de botella tiene consecuencias globales. Mantener rutas alternativas disponibles plantea cuestiones de resiliencia, así como de distancia.",
+    "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "A container ship carries thousands of steel boxes.",
+        "Un buque portacontenedores lleva miles de cajas de acero."
+      ],
+      [
+        "Move the same cargo by road and it becomes an immense number of separate trips.",
+        "Mueve la misma carga por carretera y se convierte en un inmenso número de viajes separados."
+      ],
+      [
+        "At sea, busy routes also encounter narrow passages.",
+        "En el mar, las rutas concurridas también encuentran pasajes estrechos."
+      ],
+      [
+        "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+        "Entre la península de Malasia y Sumatra, el estrecho de Malaca une los océanos Índico y Pacífico."
+      ],
+      [
+        "Its position matters to trade between the Middle East and East Asia.",
+        "Su posición es importante para el comercio entre Oriente Medio y Asia Oriental."
+      ],
+      [
+        "The bottleneck has global consequences.",
+        "El cuello de botella tiene consecuencias globales."
+      ],
+      [
+        "Keeping alternative routes available raises questions of resilience as well as distance.",
+        "Mantener rutas alternativas disponibles plantea cuestiones de resiliencia, así como de distancia."
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "La costa oriental de China tiene extensos puertos marítimos. Sus regiones occidentales se enfrentan a una geografía diferente. Un envío desde Kashgar debe llegar a una puerta de entrada oceánica u otra red terrestre hacia su cliente. Gwadar ofrece una posible dirección en la costa del Mar Arábigo de Pakistán. Pero sigue la línea hacia el sur. Cruza una frontera, sube un paso elevado, discurre por valles estrechos, atraviesa Pakistán y llega a un puerto. Cada cambio introduce otro problema operativo.",
+    "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "China's eastern coast has extensive seaports.",
+        "La costa oriental de China tiene extensos puertos marítimos."
+      ],
+      [
+        "Its western regions face different geography.",
+        "Sus regiones occidentales se enfrentan a una geografía diferente."
+      ],
+      [
+        "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+        "Un envío desde Kashgar debe llegar a una puerta de entrada oceánica u otra red terrestre hacia su cliente."
+      ],
+      [
+        "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+        "Gwadar ofrece una posible dirección en la costa del Mar Arábigo de Pakistán."
+      ],
+      [
+        "But follow the line south.",
+        "Pero sigue la línea hacia el sur."
+      ],
+      [
+        "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+        "Cruza una frontera, sube un paso elevado, discurre por valles estrechos, atraviesa Pakistán y llega a un puerto."
+      ],
+      [
+        "Each change introduces another operating problem.",
+        "Cada cambio introduce otro problema operativo."
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Ahora ponga un pedido real dentro de ese contenedor. Tal vez el cliente necesita piezas fabricadas para una semana en particular. La pregunta relevante se convierte en el costo completo entregado: transporte, manejo, papeleo, almacenamiento, seguro y las consecuencias de la demora. La distancia es una entrada en ese cálculo. La fiabilidad puede cambiar la respuesta. Una ruta puede ser valiosa para algunos envíos chinos occidentales sin convertirse en la mejor opción para las mercancías hechas junto a un puerto chino oriental. La fábrica de partida y el cliente receptor pertenecen al mismo cuadro que la carretera.",
+    "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Now put an actual order inside that container.",
+        "Ahora ponga un pedido real dentro de ese contenedor."
+      ],
+      [
+        "Perhaps the customer needs manufactured parts by a particular week.",
+        "Tal vez el cliente necesita piezas fabricadas para una semana en particular."
+      ],
+      [
+        "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+        "La pregunta relevante se convierte en el costo completo entregado: transporte, manejo, papeleo, almacenamiento, seguro y las consecuencias de la demora."
+      ],
+      [
+        "Distance is one entry in that calculation.",
+        "La distancia es una entrada en ese cálculo."
+      ],
+      [
+        "Reliability may change the answer.",
+        "La fiabilidad puede cambiar la respuesta."
+      ],
+      [
+        "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+        "Una ruta puede ser valiosa para algunos envíos chinos occidentales sin convertirse en la mejor opción para las mercancías hechas junto a un puerto chino oriental."
+      ],
+      [
+        "The starting factory and the receiving customer belong in the same picture as the road.",
+        "La fábrica de partida y el cliente receptor pertenecen al mismo cuadro que la carretera."
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Es por eso que una comparación dramática entre dos distancias puede ser engañosa. Los números calculados a partir de diferentes puntos de partida, diferentes cargas o un oleoducto imaginario no describen el mismo viaje. Podemos establecer la geografía e inspeccionar los enlaces completados. Un ahorro universal para cada envío requeriría mucha más evidencia. La pregunta útil es más estrecha y más interesante: ¿a qué movimientos puede servir bien esta conexión? Para averiguarlo, nuestro envío deja el mapa y entra en el primer paisaje de trabajo, donde las carreteras ya se encuentran con otras carreteras.",
+    "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "This is why a dramatic comparison between two distances can mislead.",
+        "Es por eso que una comparación dramática entre dos distancias puede ser engañosa."
+      ],
+      [
+        "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+        "Los números calculados a partir de diferentes puntos de partida, diferentes cargas o un oleoducto imaginario no describen el mismo viaje."
+      ],
+      [
+        "We can establish the geography and inspect completed links.",
+        "Podemos establecer la geografía e inspeccionar los enlaces completados."
+      ],
+      [
+        "A universal saving for every shipment would require much more evidence.",
+        "Un ahorro universal para cada envío requeriría mucha más evidencia."
+      ],
+      [
+        "The useful question is narrower and more interesting: which movements can this connection serve well?",
+        "La pregunta útil es más estrecha y más interesante: ¿a qué movimientos puede servir bien esta conexión?"
+      ],
+      [
+        "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+        "Para averiguarlo, nuestro envío deja el mapa y entra en el primer paisaje de trabajo, donde las carreteras ya se encuentran con otras carreteras."
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Imagínese un patio de carga a las afueras de Kashgar, cerca del borde occidental de China. Un conductor adulto revisa un enganche de remolque y regresa a la cabina. La carga tiene un destino, un peso y documentos. La carga hace concreta la pregunta. Antes de la primera curva de la montaña, alguien debe decidir cómo viajará, dónde se detendrá y dónde podría cambiar de manos. El viaje comienza con esas decisiones prácticas.",
+    "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Imagine a freight yard outside Kashgar, near China's western edge.",
+        "Imagínese un patio de carga a las afueras de Kashgar, cerca del borde occidental de China."
+      ],
+      [
+        "An adult driver checks a trailer fastening and returns to the cab.",
+        "Un conductor adulto revisa un enganche de remolque y regresa a la cabina."
+      ],
+      [
+        "The load has a destination, a weight, and documents.",
+        "La carga tiene un destino, un peso y documentos."
+      ],
+      [
+        "The cargo makes the question concrete.",
+        "La carga hace concreta la pregunta."
+      ],
+      [
+        "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+        "Antes de la primera curva de la montaña, alguien debe decidir cómo viajará, dónde se detendrá y dónde podría cambiar de manos."
+      ],
+      [
+        "The journey begins with those practical decisions.",
+        "El viaje comienza con esas decisiones prácticas."
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Hacia el sur, la carretera conduce hacia Tashkurgan y el país alto cerca de la frontera con Pakistán. Asentamientos, pastizales, laderas pálidas y picos nevados reemplazan la idea de un espacio vacío entre dos puntos. Los viajeros mayores también tuvieron que encontrar pasajes viables a través de estos paisajes. Las Rutas de la Seda formaron una red de rutas cambiantes y lugares de parada. Los comerciantes necesitaban agua, comida, refugio, animales y acuerdos con la gente a lo largo del camino. Sus viajes dependían de una cadena de conexiones locales, al igual que un envío moderno depende de servicios más allá de la superficie pavimentada.",
+    "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+        "Hacia el sur, la carretera conduce hacia Tashkurgan y el país alto cerca de la frontera con Pakistán."
+      ],
+      [
+        "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+        "Asentamientos, pastizales, laderas pálidas y picos nevados reemplazan la idea de un espacio vacío entre dos puntos."
+      ],
+      [
+        "Older travellers also had to find workable passages through these landscapes.",
+        "Los viajeros mayores también tuvieron que encontrar pasajes viables a través de estos paisajes."
+      ],
+      [
+        "The Silk Roads formed a network of changing routes and stopping places.",
+        "Las Rutas de la Seda formaron una red de rutas cambiantes y lugares de parada."
+      ],
+      [
+        "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+        "Los comerciantes necesitaban agua, comida, refugio, animales y acuerdos con la gente a lo largo del camino."
+      ],
+      [
+        "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+        "Sus viajes dependían de una cadena de conexiones locales, al igual que un envío moderno depende de servicios más allá de la superficie pavimentada."
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Coloque un sillín de madera al lado de una fijación de remolque. Ambos objetos responden a una pregunta: ¿cómo se mantiene la carga unida mientras el portador se mueve? Ahora amplíe la vista. Una caravana debe encontrar su próximo lugar de parada. Un camión debe encontrar combustible, un área de estacionamiento segura y un cruce confiable. Esta comparación explica un problema de transporte recurrente. No hace una carretera moderna idéntica a un sendero antiguo en particular. Los valles pueden canalizar el movimiento a través de muchos períodos sin preservar una ruta ininterrumpida a través de cada siglo.",
+    "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Put a wooden pack saddle beside a trailer fastening.",
+        "Coloque un sillín de madera al lado de una fijación de remolque."
+      ],
+      [
+        "Both objects answer a question: how does the load stay attached while the carrier moves?",
+        "Ambos objetos responden a una pregunta: ¿cómo se mantiene la carga unida mientras el portador se mueve?"
+      ],
+      [
+        "Now widen the view.",
+        "Ahora amplíe la vista."
+      ],
+      [
+        "A caravan must find its next stopping place.",
+        "Una caravana debe encontrar su próximo lugar de parada."
+      ],
+      [
+        "A truck must find fuel, a safe parking area, and a reliable crossing.",
+        "Un camión debe encontrar combustible, un área de estacionamiento segura y un cruce confiable."
+      ],
+      [
+        "This comparison explains a recurring transport problem.",
+        "Esta comparación explica un problema de transporte recurrente."
+      ],
+      [
+        "It does not make a modern highway identical to a particular ancient trail.",
+        "No hace una carretera moderna idéntica a un sendero antiguo en particular."
+      ],
+      [
+        "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+        "Los valles pueden canalizar el movimiento a través de muchos períodos sin preservar una ruta ininterrumpida a través de cada siglo."
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "La comparación histórica deja una lección práctica. Alcanzar una puerta de enlace solo es útil si la siguiente etapa funciona. Un camión moderno trae requisitos que una caravana nunca tuvo, desde las cargas sobre el eje hasta el suministro de combustible. Podemos seguir esos requisitos sin suponer que una ruta moderna simplemente repita una antigua. El suelo impone sus propias elecciones. Por delante, el terreno se eleva hacia Khunjerab. Nuestra carga se acerca a un cruce donde una parada de rutina exige más preparación, y donde un cambio en la política de operación puede alterar el calendario de todo un viaje.",
+    "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The historical comparison leaves a practical lesson.",
+        "La comparación histórica deja una lección práctica."
+      ],
+      [
+        "Reaching a gateway is useful only if the next stage works.",
+        "Alcanzar una puerta de enlace solo es útil si la siguiente etapa funciona."
+      ],
+      [
+        "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+        "Un camión moderno trae requisitos que una caravana nunca tuvo, desde las cargas sobre el eje hasta el suministro de combustible."
+      ],
+      [
+        "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+        "Podemos seguir esos requisitos sin suponer que una ruta moderna simplemente repita una antigua."
+      ],
+      [
+        "The ground imposes its own choices.",
+        "El suelo impone sus propias elecciones."
+      ],
+      [
+        "Ahead, the terrain rises towards Khunjerab.",
+        "Por delante, el terreno se eleva hacia Khunjerab."
+      ],
+      [
+        "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+        "Nuestra carga se acerca a un cruce donde una parada de rutina exige más preparación, y donde un cambio en la política de operación puede alterar el calendario de todo un viaje."
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "En Khunjerab, la carretera llega a un cruce fronterizo a casi cinco mil metros sobre el nivel del mar. La nieve y el suelo expuesto pueden ocupar la misma vista. Imagina salir de un vehículo estacionado aquí. El aire es fino, el viento llega a través de las laderas abiertas, y el valle cálido se siente muy lejos. Un camión ha llevado su carga a la cresta, pero la llegada a la frontera es solo una etapa. Los conductores, los vehículos, los documentos, los procedimientos aduaneros y el viaje posterior deben ajustarse a las condiciones de esta alta puerta.",
+    "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+        "En Khunjerab, la carretera llega a un cruce fronterizo a casi cinco mil metros sobre el nivel del mar."
+      ],
+      [
+        "Snow and exposed ground can occupy the same view.",
+        "La nieve y el suelo expuesto pueden ocupar la misma vista."
+      ],
+      [
+        "Imagine stepping outside a parked vehicle here.",
+        "Imagina salir de un vehículo estacionado aquí."
+      ],
+      [
+        "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+        "El aire es fino, el viento llega a través de las laderas abiertas, y el valle cálido se siente muy lejos."
+      ],
+      [
+        "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+        "Un camión ha llevado su carga a la cresta, pero la llegada a la frontera es solo una etapa."
+      ],
+      [
+        "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+        "Los conductores, los vehículos, los documentos, los procedimientos aduaneros y el viaje posterior deben ajustarse a las condiciones de esta alta puerta."
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Durante muchos años, el cierre de invierno fue una característica regular de este cruce. Para un conductor que planea un viaje, el calendario podría decidir si esta puerta estaba disponible. Un anuncio oficial cambió el panorama: a partir de diciembre de dos mil veinticuatro, Khunjerab iba a operar durante todo el año. La fecha importa. Distingue un arreglo estacional más antiguo de la nueva política de operación. Mantener una frontera disponible para el comercio invernal amplía lo que los planificadores de transporte pueden intentar. También aumenta la importancia de las personas y el equipo necesarios para apoyar el movimiento durante los meses fríos.",
+    "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "For many years, winter closure was a regular feature of this crossing.",
+        "Durante muchos años, el cierre de invierno fue una característica regular de este cruce."
+      ],
+      [
+        "For a driver planning a journey, the calendar could decide whether this gate was available.",
+        "Para un conductor que planea un viaje, el calendario podría decidir si esta puerta estaba disponible."
+      ],
+      [
+        "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
+        "Un anuncio oficial cambió el panorama: a partir de diciembre de dos mil veinticuatro, Khunjerab iba a operar durante todo el año."
+      ],
+      [
+        "The date matters.",
+        "La fecha importa."
+      ],
+      [
+        "It distinguishes an older seasonal arrangement from the newer operating policy.",
+        "Distingue un arreglo estacional más antiguo de la nueva política de operación."
+      ],
+      [
+        "Keeping a border available for winter trade expands what transport planners can attempt.",
+        "Mantener una frontera disponible para el comercio invernal amplía lo que los planificadores de transporte pueden intentar."
+      ],
+      [
+        "It also increases the importance of the people and equipment needed to support movement through the cold months.",
+        "También aumenta la importancia de las personas y el equipo necesarios para apoyar el movimiento durante los meses fríos."
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Un vehículo de limpieza de nieve le da a la póliza una forma física. Su cuchilla empuja el material lejos de la calzada, pero una sección despejada es solo una parte de la ruta. Los conductores todavía dependen de la visibilidad, los servicios disponibles y las decisiones tomadas en la carretera. La próxima nevada se convierte en la prueba. Mantener esta puerta disponible requiere trabajo recurrente, equipo y personas capaces de operar durante los meses fríos. Un anuncio crea una tarea que debe llevarse a cabo sobre el terreno.",
+    "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "A snow-clearing vehicle gives the policy a physical form.",
+        "Un vehículo de limpieza de nieve le da a la póliza una forma física."
+      ],
+      [
+        "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+        "Su cuchilla empuja el material lejos de la calzada, pero una sección despejada es solo una parte de la ruta."
+      ],
+      [
+        "Drivers still depend on visibility, available services, and decisions made along the road.",
+        "Los conductores todavía dependen de la visibilidad, los servicios disponibles y las decisiones tomadas en la carretera."
+      ],
+      [
+        "The next snowfall becomes the test.",
+        "La próxima nevada se convierte en la prueba."
+      ],
+      [
+        "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+        "Mantener esta puerta disponible requiere trabajo recurrente, equipo y personas capaces de operar durante los meses fríos."
+      ],
+      [
+        "An announcement creates a task that must be carried out on the ground.",
+        "Un anuncio crea una tarea que debe llevarse a cabo sobre el terreno."
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "La operación durante todo el año describe un compromiso administrativo y operativo. No puede garantizar el tráfico ininterrumpido a través de cada tormenta. Ese es el límite corto para mantener al lado del anuncio. Por debajo del pase, la tarea cambia de nuevo. La nieve da paso a las paredes empinadas del valle, y la carretera comienza a negociar el espacio entre la roca y el agua en movimiento. Pasar por encima de la cresta ha respondido a una pregunta. No ha respondido a la siguiente: ¿Dónde pueden los ingenieros colocar una carretera confiable cuando el valle no ofrece casi ningún espacio de repuesto?",
+    "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Year-round operation describes an administrative and operational commitment.",
+        "La operación durante todo el año describe un compromiso administrativo y operativo."
+      ],
+      [
+        "It cannot guarantee uninterrupted traffic through every storm.",
+        "No puede garantizar el tráfico ininterrumpido a través de cada tormenta."
+      ],
+      [
+        "That is the short limit to keep beside the announcement.",
+        "Ese es el límite corto para mantener al lado del anuncio."
+      ],
+      [
+        "Below the pass, the task changes again.",
+        "Por debajo del pase, la tarea cambia de nuevo."
+      ],
+      [
+        "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+        "La nieve da paso a las paredes empinadas del valle, y la carretera comienza a negociar el espacio entre la roca y el agua en movimiento."
+      ],
+      [
+        "Getting over the crest has answered one question.",
+        "Pasar por encima de la cresta ha respondido a una pregunta."
+      ],
+      [
+        "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+        "No ha respondido a la siguiente: ¿Dónde pueden los ingenieros colocar una carretera confiable cuando el valle no ofrece casi ningún espacio de repuesto?"
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Un río ocupa el fondo del valle. Escarpadas laderas ocupan sus lados. El camino debe encontrar una posición entre ellos. Desde un punto de vista alto, puede parecer un rasguño delgado a lo largo de la roca. A nivel de carretera, ese rasguño es una secuencia de decisiones sobre curvas, puentes, estructuras de retención y drenaje. Si lo alejas del río, es posible que tengas que cortar en la ladera. Si lo mueves hacia el río, podrías exponerlo a la erosión. Cada elección cambia el trabajo necesario para soportar la misma franja de pavimento.",
+    "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "A river occupies the bottom of the valley.",
+        "Un río ocupa el fondo del valle."
+      ],
+      [
+        "Steep slopes occupy its sides.",
+        "Escarpadas laderas ocupan sus lados."
+      ],
+      [
+        "The road must find a position between them.",
+        "El camino debe encontrar una posición entre ellos."
+      ],
+      [
+        "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+        "Desde un punto de vista alto, puede parecer un rasguño delgado a lo largo de la roca."
+      ],
+      [
+        "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+        "A nivel de carretera, ese rasguño es una secuencia de decisiones sobre curvas, puentes, estructuras de retención y drenaje."
+      ],
+      [
+        "Move it away from the river and you may have to cut into the slope.",
+        "Si lo alejas del río, es posible que tengas que cortar en la ladera."
+      ],
+      [
+        "Move it towards the river and you may expose it to erosion.",
+        "Si lo mueves hacia el río, podrías exponerlo a la erosión."
+      ],
+      [
+        "Each choice changes the work needed to support the same strip of pavement.",
+        "Cada elección cambia el trabajo necesario para soportar la misma franja de pavimento."
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Imagine una abertura de drenaje junto a un área de mantenimiento protegida. El agua pasa por debajo de la carretera en lugar de a través de su superficie. La lluvia y el agua de deshielo necesitan un lugar para ir; obstruir ese flujo puede dañar la estructura que soporta el tráfico. Una alcantarilla proporciona un paso controlado. Las pequeñas estructuras tienen grandes responsabilidades. A través de una larga carretera de montaña, su condición importa junto a los famosos túneles, incluso cuando nadie se detiene para fotografiarlos.",
+    "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Imagine a drainage opening beside a protected maintenance area.",
+        "Imagine una abertura de drenaje junto a un área de mantenimiento protegida."
+      ],
+      [
+        "Water passes beneath the road instead of across its surface.",
+        "El agua pasa por debajo de la carretera en lugar de a través de su superficie."
+      ],
+      [
+        "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+        "La lluvia y el agua de deshielo necesitan un lugar para ir; obstruir ese flujo puede dañar la estructura que soporta el tráfico."
+      ],
+      [
+        "A culvert provides a controlled passage.",
+        "Una alcantarilla proporciona un paso controlado."
+      ],
+      [
+        "Small structures carry large responsibilities.",
+        "Las pequeñas estructuras tienen grandes responsabilidades."
+      ],
+      [
+        "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+        "A través de una larga carretera de montaña, su condición importa junto a los famosos túneles, incluso cuando nadie se detiene para fotografiarlos."
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Ahora mira hacia arriba. La roca suelta puede llegar a la ruta desde arriba, mientras que un río puede atacar su soporte desde abajo. Los ingenieros estudian el terreno, eligen las alineaciones y usan medidas de protección adecuadas para ubicaciones particulares. Los equipos de mantenimiento inspeccionan, limpian y reparan. Un conductor experimenta el resultado como una carretera que está abierta, estrecha o temporalmente no disponible. El cliente del envío lo experimenta como una entrega que llega a tiempo o necesita un nuevo plan. Los procesos geológicos se convierten en parte de un calendario comercial a través de una cadena muy directa de consecuencias.",
+    "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Now look upwards.",
+        "Ahora mira hacia arriba."
+      ],
+      [
+        "Loose rock can reach the route from above, while a river can attack its support from below.",
+        "La roca suelta puede llegar a la ruta desde arriba, mientras que un río puede atacar su soporte desde abajo."
+      ],
+      [
+        "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+        "Los ingenieros estudian el terreno, eligen las alineaciones y usan medidas de protección adecuadas para ubicaciones particulares."
+      ],
+      [
+        "Maintenance crews inspect, clear, and repair.",
+        "Los equipos de mantenimiento inspeccionan, limpian y reparan."
+      ],
+      [
+        "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+        "Un conductor experimenta el resultado como una carretera que está abierta, estrecha o temporalmente no disponible."
+      ],
+      [
+        "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+        "El cliente del envío lo experimenta como una entrega que llega a tiempo o necesita un nuevo plan."
+      ],
+      [
+        "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+        "Los procesos geológicos se convierten en parte de un calendario comercial a través de una cadena muy directa de consecuencias."
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Ningún muro de contención o diseño de túnel resuelve todas las pendientes a lo largo de la carretera. Las condiciones específicas del suelo requieren evaluaciones específicas; las escenas aquí ilustran mecanismos en lugar de diseños certificados para un sitio real. El punto más amplio es visible sin pretender resolver esos diseños nosotros mismos. La construcción de la ruta crea una relación continua con el agua, la roca y el clima. En Attabad, los tres alteraron la ruta en una escala que la limpieza ordinaria no podía revertir. Eso nos lleva de vuelta al lago, y a cinco aberturas cortadas en la ladera de la montaña.",
+    "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "No single retaining wall or tunnel design resolves every slope along the highway.",
+        "Ningún muro de contención o diseño de túnel resuelve todas las pendientes a lo largo de la carretera."
+      ],
+      [
+        "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+        "Las condiciones específicas del suelo requieren evaluaciones específicas; las escenas aquí ilustran mecanismos en lugar de diseños certificados para un sitio real."
+      ],
+      [
+        "The broader point is visible without pretending to solve those designs ourselves.",
+        "El punto más amplio es visible sin pretender resolver esos diseños nosotros mismos."
+      ],
+      [
+        "Building the route creates a continuing relationship with water, rock, and weather.",
+        "La construcción de la ruta crea una relación continua con el agua, la roca y el clima."
+      ],
+      [
+        "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+        "En Attabad, los tres alteraron la ruta en una escala que la limpieza ordinaria no podía revertir."
+      ],
+      [
+        "That takes us back to the lake, and to five openings cut into the mountainside.",
+        "Eso nos lleva de vuelta al lago, y a cinco aberturas cortadas en la ladera de la montaña."
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "En septiembre, dos mil quince, veinticuatro kilómetros de carretera realineada restauraron la conexión de Attabad, incluidos cinco túneles. El lago permaneció. El camino encontró otro camino. Los ingenieros colocaron el tráfico en una nueva alineación a través de la ladera de la montaña junto a un valle cambiado por el desastre. Esa distinción explica el logro: adaptar la conexión al paisaje que ahora existía. Los principales corredores de transporte crecen a través de la reconstrucción y la nueva construcción.",
+    "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+        "En septiembre, dos mil quince, veinticuatro kilómetros de carretera realineada restauraron la conexión de Attabad, incluidos cinco túneles."
+      ],
+      [
+        "The lake remained.",
+        "El lago permaneció."
+      ],
+      [
+        "The road found another way.",
+        "El camino encontró otro camino."
+      ],
+      [
+        "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+        "Los ingenieros colocaron el tráfico en una nueva alineación a través de la ladera de la montaña junto a un valle cambiado por el desastre."
+      ],
+      [
+        "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+        "Esa distinción explica el logro: adaptar la conexión al paisaje que ahora existía."
+      ],
+      [
+        "Major transport corridors grow through rebuilding as well as new construction.",
+        "Los principales corredores de transporte crecen a través de la reconstrucción y la nueva construcción."
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Imagina entrar en uno de esos túneles en un vehículo en movimiento. La brillante luz del día se convierte en un interior iluminado. La ruta sostiene una línea a través de la roca, luego regresa a la orilla del lago abierto. Desde el exterior, el portal marca un encuentro entre dos ambientes. En el interior, un túnel de carretera requiere una abertura estable, drenaje, una calzada adecuada y disposiciones de operación apropiadas a su diseño. La superficie de conducción es solo la parte que el viajero toca. Gran parte de la ingeniería existe para mantener ese espacio utilizable disponible con el tiempo.",
+    "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Imagine entering one of those tunnels in a moving vehicle.",
+        "Imagina entrar en uno de esos túneles en un vehículo en movimiento."
+      ],
+      [
+        "Bright daylight becomes an illuminated interior.",
+        "La brillante luz del día se convierte en un interior iluminado."
+      ],
+      [
+        "The route holds a line through rock, then returns you to the open lake shore.",
+        "La ruta sostiene una línea a través de la roca, luego regresa a la orilla del lago abierto."
+      ],
+      [
+        "From outside, the portal marks a meeting between two environments.",
+        "Desde el exterior, el portal marca un encuentro entre dos ambientes."
+      ],
+      [
+        "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+        "En el interior, un túnel de carretera requiere una abertura estable, drenaje, una calzada adecuada y disposiciones de operación apropiadas a su diseño."
+      ],
+      [
+        "The driving surface is only the part the traveller touches.",
+        "La superficie de conducción es solo la parte que el viajero toca."
+      ],
+      [
+        "Much of the engineering exists to keep that usable space available over time.",
+        "Gran parte de la ingeniería existe para mantener ese espacio utilizable disponible con el tiempo."
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Un puente y un túnel también resuelven diferentes piezas de la alineación. Uno se extiende a través de una brecha; el otro pasa a través de una barrera. Entre ellos, secciones abiertas más cortas aún deben conectarse de manera segura con la carretera circundante. Piensa en armar una oración en la que cada palabra tiene que encontrarse con la siguiente en el lugar exacto. Un eslabón que falta rompe el significado. En una ruta de carga, una conexión perdida interrumpe el viaje. Es por eso que la restauración exitosa importa más allá de la longitud total de la roca excavada o el pavimento colocado.",
+    "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "A bridge and a tunnel also solve different pieces of the alignment.",
+        "Un puente y un túnel también resuelven diferentes piezas de la alineación."
+      ],
+      [
+        "One spans a gap; the other passes through a barrier.",
+        "Uno se extiende a través de una brecha; el otro pasa a través de una barrera."
+      ],
+      [
+        "Between them, shorter open sections must still connect safely to the surrounding road.",
+        "Entre ellos, secciones abiertas más cortas aún deben conectarse de manera segura con la carretera circundante."
+      ],
+      [
+        "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+        "Piensa en armar una oración en la que cada palabra tiene que encontrarse con la siguiente en el lugar exacto."
+      ],
+      [
+        "A missing link breaks the meaning.",
+        "Un eslabón que falta rompe el significado."
+      ],
+      [
+        "On a freight route, a missing connection breaks the journey.",
+        "En una ruta de carga, una conexión perdida interrumpe el viaje."
+      ],
+      [
+        "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+        "Es por eso que la restauración exitosa importa más allá de la longitud total de la roca excavada o el pavimento colocado."
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Los cinco túneles demuestran una respuesta completa en este lugar. Su existencia no convierte cada propuesta de corredor a largo plazo en una instalación completa. El Corredor Económico China-Pakistán reúne proyectos de diferentes edades, propósitos y estados de finalización. Una cuenta de sonido mantiene esas categorías visibles. Con el lago detrás de nuestro envío, la siguiente etapa se abre a un país más amplio. La carretera está a punto de encontrarse con una red cuya utilidad depende de mucho más que un paso dramático a través de las montañas.",
+    "source_sha256": "ee1d1e0c53a5cff4f27a1486111e5f195f8b0a58b6854477718b3c8fb78f9568",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The five tunnels demonstrate a completed response at this location.",
+        "Los cinco túneles demuestran una respuesta completa en este lugar."
+      ],
+      [
+        "Their existence does not turn every long-term corridor proposal into a completed facility.",
+        "Su existencia no convierte cada propuesta de corredor a largo plazo en una instalación completa."
+      ],
+      [
+        "The China–Pakistan Economic Corridor brings together projects of different ages, purposes, and states of completion.",
+        "El Corredor Económico China-Pakistán reúne proyectos de diferentes edades, propósitos y estados de finalización."
+      ],
+      [
+        "A sound account keeps those categories visible.",
+        "Una cuenta de sonido mantiene esas categorías visibles."
+      ],
+      [
+        "With the lake behind our shipment, the next stage opens into a wider country.",
+        "Con el lago detrás de nuestro envío, la siguiente etapa se abre a un país más amplio."
+      ],
+      [
+        "The road is about to meet a network whose usefulness depends on much more than one dramatic passage through the mountains.",
+        "La carretera está a punto de encontrarse con una red cuya utilidad depende de mucho más que un paso dramático a través de las montañas."
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "En las llanuras, la escala visual cambia. Las carreteras más anchas y los asentamientos más cercanos crean más conexiones de carga. Un proyecto de corredor terminado es la autopista Multan-Sukkur, que se encuentra en trescientos noventa y dos kilómetros. Otra es la mejora Havelian-Thakot más al norte. Estos son diferentes enlaces dentro de una red más grande. No hacen que cada envío siga un itinerario idéntico. La ruta elegida para una carga depende de su punto de partida, destino, conexiones disponibles y las condiciones que se aplican cuando viaja.",
+    "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "On the plains, the visual scale changes.",
+        "En las llanuras, la escala visual cambia."
+      ],
+      [
+        "Broader roads and closer settlements create more freight connections.",
+        "Las carreteras más anchas y los asentamientos más cercanos crean más conexiones de carga."
+      ],
+      [
+        "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+        "Un proyecto de corredor terminado es la autopista Multan-Sukkur, que se encuentra en trescientos noventa y dos kilómetros."
+      ],
+      [
+        "Another is the Havelian–Thakot improvement farther north.",
+        "Otra es la mejora Havelian-Thakot más al norte."
+      ],
+      [
+        "These are different links within a larger network.",
+        "Estos son diferentes enlaces dentro de una red más grande."
+      ],
+      [
+        "They do not make every shipment follow one identical itinerary.",
+        "No hacen que cada envío siga un itinerario idéntico."
+      ],
+      [
+        "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+        "La ruta elegida para una carga depende de su punto de partida, destino, conexiones disponibles y las condiciones que se aplican cuando viaja."
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Siga nuestro contenedor ilustrativo en un patio de carga seguro. Un trabajador comprueba la carga contra su papeleo mientras otro vehículo espera fuera del área de manejo. El envío puede necesitar almacenamiento, un remolque diferente o arreglos para su siguiente etapa. Estas son oportunidades para servicios y empleos, pero también consumen tiempo y dinero. Los patios confiables, las comunicaciones, el combustible y la energía ayudan a que la carretera funcione como parte de un sistema comercial. Una conexión pavimentada se vuelve más útil cuando los servicios de apoyo pueden mantenerse al día con los movimientos que atrae.",
+    "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Follow our illustrative container into a secure freight yard.",
+        "Siga nuestro contenedor ilustrativo en un patio de carga seguro."
+      ],
+      [
+        "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+        "Un trabajador comprueba la carga contra su papeleo mientras otro vehículo espera fuera del área de manejo."
+      ],
+      [
+        "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+        "El envío puede necesitar almacenamiento, un remolque diferente o arreglos para su siguiente etapa."
+      ],
+      [
+        "These are opportunities for services and jobs, but they also consume time and money.",
+        "Estas son oportunidades para servicios y empleos, pero también consumen tiempo y dinero."
+      ],
+      [
+        "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+        "Los patios confiables, las comunicaciones, el combustible y la energía ayudan a que la carretera funcione como parte de un sistema comercial."
+      ],
+      [
+        "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+        "Una conexión pavimentada se vuelve más útil cuando los servicios de apoyo pueden mantenerse al día con los movimientos que atrae."
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Los enlaces del corredor terminado también incluyen un proyecto de fibra óptica de ochocientos veinte kilómetros. Su carga es información: pedidos, horarios y documentos que viajan junto a bienes físicos a través de una conexión diferente. El transporte, las comunicaciones, la energía y la industria dependen entre sí. Los enlaces tienen que cooperar. Una fábrica necesita energía y clientes; un envío necesita arreglos en ambos extremos.",
+    "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+        "Los enlaces del corredor terminado también incluyen un proyecto de fibra óptica de ochocientos veinte kilómetros."
+      ],
+      [
+        "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+        "Su carga es información: pedidos, horarios y documentos que viajan junto a bienes físicos a través de una conexión diferente."
+      ],
+      [
+        "Transport, communications, energy, and industry depend on one another.",
+        "El transporte, las comunicaciones, la energía y la industria dependen entre sí."
+      ],
+      [
+        "The links have to cooperate.",
+        "Los enlaces tienen que cooperar."
+      ],
+      [
+        "A factory needs power and customers; a shipment needs arrangements at both ends.",
+        "Una fábrica necesita energía y clientes; un envío necesita arreglos en ambos extremos."
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "La lista oficial de proyectos también distingue los trabajos terminados de los proyectos aún en preparación. La mejora propuesta de la línea ferroviaria principal de Pakistán es una empresa separada, con una ruta específica dentro de Pakistán. No debe presentarse como un ferrocarril terminado a través de Khunjerab. Esa distinción evita que un mapa ambicioso se convierta silenciosamente en una afirmación sobre el servicio existente. Nuestro contenedor continúa hacia la costa utilizando los enlaces realmente disponibles para él. En la orilla del agua, otra distinción importante espera: tener un puerto y tener un servicio de transporte marítimo ocupado son logros diferentes.",
+    "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The official project list also distinguishes completed work from projects still in preparation.",
+        "La lista oficial de proyectos también distingue los trabajos terminados de los proyectos aún en preparación."
+      ],
+      [
+        "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+        "La mejora propuesta de la línea ferroviaria principal de Pakistán es una empresa separada, con una ruta específica dentro de Pakistán."
+      ],
+      [
+        "It should not be presented as a finished railway across Khunjerab.",
+        "No debe presentarse como un ferrocarril terminado a través de Khunjerab."
+      ],
+      [
+        "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+        "Esa distinción evita que un mapa ambicioso se convierta silenciosamente en una afirmación sobre el servicio existente."
+      ],
+      [
+        "Our container continues towards the coast using the links actually available to it.",
+        "Nuestro contenedor continúa hacia la costa utilizando los enlaces realmente disponibles para él."
+      ],
+      [
+        "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+        "En la orilla del agua, otra distinción importante espera: tener un puerto y tener un servicio de transporte marítimo ocupado son logros diferentes."
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "La autoridad portuaria de Gwadar enumera tres amarres de usos múltiples a lo largo de un muelle de unos seiscientos metros de largo. Imagina un barco acercándose desde el Mar Arábigo. Necesita un canal adecuado, suficiente agua debajo de él y espacio para girar y atracar. Su carga necesita entonces manipulación y transporte posterior. La costa ofrece una posición. El servicio debe ser construido, a través de equipos y personas que coordinan los movimientos de los buques reales y sus cargas.",
+    "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+        "La autoridad portuaria de Gwadar enumera tres amarres de usos múltiples a lo largo de un muelle de unos seiscientos metros de largo."
+      ],
+      [
+        "Imagine a ship approaching from the Arabian Sea.",
+        "Imagina un barco acercándose desde el Mar Arábigo."
+      ],
+      [
+        "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+        "Necesita un canal adecuado, suficiente agua debajo de él y espacio para girar y atracar."
+      ],
+      [
+        "Its cargo then needs handling and onward transport.",
+        "Su carga necesita entonces manipulación y transporte posterior."
+      ],
+      [
+        "The coastline supplies a position.",
+        "La costa ofrece una posición."
+      ],
+      [
+        "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+        "El servicio debe ser construido, a través de equipos y personas que coordinan los movimientos de los buques reales y sus cargas."
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Siga un contenedor a medida que llega a tierra. Un elevador lo coloca en un remolque de espera. El camión se dirige a la conexión portuaria en lugar de terminar su viaje en la grúa. La autopista East Bay Expressway de Gwadar, un enlace de diecinueve kilómetros inaugurado en junio de dos mil veintidós, conecta el puerto y la zona franca hacia la red de carreteras costeras. Aborda una cuestión práctica: ¿cómo se mueven las mercancías entre el puerto y las carreteras más allá de él? Incluso un largo corredor internacional puede depender de la calidad de su conexión local final.",
+    "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Follow a container as it reaches land.",
+        "Siga un contenedor a medida que llega a tierra."
+      ],
+      [
+        "A lift places it on a waiting trailer.",
+        "Un elevador lo coloca en un remolque de espera."
+      ],
+      [
+        "The truck heads for the port connection rather than ending its journey at the crane.",
+        "El camión se dirige a la conexión portuaria en lugar de terminar su viaje en la grúa."
+      ],
+      [
+        "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+        "La autopista East Bay Expressway de Gwadar, un enlace de diecinueve kilómetros inaugurado en junio de dos mil veintidós, conecta el puerto y la zona franca hacia la red de carreteras costeras."
+      ],
+      [
+        "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+        "Aborda una cuestión práctica: ¿cómo se mueven las mercancías entre el puerto y las carreteras más allá de él?"
+      ],
+      [
+        "Even a long international corridor can depend on the quality of its final local connection.",
+        "Incluso un largo corredor internacional puede depender de la calidad de su conexión local final."
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Luego aléjese de los contenedores a un grifo de agua ordinario. Gwadar es también un lugar donde la gente vive y trabaja. El abastecimiento de agua, la electricidad, la capacitación, el acceso y los efectos en los medios de vida existentes pertenecen a la misma cuenta que la nueva infraestructura. El registro oficial del corredor enumera una planta de desalinización inaugurada en diciembre de dos mil veintitrés, mientras que otros proyectos de agua aparecen en diferentes etapas. Nombrar una planta terminada es útil. Lo mismo es preguntarse si el suministro llega a las personas y los lugares de trabajo que lo necesitan, con la consistencia suficiente para sostener la vida diaria.",
+    "source_sha256": "c5637623b7a04deb2e39e2b5e3d6eb44a947f68a2ab7aa316ecd3377811573b6",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Then move away from the containers to an ordinary water tap.",
+        "Luego aléjese de los contenedores a un grifo de agua ordinario."
+      ],
+      [
+        "Gwadar is also a place where people live and work.",
+        "Gwadar es también un lugar donde la gente vive y trabaja."
+      ],
+      [
+        "Water supply, electricity, training, access, and the effects on existing livelihoods belong in the same account as new infrastructure.",
+        "El abastecimiento de agua, la electricidad, la capacitación, el acceso y los efectos en los medios de vida existentes pertenecen a la misma cuenta que la nueva infraestructura."
+      ],
+      [
+        "The official corridor record lists a desalination plant inaugurated in December two thousand twenty-three, while other water projects appear in different stages.",
+        "El registro oficial del corredor enumera una planta de desalinización inaugurada en diciembre de dos mil veintitrés, mientras que otros proyectos de agua aparecen en diferentes etapas."
+      ],
+      [
+        "Naming a completed plant is useful.",
+        "Nombrar una planta terminada es útil."
+      ],
+      [
+        "So is asking whether supply reaches the people and workplaces that need it, consistently enough to support daily life.",
+        "Lo mismo es preguntarse si el suministro llega a las personas y los lugares de trabajo que lo necesitan, con la consistencia suficiente para sostener la vida diaria."
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Un plan maestro representa un futuro previsto; una inauguración registra un hito particular; el servicio continuo requiere su propia evidencia. Estos deben permanecer separados al juzgar el puerto y la ciudad. El aeropuerto y la zona franca añaden más posibilidades, pero nuestro envío todavía necesita una conexión de envío que se adapte a su cliente. La grúa puede poner una caja en un muelle. No puede crear demanda por los contenidos. Después de las montañas y la carretera, el obstáculo más difícil que queda puede no tener ninguna forma dramática en absoluto. Puede ser un espacio vacío en un horario de navegación.",
+    "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+        "Un plan maestro representa un futuro previsto; una inauguración registra un hito particular; el servicio continuo requiere su propia evidencia."
+      ],
+      [
+        "These should remain separate when judging the port and city.",
+        "Estos deben permanecer separados al juzgar el puerto y la ciudad."
+      ],
+      [
+        "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+        "El aeropuerto y la zona franca añaden más posibilidades, pero nuestro envío todavía necesita una conexión de envío que se adapte a su cliente."
+      ],
+      [
+        "The crane can put a box on a quay.",
+        "La grúa puede poner una caja en un muelle."
+      ],
+      [
+        "It cannot create demand for the contents.",
+        "No puede crear demanda por los contenidos."
+      ],
+      [
+        "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+        "Después de las montañas y la carretera, el obstáculo más difícil que queda puede no tener ninguna forma dramática en absoluto."
+      ],
+      [
+        "It may be an empty space on a sailing schedule.",
+        "Puede ser un espacio vacío en un horario de navegación."
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Dos contenedores idénticos pueden tener economías de transporte muy diferentes. Uno lleva mercancías valiosas que pesan relativamente poco; otro sostiene un producto pesado y barato. Sus propietarios pueden elegir diferentes rutas desde la misma ciudad. La carga cambia la respuesta. Una fecha límite, una carga de retorno o un nuevo destino cambian de nuevo el cálculo. Un pasillo útil atrae a los clientes repetidamente. El éxito significa que suficientes empresas encuentran el servicio completo que vale la pena comprar, en lugar de un vehículo que completa el viaje.",
+    "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Two identical containers can have very different transport economics.",
+        "Dos contenedores idénticos pueden tener economías de transporte muy diferentes."
+      ],
+      [
+        "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+        "Uno lleva mercancías valiosas que pesan relativamente poco; otro sostiene un producto pesado y barato."
+      ],
+      [
+        "Their owners may choose different routes from the same city.",
+        "Sus propietarios pueden elegir diferentes rutas desde la misma ciudad."
+      ],
+      [
+        "The load changes the answer.",
+        "La carga cambia la respuesta."
+      ],
+      [
+        "A deadline, a return load, or a new destination changes the calculation again.",
+        "Una fecha límite, una carga de retorno o un nuevo destino cambian de nuevo el cálculo."
+      ],
+      [
+        "A useful corridor attracts customers repeatedly.",
+        "Un pasillo útil atrae a los clientes repetidamente."
+      ],
+      [
+        "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+        "El éxito significa que suficientes empresas encuentran el servicio completo que vale la pena comprar, en lugar de un vehículo que completa el viaje."
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Imagine un despachador comparando dos ofertas reales. Una ruta tiene una distancia más larga pero una conexión predecible. Otro parece más corto, pero incluye una espera incierta en un punto de transferencia. La opción más barata en el papel puede volverse cara si la carga pierde su próxima salida. El almacenamiento, la manipulación adicional y los retrasos en la fábrica receptora pueden cambiar el resultado. Este ejemplo no calcula un precio universal para el corredor. Explica qué preguntas debe hacer una comparación justa antes de declarar una ruta como la ganadora obvia.",
+    "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Imagine a dispatcher comparing two actual offers.",
+        "Imagine un despachador comparando dos ofertas reales."
+      ],
+      [
+        "One route has a longer distance but a predictable connection.",
+        "Una ruta tiene una distancia más larga pero una conexión predecible."
+      ],
+      [
+        "Another looks shorter but includes uncertain waiting at a transfer point.",
+        "Otro parece más corto, pero incluye una espera incierta en un punto de transferencia."
+      ],
+      [
+        "The cheaper choice on paper can become expensive if the load misses its next departure.",
+        "La opción más barata en el papel puede volverse cara si la carga pierde su próxima salida."
+      ],
+      [
+        "Storage, additional handling, and delays at the receiving factory can change the result.",
+        "El almacenamiento, la manipulación adicional y los retrasos en la fábrica receptora pueden cambiar el resultado."
+      ],
+      [
+        "This example does not calculate a universal price for the corridor.",
+        "Este ejemplo no calcula un precio universal para el corredor."
+      ],
+      [
+        "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+        "Explica qué preguntas debe hacer una comparación justa antes de declarar una ruta como la ganadora obvia."
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "El aceite hace que el problema de la incrustación sea especialmente claro. Un cisterna mueve una carga enorme. El envío de petróleo al interior por carretera implica vehículos, manipulación, almacenamiento y viajes por montaña. Una autopista por sí sola no proporciona el flujo continuo de una tubería construida específicamente. Por consiguiente, las reclamaciones relativas a un desvío marítimo deben identificar las instalaciones de transporte reales y su capacidad de funcionamiento. El corredor puede tener valor regional a través de comercios, servicios y conexiones particulares, mientras que la mayor parte de los movimientos marítimos distantes siguen dependiendo de otras rutas.",
+    "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Oil makes the scale problem especially clear.",
+        "El aceite hace que el problema de la incrustación sea especialmente claro."
+      ],
+      [
+        "A tanker moves an enormous load.",
+        "Un cisterna mueve una carga enorme."
+      ],
+      [
+        "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+        "El envío de petróleo al interior por carretera implica vehículos, manipulación, almacenamiento y viajes por montaña."
+      ],
+      [
+        "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+        "Una autopista por sí sola no proporciona el flujo continuo de una tubería construida específicamente."
+      ],
+      [
+        "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+        "Por consiguiente, las reclamaciones relativas a un desvío marítimo deben identificar las instalaciones de transporte reales y su capacidad de funcionamiento."
+      ],
+      [
+        "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+        "El corredor puede tener valor regional a través de comercios, servicios y conexiones particulares, mientras que la mayor parte de los movimientos marítimos distantes siguen dependiendo de otras rutas."
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Los ahorros específicos requieren puntos de partida, destinos, cargas, niveles de servicio y costos actuales comparables. Sin esas condiciones, un sorprendente par de distancias no puede decidir la respuesta para cada envío. Lo que el viaje físico establece es un conjunto de posibilidades y limitaciones vinculadas. La ingeniería ha abierto conexiones a través de terrenos difíciles. Los clientes todavía deben decidir cómo usarlos. Ahora podemos volver a la primera franja de camino bajo el agua y responder a la pregunta que nos trajo hasta aquí.",
+    "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
+        "Los ahorros específicos requieren puntos de partida, destinos, cargas, niveles de servicio y costos actuales comparables."
+      ],
+      [
+        "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
+        "Sin esas condiciones, un sorprendente par de distancias no puede decidir la respuesta para cada envío."
+      ],
+      [
+        "What the physical journey does establish is a set of linked possibilities and constraints.",
+        "Lo que el viaje físico establece es un conjunto de posibilidades y limitaciones vinculadas."
+      ],
+      [
+        "The engineering has opened connections through difficult terrain.",
+        "La ingeniería ha abierto conexiones a través de terrenos difíciles."
+      ],
+      [
+        "Customers must still decide how to use them.",
+        "Los clientes todavía deben decidir cómo usarlos."
+      ],
+      [
+        "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
+        "Ahora podemos volver a la primera franja de camino bajo el agua y responder a la pregunta que nos trajo hasta aquí."
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "La carretera ahogada en Attabad sigue siendo una imagen poderosa porque muestra una conexión que la geografía interrumpió. Por encima del lago, la ruta de reemplazo muestra lo que la ingeniería coordinada puede restaurar. Amplíe la vista a todo el viaje. Nuestro envío ha necesitado una carretera hacia el país alto, una frontera en funcionamiento, enlaces de valle utilizables, servicios a través de Pakistán, una conexión costera y arreglos en el puerto. Cada parte aporta algo que las otras no pueden aportar. La utilidad del corredor emerge del viaje completo, más que de la estructura más espectacular a lo largo de él.",
+    "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The drowned road at Attabad is still a powerful image because it shows a connection that geography interrupted.",
+        "La carretera ahogada en Attabad sigue siendo una imagen poderosa porque muestra una conexión que la geografía interrumpió."
+      ],
+      [
+        "Above the lake, the replacement route shows what coordinated engineering can restore.",
+        "Por encima del lago, la ruta de reemplazo muestra lo que la ingeniería coordinada puede restaurar."
+      ],
+      [
+        "Expand the view to the whole journey.",
+        "Amplíe la vista a todo el viaje."
+      ],
+      [
+        "Our shipment has needed a road into the high country, a functioning border, usable valley links, services across Pakistan, a coastal connection, and arrangements at the port.",
+        "Nuestro envío ha necesitado una carretera hacia el país alto, una frontera en funcionamiento, enlaces de valle utilizables, servicios a través de Pakistán, una conexión costera y arreglos en el puerto."
+      ],
+      [
+        "Each part contributes something the others cannot supply.",
+        "Cada parte aporta algo que las otras no pueden aportar."
+      ],
+      [
+        "The corridor's usefulness emerges from the complete journey, rather than from the most spectacular structure along it.",
+        "La utilidad del corredor emerge del viaje completo, más que de la estructura más espectacular a lo largo de él."
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Entonces, ¿por qué tomar una ruta a través de estas montañas hacia el océano? Porque ofrece otra dirección de acceso para lugares particulares y movimientos particulares, y porque los enlaces también pueden servir a comunidades y negocios a lo largo del camino. Si un envío se beneficia depende del servicio completo disponible para él. Los proyectos brindan oportunidades para construir ese servicio. No eliminan la necesidad de mantener la carretera, abastecer la ciudad, operar el cruce, manejar la carga o encontrar clientes dispuestos a regresar con el próximo pedido.",
+    "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "So why take a route through these mountains towards the ocean?",
+        "Entonces, ¿por qué tomar una ruta a través de estas montañas hacia el océano?"
+      ],
+      [
+        "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+        "Porque ofrece otra dirección de acceso para lugares particulares y movimientos particulares, y porque los enlaces también pueden servir a comunidades y negocios a lo largo del camino."
+      ],
+      [
+        "Whether a shipment benefits depends on the full service available to it.",
+        "Si un envío se beneficia depende del servicio completo disponible para él."
+      ],
+      [
+        "The projects provide opportunities to build that service.",
+        "Los proyectos brindan oportunidades para construir ese servicio."
+      ],
+      [
+        "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+        "No eliminan la necesidad de mantener la carretera, abastecer la ciudad, operar el cruce, manejar la carga o encontrar clientes dispuestos a regresar con el próximo pedido."
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Imagine que el conductor comprueba el mismo cierre al final de un largo día. La gran ruta se ha convertido en decisiones ordinarias: dónde parar, a quién contactar y cuándo continuar. Más al sur, otro trabajador prepara un amarre o controla el movimiento de un contenedor. Sus tareas deben cumplirse. La fiabilidad se construye a través de la repetición. Esto es lo que una ceremonia de apertura puede comenzar pero no puede terminar: hacer un viaje difícil lo suficientemente confiable como para que los extraños puedan organizar su trabajo en torno a él.",
+    "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "Imagine the driver checking the same fastening at the end of a long day.",
+        "Imagine que el conductor comprueba el mismo cierre al final de un largo día."
+      ],
+      [
+        "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+        "La gran ruta se ha convertido en decisiones ordinarias: dónde parar, a quién contactar y cuándo continuar."
+      ],
+      [
+        "Farther south, another worker prepares a berth or checks a container movement.",
+        "Más al sur, otro trabajador prepara un amarre o controla el movimiento de un contenedor."
+      ],
+      [
+        "Their tasks must meet.",
+        "Sus tareas deben cumplirse."
+      ],
+      [
+        "Reliability is built through repetition.",
+        "La fiabilidad se construye a través de la repetición."
+      ],
+      [
+        "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+        "Esto es lo que una ceremonia de apertura puede comenzar pero no puede terminar: hacer un viaje difícil lo suficientemente confiable como para que los extraños puedan organizar su trabajo en torno a él."
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "La evidencia respalda una importante conexión por carretera, un pasaje restaurado en Attabad, proyectos de corredores completados y un puerto con instalaciones reales. También muestra por qué la distancia por sí sola no puede establecer un reemplazo universal para el comercio marítimo. El éxito comercial debe ser demostrado a través del servicio continuo y la demanda repetida. A medida que el camión sale del túnel, el lago de color turquesa vuelve al lado de la carretera. La ingeniería ha hecho posible otro viaje. La pregunta más fuerte que queda es simple. ¿Qué viajes harán que esta conexión valga la pena mantener abierta?",
+    "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+    "provider": "MADLAD sentencewise revision fd0b557",
+    "editorial_reviewed": false,
+    "sentence_pairs": [
+      [
+        "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+        "La evidencia respalda una importante conexión por carretera, un pasaje restaurado en Attabad, proyectos de corredores completados y un puerto con instalaciones reales."
+      ],
+      [
+        "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+        "También muestra por qué la distancia por sí sola no puede establecer un reemplazo universal para el comercio marítimo."
+      ],
+      [
+        "Commercial success must be demonstrated through continuing service and repeat demand.",
+        "El éxito comercial debe ser demostrado a través del servicio continuo y la demanda repetida."
+      ],
+      [
+        "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+        "A medida que el camión sale del túnel, el lago de color turquesa vuelve al lado de la carretera."
+      ],
+      [
+        "Engineering has made another journey possible.",
+        "La ingeniería ha hecho posible otro viaje."
+      ],
+      [
+        "The strongest remaining question is simple.",
+        "La pregunta más fuerte que queda es simple."
+      ],
+      [
+        "Which journeys will make this connection worth keeping open?",
+        "¿Qué viajes harán que esta conexión valga la pena mantener abierta?"
+      ]
+    ]
+  }
+]

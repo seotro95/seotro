@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Un véhicule de déneigement donne à la police une forme physique. Sa lame pousse le matériau loin de la chaussée, mais une section dégagée n'est qu'une partie du parcours. Les conducteurs dépendent toujours de la visibilité, des services disponibles et des décisions prises sur la route. La prochaine chute de neige devient le test. Le maintien de cette porte exige des travaux récurrents, de l'équipement et du personnel capable de fonctionner pendant les mois froids. Une annonce crée une tâche qui doit être réalisée sur le terrain.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "Un véhicule de déneigement donne à la police une forme physique."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Sa lame pousse le matériau loin de la chaussée, mais une section dégagée n'est qu'une partie du parcours."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Les conducteurs dépendent toujours de la visibilité, des services disponibles et des décisions prises sur la route."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "La prochaine chute de neige devient le test."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Le maintien de cette porte exige des travaux récurrents, de l'équipement et du personnel capable de fonctionner pendant les mois froids."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Une annonce crée une tâche qui doit être réalisée sur le terrain."
+    ]
+  ]
+}

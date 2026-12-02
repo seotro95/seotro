@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Un ponte e un tunnel risolvono anche diversi pezzi dell'allineamento. Uno attraversa una lacuna, l'altro attraversa una barriera. Tra di loro, le sezioni aperte più corte devono comunque collegarsi in modo sicuro alla strada circostante. Pensa di assemblare una frase in cui ogni parola deve incontrare quella successiva esattamente al posto giusto. Un anello mancante rompe il significato. Su una rotta merci, un collegamento mancante interrompe il viaggio. Ecco perché la riuscita del restauro è importante al di là della lunghezza totale della roccia scavata o del pavimento posato.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Un ponte e un tunnel risolvono anche diversi pezzi dell'allineamento."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Uno attraversa una lacuna, l'altro attraversa una barriera."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Tra di loro, le sezioni aperte più corte devono comunque collegarsi in modo sicuro alla strada circostante."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Pensa di assemblare una frase in cui ogni parola deve incontrare quella successiva esattamente al posto giusto."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Un anello mancante rompe il significato."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Su una rotta merci, un collegamento mancante interrompe il viaggio."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Ecco perché la riuscita del restauro è importante al di là della lunghezza totale della roccia scavata o del pavimento posato."
+    ]
+  ]
+}

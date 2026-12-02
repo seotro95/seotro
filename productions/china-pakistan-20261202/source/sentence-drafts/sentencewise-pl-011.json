@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Umieść drewniane siodełko obok mocowania przyczepy. Oba obiekty odpowiadają na pytanie: w jaki sposób ładunek pozostaje przymocowany podczas poruszania się nośnika? Teraz poszerz widok. Karawana musi znaleźć swoje następne miejsce zatrzymania. Ciężarówka musi znaleźć paliwo, bezpieczny parking i niezawodne przejście. To porównanie wyjaśnia powtarzający się problem transportowy. To nie czyni współczesnej autostrady identyczną z konkretnym starożytnym szlakiem. Doliny mogą kierować ruchem w wielu okresach bez zachowania jednej nieprzerwanej trasy przez każde stulecie.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Umieść drewniane siodełko obok mocowania przyczepy."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Oba obiekty odpowiadają na pytanie: w jaki sposób ładunek pozostaje przymocowany podczas poruszania się nośnika?"
+    ],
+    [
+      "Now widen the view.",
+      "Teraz poszerz widok."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Karawana musi znaleźć swoje następne miejsce zatrzymania."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Ciężarówka musi znaleźć paliwo, bezpieczny parking i niezawodne przejście."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "To porównanie wyjaśnia powtarzający się problem transportowy."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "To nie czyni współczesnej autostrady identyczną z konkretnym starożytnym szlakiem."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Doliny mogą kierować ruchem w wielu okresach bez zachowania jednej nieprzerwanej trasy przez każde stulecie."
+    ]
+  ]
+}

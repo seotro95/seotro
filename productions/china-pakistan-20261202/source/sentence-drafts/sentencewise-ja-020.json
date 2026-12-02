@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "高速道路に沿ったすべての斜面を解決するための単一の補強壁やトンネル設計はない。 特定の地盤条件は特定の評価を必要とする。 これらの設計を自分たちで解決するふりをせずに，より広い点が見える。 ルートの構築は水，岩石，天候との継続的な関係を作り出す。 アッタバードで、3人は通常のクリアランスが逆転できない規模で経路を変更した。 湖に戻り 山の斜面に 5つの開口部がある",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "高速道路に沿ったすべての斜面を解決するための単一の補強壁やトンネル設計はない。"
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "特定の地盤条件は特定の評価を必要とする。"
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "これらの設計を自分たちで解決するふりをせずに，より広い点が見える。"
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "ルートの構築は水，岩石，天候との継続的な関係を作り出す。"
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "アッタバードで、3人は通常のクリアランスが逆転できない規模で経路を変更した。"
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "湖に戻り 山の斜面に 5つの開口部がある"
+    ]
+  ]
+}

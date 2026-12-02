@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "På slettene endres den visuelle skalaen. Bredere veier og tettere bebyggelse skaper flere godsforbindelser. Et ferdigstilt korridorprosjekt er motorveien Multan–Sukkur, oppført på tre hundre og nittito kilometer. En annen er Havelian-Thakot-forbedringen lenger nord. Dette er forskjellige lenker innenfor et større nettverk. De sørger ikke for at alle forsendelser følger en identisk rute. Ruten som velges for en last, avhenger av startpunktet, destinasjonen, tilgjengelige forbindelser og forholdene som gjelder når den reiser.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "På slettene endres den visuelle skalaen."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Bredere veier og tettere bebyggelse skaper flere godsforbindelser."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Et ferdigstilt korridorprosjekt er motorveien Multan–Sukkur, oppført på tre hundre og nittito kilometer."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "En annen er Havelian-Thakot-forbedringen lenger nord."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Dette er forskjellige lenker innenfor et større nettverk."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "De sørger ikke for at alle forsendelser følger en identisk rute."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Ruten som velges for en last, avhenger av startpunktet, destinasjonen, tilgjengelige forbindelser og forholdene som gjelder når den reiser."
+    ]
+  ]
+}

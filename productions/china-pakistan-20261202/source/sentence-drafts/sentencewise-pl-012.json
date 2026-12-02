@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Porównanie historyczne pozostawia praktyczną lekcję. Dotarcie do bramy jest przydatne tylko wtedy, gdy następny etap działa. Nowoczesny samochód ciężarowy stawia wymagania, których przyczepa kempingowa nigdy nie miała, od obciążeń osi po zaopatrzenie w paliwo. Możemy podążać za tymi wymaganiami, nie zakładając, że nowoczesna trasa po prostu powtarza starożytną. Ziemia narzuca swoje własne wybory. Naprzód, teren wznosi się w kierunku Khunjerab. Nasz ładunek zbliża się do przeprawy, gdzie rutynowy przystanek wymaga większego przygotowania, a zmiana polityki operacyjnej może zmienić harmonogram całej podróży.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "Porównanie historyczne pozostawia praktyczną lekcję."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Dotarcie do bramy jest przydatne tylko wtedy, gdy następny etap działa."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Nowoczesny samochód ciężarowy stawia wymagania, których przyczepa kempingowa nigdy nie miała, od obciążeń osi po zaopatrzenie w paliwo."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Możemy podążać za tymi wymaganiami, nie zakładając, że nowoczesna trasa po prostu powtarza starożytną."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "Ziemia narzuca swoje własne wybory."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "Naprzód, teren wznosi się w kierunku Khunjerab."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Nasz ładunek zbliża się do przeprawy, gdzie rutynowy przystanek wymaga większego przygotowania, a zmiana polityki operacyjnej może zmienić harmonogram całej podróży."
+    ]
+  ]
+}

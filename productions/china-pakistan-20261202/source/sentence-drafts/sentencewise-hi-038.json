@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "तो क्यों समुद्र की ओर इन पहाड़ों के माध्यम से एक रास्ता ले? क्योंकि यह विशेष स्थानों और विशेष आंदोलनों के लिए पहुंच की एक और दिशा प्रदान करता है, और क्योंकि लिंक भी मार्ग पर समुदायों और व्यवसायों की सेवा कर सकते हैं। इसका लाभ यह है कि इसका उपयोग सभी प्रकार की सेवाओं के लिए किया जा सकता है। ये परियोजनाएं इस सेवा का निर्माण करने के अवसर प्रदान करती हैं। वे सड़क को बनाए रखने, शहर को आपूर्ति करने, क्रॉसिंग को संचालित करने, माल को संभालने या अगले आदेश के साथ लौटने के लिए तैयार ग्राहकों को ढूंढने की आवश्यकता को दूर नहीं करते हैं।",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "तो क्यों समुद्र की ओर इन पहाड़ों के माध्यम से एक रास्ता ले?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "क्योंकि यह विशेष स्थानों और विशेष आंदोलनों के लिए पहुंच की एक और दिशा प्रदान करता है, और क्योंकि लिंक भी मार्ग पर समुदायों और व्यवसायों की सेवा कर सकते हैं।"
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "इसका लाभ यह है कि इसका उपयोग सभी प्रकार की सेवाओं के लिए किया जा सकता है।"
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "ये परियोजनाएं इस सेवा का निर्माण करने के अवसर प्रदान करती हैं।"
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "वे सड़क को बनाए रखने, शहर को आपूर्ति करने, क्रॉसिंग को संचालित करने, माल को संभालने या अगले आदेश के साथ लौटने के लिए तैयार ग्राहकों को ढूंढने की आवश्यकता को दूर नहीं करते हैं।"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "एक ट्रेलर फिक्सिंग के पास एक लकड़ी की पैक सीट रखो. दोनों वस्तुएँ एक प्रश्न का उत्तर देती हैं: जब वाहक चल रहा होता है तो भार कैसे जुड़ा रहता है? अब दृश्य का विस्तार करें. एक कैरेबियन अपने अगले ठहरने का स्थान ढूंढना होगा। एक ट्रक को ईंधन, एक सुरक्षित पार्किंग क्षेत्र और एक विश्वसनीय क्रॉसिंग मिलना चाहिए। यह तुलना एक बार फिर से परिवहन की समस्या को स्पष्ट करती है। यह एक आधुनिक राजमार्ग को एक विशिष्ट प्राचीन पथ के समान नहीं बनाता है। घाटियाँ हर सदी के दौरान एक अखंड मार्ग को संरक्षित किए बिना कई अवधियों में आंदोलन को चैनल कर सकती हैं।",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "एक ट्रेलर फिक्सिंग के पास एक लकड़ी की पैक सीट रखो."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "दोनों वस्तुएँ एक प्रश्न का उत्तर देती हैं: जब वाहक चल रहा होता है तो भार कैसे जुड़ा रहता है?"
+    ],
+    [
+      "Now widen the view.",
+      "अब दृश्य का विस्तार करें."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "एक कैरेबियन अपने अगले ठहरने का स्थान ढूंढना होगा।"
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "एक ट्रक को ईंधन, एक सुरक्षित पार्किंग क्षेत्र और एक विश्वसनीय क्रॉसिंग मिलना चाहिए।"
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "यह तुलना एक बार फिर से परिवहन की समस्या को स्पष्ट करती है।"
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "यह एक आधुनिक राजमार्ग को एक विशिष्ट प्राचीन पथ के समान नहीं बनाता है।"
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "घाटियाँ हर सदी के दौरान एक अखंड मार्ग को संरक्षित किए बिना कई अवधियों में आंदोलन को चैनल कर सकती हैं।"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "트레일러 고정 옆에 나무 팩 안장을 넣어. 이 두 개체는 질문에 대한 답변을 제공합니다: 캐리어가 이동하는 동안 하중이 어떻게 고정되어 있습니까? 이제 보기를 넓히세요. 카라반은 다음 목적지를 찾아야 합니다. 트럭은 연료, 안전한 주차 공간, 신뢰할 수있는 교차로를 찾아야합니다. 이 비교는 반복적인 교통 문제를 설명한다. 현대의 고속도로는 특정한 고대의 길과 동일한 것이 아니다. 계곡은 각 세기에 걸쳐 하나의 끊임없는 경로를 보존하지 않고 여러 시기에 걸쳐 움직일 수 있다.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "트레일러 고정 옆에 나무 팩 안장을 넣어."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "이 두 개체는 질문에 대한 답변을 제공합니다: 캐리어가 이동하는 동안 하중이 어떻게 고정되어 있습니까?"
+    ],
+    [
+      "Now widen the view.",
+      "이제 보기를 넓히세요."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "카라반은 다음 목적지를 찾아야 합니다."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "트럭은 연료, 안전한 주차 공간, 신뢰할 수있는 교차로를 찾아야합니다."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "이 비교는 반복적인 교통 문제를 설명한다."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "현대의 고속도로는 특정한 고대의 길과 동일한 것이 아니다."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "계곡은 각 세기에 걸쳐 하나의 끊임없는 경로를 보존하지 않고 여러 시기에 걸쳐 움직일 수 있다."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Maintenant, placez une commande réelle à l'intérieur de ce conteneur. Peut-être le client a besoin de pièces fabriquées par une semaine particulière. La question pertinente devient le coût complet livré: transport, manutention, paperasserie, stockage, assurance, et les conséquences du retard. La distance est une entrée dans ce calcul. La fiabilité peut changer la réponse. Une route peut être précieuse pour certaines expéditions chinoises occidentales sans devenir le meilleur choix pour les marchandises fabriquées à côté d'un port chinois oriental. L'usine de départ et le client récepteur appartiennent à la même image que la route.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Maintenant, placez une commande réelle à l'intérieur de ce conteneur."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Peut-être le client a besoin de pièces fabriquées par une semaine particulière."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "La question pertinente devient le coût complet livré: transport, manutention, paperasserie, stockage, assurance, et les conséquences du retard."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "La distance est une entrée dans ce calcul."
+    ],
+    [
+      "Reliability may change the answer.",
+      "La fiabilité peut changer la réponse."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Une route peut être précieuse pour certaines expéditions chinoises occidentales sans devenir le meilleur choix pour les marchandises fabriquées à côté d'un port chinois oriental."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "L'usine de départ et le client récepteur appartiennent à la même image que la route."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Żaden pojedynczy mur oporowy lub tunel nie rozwiązuje każdego zbocza wzdłuż autostrady. Specyficzne warunki gruntowe wymagają specjalnych ocen; sceny tutaj ilustrują mechanizmy, a nie certyfikowane projekty dla prawdziwego miejsca. Szerszy punkt jest widoczny bez udawania, że sami rozwiązujemy te projekty. Budowa trasy tworzy ciągłą relację z wodą, skałami i pogodą. W Attabadzie wszyscy trzej zmienili trasę na taką skalę, że zwykłe oczyszczenie nie mogło tego odwrócić. To prowadzi nas z powrotem do jeziora i do pięciu otworów wyciętych w zboczu góry.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Żaden pojedynczy mur oporowy lub tunel nie rozwiązuje każdego zbocza wzdłuż autostrady."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Specyficzne warunki gruntowe wymagają specjalnych ocen; sceny tutaj ilustrują mechanizmy, a nie certyfikowane projekty dla prawdziwego miejsca."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "Szerszy punkt jest widoczny bez udawania, że sami rozwiązujemy te projekty."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "Budowa trasy tworzy ciągłą relację z wodą, skałami i pogodą."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "W Attabadzie wszyscy trzej zmienili trasę na taką skalę, że zwykłe oczyszczenie nie mogło tego odwrócić."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "To prowadzi nas z powrotem do jeziora i do pięciu otworów wyciętych w zboczu góry."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "La costa oriental de China tiene extensos puertos marítimos. Sus regiones occidentales se enfrentan a una geografía diferente. Un envío desde Kashgar debe llegar a una puerta de entrada oceánica u otra red terrestre hacia su cliente. Gwadar ofrece una posible dirección en la costa del Mar Arábigo de Pakistán. Pero sigue la línea hacia el sur. Cruza una frontera, sube un paso elevado, discurre por valles estrechos, atraviesa Pakistán y llega a un puerto. Cada cambio introduce otro problema operativo.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "La costa oriental de China tiene extensos puertos marítimos."
+    ],
+    [
+      "Its western regions face different geography.",
+      "Sus regiones occidentales se enfrentan a una geografía diferente."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "Un envío desde Kashgar debe llegar a una puerta de entrada oceánica u otra red terrestre hacia su cliente."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar ofrece una posible dirección en la costa del Mar Arábigo de Pakistán."
+    ],
+    [
+      "But follow the line south.",
+      "Pero sigue la línea hacia el sur."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Cruza una frontera, sube un paso elevado, discurre por valles estrechos, atraviesa Pakistán y llega a un puerto."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Cada cambio introduce otro problema operativo."
+    ]
+  ]
+}

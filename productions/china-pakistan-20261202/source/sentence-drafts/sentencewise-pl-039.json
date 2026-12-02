@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Wyobraź sobie, że kierowca sprawdza to samo mocowanie pod koniec długiego dnia. Wielka trasa stała się zwykłymi decyzjami: gdzie się zatrzymać, z kim się skontaktować i kiedy kontynuować. Dalej na południe inny pracownik przygotowuje miejsce do cumowania lub sprawdza ruch kontenera. Ich zadania muszą się spotkać. Niezawodność buduje się poprzez powtarzanie. To jest to, co ceremonia otwarcia może rozpocząć, ale nie może zakończyć: uczynić trudną podróż wystarczająco niezawodną, aby obcy mogli zorganizować wokół niej swoją pracę.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Wyobraź sobie, że kierowca sprawdza to samo mocowanie pod koniec długiego dnia."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "Wielka trasa stała się zwykłymi decyzjami: gdzie się zatrzymać, z kim się skontaktować i kiedy kontynuować."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Dalej na południe inny pracownik przygotowuje miejsce do cumowania lub sprawdza ruch kontenera."
+    ],
+    [
+      "Their tasks must meet.",
+      "Ich zadania muszą się spotkać."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Niezawodność buduje się poprzez powtarzanie."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "To jest to, co ceremonia otwarcia może rozpocząć, ale nie może zakończyć: uczynić trudną podróż wystarczająco niezawodną, aby obcy mogli zorganizować wokół niej swoją pracę."
+    ]
+  ]
+}

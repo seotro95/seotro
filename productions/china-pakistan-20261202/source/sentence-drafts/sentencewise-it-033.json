@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Due container identici possono avere economie di trasporto molto diverse. Uno trasporta merci di valore che pesano relativamente poco; un altro contiene un prodotto pesante e poco costoso. I loro proprietari possono scegliere percorsi diversi dalla stessa città. Il carico cambia la risposta. Una scadenza, un carico di ritorno o una nuova destinazione cambiano nuovamente il calcolo. Un corridoio utile attira ripetutamente i clienti. Il successo significa che un numero sufficiente di aziende trova il servizio completo che vale la pena acquistare, piuttosto che un veicolo che completa il viaggio.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Due container identici possono avere economie di trasporto molto diverse."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Uno trasporta merci di valore che pesano relativamente poco; un altro contiene un prodotto pesante e poco costoso."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "I loro proprietari possono scegliere percorsi diversi dalla stessa città."
+    ],
+    [
+      "The load changes the answer.",
+      "Il carico cambia la risposta."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Una scadenza, un carico di ritorno o una nuova destinazione cambiano nuovamente il calcolo."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Un corridoio utile attira ripetutamente i clienti."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Il successo significa che un numero sufficiente di aziende trova il servizio completo che vale la pena acquistare, piuttosto che un veicolo che completa il viaggio."
+    ]
+  ]
+}

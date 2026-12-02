@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "We wrześniu dwa tysiące piętnaście, dwadzieścia cztery kilometry wyrównanej drogi przywróciło połączenie Attabad, w tym pięć tuneli. Jezioro pozostało. Droga znalazła inną drogę. Inżynierowie ułożyli ruch na nowej linii przez zbocze góry obok doliny zmienionej przez katastrofę. To rozróżnienie wyjaśnia osiągnięcie: dostosowanie połączenia do istniejącego teraz krajobrazu. Główne korytarze transportowe rozwijają się zarówno poprzez przebudowę, jak i nową budowę.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "We wrześniu dwa tysiące piętnaście, dwadzieścia cztery kilometry wyrównanej drogi przywróciło połączenie Attabad, w tym pięć tuneli."
+    ],
+    [
+      "The lake remained.",
+      "Jezioro pozostało."
+    ],
+    [
+      "The road found another way.",
+      "Droga znalazła inną drogę."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Inżynierowie ułożyli ruch na nowej linii przez zbocze góry obok doliny zmienionej przez katastrofę."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "To rozróżnienie wyjaśnia osiągnięcie: dostosowanie połączenia do istniejącego teraz krajobrazu."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "Główne korytarze transportowe rozwijają się zarówno poprzez przebudowę, jak i nową budowę."
+    ]
+  ]
+}

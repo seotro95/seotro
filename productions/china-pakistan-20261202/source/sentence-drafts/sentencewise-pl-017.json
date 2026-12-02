@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Rzeka zajmuje dno doliny. Strome zbocza zajmują jej boki. Droga musi znaleźć pozycję pomiędzy nimi. Z wysokiego punktu widzenia może się wydawać, że jest to cienkie zadrapania wzdłuż skały. Na poziomie drogi to zarysowanie jest sekwencją decyzji dotyczących zakrętów, mostów, konstrukcji oporowych i odwadniania. Przesuń go z dala od rzeki i może trzeba będzie wyciąć w zboczu. Przesuń ją w kierunku rzeki, a możesz narazić ją na erozję. Każdy wybór zmienia pracę potrzebną do podtrzymania tego samego pasma nawierzchni.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Rzeka zajmuje dno doliny."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Strome zbocza zajmują jej boki."
+    ],
+    [
+      "The road must find a position between them.",
+      "Droga musi znaleźć pozycję pomiędzy nimi."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Z wysokiego punktu widzenia może się wydawać, że jest to cienkie zadrapania wzdłuż skały."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "Na poziomie drogi to zarysowanie jest sekwencją decyzji dotyczących zakrętów, mostów, konstrukcji oporowych i odwadniania."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Przesuń go z dala od rzeki i może trzeba będzie wyciąć w zboczu."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Przesuń ją w kierunku rzeki, a możesz narazić ją na erozję."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Każdy wybór zmienia pracę potrzebną do podtrzymania tego samego pasma nawierzchni."
+    ]
+  ]
+}

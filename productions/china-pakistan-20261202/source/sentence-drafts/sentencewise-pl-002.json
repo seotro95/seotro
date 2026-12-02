@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Czwartego stycznia, dwa tysiące dziesięć, osunięcie ziemi zablokowało rzekę Hunza. Woda zgromadziła się za skałą i pochłonęła odcinki autostrady Karakoram, odcinając ważne połączenie między Pakistanem a Chinami. Usuwanie gruzu nigdy by nie wystarczyło. Sama droga była pod wodą. Inżynierowie w końcu przywrócili połączenie z nowym wyrównaniem, które obejmowało pięć tuneli. Oto pierwsza niespodzianka: dotarcie do morza zależy od przetrwania jeziora wysoko w górach. Dolina stała się przeszkodą, a zastępca będzie musiał znaleźć inną drogę przez nią.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "Czwartego stycznia, dwa tysiące dziesięć, osunięcie ziemi zablokowało rzekę Hunza."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "Woda zgromadziła się za skałą i pochłonęła odcinki autostrady Karakoram, odcinając ważne połączenie między Pakistanem a Chinami."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Usuwanie gruzu nigdy by nie wystarczyło."
+    ],
+    [
+      "The road itself was under water.",
+      "Sama droga była pod wodą."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Inżynierowie w końcu przywrócili połączenie z nowym wyrównaniem, które obejmowało pięć tuneli."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Oto pierwsza niespodzianka: dotarcie do morza zależy od przetrwania jeziora wysoko w górach."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "Dolina stała się przeszkodą, a zastępca będzie musiał znaleźć inną drogę przez nią."
+    ]
+  ]
+}

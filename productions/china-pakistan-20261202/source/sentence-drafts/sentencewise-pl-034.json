@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Wyobraź sobie dyspozytora porównującego dwie rzeczywiste oferty. Jedna trasa ma dłuższy dystans, ale przewidywalne połączenie. Inny wygląda na krótszy, ale obejmuje niepewne oczekiwanie w punkcie przesiadki. Tańszy wybór na papierze może stać się drogi, jeśli ładunek przegapi swój następny odjazd. Przechowywanie, dodatkowa obsługa i opóźnienia w fabryce odbiorczej mogą zmienić wynik. Ten przykład nie oblicza uniwersalnej ceny dla korytarza. Wyjaśnia, jakie pytania uczciwe porównanie musi zadać przed ogłoszeniem jednej trasy oczywistym zwycięzcą.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Wyobraź sobie dyspozytora porównującego dwie rzeczywiste oferty."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Jedna trasa ma dłuższy dystans, ale przewidywalne połączenie."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Inny wygląda na krótszy, ale obejmuje niepewne oczekiwanie w punkcie przesiadki."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Tańszy wybór na papierze może stać się drogi, jeśli ładunek przegapi swój następny odjazd."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Przechowywanie, dodatkowa obsługa i opóźnienia w fabryce odbiorczej mogą zmienić wynik."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Ten przykład nie oblicza uniwersalnej ceny dla korytarza."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Wyjaśnia, jakie pytania uczciwe porównanie musi zadać przed ogłoszeniem jednej trasy oczywistym zwycięzcą."
+    ]
+  ]
+}

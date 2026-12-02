@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Två identiska containrar kan ha mycket olika transportekonomi. En bär värdefulla varor som väger relativt lite, en annan håller en tung, billig produkt. Deras ägare kan välja olika rutter från samma stad. Belastningen ändrar svaret. En deadline, en returlast eller en ny destination ändrar beräkningen igen. En användbar korridor lockar kunder upprepade gånger. Framgång innebär att tillräckligt många företag anser att den kompletta tjänsten är värd att köpa, snarare än att ett fordon slutför resan.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Två identiska containrar kan ha mycket olika transportekonomi."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "En bär värdefulla varor som väger relativt lite, en annan håller en tung, billig produkt."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Deras ägare kan välja olika rutter från samma stad."
+    ],
+    [
+      "The load changes the answer.",
+      "Belastningen ändrar svaret."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "En deadline, en returlast eller en ny destination ändrar beräkningen igen."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "En användbar korridor lockar kunder upprepade gånger."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Framgång innebär att tillräckligt många företag anser att den kompletta tjänsten är värd att köpa, snarare än att ett fordon slutför resan."
+    ]
+  ]
+}

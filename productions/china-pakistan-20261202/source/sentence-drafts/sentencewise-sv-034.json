@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Tänk dig en avsändare som jämför två faktiska erbjudanden. En rutt har ett längre avstånd men en förutsägbar anslutning. En annan ser kortare ut men inkluderar osäker väntan vid en omstigningsplats. Det billigare valet på papperet kan bli dyrt om lasten missar sin nästa avgång. Lagring, ytterligare hantering och förseningar på den mottagande fabriken kan ändra resultatet. Detta exempel beräknar inte ett universellt pris för korridoren. Den förklarar vilka frågor en rättvis jämförelse måste ställa innan man förklarar en rutt som den självklara vinnaren.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Tänk dig en avsändare som jämför två faktiska erbjudanden."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "En rutt har ett längre avstånd men en förutsägbar anslutning."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "En annan ser kortare ut men inkluderar osäker väntan vid en omstigningsplats."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Det billigare valet på papperet kan bli dyrt om lasten missar sin nästa avgång."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Lagring, ytterligare hantering och förseningar på den mottagande fabriken kan ändra resultatet."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Detta exempel beräknar inte ett universellt pris för korridoren."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Den förklarar vilka frågor en rättvis jämförelse måste ställa innan man förklarar en rutt som den självklara vinnaren."
+    ]
+  ]
+}

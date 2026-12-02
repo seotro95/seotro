@@ -1,0 +1,35 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Följ vår illustrativa container till en säker godsgård. En operatör kontrollerar lasten mot dess pappersarbete medan ett annat fordon väntar utanför hanteringsområdet. Sändningen kan behöva lagring, en annan släpvagn eller arrangemang för nästa etapp. Det är möjligheter till tjänster och arbetstillfällen, men det kostar också tid och pengar. Tillförlitliga anläggningar, kommunikationer, bränsle och kraft hjälper vägen att fungera som en del av ett kommersiellt system. En asfalterad förbindelse blir mer användbar när de stödjande tjänsterna kan hålla jämna steg med de rörelser den drar till sig.",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow our illustrative container into a secure freight yard.",
+      "Följ vår illustrativa container till en säker godsgård."
+    ],
+    [
+      "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+      "En operatör kontrollerar lasten mot dess pappersarbete medan ett annat fordon väntar utanför hanteringsområdet."
+    ],
+    [
+      "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+      "Sändningen kan behöva lagring, en annan släpvagn eller arrangemang för nästa etapp."
+    ],
+    [
+      "These are opportunities for services and jobs, but they also consume time and money.",
+      "Det är möjligheter till tjänster och arbetstillfällen, men det kostar också tid och pengar."
+    ],
+    [
+      "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+      "Tillförlitliga anläggningar, kommunikationer, bränsle och kraft hjälper vägen att fungera som en del av ett kommersiellt system."
+    ],
+    [
+      "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+      "En asfalterad förbindelse blir mer användbar när de stödjande tjänsterna kan hålla jämna steg med de rörelser den drar till sig."
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "यह नदी घाटी के नीचे बहती है। इसके किनारों पर हरे-भरे पेड़ हैं। इनके बीच में एक द्वार है। इसकी एक विशेषता यह भी है कि यह चट्टान के किनारे एक छोटी सी चोटी के रूप में दिखाई देती है। सड़क स्तर पर, यह स्कैच मोड़ों, पुलों, संरक्षित संरचनाओं और जल निकासी के बारे में निर्णयों की एक श्रृंखला है। यह नदी से दूर ले जाएं और आप ढलान में कटौती करनी पड़ सकती है. इसे नदी की ओर ले जाओ और आप इसे क्षरण के लिए खुला कर सकते हैं. प्रत्येक विकल्प एक ही पक्की सड़क की पट्टी के समर्थन के लिए आवश्यक कार्य को बदलता है।",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "यह नदी घाटी के नीचे बहती है।"
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "इसके किनारों पर हरे-भरे पेड़ हैं।"
+    ],
+    [
+      "The road must find a position between them.",
+      "इनके बीच में एक द्वार है।"
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "इसकी एक विशेषता यह भी है कि यह चट्टान के किनारे एक छोटी सी चोटी के रूप में दिखाई देती है।"
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "सड़क स्तर पर, यह स्कैच मोड़ों, पुलों, संरक्षित संरचनाओं और जल निकासी के बारे में निर्णयों की एक श्रृंखला है।"
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "यह नदी से दूर ले जाएं और आप ढलान में कटौती करनी पड़ सकती है."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "इसे नदी की ओर ले जाओ और आप इसे क्षरण के लिए खुला कर सकते हैं."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "प्रत्येक विकल्प एक ही पक्की सड़क की पट्टी के समर्थन के लिए आवश्यक कार्य को बदलता है।"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Generální plán popisuje zamýšlenou budoucnost; inaugurace zaznamenává určitý milník; pokračující služba vyžaduje svůj vlastní důkaz. Ty by měly zůstat odděleny při posuzování přístavu a města. Letiště a svobodná zóna přidávají další možnosti, ale naše zásilka stále potřebuje přepravní spojení, které vyhovuje jejímu zákazníkovi. Jeřáb může umístit krabici na nábřeží. Nemůže vytvářet poptávku po obsahu. Po horách a dálnici, nejtěžší zbývající překážka nemusí mít žádný dramatický tvar vůbec. Může se jednat o prázdné místo v plavebním řádu.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "Generální plán popisuje zamýšlenou budoucnost; inaugurace zaznamenává určitý milník; pokračující služba vyžaduje svůj vlastní důkaz."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Ty by měly zůstat odděleny při posuzování přístavu a města."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "Letiště a svobodná zóna přidávají další možnosti, ale naše zásilka stále potřebuje přepravní spojení, které vyhovuje jejímu zákazníkovi."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "Jeřáb může umístit krabici na nábřeží."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Nemůže vytvářet poptávku po obsahu."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Po horách a dálnici, nejtěžší zbývající překážka nemusí mít žádný dramatický tvar vůbec."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Může se jednat o prázdné místo v plavebním řádu."
+    ]
+  ]
+}

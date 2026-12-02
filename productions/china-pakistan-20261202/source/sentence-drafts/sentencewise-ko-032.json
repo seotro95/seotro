@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "주요 계획은 의도된 미래를 묘사하며, 취임식은 특정한 이정표를 기록하며, 계속되는 봉사는 그 자체의 증거를 요구한다. 이들은 항구와 도시를 판단할 때 별도로 유지되어야합니다. 공항과 자유 무역 지대는 더 많은 가능성을 추가하지만, 우리의 발송물은 여전히 고객에게 맞는 운송 연결이 필요합니다. 크레인은 부두에 상자를 놓을 수 있습니다. 그것은 내용에 대한 수요를 만들 수 없습니다. 산과 고속도로 이후, 가장 어려운 남은 장애물은 전혀 극적인 모양이 없을 수 있습니다. 그것은 항해 일정에 빈 공간이 될 수 있습니다.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "주요 계획은 의도된 미래를 묘사하며, 취임식은 특정한 이정표를 기록하며, 계속되는 봉사는 그 자체의 증거를 요구한다."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "이들은 항구와 도시를 판단할 때 별도로 유지되어야합니다."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "공항과 자유 무역 지대는 더 많은 가능성을 추가하지만, 우리의 발송물은 여전히 고객에게 맞는 운송 연결이 필요합니다."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "크레인은 부두에 상자를 놓을 수 있습니다."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "그것은 내용에 대한 수요를 만들 수 없습니다."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "산과 고속도로 이후, 가장 어려운 남은 장애물은 전혀 극적인 모양이 없을 수 있습니다."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "그것은 항해 일정에 빈 공간이 될 수 있습니다."
+    ]
+  ]
+}

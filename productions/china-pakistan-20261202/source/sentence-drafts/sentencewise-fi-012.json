@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Historiallinen vertailu jättää käytännön oppitunnin. Yhdyskäytävän saavuttaminen on hyödyllistä vain, jos seuraava vaihe toimii. Nykyaikainen kuorma-auto asettaa vaatimuksia, joita matkailuautolla ei ole koskaan ollut, aina akselikuormista polttoaineen syöttöihin. Voimme noudattaa näitä vaatimuksia olettamatta, että nykyaikainen reitti vain toistaa muinaista reittiä. Maaperä määrää omat valintansa. Edessä maasto nousee kohti Khunjerabia. Rahtimme lähestyy rajanylityspaikkaa, jossa rutiininomainen pysähdys vaatii enemmän valmistelua ja jossa toimintapolitiikan muutos voi muuttaa koko matkan aikataulua.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "Historiallinen vertailu jättää käytännön oppitunnin."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Yhdyskäytävän saavuttaminen on hyödyllistä vain, jos seuraava vaihe toimii."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Nykyaikainen kuorma-auto asettaa vaatimuksia, joita matkailuautolla ei ole koskaan ollut, aina akselikuormista polttoaineen syöttöihin."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Voimme noudattaa näitä vaatimuksia olettamatta, että nykyaikainen reitti vain toistaa muinaista reittiä."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "Maaperä määrää omat valintansa."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "Edessä maasto nousee kohti Khunjerabia."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Rahtimme lähestyy rajanylityspaikkaa, jossa rutiininomainen pysähdys vaatii enemmän valmistelua ja jossa toimintapolitiikan muutos voi muuttaa koko matkan aikataulua."
+    ]
+  ]
+}

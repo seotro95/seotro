@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En remsa av svart väg försvinner under turkost vatten. Varför skulle en motorväg till havet sluta på botten av en sjö? Detta är Attabad, i norra Pakistan. Bortom vattnet kör lastbilarna nu in i tunnlar som skärs genom bergssluttningen. Följ en sändning från västra Kina till Arabiska havet, och en större fråga dyker upp. Vad krävs för att göra denna bergsväg användbar, dag efter dag? Svaret börjar med en flod som plötsligt slutade röra sig.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "En remsa av svart väg försvinner under turkost vatten."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "Varför skulle en motorväg till havet sluta på botten av en sjö?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "Detta är Attabad, i norra Pakistan."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "Bortom vattnet kör lastbilarna nu in i tunnlar som skärs genom bergssluttningen."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "Följ en sändning från västra Kina till Arabiska havet, och en större fråga dyker upp."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "Vad krävs för att göra denna bergsväg användbar, dag efter dag?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "Svaret börjar med en flod som plötsligt slutade röra sig."
+    ]
+  ]
+}

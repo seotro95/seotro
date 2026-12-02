@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "コンテナ船は何千もの鋼製箱を運んでいる。 同じ貨物を道路で運ぶと，それは膨大な数の別々の旅となる。 海上では，繁忙な航路も狭い航路に遭遇する。 マレー半島とスマトラ島の間にあるマラッカ海峡は，インド洋と太平洋を結んでいる。 その位置は中東と東アジアの間の貿易に重要である。 このボトルネックは地球規模の影響をもたらす。 代替ルートを利用可能にするには，距離だけでなく，耐久性の問題が生じる。",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "コンテナ船は何千もの鋼製箱を運んでいる。"
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "同じ貨物を道路で運ぶと，それは膨大な数の別々の旅となる。"
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "海上では，繁忙な航路も狭い航路に遭遇する。"
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "マレー半島とスマトラ島の間にあるマラッカ海峡は，インド洋と太平洋を結んでいる。"
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "その位置は中東と東アジアの間の貿易に重要である。"
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "このボトルネックは地球規模の影響をもたらす。"
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "代替ルートを利用可能にするには，距離だけでなく，耐久性の問題が生じる。"
+    ]
+  ]
+}

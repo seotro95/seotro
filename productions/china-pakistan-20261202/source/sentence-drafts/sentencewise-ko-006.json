@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "중국의 동부 해안에는 광범위한 항구가 있다. 서부 지역은 다양한 지리에 직면하고 있습니다. 카슈가르에서 발송되는 화물은 해양 게이트웨이 또는 다른 육상 네트워크를 통해 고객에게 도달해야 합니다. 구아다르는 파키스탄의 아라비아 해 연안에서 가능한 방향을 제시한다. 그러나 남쪽 선을 따르세요. 국경을 넘고, 높은 고개를 올라가고, 좁은 계곡을 지나고, 파키스탄을 가로질러 항구에 도착합니다. 각각의 변화는 다른 운영 문제를 소개합니다.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "중국의 동부 해안에는 광범위한 항구가 있다."
+    ],
+    [
+      "Its western regions face different geography.",
+      "서부 지역은 다양한 지리에 직면하고 있습니다."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "카슈가르에서 발송되는 화물은 해양 게이트웨이 또는 다른 육상 네트워크를 통해 고객에게 도달해야 합니다."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "구아다르는 파키스탄의 아라비아 해 연안에서 가능한 방향을 제시한다."
+    ],
+    [
+      "But follow the line south.",
+      "그러나 남쪽 선을 따르세요."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "국경을 넘고, 높은 고개를 올라가고, 좁은 계곡을 지나고, 파키스탄을 가로질러 항구에 도착합니다."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "각각의 변화는 다른 운영 문제를 소개합니다."
+    ]
+  ]
+}

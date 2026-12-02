@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Ningún muro de contención o diseño de túnel resuelve todas las pendientes a lo largo de la carretera. Las condiciones específicas del suelo requieren evaluaciones específicas; las escenas aquí ilustran mecanismos en lugar de diseños certificados para un sitio real. El punto más amplio es visible sin pretender resolver esos diseños nosotros mismos. La construcción de la ruta crea una relación continua con el agua, la roca y el clima. En Attabad, los tres alteraron la ruta en una escala que la limpieza ordinaria no podía revertir. Eso nos lleva de vuelta al lago, y a cinco aberturas cortadas en la ladera de la montaña.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Ningún muro de contención o diseño de túnel resuelve todas las pendientes a lo largo de la carretera."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Las condiciones específicas del suelo requieren evaluaciones específicas; las escenas aquí ilustran mecanismos en lugar de diseños certificados para un sitio real."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "El punto más amplio es visible sin pretender resolver esos diseños nosotros mismos."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "La construcción de la ruta crea una relación continua con el agua, la roca y el clima."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "En Attabad, los tres alteraron la ruta en una escala que la limpieza ordinaria no podía revertir."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "Eso nos lleva de vuelta al lago, y a cinco aberturas cortadas en la ladera de la montaña."
+    ]
+  ]
+}

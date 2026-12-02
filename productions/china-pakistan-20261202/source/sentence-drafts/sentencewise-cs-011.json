@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Umístěte dřevěné sedlo vedle upevnění přívěsu. Oba objekty odpovídají na otázku: jak zůstane náklad připevněn, zatímco se nosič pohybuje? Nyní rozšiřte pohled. Karavana musí najít své další zastávkové místo. Nákladní vůz musí najít palivo, bezpečné parkovací místo a spolehlivý přechod. Toto srovnání vysvětluje opakující se dopravní problém. Nedělá z moderní dálnice totéž, co z určité starověké stezky. Údolí mohou usměrňovat pohyb napříč mnoha obdobími, aniž by zachovala jednu nepřerušenou trasu v každém století.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Umístěte dřevěné sedlo vedle upevnění přívěsu."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Oba objekty odpovídají na otázku: jak zůstane náklad připevněn, zatímco se nosič pohybuje?"
+    ],
+    [
+      "Now widen the view.",
+      "Nyní rozšiřte pohled."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Karavana musí najít své další zastávkové místo."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Nákladní vůz musí najít palivo, bezpečné parkovací místo a spolehlivý přechod."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Toto srovnání vysvětluje opakující se dopravní problém."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Nedělá z moderní dálnice totéž, co z určité starověké stezky."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Údolí mohou usměrňovat pohyb napříč mnoha obdobími, aniž by zachovala jednu nepřerušenou trasu v každém století."
+    ]
+  ]
+}

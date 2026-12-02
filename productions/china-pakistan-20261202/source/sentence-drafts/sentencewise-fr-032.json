@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Un plan directeur dépeint un avenir prévu; une inauguration enregistre un jalon particulier; le service continu exige sa propre preuve. Ceux-ci devraient rester séparés lors du jugement du port et de la ville. L'aéroport et la zone franche ajoutent d'autres possibilités, mais notre expédition a encore besoin d'une connexion maritime qui convient à son client. La grue peut mettre une boîte sur un quai. Il ne peut pas créer de demande pour le contenu. Après les montagnes et l'autoroute, l'obstacle le plus difficile qui reste n'a peut-être pas de forme dramatique du tout. Il peut s'agir d'un espace vide sur un horaire de navigation.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "Un plan directeur dépeint un avenir prévu; une inauguration enregistre un jalon particulier; le service continu exige sa propre preuve."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Ceux-ci devraient rester séparés lors du jugement du port et de la ville."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "L'aéroport et la zone franche ajoutent d'autres possibilités, mais notre expédition a encore besoin d'une connexion maritime qui convient à son client."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "La grue peut mettre une boîte sur un quai."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Il ne peut pas créer de demande pour le contenu."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Après les montagnes et l'autoroute, l'obstacle le plus difficile qui reste n'a peut-être pas de forme dramatique du tout."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Il peut s'agir d'un espace vide sur un horaire de navigation."
+    ]
+  ]
+}

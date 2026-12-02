@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Allora perché intraprendere un percorso attraverso queste montagne verso l'oceano? Perché offre un’altra direzione di accesso per luoghi particolari e movimenti particolari, e perché i collegamenti possono servire anche comunità e imprese lungo il percorso. Il beneficio di una spedizione dipende dal servizio completo a sua disposizione. I progetti offrono opportunità per costruire questo servizio. Non eliminano la necessità di mantenere la strada, rifornire la città, gestire l'attraversamento, gestire il carico o trovare clienti disposti a tornare con il prossimo ordine.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "Allora perché intraprendere un percorso attraverso queste montagne verso l'oceano?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "Perché offre un’altra direzione di accesso per luoghi particolari e movimenti particolari, e perché i collegamenti possono servire anche comunità e imprese lungo il percorso."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "Il beneficio di una spedizione dipende dal servizio completo a sua disposizione."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "I progetti offrono opportunità per costruire questo servizio."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "Non eliminano la necessità di mantenere la strada, rifornire la città, gestire l'attraversamento, gestire il carico o trovare clienti disposti a tornare con il prossimo ordine."
+    ]
+  ]
+}

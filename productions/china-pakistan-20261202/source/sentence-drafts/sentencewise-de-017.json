@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Ein Fluss nimmt den Boden des Tals ein. Steile Hänge besetzen seine Seiten. Die Straße muss eine Position dazwischen finden. Von einem hohen Aussichtspunkt aus kann es wie ein dünner Kratzer am Felsen erscheinen. Auf Straßenniveau ist dieser Kratzer eine Abfolge von Entscheidungen über Kurven, Brücken, Stützstrukturen und Entwässerung. Bewegen Sie es weg vom Fluss und Sie müssen möglicherweise in den Hang schneiden. Bewegen Sie es in Richtung Fluss und Sie können es der Erosion aussetzen. Jede Auswahl ändert die Arbeit, die erforderlich ist, um denselben Pflasterstreifen zu stützen.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Ein Fluss nimmt den Boden des Tals ein."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Steile Hänge besetzen seine Seiten."
+    ],
+    [
+      "The road must find a position between them.",
+      "Die Straße muss eine Position dazwischen finden."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Von einem hohen Aussichtspunkt aus kann es wie ein dünner Kratzer am Felsen erscheinen."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "Auf Straßenniveau ist dieser Kratzer eine Abfolge von Entscheidungen über Kurven, Brücken, Stützstrukturen und Entwässerung."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Bewegen Sie es weg vom Fluss und Sie müssen möglicherweise in den Hang schneiden."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Bewegen Sie es in Richtung Fluss und Sie können es der Erosion aussetzen."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Jede Auswahl ändert die Arbeit, die erforderlich ist, um denselben Pflasterstreifen zu stützen."
+    ]
+  ]
+}

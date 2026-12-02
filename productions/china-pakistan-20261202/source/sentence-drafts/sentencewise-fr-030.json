@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Suivez un conteneur lorsqu'il atteint la terre. Un ascenseur le place sur une remorque en attente. Le camion se dirige vers la connexion portuaire plutôt que de terminer son trajet à la grue. L'autoroute East Bay de Gwadar, une liaison de dix-neuf kilomètres inaugurée en juin deux mille vingt-deux, relie le port et la zone franche vers le réseau routier côtier. Il aborde une question pratique : comment les marchandises se déplacent-elles entre le port et les routes au-delà? Même un long corridor international peut dépendre de la qualité de sa connexion locale finale.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Suivez un conteneur lorsqu'il atteint la terre."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "Un ascenseur le place sur une remorque en attente."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "Le camion se dirige vers la connexion portuaire plutôt que de terminer son trajet à la grue."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "L'autoroute East Bay de Gwadar, une liaison de dix-neuf kilomètres inaugurée en juin deux mille vingt-deux, relie le port et la zone franche vers le réseau routier côtier."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Il aborde une question pratique : comment les marchandises se déplacent-elles entre le port et les routes au-delà?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "Même un long corridor international peut dépendre de la qualité de sa connexion locale finale."
+    ]
+  ]
+}

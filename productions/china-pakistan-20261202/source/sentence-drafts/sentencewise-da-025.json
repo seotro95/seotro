@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "På sletterne ændres den visuelle skala. Bredere veje og tættere bebyggelser skaber flere godsforbindelser. Et afsluttet korridorprojekt er Multan-Sukkur motorvejen, som er 392 km lang. En anden er Havelian-Thakot-forbedringen længere mod nord. Det er forskellige led i et større netværk. De sørger ikke for, at alle forsendelser følger en identisk rute. Den valgte rute for en last afhænger af dens udgangspunkt, destination, tilgængelige forbindelser og de betingelser, der gælder, når den rejser.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "På sletterne ændres den visuelle skala."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Bredere veje og tættere bebyggelser skaber flere godsforbindelser."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Et afsluttet korridorprojekt er Multan-Sukkur motorvejen, som er 392 km lang."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "En anden er Havelian-Thakot-forbedringen længere mod nord."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Det er forskellige led i et større netværk."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "De sørger ikke for, at alle forsendelser følger en identisk rute."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Den valgte rute for en last afhænger af dens udgangspunkt, destination, tilgængelige forbindelser og de betingelser, der gælder, når den rejser."
+    ]
+  ]
+}

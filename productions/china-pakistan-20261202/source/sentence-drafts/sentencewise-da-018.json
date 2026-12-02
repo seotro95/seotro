@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Forestil dig en afløbsåbning ved siden af et beskyttet vedligeholdelsesområde. Vand passerer under vejen i stedet for over dens overflade. Regn og smeltevand har brug for et sted at komme hen, og hvis strømmen blokeres, kan det beskadige den struktur, der bærer trafikken. En kulvert giver en kontrolleret passage. Små strukturer bærer stort ansvar. På tværs af en lang bjergvej er deres tilstand vigtig ved siden af de berømte tunneller, selv når ingen stopper for at fotografere dem.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Forestil dig en afløbsåbning ved siden af et beskyttet vedligeholdelsesområde."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "Vand passerer under vejen i stedet for over dens overflade."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "Regn og smeltevand har brug for et sted at komme hen, og hvis strømmen blokeres, kan det beskadige den struktur, der bærer trafikken."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "En kulvert giver en kontrolleret passage."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Små strukturer bærer stort ansvar."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "På tværs af en lang bjergvej er deres tilstand vigtig ved siden af de berømte tunneller, selv når ingen stopper for at fotografere dem."
+    ]
+  ]
+}

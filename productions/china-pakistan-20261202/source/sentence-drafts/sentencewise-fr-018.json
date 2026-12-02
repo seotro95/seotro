@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imaginez une ouverture de drainage à côté d’une zone de maintenance protégée. L'eau passe sous la route au lieu de traverser sa surface. La pluie et l'eau de fonte ont besoin d'un endroit où aller; obstruer ce flux peut endommager la structure qui supporte la circulation. Un ponceau permet un passage contrôlé. Les petites structures portent de grandes responsabilités. De l’autre côté d’une longue route de montagne, leur état compte à côté des fameux tunnels, même quand personne ne s’arrête pour les photographier.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Imaginez une ouverture de drainage à côté d’une zone de maintenance protégée."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "L'eau passe sous la route au lieu de traverser sa surface."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "La pluie et l'eau de fonte ont besoin d'un endroit où aller; obstruer ce flux peut endommager la structure qui supporte la circulation."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "Un ponceau permet un passage contrôlé."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Les petites structures portent de grandes responsabilités."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "De l’autre côté d’une longue route de montagne, leur état compte à côté des fameux tunnels, même quand personne ne s’arrête pour les photographier."
+    ]
+  ]
+}

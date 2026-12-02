@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Um plano mestre retrata um futuro pretendido; uma inauguração registra um marco particular; o serviço contínuo requer sua própria evidência. Estes devem permanecer separados ao julgar o porto e a cidade. O aeroporto e a zona franca acrescentam mais possibilidades, mas a nossa expedição ainda precisa de uma ligação de transporte que se adapte ao seu cliente. O guindaste pode colocar uma caixa em um cais. Não pode criar a procura para os conteúdos. Depois das montanhas e da rodovia, o obstáculo mais difícil pode não ter nenhuma forma dramática. Pode ser um espaço vazio em um horário de navegação.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "Um plano mestre retrata um futuro pretendido; uma inauguração registra um marco particular; o serviço contínuo requer sua própria evidência."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Estes devem permanecer separados ao julgar o porto e a cidade."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "O aeroporto e a zona franca acrescentam mais possibilidades, mas a nossa expedição ainda precisa de uma ligação de transporte que se adapte ao seu cliente."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "O guindaste pode colocar uma caixa em um cais."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Não pode criar a procura para os conteúdos."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Depois das montanhas e da rodovia, o obstáculo mais difícil pode não ter nenhuma forma dramática."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Pode ser um espaço vazio em um horário de navegação."
+    ]
+  ]
+}

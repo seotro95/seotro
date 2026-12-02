@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Katso nyt ylöspäin. Löysä kivi voi saavuttaa reitin ylhäältä, kun taas joki voi hyökätä sen tukeen alhaalta. Insinöörit tutkivat maaperää, valitsevat kohdistukset ja käyttävät tietyille paikoille sopivia suojatoimenpiteitä. Huoltohenkilöstö tarkastaa, puhdistaa ja korjaa. Kuljettaja kokee tämän seurauksena, että tie on avoin, kapea tai tilapäisesti estetty. Lähetysasiakas kokee sen toimituksena, joka saapuu ajoissa tai tarvitsee uuden suunnitelman. Geologisista prosesseista tulee osa kaupallista aikataulua hyvin suoran seurausten ketjun kautta.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Katso nyt ylöspäin."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Löysä kivi voi saavuttaa reitin ylhäältä, kun taas joki voi hyökätä sen tukeen alhaalta."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Insinöörit tutkivat maaperää, valitsevat kohdistukset ja käyttävät tietyille paikoille sopivia suojatoimenpiteitä."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Huoltohenkilöstö tarkastaa, puhdistaa ja korjaa."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "Kuljettaja kokee tämän seurauksena, että tie on avoin, kapea tai tilapäisesti estetty."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Lähetysasiakas kokee sen toimituksena, joka saapuu ajoissa tai tarvitsee uuden suunnitelman."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Geologisista prosesseista tulee osa kaupallista aikataulua hyvin suoran seurausten ketjun kautta."
+    ]
+  ]
+}

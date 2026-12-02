@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "एक काले रंग की पट्टी टर्की के पानी के नीचे गायब हो जाती है। क्यों महासागर के लिए एक राजमार्ग एक झील के तल पर समाप्त हो जाएगा? यह उत्तरी पाकिस्तान में अताबाद है। इसके अलावा, ट्रक अब पहाड़ी के किनारे से कटने वाली सुरंगों में प्रवेश करते हैं। पश्चिमी चीन से अरब सागर तक एक शिपिंग का अनुसरण करें, और एक बड़ा सवाल प्रकट होता है। इस पहाड़ी मार्ग को दिन-प्रतिदिन उपयोगी बनाने के लिए क्या करना पड़ता है? उत्तर एक नदी के साथ शुरू होता है जो अचानक चलना बंद कर देती है।",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "एक काले रंग की पट्टी टर्की के पानी के नीचे गायब हो जाती है।"
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "क्यों महासागर के लिए एक राजमार्ग एक झील के तल पर समाप्त हो जाएगा?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "यह उत्तरी पाकिस्तान में अताबाद है।"
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "इसके अलावा, ट्रक अब पहाड़ी के किनारे से कटने वाली सुरंगों में प्रवेश करते हैं।"
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "पश्चिमी चीन से अरब सागर तक एक शिपिंग का अनुसरण करें, और एक बड़ा सवाल प्रकट होता है।"
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "इस पहाड़ी मार्ग को दिन-प्रतिदिन उपयोगी बनाने के लिए क्या करना पड़ता है?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "उत्तर एक नदी के साथ शुरू होता है जो अचानक चलना बंद कर देती है।"
+    ]
+  ]
+}

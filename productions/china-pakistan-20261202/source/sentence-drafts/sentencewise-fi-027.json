@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Valmistuneisiin käytäväyhteyksiin kuuluu myös kahdeksansataa kaksikymmentä kilometriä pitkä kuituoptinen hanke. Sen lasti on tietoa: tilaukset, aikataulut ja asiakirjat kulkevat fyysisten tavaroiden rinnalla eri yhteyden kautta. Liikenne, viestintä, energia ja teollisuus ovat riippuvaisia toisistaan. Linkkien on tehtävä yhteistyötä. Tehdas tarvitsee voimaa ja asiakkaita; lähetys tarvitsee järjestelyjä molemmissa päissä.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "Valmistuneisiin käytäväyhteyksiin kuuluu myös kahdeksansataa kaksikymmentä kilometriä pitkä kuituoptinen hanke."
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "Sen lasti on tietoa: tilaukset, aikataulut ja asiakirjat kulkevat fyysisten tavaroiden rinnalla eri yhteyden kautta."
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "Liikenne, viestintä, energia ja teollisuus ovat riippuvaisia toisistaan."
+    ],
+    [
+      "The links have to cooperate.",
+      "Linkkien on tehtävä yhteistyötä."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "Tehdas tarvitsee voimaa ja asiakkaita; lähetys tarvitsee järjestelyjä molemmissa päissä."
+    ]
+  ]
+}

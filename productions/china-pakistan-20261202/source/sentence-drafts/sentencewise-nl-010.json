@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "In zuidelijke richting leidt de weg naar Tashkurgan en het hoge land bij de grens met Pakistan. Nederzettingen, weilanden, bleke hellingen en sneeuwtoppen vervangen het idee van een lege ruimte tussen twee punten. Ook oudere reizigers moesten werkbare doorgangen door deze landschappen vinden. De zijderoutes vormden een netwerk van wisselende routes en tussenstops. Handelaren hadden water, voedsel, onderdak, dieren en afspraken met de mensen onderweg nodig. Hun reizen waren afhankelijk van een keten van lokale verbindingen, net zoals een moderne zending afhankelijk is van diensten buiten het verharde oppervlak.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "In zuidelijke richting leidt de weg naar Tashkurgan en het hoge land bij de grens met Pakistan."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Nederzettingen, weilanden, bleke hellingen en sneeuwtoppen vervangen het idee van een lege ruimte tussen twee punten."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Ook oudere reizigers moesten werkbare doorgangen door deze landschappen vinden."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "De zijderoutes vormden een netwerk van wisselende routes en tussenstops."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Handelaren hadden water, voedsel, onderdak, dieren en afspraken met de mensen onderweg nodig."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Hun reizen waren afhankelijk van een keten van lokale verbindingen, net zoals een moderne zending afhankelijk is van diensten buiten het verharde oppervlak."
+    ]
+  ]
+}

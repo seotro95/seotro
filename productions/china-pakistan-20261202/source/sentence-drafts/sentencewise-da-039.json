@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Forestil dig, at chaufføren tjekker den samme fastgørelse ved slutningen af en lang dag. Den store rute er blevet almindelige beslutninger: hvor man skal stoppe, hvem man skal kontakte, og hvornår man skal fortsætte. Længere mod syd klargør en anden medarbejder en kajplads eller kontrollerer en containerbevægelse. Deres opgaver skal mødes. Pålidelighed opbygges gennem gentagelse. Dette er, hvad en åbningsceremoni kan begynde, men ikke kan afslutte: at gøre en vanskelig rejse pålidelig nok til, at fremmede kan organisere deres arbejde omkring den.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Forestil dig, at chaufføren tjekker den samme fastgørelse ved slutningen af en lang dag."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "Den store rute er blevet almindelige beslutninger: hvor man skal stoppe, hvem man skal kontakte, og hvornår man skal fortsætte."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Længere mod syd klargør en anden medarbejder en kajplads eller kontrollerer en containerbevægelse."
+    ],
+    [
+      "Their tasks must meet.",
+      "Deres opgaver skal mødes."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Pålidelighed opbygges gennem gentagelse."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "Dette er, hvad en åbningsceremoni kan begynde, men ikke kan afslutte: at gøre en vanskelig rejse pålidelig nok til, at fremmede kan organisere deres arbejde omkring den."
+    ]
+  ]
+}

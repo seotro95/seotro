@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Op de vlaktes verandert de visuele schaal. Bredere wegen en dichtere nederzettingen creëren meer vrachtverbindingen. Een voltooid corridorproject is de snelweg Multan-Sukkur, die 392 kilometer lang is. Een andere is de Havelian-Thakot verbetering verder naar het noorden. Dit zijn verschillende schakels binnen een groter netwerk. Ze laten niet elke zending één identieke route volgen. De gekozen route voor een lading hangt af van het vertrekpunt, de bestemming, de beschikbare verbindingen en de omstandigheden die gelden tijdens de reis.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "Op de vlaktes verandert de visuele schaal."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Bredere wegen en dichtere nederzettingen creëren meer vrachtverbindingen."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Een voltooid corridorproject is de snelweg Multan-Sukkur, die 392 kilometer lang is."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Een andere is de Havelian-Thakot verbetering verder naar het noorden."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Dit zijn verschillende schakels binnen een groter netwerk."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Ze laten niet elke zending één identieke route volgen."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "De gekozen route voor een lading hangt af van het vertrekpunt, de bestemming, de beschikbare verbindingen en de omstandigheden die gelden tijdens de reis."
+    ]
+  ]
+}

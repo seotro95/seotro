@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Legen Sie nun eine tatsächliche Bestellung in diesen Behälter. Vielleicht benötigt der Kunde fertige Teile bis zu einer bestimmten Woche. Die entscheidende Frage werden die gesamten gelieferten Kosten: Transport, Handhabung, Papierkram, Lagerung, Versicherung und die Folgen von Verzögerungen. Die Entfernung ist ein Eintrag in dieser Berechnung. Zuverlässigkeit kann die Antwort ändern. Eine Route kann für einige westchinesische Sendungen wertvoll sein, ohne die beste Wahl für Waren zu werden, die neben einem ostchinesischen Hafen hergestellt werden. Die Ausgangsfabrik und der Aufnahmekunde gehören in das gleiche Bild wie die Straße.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Legen Sie nun eine tatsächliche Bestellung in diesen Behälter."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Vielleicht benötigt der Kunde fertige Teile bis zu einer bestimmten Woche."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "Die entscheidende Frage werden die gesamten gelieferten Kosten: Transport, Handhabung, Papierkram, Lagerung, Versicherung und die Folgen von Verzögerungen."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "Die Entfernung ist ein Eintrag in dieser Berechnung."
+    ],
+    [
+      "Reliability may change the answer.",
+      "Zuverlässigkeit kann die Antwort ändern."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Eine Route kann für einige westchinesische Sendungen wertvoll sein, ohne die beste Wahl für Waren zu werden, die neben einem ostchinesischen Hafen hergestellt werden."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "Die Ausgangsfabrik und der Aufnahmekunde gehören in das gleiche Bild wie die Straße."
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "En elv opptar bunnen av dalen. Bratte skråninger okkupere sine sider. Veien må finne en posisjon mellom dem. Fra et høyt utsiktspunkt kan det se ut som en tynn ripe langs fjellet. På veinivå er denne ripen en sekvens av beslutninger om svinger, broer, støttestrukturer og drenering. Flytt den bort fra elva, og du må kanskje kutte inn i skråningen. Flytt den mot elven, og du kan utsette den for erosjon. Hvert valg endrer arbeidet som kreves for å støtte den samme stripen av fortau.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "En elv opptar bunnen av dalen."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Bratte skråninger okkupere sine sider."
+    ],
+    [
+      "The road must find a position between them.",
+      "Veien må finne en posisjon mellom dem."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Fra et høyt utsiktspunkt kan det se ut som en tynn ripe langs fjellet."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "På veinivå er denne ripen en sekvens av beslutninger om svinger, broer, støttestrukturer og drenering."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Flytt den bort fra elva, og du må kanskje kutte inn i skråningen."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Flytt den mot elven, og du kan utsette den for erosjon."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Hvert valg endrer arbeidet som kreves for å støtte den samme stripen av fortau."
+    ]
+  ]
+}

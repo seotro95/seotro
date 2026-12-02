@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Ein Schneeräumfahrzeug gibt der Versicherung eine physische Form. Sein Messer drückt das Material von der Fahrbahn weg, aber ein geräumter Abschnitt ist nur ein Teil der Strecke. Die Fahrer sind immer noch von der Sicht, den verfügbaren Diensten und den Entscheidungen abhängig, die auf der Straße getroffen werden. Der nächste Schneefall wird zur Prüfung. Um dieses Tor verfügbar zu halten, sind wiederkehrende Arbeiten, Ausrüstung und Mitarbeiter erforderlich, die in der Lage sind, auch in den kalten Monaten zu arbeiten. Eine Ankündigung erzeugt eine Aufgabe, die vor Ort ausgeführt werden muss.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "Ein Schneeräumfahrzeug gibt der Versicherung eine physische Form."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Sein Messer drückt das Material von der Fahrbahn weg, aber ein geräumter Abschnitt ist nur ein Teil der Strecke."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Die Fahrer sind immer noch von der Sicht, den verfügbaren Diensten und den Entscheidungen abhängig, die auf der Straße getroffen werden."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "Der nächste Schneefall wird zur Prüfung."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Um dieses Tor verfügbar zu halten, sind wiederkehrende Arbeiten, Ausrüstung und Mitarbeiter erforderlich, die in der Lage sind, auch in den kalten Monaten zu arbeiten."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Eine Ankündigung erzeugt eine Aufgabe, die vor Ort ausgeführt werden muss."
+    ]
+  ]
+}

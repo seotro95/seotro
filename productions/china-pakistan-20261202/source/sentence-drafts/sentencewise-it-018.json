@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Immaginate un'apertura di drenaggio accanto a un'area di manutenzione protetta. L'acqua passa sotto la strada invece che sulla sua superficie. La pioggia e l'acqua di fusione devono andare da qualche parte; ostruire il flusso può danneggiare la struttura che sostiene il traffico. Un pozzetto fornisce un passaggio controllato. Le piccole strutture portano grandi responsabilità. Attraverso una lunga strada di montagna, la loro condizione conta accanto ai famosi tunnel, anche quando nessuno si ferma a fotografarli.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Immaginate un'apertura di drenaggio accanto a un'area di manutenzione protetta."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "L'acqua passa sotto la strada invece che sulla sua superficie."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "La pioggia e l'acqua di fusione devono andare da qualche parte; ostruire il flusso può danneggiare la struttura che sostiene il traffico."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "Un pozzetto fornisce un passaggio controllato."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Le piccole strutture portano grandi responsabilità."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "Attraverso una lunga strada di montagna, la loro condizione conta accanto ai famosi tunnel, anche quando nessuno si ferma a fotografarli."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Föreställ dig att föraren kontrollerar samma fästelement i slutet av en lång dag. Den stora vägen har blivit vanliga beslut: var man ska stanna, vem man ska kontakta och när man ska fortsätta. Längre söderut förbereder en annan arbetare en kaj eller kontrollerar en containerrörelse. Deras uppgifter måste mötas. Tillförlitlighet byggs genom upprepning. Detta är vad en invigningsceremoni kan börja men inte slutföra: att göra en svår resa tillräckligt pålitlig för att främlingar ska kunna organisera sitt arbete runt den.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Föreställ dig att föraren kontrollerar samma fästelement i slutet av en lång dag."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "Den stora vägen har blivit vanliga beslut: var man ska stanna, vem man ska kontakta och när man ska fortsätta."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Längre söderut förbereder en annan arbetare en kaj eller kontrollerar en containerrörelse."
+    ],
+    [
+      "Their tasks must meet.",
+      "Deras uppgifter måste mötas."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Tillförlitlighet byggs genom upprepning."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "Detta är vad en invigningsceremoni kan börja men inte slutföra: att göra en svår resa tillräckligt pålitlig för att främlingar ska kunna organisera sitt arbete runt den."
+    ]
+  ]
+}

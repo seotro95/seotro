@@ -1,0 +1,35 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "이것이 두 거리 사이의 극적인 비교가 오해를 일으킬 수 있는 이유입니다. 다른 출발점, 다른 화물 또는 가상 파이프라인에서 계산된 숫자는 동일한 여정을 설명하지 않습니다. 우리는 지리를 설정하고 완성 된 링크를 검사 할 수 있습니다. 모든 화물에 대한 보편적인 저축은 훨씬 더 많은 증거가 필요합니다. 유용한 질문은 더 좁고 더 흥미로운 것이다: 어떤 운동이 이 연결을 잘 수행할 수 있는가? 그것을 알아내기 위해, 우리의 화물은 지도를 떠나 첫 번째 작업 풍경에 들어갑니다, 도로가 이미 다른 도로를 만나는.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "This is why a dramatic comparison between two distances can mislead.",
+      "이것이 두 거리 사이의 극적인 비교가 오해를 일으킬 수 있는 이유입니다."
+    ],
+    [
+      "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+      "다른 출발점, 다른 화물 또는 가상 파이프라인에서 계산된 숫자는 동일한 여정을 설명하지 않습니다."
+    ],
+    [
+      "We can establish the geography and inspect completed links.",
+      "우리는 지리를 설정하고 완성 된 링크를 검사 할 수 있습니다."
+    ],
+    [
+      "A universal saving for every shipment would require much more evidence.",
+      "모든 화물에 대한 보편적인 저축은 훨씬 더 많은 증거가 필요합니다."
+    ],
+    [
+      "The useful question is narrower and more interesting: which movements can this connection serve well?",
+      "유용한 질문은 더 좁고 더 흥미로운 것이다: 어떤 운동이 이 연결을 잘 수행할 수 있는가?"
+    ],
+    [
+      "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+      "그것을 알아내기 위해, 우리의 화물은 지도를 떠나 첫 번째 작업 풍경에 들어갑니다, 도로가 이미 다른 도로를 만나는."
+    ]
+  ]
+}

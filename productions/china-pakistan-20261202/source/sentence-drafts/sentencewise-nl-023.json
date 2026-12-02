@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Een brug en een tunnel lossen ook verschillende stukken van de uitlijning op. De ene overspant een kloof, de andere gaat door een barrière. Daartussen moeten kortere open stukken nog steeds veilig aansluiten op de omliggende weg. Denk aan het samenstellen van een zin waarin elk woord het volgende op precies de juiste plaats moet ontmoeten. Een ontbrekende schakel breekt de betekenis. Op een vrachtroute onderbreekt een ontbrekende verbinding de reis. Daarom is een succesvolle restauratie belangrijker dan de totale lengte van het uitgegraven gesteente of de geplaveide weg.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Een brug en een tunnel lossen ook verschillende stukken van de uitlijning op."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "De ene overspant een kloof, de andere gaat door een barrière."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Daartussen moeten kortere open stukken nog steeds veilig aansluiten op de omliggende weg."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Denk aan het samenstellen van een zin waarin elk woord het volgende op precies de juiste plaats moet ontmoeten."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Een ontbrekende schakel breekt de betekenis."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Op een vrachtroute onderbreekt een ontbrekende verbinding de reis."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Daarom is een succesvolle restauratie belangrijker dan de totale lengte van het uitgegraven gesteente of de geplaveide weg."
+    ]
+  ]
+}

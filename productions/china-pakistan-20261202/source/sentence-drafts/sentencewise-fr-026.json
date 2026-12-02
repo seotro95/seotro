@@ -1,0 +1,35 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Suivez notre conteneur illustratif dans une cour de fret sécurisée. Un travailleur vérifie la charge par rapport à ses documents pendant qu'un autre véhicule attend à l'extérieur de la zone de manutention. L'expédition peut avoir besoin d'entreposage, d'une remorque différente ou d'arrangements pour son étape suivante. Ce sont des opportunités pour les services et les emplois, mais ils consomment aussi du temps et de l'argent. Des triages, des communications, du carburant et de l'électricité fiables aident la route à fonctionner comme un élément d'un système commercial. Une connexion pavée devient plus utile lorsque les services d’appui peuvent suivre le rythme des mouvements qu’elle attire.",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow our illustrative container into a secure freight yard.",
+      "Suivez notre conteneur illustratif dans une cour de fret sécurisée."
+    ],
+    [
+      "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+      "Un travailleur vérifie la charge par rapport à ses documents pendant qu'un autre véhicule attend à l'extérieur de la zone de manutention."
+    ],
+    [
+      "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+      "L'expédition peut avoir besoin d'entreposage, d'une remorque différente ou d'arrangements pour son étape suivante."
+    ],
+    [
+      "These are opportunities for services and jobs, but they also consume time and money.",
+      "Ce sont des opportunités pour les services et les emplois, mais ils consomment aussi du temps et de l'argent."
+    ],
+    [
+      "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+      "Des triages, des communications, du carburant et de l'électricité fiables aident la route à fonctionner comme un élément d'un système commercial."
+    ],
+    [
+      "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+      "Une connexion pavée devient plus utile lorsque les services d’appui peuvent suivre le rythme des mouvements qu’elle attire."
+    ]
+  ]
+}

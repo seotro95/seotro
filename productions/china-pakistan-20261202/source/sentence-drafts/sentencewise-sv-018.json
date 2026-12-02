@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Föreställ dig en dräneringsöppning bredvid ett skyddat underhållsområde. Vatten passerar under vägen istället för över dess yta. Regn- och smältvatten behöver någonstans att ta vägen. Att hindra flödet kan skada den struktur som bär upp trafiken. En kulvert ger en kontrollerad passage. Små strukturer bär stort ansvar. Tvärs över en lång bergsväg är deras skick viktigt vid sidan av de berömda tunnlarna, även när ingen stannar för att fotografera dem.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Föreställ dig en dräneringsöppning bredvid ett skyddat underhållsområde."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "Vatten passerar under vägen istället för över dess yta."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "Regn- och smältvatten behöver någonstans att ta vägen. Att hindra flödet kan skada den struktur som bär upp trafiken."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "En kulvert ger en kontrollerad passage."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Små strukturer bär stort ansvar."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "Tvärs över en lång bergsväg är deras skick viktigt vid sidan av de berömda tunnlarna, även när ingen stannar för att fotografera dem."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "En bro og en tunnel løser også ulike deler av justeringen. Den ene strekker seg over et gap, den andre passerer gjennom en barriere. Mellom dem må kortere åpne seksjoner fortsatt kobles trygt til den omkringliggende veien. Tenk på å sette sammen en setning der hvert ord må møte det neste på nøyaktig riktig sted. Et manglende ledd bryter meningen. På en fraktrute bryter en manglende forbindelse reisen. Det er derfor en vellykket restaurering betyr mer enn den totale lengden på steinen som graves ut eller fortauet som legges.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "En bro og en tunnel løser også ulike deler av justeringen."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Den ene strekker seg over et gap, den andre passerer gjennom en barriere."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Mellom dem må kortere åpne seksjoner fortsatt kobles trygt til den omkringliggende veien."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Tenk på å sette sammen en setning der hvert ord må møte det neste på nøyaktig riktig sted."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Et manglende ledd bryter meningen."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "På en fraktrute bryter en manglende forbindelse reisen."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Det er derfor en vellykket restaurering betyr mer enn den totale lengden på steinen som graves ut eller fortauet som legges."
+    ]
+  ]
+}

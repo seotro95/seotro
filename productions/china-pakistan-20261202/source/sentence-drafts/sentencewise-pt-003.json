@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Imagine um caminhão carregado se aproximando da água antes que a substituição fosse aberta. Sua carga não pode nadar. Uma travessia de barco adiciona outra transferência, outra fila e outra chance de uma entrega perdida. Longe, um navio tem sua própria hora de partida. É isso que um corredor de transportes realmente contém: viagens separadas que devem concordar entre si. Uma bela estrada resolve apenas parte do problema. Em Attabad, a conexão perdida tornou essa dependência visível. Um trecho quebrado poderia reter movimentos muito além do vale.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Imagine um caminhão carregado se aproximando da água antes que a substituição fosse aberta."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Sua carga não pode nadar."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Uma travessia de barco adiciona outra transferência, outra fila e outra chance de uma entrega perdida."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Longe, um navio tem sua própria hora de partida."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "É isso que um corredor de transportes realmente contém: viagens separadas que devem concordar entre si."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Uma bela estrada resolve apenas parte do problema."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "Em Attabad, a conexão perdida tornou essa dependência visível."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Um trecho quebrado poderia reter movimentos muito além do vale."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "연간 운영은 행정 및 운영 약속을 설명합니다. 모든 폭풍을 통해 중단없는 교통을 보장할 수 없습니다. 그것은 발표 옆에 유지하는 짧은 한계입니다. 패스 아래, 작업이 다시 변경됩니다. 눈은 가파른 계곡 벽에 길을 내주고, 도로는 바위와 움직이는 물 사이의 공간을 협상하기 시작합니다. 봉우리를 넘으면 한 가지 질문에 답이 나온다. 그것은 다음에 대답하지 않았다: 어디에 엔지니어는 계곡이 거의 예비 공간을 제공하지 않을 때 신뢰할 수있는 도로를 배치 할 수 있습니까?",
+  "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Year-round operation describes an administrative and operational commitment.",
+      "연간 운영은 행정 및 운영 약속을 설명합니다."
+    ],
+    [
+      "It cannot guarantee uninterrupted traffic through every storm.",
+      "모든 폭풍을 통해 중단없는 교통을 보장할 수 없습니다."
+    ],
+    [
+      "That is the short limit to keep beside the announcement.",
+      "그것은 발표 옆에 유지하는 짧은 한계입니다."
+    ],
+    [
+      "Below the pass, the task changes again.",
+      "패스 아래, 작업이 다시 변경됩니다."
+    ],
+    [
+      "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+      "눈은 가파른 계곡 벽에 길을 내주고, 도로는 바위와 움직이는 물 사이의 공간을 협상하기 시작합니다."
+    ],
+    [
+      "Getting over the crest has answered one question.",
+      "봉우리를 넘으면 한 가지 질문에 답이 나온다."
+    ],
+    [
+      "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+      "그것은 다음에 대답하지 않았다: 어디에 엔지니어는 계곡이 거의 예비 공간을 제공하지 않을 때 신뢰할 수있는 도로를 배치 할 수 있습니까?"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Forestil dig en læsset lastbil, der nærmer sig vandet, før denne udskiftning åbnede. Dens last kan ikke svømme. En båd krydsning tilføjer endnu en transfer, endnu en kø, og endnu en chance for en mistet levering. Langt væk har et skib sin egen afgangstid. Det er det, en transportkorridor i virkeligheden indeholder: adskilte rejser, der skal stemme overens med hinanden. En smuk vej løser kun en del af problemet. I Attabad gjorde den manglende forbindelse denne afhængighed synlig. En brudt strækning kunne holde op bevægelser langt ud over dalen.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Forestil dig en læsset lastbil, der nærmer sig vandet, før denne udskiftning åbnede."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Dens last kan ikke svømme."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "En båd krydsning tilføjer endnu en transfer, endnu en kø, og endnu en chance for en mistet levering."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Langt væk har et skib sin egen afgangstid."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Det er det, en transportkorridor i virkeligheden indeholder: adskilte rejser, der skal stemme overens med hinanden."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "En smuk vej løser kun en del af problemet."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "I Attabad gjorde den manglende forbindelse denne afhængighed synlig."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "En brudt strækning kunne holde op bevægelser langt ud over dalen."
+    ]
+  ]
+}

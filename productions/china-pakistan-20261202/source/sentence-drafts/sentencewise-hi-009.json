@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "चीन के पश्चिमी किनारे के पास काश्गर के बाहर एक कार्गो यार्ड की कल्पना करें। एक वयस्क ड्राइवर एक ट्रेलर फिक्सिंग की जांच करता है और कैब में लौटता है। इसका एक लक्ष्य, एक वजन और दस्तावेज़ होते हैं। इसका अर्थ है कि प्रश्न का उत्तर निश्चित है। पहली पहाड़ी झुकने से पहले, किसी को यह तय करना होगा कि यह कैसे यात्रा करेगा, यह कहाँ रुकेगा और यह किसके हाथों में बदल सकता है। यात्रा इन व्यावहारिक निर्णयों से शुरू होती है।",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "चीन के पश्चिमी किनारे के पास काश्गर के बाहर एक कार्गो यार्ड की कल्पना करें।"
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "एक वयस्क ड्राइवर एक ट्रेलर फिक्सिंग की जांच करता है और कैब में लौटता है।"
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "इसका एक लक्ष्य, एक वजन और दस्तावेज़ होते हैं।"
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "इसका अर्थ है कि प्रश्न का उत्तर निश्चित है।"
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "पहली पहाड़ी झुकने से पहले, किसी को यह तय करना होगा कि यह कैसे यात्रा करेगा, यह कहाँ रुकेगा और यह किसके हाथों में बदल सकता है।"
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "यात्रा इन व्यावहारिक निर्णयों से शुरू होती है।"
+    ]
+  ]
+}

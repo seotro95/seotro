@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "目を上げて 緩い岩石は上部から経路に到達し，川は下部から支えを攻撃する。 技術者は地盤を研究し，配置を選び，特定の場所に適した保護対策を行う。 メンテナンスクルーが検査・清掃・修理を行う。 運転者はその結果を開けた道路，狭い道路，あるいは一時的に利用できない道路として経験する。 海運顧客は，時間通りに到着したり，新しい計画を必要とするような配達としてそれを経験する。 地質学的過程は非常に直接的な結果の連鎖を通して商業的スケジュールの一部となる。",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "目を上げて"
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "緩い岩石は上部から経路に到達し，川は下部から支えを攻撃する。"
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "技術者は地盤を研究し，配置を選び，特定の場所に適した保護対策を行う。"
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "メンテナンスクルーが検査・清掃・修理を行う。"
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "運転者はその結果を開けた道路，狭い道路，あるいは一時的に利用できない道路として経験する。"
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "海運顧客は，時間通りに到着したり，新しい計画を必要とするような配達としてそれを経験する。"
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "地質学的過程は非常に直接的な結果の連鎖を通して商業的スケジュールの一部となる。"
+    ]
+  ]
+}

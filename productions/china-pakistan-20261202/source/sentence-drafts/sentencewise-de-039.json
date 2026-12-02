@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Stellen Sie sich vor, der Fahrer überprüft am Ende eines langen Tages die gleiche Befestigung. Die große Route ist zu gewöhnlichen Entscheidungen geworden: wo man anhält, wen man kontaktiert und wann man weitergeht. Weiter südlich bereitet ein anderer Arbeiter einen Liegeplatz vor oder überprüft einen Containerbewegungsvorgang. Ihre Aufgaben müssen sich treffen. Zuverlässigkeit entsteht durch Wiederholung. Das ist es, was eine Eröffnungszeremonie beginnen, aber nicht beenden kann: eine schwierige Reise so zuverlässig zu machen, dass Fremde ihre Arbeit um sie herum organisieren können.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Stellen Sie sich vor, der Fahrer überprüft am Ende eines langen Tages die gleiche Befestigung."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "Die große Route ist zu gewöhnlichen Entscheidungen geworden: wo man anhält, wen man kontaktiert und wann man weitergeht."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Weiter südlich bereitet ein anderer Arbeiter einen Liegeplatz vor oder überprüft einen Containerbewegungsvorgang."
+    ],
+    [
+      "Their tasks must meet.",
+      "Ihre Aufgaben müssen sich treffen."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Zuverlässigkeit entsteht durch Wiederholung."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "Das ist es, was eine Eröffnungszeremonie beginnen, aber nicht beenden kann: eine schwierige Reise so zuverlässig zu machen, dass Fremde ihre Arbeit um sie herum organisieren können."
+    ]
+  ]
+}

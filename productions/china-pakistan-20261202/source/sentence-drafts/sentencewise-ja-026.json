@@ -1,0 +1,35 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "コンテナに従って 安全な貨物倉庫へ 作業者は荷物の書類を確認し，他の車両は操作エリアの外で待っている。 荷物は保管が必要かもしれない 別のトレーラーか 次の段階の準備が必要かもしれない これらはサービスや仕事の機会であるが，時間とコストも消費する。 信頼できるヤード，通信，燃料，電力が商業システムの一部として道路機能を支援する。 支援サービスが移動に追従できると，舗装された接続はより有用になる。",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow our illustrative container into a secure freight yard.",
+      "コンテナに従って 安全な貨物倉庫へ"
+    ],
+    [
+      "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+      "作業者は荷物の書類を確認し，他の車両は操作エリアの外で待っている。"
+    ],
+    [
+      "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+      "荷物は保管が必要かもしれない 別のトレーラーか 次の段階の準備が必要かもしれない"
+    ],
+    [
+      "These are opportunities for services and jobs, but they also consume time and money.",
+      "これらはサービスや仕事の機会であるが，時間とコストも消費する。"
+    ],
+    [
+      "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+      "信頼できるヤード，通信，燃料，電力が商業システムの一部として道路機能を支援する。"
+    ],
+    [
+      "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+      "支援サービスが移動に追従できると，舗装された接続はより有用になる。"
+    ]
+  ]
+}

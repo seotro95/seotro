@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Aseta puinen satula perävaunun kiinnityksen viereen. Molemmat kohteet vastaavat kysymykseen: miten kuorma pysyy kiinni, kun kantaja liikkuu? Nyt laajenna näkymää. Karavaanin on löydettävä seuraava pysähdyspaikkansa. Kuorma-auton on löydettävä polttoainetta, turvallinen pysäköintialue ja luotettava ylitys. Tämä vertailu selittää toistuvan kuljetusongelman. Se ei tee nykyaikaisesta valtatiestä identtistä tietyn muinaisen polun kanssa. Laaksot voivat kanavoida liikettä monien ajanjaksojen läpi säilyttämättä yhtä katkeamatonta reittiä vuosisatojen ajan.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Aseta puinen satula perävaunun kiinnityksen viereen."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Molemmat kohteet vastaavat kysymykseen: miten kuorma pysyy kiinni, kun kantaja liikkuu?"
+    ],
+    [
+      "Now widen the view.",
+      "Nyt laajenna näkymää."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Karavaanin on löydettävä seuraava pysähdyspaikkansa."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Kuorma-auton on löydettävä polttoainetta, turvallinen pysäköintialue ja luotettava ylitys."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Tämä vertailu selittää toistuvan kuljetusongelman."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Se ei tee nykyaikaisesta valtatiestä identtistä tietyn muinaisen polun kanssa."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Laaksot voivat kanavoida liikettä monien ajanjaksojen läpi säilyttämättä yhtä katkeamatonta reittiä vuosisatojen ajan."
+    ]
+  ]
+}

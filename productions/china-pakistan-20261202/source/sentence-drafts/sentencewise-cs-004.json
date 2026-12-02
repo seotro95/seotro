@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Katastrofa také zničila domovy a narušila komunity, jejichž životy zde byly dávno před nejnovějšími obchodními plány. Pozdější popularita jezera mezi návštěvníky tuto ztrátu nevymaže. Jeho pobřeží nyní nabízí mimořádný pohled na praktickou inženýrskou odpověď: stará trasa zmizí, zatímco náhrada drží svou linii přes pevnou skálu. Tato úspěšná oprava je zdokumentována. Nedokazuje to, že všechny budoucí blokády budou stejně zvládnutelné. Abychom pochopili, proč někdo přijímá tyto obtíže, musíme na chvíli opustit hory a podívat se na moře.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+      "Katastrofa také zničila domovy a narušila komunity, jejichž životy zde byly dávno před nejnovějšími obchodními plány."
+    ],
+    [
+      "The lake's later popularity with visitors does not erase that loss.",
+      "Pozdější popularita jezera mezi návštěvníky tuto ztrátu nevymaže."
+    ],
+    [
+      "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+      "Jeho pobřeží nyní nabízí mimořádný pohled na praktickou inženýrskou odpověď: stará trasa zmizí, zatímco náhrada drží svou linii přes pevnou skálu."
+    ],
+    [
+      "That successful repair is documented.",
+      "Tato úspěšná oprava je zdokumentována."
+    ],
+    [
+      "It does not prove that every future blockage will be equally manageable.",
+      "Nedokazuje to, že všechny budoucí blokády budou stejně zvládnutelné."
+    ],
+    [
+      "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+      "Abychom pochopili, proč někdo přijímá tyto obtíže, musíme na chvíli opustit hory a podívat se na moře."
+    ]
+  ]
+}

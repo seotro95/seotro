@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Most a tunel také řeší různé části zarovnání. Jeden překonává mezeru, druhý prochází bariérou. Mezi nimi musí být kratší otevřené úseky stále bezpečně spojeny s okolní silnicí. Představte si sestavení věty, ve které se každé slovo musí setkat s dalším slovem na přesně správném místě. Chybějící článek narušuje význam. Na nákladní trase přeruší cestu chybějící spojení. To je důvod, proč úspěšná obnova záleží nad rámec celkové délky vykopané skály nebo položené dlažby.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Most a tunel také řeší různé části zarovnání."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Jeden překonává mezeru, druhý prochází bariérou."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Mezi nimi musí být kratší otevřené úseky stále bezpečně spojeny s okolní silnicí."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Představte si sestavení věty, ve které se každé slovo musí setkat s dalším slovem na přesně správném místě."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Chybějící článek narušuje význam."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Na nákladní trase přeruší cestu chybějící spojení."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "To je důvod, proč úspěšná obnova záleží nad rámec celkové délky vykopané skály nebo položené dlažby."
+    ]
+  ]
+}

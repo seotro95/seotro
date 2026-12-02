@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Pod tyrkysovou vodou zmizí pruh černé silnice. Proč by dálnice k oceánu měla končit na dně jezera? Toto je Attabad, v severním Pákistánu. Za vodou nyní nákladní vozidla vjíždějí do tunelů proříznutých v horském úbočí. Sledujte jednu zásilku ze západní Číny do Arabského moře a objeví se větší otázka. Co je potřeba k tomu, aby byla tato horská trasa užitečná, den za dnem? Odpověď začíná řekou, která se náhle zastavila v pohybu.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "Pod tyrkysovou vodou zmizí pruh černé silnice."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "Proč by dálnice k oceánu měla končit na dně jezera?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "Toto je Attabad, v severním Pákistánu."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "Za vodou nyní nákladní vozidla vjíždějí do tunelů proříznutých v horském úbočí."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "Sledujte jednu zásilku ze západní Číny do Arabského moře a objeví se větší otázka."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "Co je potřeba k tomu, aby byla tato horská trasa užitečná, den za dnem?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "Odpověď začíná řekou, která se náhle zastavila v pohybu."
+    ]
+  ]
+}

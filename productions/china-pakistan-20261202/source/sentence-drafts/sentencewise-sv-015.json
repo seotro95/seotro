@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "En snöröjningsbil ger försäkringen en fysisk form. Bladet trycker bort material från vägbanan, men en röjd sektion är bara en del av sträckan. Förarna är fortfarande beroende av sikt, tillgängliga tjänster och beslut som fattas längs vägen. Nästa snöfall blir testet. Att hålla denna port tillgänglig kräver återkommande arbete, utrustning och personal som kan fungera genom de kalla månaderna. Ett tillkännagivande skapar en uppgift som måste utföras på marken.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "En snöröjningsbil ger försäkringen en fysisk form."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Bladet trycker bort material från vägbanan, men en röjd sektion är bara en del av sträckan."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Förarna är fortfarande beroende av sikt, tillgängliga tjänster och beslut som fattas längs vägen."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "Nästa snöfall blir testet."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Att hålla denna port tillgänglig kräver återkommande arbete, utrustning och personal som kan fungera genom de kalla månaderna."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Ett tillkännagivande skapar en uppgift som måste utföras på marken."
+    ]
+  ]
+}

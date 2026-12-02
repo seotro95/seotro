@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Aucun mur de soutènement ou conception de tunnel unique ne résout toutes les pentes le long de l'autoroute. Les conditions spécifiques du sol nécessitent des évaluations spécifiques; les scènes ici illustrent des mécanismes plutôt que des conceptions certifiées pour un site réel. Le point plus large est visible sans prétendre résoudre ces conceptions nous-mêmes. La construction de la route crée une relation continue avec l'eau, la roche et le temps. À Attabad, tous les trois ont modifié la route à une échelle que le dégagement ordinaire ne pouvait pas inverser. Cela nous ramène au lac, et à cinq ouvertures coupées dans le flanc de la montagne.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Aucun mur de soutènement ou conception de tunnel unique ne résout toutes les pentes le long de l'autoroute."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Les conditions spécifiques du sol nécessitent des évaluations spécifiques; les scènes ici illustrent des mécanismes plutôt que des conceptions certifiées pour un site réel."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "Le point plus large est visible sans prétendre résoudre ces conceptions nous-mêmes."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "La construction de la route crée une relation continue avec l'eau, la roche et le temps."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "À Attabad, tous les trois ont modifié la route à une échelle que le dégagement ordinaire ne pouvait pas inverser."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "Cela nous ramène au lac, et à cinq ouvertures coupées dans le flanc de la montagne."
+    ]
+  ]
+}

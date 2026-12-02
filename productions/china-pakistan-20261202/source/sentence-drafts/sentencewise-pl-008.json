@@ -1,0 +1,35 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Dlatego dramatyczne porównanie dwóch odległości może wprowadzać w błąd. Liczby obliczone z różnych punktów wyjścia, różnych ładunków lub wyimaginowanego rurociągu nie opisują tej samej podróży. Możemy ustalić geografię i sprawdzić wykonane linki. Uniwersalne oszczędności dla każdej przesyłki wymagałyby znacznie więcej dowodów. Użyteczne pytanie jest węższe i bardziej interesujące: jakim ruchom może to połączenie dobrze służyć? Aby się o tym przekonać, nasza przesyłka opuszcza mapę i wkracza do pierwszego działającego krajobrazu, gdzie drogi już spotykają inne drogi.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "This is why a dramatic comparison between two distances can mislead.",
+      "Dlatego dramatyczne porównanie dwóch odległości może wprowadzać w błąd."
+    ],
+    [
+      "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+      "Liczby obliczone z różnych punktów wyjścia, różnych ładunków lub wyimaginowanego rurociągu nie opisują tej samej podróży."
+    ],
+    [
+      "We can establish the geography and inspect completed links.",
+      "Możemy ustalić geografię i sprawdzić wykonane linki."
+    ],
+    [
+      "A universal saving for every shipment would require much more evidence.",
+      "Uniwersalne oszczędności dla każdej przesyłki wymagałyby znacznie więcej dowodów."
+    ],
+    [
+      "The useful question is narrower and more interesting: which movements can this connection serve well?",
+      "Użyteczne pytanie jest węższe i bardziej interesujące: jakim ruchom może to połączenie dobrze służyć?"
+    ],
+    [
+      "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+      "Aby się o tym przekonać, nasza przesyłka opuszcza mapę i wkracza do pierwszego działającego krajobrazu, gdzie drogi już spotykają inne drogi."
+    ]
+  ]
+}

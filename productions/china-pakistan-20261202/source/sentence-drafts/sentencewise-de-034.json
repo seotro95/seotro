@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Stellen Sie sich einen Disponenten vor, der zwei tatsächliche Angebote vergleicht. Eine Route hat eine längere Strecke, aber eine vorhersehbare Verbindung. Ein anderer sieht kürzer aus, beinhaltet aber unbestimmtes Warten an einem Umsteigepunkt. Die billigere Wahl auf dem Papier kann teuer werden, wenn die Ladung ihren nächsten Abflug verpasst. Lagerung, zusätzliche Handhabung und Verzögerungen im Empfangswerk können das Ergebnis verändern. In diesem Beispiel wird kein universeller Preis für den Korridor berechnet. Er erläutert, welche Fragen ein fairer Vergleich stellen muss, bevor eine Route zum klaren Sieger erklärt wird.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Stellen Sie sich einen Disponenten vor, der zwei tatsächliche Angebote vergleicht."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Eine Route hat eine längere Strecke, aber eine vorhersehbare Verbindung."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Ein anderer sieht kürzer aus, beinhaltet aber unbestimmtes Warten an einem Umsteigepunkt."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Die billigere Wahl auf dem Papier kann teuer werden, wenn die Ladung ihren nächsten Abflug verpasst."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Lagerung, zusätzliche Handhabung und Verzögerungen im Empfangswerk können das Ergebnis verändern."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "In diesem Beispiel wird kein universeller Preis für den Korridor berechnet."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Er erläutert, welche Fragen ein fairer Vergleich stellen muss, bevor eine Route zum klaren Sieger erklärt wird."
+    ]
+  ]
+}

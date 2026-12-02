@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Vid Khunjerab når vägen en gränsövergång på nästan fem tusen meters höjd över havet. Snö och exponerad mark kan uppta samma vy. Tänk dig att kliva utanför ett parkerat fordon här. Luften är tunn, vinden sträcker sig över de öppna sluttningarna och den varma dalen känns väldigt långt borta. En lastbil har fört sin last till åsen, men ankomsten till gränsen är bara ett steg. Förare, fordon, dokument, tullförfaranden och den fortsatta resan måste alla passa förhållandena vid denna höga port.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "Vid Khunjerab når vägen en gränsövergång på nästan fem tusen meters höjd över havet."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Snö och exponerad mark kan uppta samma vy."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Tänk dig att kliva utanför ett parkerat fordon här."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "Luften är tunn, vinden sträcker sig över de öppna sluttningarna och den varma dalen känns väldigt långt borta."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "En lastbil har fört sin last till åsen, men ankomsten till gränsen är bara ett steg."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Förare, fordon, dokument, tullförfaranden och den fortsatta resan måste alla passa förhållandena vid denna höga port."
+    ]
+  ]
+}

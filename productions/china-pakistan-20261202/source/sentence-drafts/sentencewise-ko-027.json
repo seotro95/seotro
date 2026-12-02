@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "완성된 복도 링크에는 820km의 광섬유 프로젝트도 포함되어 있습니다. 화물은 정보입니다: 주문, 일정 및 문서가 다른 연결을 통해 물리적 상품과 함께 이동합니다. 교통, 통신, 에너지, 산업은 서로 의존합니다. 링크는 협력해야 합니다. 공장은 전력과 고객이 필요하며, 화물은 양쪽에서 배치가 필요합니다.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "완성된 복도 링크에는 820km의 광섬유 프로젝트도 포함되어 있습니다."
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "화물은 정보입니다: 주문, 일정 및 문서가 다른 연결을 통해 물리적 상품과 함께 이동합니다."
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "교통, 통신, 에너지, 산업은 서로 의존합니다."
+    ],
+    [
+      "The links have to cooperate.",
+      "링크는 협력해야 합니다."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "공장은 전력과 고객이 필요하며, 화물은 양쪽에서 배치가 필요합니다."
+    ]
+  ]
+}

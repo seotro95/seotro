@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Olje gjør skalaproblemet spesielt tydelig. En tankbil flytter en enorm last. Å sende olje innlands på vei innebærer kjøretøy, håndtering, lagring og fjellturer. En motorvei alene gir ikke den kontinuerlige strømmen til en spesialbygd rørledning. Påstander om en havbypass må derfor identifisere de faktiske transportfasilitetene og deres driftskapasitet. Korridoren kan ha regional verdi gjennom særlig handel, tjenester og forbindelser, mens hoveddelen av de maritime bevegelsene fortsetter å være avhengige av andre ruter.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "Olje gjør skalaproblemet spesielt tydelig."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "En tankbil flytter en enorm last."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "Å sende olje innlands på vei innebærer kjøretøy, håndtering, lagring og fjellturer."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "En motorvei alene gir ikke den kontinuerlige strømmen til en spesialbygd rørledning."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Påstander om en havbypass må derfor identifisere de faktiske transportfasilitetene og deres driftskapasitet."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "Korridoren kan ha regional verdi gjennom særlig handel, tjenester og forbindelser, mens hoveddelen av de maritime bevegelsene fortsetter å være avhengige av andre ruter."
+    ]
+  ]
+}

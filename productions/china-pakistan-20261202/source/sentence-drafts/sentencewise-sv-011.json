@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Sätt en packsadel i trä bredvid en släpvagnsfäste. Båda objekten besvarar en fråga: hur håller sig lasten fast medan bäraren rör sig? Vidga nu vyn. En husvagn måste hitta sin nästa stoppplats. En lastbil måste hitta bränsle, en säker parkeringsplats och en tillförlitlig korsning. Denna jämförelse förklarar ett återkommande transportproblem. Det gör inte en modern motorväg identisk med en viss forntida stig. Dalar kan kanalisera rörelse över många perioder utan att bevara en obruten väg genom varje århundrade.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Sätt en packsadel i trä bredvid en släpvagnsfäste."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Båda objekten besvarar en fråga: hur håller sig lasten fast medan bäraren rör sig?"
+    ],
+    [
+      "Now widen the view.",
+      "Vidga nu vyn."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "En husvagn måste hitta sin nästa stoppplats."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "En lastbil måste hitta bränsle, en säker parkeringsplats och en tillförlitlig korsning."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Denna jämförelse förklarar ett återkommande transportproblem."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Det gör inte en modern motorväg identisk med en viss forntida stig."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Dalar kan kanalisera rörelse över många perioder utan att bevara en obruten väg genom varje århundrade."
+    ]
+  ]
+}

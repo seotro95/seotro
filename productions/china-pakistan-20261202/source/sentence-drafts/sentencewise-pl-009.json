@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Wyobraźmy sobie port towarowy na obrzeżach Kaszgaru, w pobliżu zachodniej granicy Chin. Dorosły kierowca sprawdza mocowanie przyczepy i wraca do kabiny. Ładunek ma miejsce przeznaczenia, wagę i dokumenty. Ładunek sprawia, że pytanie jest konkretne. Przed pierwszym zakrętem górskim ktoś musi zdecydować, w jaki sposób będzie się poruszać, gdzie się zatrzyma i gdzie może zmienić właściciela. Podróż zaczyna się od tych praktycznych decyzji.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Wyobraźmy sobie port towarowy na obrzeżach Kaszgaru, w pobliżu zachodniej granicy Chin."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "Dorosły kierowca sprawdza mocowanie przyczepy i wraca do kabiny."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "Ładunek ma miejsce przeznaczenia, wagę i dokumenty."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "Ładunek sprawia, że pytanie jest konkretne."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Przed pierwszym zakrętem górskim ktoś musi zdecydować, w jaki sposób będzie się poruszać, gdzie się zatrzyma i gdzie może zmienić właściciela."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "Podróż zaczyna się od tych praktycznych decyzji."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "역사적 비교는 실용적인 교훈을 남긴다. 게이트웨이에 도달하는 것은 다음 단계가 작동하는 경우에만 유용합니다. 현대 트럭은 축 하중에서 연료 공급에 이르기까지 트레일러에 없었던 요구 사항을 가져옵니다. 우리는 현대 경로가 단순히 고대 경로를 반복한다고 가정하지 않고 그 요구 사항을 따를 수 있습니다. 땅은 자신의 선택을 강요합니다. 앞으로, 지형은 Khunjerab을 향해 올라갑니다. 우리의 화물은 일상적인 정지가 더 많은 준비를 요구하고, 운영 정책의 변화가 전체 여행의 일정을 변경할 수있는 교차로에 접근하고 있습니다.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "역사적 비교는 실용적인 교훈을 남긴다."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "게이트웨이에 도달하는 것은 다음 단계가 작동하는 경우에만 유용합니다."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "현대 트럭은 축 하중에서 연료 공급에 이르기까지 트레일러에 없었던 요구 사항을 가져옵니다."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "우리는 현대 경로가 단순히 고대 경로를 반복한다고 가정하지 않고 그 요구 사항을 따를 수 있습니다."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "땅은 자신의 선택을 강요합니다."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "앞으로, 지형은 Khunjerab을 향해 올라갑니다."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "우리의 화물은 일상적인 정지가 더 많은 준비를 요구하고, 운영 정책의 변화가 전체 여행의 일정을 변경할 수있는 교차로에 접근하고 있습니다."
+    ]
+  ]
+}

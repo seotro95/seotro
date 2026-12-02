@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Syyskuussa kaksituhatta viisitoista, kaksikymmentäneljä kilometriä uudelleen suunnattua tietä palautti Attabadin yhteyden, mukaan lukien viisi tunnelia. Järvi jäi. Tie löysi toisen tien. Insinöörit asettivat liikenteen uudelle linjalle vuorenrinteen läpi katastrofin muuttaman laakson viereen. Tämä erottelu selittää saavutuksen: yhteyden mukauttamisen siihen maisemaan, joka nyt oli olemassa. Suuret liikennekäytävät kasvavat sekä uudisrakentamisen että uudisrakentamisen myötä.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "Syyskuussa kaksituhatta viisitoista, kaksikymmentäneljä kilometriä uudelleen suunnattua tietä palautti Attabadin yhteyden, mukaan lukien viisi tunnelia."
+    ],
+    [
+      "The lake remained.",
+      "Järvi jäi."
+    ],
+    [
+      "The road found another way.",
+      "Tie löysi toisen tien."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Insinöörit asettivat liikenteen uudelle linjalle vuorenrinteen läpi katastrofin muuttaman laakson viereen."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "Tämä erottelu selittää saavutuksen: yhteyden mukauttamisen siihen maisemaan, joka nyt oli olemassa."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "Suuret liikennekäytävät kasvavat sekä uudisrakentamisen että uudisrakentamisen myötä."
+    ]
+  ]
+}

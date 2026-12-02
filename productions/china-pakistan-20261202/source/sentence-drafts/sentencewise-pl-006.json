@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Wschodnie wybrzeże Chin ma rozległe porty morskie. Jego zachodnie regiony mają inną geografię. Przesyłka z Kaszgaru musi dotrzeć do bramy morskiej lub innej sieci lądowej w kierunku swojego klienta. Gwadar oferuje możliwy kierunek na pakistańskim wybrzeżu Morza Arabskiego. Ale podążaj za linią na południe. Przekracza granicę, wspina się po wysokiej przełęczy, przecina wąskie doliny, przecina Pakistan i dociera do portu. Każda zmiana wprowadza kolejny problem operacyjny.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "Wschodnie wybrzeże Chin ma rozległe porty morskie."
+    ],
+    [
+      "Its western regions face different geography.",
+      "Jego zachodnie regiony mają inną geografię."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "Przesyłka z Kaszgaru musi dotrzeć do bramy morskiej lub innej sieci lądowej w kierunku swojego klienta."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar oferuje możliwy kierunek na pakistańskim wybrzeżu Morza Arabskiego."
+    ],
+    [
+      "But follow the line south.",
+      "Ale podążaj za linią na południe."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Przekracza granicę, wspina się po wysokiej przełęczy, przecina wąskie doliny, przecina Pakistan i dociera do portu."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Każda zmiana wprowadza kolejny problem operacyjny."
+    ]
+  ]
+}

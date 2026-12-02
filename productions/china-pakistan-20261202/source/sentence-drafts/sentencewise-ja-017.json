@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "川が谷底を占めている。 急な斜面がその両側を占める。 道路はそれらの間の位置を見つけなければならない。 高いところから見ると、岩に沿った細いスクラッチのように見えるかもしれない。 道路レベルでは，そのスクラッチは曲線，橋梁，支保構造，排水に関する決定の一連である。 川から遠ざければ 斜面を切る必要があるかもしれない 川に向かって移動すると 侵食される可能性がある 各選択は同じ舗装帯を支えるために必要な作業を変えた。",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "川が谷底を占めている。"
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "急な斜面がその両側を占める。"
+    ],
+    [
+      "The road must find a position between them.",
+      "道路はそれらの間の位置を見つけなければならない。"
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "高いところから見ると、岩に沿った細いスクラッチのように見えるかもしれない。"
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "道路レベルでは，そのスクラッチは曲線，橋梁，支保構造，排水に関する決定の一連である。"
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "川から遠ざければ 斜面を切る必要があるかもしれない"
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "川に向かって移動すると 侵食される可能性がある"
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "各選択は同じ舗装帯を支えるために必要な作業を変えた。"
+    ]
+  ]
+}

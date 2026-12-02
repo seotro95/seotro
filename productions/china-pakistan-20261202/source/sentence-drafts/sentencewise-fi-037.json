@@ -1,0 +1,35 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Upotettu tie Attabadissa on edelleen voimakas kuva, koska se osoittaa yhteyden, jonka maantiede katkaisi. Järven yläpuolella sijaitseva korvaava reitti osoittaa, mitä koordinoidulla suunnittelulla voidaan palauttaa. Laajenna näkymä koko matkalle. Kuljetuksemme on tarvinnut tien korkealle maahan, toimivan rajan, käytettävissä olevat laaksoyhteydet, palvelut Pakistanin halki, rannikkoyhteyden ja järjestelyt satamassa. Jokainen osa antaa jotain, mitä muut eivät voi tarjota. Käytävän hyödyllisyys ilmenee pikemminkin kokonaisesta matkasta kuin sen varrella olevasta kaikkein näyttävimmästä rakenteesta.",
+  "source_sha256": "2129b8b5464dbe1b04814e401196ef9e14e86c9b069329a89859325858ec0620",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The drowned road at Attabad is still a powerful image because it shows a connection that geography interrupted.",
+      "Upotettu tie Attabadissa on edelleen voimakas kuva, koska se osoittaa yhteyden, jonka maantiede katkaisi."
+    ],
+    [
+      "Above the lake, the replacement route shows what coordinated engineering can restore.",
+      "Järven yläpuolella sijaitseva korvaava reitti osoittaa, mitä koordinoidulla suunnittelulla voidaan palauttaa."
+    ],
+    [
+      "Expand the view to the whole journey.",
+      "Laajenna näkymä koko matkalle."
+    ],
+    [
+      "Our shipment has needed a road into the high country, a functioning border, usable valley links, services across Pakistan, a coastal connection, and arrangements at the port.",
+      "Kuljetuksemme on tarvinnut tien korkealle maahan, toimivan rajan, käytettävissä olevat laaksoyhteydet, palvelut Pakistanin halki, rannikkoyhteyden ja järjestelyt satamassa."
+    ],
+    [
+      "Each part contributes something the others cannot supply.",
+      "Jokainen osa antaa jotain, mitä muut eivät voi tarjota."
+    ],
+    [
+      "The corridor's usefulness emerges from the complete journey, rather than from the most spectacular structure along it.",
+      "Käytävän hyödyllisyys ilmenee pikemminkin kokonaisesta matkasta kuin sen varrella olevasta kaikkein näyttävimmästä rakenteesta."
+    ]
+  ]
+}

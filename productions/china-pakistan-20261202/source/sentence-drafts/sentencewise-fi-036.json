@@ -1,0 +1,35 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Konkreettiset säästöt edellyttävät vertailukelpoisia lähtöpaikkoja, määräpaikkoja, rahteja, palvelutasoja ja nykyisiä kustannuksia. Ilman näitä ehtoja etäisyyksien vaikuttava pari ei voi päättää jokaisen lähetyksen vastauksesta. Fyysinen matka luo kuitenkin joukon toisiinsa liittyviä mahdollisuuksia ja rajoituksia. Tekniikka on avannut yhteyksiä vaikean maaston läpi. Asiakkaiden on edelleen päätettävä, miten he käyttävät niitä. Voimme nyt palata ensimmäiselle veden alla olevalle tienkaistaleelle ja vastata kysymykseen, joka toi meidät tänne.",
+  "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
+      "Konkreettiset säästöt edellyttävät vertailukelpoisia lähtöpaikkoja, määräpaikkoja, rahteja, palvelutasoja ja nykyisiä kustannuksia."
+    ],
+    [
+      "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
+      "Ilman näitä ehtoja etäisyyksien vaikuttava pari ei voi päättää jokaisen lähetyksen vastauksesta."
+    ],
+    [
+      "What the physical journey does establish is a set of linked possibilities and constraints.",
+      "Fyysinen matka luo kuitenkin joukon toisiinsa liittyviä mahdollisuuksia ja rajoituksia."
+    ],
+    [
+      "The engineering has opened connections through difficult terrain.",
+      "Tekniikka on avannut yhteyksiä vaikean maaston läpi."
+    ],
+    [
+      "Customers must still decide how to use them.",
+      "Asiakkaiden on edelleen päätettävä, miten he käyttävät niitä."
+    ],
+    [
+      "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
+      "Voimme nyt palata ensimmäiselle veden alla olevalle tienkaistaleelle ja vastata kysymykseen, joka toi meidät tänne."
+    ]
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "完成した回廊リンクには８２０ｋｍの光ファイバプロジェクトも含まれている。 その荷物は情報である：異なる接続を通して物理的な商品と共に移動するオーダー，スケジュール，文書。 交通，通信，エネルギー，産業は互いに依存している。 リンクは協力しなければならない。 工場には電力と顧客が必要であり，輸送には両端の調整が必要である。",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "完成した回廊リンクには８２０ｋｍの光ファイバプロジェクトも含まれている。"
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "その荷物は情報である：異なる接続を通して物理的な商品と共に移動するオーダー，スケジュール，文書。"
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "交通，通信，エネルギー，産業は互いに依存している。"
+    ],
+    [
+      "The links have to cooperate.",
+      "リンクは協力しなければならない。"
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "工場には電力と顧客が必要であり，輸送には両端の調整が必要である。"
+    ]
+  ]
+}

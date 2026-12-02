@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "No dia quatro de janeiro de dois mil dez, um deslizamento de terra bloqueou o rio Hunza. A água se acumulou atrás da rocha e engoliu seções da Rodovia Karakoram, cortando uma importante conexão entre o Paquistão e a China. Limpar os escombros nunca seria suficiente. A própria estrada estava debaixo de água. Os engenheiros acabaram por restaurar a ligação com um novo alinhamento que incluía cinco túneis. Aqui está a primeira surpresa: chegar ao mar depende de sobreviver a um lago no alto das montanhas. O vale tinha se tornado o obstáculo, e o substituto teria que encontrar outro caminho através dele.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "No dia quatro de janeiro de dois mil dez, um deslizamento de terra bloqueou o rio Hunza."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "A água se acumulou atrás da rocha e engoliu seções da Rodovia Karakoram, cortando uma importante conexão entre o Paquistão e a China."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Limpar os escombros nunca seria suficiente."
+    ],
+    [
+      "The road itself was under water.",
+      "A própria estrada estava debaixo de água."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Os engenheiros acabaram por restaurar a ligação com um novo alinhamento que incluía cinco túneis."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Aqui está a primeira surpresa: chegar ao mar depende de sobreviver a um lago no alto das montanhas."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "O vale tinha se tornado o obstáculo, e o substituto teria que encontrar outro caminho através dele."
+    ]
+  ]
+}

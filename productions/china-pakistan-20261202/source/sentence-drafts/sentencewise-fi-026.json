@@ -1,0 +1,35 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Seuraa havainnollistavaa konttiamme turvalliselle rahtialueelle. Työntekijät tarkistavat kuorman paperit, kun taas toinen ajoneuvo odottaa käsittelyalueen ulkopuolella. Lähetys saattaa vaatia varastointia, eri perävaunua tai järjestelyjä sen seuraavaa vaihetta varten. Nämä ovat mahdollisuuksia palveluille ja työpaikoille, mutta ne kuluttavat myös aikaa ja rahaa. Luotettavat telakat, viestintä, polttoaine ja sähkö auttavat tietä toimimaan osana kaupallista järjestelmää. Päällystetystä yhteydestä tulee hyödyllisempi, kun sitä tukevat palvelut pystyvät pysymään sen houkuttelemien liikkeiden vauhdissa.",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow our illustrative container into a secure freight yard.",
+      "Seuraa havainnollistavaa konttiamme turvalliselle rahtialueelle."
+    ],
+    [
+      "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+      "Työntekijät tarkistavat kuorman paperit, kun taas toinen ajoneuvo odottaa käsittelyalueen ulkopuolella."
+    ],
+    [
+      "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+      "Lähetys saattaa vaatia varastointia, eri perävaunua tai järjestelyjä sen seuraavaa vaihetta varten."
+    ],
+    [
+      "These are opportunities for services and jobs, but they also consume time and money.",
+      "Nämä ovat mahdollisuuksia palveluille ja työpaikoille, mutta ne kuluttavat myös aikaa ja rahaa."
+    ],
+    [
+      "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+      "Luotettavat telakat, viestintä, polttoaine ja sähkö auttavat tietä toimimaan osana kaupallista järjestelmää."
+    ],
+    [
+      "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+      "Päällystetystä yhteydestä tulee hyödyllisempi, kun sitä tukevat palvelut pystyvät pysymään sen houkuttelemien liikkeiden vauhdissa."
+    ]
+  ]
+}

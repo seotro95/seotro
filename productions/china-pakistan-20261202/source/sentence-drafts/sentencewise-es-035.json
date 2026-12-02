@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "El aceite hace que el problema de la incrustación sea especialmente claro. Un cisterna mueve una carga enorme. El envío de petróleo al interior por carretera implica vehículos, manipulación, almacenamiento y viajes por montaña. Una autopista por sí sola no proporciona el flujo continuo de una tubería construida específicamente. Por consiguiente, las reclamaciones relativas a un desvío marítimo deben identificar las instalaciones de transporte reales y su capacidad de funcionamiento. El corredor puede tener valor regional a través de comercios, servicios y conexiones particulares, mientras que la mayor parte de los movimientos marítimos distantes siguen dependiendo de otras rutas.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "El aceite hace que el problema de la incrustación sea especialmente claro."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "Un cisterna mueve una carga enorme."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "El envío de petróleo al interior por carretera implica vehículos, manipulación, almacenamiento y viajes por montaña."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "Una autopista por sí sola no proporciona el flujo continuo de una tubería construida específicamente."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Por consiguiente, las reclamaciones relativas a un desvío marítimo deben identificar las instalaciones de transporte reales y su capacidad de funcionamiento."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "El corredor puede tener valor regional a través de comercios, servicios y conexiones particulares, mientras que la mayor parte de los movimientos marítimos distantes siguen dependiendo de otras rutas."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Představte si odvodňovací otvor vedle chráněného prostoru pro údržbu. Voda prochází pod vozovkou, místo aby procházela jejím povrchem. Déšť a voda z tajícího sněhu potřebují někam jít; překážky v tomto toku mohou poškodit konstrukci nesoucí dopravu. Průchod zajišťuje kontrolovaný průchod. Malé struktury nesou velkou odpovědnost. Přes dlouhou horskou silnici je jejich stav důležitý vedle slavných tunelů, i když se nikdo nezastaví, aby je vyfotil.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Představte si odvodňovací otvor vedle chráněného prostoru pro údržbu."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "Voda prochází pod vozovkou, místo aby procházela jejím povrchem."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "Déšť a voda z tajícího sněhu potřebují někam jít; překážky v tomto toku mohou poškodit konstrukci nesoucí dopravu."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "Průchod zajišťuje kontrolovaný průchod."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Malé struktury nesou velkou odpovědnost."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "Přes dlouhou horskou silnici je jejich stav důležitý vedle slavných tunelů, i když se nikdo nezastaví, aby je vyfotil."
+    ]
+  ]
+}

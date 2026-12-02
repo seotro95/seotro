@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Nyt laita todellinen tilaus tuon säiliön sisälle. Ehkä asiakas tarvitsee valmistettuja osia tiettyyn viikkoon mennessä. Asiaankuuluvasta kysymyksestä tulee toimitettujen tuotteiden kokonaiskustannus: kuljetus, käsittely, paperityöt, varastointi, vakuutus ja viivästyksen seuraukset. Etäisyys on yksi merkintä tässä laskelmassa. Luotettavuus voi muuttaa vastausta. Reitti voi olla arvokas joillekin Länsi-Kiinan lähetyksille, mutta siitä ei tule parasta vaihtoehtoa tavaroille, jotka on valmistettu Itä-Kiinan sataman vieressä. Lähtevä tehdas ja vastaanottava asiakas kuuluvat samaan kuvaan kuin tie.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Nyt laita todellinen tilaus tuon säiliön sisälle."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Ehkä asiakas tarvitsee valmistettuja osia tiettyyn viikkoon mennessä."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "Asiaankuuluvasta kysymyksestä tulee toimitettujen tuotteiden kokonaiskustannus: kuljetus, käsittely, paperityöt, varastointi, vakuutus ja viivästyksen seuraukset."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "Etäisyys on yksi merkintä tässä laskelmassa."
+    ],
+    [
+      "Reliability may change the answer.",
+      "Luotettavuus voi muuttaa vastausta."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Reitti voi olla arvokas joillekin Länsi-Kiinan lähetyksille, mutta siitä ei tule parasta vaihtoehtoa tavaroille, jotka on valmistettu Itä-Kiinan sataman vieressä."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "Lähtevä tehdas ja vastaanottava asiakas kuuluvat samaan kuvaan kuin tie."
+    ]
+  ]
+}

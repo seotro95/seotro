@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Un río ocupa el fondo del valle. Escarpadas laderas ocupan sus lados. El camino debe encontrar una posición entre ellos. Desde un punto de vista alto, puede parecer un rasguño delgado a lo largo de la roca. A nivel de carretera, ese rasguño es una secuencia de decisiones sobre curvas, puentes, estructuras de retención y drenaje. Si lo alejas del río, es posible que tengas que cortar en la ladera. Si lo mueves hacia el río, podrías exponerlo a la erosión. Cada elección cambia el trabajo necesario para soportar la misma franja de pavimento.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Un río ocupa el fondo del valle."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Escarpadas laderas ocupan sus lados."
+    ],
+    [
+      "The road must find a position between them.",
+      "El camino debe encontrar una posición entre ellos."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Desde un punto de vista alto, puede parecer un rasguño delgado a lo largo de la roca."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "A nivel de carretera, ese rasguño es una secuencia de decisiones sobre curvas, puentes, estructuras de retención y drenaje."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Si lo alejas del río, es posible que tengas que cortar en la ladera."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Si lo mueves hacia el río, podrías exponerlo a la erosión."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Cada elección cambia el trabajo necesario para soportar la misma franja de pavimento."
+    ]
+  ]
+}

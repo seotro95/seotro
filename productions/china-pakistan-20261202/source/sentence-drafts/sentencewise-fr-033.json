@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Deux conteneurs identiques peuvent avoir des économies de transport très différentes. L'un transporte des marchandises de valeur qui pèsent relativement peu; un autre tient un produit lourd et peu coûteux. Leurs propriétaires peuvent choisir différents itinéraires à partir de la même ville. La charge change la réponse. Un délai, un chargement de retour ou une nouvelle destination modifient à nouveau le calcul. Un couloir utile attire les clients à plusieurs reprises. Le succès signifie que suffisamment d’entreprises trouvent que le service complet vaut la peine d’être acheté, plutôt qu’un véhicule qui complète le voyage.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Deux conteneurs identiques peuvent avoir des économies de transport très différentes."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "L'un transporte des marchandises de valeur qui pèsent relativement peu; un autre tient un produit lourd et peu coûteux."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Leurs propriétaires peuvent choisir différents itinéraires à partir de la même ville."
+    ],
+    [
+      "The load changes the answer.",
+      "La charge change la réponse."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Un délai, un chargement de retour ou une nouvelle destination modifient à nouveau le calcul."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Un couloir utile attire les clients à plusieurs reprises."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Le succès signifie que suffisamment d’entreprises trouvent que le service complet vaut la peine d’être acheté, plutôt qu’un véhicule qui complète le voyage."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Un buque portacontenedores lleva miles de cajas de acero. Mueve la misma carga por carretera y se convierte en un inmenso número de viajes separados. En el mar, las rutas concurridas también encuentran pasajes estrechos. Entre la península de Malasia y Sumatra, el estrecho de Malaca une los océanos Índico y Pacífico. Su posición es importante para el comercio entre Oriente Medio y Asia Oriental. El cuello de botella tiene consecuencias globales. Mantener rutas alternativas disponibles plantea cuestiones de resiliencia, así como de distancia.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Un buque portacontenedores lleva miles de cajas de acero."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Mueve la misma carga por carretera y se convierte en un inmenso número de viajes separados."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "En el mar, las rutas concurridas también encuentran pasajes estrechos."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Entre la península de Malasia y Sumatra, el estrecho de Malaca une los océanos Índico y Pacífico."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Su posición es importante para el comercio entre Oriente Medio y Asia Oriental."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "El cuello de botella tiene consecuencias globales."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Mantener rutas alternativas disponibles plantea cuestiones de resiliencia, así como de distancia."
+    ]
+  ]
+}

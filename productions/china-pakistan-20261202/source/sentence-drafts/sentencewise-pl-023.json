@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Również most i tunel rozwiązują różne elementy wyrównania. Jeden przechodzi przez lukę, drugi przechodzi przez barierę. Pomiędzy nimi znajdują się krótsze otwarte odcinki, które nadal muszą bezpiecznie łączyć się z otaczającą drogą. Pomyśl o złożeniu zdania, w którym każde słowo musi spotkać się z następnym dokładnie we właściwym miejscu. Brakujące ogniwo łamie znaczenie. Na trasie transportu towarowego brakujące połączenie przerywa podróż. Dlatego udana renowacja ma znaczenie wykraczające poza całkowitą długość wydobytej skały lub ułożonej nawierzchni.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Również most i tunel rozwiązują różne elementy wyrównania."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Jeden przechodzi przez lukę, drugi przechodzi przez barierę."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Pomiędzy nimi znajdują się krótsze otwarte odcinki, które nadal muszą bezpiecznie łączyć się z otaczającą drogą."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Pomyśl o złożeniu zdania, w którym każde słowo musi spotkać się z następnym dokładnie we właściwym miejscu."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Brakujące ogniwo łamie znaczenie."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Na trasie transportu towarowego brakujące połączenie przerywa podróż."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Dlatego udana renowacja ma znaczenie wykraczające poza całkowitą długość wydobytej skały lub ułożonej nawierzchni."
+    ]
+  ]
+}

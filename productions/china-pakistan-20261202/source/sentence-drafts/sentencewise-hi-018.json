@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "इसका निर्माण एक संरक्षित क्षेत्र के रूप में किया गया है। इसकी सतह के नीचे से पानी बहता है, न कि सतह के ऊपर से। बारिश और पिघलने वाले पानी को कहीं जाने की जरूरत होती है; उस प्रवाह को बाधित करना, परिवहन को ले जाने वाली संरचना को नुकसान पहुंचा सकता है। एक टर्मिनल एक नियंत्रित मार्ग प्रदान करता है। छोटी-छोटी संरचनाएं बड़ी-बड़ी जिम्मेदारियां उठाती हैं। एक लंबी पहाड़ी सड़क के पार, उनकी स्थिति प्रसिद्ध सुरंगों के साथ महत्वपूर्ण है, यहां तक ​​कि जब कोई भी उनकी तस्वीर लेने के लिए रुकता नहीं है।",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "इसका निर्माण एक संरक्षित क्षेत्र के रूप में किया गया है।"
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "इसकी सतह के नीचे से पानी बहता है, न कि सतह के ऊपर से।"
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "बारिश और पिघलने वाले पानी को कहीं जाने की जरूरत होती है; उस प्रवाह को बाधित करना, परिवहन को ले जाने वाली संरचना को नुकसान पहुंचा सकता है।"
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "एक टर्मिनल एक नियंत्रित मार्ग प्रदान करता है।"
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "छोटी-छोटी संरचनाएं बड़ी-बड़ी जिम्मेदारियां उठाती हैं।"
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "एक लंबी पहाड़ी सड़क के पार, उनकी स्थिति प्रसिद्ध सुरंगों के साथ महत्वपूर्ण है, यहां तक ​​कि जब कोई भी उनकी तस्वीर लेने के लिए रुकता नहीं है।"
+    ]
+  ]
+}

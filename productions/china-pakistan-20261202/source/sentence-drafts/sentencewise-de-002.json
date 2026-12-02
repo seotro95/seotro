@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Am vierten Januar zweitausend zehn blockierte ein Erdrutsch den Fluss Hunza. Wasser sammelte sich hinter dem Felsen und verschlang Abschnitte des Karakoram Highways, wodurch eine wichtige Verbindung zwischen Pakistan und China unterbrochen wurde. Trümmer zu räumen würde nie genug sein. Die Straße selbst war unter Wasser. Die Ingenieure stellten schließlich die Verbindung mit einer neuen Ausrichtung wieder her, die fünf Tunnel umfasste. Hier ist die erste Überraschung: Das Erreichen des Meeres hängt davon ab, einen See hoch in den Bergen zu überleben. Das Tal war zum Hindernis geworden, und der Ersatz musste einen anderen Weg durch es finden.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "Am vierten Januar zweitausend zehn blockierte ein Erdrutsch den Fluss Hunza."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "Wasser sammelte sich hinter dem Felsen und verschlang Abschnitte des Karakoram Highways, wodurch eine wichtige Verbindung zwischen Pakistan und China unterbrochen wurde."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Trümmer zu räumen würde nie genug sein."
+    ],
+    [
+      "The road itself was under water.",
+      "Die Straße selbst war unter Wasser."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Die Ingenieure stellten schließlich die Verbindung mit einer neuen Ausrichtung wieder her, die fünf Tunnel umfasste."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Hier ist die erste Überraschung: Das Erreichen des Meeres hängt davon ab, einen See hoch in den Bergen zu überleben."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "Das Tal war zum Hindernis geworden, und der Ersatz musste einen anderen Weg durch es finden."
+    ]
+  ]
+}

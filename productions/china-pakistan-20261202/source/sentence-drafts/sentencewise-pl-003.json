@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Wyobraź sobie załadowaną ciężarówkę zbliżającą się do wody, zanim otworzyła się ta wymiana. Jego ładunek nie może pływać. Przeprawa łodzią dodaje kolejny transfer, kolejną kolejkę i kolejną szansę na przegapienie dostawy. Daleko, statek ma swój własny czas wypłynięcia. To właśnie zawiera w sobie korytarz transportowy: oddzielne podróże, które muszą się ze sobą zgadzać. Piękna droga rozwiązuje tylko część problemu. W Attabadzie brakujące połączenie uczyniło tę zależność widoczną. Jeden przerwany odcinek mógłby powstrzymać ruchy daleko poza dolinę.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Wyobraź sobie załadowaną ciężarówkę zbliżającą się do wody, zanim otworzyła się ta wymiana."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Jego ładunek nie może pływać."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Przeprawa łodzią dodaje kolejny transfer, kolejną kolejkę i kolejną szansę na przegapienie dostawy."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Daleko, statek ma swój własny czas wypłynięcia."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "To właśnie zawiera w sobie korytarz transportowy: oddzielne podróże, które muszą się ze sobą zgadzać."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Piękna droga rozwiązuje tylko część problemu."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "W Attabadzie brakujące połączenie uczyniło tę zależność widoczną."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Jeden przerwany odcinek mógłby powstrzymać ruchy daleko poza dolinę."
+    ]
+  ]
+}

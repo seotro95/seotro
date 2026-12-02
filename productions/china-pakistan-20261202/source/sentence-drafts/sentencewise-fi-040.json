@@ -1,0 +1,39 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Todisteet tukevat tärkeää tieyhteyttä, kunnostettua kulkua Attabadissa, valmiiksi saatettuja käytävähankkeita ja satamaa, jossa on todelliset tilat. Se osoittaa myös, miksi etäisyys ei yksinään voi korvata meriliikennettä yleisesti. Kaupallinen menestys on osoitettava jatkuvalla palvelulla ja toistuvalla kysynnällä. Kun kuorma-auto poistuu tunnelista, turkoosi järvi palaa takaisin tien viereen. Suunnittelu on mahdollistanut uuden matkan. Vahvin jäljellä oleva kysymys on yksinkertainen. Mitkä matkat tekevät tästä yhteydestä avoimen pitämisen arvoisen?",
+  "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+      "Todisteet tukevat tärkeää tieyhteyttä, kunnostettua kulkua Attabadissa, valmiiksi saatettuja käytävähankkeita ja satamaa, jossa on todelliset tilat."
+    ],
+    [
+      "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+      "Se osoittaa myös, miksi etäisyys ei yksinään voi korvata meriliikennettä yleisesti."
+    ],
+    [
+      "Commercial success must be demonstrated through continuing service and repeat demand.",
+      "Kaupallinen menestys on osoitettava jatkuvalla palvelulla ja toistuvalla kysynnällä."
+    ],
+    [
+      "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+      "Kun kuorma-auto poistuu tunnelista, turkoosi järvi palaa takaisin tien viereen."
+    ],
+    [
+      "Engineering has made another journey possible.",
+      "Suunnittelu on mahdollistanut uuden matkan."
+    ],
+    [
+      "The strongest remaining question is simple.",
+      "Vahvin jäljellä oleva kysymys on yksinkertainen."
+    ],
+    [
+      "Which journeys will make this connection worth keeping open?",
+      "Mitkä matkat tekevät tästä yhteydestä avoimen pitämisen arvoisen?"
+    ]
+  ]
+}

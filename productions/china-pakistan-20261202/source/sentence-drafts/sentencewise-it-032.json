@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Un piano generale descrive un futuro previsto; un’inaugurazione segna una particolare pietra miliare; il servizio continuo richiede la propria prova. Questi dovrebbero rimanere separati quando si giudica il porto e la città. L'aeroporto e la zona franca aggiungono ulteriori possibilità, ma la nostra spedizione ha ancora bisogno di un collegamento marittimo adatto al suo cliente. La gru può mettere una scatola su una banchina. Non può creare la domanda per i contenuti. Dopo le montagne e l'autostrada, l'ostacolo più difficile rimasto potrebbe non avere alcuna forma drammatica. Può essere uno spazio vuoto su un programma di navigazione.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "Un piano generale descrive un futuro previsto; un’inaugurazione segna una particolare pietra miliare; il servizio continuo richiede la propria prova."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Questi dovrebbero rimanere separati quando si giudica il porto e la città."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "L'aeroporto e la zona franca aggiungono ulteriori possibilità, ma la nostra spedizione ha ancora bisogno di un collegamento marittimo adatto al suo cliente."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "La gru può mettere una scatola su una banchina."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Non può creare la domanda per i contenuti."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Dopo le montagne e l'autostrada, l'ostacolo più difficile rimasto potrebbe non avere alcuna forma drammatica."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Può essere uno spazio vuoto su un programma di navigazione."
+    ]
+  ]
+}

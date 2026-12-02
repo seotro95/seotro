@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Olie maakt het schaalprobleem vooral duidelijk. Een tanker verplaatst een enorme lading. Het verzenden van olie landinwaarts over de weg brengt voertuigen, verwerking, opslag en reizen in de bergen met zich mee. Een snelweg alleen biedt niet de continue stroom van een speciaal gebouwde pijpleiding. Claims over een oceaanbypass moeten daarom de daadwerkelijke transportfaciliteiten en hun operationele capaciteit identificeren. De corridor kan regionale waarde hebben door specifieke handel, diensten en verbindingen, terwijl het grootste deel van de maritieme bewegingen over lange afstanden afhankelijk blijft van andere routes.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "Olie maakt het schaalprobleem vooral duidelijk."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "Een tanker verplaatst een enorme lading."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "Het verzenden van olie landinwaarts over de weg brengt voertuigen, verwerking, opslag en reizen in de bergen met zich mee."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "Een snelweg alleen biedt niet de continue stroom van een speciaal gebouwde pijpleiding."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Claims over een oceaanbypass moeten daarom de daadwerkelijke transportfaciliteiten en hun operationele capaciteit identificeren."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "De corridor kan regionale waarde hebben door specifieke handel, diensten en verbindingen, terwijl het grootste deel van de maritieme bewegingen over lange afstanden afhankelijk blijft van andere routes."
+    ]
+  ]
+}

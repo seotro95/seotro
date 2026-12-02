@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Una striscia di strada nera scompare sotto l'acqua turchese. Perché un'autostrada per l'oceano dovrebbe finire sul fondo di un lago? Questa è Attabad, nel nord del Pakistan. Oltre l'acqua, i camion ora entrano in gallerie scavate nel fianco della montagna. Seguendo una spedizione dalla Cina occidentale al Mar Arabico, appare una domanda più grande. Cosa serve per rendere utile questo percorso di montagna, giorno dopo giorno? La risposta inizia con un fiume che improvvisamente ha smesso di muoversi.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "Una striscia di strada nera scompare sotto l'acqua turchese."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "Perché un'autostrada per l'oceano dovrebbe finire sul fondo di un lago?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "Questa è Attabad, nel nord del Pakistan."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "Oltre l'acqua, i camion ora entrano in gallerie scavate nel fianco della montagna."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "Seguendo una spedizione dalla Cina occidentale al Mar Arabico, appare una domanda più grande."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "Cosa serve per rendere utile questo percorso di montagna, giorno dopo giorno?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "La risposta inizia con un fiume che improvvisamente ha smesso di muoversi."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "黒い道路が緑色の水の下に消えていく。 なぜ海に向かう高速道路が 湖の底で終わるのか？ パキスタン北部のアッタバードです 水の向こう側では、トラックは山の斜面を切り開いたトンネルに入る。 中国西部からアラビア海への一つの輸送を追跡すると、より大きな疑問が現れる。 この山のルートを日々有用にするには 何が必要なのか？ 答えは突然流れを止めた川から始まる。",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "黒い道路が緑色の水の下に消えていく。"
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "なぜ海に向かう高速道路が 湖の底で終わるのか？"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "パキスタン北部のアッタバードです"
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "水の向こう側では、トラックは山の斜面を切り開いたトンネルに入る。"
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "中国西部からアラビア海への一つの輸送を追跡すると、より大きな疑問が現れる。"
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "この山のルートを日々有用にするには 何が必要なのか？"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "答えは突然流れを止めた川から始まる。"
+    ]
+  ]
+}

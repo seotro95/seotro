@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "이제 위를 보세요. 느슨한 바위는 위에서 경로에 도달할 수 있으며, 강은 아래에서 지지대를 공격할 수 있습니다. 엔지니어는 지형을 연구하고 정렬을 선택하며 특정 위치에 적합한 보호 조치를 사용합니다. 유지보수 팀은 검사, 청소 및 수리합니다. 운전자는 열린 도로, 좁은 도로 또는 일시적으로 사용할 수 없는 도로로 결과를 경험합니다. 배송 고객은 정시에 도착하거나 새로운 계획이 필요한 배송으로 경험합니다. 지질학적 과정은 결과의 매우 직접적인 사슬을 통해 상업적 일정의 일부가 된다.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "이제 위를 보세요."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "느슨한 바위는 위에서 경로에 도달할 수 있으며, 강은 아래에서 지지대를 공격할 수 있습니다."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "엔지니어는 지형을 연구하고 정렬을 선택하며 특정 위치에 적합한 보호 조치를 사용합니다."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "유지보수 팀은 검사, 청소 및 수리합니다."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "운전자는 열린 도로, 좁은 도로 또는 일시적으로 사용할 수 없는 도로로 결과를 경험합니다."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "배송 고객은 정시에 도착하거나 새로운 계획이 필요한 배송으로 경험합니다."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "지질학적 과정은 결과의 매우 직접적인 사슬을 통해 상업적 일정의 일부가 된다."
+    ]
+  ]
+}

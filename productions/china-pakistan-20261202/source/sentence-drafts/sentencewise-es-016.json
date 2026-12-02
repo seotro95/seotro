@@ -1,0 +1,39 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "La operación durante todo el año describe un compromiso administrativo y operativo. No puede garantizar el tráfico ininterrumpido a través de cada tormenta. Ese es el límite corto para mantener al lado del anuncio. Por debajo del pase, la tarea cambia de nuevo. La nieve da paso a las paredes empinadas del valle, y la carretera comienza a negociar el espacio entre la roca y el agua en movimiento. Pasar por encima de la cresta ha respondido a una pregunta. No ha respondido a la siguiente: ¿Dónde pueden los ingenieros colocar una carretera confiable cuando el valle no ofrece casi ningún espacio de repuesto?",
+  "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Year-round operation describes an administrative and operational commitment.",
+      "La operación durante todo el año describe un compromiso administrativo y operativo."
+    ],
+    [
+      "It cannot guarantee uninterrupted traffic through every storm.",
+      "No puede garantizar el tráfico ininterrumpido a través de cada tormenta."
+    ],
+    [
+      "That is the short limit to keep beside the announcement.",
+      "Ese es el límite corto para mantener al lado del anuncio."
+    ],
+    [
+      "Below the pass, the task changes again.",
+      "Por debajo del pase, la tarea cambia de nuevo."
+    ],
+    [
+      "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+      "La nieve da paso a las paredes empinadas del valle, y la carretera comienza a negociar el espacio entre la roca y el agua en movimiento."
+    ],
+    [
+      "Getting over the crest has answered one question.",
+      "Pasar por encima de la cresta ha respondido a una pregunta."
+    ],
+    [
+      "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+      "No ha respondido a la siguiente: ¿Dónde pueden los ingenieros colocar una carretera confiable cuando el valle no ofrece casi ningún espacio de repuesto?"
+    ]
+  ]
+}

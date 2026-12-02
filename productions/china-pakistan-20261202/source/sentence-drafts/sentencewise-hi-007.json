@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "अब उस कंटेनर के अंदर एक वास्तविक आदेश डालो. इसका उपयोग किसी विशेष वस्तु को एक निश्चित समय के लिए रखने के लिए किया जाता है। प्रासंगिक प्रश्न पूर्ण वितरित लागत बन जाता है: परिवहन, निपटान, कागजी कार्रवाई, भंडारण, बीमा और देरी के परिणाम। दूरी इस गणना में एक प्रविष्टि है. इसका अर्थ यह हो सकता है कि उत्तर बदल सकता है। एक मार्ग कुछ पश्चिमी चीनी शिपिंग के लिए मूल्यवान हो सकता है, बिना किसी पूर्वी चीनी बंदरगाह के पास किए गए माल के लिए सबसे अच्छा विकल्प बनने के लिए। इसकी शुरुआती दुकान और प्राप्त करने वाला ग्राहक सड़क के समान ही चित्र में हैं।",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "अब उस कंटेनर के अंदर एक वास्तविक आदेश डालो."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "इसका उपयोग किसी विशेष वस्तु को एक निश्चित समय के लिए रखने के लिए किया जाता है।"
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "प्रासंगिक प्रश्न पूर्ण वितरित लागत बन जाता है: परिवहन, निपटान, कागजी कार्रवाई, भंडारण, बीमा और देरी के परिणाम।"
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "दूरी इस गणना में एक प्रविष्टि है."
+    ],
+    [
+      "Reliability may change the answer.",
+      "इसका अर्थ यह हो सकता है कि उत्तर बदल सकता है।"
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "एक मार्ग कुछ पश्चिमी चीनी शिपिंग के लिए मूल्यवान हो सकता है, बिना किसी पूर्वी चीनी बंदरगाह के पास किए गए माल के लिए सबसे अच्छा विकल्प बनने के लिए।"
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "इसकी शुरुआती दुकान और प्राप्त करने वाला ग्राहक सड़क के समान ही चित्र में हैं।"
+    ]
+  ]
+}

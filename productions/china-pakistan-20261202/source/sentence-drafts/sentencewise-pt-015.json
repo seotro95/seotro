@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Um veículo de limpeza de neve dá à política uma forma física. Sua lâmina empurra o material para longe da estrada, mas uma seção limpa é apenas parte da rota. Os motoristas ainda dependem da visibilidade, dos serviços disponíveis e das decisões tomadas na estrada. A próxima queda de neve torna-se o teste. Manter esse portão disponível requer trabalho recorrente, equipamentos e pessoas capazes de operar durante os meses frios. Um anúncio cria uma tarefa que deve ser realizada no terreno.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "Um veículo de limpeza de neve dá à política uma forma física."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Sua lâmina empurra o material para longe da estrada, mas uma seção limpa é apenas parte da rota."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Os motoristas ainda dependem da visibilidade, dos serviços disponíveis e das decisões tomadas na estrada."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "A próxima queda de neve torna-se o teste."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Manter esse portão disponível requer trabalho recorrente, equipamentos e pessoas capazes de operar durante os meses frios."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Um anúncio cria uma tarefa que deve ser realizada no terreno."
+    ]
+  ]
+}

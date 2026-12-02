@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "움직이는 차량으로 그 터널 중 하나에 들어가는 것을 상상해보세요. 밝은 일광이 밝은 인테리어가 됩니다. 이 루트는 바위 사이를 지나가는 선을 따라 펼쳐진 호수 해안으로 돌아갑니다. 외부에서 보면, 포털은 두 환경 사이의 만남을 나타냅니다. 도로 터널 내부에는 안정적인 개구, 배수, 적절한 도로, 설계에 적합한 운영 조치가 필요합니다. 운전 표면은 여행자가 만지는 부분일 뿐입니다. 엔지니어링의 대부분은 시간이 지남에 따라 사용 가능한 공간을 유지하기 위해 존재합니다.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "움직이는 차량으로 그 터널 중 하나에 들어가는 것을 상상해보세요."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "밝은 일광이 밝은 인테리어가 됩니다."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "이 루트는 바위 사이를 지나가는 선을 따라 펼쳐진 호수 해안으로 돌아갑니다."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "외부에서 보면, 포털은 두 환경 사이의 만남을 나타냅니다."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "도로 터널 내부에는 안정적인 개구, 배수, 적절한 도로, 설계에 적합한 운영 조치가 필요합니다."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "운전 표면은 여행자가 만지는 부분일 뿐입니다."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "엔지니어링의 대부분은 시간이 지남에 따라 사용 가능한 공간을 유지하기 위해 존재합니다."
+    ]
+  ]
+}

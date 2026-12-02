@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "L'huile rend le problème de l'échelle particulièrement clair. Un camion-citerne déplace une charge énorme. L’expédition de pétrole à l’intérieur des terres par la route implique des véhicules, une manutention, un stockage et des déplacements en montagne. Une autoroute à elle seule ne fournit pas le débit continu d'un pipeline construit à cet effet. Les revendications concernant un contournement océanique doivent donc identifier les installations de transport réelles et leur capacité opérationnelle. Le corridor peut avoir une valeur régionale grâce à des échanges commerciaux, des services et des liaisons particuliers, alors que la majeure partie des mouvements maritimes à longue distance continue de dépendre d’autres routes.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "L'huile rend le problème de l'échelle particulièrement clair."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "Un camion-citerne déplace une charge énorme."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "L’expédition de pétrole à l’intérieur des terres par la route implique des véhicules, une manutention, un stockage et des déplacements en montagne."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "Une autoroute à elle seule ne fournit pas le débit continu d'un pipeline construit à cet effet."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Les revendications concernant un contournement océanique doivent donc identifier les installations de transport réelles et leur capacité opérationnelle."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "Le corridor peut avoir une valeur régionale grâce à des échanges commerciaux, des services et des liaisons particuliers, alors que la majeure partie des mouvements maritimes à longue distance continue de dépendre d’autres routes."
+    ]
+  ]
+}

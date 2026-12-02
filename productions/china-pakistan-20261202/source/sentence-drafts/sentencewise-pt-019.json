@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Agora olhe para cima. A rocha solta pode atingir a rota de cima, enquanto um rio pode atacar seu suporte de baixo. Os engenheiros estudam o solo, escolhem alinhamentos e usam medidas de proteção adequadas a locais específicos. As equipes de manutenção inspecionam, limpa e repara. Um motorista experimenta o resultado como uma estrada aberta, estreita ou temporariamente indisponível. O cliente de envio experimenta isso como uma entrega que chega a tempo ou precisa de um novo plano. Os processos geológicos tornam-se parte de um cronograma comercial através de uma cadeia muito direta de consequências.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Agora olhe para cima."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "A rocha solta pode atingir a rota de cima, enquanto um rio pode atacar seu suporte de baixo."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Os engenheiros estudam o solo, escolhem alinhamentos e usam medidas de proteção adequadas a locais específicos."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "As equipes de manutenção inspecionam, limpa e repara."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "Um motorista experimenta o resultado como uma estrada aberta, estreita ou temporariamente indisponível."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "O cliente de envio experimenta isso como uma entrega que chega a tempo ou precisa de um novo plano."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Os processos geológicos tornam-se parte de um cronograma comercial através de uma cadeia muito direta de consequências."
+    ]
+  ]
+}

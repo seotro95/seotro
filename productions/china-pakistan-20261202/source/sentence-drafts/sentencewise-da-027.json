@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "De færdiggjorte korridorforbindelser omfatter også et fiberoptisk projekt på 820 km. Dens last er information: ordrer, tidsplaner og dokumenter, der rejser sammen med fysiske varer gennem en anden forbindelse. Transport, kommunikation, energi og industri er afhængige af hinanden. Forbindelserne skal samarbejde. En fabrik har brug for strøm og kunder; en forsendelse har brug for ordninger i begge ender.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "De færdiggjorte korridorforbindelser omfatter også et fiberoptisk projekt på 820 km."
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "Dens last er information: ordrer, tidsplaner og dokumenter, der rejser sammen med fysiske varer gennem en anden forbindelse."
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "Transport, kommunikation, energi og industri er afhængige af hinanden."
+    ],
+    [
+      "The links have to cooperate.",
+      "Forbindelserne skal samarbejde."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "En fabrik har brug for strøm og kunder; en forsendelse har brug for ordninger i begge ender."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Działanie całoroczne określa zaangażowanie administracyjne i operacyjne. Nie może zagwarantować nieprzerwanego ruchu przez każdą burzę. To jest krótki limit, aby zachować obok ogłoszenia. Poniżej przejścia zadanie zmienia się ponownie. Śnieg ustępuje miejsca stromym ścianom doliny, a droga zaczyna negocjować przestrzeń między skałami i poruszającą się wodą. Przejście przez grzbiet dało odpowiedź na jedno pytanie. Nie odpowiedział na następne pytanie: gdzie inżynierowie mogą umieścić niezawodną drogę, gdy dolina nie oferuje prawie żadnej przestrzeni?",
+  "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Year-round operation describes an administrative and operational commitment.",
+      "Działanie całoroczne określa zaangażowanie administracyjne i operacyjne."
+    ],
+    [
+      "It cannot guarantee uninterrupted traffic through every storm.",
+      "Nie może zagwarantować nieprzerwanego ruchu przez każdą burzę."
+    ],
+    [
+      "That is the short limit to keep beside the announcement.",
+      "To jest krótki limit, aby zachować obok ogłoszenia."
+    ],
+    [
+      "Below the pass, the task changes again.",
+      "Poniżej przejścia zadanie zmienia się ponownie."
+    ],
+    [
+      "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+      "Śnieg ustępuje miejsca stromym ścianom doliny, a droga zaczyna negocjować przestrzeń między skałami i poruszającą się wodą."
+    ],
+    [
+      "Getting over the crest has answered one question.",
+      "Przejście przez grzbiet dało odpowiedź na jedno pytanie."
+    ],
+    [
+      "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+      "Nie odpowiedział na następne pytanie: gdzie inżynierowie mogą umieścić niezawodną drogę, gdy dolina nie oferuje prawie żadnej przestrzeni?"
+    ]
+  ]
+}

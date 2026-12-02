@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Etelään päin tie johtaa Tashkurganiin ja korkeaan maahan lähellä Pakistanin rajaa. Asutukset, laidunmaat, kalpeat rinteet ja lumihuiput korvaavat ajatuksen kahden pisteen välisestä tyhjästä tilasta. Myös vanhempien matkustajien oli löydettävä kulkukelpoisia reittejä näiden maisemien läpi. Silkkitiet muodostivat reittien ja pysähdyspaikkojen vaihtelevan verkoston. Kauppiaat tarvitsivat vettä, ruokaa, suojaa, eläimiä ja sopimuksia matkan varrella olevien ihmisten kanssa. Heidän matkansa olivat riippuvaisia paikallisten yhteyksien ketjusta, aivan kuten nykyaikainen kuljetus on riippuvainen päällystetyn pinnan ulkopuolisista palveluista.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Etelään päin tie johtaa Tashkurganiin ja korkeaan maahan lähellä Pakistanin rajaa."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Asutukset, laidunmaat, kalpeat rinteet ja lumihuiput korvaavat ajatuksen kahden pisteen välisestä tyhjästä tilasta."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Myös vanhempien matkustajien oli löydettävä kulkukelpoisia reittejä näiden maisemien läpi."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Silkkitiet muodostivat reittien ja pysähdyspaikkojen vaihtelevan verkoston."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Kauppiaat tarvitsivat vettä, ruokaa, suojaa, eläimiä ja sopimuksia matkan varrella olevien ihmisten kanssa."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Heidän matkansa olivat riippuvaisia paikallisten yhteyksien ketjusta, aivan kuten nykyaikainen kuljetus on riippuvainen päällystetyn pinnan ulkopuolisista palveluista."
+    ]
+  ]
+}

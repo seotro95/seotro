@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Un porte-conteneurs transporte des milliers de boîtes en acier. Déplacer la même cargaison par la route et il devient un immense nombre de voyages séparés. En mer, les routes très fréquentées rencontrent aussi des passages étroits. Entre la péninsule malaise et Sumatra, le détroit de Malacca relie les océans Indien et Pacifique. Sa position est importante pour le commerce entre le Moyen-Orient et l'Asie de l'Est. Le goulet d’étranglement a des conséquences mondiales. Le maintien d’itinéraires alternatifs soulève des questions de résilience ainsi que de distance.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Un porte-conteneurs transporte des milliers de boîtes en acier."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Déplacer la même cargaison par la route et il devient un immense nombre de voyages séparés."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "En mer, les routes très fréquentées rencontrent aussi des passages étroits."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Entre la péninsule malaise et Sumatra, le détroit de Malacca relie les océans Indien et Pacifique."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Sa position est importante pour le commerce entre le Moyen-Orient et l'Asie de l'Est."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Le goulet d’étranglement a des conséquences mondiales."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Le maintien d’itinéraires alternatifs soulève des questions de résilience ainsi que de distance."
+    ]
+  ]
+}

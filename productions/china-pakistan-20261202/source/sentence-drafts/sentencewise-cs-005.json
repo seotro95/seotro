@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Kontejnerová loď přepravuje tisíce ocelových krabic. Pokud přepravíte stejný náklad po silnici, stane se z toho obrovské množství samostatných cest. Na moři se rušné trasy také setkávají s úzkými průchody. Mezi Malajským poloostrovem a Sumatrou se nachází Malacký průliv, který spojuje Indický a Tichý oceán. Jeho poloha je důležitá pro obchod mezi Středním východem a východní Asií. Tato překážka má globální důsledky. Udržování alternativních tras vyvolává otázky odolnosti i vzdálenosti.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Kontejnerová loď přepravuje tisíce ocelových krabic."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Pokud přepravíte stejný náklad po silnici, stane se z toho obrovské množství samostatných cest."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "Na moři se rušné trasy také setkávají s úzkými průchody."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Mezi Malajským poloostrovem a Sumatrou se nachází Malacký průliv, který spojuje Indický a Tichý oceán."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Jeho poloha je důležitá pro obchod mezi Středním východem a východní Asií."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Tato překážka má globální důsledky."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Udržování alternativních tras vyvolává otázky odolnosti i vzdálenosti."
+    ]
+  ]
+}

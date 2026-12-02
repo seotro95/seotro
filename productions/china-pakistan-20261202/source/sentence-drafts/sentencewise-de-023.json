@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Eine Brücke und ein Tunnel lösen auch verschiedene Teile der Ausrichtung. Der eine überspannt eine Lücke, der andere durchquert eine Barriere. Dazwischen müssen noch kürzere offene Abschnitte sicher mit der umgebenden Straße verbunden werden. Stellen Sie sich einen Satz vor, in dem jedes Wort das nächste an genau der richtigen Stelle treffen muss. Ein fehlendes Glied bricht die Bedeutung. Auf einer Frachtstrecke bricht eine fehlende Verbindung die Reise. Deshalb ist die erfolgreiche Restaurierung über die Gesamtlänge des ausgehobenen Gesteins oder des verlegten Pflasters hinaus von Bedeutung.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Eine Brücke und ein Tunnel lösen auch verschiedene Teile der Ausrichtung."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Der eine überspannt eine Lücke, der andere durchquert eine Barriere."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Dazwischen müssen noch kürzere offene Abschnitte sicher mit der umgebenden Straße verbunden werden."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Stellen Sie sich einen Satz vor, in dem jedes Wort das nächste an genau der richtigen Stelle treffen muss."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Ein fehlendes Glied bricht die Bedeutung."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Auf einer Frachtstrecke bricht eine fehlende Verbindung die Reise."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Deshalb ist die erfolgreiche Restaurierung über die Gesamtlänge des ausgehobenen Gesteins oder des verlegten Pflasters hinaus von Bedeutung."
+    ]
+  ]
+}

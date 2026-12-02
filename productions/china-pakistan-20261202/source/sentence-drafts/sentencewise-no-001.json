@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En stripe av svart vei forsvinner under turkis vann. Hvorfor skulle en motorvei til havet ende på bunnen av en innsjø? Dette er Attabad, nord i Pakistan. På den andre siden av vannet kjører lastebilene nå inn i tunneler som er skåret gjennom fjellsiden. Følg en forsendelse fra Vest-Kina til Arabiahavet, og et større spørsmål dukker opp. Hva skal til for å gjøre denne fjellturen nyttig, dag etter dag? Svaret begynner med en elv som plutselig sluttet å bevege seg.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "En stripe av svart vei forsvinner under turkis vann."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "Hvorfor skulle en motorvei til havet ende på bunnen av en innsjø?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "Dette er Attabad, nord i Pakistan."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "På den andre siden av vannet kjører lastebilene nå inn i tunneler som er skåret gjennom fjellsiden."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "Følg en forsendelse fra Vest-Kina til Arabiahavet, og et større spørsmål dukker opp."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "Hva skal til for å gjøre denne fjellturen nyttig, dag etter dag?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "Svaret begynner med en elv som plutselig sluttet å bevege seg."
+    ]
+  ]
+}

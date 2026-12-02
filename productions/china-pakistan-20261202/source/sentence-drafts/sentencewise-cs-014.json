@@ -1,0 +1,39 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Po mnoho let byla zimní uzavírka pravidelným rysem tohoto přechodu. Pro řidiče, který plánuje cestu, mohl kalendář rozhodnout, zda je tato brána k dispozici. Oficiální oznámení změnilo obraz: od prosince dva tisíce dvacet čtyři měl Khunjerab pracovat po celý rok. Na datu záleží. Odlišuje starší sezónní uspořádání od novější provozní politiky. Udržení hranice pro zimní obchod rozšiřuje možnosti, o které se mohou pokusit plánovači dopravy. To také zvyšuje význam lidí a vybavení potřebných k podpoře pohybu v chladných měsících.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "For many years, winter closure was a regular feature of this crossing.",
+      "Po mnoho let byla zimní uzavírka pravidelným rysem tohoto přechodu."
+    ],
+    [
+      "For a driver planning a journey, the calendar could decide whether this gate was available.",
+      "Pro řidiče, který plánuje cestu, mohl kalendář rozhodnout, zda je tato brána k dispozici."
+    ],
+    [
+      "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
+      "Oficiální oznámení změnilo obraz: od prosince dva tisíce dvacet čtyři měl Khunjerab pracovat po celý rok."
+    ],
+    [
+      "The date matters.",
+      "Na datu záleží."
+    ],
+    [
+      "It distinguishes an older seasonal arrangement from the newer operating policy.",
+      "Odlišuje starší sezónní uspořádání od novější provozní politiky."
+    ],
+    [
+      "Keeping a border available for winter trade expands what transport planners can attempt.",
+      "Udržení hranice pro zimní obchod rozšiřuje možnosti, o které se mohou pokusit plánovači dopravy."
+    ],
+    [
+      "It also increases the importance of the people and equipment needed to support movement through the cold months.",
+      "To také zvyšuje význam lidí a vybavení potřebných k podpoře pohybu v chladných měsících."
+    ]
+  ]
+}

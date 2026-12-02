@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "En Khunjerab, la carretera llega a un cruce fronterizo a casi cinco mil metros sobre el nivel del mar. La nieve y el suelo expuesto pueden ocupar la misma vista. Imagina salir de un vehículo estacionado aquí. El aire es fino, el viento llega a través de las laderas abiertas, y el valle cálido se siente muy lejos. Un camión ha llevado su carga a la cresta, pero la llegada a la frontera es solo una etapa. Los conductores, los vehículos, los documentos, los procedimientos aduaneros y el viaje posterior deben ajustarse a las condiciones de esta alta puerta.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "En Khunjerab, la carretera llega a un cruce fronterizo a casi cinco mil metros sobre el nivel del mar."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "La nieve y el suelo expuesto pueden ocupar la misma vista."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Imagina salir de un vehículo estacionado aquí."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "El aire es fino, el viento llega a través de las laderas abiertas, y el valle cálido se siente muy lejos."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Un camión ha llevado su carga a la cresta, pero la llegada a la frontera es solo una etapa."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Los conductores, los vehículos, los documentos, los procedimientos aduaneros y el viaje posterior deben ajustarse a las condiciones de esta alta puerta."
+    ]
+  ]
+}

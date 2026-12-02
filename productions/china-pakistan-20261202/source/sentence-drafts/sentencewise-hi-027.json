@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "पूरा हो चुके गलियारे के लिंक में 820 किलोमीटर लंबी फाइबर ऑप्टिक परियोजना भी शामिल है। इसका कार्गो सूचना है: आदेश, समय सारणी और दस्तावेज़ एक अलग कनेक्शन के माध्यम से भौतिक वस्तुओं के साथ यात्रा करते हैं। परिवहन, संचार, ऊर्जा और उद्योग एक दूसरे पर निर्भर हैं। लिंक सहयोग करना होगा. एक कारखाने को बिजली और ग्राहकों की ज़रूरत होती है; एक शिपिंग को दोनों तरफ से व्यवस्था की ज़रूरत होती है।",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "पूरा हो चुके गलियारे के लिंक में 820 किलोमीटर लंबी फाइबर ऑप्टिक परियोजना भी शामिल है।"
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "इसका कार्गो सूचना है: आदेश, समय सारणी और दस्तावेज़ एक अलग कनेक्शन के माध्यम से भौतिक वस्तुओं के साथ यात्रा करते हैं।"
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "परिवहन, संचार, ऊर्जा और उद्योग एक दूसरे पर निर्भर हैं।"
+    ],
+    [
+      "The links have to cooperate.",
+      "लिंक सहयोग करना होगा."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "एक कारखाने को बिजली और ग्राहकों की ज़रूरत होती है; एक शिपिंग को दोनों तरफ से व्यवस्था की ज़रूरत होती है।"
+    ]
+  ]
+}

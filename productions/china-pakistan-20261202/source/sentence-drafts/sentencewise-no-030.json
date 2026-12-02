@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Følg en container når den når land. En heis plasserer den på en ventende trailer. Lastebilen kjører mot havneforbindelsen i stedet for å avslutte reisen ved kranen. Gwadars East Bay Expressway, en nitten kilometer lang forbindelse innviet i juni to tusen tjueto, forbinder havnen og frisonen mot kystveinettet. Den tar for seg et praktisk spørsmål: Hvordan beveger gods seg mellom havnen og veiene utenfor den? Selv en lang internasjonal korridor kan være avhengig av kvaliteten på den endelige lokale forbindelsen.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Følg en container når den når land."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "En heis plasserer den på en ventende trailer."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "Lastebilen kjører mot havneforbindelsen i stedet for å avslutte reisen ved kranen."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "Gwadars East Bay Expressway, en nitten kilometer lang forbindelse innviet i juni to tusen tjueto, forbinder havnen og frisonen mot kystveinettet."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Den tar for seg et praktisk spørsmål: Hvordan beveger gods seg mellom havnen og veiene utenfor den?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "Selv en lang internasjonal korridor kan være avhengig av kvaliteten på den endelige lokale forbindelsen."
+    ]
+  ]
+}

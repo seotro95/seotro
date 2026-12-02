@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Laakson pohjassa virtaa joki. Jyrkät rinteet miehittävät sen sivut. Tien on löydettävä paikkansa niiden välistä. Korkealla olevasta näkökulmasta se saattaa näyttää vain ohuelta naarmulta kalliota pitkin. Tietasolla tämä naarmu on sarja päätöksiä, jotka koskevat mutkia, siltoja, tukirakenteita ja vedenpoistoa. Siirrä se poispäin joesta ja sinun täytyy ehkä leikata rinteessä. Siirrä sitä kohti jokea ja saatat altistaa sen eroosiolle. Jokainen valinta muuttaa työtä, jota tarvitaan saman päällystyskaistaleen tukemiseen.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Laakson pohjassa virtaa joki."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Jyrkät rinteet miehittävät sen sivut."
+    ],
+    [
+      "The road must find a position between them.",
+      "Tien on löydettävä paikkansa niiden välistä."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Korkealla olevasta näkökulmasta se saattaa näyttää vain ohuelta naarmulta kalliota pitkin."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "Tietasolla tämä naarmu on sarja päätöksiä, jotka koskevat mutkia, siltoja, tukirakenteita ja vedenpoistoa."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Siirrä se poispäin joesta ja sinun täytyy ehkä leikata rinteessä."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Siirrä sitä kohti jokea ja saatat altistaa sen eroosiolle."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Jokainen valinta muuttaa työtä, jota tarvitaan saman päällystyskaistaleen tukemiseen."
+    ]
+  ]
+}

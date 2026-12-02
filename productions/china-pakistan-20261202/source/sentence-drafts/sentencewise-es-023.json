@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Un puente y un túnel también resuelven diferentes piezas de la alineación. Uno se extiende a través de una brecha; el otro pasa a través de una barrera. Entre ellos, secciones abiertas más cortas aún deben conectarse de manera segura con la carretera circundante. Piensa en armar una oración en la que cada palabra tiene que encontrarse con la siguiente en el lugar exacto. Un eslabón que falta rompe el significado. En una ruta de carga, una conexión perdida interrumpe el viaje. Es por eso que la restauración exitosa importa más allá de la longitud total de la roca excavada o el pavimento colocado.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Un puente y un túnel también resuelven diferentes piezas de la alineación."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Uno se extiende a través de una brecha; el otro pasa a través de una barrera."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Entre ellos, secciones abiertas más cortas aún deben conectarse de manera segura con la carretera circundante."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Piensa en armar una oración en la que cada palabra tiene que encontrarse con la siguiente en el lugar exacto."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Un eslabón que falta rompe el significado."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "En una ruta de carga, una conexión perdida interrumpe el viaje."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Es por eso que la restauración exitosa importa más allá de la longitud total de la roca excavada o el pavimento colocado."
+    ]
+  ]
+}

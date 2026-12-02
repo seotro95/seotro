@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Los enlaces del corredor terminado también incluyen un proyecto de fibra óptica de ochocientos veinte kilómetros. Su carga es información: pedidos, horarios y documentos que viajan junto a bienes físicos a través de una conexión diferente. El transporte, las comunicaciones, la energía y la industria dependen entre sí. Los enlaces tienen que cooperar. Una fábrica necesita energía y clientes; un envío necesita arreglos en ambos extremos.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "Los enlaces del corredor terminado también incluyen un proyecto de fibra óptica de ochocientos veinte kilómetros."
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "Su carga es información: pedidos, horarios y documentos que viajan junto a bienes físicos a través de una conexión diferente."
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "El transporte, las comunicaciones, la energía y la industria dependen entre sí."
+    ],
+    [
+      "The links have to cooperate.",
+      "Los enlaces tienen que cooperar."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "Una fábrica necesita energía y clientes; un envío necesita arreglos en ambos extremos."
+    ]
+  ]
+}

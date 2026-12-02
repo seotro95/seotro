@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Imaginez un dépôt de fret à l'extérieur de Kashgar, près de la frontière occidentale de la Chine. Un conducteur adulte vérifie une attache de remorque et revient à la cabine. La cargaison a une destination, un poids et des documents. La cargaison rend la question concrète. Avant le premier virage de la montagne, quelqu’un doit décider comment elle se déplacera, où elle s’arrêtera et où elle pourrait changer de mains. Le voyage commence par ces décisions pratiques.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Imaginez un dépôt de fret à l'extérieur de Kashgar, près de la frontière occidentale de la Chine."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "Un conducteur adulte vérifie une attache de remorque et revient à la cabine."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "La cargaison a une destination, un poids et des documents."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "La cargaison rend la question concrète."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Avant le premier virage de la montagne, quelqu’un doit décider comment elle se déplacera, où elle s’arrêtera et où elle pourrait changer de mains."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "Le voyage commence par ces décisions pratiques."
+    ]
+  ]
+}

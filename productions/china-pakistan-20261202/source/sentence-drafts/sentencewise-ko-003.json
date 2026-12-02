@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "그 교체가 열리기 전에 물에 접근하는 트럭을 상상해보세요. 수영을 할 수 없다. 보트 횡단은 또 다른 환승, 또 다른 대기열, 그리고 배달을 놓칠 수있는 또 다른 기회를 추가합니다. 멀리 떨어진 곳에서 배는 자기만의 출발 시간이 있다. 이것이 바로 교통 복도가 실제로 포함하고 있는 것입니다: 서로 일치해야 하는 별도의 여행. 아름다운 도로는 문제의 일부만 해결합니다. 아타바드에서, 누락된 연결은 그 의존성을 눈에 띄게 만들었다. 한 번 끊어지면 계곡 너머로 움직임을 막을 수 있어요",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "그 교체가 열리기 전에 물에 접근하는 트럭을 상상해보세요."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "수영을 할 수 없다."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "보트 횡단은 또 다른 환승, 또 다른 대기열, 그리고 배달을 놓칠 수있는 또 다른 기회를 추가합니다."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "멀리 떨어진 곳에서 배는 자기만의 출발 시간이 있다."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "이것이 바로 교통 복도가 실제로 포함하고 있는 것입니다: 서로 일치해야 하는 별도의 여행."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "아름다운 도로는 문제의 일부만 해결합니다."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "아타바드에서, 누락된 연결은 그 의존성을 눈에 띄게 만들었다."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "한 번 끊어지면 계곡 너머로 움직임을 막을 수 있어요"
+    ]
+  ]
+}

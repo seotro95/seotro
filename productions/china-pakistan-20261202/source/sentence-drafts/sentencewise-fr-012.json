@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "La comparaison historique laisse une leçon pratique. Atteindre une passerelle n'est utile que si l'étape suivante fonctionne. Un camion moderne impose des exigences qu'une caravane n'a jamais eues, des charges sur les essieux à l'approvisionnement en carburant. Nous pouvons suivre ces exigences sans supposer qu’une route moderne se contente de répéter une route ancienne. Le terrain impose ses propres choix. En avant, le terrain monte vers Khunjerab. Notre cargaison approche d’une traversée où un arrêt de routine exige plus de préparation, et où un changement dans la politique d’exploitation peut modifier le calendrier d’un voyage entier.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "La comparaison historique laisse une leçon pratique."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Atteindre une passerelle n'est utile que si l'étape suivante fonctionne."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Un camion moderne impose des exigences qu'une caravane n'a jamais eues, des charges sur les essieux à l'approvisionnement en carburant."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Nous pouvons suivre ces exigences sans supposer qu’une route moderne se contente de répéter une route ancienne."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "Le terrain impose ses propres choix."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "En avant, le terrain monte vers Khunjerab."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Notre cargaison approche d’une traversée où un arrêt de routine exige plus de préparation, et où un changement dans la politique d’exploitation peut modifier le calendrier d’un voyage entier."
+    ]
+  ]
+}

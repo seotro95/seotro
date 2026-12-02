@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Immaginate un camion carico che si avvicina all'acqua prima che quella sostituzione si apra. Il suo carico non può nuotare. Una traversata in barca aggiunge un altro trasferimento, un'altra coda e un'altra possibilità per una consegna mancata. Lontano, una nave ha il suo orario di partenza. Questo è il vero contenuto di un corridoio di trasporto: percorsi separati che devono concordare tra loro. Una bella strada risolve solo una parte del problema. Ad Attabad, il collegamento mancante ha reso visibile questa dipendenza. Un tratto spezzato potrebbe trattenere i movimenti ben oltre la valle.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Immaginate un camion carico che si avvicina all'acqua prima che quella sostituzione si apra."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Il suo carico non può nuotare."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Una traversata in barca aggiunge un altro trasferimento, un'altra coda e un'altra possibilità per una consegna mancata."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Lontano, una nave ha il suo orario di partenza."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Questo è il vero contenuto di un corridoio di trasporto: percorsi separati che devono concordare tra loro."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Una bella strada risolve solo una parte del problema."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "Ad Attabad, il collegamento mancante ha reso visibile questa dipendenza."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Un tratto spezzato potrebbe trattenere i movimenti ben oltre la valle."
+    ]
+  ]
+}

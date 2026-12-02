@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Tenk deg å gå inn i en av disse tunnelene i et kjøretøy i bevegelse. Klart dagslys blir til et opplyst interiør. Ruten holder en linje gjennom berget, deretter returnerer du til den åpne innsjøbredden. Fra utsiden markerer portalen et møte mellom to miljøer. Innvendig krever en veitunnel en stabil åpning, drenering, en egnet kjørebane og driftsforhold som passer til konstruksjonen. Kjøreflaten er bare den delen den reisende berører. Mye av teknikken eksisterer for å holde den brukbare plassen tilgjengelig over tid.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Tenk deg å gå inn i en av disse tunnelene i et kjøretøy i bevegelse."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "Klart dagslys blir til et opplyst interiør."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "Ruten holder en linje gjennom berget, deretter returnerer du til den åpne innsjøbredden."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Fra utsiden markerer portalen et møte mellom to miljøer."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "Innvendig krever en veitunnel en stabil åpning, drenering, en egnet kjørebane og driftsforhold som passer til konstruksjonen."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "Kjøreflaten er bare den delen den reisende berører."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "Mye av teknikken eksisterer for å holde den brukbare plassen tilgjengelig over tid."
+    ]
+  ]
+}

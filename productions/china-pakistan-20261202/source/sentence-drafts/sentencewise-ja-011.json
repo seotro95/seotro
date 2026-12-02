@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "トレーラーの固定部の隣に木製のサドルを置く。 ２つのオブジェクトは，キャリアが移動している間，どのように荷重が付着しているのかという疑問に答える。 さて　視野を広げて キャラバンは次の停車場所を見つけなければならない。 トラックは燃料を見つける必要があり 安全な駐車場と信頼できる渡りを見つける必要がある この比較は繰り返される輸送問題を説明する。 現代の高速道路を特定の古代の道路と同一にするわけではない。 谷は，何世紀にもわたって一つの連続した経路を保持することなく，多くの時代にわたって移動を導くことができる。",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "トレーラーの固定部の隣に木製のサドルを置く。"
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "２つのオブジェクトは，キャリアが移動している間，どのように荷重が付着しているのかという疑問に答える。"
+    ],
+    [
+      "Now widen the view.",
+      "さて　視野を広げて"
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "キャラバンは次の停車場所を見つけなければならない。"
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "トラックは燃料を見つける必要があり 安全な駐車場と信頼できる渡りを見つける必要がある"
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "この比較は繰り返される輸送問題を説明する。"
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "現代の高速道路を特定の古代の道路と同一にするわけではない。"
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "谷は，何世紀にもわたって一つの連続した経路を保持することなく，多くの時代にわたって移動を導くことができる。"
+    ]
+  ]
+}

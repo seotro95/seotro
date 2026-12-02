@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Une rivière occupe le fond de la vallée. Des pentes abruptes occupent ses côtés. La route doit trouver une position entre eux. D'un point de vue élevé, il peut sembler être une mince égratignure le long de la roche. Au niveau de la route, cette rayure est une séquence de décisions concernant les virages, les ponts, les structures de soutènement et le drainage. Déplacez-le loin de la rivière et vous devrez peut-être couper dans la pente. Si vous le déplacez vers la rivière, vous risquez de l’exposer à l’érosion. Chaque choix modifie le travail nécessaire pour soutenir la même bande de chaussée.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Une rivière occupe le fond de la vallée."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Des pentes abruptes occupent ses côtés."
+    ],
+    [
+      "The road must find a position between them.",
+      "La route doit trouver une position entre eux."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "D'un point de vue élevé, il peut sembler être une mince égratignure le long de la roche."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "Au niveau de la route, cette rayure est une séquence de décisions concernant les virages, les ponts, les structures de soutènement et le drainage."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Déplacez-le loin de la rivière et vous devrez peut-être couper dans la pente."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Si vous le déplacez vers la rivière, vous risquez de l’exposer à l’érosion."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Chaque choix modifie le travail nécessaire pour soutenir la même bande de chaussée."
+    ]
+  ]
+}

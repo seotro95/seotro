@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Představte si naložený kamion blížící se k vodě předtím, než se náhrada otevřela. Jeho náklad nemůže plavat. Přejezd lodí přidává další přestup, další frontu a další šanci na zmeškanou dodávku. Daleko, loď má svůj vlastní čas odjezdu. To je to, co dopravní koridor skutečně obsahuje: samostatné cesty, které se musí vzájemně doplňovat. Krásná silnice řeší jen část problému. V Attabadu chybějící spojení tuto závislost zviditelnilo. Jeden zlomený úsek by mohl zadržet pohyby daleko za údolím.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Představte si naložený kamion blížící se k vodě předtím, než se náhrada otevřela."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Jeho náklad nemůže plavat."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Přejezd lodí přidává další přestup, další frontu a další šanci na zmeškanou dodávku."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Daleko, loď má svůj vlastní čas odjezdu."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "To je to, co dopravní koridor skutečně obsahuje: samostatné cesty, které se musí vzájemně doplňovat."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Krásná silnice řeší jen část problému."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "V Attabadu chybějící spojení tuto závislost zviditelnilo."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Jeden zlomený úsek by mohl zadržet pohyby daleko za údolím."
+    ]
+  ]
+}

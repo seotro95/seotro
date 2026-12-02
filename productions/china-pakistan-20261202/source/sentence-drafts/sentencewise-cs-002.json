@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Čtvrtého ledna roku dva tisíce deset zablokoval sesuvy půdy řeku Hunza. Voda se nahromadila za skálou a pohltila části Karakoramské dálnice, čímž přerušila hlavní spojení mezi Pákistánem a Čínou. Odklízení trosek by nikdy nestačilo. Samotná silnice byla pod vodou. Inženýři nakonec obnovili spojení s novým uspořádáním, které zahrnovalo pět tunelů. Zde je první překvapení: dostat se k moři závisí na přežití jezera vysoko v horách. Údolí se stalo překážkou a náhradník by musel najít jinou cestu skrz něj.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "Čtvrtého ledna roku dva tisíce deset zablokoval sesuvy půdy řeku Hunza."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "Voda se nahromadila za skálou a pohltila části Karakoramské dálnice, čímž přerušila hlavní spojení mezi Pákistánem a Čínou."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Odklízení trosek by nikdy nestačilo."
+    ],
+    [
+      "The road itself was under water.",
+      "Samotná silnice byla pod vodou."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Inženýři nakonec obnovili spojení s novým uspořádáním, které zahrnovalo pět tunelů."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Zde je první překvapení: dostat se k moři závisí na přežití jezera vysoko v horách."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "Údolí se stalo překážkou a náhradník by musel najít jinou cestu skrz něj."
+    ]
+  ]
+}

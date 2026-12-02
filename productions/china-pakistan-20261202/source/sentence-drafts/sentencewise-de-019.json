@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Jetzt schauen Sie nach oben. Loses Gestein kann die Route von oben erreichen, während ein Fluss seine Unterstützung von unten angreifen kann. Ingenieure studieren den Boden, wählen Ausrichtungen und setzen Schutzmaßnahmen ein, die für bestimmte Standorte geeignet sind. Wartungsteams inspizieren, reinigen und reparieren. Der Fahrer erlebt das Ergebnis als eine offene, verengte oder vorübergehend unzugängliche Straße. Der Versandkunde erlebt es als eine Lieferung, die pünktlich ankommt oder einen neuen Plan benötigt. Geologische Prozesse werden durch eine sehr direkte Folgekette Teil eines kommerziellen Zeitplans.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Jetzt schauen Sie nach oben."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Loses Gestein kann die Route von oben erreichen, während ein Fluss seine Unterstützung von unten angreifen kann."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Ingenieure studieren den Boden, wählen Ausrichtungen und setzen Schutzmaßnahmen ein, die für bestimmte Standorte geeignet sind."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Wartungsteams inspizieren, reinigen und reparieren."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "Der Fahrer erlebt das Ergebnis als eine offene, verengte oder vorübergehend unzugängliche Straße."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Der Versandkunde erlebt es als eine Lieferung, die pünktlich ankommt oder einen neuen Plan benötigt."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Geologische Prozesse werden durch eine sehr direkte Folgekette Teil eines kommerziellen Zeitplans."
+    ]
+  ]
+}

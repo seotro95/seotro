@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "남쪽으로, 도로는 타슈쿠르간과 파키스탄 국경 근처의 높은 나라를 향해 이끈다. 정착지, 목초지, 창백한 경사지, 눈봉우리가 두 지점 사이의 빈 공간의 개념을 대체합니다. 또한 이러한 여행자들은 이러한 풍경을 통과하는 실용적인 통로를 찾아야 했다. 실크로드는 변화하는 경로와 중지 장소의 네트워크를 형성했다. 상인들은 물, 음식, 피난처, 동물, 그리고 길을 따라 사람들과의 합의가 필요했다. 그들의 여행은 현대의 화물이 포장된 표면 너머의 서비스에 의존하는 것처럼 지역 연결망에 의존했습니다.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "남쪽으로, 도로는 타슈쿠르간과 파키스탄 국경 근처의 높은 나라를 향해 이끈다."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "정착지, 목초지, 창백한 경사지, 눈봉우리가 두 지점 사이의 빈 공간의 개념을 대체합니다."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "또한 이러한 여행자들은 이러한 풍경을 통과하는 실용적인 통로를 찾아야 했다."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "실크로드는 변화하는 경로와 중지 장소의 네트워크를 형성했다."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "상인들은 물, 음식, 피난처, 동물, 그리고 길을 따라 사람들과의 합의가 필요했다."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "그들의 여행은 현대의 화물이 포장된 표면 너머의 서비스에 의존하는 것처럼 지역 연결망에 의존했습니다."
+    ]
+  ]
+}

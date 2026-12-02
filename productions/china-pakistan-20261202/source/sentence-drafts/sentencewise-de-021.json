@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Im September wurde die Attabad-Verbindung mit zweitausend fünfzehn, vierundzwanzig Kilometern neu ausgerichteter Straße, einschließlich fünf Tunneln, wiederhergestellt. Der See blieb. Die Straße fand einen anderen Weg. Ingenieure legten den Verkehr auf eine neue Ausrichtung durch den Berghang neben einem Tal, das durch die Katastrophe verändert wurde. Diese Unterscheidung erklärt die Leistung: die Anpassung der Verbindung an die nun vorhandene Landschaft. Große Verkehrskorridore wachsen sowohl durch Umbau als auch Neubau.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "Im September wurde die Attabad-Verbindung mit zweitausend fünfzehn, vierundzwanzig Kilometern neu ausgerichteter Straße, einschließlich fünf Tunneln, wiederhergestellt."
+    ],
+    [
+      "The lake remained.",
+      "Der See blieb."
+    ],
+    [
+      "The road found another way.",
+      "Die Straße fand einen anderen Weg."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Ingenieure legten den Verkehr auf eine neue Ausrichtung durch den Berghang neben einem Tal, das durch die Katastrophe verändert wurde."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "Diese Unterscheidung erklärt die Leistung: die Anpassung der Verbindung an die nun vorhandene Landschaft."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "Große Verkehrskorridore wachsen sowohl durch Umbau als auch Neubau."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Imagine um pátio de carga fora de Kashgar, perto da borda ocidental da China. Um motorista adulto verifica uma fixação de reboque e retorna à cabine. A carga tem um destino, um peso e documentos. A carga torna a questão concreta. Antes da primeira curva da montanha, alguém deve decidir como ele irá viajar, onde ele vai parar, e onde ele pode mudar de mãos. A jornada começa com essas decisões práticas.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Imagine um pátio de carga fora de Kashgar, perto da borda ocidental da China."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "Um motorista adulto verifica uma fixação de reboque e retorna à cabine."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "A carga tem um destino, um peso e documentos."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "A carga torna a questão concreta."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Antes da primeira curva da montanha, alguém deve decidir como ele irá viajar, onde ele vai parar, e onde ele pode mudar de mãos."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "A jornada começa com essas decisões práticas."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "除雪車はこの方針を物理的な形にする。 ブレードは車道から物質を押し出すが，１区間の除雪は路線の一部に過ぎない。 運転者はまだ視界，利用可能なサービス，および道路沿いで行われた決定に依存している。 次の降雪が試練となる。 このゲートを使える状態に保つには，寒い月を通して運転できるような，繰り返しの作業，装置，人員が必要である。 発表は地上で行わなければならないタスクを生成する。",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "除雪車はこの方針を物理的な形にする。"
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "ブレードは車道から物質を押し出すが，１区間の除雪は路線の一部に過ぎない。"
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "運転者はまだ視界，利用可能なサービス，および道路沿いで行われた決定に依存している。"
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "次の降雪が試練となる。"
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "このゲートを使える状態に保つには，寒い月を通して運転できるような，繰り返しの作業，装置，人員が必要である。"
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "発表は地上で行わなければならないタスクを生成する。"
+    ]
+  ]
+}

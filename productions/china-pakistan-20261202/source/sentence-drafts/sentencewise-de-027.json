@@ -1,0 +1,31 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Zu den fertiggestellten Korridorverbindungen gehört auch ein achthundertzwanzig Kilometer langes Glasfaserprojekt. Seine Fracht sind Informationen: Aufträge, Zeitpläne und Dokumente, die neben physischen Gütern über eine andere Verbindung reisen. Verkehr, Kommunikation, Energie und Industrie hängen voneinander ab. Die Verbindungen müssen zusammenarbeiten. Eine Fabrik braucht Strom und Kunden; eine Sendung braucht Vorkehrungen an beiden Enden.",
+  "source_sha256": "046aade3ab8cfbe2a1f2f70fff35e30605ea302a824f0084cdb2bc49d208a633",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The completed corridor links also include an eight-hundred-and-twenty-kilometre fibre-optic project.",
+      "Zu den fertiggestellten Korridorverbindungen gehört auch ein achthundertzwanzig Kilometer langes Glasfaserprojekt."
+    ],
+    [
+      "Its cargo is information: orders, schedules, and documents travelling alongside physical goods through a different connection.",
+      "Seine Fracht sind Informationen: Aufträge, Zeitpläne und Dokumente, die neben physischen Gütern über eine andere Verbindung reisen."
+    ],
+    [
+      "Transport, communications, energy, and industry depend on one another.",
+      "Verkehr, Kommunikation, Energie und Industrie hängen voneinander ab."
+    ],
+    [
+      "The links have to cooperate.",
+      "Die Verbindungen müssen zusammenarbeiten."
+    ],
+    [
+      "A factory needs power and customers; a shipment needs arrangements at both ends.",
+      "Eine Fabrik braucht Strom und Kunden; eine Sendung braucht Vorkehrungen an beiden Enden."
+    ]
+  ]
+}

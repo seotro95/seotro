@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Kuvittele, että astuisit johonkin noista tunneleista liikkuvassa ajoneuvossa. Kirkas päivänvalo valaisee sisätilat. Reitti pitää linjaa kallion läpi ja palaa sitten takaisin avoimeen järven rannalle. Ulkopuolelta katsottuna portaali merkitsee kahden ympäristön kohtaamista. Tietunnelin sisäpuolella tarvitaan vakaa aukko, viemäröinti, sopiva tiepinta ja tunnelin rakenteeseen sopivat käyttömääräykset. Ajopinta on vain se osa, johon matkustaja koskee. Suuri osa suunnittelusta on olemassa, jotta käytettävissä oleva tila olisi käytettävissä ajan mittaan.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Kuvittele, että astuisit johonkin noista tunneleista liikkuvassa ajoneuvossa."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "Kirkas päivänvalo valaisee sisätilat."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "Reitti pitää linjaa kallion läpi ja palaa sitten takaisin avoimeen järven rannalle."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Ulkopuolelta katsottuna portaali merkitsee kahden ympäristön kohtaamista."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "Tietunnelin sisäpuolella tarvitaan vakaa aukko, viemäröinti, sopiva tiepinta ja tunnelin rakenteeseen sopivat käyttömääräykset."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "Ajopinta on vain se osa, johon matkustaja koskee."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "Suuri osa suunnittelusta on olemassa, jotta käytettävissä oleva tila olisi käytettävissä ajan mittaan."
+    ]
+  ]
+}

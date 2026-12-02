@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Un veicolo spazzaneve dà alla polizza una forma fisica. La sua lama spinge il materiale lontano dalla carreggiata, ma una sezione pulita è solo una parte del percorso. I conducenti dipendono ancora dalla visibilità, dai servizi disponibili e dalle decisioni prese lungo la strada. La prossima nevicata diventa la prova. Mantenere questo cancello disponibile richiede lavoro ricorrente, attrezzature e persone in grado di operare attraverso i mesi freddi. Un annuncio crea un compito che deve essere eseguito sul campo.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "Un veicolo spazzaneve dà alla polizza una forma fisica."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "La sua lama spinge il materiale lontano dalla carreggiata, ma una sezione pulita è solo una parte del percorso."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "I conducenti dipendono ancora dalla visibilità, dai servizi disponibili e dalle decisioni prese lungo la strada."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "La prossima nevicata diventa la prova."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Mantenere questo cancello disponibile richiede lavoro ricorrente, attrezzature e persone in grado di operare attraverso i mesi freddi."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Un annuncio crea un compito che deve essere eseguito sul campo."
+    ]
+  ]
+}

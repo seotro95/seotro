@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Maintenant regardez vers le haut. Les roches en vrac peuvent atteindre la route par le haut, tandis qu'une rivière peut attaquer son support par le bas. Les ingénieurs étudient le terrain, choisissent les alignements et utilisent des mesures de protection adaptées à des emplacements particuliers. Les équipes de maintenance inspectent, nettoient et réparent. Un conducteur en ressent le résultat comme une route ouverte, rétrécie ou temporairement indisponible. Le client de l’expédition en fait l’expérience comme une livraison qui arrive à temps ou qui nécessite un nouveau plan. Les processus géologiques s’inscrivent dans un calendrier commercial par une chaîne de conséquences très directe.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Maintenant regardez vers le haut."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Les roches en vrac peuvent atteindre la route par le haut, tandis qu'une rivière peut attaquer son support par le bas."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Les ingénieurs étudient le terrain, choisissent les alignements et utilisent des mesures de protection adaptées à des emplacements particuliers."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Les équipes de maintenance inspectent, nettoient et réparent."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "Un conducteur en ressent le résultat comme une route ouverte, rétrécie ou temporairement indisponible."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Le client de l’expédition en fait l’expérience comme une livraison qui arrive à temps ou qui nécessite un nouveau plan."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Les processus géologiques s’inscrivent dans un calendrier commercial par une chaîne de conséquences très directe."
+    ]
+  ]
+}

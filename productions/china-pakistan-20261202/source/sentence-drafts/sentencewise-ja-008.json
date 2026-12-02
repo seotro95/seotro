@@ -1,0 +1,35 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "２つの距離間の劇的な比較が誤解を招く理由である。 異なる出発点，異なる貨物，あるいは想像されたパイプラインから計算された数値は同じ旅行を記述しない。 これにより，地理的位置を確立し，完成したリンクを検査できる。 すべての輸送に対する普遍的な節約は，より多くの証拠が必要である。 有用な問いはより狭く，より興味深いものである：この結合がどのような運動に役立つか。 それを見つけるために、我々の船は地図を離れ、道路がすでに他の道路と交わっている最初の作業景観に入る。",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "This is why a dramatic comparison between two distances can mislead.",
+      "２つの距離間の劇的な比較が誤解を招く理由である。"
+    ],
+    [
+      "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+      "異なる出発点，異なる貨物，あるいは想像されたパイプラインから計算された数値は同じ旅行を記述しない。"
+    ],
+    [
+      "We can establish the geography and inspect completed links.",
+      "これにより，地理的位置を確立し，完成したリンクを検査できる。"
+    ],
+    [
+      "A universal saving for every shipment would require much more evidence.",
+      "すべての輸送に対する普遍的な節約は，より多くの証拠が必要である。"
+    ],
+    [
+      "The useful question is narrower and more interesting: which movements can this connection serve well?",
+      "有用な問いはより狭く，より興味深いものである：この結合がどのような運動に役立つか。"
+    ],
+    [
+      "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+      "それを見つけるために、我々の船は地図を離れ、道路がすでに他の道路と交わっている最初の作業景観に入る。"
+    ]
+  ]
+}

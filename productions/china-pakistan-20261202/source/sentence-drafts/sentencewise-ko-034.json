@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "두 개의 실제 제안을 비교하는 배송원을 상상해 보십시오. 하나의 경로는 더 긴 거리를 가지고 있지만 예측 가능한 연결입니다. 다른 하나는 짧게 보이지만 변경 지점에서 불확실한 기다림을 포함합니다. 종이에 더 저렴한 선택은 하중이 다음 출발을 놓치면 비싸게 될 수 있습니다. 수령 공장에서의 보관, 추가 취급 및 지연은 결과를 변경할 수 있습니다. 이 예제는 복도에 대한 보편적인 가격을 계산하지 않습니다. 그것은 공정한 비교가 어떤 질문을 해야 하는지 설명 한 경로를 명백한 승자를 선언하기 전에.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "두 개의 실제 제안을 비교하는 배송원을 상상해 보십시오."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "하나의 경로는 더 긴 거리를 가지고 있지만 예측 가능한 연결입니다."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "다른 하나는 짧게 보이지만 변경 지점에서 불확실한 기다림을 포함합니다."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "종이에 더 저렴한 선택은 하중이 다음 출발을 놓치면 비싸게 될 수 있습니다."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "수령 공장에서의 보관, 추가 취급 및 지연은 결과를 변경할 수 있습니다."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "이 예제는 복도에 대한 보편적인 가격을 계산하지 않습니다."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "그것은 공정한 비교가 어떤 질문을 해야 하는지 설명 한 경로를 명백한 승자를 선언하기 전에."
+    ]
+  ]
+}

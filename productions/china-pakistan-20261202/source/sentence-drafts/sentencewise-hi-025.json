@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "वायुमंडल के तापमान में परिवर्तन के कारण वायुमंडलीय दबाव में परिवर्तन होता है। अधिक विस्तृत सड़कें और निकटतम बस्तियों से अधिक माल के कनेक्शन बनते हैं। एक पूरा हुआ गलियारा परियोजना मुल्टन-सुकुर राजमार्ग है, जो तीन सौ नब्बे दो किलोमीटर पर सूचीबद्ध है। इसके अलावा उत्तर में हैवलियन-थाकोट सुधार भी है। ये एक बड़े नेटवर्क के भीतर अलग-अलग लिंक हैं। प्रत्येक रेखा एक ही दिशा में चलती है। एक लोड के लिए चुना गया मार्ग इसके प्रारंभिक बिंदु, गंतव्य, उपलब्ध कनेक्शन और यात्रा के दौरान लागू होने वाली परिस्थितियों पर निर्भर करता है।",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "वायुमंडल के तापमान में परिवर्तन के कारण वायुमंडलीय दबाव में परिवर्तन होता है।"
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "अधिक विस्तृत सड़कें और निकटतम बस्तियों से अधिक माल के कनेक्शन बनते हैं।"
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "एक पूरा हुआ गलियारा परियोजना मुल्टन-सुकुर राजमार्ग है, जो तीन सौ नब्बे दो किलोमीटर पर सूचीबद्ध है।"
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "इसके अलावा उत्तर में हैवलियन-थाकोट सुधार भी है।"
+    ],
+    [
+      "These are different links within a larger network.",
+      "ये एक बड़े नेटवर्क के भीतर अलग-अलग लिंक हैं।"
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "प्रत्येक रेखा एक ही दिशा में चलती है।"
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "एक लोड के लिए चुना गया मार्ग इसके प्रारंभिक बिंदु, गंतव्य, उपलब्ध कनेक्शन और यात्रा के दौरान लागू होने वाली परिस्थितियों पर निर्भर करता है।"
+    ]
+  ]
+}

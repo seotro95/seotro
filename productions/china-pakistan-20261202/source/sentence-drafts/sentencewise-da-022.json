@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Forestil dig at komme ind i en af disse tunneller i et køretøj i bevægelse. Klart dagslys bliver til et oplyst interiør. Ruten holder en linje gennem klippe, så vender du tilbage til den åbne søbred. Set udefra markerer portalen et møde mellem to miljøer. Indvendigt kræver en vejtunnel en stabil åbning, dræning, en egnet kørebane og driftsforanstaltninger, der passer til dens design. Køreoverfladen er kun den del, som den rejsende rører ved. En stor del af teknikken eksisterer for at holde den brugbare plads tilgængelig over tid.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Forestil dig at komme ind i en af disse tunneller i et køretøj i bevægelse."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "Klart dagslys bliver til et oplyst interiør."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "Ruten holder en linje gennem klippe, så vender du tilbage til den åbne søbred."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Set udefra markerer portalen et møde mellem to miljøer."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "Indvendigt kræver en vejtunnel en stabil åbning, dræning, en egnet kørebane og driftsforanstaltninger, der passer til dens design."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "Køreoverfladen er kun den del, som den rejsende rører ved."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "En stor del af teknikken eksisterer for at holde den brugbare plads tilgængelig over tid."
+    ]
+  ]
+}

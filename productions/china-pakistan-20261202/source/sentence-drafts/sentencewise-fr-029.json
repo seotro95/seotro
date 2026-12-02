@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "L'autorité portuaire de Gwadar répertorie trois amarrages polyvalents le long d'un quai d'environ six cents mètres de long. Imaginez un navire approchant de la mer d'Arabie. Il a besoin d'un chenal approprié, d'assez d'eau sous lui et d'espace pour tourner et s'accoster. Sa cargaison nécessite ensuite une manutention et un transport ultérieur. Le littoral fournit une position. Le service doit être construit, grâce à l'équipement et aux personnes qui coordonnent les mouvements des navires réels et de leurs chargements.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "L'autorité portuaire de Gwadar répertorie trois amarrages polyvalents le long d'un quai d'environ six cents mètres de long."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Imaginez un navire approchant de la mer d'Arabie."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Il a besoin d'un chenal approprié, d'assez d'eau sous lui et d'espace pour tourner et s'accoster."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "Sa cargaison nécessite ensuite une manutention et un transport ultérieur."
+    ],
+    [
+      "The coastline supplies a position.",
+      "Le littoral fournit une position."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "Le service doit être construit, grâce à l'équipement et aux personnes qui coordonnent les mouvements des navires réels et de leurs chargements."
+    ]
+  ]
+}

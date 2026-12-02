@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Mod syd fører vejen mod Tashkurgan og det høje land nær den pakistanske grænse. Bebyggelser, græsarealer, blege skråninger og snetoppe erstatter tanken om et tomrum mellem to punkter. Ældre rejsende måtte også finde brugbare passager gennem disse landskaber. Silkevejene dannede et netværk af skiftende ruter og stoppesteder. Købmænd havde brug for vand, mad, husly, dyr og aftaler med folk undervejs. Deres rejser var afhængige af en kæde af lokale forbindelser, ligesom en moderne forsendelse er afhængig af tjenester uden for den brolagte overflade.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Mod syd fører vejen mod Tashkurgan og det høje land nær den pakistanske grænse."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Bebyggelser, græsarealer, blege skråninger og snetoppe erstatter tanken om et tomrum mellem to punkter."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Ældre rejsende måtte også finde brugbare passager gennem disse landskaber."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Silkevejene dannede et netværk af skiftende ruter og stoppesteder."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Købmænd havde brug for vand, mad, husly, dyr og aftaler med folk undervejs."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Deres rejser var afhængige af en kæde af lokale forbindelser, ligesom en moderne forsendelse er afhængig af tjenester uden for den brolagte overflade."
+    ]
+  ]
+}

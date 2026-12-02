@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Mikään yksittäinen tukiseinä tai tunneli ei ratkaise kaikkia rinteitä moottoritien varrella. Erityiset maaperän olosuhteet vaativat erityisiä arviointeja; tässä olevat kohtaukset kuvaavat mekanismeja pikemminkin kuin sertifioituja malleja todelliselle työmaalle. Laajempi näkökulma on näkyvissä ilman, että teeskentelemme ratkaisevamme näitä malleja itse. Reitin rakentaminen luo jatkuvan suhteen veteen, kallioon ja säähän. Attabadissa kaikki kolme muuttivat reittiä sellaisessa mittakaavassa, että tavallinen rauhoittelu ei voinut peruuttaa sitä. Se vie meidät takaisin järvelle, ja viidelle vuorenrinteessä olevalle aukolle.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Mikään yksittäinen tukiseinä tai tunneli ei ratkaise kaikkia rinteitä moottoritien varrella."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Erityiset maaperän olosuhteet vaativat erityisiä arviointeja; tässä olevat kohtaukset kuvaavat mekanismeja pikemminkin kuin sertifioituja malleja todelliselle työmaalle."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "Laajempi näkökulma on näkyvissä ilman, että teeskentelemme ratkaisevamme näitä malleja itse."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "Reitin rakentaminen luo jatkuvan suhteen veteen, kallioon ja säähän."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "Attabadissa kaikki kolme muuttivat reittiä sellaisessa mittakaavassa, että tavallinen rauhoittelu ei voinut peruuttaa sitä."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "Se vie meidät takaisin järvelle, ja viidelle vuorenrinteessä olevalle aukolle."
+    ]
+  ]
+}

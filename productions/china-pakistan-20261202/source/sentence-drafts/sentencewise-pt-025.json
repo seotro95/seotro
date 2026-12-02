@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Nas planícies, a escala visual muda. Estradas mais largas e povoados mais próximos criam mais conexões de carga. Um projeto de corredor concluído é a rodovia Multan-Sukkur, listada em trezentos e noventa e dois quilômetros. Outra é a melhoria Havelian-Thakot mais ao norte. Estes são links diferentes dentro de uma rede maior. Eles não fazem com que cada remessa siga um itinerário idêntico. A rota escolhida para uma carga depende do seu ponto de partida, destino, conexões disponíveis e as condições que se aplicam quando ela viaja.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "Nas planícies, a escala visual muda."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Estradas mais largas e povoados mais próximos criam mais conexões de carga."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Um projeto de corredor concluído é a rodovia Multan-Sukkur, listada em trezentos e noventa e dois quilômetros."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Outra é a melhoria Havelian-Thakot mais ao norte."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Estes são links diferentes dentro de uma rede maior."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Eles não fazem com que cada remessa siga um itinerário idêntico."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "A rota escolhida para uma carga depende do seu ponto de partida, destino, conexões disponíveis e as condições que se aplicam quando ela viaja."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Stel je voor dat de chauffeur aan het eind van een lange dag dezelfde bevestiging controleert. De grote route is gewone beslissingen geworden: waar te stoppen, wie te contacteren en wanneer verder te gaan. Verder naar het zuiden bereidt een andere werknemer een ligplaats voor of controleert een containerbeweging. Hun taken moeten elkaar ontmoeten. Betrouwbaarheid wordt opgebouwd door herhaling. Dit is wat een openingsceremonie kan beginnen, maar niet kan beëindigen: een moeilijke reis betrouwbaar genoeg maken dat vreemden er hun werk omheen kunnen organiseren.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Stel je voor dat de chauffeur aan het eind van een lange dag dezelfde bevestiging controleert."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "De grote route is gewone beslissingen geworden: waar te stoppen, wie te contacteren en wanneer verder te gaan."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Verder naar het zuiden bereidt een andere werknemer een ligplaats voor of controleert een containerbeweging."
+    ],
+    [
+      "Their tasks must meet.",
+      "Hun taken moeten elkaar ontmoeten."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Betrouwbaarheid wordt opgebouwd door herhaling."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "Dit is wat een openingsceremonie kan beginnen, maar niet kan beëindigen: een moeilijke reis betrouwbaar genoeg maken dat vreemden er hun werk omheen kunnen organiseren."
+    ]
+  ]
+}

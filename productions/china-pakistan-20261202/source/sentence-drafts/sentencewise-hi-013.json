@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "खांजरेब में, सड़क समुद्र तल से लगभग पांच हजार मीटर की ऊंचाई पर एक सीमा पार कर जाती है। बर्फ और खुले मैदान एक ही दृश्य को घेर सकते हैं। यहाँ पार्क किए गए वाहन के बाहर कदम की कल्पना करें. हवा पतली है, हवा खुली ढलानों तक पहुंचती है और गर्म घाटी बहुत दूर लगती है। एक ट्रक ने अपना माल चोटी तक ले जाया है, लेकिन सीमा पर पहुंचना केवल एक चरण है। चालक, वाहन, दस्तावेज़, सीमा शुल्क प्रक्रियाएं और आगे की यात्रा सभी को इस उच्च गेट पर स्थितियों में फिट होना चाहिए।",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "खांजरेब में, सड़क समुद्र तल से लगभग पांच हजार मीटर की ऊंचाई पर एक सीमा पार कर जाती है।"
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "बर्फ और खुले मैदान एक ही दृश्य को घेर सकते हैं।"
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "यहाँ पार्क किए गए वाहन के बाहर कदम की कल्पना करें."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "हवा पतली है, हवा खुली ढलानों तक पहुंचती है और गर्म घाटी बहुत दूर लगती है।"
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "एक ट्रक ने अपना माल चोटी तक ले जाया है, लेकिन सीमा पर पहुंचना केवल एक चरण है।"
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "चालक, वाहन, दस्तावेज़, सीमा शुल्क प्रक्रियाएं और आगे की यात्रा सभी को इस उच्च गेट पर स्थितियों में फिट होना चाहिए।"
+    ]
+  ]
+}

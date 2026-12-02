@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Lägg nu en faktisk beställning i den behållaren. Kanske behöver kunden tillverkade delar till en viss vecka. Den relevanta frågan blir den kompletta kostnaden för leveransen: transport, hantering, pappersarbete, lagring, försäkring och konsekvenserna av förseningar. Avståndet är en post i den beräkningen. Tillförlitlighet kan förändra svaret. En rutt kan vara värdefull för vissa västkinesiska försändelser utan att bli det bästa valet för varor som görs bredvid en östkinesisk hamn. Den utgående fabriken och den mottagande kunden hör hemma i samma bild som vägen.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Lägg nu en faktisk beställning i den behållaren."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Kanske behöver kunden tillverkade delar till en viss vecka."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "Den relevanta frågan blir den kompletta kostnaden för leveransen: transport, hantering, pappersarbete, lagring, försäkring och konsekvenserna av förseningar."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "Avståndet är en post i den beräkningen."
+    ],
+    [
+      "Reliability may change the answer.",
+      "Tillförlitlighet kan förändra svaret."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "En rutt kan vara värdefull för vissa västkinesiska försändelser utan att bli det bästa valet för varor som görs bredvid en östkinesisk hamn."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "Den utgående fabriken och den mottagande kunden hör hemma i samma bild som vägen."
+    ]
+  ]
+}

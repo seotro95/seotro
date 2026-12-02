@@ -1,0 +1,39 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "La evidencia respalda una importante conexión por carretera, un pasaje restaurado en Attabad, proyectos de corredores completados y un puerto con instalaciones reales. También muestra por qué la distancia por sí sola no puede establecer un reemplazo universal para el comercio marítimo. El éxito comercial debe ser demostrado a través del servicio continuo y la demanda repetida. A medida que el camión sale del túnel, el lago de color turquesa vuelve al lado de la carretera. La ingeniería ha hecho posible otro viaje. La pregunta más fuerte que queda es simple. ¿Qué viajes harán que esta conexión valga la pena mantener abierta?",
+  "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+      "La evidencia respalda una importante conexión por carretera, un pasaje restaurado en Attabad, proyectos de corredores completados y un puerto con instalaciones reales."
+    ],
+    [
+      "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+      "También muestra por qué la distancia por sí sola no puede establecer un reemplazo universal para el comercio marítimo."
+    ],
+    [
+      "Commercial success must be demonstrated through continuing service and repeat demand.",
+      "El éxito comercial debe ser demostrado a través del servicio continuo y la demanda repetida."
+    ],
+    [
+      "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+      "A medida que el camión sale del túnel, el lago de color turquesa vuelve al lado de la carretera."
+    ],
+    [
+      "Engineering has made another journey possible.",
+      "La ingeniería ha hecho posible otro viaje."
+    ],
+    [
+      "The strongest remaining question is simple.",
+      "La pregunta más fuerte que queda es simple."
+    ],
+    [
+      "Which journeys will make this connection worth keeping open?",
+      "¿Qué viajes harán que esta conexión valga la pena mantener abierta?"
+    ]
+  ]
+}

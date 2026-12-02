@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "कोई एकल संरक्षक दीवार या सुरंग डिजाइन राजमार्ग के साथ हर ढाल को हल नहीं करता है। विशिष्ट भूमि परिस्थितियों के लिए विशिष्ट मूल्यांकन की आवश्यकता होती है; यहाँ के दृश्य वास्तविक साइट के लिए प्रमाणित डिजाइनों के बजाय तंत्रों को दर्शाते हैं। इस प्रकार की रचनाओं को हम अपने विचारों को व्यक्त करने के लिए प्रयोग नहीं करते हैं। इस मार्ग का निर्माण पानी, चट्टान और मौसम के साथ एक निरंतर संबंध बनाता है। अताबाद में, सभी तीनों ने एक ऐसे पैमाने पर मार्ग को बदल दिया कि सामान्य क्लीयरेंस इसे उलट नहीं सकता था। यह मंदिर पांच मंजिला है और मंदिर के चारों ओर चारों ओर से पहाड़ियों से घिरा हुआ है।",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "कोई एकल संरक्षक दीवार या सुरंग डिजाइन राजमार्ग के साथ हर ढाल को हल नहीं करता है।"
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "विशिष्ट भूमि परिस्थितियों के लिए विशिष्ट मूल्यांकन की आवश्यकता होती है; यहाँ के दृश्य वास्तविक साइट के लिए प्रमाणित डिजाइनों के बजाय तंत्रों को दर्शाते हैं।"
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "इस प्रकार की रचनाओं को हम अपने विचारों को व्यक्त करने के लिए प्रयोग नहीं करते हैं।"
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "इस मार्ग का निर्माण पानी, चट्टान और मौसम के साथ एक निरंतर संबंध बनाता है।"
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "अताबाद में, सभी तीनों ने एक ऐसे पैमाने पर मार्ग को बदल दिया कि सामान्य क्लीयरेंस इसे उलट नहीं सकता था।"
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "यह मंदिर पांच मंजिला है और मंदिर के चारों ओर चारों ओर से पहाड़ियों से घिरा हुआ है।"
+    ]
+  ]
+}

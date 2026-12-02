@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Sledujte kontejner, jak se dostane na břeh. Výtah jej umístí na čekající přívěs. Nákladní vozidlo míří k přístavnímu spojení a nekončí svou cestu u jeřábu. Gwadarská East Bay Expressway, devatenáctikilometrové spojení slavnostně otevřené v červnu dva tisíce dvacet dva, spojuje přístav a volné zóny směrem k pobřežní dálniční síti. Řeší praktickou otázku: jak se přepravuje náklad mezi přístavem a silnicemi za ním? I dlouhý mezinárodní koridor může záviset na kvalitě svého konečného místního spojení.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Sledujte kontejner, jak se dostane na břeh."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "Výtah jej umístí na čekající přívěs."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "Nákladní vozidlo míří k přístavnímu spojení a nekončí svou cestu u jeřábu."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "Gwadarská East Bay Expressway, devatenáctikilometrové spojení slavnostně otevřené v červnu dva tisíce dvacet dva, spojuje přístav a volné zóny směrem k pobřežní dálniční síti."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Řeší praktickou otázku: jak se přepravuje náklad mezi přístavem a silnicemi za ním?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "I dlouhý mezinárodní koridor může záviset na kvalitě svého konečného místního spojení."
+    ]
+  ]
+}

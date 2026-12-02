@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Nadrzędny plan przedstawia zamierzoną przyszłość; inauguracja rejestruje konkretny kamień milowy; ciągła służba wymaga własnych dowodów. Te powinny pozostać oddzielne przy ocenie portu i miasta. Lotnisko i strefa wolnocłowa dodają dodatkowych możliwości, ale nasza przesyłka nadal potrzebuje połączenia transportowego, które odpowiada jej klientowi. Żuraw może umieścić pudełko na nabrzeżu. Nie może tworzyć popytu na treści. Po górach i autostradzie najtrudniejsza pozostała przeszkoda może nie mieć w ogóle dramatycznego kształtu. Może to być puste miejsce w rozkładzie żeglugi.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "Nadrzędny plan przedstawia zamierzoną przyszłość; inauguracja rejestruje konkretny kamień milowy; ciągła służba wymaga własnych dowodów."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Te powinny pozostać oddzielne przy ocenie portu i miasta."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "Lotnisko i strefa wolnocłowa dodają dodatkowych możliwości, ale nasza przesyłka nadal potrzebuje połączenia transportowego, które odpowiada jej klientowi."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "Żuraw może umieścić pudełko na nabrzeżu."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Nie może tworzyć popytu na treści."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Po górach i autostradzie najtrudniejsza pozostała przeszkoda może nie mieć w ogóle dramatycznego kształtu."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Może to być puste miejsce w rozkładzie żeglugi."
+    ]
+  ]
+}

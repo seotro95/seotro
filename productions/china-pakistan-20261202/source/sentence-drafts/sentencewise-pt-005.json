@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Um navio porta-contentores carrega milhares de caixas de aço. Mova a mesma carga por estrada e ela se torna um imenso número de viagens separadas. No mar, rotas movimentadas também encontram passagens estreitas. Entre a Península da Malásia e Sumatra, o Estreito de Malaca liga os Oceanos Índico e Pacífico. Sua posição é importante para o comércio entre o Oriente Médio e a Ásia Oriental. O gargalo tem consequências globais. Manter rotas alternativas disponíveis levanta questões de resiliência, bem como de distância.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Um navio porta-contentores carrega milhares de caixas de aço."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Mova a mesma carga por estrada e ela se torna um imenso número de viagens separadas."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "No mar, rotas movimentadas também encontram passagens estreitas."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Entre a Península da Malásia e Sumatra, o Estreito de Malaca liga os Oceanos Índico e Pacífico."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Sua posição é importante para o comércio entre o Oriente Médio e a Ásia Oriental."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "O gargalo tem consequências globais."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Manter rotas alternativas disponíveis levanta questões de resiliência, bem como de distância."
+    ]
+  ]
+}

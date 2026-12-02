@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Katastrofen förstörde också hem och störde samhällen vars liv var här långt före de senaste handelsplanerna. Sjöns senare popularitet bland besökare suddar inte ut den förlusten. Dess kustlinje erbjuder nu en extraordinär utsikt över ett praktiskt ingenjörsmässigt svar: den gamla rutten försvinner, medan ersättaren håller sin linje genom fast berg. Den lyckade reparationen dokumenteras. Det bevisar inte att varje framtida blockad kommer att vara lika hanterbar. För att förstå varför någon accepterar dessa svårigheter måste vi lämna bergen för ett ögonblick och titta på havet.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+      "Katastrofen förstörde också hem och störde samhällen vars liv var här långt före de senaste handelsplanerna."
+    ],
+    [
+      "The lake's later popularity with visitors does not erase that loss.",
+      "Sjöns senare popularitet bland besökare suddar inte ut den förlusten."
+    ],
+    [
+      "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+      "Dess kustlinje erbjuder nu en extraordinär utsikt över ett praktiskt ingenjörsmässigt svar: den gamla rutten försvinner, medan ersättaren håller sin linje genom fast berg."
+    ],
+    [
+      "That successful repair is documented.",
+      "Den lyckade reparationen dokumenteras."
+    ],
+    [
+      "It does not prove that every future blockage will be equally manageable.",
+      "Det bevisar inte att varje framtida blockad kommer att vara lika hanterbar."
+    ],
+    [
+      "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+      "För att förstå varför någon accepterar dessa svårigheter måste vi lämna bergen för ett ögonblick och titta på havet."
+    ]
+  ]
+}

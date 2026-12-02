@@ -1,0 +1,35 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "La lista oficial de proyectos también distingue los trabajos terminados de los proyectos aún en preparación. La mejora propuesta de la línea ferroviaria principal de Pakistán es una empresa separada, con una ruta específica dentro de Pakistán. No debe presentarse como un ferrocarril terminado a través de Khunjerab. Esa distinción evita que un mapa ambicioso se convierta silenciosamente en una afirmación sobre el servicio existente. Nuestro contenedor continúa hacia la costa utilizando los enlaces realmente disponibles para él. En la orilla del agua, otra distinción importante espera: tener un puerto y tener un servicio de transporte marítimo ocupado son logros diferentes.",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The official project list also distinguishes completed work from projects still in preparation.",
+      "La lista oficial de proyectos también distingue los trabajos terminados de los proyectos aún en preparación."
+    ],
+    [
+      "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+      "La mejora propuesta de la línea ferroviaria principal de Pakistán es una empresa separada, con una ruta específica dentro de Pakistán."
+    ],
+    [
+      "It should not be presented as a finished railway across Khunjerab.",
+      "No debe presentarse como un ferrocarril terminado a través de Khunjerab."
+    ],
+    [
+      "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+      "Esa distinción evita que un mapa ambicioso se convierta silenciosamente en una afirmación sobre el servicio existente."
+    ],
+    [
+      "Our container continues towards the coast using the links actually available to it.",
+      "Nuestro contenedor continúa hacia la costa utilizando los enlaces realmente disponibles para él."
+    ],
+    [
+      "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+      "En la orilla del agua, otra distinción importante espera: tener un puerto y tener un servicio de transporte marítimo ocupado son logros diferentes."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Se nå opp. Løs stein kan nå ruten ovenfra, mens en elv kan angripe støtten nedenfra. Ingeniører studerer bakken, velger justering og bruker beskyttende tiltak som passer til bestemte steder. Vedlikeholdsteam inspiserer, rydder og reparerer. En sjåfør opplever resultatet som en vei som er åpen, smal eller midlertidig utilgjengelig. Forsendelseskunden opplever det som en levering som kommer i tide eller trenger en ny plan. Geologiske prosesser blir en del av en kommersiell tidsplan gjennom en svært direkte kjede av konsekvenser.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Se nå opp."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Løs stein kan nå ruten ovenfra, mens en elv kan angripe støtten nedenfra."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Ingeniører studerer bakken, velger justering og bruker beskyttende tiltak som passer til bestemte steder."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Vedlikeholdsteam inspiserer, rydder og reparerer."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "En sjåfør opplever resultatet som en vei som er åpen, smal eller midlertidig utilgjengelig."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Forsendelseskunden opplever det som en levering som kommer i tide eller trenger en ny plan."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Geologiske prosesser blir en del av en kommersiell tidsplan gjennom en svært direkte kjede av konsekvenser."
+    ]
+  ]
+}

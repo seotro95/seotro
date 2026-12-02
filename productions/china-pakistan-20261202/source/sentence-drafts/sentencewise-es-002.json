@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "El cuatro de enero de dos mil diez, un deslizamiento de tierra bloqueó el río Hunza. El agua se acumuló detrás de la roca y se tragó secciones de la carretera del Karakoram, cortando una importante conexión entre Pakistán y China. Eliminar los escombros nunca sería suficiente. La carretera en sí estaba bajo el agua. Los ingenieros finalmente restauraron el enlace con una nueva alineación que incluía cinco túneles. Aquí está la primera sorpresa: llegar al mar depende de sobrevivir a un lago en lo alto de las montañas. El valle se había convertido en el obstáculo, y el reemplazo tendría que encontrar otro camino a través de él.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "El cuatro de enero de dos mil diez, un deslizamiento de tierra bloqueó el río Hunza."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "El agua se acumuló detrás de la roca y se tragó secciones de la carretera del Karakoram, cortando una importante conexión entre Pakistán y China."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Eliminar los escombros nunca sería suficiente."
+    ],
+    [
+      "The road itself was under water.",
+      "La carretera en sí estaba bajo el agua."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Los ingenieros finalmente restauraron el enlace con una nueva alineación que incluía cinco túneles."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Aquí está la primera sorpresa: llegar al mar depende de sobrevivir a un lago en lo alto de las montañas."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "El valle se había convertido en el obstáculo, y el reemplazo tendría que encontrar otro camino a través de él."
+    ]
+  ]
+}

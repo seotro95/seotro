@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Der historische Vergleich hinterlässt eine praktische Lehre. Das Erreichen eines Gateways ist nur dann sinnvoll, wenn die nächste Stufe funktioniert. Ein moderner Lkw bringt Anforderungen mit sich, die ein Wohnwagen noch nie hatte, von der Achslast bis zur Kraftstoffversorgung. Wir können diesen Anforderungen folgen, ohne davon auszugehen, dass eine moderne Route einfach eine alte wiederholt. Der Boden zwingt seine eigenen Entscheidungen auf. Vor uns steigt das Gelände in Richtung Khunjerab an. Unsere Fracht nähert sich einer Überfahrt, bei der ein Routine-Stop mehr Vorbereitung erfordert und bei der eine Änderung der Betriebsrichtlinie den Zeitplan einer gesamten Reise verändern kann.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "Der historische Vergleich hinterlässt eine praktische Lehre."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Das Erreichen eines Gateways ist nur dann sinnvoll, wenn die nächste Stufe funktioniert."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Ein moderner Lkw bringt Anforderungen mit sich, die ein Wohnwagen noch nie hatte, von der Achslast bis zur Kraftstoffversorgung."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Wir können diesen Anforderungen folgen, ohne davon auszugehen, dass eine moderne Route einfach eine alte wiederholt."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "Der Boden zwingt seine eigenen Entscheidungen auf."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "Vor uns steigt das Gelände in Richtung Khunjerab an."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Unsere Fracht nähert sich einer Überfahrt, bei der ein Routine-Stop mehr Vorbereitung erfordert und bei der eine Änderung der Betriebsrichtlinie den Zeitplan einer gesamten Reise verändern kann."
+    ]
+  ]
+}

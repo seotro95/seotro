@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Öl macht das Zunderproblem besonders deutlich. Ein Tanker bewegt eine enorme Ladung. Der Transport von Öl ins Landesinnere auf der Straße erfordert Fahrzeuge, Handhabung, Lagerung und Bergreisen. Eine Autobahn alleine bietet nicht den kontinuierlichen Fluss einer zweckmäßig gebauten Pipeline. Behauptungen über eine Meeresumgehung müssen daher die tatsächlichen Transporteinrichtungen und deren Betriebskapazitäten identifizieren. Der Korridor kann einen regionalen Wert durch bestimmte Handelsgeschäfte, Dienstleistungen und Verbindungen haben, während der Großteil der Fernseeverkehre weiterhin von anderen Routen abhängig ist.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "Öl macht das Zunderproblem besonders deutlich."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "Ein Tanker bewegt eine enorme Ladung."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "Der Transport von Öl ins Landesinnere auf der Straße erfordert Fahrzeuge, Handhabung, Lagerung und Bergreisen."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "Eine Autobahn alleine bietet nicht den kontinuierlichen Fluss einer zweckmäßig gebauten Pipeline."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Behauptungen über eine Meeresumgehung müssen daher die tatsächlichen Transporteinrichtungen und deren Betriebskapazitäten identifizieren."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "Der Korridor kann einen regionalen Wert durch bestimmte Handelsgeschäfte, Dienstleistungen und Verbindungen haben, während der Großteil der Fernseeverkehre weiterhin von anderen Routen abhängig ist."
+    ]
+  ]
+}

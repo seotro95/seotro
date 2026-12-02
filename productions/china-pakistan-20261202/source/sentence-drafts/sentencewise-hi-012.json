@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "ऐतिहासिक तुलना एक व्यावहारिक पाठ छोड़ती है। एक गेटवे तक पहुंचना केवल तभी उपयोगी है जब अगला चरण काम करता है। एक आधुनिक ट्रक उन आवश्यकताओं को लाता है जो एक कैरेवन के पास कभी नहीं थीं, एक्सल लोड से लेकर ईंधन आपूर्ति तक। हम यह मानने के बिना इन आवश्यकताओं का पालन कर सकते हैं कि एक आधुनिक मार्ग केवल एक प्राचीन मार्ग को दोहराता है। इसकी अपनी विशेषताएँ होती हैं। आगे चलकर यह क्षेत्र कुमाऊँ के अंतर्गत आ गया। हमारा कार्गो एक क्रॉसिंग के करीब आ रहा है जहां एक नियमित ठहराव की अधिक तैयारी की आवश्यकता होती है, और जहां संचालन नीति में परिवर्तन पूरी यात्रा के कैलेंडर को बदल सकता है।",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "ऐतिहासिक तुलना एक व्यावहारिक पाठ छोड़ती है।"
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "एक गेटवे तक पहुंचना केवल तभी उपयोगी है जब अगला चरण काम करता है।"
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "एक आधुनिक ट्रक उन आवश्यकताओं को लाता है जो एक कैरेवन के पास कभी नहीं थीं, एक्सल लोड से लेकर ईंधन आपूर्ति तक।"
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "हम यह मानने के बिना इन आवश्यकताओं का पालन कर सकते हैं कि एक आधुनिक मार्ग केवल एक प्राचीन मार्ग को दोहराता है।"
+    ],
+    [
+      "The ground imposes its own choices.",
+      "इसकी अपनी विशेषताएँ होती हैं।"
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "आगे चलकर यह क्षेत्र कुमाऊँ के अंतर्गत आ गया।"
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "हमारा कार्गो एक क्रॉसिंग के करीब आ रहा है जहां एक नियमित ठहराव की अधिक तैयारी की आवश्यकता होती है, और जहां संचालन नीति में परिवर्तन पूरी यात्रा के कैलेंडर को बदल सकता है।"
+    ]
+  ]
+}

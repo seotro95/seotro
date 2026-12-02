@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "In den Ebenen ändert sich die visuelle Skala. Breitere Straßen und dichtere Siedlungen schaffen mehr Güterverbindungen. Ein abgeschlossenes Korridorprojekt ist die Autobahn Multan–Sukkur mit einer Länge von 392 Kilometern. Eine andere ist die Havelian-Thakot-Verbesserung weiter nördlich. Dies sind verschiedene Verbindungen innerhalb eines größeren Netzwerks. Sie lassen nicht jede Sendung einer identischen Route folgen. Die für eine Ladung gewählte Route hängt von ihrem Ausgangspunkt, ihrem Ziel, den verfügbaren Verbindungen und den Bedingungen ab, die während der Fahrt gelten.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "In den Ebenen ändert sich die visuelle Skala."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Breitere Straßen und dichtere Siedlungen schaffen mehr Güterverbindungen."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Ein abgeschlossenes Korridorprojekt ist die Autobahn Multan–Sukkur mit einer Länge von 392 Kilometern."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Eine andere ist die Havelian-Thakot-Verbesserung weiter nördlich."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Dies sind verschiedene Verbindungen innerhalb eines größeren Netzwerks."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Sie lassen nicht jede Sendung einer identischen Route folgen."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Die für eine Ladung gewählte Route hängt von ihrem Ausgangspunkt, ihrem Ziel, den verfügbaren Verbindungen und den Bedingungen ab, die während der Fahrt gelten."
+    ]
+  ]
+}

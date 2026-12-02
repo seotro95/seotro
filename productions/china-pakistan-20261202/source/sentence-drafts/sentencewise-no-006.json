@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Kinas østkyst har omfattende havner. Dens vestlige regioner står overfor forskjellig geografi. En forsendelse fra Kashgar må nå en havgateway eller et annet landnettverk mot kunden. Gwadar tilbyr en mulig retning på Pakistans kyst av Arabiahavet. Men følg linjen sørover. Den krysser en grense, klatrer et høyt pass, går gjennom smale daler, krysser Pakistan og når en havn. Hver endring introduserer et nytt driftsproblem.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "Kinas østkyst har omfattende havner."
+    ],
+    [
+      "Its western regions face different geography.",
+      "Dens vestlige regioner står overfor forskjellig geografi."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "En forsendelse fra Kashgar må nå en havgateway eller et annet landnettverk mot kunden."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar tilbyr en mulig retning på Pakistans kyst av Arabiahavet."
+    ],
+    [
+      "But follow the line south.",
+      "Men følg linjen sørover."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Den krysser en grense, klatrer et høyt pass, går gjennom smale daler, krysser Pakistan og når en havn."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Hver endring introduserer et nytt driftsproblem."
+    ]
+  ]
+}

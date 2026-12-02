@@ -1,0 +1,35 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Tämän vuoksi kahden etäisyyden dramaattinen vertailu voi olla harhaanjohtavaa. Eri lähtökohdista, eri lasteista tai kuvitelluista putkista lasketut luvut eivät kuvaa samaa matkaa. Voimme määrittää maantieteelliset rajat ja tarkastaa valmiit linkit. Yleinen säästö jokaisen kuljetuksen osalta edellyttäisi paljon enemmän todisteita. Hyödyllinen kysymys on kapeampi ja mielenkiintoisempi: mitä liikkeitä tämä yhteys voi palvella hyvin? Selvittääksemme tämän, lähetyksemme poistuu kartalta ja astuu ensimmäiseen toimivaan maisemaan, jossa tiet jo kohtaavat toisia teitä.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "This is why a dramatic comparison between two distances can mislead.",
+      "Tämän vuoksi kahden etäisyyden dramaattinen vertailu voi olla harhaanjohtavaa."
+    ],
+    [
+      "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+      "Eri lähtökohdista, eri lasteista tai kuvitelluista putkista lasketut luvut eivät kuvaa samaa matkaa."
+    ],
+    [
+      "We can establish the geography and inspect completed links.",
+      "Voimme määrittää maantieteelliset rajat ja tarkastaa valmiit linkit."
+    ],
+    [
+      "A universal saving for every shipment would require much more evidence.",
+      "Yleinen säästö jokaisen kuljetuksen osalta edellyttäisi paljon enemmän todisteita."
+    ],
+    [
+      "The useful question is narrower and more interesting: which movements can this connection serve well?",
+      "Hyödyllinen kysymys on kapeampi ja mielenkiintoisempi: mitä liikkeitä tämä yhteys voi palvella hyvin?"
+    ],
+    [
+      "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+      "Selvittääksemme tämän, lähetyksemme poistuu kartalta ja astuu ensimmäiseen toimivaan maisemaan, jossa tiet jo kohtaavat toisia teitä."
+    ]
+  ]
+}

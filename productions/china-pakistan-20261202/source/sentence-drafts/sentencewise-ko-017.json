@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "강은 계곡의 바닥을 차지한다. 가파른 경사면이 그 측면을 차지한다. 도로는 그들 사이의 위치를 찾아야합니다. 높은 관점에서, 그것은 바위를 따라 얇은 긁힘으로 보일 수 있습니다. 도로 수준에서, 그 스크래치는 곡선, 다리, 지지 구조물 및 배수에 대한 결정의 순서입니다. 강에서 멀리 이동하면 경사면으로 잘라야 할 수도 있습니다. 강을 향해 이동하면 침식에 노출될 수 있습니다. 각각의 선택은 동일한 포장지를 지원하는 데 필요한 작업을 변경합니다.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "강은 계곡의 바닥을 차지한다."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "가파른 경사면이 그 측면을 차지한다."
+    ],
+    [
+      "The road must find a position between them.",
+      "도로는 그들 사이의 위치를 찾아야합니다."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "높은 관점에서, 그것은 바위를 따라 얇은 긁힘으로 보일 수 있습니다."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "도로 수준에서, 그 스크래치는 곡선, 다리, 지지 구조물 및 배수에 대한 결정의 순서입니다."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "강에서 멀리 이동하면 경사면으로 잘라야 할 수도 있습니다."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "강을 향해 이동하면 침식에 노출될 수 있습니다."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "각각의 선택은 동일한 포장지를 지원하는 데 필요한 작업을 변경합니다."
+    ]
+  ]
+}

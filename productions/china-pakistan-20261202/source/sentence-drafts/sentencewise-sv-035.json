@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Olja gör skalproblemet särskilt tydligt. En tankbil flyttar en enorm last. Att skicka olja inåt landet på väg innebär fordon, hantering, lagring och bergsresor. En motorväg ensam ger inte det kontinuerliga flödet av en specialbyggd rörledning. Påståenden om en havsförbifart måste därför identifiera de faktiska transportmöjligheterna och deras driftkapacitet. Korridoren kan ha regionalt värde genom särskild handel, tjänster och förbindelser, samtidigt som huvuddelen av de avlägsna sjötransporterna fortsätter att vara beroende av andra rutter.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "Olja gör skalproblemet särskilt tydligt."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "En tankbil flyttar en enorm last."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "Att skicka olja inåt landet på väg innebär fordon, hantering, lagring och bergsresor."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "En motorväg ensam ger inte det kontinuerliga flödet av en specialbyggd rörledning."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Påståenden om en havsförbifart måste därför identifiera de faktiska transportmöjligheterna och deras driftkapacitet."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "Korridoren kan ha regionalt värde genom särskild handel, tjänster och förbindelser, samtidigt som huvuddelen av de avlägsna sjötransporterna fortsätter att vara beroende av andra rutter."
+    ]
+  ]
+}

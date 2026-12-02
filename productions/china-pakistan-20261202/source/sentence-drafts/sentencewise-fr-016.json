@@ -1,0 +1,39 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "L’exploitation à l’année décrit un engagement administratif et opérationnel. Il ne peut pas garantir un trafic ininterrompu à chaque tempête. C'est la limite courte à garder à côté de l'annonce. En dessous de la passe, la tâche change à nouveau. La neige cède la place à des parois de vallée escarpées, et la route commence à négocier l'espace entre la roche et l'eau en mouvement. Surmonter la crête a répondu à une question. Il n'a pas répondu à la question suivante: où les ingénieurs peuvent-ils placer une route fiable lorsque la vallée n'offre presque aucune marge de manœuvre?",
+  "source_sha256": "c0fed1e3ee85e01471e9cb2949b5036ac8dc46f1ac014c1dbb3a8889475f75c7",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Year-round operation describes an administrative and operational commitment.",
+      "L’exploitation à l’année décrit un engagement administratif et opérationnel."
+    ],
+    [
+      "It cannot guarantee uninterrupted traffic through every storm.",
+      "Il ne peut pas garantir un trafic ininterrompu à chaque tempête."
+    ],
+    [
+      "That is the short limit to keep beside the announcement.",
+      "C'est la limite courte à garder à côté de l'annonce."
+    ],
+    [
+      "Below the pass, the task changes again.",
+      "En dessous de la passe, la tâche change à nouveau."
+    ],
+    [
+      "Snow gives way to steep valley walls, and the road begins negotiating the space between rock and moving water.",
+      "La neige cède la place à des parois de vallée escarpées, et la route commence à négocier l'espace entre la roche et l'eau en mouvement."
+    ],
+    [
+      "Getting over the crest has answered one question.",
+      "Surmonter la crête a répondu à une question."
+    ],
+    [
+      "It has not answered the next: where can engineers place a reliable road when the valley offers almost no spare room?",
+      "Il n'a pas répondu à la question suivante: où les ingénieurs peuvent-ils placer une route fiable lorsque la vallée n'offre presque aucune marge de manœuvre?"
+    ]
+  ]
+}

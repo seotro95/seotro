@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Um rio ocupa o fundo do vale. Encostas íngremes ocupam seus lados. A estrada deve encontrar uma posição entre eles. De um ponto de vista alto, pode parecer ser um arranhão fino ao longo da rocha. No nível da estrada, esse risco é uma sequência de decisões sobre curvas, pontes, estruturas de retenção e drenagem. Mova-o para longe do rio e você pode ter que cortar na encosta. Mova-o em direção ao rio e você pode expô-lo à erosão. Cada escolha altera o trabalho necessário para suportar a mesma faixa de pavimento.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Um rio ocupa o fundo do vale."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Encostas íngremes ocupam seus lados."
+    ],
+    [
+      "The road must find a position between them.",
+      "A estrada deve encontrar uma posição entre eles."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "De um ponto de vista alto, pode parecer ser um arranhão fino ao longo da rocha."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "No nível da estrada, esse risco é uma sequência de decisões sobre curvas, pontes, estruturas de retenção e drenagem."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Mova-o para longe do rio e você pode ter que cortar na encosta."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Mova-o em direção ao rio e você pode expô-lo à erosão."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Cada escolha altera o trabalho necessário para suportar a mesma faixa de pavimento."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "공식 프로젝트 목록은 또한 완료된 작업과 아직 준비 중인 프로젝트를 구분합니다. 파키스탄의 주요 철도 노선의 제안된 업그레이드는 파키스탄 내에서 지정된 경로와 함께 별도의 사업이다. 이 철도는 크로아티아에서 완성된 철도로 간주되지 않는다. 이러한 구분은 야심찬 지도가 기존 서비스에 대한 주장이 되는 것을 막아줍니다. 우리의 컨테이너는 실제로 사용할 수있는 링크를 사용하여 해안을 향해 계속됩니다. 물의 가장자리에서, 또 다른 중요한 구별은 기다리고 있다: 항구를 가진 것과 바쁜 선적 서비스를 가진 것은 다른 업적이다.",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The official project list also distinguishes completed work from projects still in preparation.",
+      "공식 프로젝트 목록은 또한 완료된 작업과 아직 준비 중인 프로젝트를 구분합니다."
+    ],
+    [
+      "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+      "파키스탄의 주요 철도 노선의 제안된 업그레이드는 파키스탄 내에서 지정된 경로와 함께 별도의 사업이다."
+    ],
+    [
+      "It should not be presented as a finished railway across Khunjerab.",
+      "이 철도는 크로아티아에서 완성된 철도로 간주되지 않는다."
+    ],
+    [
+      "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+      "이러한 구분은 야심찬 지도가 기존 서비스에 대한 주장이 되는 것을 막아줍니다."
+    ],
+    [
+      "Our container continues towards the coast using the links actually available to it.",
+      "우리의 컨테이너는 실제로 사용할 수있는 링크를 사용하여 해안을 향해 계속됩니다."
+    ],
+    [
+      "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+      "물의 가장자리에서, 또 다른 중요한 구별은 기다리고 있다: 항구를 가진 것과 바쁜 선적 서비스를 가진 것은 다른 업적이다."
+    ]
+  ]
+}

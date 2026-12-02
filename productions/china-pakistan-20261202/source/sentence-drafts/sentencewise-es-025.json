@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "En las llanuras, la escala visual cambia. Las carreteras más anchas y los asentamientos más cercanos crean más conexiones de carga. Un proyecto de corredor terminado es la autopista Multan-Sukkur, que se encuentra en trescientos noventa y dos kilómetros. Otra es la mejora Havelian-Thakot más al norte. Estos son diferentes enlaces dentro de una red más grande. No hacen que cada envío siga un itinerario idéntico. La ruta elegida para una carga depende de su punto de partida, destino, conexiones disponibles y las condiciones que se aplican cuando viaja.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "En las llanuras, la escala visual cambia."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Las carreteras más anchas y los asentamientos más cercanos crean más conexiones de carga."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Un proyecto de corredor terminado es la autopista Multan-Sukkur, que se encuentra en trescientos noventa y dos kilómetros."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Otra es la mejora Havelian-Thakot más al norte."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Estos son diferentes enlaces dentro de una red más grande."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "No hacen que cada envío siga un itinerario idéntico."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "La ruta elegida para una carga depende de su punto de partida, destino, conexiones disponibles y las condiciones que se aplican cuando viaja."
+    ]
+  ]
+}

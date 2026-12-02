@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Ve spodní části údolí protéká řeka. Jeho strany zabírají strmé svahy. Silnice musí najít pozici mezi nimi. Z vysokého úhlu pohledu se může zdát, že je to tenký škrábanec podél skály. Na úrovni vozovky je tímto škrábancem posloupnost rozhodnutí o zatáčkách, mostech, opěrných konstrukcích a odvodnění. Přesuňte ji pryč od řeky a možná budete muset řezat do svahu. Přesuňte ji směrem k řece a můžete ji vystavit erozi. Každá volba mění práci potřebnou k podpoře stejného pásu vozovky.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Ve spodní části údolí protéká řeka."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Jeho strany zabírají strmé svahy."
+    ],
+    [
+      "The road must find a position between them.",
+      "Silnice musí najít pozici mezi nimi."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Z vysokého úhlu pohledu se může zdát, že je to tenký škrábanec podél skály."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "Na úrovni vozovky je tímto škrábancem posloupnost rozhodnutí o zatáčkách, mostech, opěrných konstrukcích a odvodnění."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Přesuňte ji pryč od řeky a možná budete muset řezat do svahu."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Přesuňte ji směrem k řece a můžete ji vystavit erozi."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Každá volba mění práci potřebnou k podpoře stejného pásu vozovky."
+    ]
+  ]
+}

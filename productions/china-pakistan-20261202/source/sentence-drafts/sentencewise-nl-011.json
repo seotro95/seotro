@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Zet een houten pakzadel naast een aanhangerbevestiging. Beide objecten beantwoorden een vraag: hoe blijft de lading bevestigd terwijl de drager beweegt? Verbreed nu het zicht. Een caravan moet zijn volgende stopplaats vinden. Een vrachtwagen moet brandstof, een veilige parkeerplaats en een betrouwbare oversteek vinden. Deze vergelijking verklaart een terugkerend transportprobleem. Het maakt een moderne snelweg niet identiek aan een bepaald oud pad. Valleien kunnen beweging over vele periodes kanaliseren zonder dat er een ononderbroken route door elke eeuw heen behouden blijft.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Zet een houten pakzadel naast een aanhangerbevestiging."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Beide objecten beantwoorden een vraag: hoe blijft de lading bevestigd terwijl de drager beweegt?"
+    ],
+    [
+      "Now widen the view.",
+      "Verbreed nu het zicht."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Een caravan moet zijn volgende stopplaats vinden."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Een vrachtwagen moet brandstof, een veilige parkeerplaats en een betrouwbare oversteek vinden."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Deze vergelijking verklaart een terugkerend transportprobleem."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Het maakt een moderne snelweg niet identiek aan een bepaald oud pad."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Valleien kunnen beweging over vele periodes kanaliseren zonder dat er een ononderbroken route door elke eeuw heen behouden blijft."
+    ]
+  ]
+}

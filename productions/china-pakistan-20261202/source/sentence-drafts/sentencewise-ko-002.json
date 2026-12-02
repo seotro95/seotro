@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "2천 10년 1월 4일, 산사태가 훈자 강을 막았다. 물은 바위 뒤에 축적되어 카라코람 고속도로의 일부를 삼켜 파키스탄과 중국 사이의 주요 연결고리를 끊었다. 쓰레기를 치우는 것만으로는 충분하지 않을 거야 도로 자체는 물 속에 있었다. 엔지니어들은 결국 다섯 개의 터널을 포함한 새로운 정렬로 연결을 복원했다. 여기에 첫 번째 놀라움: 바다에 도달하는 것은 산의 높은 호수에서 생존에 달려 있습니다. 계곡이 장애물이 되었고, 대체자는 그것을 통과하는 다른 길을 찾아야 했다.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "2천 10년 1월 4일, 산사태가 훈자 강을 막았다."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "물은 바위 뒤에 축적되어 카라코람 고속도로의 일부를 삼켜 파키스탄과 중국 사이의 주요 연결고리를 끊었다."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "쓰레기를 치우는 것만으로는 충분하지 않을 거야"
+    ],
+    [
+      "The road itself was under water.",
+      "도로 자체는 물 속에 있었다."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "엔지니어들은 결국 다섯 개의 터널을 포함한 새로운 정렬로 연결을 복원했다."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "여기에 첫 번째 놀라움: 바다에 도달하는 것은 산의 높은 호수에서 생존에 달려 있습니다."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "계곡이 장애물이 되었고, 대체자는 그것을 통과하는 다른 길을 찾아야 했다."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Em Khunjerab, a estrada chega a um cruzamento de fronteira a quase cinco mil metros acima do nível do mar. Neve e solo exposto podem ocupar a mesma vista. Imagine sair de um veículo estacionado aqui. O ar é fino, o vento atinge as encostas abertas, e o vale quente parece muito longe. Um caminhão trouxe sua carga até a crista, mas a chegada à fronteira é apenas uma etapa. Motoristas, veículos, documentos, procedimentos alfandegários e a viagem subsequente devem se adequar às condições neste alto portão.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "Em Khunjerab, a estrada chega a um cruzamento de fronteira a quase cinco mil metros acima do nível do mar."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Neve e solo exposto podem ocupar a mesma vista."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Imagine sair de um veículo estacionado aqui."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "O ar é fino, o vento atinge as encostas abertas, e o vale quente parece muito longe."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Um caminhão trouxe sua carga até a crista, mas a chegada à fronteira é apenas uma etapa."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Motoristas, veículos, documentos, procedimentos alfandegários e a viagem subsequente devem se adequar às condições neste alto portão."
+    ]
+  ]
+}

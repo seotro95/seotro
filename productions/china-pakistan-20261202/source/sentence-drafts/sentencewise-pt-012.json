@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "A comparação histórica deixa uma lição prática. Alcançar um gateway só é útil se o próximo estágio funcionar. Um caminhão moderno traz exigências que uma caravana nunca teve, desde cargas de eixo até suprimentos de combustível. Podemos seguir esses requisitos sem supor que uma rota moderna simplesmente repita uma antiga. O terreno impõe as suas próprias escolhas. À frente, o terreno sobe em direção a Khunjerab. Nossa carga está se aproximando de uma travessia onde uma parada de rotina exige mais preparação, e onde uma mudança na política operacional pode alterar o calendário de uma viagem inteira.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "A comparação histórica deixa uma lição prática."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Alcançar um gateway só é útil se o próximo estágio funcionar."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Um caminhão moderno traz exigências que uma caravana nunca teve, desde cargas de eixo até suprimentos de combustível."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Podemos seguir esses requisitos sem supor que uma rota moderna simplesmente repita uma antiga."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "O terreno impõe as suas próprias escolhas."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "À frente, o terreno sobe em direção a Khunjerab."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Nossa carga está se aproximando de uma travessia onde uma parada de rotina exige mais preparação, e onde uma mudança na política operacional pode alterar o calendário de uma viagem inteira."
+    ]
+  ]
+}

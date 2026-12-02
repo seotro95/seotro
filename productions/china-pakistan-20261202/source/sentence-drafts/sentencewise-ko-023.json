@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "다리와 터널은 또한 정렬의 다른 부분을 해결합니다. 하나는 간격을 가로지르고, 다른 하나는 장벽을 통과한다. 그 사이에 짧은 개방된 구간은 여전히 주변 도로와 안전하게 연결되어야 합니다. 각 단어가 정확히 올바른 위치에서 다음 단어를 만나야 하는 문장을 조립하는 것을 생각해 보십시오. 누락된 링크는 의미를 깨뜨립니다. 화물 노선에서 누락된 연결은 여행을 중단시킵니다. 그래서 성공적인 복원은 발굴된 바위의 총 길이나 놓인 포장을 넘어서 중요합니다.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "다리와 터널은 또한 정렬의 다른 부분을 해결합니다."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "하나는 간격을 가로지르고, 다른 하나는 장벽을 통과한다."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "그 사이에 짧은 개방된 구간은 여전히 주변 도로와 안전하게 연결되어야 합니다."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "각 단어가 정확히 올바른 위치에서 다음 단어를 만나야 하는 문장을 조립하는 것을 생각해 보십시오."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "누락된 링크는 의미를 깨뜨립니다."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "화물 노선에서 누락된 연결은 여행을 중단시킵니다."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "그래서 성공적인 복원은 발굴된 바위의 총 길이나 놓인 포장을 넘어서 중요합니다."
+    ]
+  ]
+}

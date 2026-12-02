@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Historické srovnání zanechává praktickou lekci. Dosažení brány je užitečné pouze v případě, že další fáze funguje. Moderní nákladní vozidlo přináší požadavky, které karavan nikdy neměl, od zatížení náprav až po dodávky paliva. Tyto požadavky můžeme dodržovat, aniž bychom předpokládali, že moderní cesta jednoduše opakuje starou cestu. Půda ukládá své vlastní volby. Před námi terén stoupá směrem na Khunjerab. Náš náklad se blíží k přechodu, kde rutinní zastávka vyžaduje větší přípravu a kde změna provozní politiky může změnit harmonogram celé cesty.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "Historické srovnání zanechává praktickou lekci."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Dosažení brány je užitečné pouze v případě, že další fáze funguje."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Moderní nákladní vozidlo přináší požadavky, které karavan nikdy neměl, od zatížení náprav až po dodávky paliva."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Tyto požadavky můžeme dodržovat, aniž bychom předpokládali, že moderní cesta jednoduše opakuje starou cestu."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "Půda ukládá své vlastní volby."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "Před námi terén stoupá směrem na Khunjerab."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Náš náklad se blíží k přechodu, kde rutinní zastávka vyžaduje větší přípravu a kde změna provozní politiky může změnit harmonogram celé cesty."
+    ]
+  ]
+}

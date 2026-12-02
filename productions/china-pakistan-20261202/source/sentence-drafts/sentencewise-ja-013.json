@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "クンジェラブでは，道路は海抜約５０００ｍの国境を越える。 雪と露地は同じ視点を占めることができる。 ここに駐車してる車の外に 足を踏み出すと想像して 空気は薄く、風は開けた斜面を越え、暖かい谷はとても遠いように感じる。 トラックが貨物を山頂に運んできたが、国境に到着するのは一段階に過ぎない。 運転手，車両，文書，関税手続き，そしてその後の旅行は，すべてこの高いゲートの条件に適合する必要がある。",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "クンジェラブでは，道路は海抜約５０００ｍの国境を越える。"
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "雪と露地は同じ視点を占めることができる。"
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "ここに駐車してる車の外に 足を踏み出すと想像して"
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "空気は薄く、風は開けた斜面を越え、暖かい谷はとても遠いように感じる。"
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "トラックが貨物を山頂に運んできたが、国境に到着するのは一段階に過ぎない。"
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "運転手，車両，文書，関税手続き，そしてその後の旅行は，すべてこの高いゲートの条件に適合する必要がある。"
+    ]
+  ]
+}

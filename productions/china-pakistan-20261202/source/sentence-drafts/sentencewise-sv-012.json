@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Den historiska jämförelsen lämnar en praktisk läxa. Att nå en gateway är bara användbart om nästa steg fungerar. En modern lastbil medför krav som en husvagn aldrig haft, från axeltryck till bränsleförsörjning. Vi kan följa dessa krav utan att anta att en modern väg bara upprepar en gammal. Marken påtvingar sina egna val. Framåt stiger terrängen mot Khunjerab. Vår last närmar sig en korsning där ett rutinstopp kräver mer förberedelser, och där en förändring i verksamhetspolicyn kan ändra kalendern för en hel resa.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "Den historiska jämförelsen lämnar en praktisk läxa."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Att nå en gateway är bara användbart om nästa steg fungerar."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "En modern lastbil medför krav som en husvagn aldrig haft, från axeltryck till bränsleförsörjning."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Vi kan följa dessa krav utan att anta att en modern väg bara upprepar en gammal."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "Marken påtvingar sina egna val."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "Framåt stiger terrängen mot Khunjerab."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Vår last närmar sig en korsning där ett rutinstopp kräver mer förberedelser, och där en förändring i verksamhetspolicyn kan ändra kalendern för en hel resa."
+    ]
+  ]
+}

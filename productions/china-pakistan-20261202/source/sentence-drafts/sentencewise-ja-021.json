@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "2015年9月、5つのトンネルを含む24キロメートルの再整備された道路がアッタバードの接続を回復した。 湖は残った。 道は別の道を見つけた。 技術者は災害によって変化した谷の隣の山麓を通る新しい交通線に交通を配置した。 この区別は，既存の景観に接続を適応させるという成果を説明する。 主要な輸送回廊は，新規建設と同様に改修を通じて成長している。",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "2015年9月、5つのトンネルを含む24キロメートルの再整備された道路がアッタバードの接続を回復した。"
+    ],
+    [
+      "The lake remained.",
+      "湖は残った。"
+    ],
+    [
+      "The road found another way.",
+      "道は別の道を見つけた。"
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "技術者は災害によって変化した谷の隣の山麓を通る新しい交通線に交通を配置した。"
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "この区別は，既存の景観に接続を適応させるという成果を説明する。"
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "主要な輸送回廊は，新規建設と同様に改修を通じて成長している。"
+    ]
+  ]
+}

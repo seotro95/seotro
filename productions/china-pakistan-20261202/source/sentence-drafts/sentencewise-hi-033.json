@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "दो समान कंटेनरों में बहुत अलग परिवहन अर्थव्यवस्था हो सकती है। एक मूल्यवान वस्तुओं को ले जाता है जिनका वजन अपेक्षाकृत कम होता है; दूसरा भारी, सस्ता उत्पाद रखता है। इनके मालिक एक ही शहर से विभिन्न मार्गों का चयन कर सकते हैं। लोड जवाब बदलता है. एक समय सीमा, एक वापसी लोड, या एक नया गंतव्य गणना को फिर से बदल देता है। एक उपयोगी गलियारा ग्राहकों को बार-बार आकर्षित करता है। सफलता का अर्थ है कि एक वाहन की यात्रा पूरी करने के बजाय पर्याप्त व्यवसायों को खरीदने के लायक पूरी सेवा मिलती है।",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "दो समान कंटेनरों में बहुत अलग परिवहन अर्थव्यवस्था हो सकती है।"
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "एक मूल्यवान वस्तुओं को ले जाता है जिनका वजन अपेक्षाकृत कम होता है; दूसरा भारी, सस्ता उत्पाद रखता है।"
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "इनके मालिक एक ही शहर से विभिन्न मार्गों का चयन कर सकते हैं।"
+    ],
+    [
+      "The load changes the answer.",
+      "लोड जवाब बदलता है."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "एक समय सीमा, एक वापसी लोड, या एक नया गंतव्य गणना को फिर से बदल देता है।"
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "एक उपयोगी गलियारा ग्राहकों को बार-बार आकर्षित करता है।"
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "सफलता का अर्थ है कि एक वाहन की यात्रा पूरी करने के बजाय पर्याप्त व्यवसायों को खरीदने के लायक पूरी सेवा मिलती है।"
+    ]
+  ]
+}

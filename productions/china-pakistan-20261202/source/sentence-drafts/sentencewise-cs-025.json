@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Na rovinách se vizuální měřítko mění. Širší silnice a hustší osídlení vytvářejí více nákladních spojení. Jedním z dokončených projektů koridoru je dálnice Multan-Sukkur, která měří tři sta devadesát dva kilometrů. Další je Havelian-Thakot zlepšení dále na sever. Jedná se o různé odkazy v rámci větší sítě. Nevyžadují, aby každá zásilka sledovala jeden identický itinerář. Trasa zvolená pro náklad závisí na jeho výchozím bodě, cíli, dostupných spojeních a podmínkách, které platí při cestování.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "Na rovinách se vizuální měřítko mění."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Širší silnice a hustší osídlení vytvářejí více nákladních spojení."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Jedním z dokončených projektů koridoru je dálnice Multan-Sukkur, která měří tři sta devadesát dva kilometrů."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Další je Havelian-Thakot zlepšení dále na sever."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Jedná se o různé odkazy v rámci větší sítě."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Nevyžadují, aby každá zásilka sledovala jeden identický itinerář."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Trasa zvolená pro náklad závisí na jeho výchozím bodě, cíli, dostupných spojeních a podmínkách, které platí při cestování."
+    ]
+  ]
+}

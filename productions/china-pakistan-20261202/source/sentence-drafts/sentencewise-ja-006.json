@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "中国の東海岸には広大な海港がある。 西部地域は異なる地理に直面している。 カシュガルからの出荷は海上ゲートウェイまたは他の陸上ネットワークを経由して顧客に到着しなければならない。 Ｇｗａｄａｒはパキスタンのアラビア海沿岸における可能な方向を示している。 しかし南の線に従え 国境を越え，高い峠を登り，狭い谷を貫き，パキスタンを横断し，港に到着する。 それぞれの変更は別の操作問題を導入する。",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "中国の東海岸には広大な海港がある。"
+    ],
+    [
+      "Its western regions face different geography.",
+      "西部地域は異なる地理に直面している。"
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "カシュガルからの出荷は海上ゲートウェイまたは他の陸上ネットワークを経由して顧客に到着しなければならない。"
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Ｇｗａｄａｒはパキスタンのアラビア海沿岸における可能な方向を示している。"
+    ],
+    [
+      "But follow the line south.",
+      "しかし南の線に従え"
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "国境を越え，高い峠を登り，狭い谷を貫き，パキスタンを横断し，港に到着する。"
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "それぞれの変更は別の操作問題を導入する。"
+    ]
+  ]
+}

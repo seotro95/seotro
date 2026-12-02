@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Žádná jednotlivá opěrná zeď nebo tunelový návrh nevyřeší každý svah podél dálnice. Specifické podmínky půdy vyžadují specifické posouzení; scény zde ilustrují mechanismy spíše než certifikované návrhy pro skutečné místo. Širší bod je viditelný, aniž bychom předstírali, že řešíme tyto návrhy sami. Budování trasy vytváří trvalý vztah s vodou, skálou a počasím. V Attabadu všichni tři změnili trasu v takovém rozsahu, že obyčejné vyčištění nemohlo vrátit zpět. To nás přivádí zpět k jezeru a k pěti otvorům vyříznutým do svahu hory.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Žádná jednotlivá opěrná zeď nebo tunelový návrh nevyřeší každý svah podél dálnice."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Specifické podmínky půdy vyžadují specifické posouzení; scény zde ilustrují mechanismy spíše než certifikované návrhy pro skutečné místo."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "Širší bod je viditelný, aniž bychom předstírali, že řešíme tyto návrhy sami."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "Budování trasy vytváří trvalý vztah s vodou, skálou a počasím."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "V Attabadu všichni tři změnili trasu v takovém rozsahu, že obyčejné vyčištění nemohlo vrátit zpět."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "To nás přivádí zpět k jezeru a k pěti otvorům vyříznutým do svahu hory."
+    ]
+  ]
+}

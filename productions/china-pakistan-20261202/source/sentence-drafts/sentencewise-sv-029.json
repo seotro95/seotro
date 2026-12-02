@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Gwadars hamnmyndighet listar tre multifunktionella kajplatser längs en cirka sexhundra meter lång kaj. Tänk dig ett skepp som närmar sig från Arabiska havet. Den behöver en lämplig kanal, tillräckligt med vatten under den, och utrymme att vända och förtöja. Lasten behöver sedan hanteras och transporteras vidare. Kusten ger en position. Tjänsten måste byggas upp, genom utrustning och människor som samordnar förflyttningarna av faktiska fartyg och deras laster.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "Gwadars hamnmyndighet listar tre multifunktionella kajplatser längs en cirka sexhundra meter lång kaj."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Tänk dig ett skepp som närmar sig från Arabiska havet."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Den behöver en lämplig kanal, tillräckligt med vatten under den, och utrymme att vända och förtöja."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "Lasten behöver sedan hanteras och transporteras vidare."
+    ],
+    [
+      "The coastline supplies a position.",
+      "Kusten ger en position."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "Tjänsten måste byggas upp, genom utrustning och människor som samordnar förflyttningarna av faktiska fartyg och deras laster."
+    ]
+  ]
+}

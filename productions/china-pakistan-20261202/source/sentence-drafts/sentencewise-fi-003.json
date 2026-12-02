@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Kuvittele kuorma-auto, joka lähestyy vettä ennen kuin korvaaminen avautuu. Sen lasti ei voi uida. Veneen ylitys lisää toisen siirron, toisen jonon ja toisen mahdollisuuden myöhästyneelle toimitukselle. Kaukana, laivalla on oma lähtöaika. Tätä liikennekäytävä todellisuudessa sisältää: erillisiä matkoja, joiden on oltava sopusoinnussa keskenään. Kaunis tie ratkaisee vain osan ongelmasta. Attabadissa puuttuva yhteys teki tämän riippuvuuden näkyväksi. Yksi katkeamaton venymä saattoi pysäyttää liikkeet kauas laakson ulkopuolelle.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Kuvittele kuorma-auto, joka lähestyy vettä ennen kuin korvaaminen avautuu."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Sen lasti ei voi uida."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Veneen ylitys lisää toisen siirron, toisen jonon ja toisen mahdollisuuden myöhästyneelle toimitukselle."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Kaukana, laivalla on oma lähtöaika."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Tätä liikennekäytävä todellisuudessa sisältää: erillisiä matkoja, joiden on oltava sopusoinnussa keskenään."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Kaunis tie ratkaisee vain osan ongelmasta."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "Attabadissa puuttuva yhteys teki tämän riippuvuuden näkyväksi."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Yksi katkeamaton venymä saattoi pysäyttää liikkeet kauas laakson ulkopuolelle."
+    ]
+  ]
+}

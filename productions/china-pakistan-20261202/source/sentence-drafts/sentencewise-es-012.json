@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "La comparación histórica deja una lección práctica. Alcanzar una puerta de enlace solo es útil si la siguiente etapa funciona. Un camión moderno trae requisitos que una caravana nunca tuvo, desde las cargas sobre el eje hasta el suministro de combustible. Podemos seguir esos requisitos sin suponer que una ruta moderna simplemente repita una antigua. El suelo impone sus propias elecciones. Por delante, el terreno se eleva hacia Khunjerab. Nuestra carga se acerca a un cruce donde una parada de rutina exige más preparación, y donde un cambio en la política de operación puede alterar el calendario de todo un viaje.",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "La comparación histórica deja una lección práctica."
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "Alcanzar una puerta de enlace solo es útil si la siguiente etapa funciona."
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "Un camión moderno trae requisitos que una caravana nunca tuvo, desde las cargas sobre el eje hasta el suministro de combustible."
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "Podemos seguir esos requisitos sin suponer que una ruta moderna simplemente repita una antigua."
+    ],
+    [
+      "The ground imposes its own choices.",
+      "El suelo impone sus propias elecciones."
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "Por delante, el terreno se eleva hacia Khunjerab."
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "Nuestra carga se acerca a un cruce donde una parada de rutina exige más preparación, y donde un cambio en la política de operación puede alterar el calendario de todo un viaje."
+    ]
+  ]
+}

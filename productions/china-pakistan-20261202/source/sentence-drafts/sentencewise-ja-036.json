@@ -1,0 +1,35 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "具体的な節約には，比較可能な出発点，目的地，貨物，サービスレベル，および現在のコストが必要である。 これらの条件がなければ，衝撃的な距離の対は，すべての発送に対して答えを決めることができない。 物理的な旅行が確立するのは，連結された可能性と制約の集合である。 工事は難易度の高い地形を通して接続を開通させた。 顧客はまだそれらをどのように使用するかを決めなければならない。 水の下の最初の道路に戻って ここに連れてきた質問に答えよう",
+  "source_sha256": "1278d3145362e68edfefba608ddd30ca3f4630cc00fe89b8cb2f31f55d44fd06",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Specific savings need comparable starting points, destinations, cargoes, service levels, and current costs.",
+      "具体的な節約には，比較可能な出発点，目的地，貨物，サービスレベル，および現在のコストが必要である。"
+    ],
+    [
+      "Without those conditions, a striking pair of distances cannot decide the answer for every shipment.",
+      "これらの条件がなければ，衝撃的な距離の対は，すべての発送に対して答えを決めることができない。"
+    ],
+    [
+      "What the physical journey does establish is a set of linked possibilities and constraints.",
+      "物理的な旅行が確立するのは，連結された可能性と制約の集合である。"
+    ],
+    [
+      "The engineering has opened connections through difficult terrain.",
+      "工事は難易度の高い地形を通して接続を開通させた。"
+    ],
+    [
+      "Customers must still decide how to use them.",
+      "顧客はまだそれらをどのように使用するかを決めなければならない。"
+    ],
+    [
+      "We can now return to the first strip of road beneath the water and answer the question that brought us here.",
+      "水の下の最初の道路に戻って ここに連れてきた質問に答えよう"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "I mange år var vinterlukning et fast træk ved denne overgang. For en chauffør, der planlægger en rejse, kunne kalenderen afgøre, om denne gate var tilgængelig. En officiel meddelelse ændrede billedet: fra december to tusind og fireogtyve skulle Khunjerab operere hele året. Datoen betyder noget. Det adskiller en ældre sæsonbestemt ordning fra den nyere driftspolitik. At holde en grænse åben for vinterhandel udvider, hvad transportplanlæggere kan forsøge. Det øger også betydningen af de mennesker og det udstyr, der er nødvendigt for at støtte bevægelsen gennem de kolde måneder.",
+  "source_sha256": "cdab995ed4a759f3d9b387843a4224ca9ebaf8793d314cb27bc61b20ebe6dffe",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "For many years, winter closure was a regular feature of this crossing.",
+      "I mange år var vinterlukning et fast træk ved denne overgang."
+    ],
+    [
+      "For a driver planning a journey, the calendar could decide whether this gate was available.",
+      "For en chauffør, der planlægger en rejse, kunne kalenderen afgøre, om denne gate var tilgængelig."
+    ],
+    [
+      "An official announcement changed the picture: from December two thousand twenty-four, Khunjerab was to operate throughout the year.",
+      "En officiel meddelelse ændrede billedet: fra december to tusind og fireogtyve skulle Khunjerab operere hele året."
+    ],
+    [
+      "The date matters.",
+      "Datoen betyder noget."
+    ],
+    [
+      "It distinguishes an older seasonal arrangement from the newer operating policy.",
+      "Det adskiller en ældre sæsonbestemt ordning fra den nyere driftspolitik."
+    ],
+    [
+      "Keeping a border available for winter trade expands what transport planners can attempt.",
+      "At holde en grænse åben for vinterhandel udvider, hvad transportplanlæggere kan forsøge."
+    ],
+    [
+      "It also increases the importance of the people and equipment needed to support movement through the cold months.",
+      "Det øger også betydningen af de mennesker og det udstyr, der er nødvendigt for at støtte bevægelsen gennem de kolde måneder."
+    ]
+  ]
+}

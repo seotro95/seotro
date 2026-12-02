@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "En snørydder gir forsikringen en fysisk form. Bladet skyver materialet bort fra kjørebanen, men en ryddet strekning er bare en del av ruten. Sjåfører er fortsatt avhengige av sikt, tilgjengelige tjenester og beslutninger som tas på veien. Neste snøfall blir testen. Å holde denne porten tilgjengelig krever gjentakende arbeid, utstyr og folk som kan operere gjennom de kalde månedene. En kunngjøring skaper en oppgave som må utføres på bakken.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "En snørydder gir forsikringen en fysisk form."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Bladet skyver materialet bort fra kjørebanen, men en ryddet strekning er bare en del av ruten."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Sjåfører er fortsatt avhengige av sikt, tilgjengelige tjenester og beslutninger som tas på veien."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "Neste snøfall blir testen."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Å holde denne porten tilgjengelig krever gjentakende arbeid, utstyr og folk som kan operere gjennom de kalde månedene."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "En kunngjøring skaper en oppgave som må utføres på bakken."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Teraz umieść rzeczywiste zamówienie wewnątrz tego pojemnika. Być może klient potrzebuje wyprodukowanych części do określonego tygodnia. Istotnym pytaniem staje się pełny koszt dostawy: transport, obsługa, papierkowanie, magazynowanie, ubezpieczenie i konsekwencje opóźnienia. Odległość jest jednym wpisem w tym obliczeniu. Niezawodność może zmienić odpowiedź. Trasa może być cenna dla niektórych zachodnich chińskich przesyłek, nie stając się najlepszym wyborem dla towarów wytwarzanych obok wschodniego chińskiego portu. Wychodząca fabryka i przyjmujący klient należą do tego samego obrazu co droga.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Teraz umieść rzeczywiste zamówienie wewnątrz tego pojemnika."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Być może klient potrzebuje wyprodukowanych części do określonego tygodnia."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "Istotnym pytaniem staje się pełny koszt dostawy: transport, obsługa, papierkowanie, magazynowanie, ubezpieczenie i konsekwencje opóźnienia."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "Odległość jest jednym wpisem w tym obliczeniu."
+    ],
+    [
+      "Reliability may change the answer.",
+      "Niezawodność może zmienić odpowiedź."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Trasa może być cenna dla niektórych zachodnich chińskich przesyłek, nie stając się najlepszym wyborem dla towarów wytwarzanych obok wschodniego chińskiego portu."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "Wychodząca fabryka i przyjmujący klient należą do tego samego obrazu co droga."
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Mettez une selle en bois à côté d'une attache de remorque. Les deux objets répondent à une question : comment la charge reste-t-elle attachée pendant que le transporteur se déplace? Maintenant, élargissez la vue. Une caravane doit trouver son prochain arrêt. Un camion doit trouver du carburant, une aire de stationnement sûre et une traversée fiable. Cette comparaison explique un problème de transport récurrent. Cela ne rend pas une route moderne identique à un sentier ancien particulier. Les vallées peuvent canaliser le mouvement à travers de nombreuses périodes sans préserver une route ininterrompue à travers chaque siècle.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Mettez une selle en bois à côté d'une attache de remorque."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Les deux objets répondent à une question : comment la charge reste-t-elle attachée pendant que le transporteur se déplace?"
+    ],
+    [
+      "Now widen the view.",
+      "Maintenant, élargissez la vue."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Une caravane doit trouver son prochain arrêt."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Un camion doit trouver du carburant, une aire de stationnement sûre et une traversée fiable."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Cette comparaison explique un problème de transport récurrent."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Cela ne rend pas une route moderne identique à un sentier ancien particulier."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Les vallées peuvent canaliser le mouvement à travers de nombreuses périodes sans préserver une route ininterrompue à travers chaque siècle."
+    ]
+  ]
+}

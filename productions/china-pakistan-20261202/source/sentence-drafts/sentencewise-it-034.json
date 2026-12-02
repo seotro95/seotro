@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Immaginate un dispatcher che confronta due offerte reali. Un percorso ha una distanza più lunga ma un collegamento prevedibile. Un altro sembra più breve, ma include l'attesa incerta in un punto di trasferimento. La scelta più economica sulla carta può diventare costosa se il carico perde la sua prossima partenza. Lo stoccaggio, la movimentazione aggiuntiva e i ritardi nella fabbrica di ricezione possono cambiare il risultato. Questo esempio non calcola un prezzo universale per il corridoio. Spiega quali domande un confronto equo deve porsi prima di dichiarare un percorso l'ovvio vincitore.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Immaginate un dispatcher che confronta due offerte reali."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Un percorso ha una distanza più lunga ma un collegamento prevedibile."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Un altro sembra più breve, ma include l'attesa incerta in un punto di trasferimento."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "La scelta più economica sulla carta può diventare costosa se il carico perde la sua prossima partenza."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Lo stoccaggio, la movimentazione aggiuntiva e i ritardi nella fabbrica di ricezione possono cambiare il risultato."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Questo esempio non calcola un prezzo universale per il corridoio."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Spiega quali domande un confronto equo deve porsi prima di dichiarare un percorso l'ovvio vincitore."
+    ]
+  ]
+}

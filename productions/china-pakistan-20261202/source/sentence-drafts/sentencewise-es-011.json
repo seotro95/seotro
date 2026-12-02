@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Coloque un sillín de madera al lado de una fijación de remolque. Ambos objetos responden a una pregunta: ¿cómo se mantiene la carga unida mientras el portador se mueve? Ahora amplíe la vista. Una caravana debe encontrar su próximo lugar de parada. Un camión debe encontrar combustible, un área de estacionamiento segura y un cruce confiable. Esta comparación explica un problema de transporte recurrente. No hace una carretera moderna idéntica a un sendero antiguo en particular. Los valles pueden canalizar el movimiento a través de muchos períodos sin preservar una ruta ininterrumpida a través de cada siglo.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Coloque un sillín de madera al lado de una fijación de remolque."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Ambos objetos responden a una pregunta: ¿cómo se mantiene la carga unida mientras el portador se mueve?"
+    ],
+    [
+      "Now widen the view.",
+      "Ahora amplíe la vista."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Una caravana debe encontrar su próximo lugar de parada."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Un camión debe encontrar combustible, un área de estacionamiento segura y un cruce confiable."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Esta comparación explica un problema de transporte recurrente."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "No hace una carretera moderna idéntica a un sendero antiguo en particular."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Los valles pueden canalizar el movimiento a través de muchos períodos sin preservar una ruta ininterrumpida a través de cada siglo."
+    ]
+  ]
+}

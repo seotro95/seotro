@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Nenhum projeto de muro de contenção ou túnel resolve todas as inclinações ao longo da rodovia. Condições específicas do solo requerem avaliações específicas; as cenas aqui ilustram mecanismos em vez de projetos certificados para um local real. O ponto mais amplo é visível sem pretender resolver esses projetos nós mesmos. A construção da rota cria uma relação contínua com a água, a rocha e o tempo. Em Attabad, todos os três alteraram a rota em uma escala que a limpeza comum não poderia reverter. Isso nos leva de volta ao lago e a cinco aberturas cortadas na encosta da montanha.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Nenhum projeto de muro de contenção ou túnel resolve todas as inclinações ao longo da rodovia."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Condições específicas do solo requerem avaliações específicas; as cenas aqui ilustram mecanismos em vez de projetos certificados para um local real."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "O ponto mais amplo é visível sem pretender resolver esses projetos nós mesmos."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "A construção da rota cria uma relação contínua com a água, a rocha e o tempo."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "Em Attabad, todos os três alteraram a rota em uma escala que a limpeza comum não poderia reverter."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "Isso nos leva de volta ao lago e a cinco aberturas cortadas na encosta da montanha."
+    ]
+  ]
+}

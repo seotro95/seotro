@@ -1,0 +1,35 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "I den officiella projektförteckningen skiljer man också mellan avslutade arbeten och projekt som fortfarande är under förberedelse. Den föreslagna uppgraderingen av Pakistans huvudjärnväg är ett separat åtagande, med en specificerad sträcka inom Pakistan. Det bör inte presenteras som en färdig järnväg över Khunjerab. Den skillnaden hindrar en ambitiös karta från att i tysthet bli ett påstående om befintlig tjänst. Vår container fortsätter mot kusten med hjälp av de länkar som faktiskt är tillgängliga för den. Vid vattnets kant väntar en annan viktig skillnad: att ha en hamn och att ha en livlig sjöfart är olika prestationer.",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The official project list also distinguishes completed work from projects still in preparation.",
+      "I den officiella projektförteckningen skiljer man också mellan avslutade arbeten och projekt som fortfarande är under förberedelse."
+    ],
+    [
+      "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+      "Den föreslagna uppgraderingen av Pakistans huvudjärnväg är ett separat åtagande, med en specificerad sträcka inom Pakistan."
+    ],
+    [
+      "It should not be presented as a finished railway across Khunjerab.",
+      "Det bör inte presenteras som en färdig järnväg över Khunjerab."
+    ],
+    [
+      "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+      "Den skillnaden hindrar en ambitiös karta från att i tysthet bli ett påstående om befintlig tjänst."
+    ],
+    [
+      "Our container continues towards the coast using the links actually available to it.",
+      "Vår container fortsätter mot kusten med hjälp av de länkar som faktiskt är tillgängliga för den."
+    ],
+    [
+      "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+      "Vid vattnets kant väntar en annan viktig skillnad: att ha en hamn och att ha en livlig sjöfart är olika prestationer."
+    ]
+  ]
+}

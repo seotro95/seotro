@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "荷物を積んだトラックが 水に近づくのを想像してみて その荷物は泳げない。 ボートで渡るには 別の乗り換えと 別の列と 別の配達ミスの可能性が 遠く離れたところでは、船にはそれぞれの出発時間がある。 これが輸送回廊が本当に含むものである：互いに合意しなければならない別々の旅行。 美しい道路は問題の一部しか解決しない。 アッタバードでは、欠けた接続がその依存性を明らかにした。 一つの断片的な伸びは 谷を越えた動きを止めることができた",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "荷物を積んだトラックが 水に近づくのを想像してみて"
+    ],
+    [
+      "Its cargo cannot swim.",
+      "その荷物は泳げない。"
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "ボートで渡るには 別の乗り換えと 別の列と 別の配達ミスの可能性が"
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "遠く離れたところでは、船にはそれぞれの出発時間がある。"
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "これが輸送回廊が本当に含むものである：互いに合意しなければならない別々の旅行。"
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "美しい道路は問題の一部しか解決しない。"
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "アッタバードでは、欠けた接続がその依存性を明らかにした。"
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "一つの断片的な伸びは 谷を越えた動きを止めることができた"
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Kuvittele rahtiterminaali Kashgarin ulkopuolella, lähellä Kiinan länsirantaa. Aikuinen kuljettaja tarkistaa perävaunun kiinnityksen ja palaa ohjaamossa. Rahdilla on määränpää, paino ja asiakirjat. Rahti tekee kysymyksestä konkreettisen. Ennen ensimmäistä mutkaa jonkun on päätettävä, miten se kulkee, missä se pysähtyy ja missä se voi vaihtaa omistajaa. Matka alkaa näistä käytännön päätöksistä.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Kuvittele rahtiterminaali Kashgarin ulkopuolella, lähellä Kiinan länsirantaa."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "Aikuinen kuljettaja tarkistaa perävaunun kiinnityksen ja palaa ohjaamossa."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "Rahdilla on määränpää, paino ja asiakirjat."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "Rahti tekee kysymyksestä konkreettisen."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Ennen ensimmäistä mutkaa jonkun on päätettävä, miten se kulkee, missä se pysähtyy ja missä se voi vaihtaa omistajaa."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "Matka alkaa näistä käytännön päätöksistä."
+    ]
+  ]
+}

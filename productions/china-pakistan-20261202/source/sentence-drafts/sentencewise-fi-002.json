@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Tammikuun neljäntenä päivänä vuonna kaksituhatta kymmenen maanvyöry tukki Hunza-joen. Vesi kerääntyi kiven taakse ja nielaisi osia Karakoram Highwaysta, katkaisten tärkeän yhteyden Pakistanin ja Kiinan välillä. Roskien raivaus ei koskaan riitä. Itse tie oli veden alla. Insinöörit lopulta palauttivat yhteyden uudella linjalla, joka sisälsi viisi tunnelia. Tässä on ensimmäinen yllätys: meren saavuttaminen riippuu siitä, selviääkö järvi korkealla vuoristossa. Laakso oli muuttunut esteeksi, ja korvaajan oli löydettävä toinen tie sen läpi.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "Tammikuun neljäntenä päivänä vuonna kaksituhatta kymmenen maanvyöry tukki Hunza-joen."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "Vesi kerääntyi kiven taakse ja nielaisi osia Karakoram Highwaysta, katkaisten tärkeän yhteyden Pakistanin ja Kiinan välillä."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Roskien raivaus ei koskaan riitä."
+    ],
+    [
+      "The road itself was under water.",
+      "Itse tie oli veden alla."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Insinöörit lopulta palauttivat yhteyden uudella linjalla, joka sisälsi viisi tunnelia."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Tässä on ensimmäinen yllätys: meren saavuttaminen riippuu siitä, selviääkö järvi korkealla vuoristossa."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "Laakso oli muuttunut esteeksi, ja korvaajan oli löydettävä toinen tie sen läpi."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Les preuves appuient une importante liaison routière, un passage restauré à Attabad, des projets de corridor achevés et un port avec de véritables installations. Il montre aussi pourquoi la distance seule ne peut pas constituer un remplacement universel du commerce maritime. Le succès commercial doit être démontré par un service continu et une demande répétée. Lorsque le camion quitte le tunnel, le lac turquoise revient au bord de la route. L’ingénierie a rendu possible un autre voyage. La question la plus forte qui reste est simple. Quels voyages feront que cette liaison vaut la peine d’être maintenue ouverte?",
+  "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+      "Les preuves appuient une importante liaison routière, un passage restauré à Attabad, des projets de corridor achevés et un port avec de véritables installations."
+    ],
+    [
+      "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+      "Il montre aussi pourquoi la distance seule ne peut pas constituer un remplacement universel du commerce maritime."
+    ],
+    [
+      "Commercial success must be demonstrated through continuing service and repeat demand.",
+      "Le succès commercial doit être démontré par un service continu et une demande répétée."
+    ],
+    [
+      "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+      "Lorsque le camion quitte le tunnel, le lac turquoise revient au bord de la route."
+    ],
+    [
+      "Engineering has made another journey possible.",
+      "L’ingénierie a rendu possible un autre voyage."
+    ],
+    [
+      "The strongest remaining question is simple.",
+      "La question la plus forte qui reste est simple."
+    ],
+    [
+      "Which journeys will make this connection worth keeping open?",
+      "Quels voyages feront que cette liaison vaut la peine d’être maintenue ouverte?"
+    ]
+  ]
+}

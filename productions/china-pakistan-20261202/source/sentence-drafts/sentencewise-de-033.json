@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Zwei identische Container können sehr unterschiedliche Transportökonomien aufweisen. Der eine trägt wertvolle Güter, die relativ wenig wiegen, der andere hält ein schweres, preiswertes Produkt. Ihre Besitzer können verschiedene Routen aus derselben Stadt wählen. Die Last ändert die Antwort. Eine Frist, eine Rückladung oder ein neuer Bestimmungsort ändert die Berechnung erneut. Ein nützlicher Korridor zieht Kunden immer wieder an. Erfolg bedeutet, dass genügend Unternehmen den gesamten Service als lohnenswert erachten, anstatt nur ein Fahrzeug, das die Reise abschließt.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Zwei identische Container können sehr unterschiedliche Transportökonomien aufweisen."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Der eine trägt wertvolle Güter, die relativ wenig wiegen, der andere hält ein schweres, preiswertes Produkt."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Ihre Besitzer können verschiedene Routen aus derselben Stadt wählen."
+    ],
+    [
+      "The load changes the answer.",
+      "Die Last ändert die Antwort."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Eine Frist, eine Rückladung oder ein neuer Bestimmungsort ändert die Berechnung erneut."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Ein nützlicher Korridor zieht Kunden immer wieder an."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Erfolg bedeutet, dass genügend Unternehmen den gesamten Service als lohnenswert erachten, anstatt nur ein Fahrzeug, das die Reise abschließt."
+    ]
+  ]
+}

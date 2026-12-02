@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "W Khunjerab droga dociera do przejścia granicznego na wysokości prawie pięciu tysięcy metrów nad poziomem morza. Śnieg i odsłonięty grunt mogą zajmować ten sam widok. Wyobraź sobie, że wychodzisz z zaparkowanego tutaj pojazdu. Powietrze jest rozrzedzone, wiatr sięga przez otwarte stoki, a ciepła dolina wydaje się bardzo odległa. Ciężarówka przywiozła swój ładunek na grzbiet, ale przybycie na granicę to tylko jeden etap. Kierowcy, pojazdy, dokumenty, procedury celne i dalsza podróż muszą spełniać warunki panujące przy tej wysokiej bramie.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "W Khunjerab droga dociera do przejścia granicznego na wysokości prawie pięciu tysięcy metrów nad poziomem morza."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Śnieg i odsłonięty grunt mogą zajmować ten sam widok."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Wyobraź sobie, że wychodzisz z zaparkowanego tutaj pojazdu."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "Powietrze jest rozrzedzone, wiatr sięga przez otwarte stoki, a ciepła dolina wydaje się bardzo odległa."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Ciężarówka przywiozła swój ładunek na grzbiet, ale przybycie na granicę to tylko jeden etap."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Kierowcy, pojazdy, dokumenty, procedury celne i dalsza podróż muszą spełniać warunki panujące przy tej wysokiej bramie."
+    ]
+  ]
+}

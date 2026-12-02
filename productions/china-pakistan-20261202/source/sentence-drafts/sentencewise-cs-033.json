@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dva identické kontejnery mohou mít velmi odlišnou ekonomiku přepravy. Jeden přepravuje cenné zboží, které váží relativně málo; jiný drží těžký, levný produkt. Jejich majitelé si mohou zvolit různé trasy ze stejného města. Zatížení mění odpověď. Termín, zpáteční náklad nebo nové místo určení opět změní výpočet. Užitečná chodba přitahuje zákazníky opakovaně. Úspěch znamená, že dostatek firem považuje kompletní službu za užitečnou, spíše než jedno vozidlo, které dokončí cestu.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Dva identické kontejnery mohou mít velmi odlišnou ekonomiku přepravy."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Jeden přepravuje cenné zboží, které váží relativně málo; jiný drží těžký, levný produkt."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Jejich majitelé si mohou zvolit různé trasy ze stejného města."
+    ],
+    [
+      "The load changes the answer.",
+      "Zatížení mění odpověď."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Termín, zpáteční náklad nebo nové místo určení opět změní výpočet."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Užitečná chodba přitahuje zákazníky opakovaně."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Úspěch znamená, že dostatek firem považuje kompletní službu za užitečnou, spíše než jedno vozidlo, které dokončí cestu."
+    ]
+  ]
+}

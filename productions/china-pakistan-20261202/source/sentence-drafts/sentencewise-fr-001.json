@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Une bande de route noire disparaît sous l’eau turquoise. Pourquoi une autoroute vers l’océan finirait-elle au fond d’un lac? C'est Attabad, dans le nord du Pakistan. Au-delà de l’eau, les camions entrent désormais dans des tunnels creusés à flanc de montagne. Suivez une expédition de l'ouest de la Chine à la mer d'Arabie, et une question plus importante apparaît. Que faut-il pour rendre cet itinéraire de montagne utile, jour après jour? La réponse commence par une rivière qui s’est soudainement arrêtée.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "Une bande de route noire disparaît sous l’eau turquoise."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "Pourquoi une autoroute vers l’océan finirait-elle au fond d’un lac?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "C'est Attabad, dans le nord du Pakistan."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "Au-delà de l’eau, les camions entrent désormais dans des tunnels creusés à flanc de montagne."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "Suivez une expédition de l'ouest de la Chine à la mer d'Arabie, et une question plus importante apparaît."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "Que faut-il pour rendre cet itinéraire de montagne utile, jour après jour?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "La réponse commence par une rivière qui s’est soudainement arrêtée."
+    ]
+  ]
+}

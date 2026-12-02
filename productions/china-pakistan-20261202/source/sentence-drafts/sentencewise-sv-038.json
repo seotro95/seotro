@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Så varför ta en väg genom dessa berg mot havet? För att den erbjuder en annan tillfartsväg för vissa platser och vissa rörelser, och för att förbindelserna också kan tjäna samhällen och företag längs vägen. Huruvida en försändelse gynnas beror på den fullständiga servicen som är tillgänglig för den. Projekten ger möjligheter att bygga upp den tjänsten. De tar inte bort behovet av att underhålla vägen, försörja staden, driva korsningen, hantera gods eller hitta kunder som är villiga att återvända med nästa beställning.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "Så varför ta en väg genom dessa berg mot havet?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "För att den erbjuder en annan tillfartsväg för vissa platser och vissa rörelser, och för att förbindelserna också kan tjäna samhällen och företag längs vägen."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "Huruvida en försändelse gynnas beror på den fullständiga servicen som är tillgänglig för den."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "Projekten ger möjligheter att bygga upp den tjänsten."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "De tar inte bort behovet av att underhålla vägen, försörja staden, driva korsningen, hantera gods eller hitta kunder som är villiga att återvända med nästa beställning."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Představte si, že vstoupíte do jednoho z těchto tunelů v jedoucím vozidle. Jasné denní světlo se stává osvětleným interiérem. Trasa drží čáru skrz skálu, pak vás vrátí k otevřenému břehu jezera. Zvenku portál představuje setkání mezi dvěma prostředími. Silniční tunel vyžaduje uvnitř stabilní otvor, odvodnění, vhodnou vozovku a provozní opatření odpovídající jeho konstrukci. Jízdní plocha je pouze tou částí, které se cestující dotýká. Velká část inženýrství existuje, aby byl tento využitelný prostor v průběhu času k dispozici.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Představte si, že vstoupíte do jednoho z těchto tunelů v jedoucím vozidle."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "Jasné denní světlo se stává osvětleným interiérem."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "Trasa drží čáru skrz skálu, pak vás vrátí k otevřenému břehu jezera."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Zvenku portál představuje setkání mezi dvěma prostředími."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "Silniční tunel vyžaduje uvnitř stabilní otvor, odvodnění, vhodnou vozovku a provozní opatření odpovídající jeho konstrukci."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "Jízdní plocha je pouze tou částí, které se cestující dotýká."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "Velká část inženýrství existuje, aby byl tento využitelný prostor v průběhu času k dispozici."
+    ]
+  ]
+}

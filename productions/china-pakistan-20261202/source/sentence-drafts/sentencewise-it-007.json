@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Ora inserisci un ordine effettivo all'interno di quel contenitore. Forse il cliente ha bisogno di pezzi fabbricati entro una determinata settimana. La questione rilevante diventa il costo totale della consegna: trasporto, movimentazione, pratiche burocratiche, stoccaggio, assicurazione e le conseguenze del ritardo. La distanza è una voce in quel calcolo. L'affidabilità può cambiare la risposta. Una rotta può essere preziosa per alcune spedizioni cinesi occidentali senza diventare la scelta migliore per le merci fatte accanto a un porto cinese orientale. La fabbrica di partenza e il cliente di destinazione appartengono allo stesso quadro della strada.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Ora inserisci un ordine effettivo all'interno di quel contenitore."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Forse il cliente ha bisogno di pezzi fabbricati entro una determinata settimana."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "La questione rilevante diventa il costo totale della consegna: trasporto, movimentazione, pratiche burocratiche, stoccaggio, assicurazione e le conseguenze del ritardo."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "La distanza è una voce in quel calcolo."
+    ],
+    [
+      "Reliability may change the answer.",
+      "L'affidabilità può cambiare la risposta."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Una rotta può essere preziosa per alcune spedizioni cinesi occidentali senza diventare la scelta migliore per le merci fatte accanto a un porto cinese orientale."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "La fabbrica di partenza e il cliente di destinazione appartengono allo stesso quadro della strada."
+    ]
+  ]
+}

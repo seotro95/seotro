@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Siga um contêiner à medida que ele chega à terra. Um elevador o coloca em um trailer de espera. O caminhão se dirige para a conexão do porto em vez de terminar sua jornada no guindaste. A East Bay Expressway de Gwadar, uma ligação de dezenove quilómetros inaugurada em Junho de dois mil e vinte e dois, liga o porto e a zona franca à rede rodoviária costeira. Ele aborda uma questão prática: como as mercadorias se movem entre o porto e as estradas além dele? Mesmo um longo corredor internacional pode depender da qualidade de sua conexão local final.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Siga um contêiner à medida que ele chega à terra."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "Um elevador o coloca em um trailer de espera."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "O caminhão se dirige para a conexão do porto em vez de terminar sua jornada no guindaste."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "A East Bay Expressway de Gwadar, uma ligação de dezenove quilómetros inaugurada em Junho de dois mil e vinte e dois, liga o porto e a zona franca à rede rodoviária costeira."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Ele aborda uma questão prática: como as mercadorias se movem entre o porto e as estradas além dele?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "Mesmo um longo corredor internacional pode depender da qualidade de sua conexão local final."
+    ]
+  ]
+}

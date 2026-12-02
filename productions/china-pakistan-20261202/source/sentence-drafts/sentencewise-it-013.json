@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "A Khunjerab, la strada raggiunge un valico di confine a quasi cinquemila metri sul livello del mare. Neve e terreno esposto possono occupare la stessa vista. Immaginate di uscire da un veicolo parcheggiato qui. L’aria è rarefatta, il vento soffia attraverso le piste aperte e la calda valle sembra molto lontana. Un camion ha portato il suo carico sulla cresta, ma l'arrivo al confine è solo una tappa. I conducenti, i veicoli, i documenti, le procedure doganali e il viaggio successivo devono tutti soddisfare le condizioni di questo alto cancello.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "A Khunjerab, la strada raggiunge un valico di confine a quasi cinquemila metri sul livello del mare."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Neve e terreno esposto possono occupare la stessa vista."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Immaginate di uscire da un veicolo parcheggiato qui."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "L’aria è rarefatta, il vento soffia attraverso le piste aperte e la calda valle sembra molto lontana."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Un camion ha portato il suo carico sulla cresta, ma l'arrivo al confine è solo una tappa."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "I conducenti, i veicoli, i documenti, le procedure doganali e il viaggio successivo devono tutti soddisfare le condizioni di questo alto cancello."
+    ]
+  ]
+}

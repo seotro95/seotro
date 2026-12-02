@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "중국의 서쪽 가장자리에 있는 카슈가르 외곽의 화물 창고를 상상해 보세요. 성인 운전자가 트레일러 고정을 확인하고 택시로 돌아갑니다. 화물에는 목적지, 무게 및 문서가 있습니다. 화물은 질문을 구체화시킨다. 첫 번째 산이 굽히기 전에, 누군가는 어떻게 이동할지, 어디에서 멈출지, 어디에서 손을 바꿀지 결정해야 합니다. 여정은 이러한 실용적인 결정으로 시작됩니다.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "중국의 서쪽 가장자리에 있는 카슈가르 외곽의 화물 창고를 상상해 보세요."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "성인 운전자가 트레일러 고정을 확인하고 택시로 돌아갑니다."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "화물에는 목적지, 무게 및 문서가 있습니다."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "화물은 질문을 구체화시킨다."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "첫 번째 산이 굽히기 전에, 누군가는 어떻게 이동할지, 어디에서 멈출지, 어디에서 손을 바꿀지 결정해야 합니다."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "여정은 이러한 실용적인 결정으로 시작됩니다."
+    ]
+  ]
+}

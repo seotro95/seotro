@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Imaginez entrer dans l'un de ces tunnels dans un véhicule en mouvement. La lumière du jour devient un intérieur éclairé. L'itinéraire tient une ligne à travers la roche, puis vous ramène à la rive du lac ouvert. Vu de l’extérieur, le portail marque une rencontre entre deux environnements. À l'intérieur, un tunnel routier nécessite une ouverture stable, un drainage, une chaussée adéquate et des dispositions d'exploitation adaptées à sa conception. La surface de conduite n'est que la partie que le voyageur touche. Une grande partie de l'ingénierie existe pour garder cet espace utilisable disponible au fil du temps.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Imaginez entrer dans l'un de ces tunnels dans un véhicule en mouvement."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "La lumière du jour devient un intérieur éclairé."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "L'itinéraire tient une ligne à travers la roche, puis vous ramène à la rive du lac ouvert."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Vu de l’extérieur, le portail marque une rencontre entre deux environnements."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "À l'intérieur, un tunnel routier nécessite une ouverture stable, un drainage, une chaussée adéquate et des dispositions d'exploitation adaptées à sa conception."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "La surface de conduite n'est que la partie que le voyageur touche."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "Une grande partie de l'ingénierie existe pour garder cet espace utilisable disponible au fil du temps."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Ingen enskild stödmur eller tunnelkonstruktion löser varje sluttning längs motorvägen. Specifika markförhållanden kräver specifika bedömningar; scenerna här illustrerar mekanismer snarare än certifierade konstruktioner för en verklig plats. Den bredare punkten är synlig utan att låtsas lösa dessa mönster själva. Att bygga rutten skapar ett fortsatt förhållande med vatten, berg och väder. Vid Attabad förändrade alla tre rutten i en omfattning som inte kunde återställas genom vanlig röjning. Det tar oss tillbaka till sjön, och till fem öppningar skurna i bergssidan.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "Ingen enskild stödmur eller tunnelkonstruktion löser varje sluttning längs motorvägen."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "Specifika markförhållanden kräver specifika bedömningar; scenerna här illustrerar mekanismer snarare än certifierade konstruktioner för en verklig plats."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "Den bredare punkten är synlig utan att låtsas lösa dessa mönster själva."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "Att bygga rutten skapar ett fortsatt förhållande med vatten, berg och väder."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "Vid Attabad förändrade alla tre rutten i en omfattning som inte kunde återställas genom vanlig röjning."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "Det tar oss tillbaka till sjön, och till fem öppningar skurna i bergssidan."
+    ]
+  ]
+}

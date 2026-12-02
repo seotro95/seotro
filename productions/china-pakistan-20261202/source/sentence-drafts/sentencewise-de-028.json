@@ -1,0 +1,35 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Die offizielle Projektliste unterscheidet auch abgeschlossene Arbeiten von Projekten, die sich noch in Vorbereitung befinden. Die geplante Modernisierung der pakistanischen Hauptbahnstrecke ist ein separates Projekt mit einer spezifischen Strecke innerhalb Pakistans. Sie sollte nicht als fertige Bahnstrecke über Khunjerab präsentiert werden. Diese Unterscheidung verhindert, dass eine ehrgeizige Karte leise zu einem Anspruch auf einen bestehenden Dienst wird. Unser Container fährt weiter in Richtung Küste, wobei er die ihm tatsächlich zur Verfügung stehenden Verbindungen nutzt. Am Rande des Wassers erwartet Sie ein weiterer wichtiger Unterschied: Einen Hafen zu haben und einen geschäftigen Schiffsverkehr zu haben, sind unterschiedliche Errungenschaften.",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The official project list also distinguishes completed work from projects still in preparation.",
+      "Die offizielle Projektliste unterscheidet auch abgeschlossene Arbeiten von Projekten, die sich noch in Vorbereitung befinden."
+    ],
+    [
+      "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+      "Die geplante Modernisierung der pakistanischen Hauptbahnstrecke ist ein separates Projekt mit einer spezifischen Strecke innerhalb Pakistans."
+    ],
+    [
+      "It should not be presented as a finished railway across Khunjerab.",
+      "Sie sollte nicht als fertige Bahnstrecke über Khunjerab präsentiert werden."
+    ],
+    [
+      "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+      "Diese Unterscheidung verhindert, dass eine ehrgeizige Karte leise zu einem Anspruch auf einen bestehenden Dienst wird."
+    ],
+    [
+      "Our container continues towards the coast using the links actually available to it.",
+      "Unser Container fährt weiter in Richtung Küste, wobei er die ihm tatsächlich zur Verfügung stehenden Verbindungen nutzt."
+    ],
+    [
+      "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+      "Am Rande des Wassers erwartet Sie ein weiterer wichtiger Unterschied: Einen Hafen zu haben und einen geschäftigen Schiffsverkehr zu haben, sind unterschiedliche Errungenschaften."
+    ]
+  ]
+}

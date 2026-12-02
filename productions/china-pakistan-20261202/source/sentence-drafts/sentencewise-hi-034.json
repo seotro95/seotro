@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "इस प्रकार दो वास्तविक संख्याओं की तुलना की जाती है। एक मार्ग लंबी दूरी पर है, लेकिन एक पूर्वानुमानित कनेक्शन है। एक और छोटा दिखता है, लेकिन एक स्थानांतरण बिंदु पर अनिश्चित प्रतीक्षा शामिल है। कागज पर सस्ता विकल्प महंगा हो सकता है यदि लोड अपने अगले प्रस्थान को भुला देता है। भंडारण, अतिरिक्त निपटान और प्राप्त करने वाले कारखाने में देरी परिणाम को बदल सकती है। यह उदाहरण कॉरिडोर के लिए एक सार्वभौमिक मूल्य की गणना नहीं करता है। यह स्पष्ट करता है कि एक स्पष्ट विजेता को घोषित करने से पहले एक न्यायसंगत तुलना के लिए कौन से प्रश्न पूछने चाहिए।",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "इस प्रकार दो वास्तविक संख्याओं की तुलना की जाती है।"
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "एक मार्ग लंबी दूरी पर है, लेकिन एक पूर्वानुमानित कनेक्शन है।"
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "एक और छोटा दिखता है, लेकिन एक स्थानांतरण बिंदु पर अनिश्चित प्रतीक्षा शामिल है।"
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "कागज पर सस्ता विकल्प महंगा हो सकता है यदि लोड अपने अगले प्रस्थान को भुला देता है।"
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "भंडारण, अतिरिक्त निपटान और प्राप्त करने वाले कारखाने में देरी परिणाम को बदल सकती है।"
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "यह उदाहरण कॉरिडोर के लिए एक सार्वभौमिक मूल्य की गणना नहीं करता है।"
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "यह स्पष्ट करता है कि एक स्पष्ट विजेता को घोषित करने से पहले एक न्यायसंगत तुलना के लिए कौन से प्रश्न पूछने चाहिए।"
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Seuraa kontti, kun se saavuttaa maahan. Hissi asettaa sen odottavaan perävaunuun. Kuorma-auto jatkaa matkaansa kohti satamaa sen sijaan, että se päättäisi matkan nosturilla. Gwadarin East Bay Expressway, yhdeksäntoista kilometrin pituinen yhteys, joka vihittiin käyttöön kesäkuussa kaksi tuhatta kaksikymmentäkaksi, yhdistää sataman ja vapaa-alueen kohti rannikkomoottoritieverkkoa. Siinä käsitellään käytännön kysymystä: miten rahti liikkuu sataman ja sen ulkopuolella olevien teiden välillä? Jopa pitkä kansainvälinen käytävä voi olla riippuvainen sen lopullisen paikallisen yhteyden laadusta.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Seuraa kontti, kun se saavuttaa maahan."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "Hissi asettaa sen odottavaan perävaunuun."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "Kuorma-auto jatkaa matkaansa kohti satamaa sen sijaan, että se päättäisi matkan nosturilla."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "Gwadarin East Bay Expressway, yhdeksäntoista kilometrin pituinen yhteys, joka vihittiin käyttöön kesäkuussa kaksi tuhatta kaksikymmentäkaksi, yhdistää sataman ja vapaa-alueen kohti rannikkomoottoritieverkkoa."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Siinä käsitellään käytännön kysymystä: miten rahti liikkuu sataman ja sen ulkopuolella olevien teiden välillä?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "Jopa pitkä kansainvälinen käytävä voi olla riippuvainen sen lopullisen paikallisen yhteyden laadusta."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "컨테이너 선박은 수천 개의 강철 상자를 운반합니다. 도로로 동일한 화물을 이동하면 엄청난 수의 별도의 여행이 됩니다. 바다에서는 바쁜 노선도 좁은 통로를 만납니다. 말레이 반도와 수마트라 사이에 있는 말라카 해협은 인도양과 태평양을 연결합니다. 중동과 동아시아 사이의 무역에 중요한 위치를 차지하고 있다. 이 병목 현상은 전 세계적인 영향을 미칩니다. 대체 경로를 유지하는 것은 거리뿐만 아니라 탄력성에 대한 질문을 제기합니다.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "컨테이너 선박은 수천 개의 강철 상자를 운반합니다."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "도로로 동일한 화물을 이동하면 엄청난 수의 별도의 여행이 됩니다."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "바다에서는 바쁜 노선도 좁은 통로를 만납니다."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "말레이 반도와 수마트라 사이에 있는 말라카 해협은 인도양과 태평양을 연결합니다."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "중동과 동아시아 사이의 무역에 중요한 위치를 차지하고 있다."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "이 병목 현상은 전 세계적인 영향을 미칩니다."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "대체 경로를 유지하는 것은 거리뿐만 아니라 탄력성에 대한 질문을 제기합니다."
+    ]
+  ]
+}

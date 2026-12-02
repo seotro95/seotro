@@ -1,0 +1,35 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "단일 지지벽 또는 터널 설계는 고속도로를 따라 모든 경사를 해결하지 않습니다. 특정 지상 조건은 특정한 평가를 필요로 하며, 여기의 장면은 실제 사이트에 대한 인증된 설계가 아닌 메커니즘을 보여줍니다. 보다 넓은 점은 우리 스스로 그 디자인을 해결하는 척하지 않고도 볼 수 있습니다. 경로를 구축하는 것은 물, 바위, 날씨와의 지속적인 관계를 만듭니다. 아타바드에서 3명 모두 경로를 변경했으며, 보통의 철수로는 되돌릴 수 없는 규모였다. 이것은 우리를 호수로 돌아가게 하고, 산기<0xEC><0x8A><0xAD>에 절단된 다섯 개의 개구로 이끌어 줍니다.",
+  "source_sha256": "06df696c39ec1bd95cc87e2e3477d0e3cea17307a7f02df8ee58cca61ef14892",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "No single retaining wall or tunnel design resolves every slope along the highway.",
+      "단일 지지벽 또는 터널 설계는 고속도로를 따라 모든 경사를 해결하지 않습니다."
+    ],
+    [
+      "Specific ground conditions require specific assessments; the scenes here illustrate mechanisms rather than certified designs for a real site.",
+      "특정 지상 조건은 특정한 평가를 필요로 하며, 여기의 장면은 실제 사이트에 대한 인증된 설계가 아닌 메커니즘을 보여줍니다."
+    ],
+    [
+      "The broader point is visible without pretending to solve those designs ourselves.",
+      "보다 넓은 점은 우리 스스로 그 디자인을 해결하는 척하지 않고도 볼 수 있습니다."
+    ],
+    [
+      "Building the route creates a continuing relationship with water, rock, and weather.",
+      "경로를 구축하는 것은 물, 바위, 날씨와의 지속적인 관계를 만듭니다."
+    ],
+    [
+      "At Attabad, all three altered the route on a scale that ordinary clearance could not reverse.",
+      "아타바드에서 3명 모두 경로를 변경했으며, 보통의 철수로는 되돌릴 수 없는 규모였다."
+    ],
+    [
+      "That takes us back to the lake, and to five openings cut into the mountainside.",
+      "이것은 우리를 호수로 돌아가게 하고, 산기<0xEC><0x8A><0xAD>에 절단된 다섯 개의 개구로 이끌어 줍니다."
+    ]
+  ]
+}

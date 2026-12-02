@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Imagínese un camión cargado acercándose al agua antes de que se abriera ese reemplazo. Su carga no puede nadar. Un cruce en barco añade otro traslado, otra cola y otra posibilidad de que se pierda una entrega. Lejos, un barco tiene su propia hora de salida. Esto es lo que realmente contiene un corredor de transporte: trayectos separados que deben coincidir entre sí. Un camino hermoso resuelve solo una parte del problema. En Attabad, la conexión que faltaba hizo visible esa dependencia. Un tramo roto podría detener los movimientos mucho más allá del valle.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Imagínese un camión cargado acercándose al agua antes de que se abriera ese reemplazo."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Su carga no puede nadar."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "Un cruce en barco añade otro traslado, otra cola y otra posibilidad de que se pierda una entrega."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Lejos, un barco tiene su propia hora de salida."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Esto es lo que realmente contiene un corredor de transporte: trayectos separados que deben coincidir entre sí."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "Un camino hermoso resuelve solo una parte del problema."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "En Attabad, la conexión que faltaba hizo visible esa dependencia."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "Un tramo roto podría detener los movimientos mucho más allá del valle."
+    ]
+  ]
+}

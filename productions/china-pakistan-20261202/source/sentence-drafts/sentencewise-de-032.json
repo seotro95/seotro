@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Ein Masterplan stellt eine beabsichtigte Zukunft dar; eine Einweihung zeichnet einen bestimmten Meilenstein auf; fortgesetzter Dienst erfordert seine eigenen Beweise. Diese sollten bei der Beurteilung von Hafen und Stadt getrennt bleiben. Der Flughafen und die Freizone bieten weitere Möglichkeiten, aber unsere Sendung benötigt immer noch eine Verbindung, die zu ihrem Kunden passt. Der Kran kann eine Kiste auf einen Kai setzen. Es kann keine Nachfrage nach den Inhalten erzeugen. Nach den Bergen und der Autobahn hat das härteste verbleibende Hindernis vielleicht überhaupt keine dramatische Form. Es kann ein leerer Platz auf einem Segelplan sein.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "Ein Masterplan stellt eine beabsichtigte Zukunft dar; eine Einweihung zeichnet einen bestimmten Meilenstein auf; fortgesetzter Dienst erfordert seine eigenen Beweise."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Diese sollten bei der Beurteilung von Hafen und Stadt getrennt bleiben."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "Der Flughafen und die Freizone bieten weitere Möglichkeiten, aber unsere Sendung benötigt immer noch eine Verbindung, die zu ihrem Kunden passt."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "Der Kran kann eine Kiste auf einen Kai setzen."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Es kann keine Nachfrage nach den Inhalten erzeugen."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Nach den Bergen und der Autobahn hat das härteste verbleibende Hindernis vielleicht überhaupt keine dramatische Form."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Es kann ein leerer Platz auf einem Segelplan sein."
+    ]
+  ]
+}

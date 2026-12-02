@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Stel je een vrachtterrein voor buiten Kashgar, aan de westelijke rand van China. Een volwassen chauffeur controleert een aanhangerbevestiging en keert terug naar de cabine. De lading heeft een bestemming, een gewicht en documenten. De lading maakt de vraag concreet. Vóór de eerste bocht moet iemand beslissen hoe het zal reizen, waar het zal stoppen en waar het van eigenaar kan veranderen. De reis begint met die praktische beslissingen.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Stel je een vrachtterrein voor buiten Kashgar, aan de westelijke rand van China."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "Een volwassen chauffeur controleert een aanhangerbevestiging en keert terug naar de cabine."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "De lading heeft een bestemming, een gewicht en documenten."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "De lading maakt de vraag concreet."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Vóór de eerste bocht moet iemand beslissen hoe het zal reizen, waar het zal stoppen en waar het van eigenaar kan veranderen."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "De reis begint met die praktische beslissingen."
+    ]
+  ]
+}

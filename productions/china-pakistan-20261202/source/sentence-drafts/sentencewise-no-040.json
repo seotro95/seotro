@@ -1,0 +1,39 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Bevisene støtter en viktig veiforbindelse, en restaurert passasje ved Attabad, fullførte korridorprosjekter, og en havn med reelle fasiliteter. Det viser også hvorfor avstand alene ikke kan etablere en universell erstatning for maritim handel. Kommersiell suksess må demonstreres gjennom kontinuerlig service og gjentatt etterspørsel. Når lastebilen forlater tunnelen, vender den turkise innsjøen tilbake ved siden av veien. Ingeniørene har gjort en annen reise mulig. Det sterkeste gjenværende spørsmålet er enkelt. Hvilke reiser vil gjøre denne forbindelsen verdt å holde åpen?",
+  "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+      "Bevisene støtter en viktig veiforbindelse, en restaurert passasje ved Attabad, fullførte korridorprosjekter, og en havn med reelle fasiliteter."
+    ],
+    [
+      "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+      "Det viser også hvorfor avstand alene ikke kan etablere en universell erstatning for maritim handel."
+    ],
+    [
+      "Commercial success must be demonstrated through continuing service and repeat demand.",
+      "Kommersiell suksess må demonstreres gjennom kontinuerlig service og gjentatt etterspørsel."
+    ],
+    [
+      "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+      "Når lastebilen forlater tunnelen, vender den turkise innsjøen tilbake ved siden av veien."
+    ],
+    [
+      "Engineering has made another journey possible.",
+      "Ingeniørene har gjort en annen reise mulig."
+    ],
+    [
+      "The strongest remaining question is simple.",
+      "Det sterkeste gjenværende spørsmålet er enkelt."
+    ],
+    [
+      "Which journeys will make this connection worth keeping open?",
+      "Hvilke reiser vil gjøre denne forbindelsen verdt å holde åpen?"
+    ]
+  ]
+}

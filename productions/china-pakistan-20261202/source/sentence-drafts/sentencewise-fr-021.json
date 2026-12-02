@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "En septembre, deux mille quinze, vingt-quatre kilomètres de route réalignés ont rétabli la connexion d'Attabad, y compris cinq tunnels. Le lac est resté. La route a trouvé un autre chemin. Les ingénieurs ont placé la circulation sur un nouvel alignement à travers la montagne à côté d'une vallée changée par la catastrophe. Cette distinction explique la réussite : adapter la connexion au paysage qui existait alors. Les grands couloirs de transport se développent grâce à la reconstruction et à la nouvelle construction.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "En septembre, deux mille quinze, vingt-quatre kilomètres de route réalignés ont rétabli la connexion d'Attabad, y compris cinq tunnels."
+    ],
+    [
+      "The lake remained.",
+      "Le lac est resté."
+    ],
+    [
+      "The road found another way.",
+      "La route a trouvé un autre chemin."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Les ingénieurs ont placé la circulation sur un nouvel alignement à travers la montagne à côté d'une vallée changée par la catastrophe."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "Cette distinction explique la réussite : adapter la connexion au paysage qui existait alors."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "Les grands couloirs de transport se développent grâce à la reconstruction et à la nouvelle construction."
+    ]
+  ]
+}

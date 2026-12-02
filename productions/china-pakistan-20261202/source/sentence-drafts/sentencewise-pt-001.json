@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Uma faixa de estrada preta desaparece sob a água turquesa. Por que uma estrada para o oceano terminaria no fundo de um lago? Esta é Attabad, no norte do Paquistão. Além da água, os caminhões agora entram em túneis cortados pela encosta da montanha. Siga uma remessa do oeste da China para o Mar Arábico, e uma questão maior aparece. O que é preciso para tornar esta rota de montanha útil, dia após dia? A resposta começa com um rio que de repente parou de se mover.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "Uma faixa de estrada preta desaparece sob a água turquesa."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "Por que uma estrada para o oceano terminaria no fundo de um lago?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "Esta é Attabad, no norte do Paquistão."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "Além da água, os caminhões agora entram em túneis cortados pela encosta da montanha."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "Siga uma remessa do oeste da China para o Mar Arábico, e uma questão maior aparece."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "O que é preciso para tornar esta rota de montanha útil, dia após dia?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "A resposta começa com um rio que de repente parou de se mover."
+    ]
+  ]
+}

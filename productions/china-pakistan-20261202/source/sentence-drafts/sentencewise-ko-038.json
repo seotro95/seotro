@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "그렇다면 왜 이 산들을 지나 바다로 가는 길을 택했을까요? 왜냐하면 그것은 특정 장소와 특정 운동에 대한 액세스의 다른 방향을 제공하기 때문이며, 왜냐하면 링크는 또한 길을 따라 지역 사회와 기업에 봉사 할 수 있기 때문입니다. 발송물이 혜택을 받는지 여부는 해당 발송물에 제공되는 전체 서비스에 따라 달라집니다. 이 프로젝트는 이러한 서비스를 구축할 수 있는 기회를 제공합니다. 그들은 도로를 유지하는 필요성을 제거하지 않습니다, 도시를 공급, 교차로를 운영, 화물을 처리, 또는 다음 주문으로 돌아올 기꺼이 고객을 찾을.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "그렇다면 왜 이 산들을 지나 바다로 가는 길을 택했을까요?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "왜냐하면 그것은 특정 장소와 특정 운동에 대한 액세스의 다른 방향을 제공하기 때문이며, 왜냐하면 링크는 또한 길을 따라 지역 사회와 기업에 봉사 할 수 있기 때문입니다."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "발송물이 혜택을 받는지 여부는 해당 발송물에 제공되는 전체 서비스에 따라 달라집니다."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "이 프로젝트는 이러한 서비스를 구축할 수 있는 기회를 제공합니다."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "그들은 도로를 유지하는 필요성을 제거하지 않습니다, 도시를 공급, 교차로를 운영, 화물을 처리, 또는 다음 주문으로 돌아올 기꺼이 고객을 찾을."
+    ]
+  ]
+}

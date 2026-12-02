@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Seguire un contenitore mentre raggiunge terra. Un ascensore lo posiziona su un rimorchio in attesa. Il camion si dirige verso il collegamento portuale anziché terminare il suo viaggio alla gru. La East Bay Expressway di Gwadar, un collegamento di diciannove chilometri inaugurato nel giugno duemila ventidue, collega il porto e la zona franca verso la rete autostradale costiera. Risponde a una domanda pratica: come si muovono le merci tra il porto e le strade che lo attraversano? Anche un lungo corridoio internazionale può dipendere dalla qualità del suo collegamento locale finale.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "Seguire un contenitore mentre raggiunge terra."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "Un ascensore lo posiziona su un rimorchio in attesa."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "Il camion si dirige verso il collegamento portuale anziché terminare il suo viaggio alla gru."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "La East Bay Expressway di Gwadar, un collegamento di diciannove chilometri inaugurato nel giugno duemila ventidue, collega il porto e la zona franca verso la rete autostradale costiera."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "Risponde a una domanda pratica: come si muovono le merci tra il porto e le strade che lo attraversano?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "Anche un lungo corridoio internazionale può dipendere dalla qualità del suo collegamento locale finale."
+    ]
+  ]
+}

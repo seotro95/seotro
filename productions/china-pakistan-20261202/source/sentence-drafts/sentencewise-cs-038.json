@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Proč se tedy vydat cestou přes tyto hory směrem k oceánu? Protože nabízí jiný směr přístupu pro konkrétní místa a konkrétní pohyby a protože tyto spoje mohou také sloužit společenstvím a podnikům podél cesty. To, zda zásilka získá výhody, závisí na tom, jaké služby má k dispozici. Projekty poskytují příležitosti k vybudování této služby. Neodstraňují potřebu udržovat silnici, zásobovat město, provozovat přechod, manipulovat s nákladem nebo najít zákazníky ochotné vrátit se s další objednávkou.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "Proč se tedy vydat cestou přes tyto hory směrem k oceánu?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "Protože nabízí jiný směr přístupu pro konkrétní místa a konkrétní pohyby a protože tyto spoje mohou také sloužit společenstvím a podnikům podél cesty."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "To, zda zásilka získá výhody, závisí na tom, jaké služby má k dispozici."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "Projekty poskytují příležitosti k vybudování této služby."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "Neodstraňují potřebu udržovat silnici, zásobovat město, provozovat přechod, manipulovat s nákladem nebo najít zákazníky ochotné vrátit se s další objednávkou."
+    ]
+  ]
+}

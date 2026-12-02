@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "이 재난은 또한 최신 무역 계획 이전에 이곳에 살았던 주택과 지역 사회를 파괴시켰습니다. 호수가 방문자들에게 인기를 얻은 후에도 이러한 손실은 지워지지 않았다. 해안선은 이제 실용적인 엔지니어링 대응의 특별한 보기를 제공합니다 : 오래된 경로가 사라지는 동안 대체는 단단한 바위를 통해 라인을 유지합니다. 성공적인 수리가 문서화되어 있습니다. 이것은 모든 미래의 차단이 동등하게 관리 가능하다는 것을 증명하지는 않는다. 누군가가 이러한 어려움을 받아들이는 이유를 이해하려면 산을 잠시 떠나 바다를 보아야 합니다.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+      "이 재난은 또한 최신 무역 계획 이전에 이곳에 살았던 주택과 지역 사회를 파괴시켰습니다."
+    ],
+    [
+      "The lake's later popularity with visitors does not erase that loss.",
+      "호수가 방문자들에게 인기를 얻은 후에도 이러한 손실은 지워지지 않았다."
+    ],
+    [
+      "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+      "해안선은 이제 실용적인 엔지니어링 대응의 특별한 보기를 제공합니다 : 오래된 경로가 사라지는 동안 대체는 단단한 바위를 통해 라인을 유지합니다."
+    ],
+    [
+      "That successful repair is documented.",
+      "성공적인 수리가 문서화되어 있습니다."
+    ],
+    [
+      "It does not prove that every future blockage will be equally manageable.",
+      "이것은 모든 미래의 차단이 동등하게 관리 가능하다는 것을 증명하지는 않는다."
+    ],
+    [
+      "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+      "누군가가 이러한 어려움을 받아들이는 이유를 이해하려면 산을 잠시 떠나 바다를 보아야 합니다."
+    ]
+  ]
+}

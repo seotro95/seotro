@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Nel mese di settembre duemila quindici, ventiquattro chilometri di strada riallineata hanno ripristinato il collegamento Attabad, tra cui cinque gallerie. Il lago è rimasto. La strada ha trovato un’altra via. Gli ingegneri hanno posizionato il traffico su un nuovo allineamento attraverso il fianco della montagna accanto a una valle cambiata dal disastro. Questa distinzione spiega il risultato: adattare la connessione al paesaggio che ora esisteva. I principali corridoi di trasporto crescono attraverso la ricostruzione e la nuova costruzione.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "Nel mese di settembre duemila quindici, ventiquattro chilometri di strada riallineata hanno ripristinato il collegamento Attabad, tra cui cinque gallerie."
+    ],
+    [
+      "The lake remained.",
+      "Il lago è rimasto."
+    ],
+    [
+      "The road found another way.",
+      "La strada ha trovato un’altra via."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Gli ingegneri hanno posizionato il traffico su un nuovo allineamento attraverso il fianco della montagna accanto a una valle cambiata dal disastro."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "Questa distinzione spiega il risultato: adattare la connessione al paesaggio che ora esisteva."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "I principali corridoi di trasporto crescono attraverso la ricostruzione e la nuova costruzione."
+    ]
+  ]
+}

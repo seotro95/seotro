@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Entonces, ¿por qué tomar una ruta a través de estas montañas hacia el océano? Porque ofrece otra dirección de acceso para lugares particulares y movimientos particulares, y porque los enlaces también pueden servir a comunidades y negocios a lo largo del camino. Si un envío se beneficia depende del servicio completo disponible para él. Los proyectos brindan oportunidades para construir ese servicio. No eliminan la necesidad de mantener la carretera, abastecer la ciudad, operar el cruce, manejar la carga o encontrar clientes dispuestos a regresar con el próximo pedido.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "Entonces, ¿por qué tomar una ruta a través de estas montañas hacia el océano?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "Porque ofrece otra dirección de acceso para lugares particulares y movimientos particulares, y porque los enlaces también pueden servir a comunidades y negocios a lo largo del camino."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "Si un envío se beneficia depende del servicio completo disponible para él."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "Los proyectos brindan oportunidades para construir ese servicio."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "No eliminan la necesidad de mantener la carretera, abastecer la ciudad, operar el cruce, manejar la carga o encontrar clientes dispuestos a regresar con el próximo pedido."
+    ]
+  ]
+}

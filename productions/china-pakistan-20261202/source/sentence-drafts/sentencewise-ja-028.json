@@ -1,0 +1,35 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "また、公式プロジェクトリストでは完成したプロジェクトと準備中のプロジェクトを区別している。 パキスタンの主な鉄道路線の提案された更新は，パキスタン内の特定の経路を持つ別の事業である。 クンジェラブを横断する完成した鉄道として提示すべきではない。 この区別は，野心的な地図が，既存のサービスに対する要求となるのを静かに防いでいる。 実際に利用可能なリンクを利用して，我々のコンテナは海岸に向かって進む。 水辺では，もう一つの重要な区別が待ち受けている：港を持つことと，繁忙な船舶サービスを持つことは，異なる成果である。",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The official project list also distinguishes completed work from projects still in preparation.",
+      "また、公式プロジェクトリストでは完成したプロジェクトと準備中のプロジェクトを区別している。"
+    ],
+    [
+      "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+      "パキスタンの主な鉄道路線の提案された更新は，パキスタン内の特定の経路を持つ別の事業である。"
+    ],
+    [
+      "It should not be presented as a finished railway across Khunjerab.",
+      "クンジェラブを横断する完成した鉄道として提示すべきではない。"
+    ],
+    [
+      "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+      "この区別は，野心的な地図が，既存のサービスに対する要求となるのを静かに防いでいる。"
+    ],
+    [
+      "Our container continues towards the coast using the links actually available to it.",
+      "実際に利用可能なリンクを利用して，我々のコンテナは海岸に向かって進む。"
+    ],
+    [
+      "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+      "水辺では，もう一つの重要な区別が待ち受けている：港を持つことと，繁忙な船舶サービスを持つことは，異なる成果である。"
+    ]
+  ]
+}

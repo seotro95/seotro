@@ -1,0 +1,35 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Virallisessa projektiluettelossa erotetaan myös valmistuneet työt vielä valmisteilla olevista projekteista. Pakistanin päärautatielinjan ehdotettu parantaminen on erillinen hanke, johon kuuluu tietty reitti Pakistanin sisällä. Sitä ei pitäisi esittää valmiina rautatielinjana, joka kulkee Khunjerabin läpi. Tämä erottelu estää kunnianhimoista karttaa muuttumasta hiljaa olemassa olevaa palvelua koskevaksi väitteeksi. Meidän konttimme jatkaa matkaansa kohti rannikkoa käyttäen siihen todellisuudessa käytettävissä olevia linkkejä. Veden äärellä odottaa toinenkin tärkeä ero: sataman olemassaolo ja kiireisen laivaliikenteen olemassaolo ovat eri asioita.",
+  "source_sha256": "97b7f9553311b548234b5d2f256b98254d6e0c3d915f0a84c500801528f52a78",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The official project list also distinguishes completed work from projects still in preparation.",
+      "Virallisessa projektiluettelossa erotetaan myös valmistuneet työt vielä valmisteilla olevista projekteista."
+    ],
+    [
+      "The proposed upgrade of Pakistan's main railway line is a separate undertaking, with a specified route within Pakistan.",
+      "Pakistanin päärautatielinjan ehdotettu parantaminen on erillinen hanke, johon kuuluu tietty reitti Pakistanin sisällä."
+    ],
+    [
+      "It should not be presented as a finished railway across Khunjerab.",
+      "Sitä ei pitäisi esittää valmiina rautatielinjana, joka kulkee Khunjerabin läpi."
+    ],
+    [
+      "That distinction prevents an ambitious map from quietly becoming a claim about existing service.",
+      "Tämä erottelu estää kunnianhimoista karttaa muuttumasta hiljaa olemassa olevaa palvelua koskevaksi väitteeksi."
+    ],
+    [
+      "Our container continues towards the coast using the links actually available to it.",
+      "Meidän konttimme jatkaa matkaansa kohti rannikkoa käyttäen siihen todellisuudessa käytettävissä olevia linkkejä."
+    ],
+    [
+      "At the water's edge, another important distinction awaits: having a port and having a busy shipping service are different achievements.",
+      "Veden äärellä odottaa toinenkin tärkeä ero: sataman olemassaolo ja kiireisen laivaliikenteen olemassaolo ovat eri asioita."
+    ]
+  ]
+}

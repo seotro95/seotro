@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Khunjerabissa tie saavuttaa rajanylityspaikan, joka sijaitsee lähes viiden tuhannen metrin korkeudessa merenpinnasta. Lumi ja paljas maa voivat olla samassa näkymässä. Kuvittele astuvasi ulos täällä pysäköidystä autosta. Ilma on ohut, tuuli puhaltaa avoimien rinteiden yli ja lämmin laakso tuntuu hyvin kaukaiselta. Kuorma-auto on tuonut lastinsa harjanteelle, mutta rajalle saapuminen on vain yksi vaihe. Kuljettajien, ajoneuvojen, asiakirjojen, tullimenettelyjen ja jatkomatkan on kaikkien täytettävä tämän korkean portin edellytykset.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "Khunjerabissa tie saavuttaa rajanylityspaikan, joka sijaitsee lähes viiden tuhannen metrin korkeudessa merenpinnasta."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Lumi ja paljas maa voivat olla samassa näkymässä."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Kuvittele astuvasi ulos täällä pysäköidystä autosta."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "Ilma on ohut, tuuli puhaltaa avoimien rinteiden yli ja lämmin laakso tuntuu hyvin kaukaiselta."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Kuorma-auto on tuonut lastinsa harjanteelle, mutta rajalle saapuminen on vain yksi vaihe."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Kuljettajien, ajoneuvojen, asiakirjojen, tullimenettelyjen ja jatkomatkan on kaikkien täytettävä tämän korkean portin edellytykset."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Nach Süden führt die Straße in Richtung Tashkurgan und das Hochland nahe der pakistanischen Grenze. Siedlungen, Weiden, blasse Hänge und Schneegipfel ersetzen die Vorstellung von einem leeren Raum zwischen zwei Punkten. Auch ältere Reisende mussten durch diese Landschaften befahrbare Passagen finden. Die Seidenstraßen bildeten ein Netz von wechselnden Routen und Zwischenstationen. Kaufleute brauchten Wasser, Nahrung, Unterkunft, Tiere und Vereinbarungen mit den Menschen auf dem Weg. Ihre Reisen waren von einer Kette lokaler Verbindungen abhängig, genauso wie ein moderner Versand von Dienstleistungen jenseits der asphaltierten Oberfläche abhängig ist.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Nach Süden führt die Straße in Richtung Tashkurgan und das Hochland nahe der pakistanischen Grenze."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Siedlungen, Weiden, blasse Hänge und Schneegipfel ersetzen die Vorstellung von einem leeren Raum zwischen zwei Punkten."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Auch ältere Reisende mussten durch diese Landschaften befahrbare Passagen finden."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Die Seidenstraßen bildeten ein Netz von wechselnden Routen und Zwischenstationen."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Kaufleute brauchten Wasser, Nahrung, Unterkunft, Tiere und Vereinbarungen mit den Menschen auf dem Weg."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Ihre Reisen waren von einer Kette lokaler Verbindungen abhängig, genauso wie ein moderner Versand von Dienstleistungen jenseits der asphaltierten Oberfläche abhängig ist."
+    ]
+  ]
+}

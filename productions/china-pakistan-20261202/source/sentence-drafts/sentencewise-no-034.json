@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Tenk deg en avsender som sammenligner to faktiske tilbud. En rute har en lengre avstand, men en forutsigbar forbindelse. En annen ser kortere ut, men inkluderer usikker ventetid ved et overgangspunkt. Det billigere valget på papir kan bli dyrt hvis lasten går glipp av neste avgang. Lagring, ekstra håndtering og forsinkelser på mottakerfabrikken kan endre resultatet. Dette eksemplet beregner ikke en universell pris for korridoren. Den forklarer hvilke spørsmål en rettferdig sammenligning må stille før man erklærer en rute som den åpenbare vinneren.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Tenk deg en avsender som sammenligner to faktiske tilbud."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "En rute har en lengre avstand, men en forutsigbar forbindelse."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "En annen ser kortere ut, men inkluderer usikker ventetid ved et overgangspunkt."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Det billigere valget på papir kan bli dyrt hvis lasten går glipp av neste avgang."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Lagring, ekstra håndtering og forsinkelser på mottakerfabrikken kan endre resultatet."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Dette eksemplet beregner ikke en universell pris for korridoren."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Den forklarer hvilke spørsmål en rettferdig sammenligning må stille før man erklærer en rute som den åpenbare vinneren."
+    ]
+  ]
+}

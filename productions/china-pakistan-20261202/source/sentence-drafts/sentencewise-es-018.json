@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imagine una abertura de drenaje junto a un área de mantenimiento protegida. El agua pasa por debajo de la carretera en lugar de a través de su superficie. La lluvia y el agua de deshielo necesitan un lugar para ir; obstruir ese flujo puede dañar la estructura que soporta el tráfico. Una alcantarilla proporciona un paso controlado. Las pequeñas estructuras tienen grandes responsabilidades. A través de una larga carretera de montaña, su condición importa junto a los famosos túneles, incluso cuando nadie se detiene para fotografiarlos.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Imagine una abertura de drenaje junto a un área de mantenimiento protegida."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "El agua pasa por debajo de la carretera en lugar de a través de su superficie."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "La lluvia y el agua de deshielo necesitan un lugar para ir; obstruir ese flujo puede dañar la estructura que soporta el tráfico."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "Una alcantarilla proporciona un paso controlado."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Las pequeñas estructuras tienen grandes responsabilidades."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "A través de una larga carretera de montaña, su condición importa junto a los famosos túneles, incluso cuando nadie se detiene para fotografiarlos."
+    ]
+  ]
+}

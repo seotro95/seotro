@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Imagine um despachante comparando duas ofertas reais. Uma rota tem uma distância maior, mas uma conexão previsível. Outro parece mais curto, mas inclui espera incerta em um ponto de transferência. A escolha mais barata no papel pode se tornar cara se a carga perder sua próxima partida. Armazenamento, manuseio adicional e atrasos na fábrica receptora podem alterar o resultado. Este exemplo não calcula um preço universal para o corredor. Ele explica quais perguntas uma comparação justa deve fazer antes de declarar uma rota como a vencedora óbvia.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Imagine um despachante comparando duas ofertas reais."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Uma rota tem uma distância maior, mas uma conexão previsível."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Outro parece mais curto, mas inclui espera incerta em um ponto de transferência."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "A escolha mais barata no papel pode se tornar cara se a carga perder sua próxima partida."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Armazenamento, manuseio adicional e atrasos na fábrica receptora podem alterar o resultado."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Este exemplo não calcula um preço universal para o corredor."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Ele explica quais perguntas uma comparação justa deve fazer antes de declarar uma rota como a vencedora óbvia."
+    ]
+  ]
+}

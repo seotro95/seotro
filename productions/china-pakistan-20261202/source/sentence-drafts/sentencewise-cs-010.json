@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Směrem na jih vede silnice do Tashkurganu a do vysoké země poblíž hranic s Pákistánem. Sídliště, pastviny, bledé svahy a sněhové vrcholy nahrazují představu prázdného prostoru mezi dvěma body. Starší cestovatelé také museli najít proveditelné průchody těmito krajinami. Hedvábné stezky tvořily síť měnících se tras a zastávek. Obchodníci potřebovali vodu, jídlo, přístřeší, zvířata a dohody s lidmi podél cesty. Jejich cesty závisely na řetězci místních spojení, stejně jako moderní přeprava závisí na službách za zpevněným povrchem.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Směrem na jih vede silnice do Tashkurganu a do vysoké země poblíž hranic s Pákistánem."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Sídliště, pastviny, bledé svahy a sněhové vrcholy nahrazují představu prázdného prostoru mezi dvěma body."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Starší cestovatelé také museli najít proveditelné průchody těmito krajinami."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Hedvábné stezky tvořily síť měnících se tras a zastávek."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Obchodníci potřebovali vodu, jídlo, přístřeší, zvířata a dohody s lidmi podél cesty."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Jejich cesty závisely na řetězci místních spojení, stejně jako moderní přeprava závisí na službách za zpevněným povrchem."
+    ]
+  ]
+}

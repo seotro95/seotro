@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Forestil dig en fragtplads uden for Kashgar, nær Kinas vestlige grænse. En voksen chauffør kontrollerer en anhængerfastgørelse og vender tilbage til førerhuset. Lasten har en destination, en vægt og dokumenter. Lasten gør spørgsmålet konkret. Før den første bjergkurve skal nogen beslutte, hvordan den skal køre, hvor den skal stoppe, og hvor den kan skifte ejer. Rejsen begynder med disse praktiske beslutninger.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Forestil dig en fragtplads uden for Kashgar, nær Kinas vestlige grænse."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "En voksen chauffør kontrollerer en anhængerfastgørelse og vender tilbage til førerhuset."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "Lasten har en destination, en vægt og dokumenter."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "Lasten gør spørgsmålet konkret."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Før den første bjergkurve skal nogen beslutte, hvordan den skal køre, hvor den skal stoppe, og hvor den kan skifte ejer."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "Rejsen begynder med disse praktiske beslutninger."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Vozidlo na odklízení sněhu dává této politice fyzickou podobu. Jeho radlice tlačí materiál pryč z vozovky, ale jeden vyčištěný úsek je jen část trasy. Řidiči jsou stále závislí na viditelnosti, dostupných službách a rozhodnutích, která dělají na silnici. Další sněžení se stává zkouškou. Udržení této brány v provozu vyžaduje opakující se práci, vybavení a lidi schopné pracovat i v chladných měsících. Oznámení vytváří úkol, který musí být proveden v terénu.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "Vozidlo na odklízení sněhu dává této politice fyzickou podobu."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Jeho radlice tlačí materiál pryč z vozovky, ale jeden vyčištěný úsek je jen část trasy."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Řidiči jsou stále závislí na viditelnosti, dostupných službách a rozhodnutích, která dělají na silnici."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "Další sněžení se stává zkouškou."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Udržení této brány v provozu vyžaduje opakující se práci, vybavení a lidi schopné pracovat i v chladných měsících."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Oznámení vytváří úkol, který musí být proveden v terénu."
+    ]
+  ]
+}

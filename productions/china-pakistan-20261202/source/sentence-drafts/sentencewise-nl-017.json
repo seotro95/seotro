@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Een rivier bezet de bodem van de vallei. Steile hellingen bezetten de zijkanten. De weg moet een positie tussen hen vinden. Vanuit een hoog gezichtspunt kan het lijken op een dunne kras langs de rots. Op wegniveau is die scratch een reeks beslissingen over bochten, bruggen, steunconstructies en drainage. Verplaats het weg van de rivier en je moet misschien in de helling snijden. Verplaats het naar de rivier en je kunt het blootstellen aan erosie. Elke keuze verandert het werk dat nodig is om dezelfde strook bestrating te ondersteunen.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Een rivier bezet de bodem van de vallei."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Steile hellingen bezetten de zijkanten."
+    ],
+    [
+      "The road must find a position between them.",
+      "De weg moet een positie tussen hen vinden."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Vanuit een hoog gezichtspunt kan het lijken op een dunne kras langs de rots."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "Op wegniveau is die scratch een reeks beslissingen over bochten, bruggen, steunconstructies en drainage."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Verplaats het weg van de rivier en je moet misschien in de helling snijden."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Verplaats het naar de rivier en je kunt het blootstellen aan erosie."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Elke keuze verandert het werk dat nodig is om dezelfde strook bestrating te ondersteunen."
+    ]
+  ]
+}

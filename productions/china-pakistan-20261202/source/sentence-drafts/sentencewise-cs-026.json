@@ -1,0 +1,35 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Následujte náš ilustrativní kontejner do zabezpečeného nákladního dvora. Pracovník kontroluje náklad podle jeho dokumentace, zatímco další vozidlo čeká mimo manipulační prostor. Zásilka může vyžadovat skladování, jiný přívěs nebo zajištění další etapy. Jsou to příležitosti pro služby a pracovní místa, ale také spotřebovávají čas a peníze. Spolehlivé nádraží, komunikace, palivo a energie pomáhají silnici fungovat jako součást komerčního systému. Zpevněné spojení se stává užitečnějším, když podpůrné služby mohou držet krok s pohyby, které přitahuje.",
+  "source_sha256": "f4809ed927d2bd4eeae36b572ff32367ec2ccf6c6b67ce0c8a389b89d0a2656f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow our illustrative container into a secure freight yard.",
+      "Následujte náš ilustrativní kontejner do zabezpečeného nákladního dvora."
+    ],
+    [
+      "A worker checks the load against its paperwork while another vehicle waits outside the handling area.",
+      "Pracovník kontroluje náklad podle jeho dokumentace, zatímco další vozidlo čeká mimo manipulační prostor."
+    ],
+    [
+      "The shipment may need storage, a different trailer, or arrangements for its next stage.",
+      "Zásilka může vyžadovat skladování, jiný přívěs nebo zajištění další etapy."
+    ],
+    [
+      "These are opportunities for services and jobs, but they also consume time and money.",
+      "Jsou to příležitosti pro služby a pracovní místa, ale také spotřebovávají čas a peníze."
+    ],
+    [
+      "Reliable yards, communications, fuel, and power help the road function as part of a commercial system.",
+      "Spolehlivé nádraží, komunikace, palivo a energie pomáhají silnici fungovat jako součást komerčního systému."
+    ],
+    [
+      "A paved connection becomes more useful when the supporting services can keep pace with the movements it attracts.",
+      "Zpevněné spojení se stává užitečnějším, když podpůrné služby mohou držet krok s pohyby, které přitahuje."
+    ]
+  ]
+}

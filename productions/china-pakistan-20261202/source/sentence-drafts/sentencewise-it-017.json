@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Un fiume occupa il fondo della valle. Ripidi pendii occupano i suoi lati. La strada deve trovare una posizione tra di loro. Da un punto di vista alto, può sembrare un sottile graffio lungo la roccia. A livello stradale, questo graffio è una sequenza di decisioni su curve, ponti, strutture di sostegno e drenaggio. Spostarlo lontano dal fiume e si potrebbe dover tagliare nel pendio. Spostarlo verso il fiume e si può esporlo all'erosione. Ogni scelta cambia il lavoro necessario per sostenere la stessa striscia di pavimentazione.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "Un fiume occupa il fondo della valle."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Ripidi pendii occupano i suoi lati."
+    ],
+    [
+      "The road must find a position between them.",
+      "La strada deve trovare una posizione tra di loro."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Da un punto di vista alto, può sembrare un sottile graffio lungo la roccia."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "A livello stradale, questo graffio è una sequenza di decisioni su curve, ponti, strutture di sostegno e drenaggio."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Spostarlo lontano dal fiume e si potrebbe dover tagliare nel pendio."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Spostarlo verso il fiume e si può esporlo all'erosione."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Ogni scelta cambia il lavoro necessario per sostenere la stessa striscia di pavimentazione."
+    ]
+  ]
+}

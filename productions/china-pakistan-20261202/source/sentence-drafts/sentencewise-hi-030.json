@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "जब एक जहाज समुद्र में पहुंचता है तो उसे डुबो दिया जाता है। एक लिफ्ट इसे एक प्रतीक्षारत ट्रेलर पर रखती है। ट्रक क्रेन पर अपनी यात्रा को समाप्त करने के बजाय बंदरगाह कनेक्शन के लिए जाता है। ग्वदर की पूर्वी खाड़ी एक्सप्रेसवे, जून दो हजार बीस-दो में उद्घाटन किया गया एक उन्नीस किलोमीटर का लिंक, बंदरगाह और मुक्त क्षेत्र को तटीय राजमार्ग नेटवर्क की ओर जोड़ता है। यह एक व्यावहारिक प्रश्न का समाधान करता है: माल बंदरगाह और इसके परे सड़कों के बीच कैसे जाता है? यहां तक कि एक लंबा अंतरराष्ट्रीय गलियारा भी अपने अंतिम स्थानीय कनेक्शन की गुणवत्ता पर निर्भर कर सकता है।",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "जब एक जहाज समुद्र में पहुंचता है तो उसे डुबो दिया जाता है।"
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "एक लिफ्ट इसे एक प्रतीक्षारत ट्रेलर पर रखती है।"
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "ट्रक क्रेन पर अपनी यात्रा को समाप्त करने के बजाय बंदरगाह कनेक्शन के लिए जाता है।"
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "ग्वदर की पूर्वी खाड़ी एक्सप्रेसवे, जून दो हजार बीस-दो में उद्घाटन किया गया एक उन्नीस किलोमीटर का लिंक, बंदरगाह और मुक्त क्षेत्र को तटीय राजमार्ग नेटवर्क की ओर जोड़ता है।"
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "यह एक व्यावहारिक प्रश्न का समाधान करता है: माल बंदरगाह और इसके परे सड़कों के बीच कैसे जाता है?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "यहां तक कि एक लंबा अंतरराष्ट्रीय गलियारा भी अपने अंतिम स्थानीय कनेक्शन की गुणवत्ता पर निर्भर कर सकता है।"
+    ]
+  ]
+}

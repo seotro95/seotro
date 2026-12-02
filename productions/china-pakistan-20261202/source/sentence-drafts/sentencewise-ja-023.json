@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "橋梁とトンネルもアライメントの異なる部分を解く。 １つはギャップを横切り，もう１つは障壁を通過する。 これらの間には，より短い開口部が周辺道路に安全に接続されなければならない。 すべての単語が次の単語と まさに正しい場所で 出会う文を作ろう 欠けたリンクは意味を破壊する。 貨物路線においては，欠けている接続が旅を中断させる。 そのため，復元の成功は，掘削した岩石の全長や舗装した路面の長さ以上に重要である。",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "橋梁とトンネルもアライメントの異なる部分を解く。"
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "１つはギャップを横切り，もう１つは障壁を通過する。"
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "これらの間には，より短い開口部が周辺道路に安全に接続されなければならない。"
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "すべての単語が次の単語と まさに正しい場所で 出会う文を作ろう"
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "欠けたリンクは意味を破壊する。"
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "貨物路線においては，欠けている接続が旅を中断させる。"
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "そのため，復元の成功は，掘削した岩石の全長や舗装した路面の長さ以上に重要である。"
+    ]
+  ]
+}

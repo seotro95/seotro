@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Stel je een dispatcher voor die twee actuele aanbiedingen vergelijkt. Eén route heeft een langere afstand maar een voorspelbare verbinding. Een andere lijkt korter, maar omvat onzeker wachten op een overstappunt. De goedkopere keuze op papier kan duur worden als de lading zijn volgende vertrek mist. Opslag, extra handling en vertragingen in de ontvangende fabriek kunnen het resultaat veranderen. Dit voorbeeld berekent geen universele prijs voor de corridor. Het legt uit welke vragen een eerlijke vergelijking moet stellen voordat een route als de voor de hand liggende winnaar wordt uitgeroepen.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Stel je een dispatcher voor die twee actuele aanbiedingen vergelijkt."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Eén route heeft een langere afstand maar een voorspelbare verbinding."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Een andere lijkt korter, maar omvat onzeker wachten op een overstappunt."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "De goedkopere keuze op papier kan duur worden als de lading zijn volgende vertrek mist."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Opslag, extra handling en vertragingen in de ontvangende fabriek kunnen het resultaat veranderen."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Dit voorbeeld berekent geen universele prijs voor de corridor."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Het legt uit welke vragen een eerlijke vergelijking moet stellen voordat een route als de voor de hand liggende winnaar wordt uitgeroepen."
+    ]
+  ]
+}

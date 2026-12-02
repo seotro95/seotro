@@ -1,0 +1,43 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "En flod optager bunden af dalen. Stejle skråninger optager dens sider. Vejen skal finde en position imellem dem. Fra et højt udsigtspunkt kan det se ud som en tynd ridse langs klippen. På vejniveau er denne ridse en række beslutninger om sving, broer, støttekonstruktioner og dræning. Flyt den væk fra floden, og du kan blive nødt til at skære ind i skråningen. Flyt den mod floden, og du kan udsætte den for erosion. Hvert valg ændrer det arbejde, der kræves for at understøtte den samme strimmel af belægning.",
+  "source_sha256": "b8ea481be41ed5e6abc5f0b7581f7eb5e153b2db2caa1c73fa5b58504f6c9e52",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A river occupies the bottom of the valley.",
+      "En flod optager bunden af dalen."
+    ],
+    [
+      "Steep slopes occupy its sides.",
+      "Stejle skråninger optager dens sider."
+    ],
+    [
+      "The road must find a position between them.",
+      "Vejen skal finde en position imellem dem."
+    ],
+    [
+      "From a high viewpoint, it may appear to be a thin scratch along the rock.",
+      "Fra et højt udsigtspunkt kan det se ud som en tynd ridse langs klippen."
+    ],
+    [
+      "At road level, that scratch is a sequence of decisions about bends, bridges, retaining structures, and drainage.",
+      "På vejniveau er denne ridse en række beslutninger om sving, broer, støttekonstruktioner og dræning."
+    ],
+    [
+      "Move it away from the river and you may have to cut into the slope.",
+      "Flyt den væk fra floden, og du kan blive nødt til at skære ind i skråningen."
+    ],
+    [
+      "Move it towards the river and you may expose it to erosion.",
+      "Flyt den mod floden, og du kan udsætte den for erosion."
+    ],
+    [
+      "Each choice changes the work needed to support the same strip of pavement.",
+      "Hvert valg ændrer det arbejde, der kræves for at understøtte den samme strimmel af belægning."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Teď se podívejte nahoru. Volná skála může dosáhnout trasy shora, zatímco řeka může zaútočit na její podporu zespodu. Inženýři studují terén, volí zarovnání a používají ochranná opatření vhodná pro konkrétní lokality. Údržbářské posádky kontrolují, čistí a opravují. Řidič vnímá výsledek jako silnici, která je otevřená, zúžená nebo dočasně nedostupná. Zákazník přepravní společnosti to vnímá jako dodávku, která dorazí včas nebo potřebuje nový plán. Geologické procesy se stávají součástí komerčního harmonogramu prostřednictvím velmi přímého řetězce důsledků.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Teď se podívejte nahoru."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Volná skála může dosáhnout trasy shora, zatímco řeka může zaútočit na její podporu zespodu."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Inženýři studují terén, volí zarovnání a používají ochranná opatření vhodná pro konkrétní lokality."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Údržbářské posádky kontrolují, čistí a opravují."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "Řidič vnímá výsledek jako silnici, která je otevřená, zúžená nebo dočasně nedostupná."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Zákazník přepravní společnosti to vnímá jako dodávku, která dorazí včas nebo potřebuje nový plán."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Geologické procesy se stávají součástí komerčního harmonogramu prostřednictvím velmi přímého řetězce důsledků."
+    ]
+  ]
+}

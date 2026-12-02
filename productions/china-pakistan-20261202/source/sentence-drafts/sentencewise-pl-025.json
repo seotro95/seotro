@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Na równinach skala wizualna zmienia się. Szersze drogi i bliższe osiedla tworzą więcej połączeń towarowych. Jednym z zakończonych projektów korytarza jest autostrada Multan-Sukkur, wymieniona na trzysta dziewięćdziesiąt dwa kilometry. Kolejnym jest udoskonalenie Havelian-Thakot dalej na północ. Są to różne połączenia w ramach większej sieci. Nie sprawiają, żeby każda przesyłka podążała jedną identyczną trasą. Trasa wybrana dla ładunku zależy od jego punktu wyjścia, miejsca przeznaczenia, dostępnych połączeń i warunków, które obowiązują podczas jego podróży.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "Na równinach skala wizualna zmienia się."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Szersze drogi i bliższe osiedla tworzą więcej połączeń towarowych."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Jednym z zakończonych projektów korytarza jest autostrada Multan-Sukkur, wymieniona na trzysta dziewięćdziesiąt dwa kilometry."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Kolejnym jest udoskonalenie Havelian-Thakot dalej na północ."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Są to różne połączenia w ramach większej sieci."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Nie sprawiają, żeby każda przesyłka podążała jedną identyczną trasą."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Trasa wybrana dla ładunku zależy od jego punktu wyjścia, miejsca przeznaczenia, dostępnych połączeń i warunków, które obowiązują podczas jego podróży."
+    ]
+  ]
+}

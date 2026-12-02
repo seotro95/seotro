@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Kiinan itärannikolla on laajoja satamia. Sen läntiset alueet kohtaavat erilaisen maantieteelliset olosuhteet. Kashgarista lähtevän lähetyksen on saavutettava meriportti tai muu maaverkosto kohti sen asiakasta. Gwadar tarjoaa mahdollisen suunnan Pakistanin Arabianmeren rannikolla. Mutta seuraa linjaa etelään. Se ylittää rajan, kiipeää korkean solan, kiertää kapeita laaksoja, kulkee Pakistanin läpi ja saapuu satamaan. Jokainen muutos tuo mukanaan uuden toimintaongelman.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "Kiinan itärannikolla on laajoja satamia."
+    ],
+    [
+      "Its western regions face different geography.",
+      "Sen läntiset alueet kohtaavat erilaisen maantieteelliset olosuhteet."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "Kashgarista lähtevän lähetyksen on saavutettava meriportti tai muu maaverkosto kohti sen asiakasta."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar tarjoaa mahdollisen suunnan Pakistanin Arabianmeren rannikolla."
+    ],
+    [
+      "But follow the line south.",
+      "Mutta seuraa linjaa etelään."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Se ylittää rajan, kiipeää korkean solan, kiertää kapeita laaksoja, kulkee Pakistanin läpi ja saapuu satamaan."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Jokainen muutos tuo mukanaan uuden toimintaongelman."
+    ]
+  ]
+}

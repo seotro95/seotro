@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "A autoridade portuária de Gwadar lista três amarrações multiúso ao longo de um cais de cerca de seiscentos metros de comprimento. Imagine um navio se aproximando do Mar da Arábia. Ele precisa de um canal adequado, água suficiente abaixo dele, e espaço para virar e atracar. Sua carga então precisa de manuseio e transporte posterior. A costa fornece uma posição. O serviço deve ser construído, através de equipamentos e pessoas coordenando os movimentos de embarcações reais e suas cargas.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "A autoridade portuária de Gwadar lista três amarrações multiúso ao longo de um cais de cerca de seiscentos metros de comprimento."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Imagine um navio se aproximando do Mar da Arábia."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Ele precisa de um canal adequado, água suficiente abaixo dele, e espaço para virar e atracar."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "Sua carga então precisa de manuseio e transporte posterior."
+    ],
+    [
+      "The coastline supplies a position.",
+      "A costa fornece uma posição."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "O serviço deve ser construído, através de equipamentos e pessoas coordenando os movimentos de embarcações reais e suas cargas."
+    ]
+  ]
+}

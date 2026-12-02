@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "コンテナが陸地に到達するまで追跡する。 エレベーターで待ち合わせトレーラーに乗せる トラックはクレーンで終了するのではなく，港湾接続に向かう。 Ｇｗａｄａｒの東湾高速道路は，２００２年６月に開通した１９ｋｍのリンクで，港と自由地域を海岸高速道路ネットワークに接続している。 港湾と道路の間で貨物がどのように移動するかという実用的な問題に取り組んでいる。 長い国際回廊であっても，その最終的な地域接続の質に依存する。",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "コンテナが陸地に到達するまで追跡する。"
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "エレベーターで待ち合わせトレーラーに乗せる"
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "トラックはクレーンで終了するのではなく，港湾接続に向かう。"
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "Ｇｗａｄａｒの東湾高速道路は，２００２年６月に開通した１９ｋｍのリンクで，港と自由地域を海岸高速道路ネットワークに接続している。"
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "港湾と道路の間で貨物がどのように移動するかという実用的な問題に取り組んでいる。"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "長い国際回廊であっても，その最終的な地域接続の質に依存する。"
+    ]
+  ]
+}

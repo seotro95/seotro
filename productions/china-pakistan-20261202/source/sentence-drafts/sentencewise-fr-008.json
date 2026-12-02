@@ -1,0 +1,35 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "C'est pourquoi une comparaison dramatique entre deux distances peut être trompeuse. Les chiffres calculés à partir de différents points de départ, de différentes cargaisons ou d'un pipeline imaginaire ne décrivent pas le même voyage. Nous pouvons établir la géographie et inspecter les liens complétés. Une économie universelle pour chaque expédition nécessiterait beaucoup plus de preuves. La question utile est plus étroite et plus intéressante: quels mouvements cette connexion peut-elle bien servir? Pour le savoir, notre expédition quitte la carte et entre dans le premier paysage de travail, où les routes se croisent déjà.",
+  "source_sha256": "d1c9122367fa904ab5f1ef051782bc4f480f388d6afe780d1dca3fa3d6e39716",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "This is why a dramatic comparison between two distances can mislead.",
+      "C'est pourquoi une comparaison dramatique entre deux distances peut être trompeuse."
+    ],
+    [
+      "Numbers calculated from different starting points, different cargoes, or an imagined pipeline do not describe the same journey.",
+      "Les chiffres calculés à partir de différents points de départ, de différentes cargaisons ou d'un pipeline imaginaire ne décrivent pas le même voyage."
+    ],
+    [
+      "We can establish the geography and inspect completed links.",
+      "Nous pouvons établir la géographie et inspecter les liens complétés."
+    ],
+    [
+      "A universal saving for every shipment would require much more evidence.",
+      "Une économie universelle pour chaque expédition nécessiterait beaucoup plus de preuves."
+    ],
+    [
+      "The useful question is narrower and more interesting: which movements can this connection serve well?",
+      "La question utile est plus étroite et plus intéressante: quels mouvements cette connexion peut-elle bien servir?"
+    ],
+    [
+      "To find out, our shipment leaves the map and enters the first working landscape, where roads already meet other roads.",
+      "Pour le savoir, notre expédition quitte la carte et entre dans le premier paysage de travail, où les routes se croisent déjà."
+    ]
+  ]
+}

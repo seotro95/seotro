@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Imagine o motorista verificando a mesma fixação no final de um longo dia. A grande rota tornou-se decisões comuns: onde parar, quem contatar e quando prosseguir. Mais ao sul, outro trabalhador prepara um cais ou verifica um movimento de contêineres. Suas tarefas devem se encontrar. Confiabilidade é construída através da repetição. Isso é o que uma cerimônia de abertura pode começar, mas não pode terminar: tornar uma jornada difícil confiável o suficiente para que estranhos possam organizar seu trabalho em torno dela.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Imagine o motorista verificando a mesma fixação no final de um longo dia."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "A grande rota tornou-se decisões comuns: onde parar, quem contatar e quando prosseguir."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Mais ao sul, outro trabalhador prepara um cais ou verifica um movimento de contêineres."
+    ],
+    [
+      "Their tasks must meet.",
+      "Suas tarefas devem se encontrar."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "Confiabilidade é construída através da repetição."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "Isso é o que uma cerimônia de abertura pode começar, mas não pode terminar: tornar uma jornada difícil confiável o suficiente para que estranhos possam organizar seu trabalho em torno dela."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "두 개의 동일한 컨테이너는 매우 다른 운송 경제를 가질 수 있습니다. 하나는 상대적으로 무게가 적은 귀중한 상품을 운반하며 다른 하나는 무거운 저렴한 제품을 보관합니다. 그들의 소유자는 같은 도시에서 다른 경로를 선택할 수 있습니다. 부하가 답을 바꿉니다. 마감일, 반품 하중 또는 새로운 목적지는 계산을 다시 변경합니다. 유용한 복도는 고객을 반복적으로 유치합니다. 성공은 여행을 완료하는 하나의 차량보다는 구입할 가치가있는 완전한 서비스를 찾는 충분한 기업을 의미합니다.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "두 개의 동일한 컨테이너는 매우 다른 운송 경제를 가질 수 있습니다."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "하나는 상대적으로 무게가 적은 귀중한 상품을 운반하며 다른 하나는 무거운 저렴한 제품을 보관합니다."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "그들의 소유자는 같은 도시에서 다른 경로를 선택할 수 있습니다."
+    ],
+    [
+      "The load changes the answer.",
+      "부하가 답을 바꿉니다."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "마감일, 반품 하중 또는 새로운 목적지는 계산을 다시 변경합니다."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "유용한 복도는 고객을 반복적으로 유치합니다."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "성공은 여행을 완료하는 하나의 차량보다는 구입할 가치가있는 완전한 서비스를 찾는 충분한 기업을 의미합니다."
+    ]
+  ]
+}

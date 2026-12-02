@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "En snerydningsbil giver forsikringen en fysisk form. Dens kniv skubber materiale væk fra kørebanen, men en ryddet sektion er kun en del af ruten. Chauffører er stadig afhængige af udsyn, tilgængelige tjenester og beslutninger, der træffes på vejen. Det næste snefald bliver testen. At holde denne port tilgængelig kræver tilbagevendende arbejde, udstyr og folk, der er i stand til at operere gennem de kolde måneder. En meddelelse skaber en opgave, der skal udføres på stedet.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "En snerydningsbil giver forsikringen en fysisk form."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Dens kniv skubber materiale væk fra kørebanen, men en ryddet sektion er kun en del af ruten."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Chauffører er stadig afhængige af udsyn, tilgængelige tjenester og beslutninger, der træffes på vejen."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "Det næste snefald bliver testen."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "At holde denne port tilgængelig kræver tilbagevendende arbejde, udstyr og folk, der er i stand til at operere gennem de kolde måneder."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "En meddelelse skaber en opgave, der skal udføres på stedet."
+    ]
+  ]
+}

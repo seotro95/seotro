@@ -1,0 +1,39 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "증거는 중요한 도로 연결, 아타바드의 복원된 통로, 완성된 복도 프로젝트, 그리고 실제 시설을 갖춘 항구를 지지한다. 또한 왜 거리만으로는 해상 무역을 보편적으로 대체할 수 없는지를 보여준다. 상업적 성공은 지속적인 서비스와 반복적인 수요를 통해 입증되어야 합니다. 트럭이 터널을 벗어나자 청록색 호수가 도로 옆으로 돌아옵니다. 엔지니어링은 또 다른 여행을 가능하게 만들었습니다. 가장 강력한 남은 질문은 간단합니다. 어떤 여행이 이러한 연결을 유지할 가치가 있게 할까요?",
+  "source_sha256": "b1e9b5cc57e79a62d7e74a24d206cc6ae4de05886b6084330a0ae71bf7a0b66a",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The evidence supports an important road connection, a restored passage at Attabad, completed corridor projects, and a port with real facilities.",
+      "증거는 중요한 도로 연결, 아타바드의 복원된 통로, 완성된 복도 프로젝트, 그리고 실제 시설을 갖춘 항구를 지지한다."
+    ],
+    [
+      "It also shows why distance alone cannot establish a universal replacement for maritime trade.",
+      "또한 왜 거리만으로는 해상 무역을 보편적으로 대체할 수 없는지를 보여준다."
+    ],
+    [
+      "Commercial success must be demonstrated through continuing service and repeat demand.",
+      "상업적 성공은 지속적인 서비스와 반복적인 수요를 통해 입증되어야 합니다."
+    ],
+    [
+      "As the truck leaves the tunnel, the turquoise lake returns beside the road.",
+      "트럭이 터널을 벗어나자 청록색 호수가 도로 옆으로 돌아옵니다."
+    ],
+    [
+      "Engineering has made another journey possible.",
+      "엔지니어링은 또 다른 여행을 가능하게 만들었습니다."
+    ],
+    [
+      "The strongest remaining question is simple.",
+      "가장 강력한 남은 질문은 간단합니다."
+    ],
+    [
+      "Which journeys will make this connection worth keeping open?",
+      "어떤 여행이 이러한 연결을 유지할 가치가 있게 할까요?"
+    ]
+  ]
+}

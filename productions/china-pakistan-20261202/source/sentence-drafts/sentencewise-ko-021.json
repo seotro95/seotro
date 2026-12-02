@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "9월 2천 15, 24 킬로미터의 재정렬 도로는 다섯 개의 터널을 포함하여 아타바드 연결을 복원했다. 호수는 남아있다. 도로는 다른 방법을 찾았다. 엔지니어들은 재해에 의해 변화된 계곡 옆의 산악지대를 통과하는 새로운 정렬에 교통을 배치했습니다. 이러한 구분은 이러한 성과를 설명해 줍니다: 이제 존재하는 풍경에 연결을 적응시키는 것입니다. 주요 교통 복도는 재건축 뿐만 아니라 새로운 건설을 통해 성장합니다.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "9월 2천 15, 24 킬로미터의 재정렬 도로는 다섯 개의 터널을 포함하여 아타바드 연결을 복원했다."
+    ],
+    [
+      "The lake remained.",
+      "호수는 남아있다."
+    ],
+    [
+      "The road found another way.",
+      "도로는 다른 방법을 찾았다."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "엔지니어들은 재해에 의해 변화된 계곡 옆의 산악지대를 통과하는 새로운 정렬에 교통을 배치했습니다."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "이러한 구분은 이러한 성과를 설명해 줍니다: 이제 존재하는 풍경에 연결을 적응시키는 것입니다."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "주요 교통 복도는 재건축 뿐만 아니라 새로운 건설을 통해 성장합니다."
+    ]
+  ]
+}

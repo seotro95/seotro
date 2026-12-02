@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "एक कंटेनर जहाज हजारों स्टील के बक्से ले जाता है। एक ही माल को सड़क से ले जाएं और यह अलग-अलग यात्राओं की एक विशाल संख्या बन जाता है। समुद्र में, व्यस्त मार्गों को भी संकीर्ण मार्गों का सामना करना पड़ता है। मलेशियाई प्रायद्वीप और सुमात्रा के बीच, मलक्का की खाड़ी भारतीय और प्रशांत महासागरों को जोड़ती है। इसकी स्थिति मध्य पूर्व और पूर्वी एशिया के बीच व्यापार के लिए महत्वपूर्ण है। इस बाधा के वैश्विक परिणाम हैं। वैकल्पिक मार्गों को उपलब्ध रखना दूरी के साथ-साथ लचीलापन के प्रश्नों को भी उठाता है।",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "एक कंटेनर जहाज हजारों स्टील के बक्से ले जाता है।"
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "एक ही माल को सड़क से ले जाएं और यह अलग-अलग यात्राओं की एक विशाल संख्या बन जाता है।"
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "समुद्र में, व्यस्त मार्गों को भी संकीर्ण मार्गों का सामना करना पड़ता है।"
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "मलेशियाई प्रायद्वीप और सुमात्रा के बीच, मलक्का की खाड़ी भारतीय और प्रशांत महासागरों को जोड़ती है।"
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "इसकी स्थिति मध्य पूर्व और पूर्वी एशिया के बीच व्यापार के लिए महत्वपूर्ण है।"
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "इस बाधा के वैश्विक परिणाम हैं।"
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "वैकल्पिक मार्गों को उपलब्ध रखना दूरी के साथ-साथ लचीलापन के प्रश्नों को भी उठाता है।"
+    ]
+  ]
+}

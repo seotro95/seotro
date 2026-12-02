@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Ett containerfartyg transporterar tusentals stållådor. Flytta samma last på väg och det blir ett enormt antal separata resor. Till sjöss möter trafikerade rutter också smala passager. Mellan den malaysiska halvön och Sumatra förbinder Malackasundet Indiska oceanen och Stilla havet. Dess läge är viktigt för handeln mellan Mellanöstern och Ostasien. Flaskhalsen har globala konsekvenser. Att hålla alternativa rutter tillgängliga väcker frågor om såväl motståndskraft som avstånd.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Ett containerfartyg transporterar tusentals stållådor."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Flytta samma last på väg och det blir ett enormt antal separata resor."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "Till sjöss möter trafikerade rutter också smala passager."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Mellan den malaysiska halvön och Sumatra förbinder Malackasundet Indiska oceanen och Stilla havet."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Dess läge är viktigt för handeln mellan Mellanöstern och Ostasien."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Flaskhalsen har globala konsekvenser."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Att hålla alternativa rutter tillgängliga väcker frågor om såväl motståndskraft som avstånd."
+    ]
+  ]
+}

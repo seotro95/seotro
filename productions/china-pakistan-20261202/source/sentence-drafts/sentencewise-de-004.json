@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Die Katastrophe zerstörte auch Häuser und störte Gemeinschaften, deren Leben hier lange vor den neuesten Handelsplänen war. Die spätere Beliebtheit des Sees bei den Besuchern macht diesen Verlust nicht aus. Seine Küste bietet nun einen außergewöhnlichen Blick auf eine praktische technische Antwort: Die alte Strecke verschwindet, während der Ersatz seine Linie durch massives Gestein hält. Diese erfolgreiche Reparatur wird dokumentiert. Es beweist nicht, dass jede zukünftige Blockade gleichermaßen überschaubar sein wird. Um zu verstehen, warum jemand diese Schwierigkeiten akzeptiert, müssen wir für einen Moment die Berge verlassen und auf das Meer schauen.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+      "Die Katastrophe zerstörte auch Häuser und störte Gemeinschaften, deren Leben hier lange vor den neuesten Handelsplänen war."
+    ],
+    [
+      "The lake's later popularity with visitors does not erase that loss.",
+      "Die spätere Beliebtheit des Sees bei den Besuchern macht diesen Verlust nicht aus."
+    ],
+    [
+      "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+      "Seine Küste bietet nun einen außergewöhnlichen Blick auf eine praktische technische Antwort: Die alte Strecke verschwindet, während der Ersatz seine Linie durch massives Gestein hält."
+    ],
+    [
+      "That successful repair is documented.",
+      "Diese erfolgreiche Reparatur wird dokumentiert."
+    ],
+    [
+      "It does not prove that every future blockage will be equally manageable.",
+      "Es beweist nicht, dass jede zukünftige Blockade gleichermaßen überschaubar sein wird."
+    ],
+    [
+      "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+      "Um zu verstehen, warum jemand diese Schwierigkeiten akzeptiert, müssen wir für einen Moment die Berge verlassen und auf das Meer schauen."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Ahora ponga un pedido real dentro de ese contenedor. Tal vez el cliente necesita piezas fabricadas para una semana en particular. La pregunta relevante se convierte en el costo completo entregado: transporte, manejo, papeleo, almacenamiento, seguro y las consecuencias de la demora. La distancia es una entrada en ese cálculo. La fiabilidad puede cambiar la respuesta. Una ruta puede ser valiosa para algunos envíos chinos occidentales sin convertirse en la mejor opción para las mercancías hechas junto a un puerto chino oriental. La fábrica de partida y el cliente receptor pertenecen al mismo cuadro que la carretera.",
+  "source_sha256": "3b1ace671b556e8dea7f97d87ad69276991d25ce0758a49f1c9c404f922e971c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now put an actual order inside that container.",
+      "Ahora ponga un pedido real dentro de ese contenedor."
+    ],
+    [
+      "Perhaps the customer needs manufactured parts by a particular week.",
+      "Tal vez el cliente necesita piezas fabricadas para una semana en particular."
+    ],
+    [
+      "The relevant question becomes the complete delivered cost: transport, handling, paperwork, storage, insurance, and the consequences of delay.",
+      "La pregunta relevante se convierte en el costo completo entregado: transporte, manejo, papeleo, almacenamiento, seguro y las consecuencias de la demora."
+    ],
+    [
+      "Distance is one entry in that calculation.",
+      "La distancia es una entrada en ese cálculo."
+    ],
+    [
+      "Reliability may change the answer.",
+      "La fiabilidad puede cambiar la respuesta."
+    ],
+    [
+      "A route can be valuable for some western Chinese shipments without becoming the best choice for goods made beside an eastern Chinese port.",
+      "Una ruta puede ser valiosa para algunos envíos chinos occidentales sin convertirse en la mejor opción para las mercancías hechas junto a un puerto chino oriental."
+    ],
+    [
+      "The starting factory and the receiving customer belong in the same picture as the road.",
+      "La fábrica de partida y el cliente receptor pertenecen al mismo cuadro que la carretera."
+    ]
+  ]
+}

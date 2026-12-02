@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Katastrofa zniszczyła również domy i zakłóciła społeczności, których życie było tutaj na długo przed najnowszymi planami handlowymi. Późniejsza popularność jeziora wśród turystów nie wymazała tej straty. Jego linia brzegowa oferuje teraz niezwykły widok praktycznej odpowiedzi inżynieryjnej: stara trasa znika, podczas gdy zamiennik utrzymuje swoją linię przez solidną skałę. Udana naprawa jest udokumentowana. Nie dowodzi to, że każdy przyszły blok będzie równie łatwy do opanowania. Żeby zrozumieć, dlaczego ktoś akceptuje te trudności, trzeba na chwilę opuścić góry i spojrzeć na morze.",
+  "source_sha256": "481da7f61c3931af090e80260c167ea76bf3805b649dd152bab095224da0573b",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The disaster also destroyed homes and disrupted communities whose lives were here long before the latest trade plans.",
+      "Katastrofa zniszczyła również domy i zakłóciła społeczności, których życie było tutaj na długo przed najnowszymi planami handlowymi."
+    ],
+    [
+      "The lake's later popularity with visitors does not erase that loss.",
+      "Późniejsza popularność jeziora wśród turystów nie wymazała tej straty."
+    ],
+    [
+      "Its shoreline now offers an extraordinary view of a practical engineering response: the old route disappears, while the replacement holds its line through solid rock.",
+      "Jego linia brzegowa oferuje teraz niezwykły widok praktycznej odpowiedzi inżynieryjnej: stara trasa znika, podczas gdy zamiennik utrzymuje swoją linię przez solidną skałę."
+    ],
+    [
+      "That successful repair is documented.",
+      "Udana naprawa jest udokumentowana."
+    ],
+    [
+      "It does not prove that every future blockage will be equally manageable.",
+      "Nie dowodzi to, że każdy przyszły blok będzie równie łatwy do opanowania."
+    ],
+    [
+      "To understand why anyone accepts these difficulties, we have to leave the mountains for a moment and look at the sea.",
+      "Żeby zrozumieć, dlaczego ktoś akceptuje te trudności, trzeba na chwilę opuścić góry i spojrzeć na morze."
+    ]
+  ]
+}

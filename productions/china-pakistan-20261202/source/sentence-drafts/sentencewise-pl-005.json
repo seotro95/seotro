@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Statek kontenerowy przewozi tysiące stalowych skrzynek. Przenieść ten sam ładunek drogą lądową i staje się ogromna liczba oddzielnych podróży. Na morzu ruchliwe trasy napotykają również wąskie przejścia. Między Półwyspem Malajskim a Sumatrą znajduje się Cieśnina Malakka, która łączy Ocean Indyjski z Oceanem Spokojnym. Jego położenie ma znaczenie dla handlu między Bliskim Wschodem a Azją Wschodnią. Wąskie gardło ma globalne konsekwencje. Utrzymywanie dostępności alternatywnych tras rodzi pytania dotyczące odporności, a także odległości.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Statek kontenerowy przewozi tysiące stalowych skrzynek."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Przenieść ten sam ładunek drogą lądową i staje się ogromna liczba oddzielnych podróży."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "Na morzu ruchliwe trasy napotykają również wąskie przejścia."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Między Półwyspem Malajskim a Sumatrą znajduje się Cieśnina Malakka, która łączy Ocean Indyjski z Oceanem Spokojnym."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Jego położenie ma znaczenie dla handlu między Bliskim Wschodem a Azją Wschodnią."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Wąskie gardło ma globalne konsekwencje."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Utrzymywanie dostępności alternatywnych tras rodzi pytania dotyczące odporności, a także odległości."
+    ]
+  ]
+}

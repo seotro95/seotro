@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "歴史的な比較は実践的な教訓を残している。 ゲートウェイに到達することは，次の段階が機能する場合にのみ有用である。 近代的なトラックは，車軸荷重から燃料供給まで，トレーラバンにはなかった要求をもたらした。 近代的なルートが古代のルートを単純に繰り返すと仮定せずに，これらの要求を満たすことができる。 地面は自分の選択を強制する。 前方はクンジェラブに向かって地形が高くなっている。 私たちの貨物は、ルーチン停止がより多くの準備を必要とする交差点に近づいています。 そして、運行方針の変更は、全ての旅行のスケジュールを変更することができる。",
+  "source_sha256": "b75793093a5e823a051d8e6ca048dc128ae65114ccea293a565f5b6b0dada940",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "The historical comparison leaves a practical lesson.",
+      "歴史的な比較は実践的な教訓を残している。"
+    ],
+    [
+      "Reaching a gateway is useful only if the next stage works.",
+      "ゲートウェイに到達することは，次の段階が機能する場合にのみ有用である。"
+    ],
+    [
+      "A modern truck brings requirements that a caravan never had, from axle loads to fuel supplies.",
+      "近代的なトラックは，車軸荷重から燃料供給まで，トレーラバンにはなかった要求をもたらした。"
+    ],
+    [
+      "We can follow those requirements without assuming that a modern route simply repeats an ancient one.",
+      "近代的なルートが古代のルートを単純に繰り返すと仮定せずに，これらの要求を満たすことができる。"
+    ],
+    [
+      "The ground imposes its own choices.",
+      "地面は自分の選択を強制する。"
+    ],
+    [
+      "Ahead, the terrain rises towards Khunjerab.",
+      "前方はクンジェラブに向かって地形が高くなっている。"
+    ],
+    [
+      "Our cargo is approaching a crossing where a routine stop demands more preparation, and where a change in operating policy can alter the calendar of an entire journey.",
+      "私たちの貨物は、ルーチン停止がより多くの準備を必要とする交差点に近づいています。 そして、運行方針の変更は、全ての旅行のスケジュールを変更することができる。"
+    ]
+  ]
+}

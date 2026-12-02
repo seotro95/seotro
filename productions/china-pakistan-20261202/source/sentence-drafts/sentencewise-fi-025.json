@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Tasangoilla visuaalinen mittakaava muuttuu. Leveämmät tiet ja tiheämmät asutuskeskukset luovat enemmän tavaraliikenteen yhteyksiä. Yksi valmistunut käytävähanke on Multan–Sukkur-moottoritie, jonka pituus on 392 kilometriä. Toinen on Havelian–Thakot-parannus kauempana pohjoisessa. Nämä ovat eri linkkejä suuremman verkoston sisällä. Ne eivät pakota kaikkia lähetyksiä kulkemaan samaa reittiä. Kuorman valitsema reitti riippuu sen lähtöpaikasta, määränpäästä, käytettävissä olevista yhteyksistä ja niistä olosuhteista, jotka koskevat sen matkaa.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "Tasangoilla visuaalinen mittakaava muuttuu."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Leveämmät tiet ja tiheämmät asutuskeskukset luovat enemmän tavaraliikenteen yhteyksiä."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Yksi valmistunut käytävähanke on Multan–Sukkur-moottoritie, jonka pituus on 392 kilometriä."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "Toinen on Havelian–Thakot-parannus kauempana pohjoisessa."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Nämä ovat eri linkkejä suuremman verkoston sisällä."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "Ne eivät pakota kaikkia lähetyksiä kulkemaan samaa reittiä."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Kuorman valitsema reitti riippuu sen lähtöpaikasta, määränpäästä, käytettävissä olevista yhteyksistä ja niistä olosuhteista, jotka koskevat sen matkaa."
+    ]
+  ]
+}

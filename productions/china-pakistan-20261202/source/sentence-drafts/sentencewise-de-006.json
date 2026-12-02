@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Chinas Ostküste verfügt über umfangreiche Seehäfen. Seine westlichen Regionen sehen sich einer anderen Geographie gegenüber. Eine Sendung aus Kashgar muss einen Ozean-Gateway oder ein anderes Landnetz in Richtung seines Kunden erreichen. Gwadar bietet eine mögliche Richtung an Pakistans Küste des Arabischen Meeres. Aber folgen Sie der Linie nach Süden. Er überquert eine Grenze, klettert einen hohen Pass hinauf, durchquert enge Täler, durchquert Pakistan und erreicht einen Hafen. Jede Änderung führt zu einem neuen Betriebsproblem.",
+  "source_sha256": "e884f156fca4db327cf9c5a86722d3d8730a2e64dfa56c6240dcdfe5f2ab0374",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "China's eastern coast has extensive seaports.",
+      "Chinas Ostküste verfügt über umfangreiche Seehäfen."
+    ],
+    [
+      "Its western regions face different geography.",
+      "Seine westlichen Regionen sehen sich einer anderen Geographie gegenüber."
+    ],
+    [
+      "A shipment from Kashgar must reach an ocean gateway or another land network towards its customer.",
+      "Eine Sendung aus Kashgar muss einen Ozean-Gateway oder ein anderes Landnetz in Richtung seines Kunden erreichen."
+    ],
+    [
+      "Gwadar offers a possible direction on Pakistan's Arabian Sea coast.",
+      "Gwadar bietet eine mögliche Richtung an Pakistans Küste des Arabischen Meeres."
+    ],
+    [
+      "But follow the line south.",
+      "Aber folgen Sie der Linie nach Süden."
+    ],
+    [
+      "It crosses a border, climbs a high pass, threads narrow valleys, traverses Pakistan, and reaches a port.",
+      "Er überquert eine Grenze, klettert einen hohen Pass hinauf, durchquert enge Täler, durchquert Pakistan und erreicht einen Hafen."
+    ],
+    [
+      "Each change introduces another operating problem.",
+      "Jede Änderung führt zu einem neuen Betriebsproblem."
+    ]
+  ]
+}

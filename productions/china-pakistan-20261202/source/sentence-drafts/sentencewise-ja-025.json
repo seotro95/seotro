@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "平原では視覚的スケールが変化する。 より広い道路とより近い集落はより多くの貨物連絡を生み出す。 完成した回廊プロジェクトの一つは、392キロメートルにリストされているムルタン・スッカール高速道路である。 もう一つは北にあるハヴェリアン・タコット改良である。 これらはより大きなネットワーク内の異なるリンクである。 彼らは全ての輸送を 同じ経路に従わせない 荷物が選択する経路は，その出発点，目的地，利用可能な接続，および移動時に適用される条件に依存する。",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "平原では視覚的スケールが変化する。"
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "より広い道路とより近い集落はより多くの貨物連絡を生み出す。"
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "完成した回廊プロジェクトの一つは、392キロメートルにリストされているムルタン・スッカール高速道路である。"
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "もう一つは北にあるハヴェリアン・タコット改良である。"
+    ],
+    [
+      "These are different links within a larger network.",
+      "これらはより大きなネットワーク内の異なるリンクである。"
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "彼らは全ての輸送を 同じ経路に従わせない"
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "荷物が選択する経路は，その出発点，目的地，利用可能な接続，および移動時に適用される条件に依存する。"
+    ]
+  ]
+}

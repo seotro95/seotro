@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Imagine un despachador comparando dos ofertas reales. Una ruta tiene una distancia más larga pero una conexión predecible. Otro parece más corto, pero incluye una espera incierta en un punto de transferencia. La opción más barata en el papel puede volverse cara si la carga pierde su próxima salida. El almacenamiento, la manipulación adicional y los retrasos en la fábrica receptora pueden cambiar el resultado. Este ejemplo no calcula un precio universal para el corredor. Explica qué preguntas debe hacer una comparación justa antes de declarar una ruta como la ganadora obvia.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Imagine un despachador comparando dos ofertas reales."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Una ruta tiene una distancia más larga pero una conexión predecible."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Otro parece más corto, pero incluye una espera incierta en un punto de transferencia."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "La opción más barata en el papel puede volverse cara si la carga pierde su próxima salida."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "El almacenamiento, la manipulación adicional y los retrasos en la fábrica receptora pueden cambiar el resultado."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Este ejemplo no calcula un precio universal para el corredor."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Explica qué preguntas debe hacer una comparación justa antes de declarar una ruta como la ganadora obvia."
+    ]
+  ]
+}

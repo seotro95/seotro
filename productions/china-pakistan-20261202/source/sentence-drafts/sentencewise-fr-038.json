@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Alors pourquoi prendre un itinéraire à travers ces montagnes vers l’océan? Parce qu’il offre une autre direction d’accès pour des lieux particuliers et des mouvements particuliers, et parce que les liaisons peuvent également servir les communautés et les entreprises le long du chemin. Le bénéfice d’un envoi dépend du service complet dont il bénéficie. Les projets offrent des occasions de renforcer ce service. Ils n'éliminent pas le besoin d'entretenir la route, d'approvisionner la ville, d'exploiter le passage à niveau, de manipuler le fret ou de trouver des clients prêts à revenir avec la prochaine commande.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "Alors pourquoi prendre un itinéraire à travers ces montagnes vers l’océan?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "Parce qu’il offre une autre direction d’accès pour des lieux particuliers et des mouvements particuliers, et parce que les liaisons peuvent également servir les communautés et les entreprises le long du chemin."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "Le bénéfice d’un envoi dépend du service complet dont il bénéficie."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "Les projets offrent des occasions de renforcer ce service."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "Ils n'éliminent pas le besoin d'entretenir la route, d'approvisionner la ville, d'exploiter le passage à niveau, de manipuler le fret ou de trouver des clients prêts à revenir avec la prochaine commande."
+    ]
+  ]
+}

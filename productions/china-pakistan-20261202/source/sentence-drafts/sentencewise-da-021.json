@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "I september 2015 blev Attabad-forbindelsen genoprettet med 24 kilometer ny vej, herunder fem tunneler. Søen forblev. Vejen fandt en anden vej. Ingeniører placerede trafikken på en ny linje gennem bjergsiden ved siden af en dal ændret af katastrofen. Denne skelnen forklarer præstationen: at tilpasse forbindelsen til det landskab, der nu eksisterede. Større transportkorridorer vokser gennem ombygninger såvel som nybyggeri.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "I september 2015 blev Attabad-forbindelsen genoprettet med 24 kilometer ny vej, herunder fem tunneler."
+    ],
+    [
+      "The lake remained.",
+      "Søen forblev."
+    ],
+    [
+      "The road found another way.",
+      "Vejen fandt en anden vej."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Ingeniører placerede trafikken på en ny linje gennem bjergsiden ved siden af en dal ændret af katastrofen."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "Denne skelnen forklarer præstationen: at tilpasse forbindelsen til det landskab, der nu eksisterede."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "Større transportkorridorer vokser gennem ombygninger såvel som nybyggeri."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Představte si nákladní nádraží u Kašgaru, nedaleko západního okraje Číny. Dospělý řidič zkontroluje připevnění přívěsu a vrátí se do kabiny. Náklad má místo určení, hmotnost a doklady. Náklad činí otázku konkrétní. Před prvním ohybem hory musí někdo rozhodnout, jak se bude pohybovat, kde se zastaví a kde může změnit majitele. Cesta začíná těmito praktickými rozhodnutími.",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "Představte si nákladní nádraží u Kašgaru, nedaleko západního okraje Číny."
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "Dospělý řidič zkontroluje připevnění přívěsu a vrátí se do kabiny."
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "Náklad má místo určení, hmotnost a doklady."
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "Náklad činí otázku konkrétní."
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "Před prvním ohybem hory musí někdo rozhodnout, jak se bude pohybovat, kde se zastaví a kde může změnit majitele."
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "Cesta začíná těmito praktickými rozhodnutími."
+    ]
+  ]
+}

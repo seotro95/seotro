@@ -1,0 +1,39 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "På slätterna förändras den visuella skalan. Bredare vägar och tätare bebyggelse skapar fler godsförbindelser. Ett genomfört korridorprojekt är motorvägen Multan–Sukkur, som är 392 kilometer lång. En annan är Havelian-Thakot-förbättringen längre norrut. Dessa är olika länkar inom ett större nätverk. De gör inte varje försändelse följa en identisk rutt. Vilken rutt som väljs för en last beror på dess utgångspunkt, destination, tillgängliga förbindelser och de förhållanden som gäller när den reser.",
+  "source_sha256": "43298a31471684b7373331dd79dfb652ce8f4c532542f9e223d735174fbcd56c",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the plains, the visual scale changes.",
+      "På slätterna förändras den visuella skalan."
+    ],
+    [
+      "Broader roads and closer settlements create more freight connections.",
+      "Bredare vägar och tätare bebyggelse skapar fler godsförbindelser."
+    ],
+    [
+      "One completed corridor project is the Multan–Sukkur motorway, listed at three hundred and ninety-two kilometres.",
+      "Ett genomfört korridorprojekt är motorvägen Multan–Sukkur, som är 392 kilometer lång."
+    ],
+    [
+      "Another is the Havelian–Thakot improvement farther north.",
+      "En annan är Havelian-Thakot-förbättringen längre norrut."
+    ],
+    [
+      "These are different links within a larger network.",
+      "Dessa är olika länkar inom ett större nätverk."
+    ],
+    [
+      "They do not make every shipment follow one identical itinerary.",
+      "De gör inte varje försändelse följa en identisk rutt."
+    ],
+    [
+      "The route chosen for a load depends on its starting point, destination, available connections, and the conditions that apply when it travels.",
+      "Vilken rutt som väljs för en last beror på dess utgångspunkt, destination, tillgängliga förbindelser och de förhållanden som gäller när den reser."
+    ]
+  ]
+}

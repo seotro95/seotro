@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Et containerskib bærer tusindvis af stålkasser. Flyt den samme last ad vej, og det bliver et enormt antal separate ture. På havet møder travle ruter også smalle passager. Mellem Den Malaysiske Halvø og Sumatra forbinder Malakkastrædet Det Indiske Ocean og Stillehavet. Dens beliggenhed betyder noget for handelen mellem Mellemøsten og Østasien. Flaskehalsen har globale konsekvenser. At holde alternative ruter tilgængelige rejser spørgsmål om modstandsdygtighed såvel som afstand.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Et containerskib bærer tusindvis af stålkasser."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Flyt den samme last ad vej, og det bliver et enormt antal separate ture."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "På havet møder travle ruter også smalle passager."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Mellem Den Malaysiske Halvø og Sumatra forbinder Malakkastrædet Det Indiske Ocean og Stillehavet."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Dens beliggenhed betyder noget for handelen mellem Mellemøsten og Østasien."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Flaskehalsen har globale konsekvenser."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "At holde alternative ruter tilgængelige rejser spørgsmål om modstandsdygtighed såvel som afstand."
+    ]
+  ]
+}

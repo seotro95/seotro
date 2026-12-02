@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Stellen Sie einen hölzernen Packsattel neben eine Anhängerbefestigung. Beide Objekte beantworten eine Frage: Wie bleibt die Ladung befestigt, während sich der Träger bewegt? Erweitern Sie nun die Ansicht. Eine Karawane muss ihren nächsten Zwischenstopp finden. Ein LKW muss Kraftstoff, einen sicheren Parkplatz und eine zuverlässige Überquerung finden. Dieser Vergleich erklärt ein wiederkehrendes Transportproblem. Es macht einen modernen Highway nicht identisch mit einem bestimmten antiken Pfad. Täler können Bewegungen über viele Zeiträume hinweg kanalisieren, ohne eine ununterbrochene Route durch jedes Jahrhundert zu bewahren.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Stellen Sie einen hölzernen Packsattel neben eine Anhängerbefestigung."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Beide Objekte beantworten eine Frage: Wie bleibt die Ladung befestigt, während sich der Träger bewegt?"
+    ],
+    [
+      "Now widen the view.",
+      "Erweitern Sie nun die Ansicht."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "Eine Karawane muss ihren nächsten Zwischenstopp finden."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "Ein LKW muss Kraftstoff, einen sicheren Parkplatz und eine zuverlässige Überquerung finden."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Dieser Vergleich erklärt ein wiederkehrendes Transportproblem."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Es macht einen modernen Highway nicht identisch mit einem bestimmten antiken Pfad."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Täler können Bewegungen über viele Zeiträume hinweg kanalisieren, ohne eine ununterbrochene Route durch jedes Jahrhundert zu bewahren."
+    ]
+  ]
+}

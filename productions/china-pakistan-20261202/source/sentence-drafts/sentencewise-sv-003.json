@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Föreställ dig en lastad lastbil som närmar sig vattnet innan ersättningen öppnades. Dess last kan inte simma. En båtöverfart lägger till ytterligare en överföring, ytterligare en kö och ytterligare en chans för en missad leverans. Långt borta har ett fartyg sin egen avgångstid. Detta är vad en transportkorridor egentligen innehåller: separata resor som måste överensstämma med varandra. En vacker väg löser bara en del av problemet. I Attabad gjorde den saknade länken det beroendet synligt. En bruten sträcka kunde hålla uppe rörelser långt bortom dalen.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Föreställ dig en lastad lastbil som närmar sig vattnet innan ersättningen öppnades."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Dess last kan inte simma."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "En båtöverfart lägger till ytterligare en överföring, ytterligare en kö och ytterligare en chans för en missad leverans."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Långt borta har ett fartyg sin egen avgångstid."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Detta är vad en transportkorridor egentligen innehåller: separata resor som måste överensstämma med varandra."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "En vacker väg löser bara en del av problemet."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "I Attabad gjorde den saknade länken det beroendet synligt."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "En bruten sträcka kunde hålla uppe rörelser långt bortom dalen."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "Gwadarin satamaviranomaiset listaavat kolme monikäyttöistä laituripaikkaa noin kuusisataa metriä pitkän laiturin varrella. Kuvittele laiva, joka lähestyy Arabianmereltä. Se tarvitsee sopivan kanavan, tarpeeksi vettä sen alla, ja tilaa kääntyä ja kiinnittää. Sen lasti tarvitsee sitten käsittelyä ja jatkokuljetusta. Rannikko tarjoaa paikan. Palvelu on rakennettava laitteilla ja ihmisillä, jotka koordinoivat varsinaisten alusten ja niiden lastien liikkeitä.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "Gwadarin satamaviranomaiset listaavat kolme monikäyttöistä laituripaikkaa noin kuusisataa metriä pitkän laiturin varrella."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Kuvittele laiva, joka lähestyy Arabianmereltä."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Se tarvitsee sopivan kanavan, tarpeeksi vettä sen alla, ja tilaa kääntyä ja kiinnittää."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "Sen lasti tarvitsee sitten käsittelyä ja jatkokuljetusta."
+    ],
+    [
+      "The coastline supplies a position.",
+      "Rannikko tarjoaa paikan."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "Palvelu on rakennettava laitteilla ja ihmisillä, jotka koordinoivat varsinaisten alusten ja niiden lastien liikkeitä."
+    ]
+  ]
+}

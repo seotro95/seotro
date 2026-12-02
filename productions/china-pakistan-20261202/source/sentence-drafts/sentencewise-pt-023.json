@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Uma ponte e um túnel também resolvem diferentes partes do alinhamento. Um abrange uma lacuna; o outro passa através de uma barreira. Entre eles, seções abertas mais curtas ainda devem se conectar com segurança à estrada circundante. Pense em montar uma frase em que cada palavra tem que se encontrar com a próxima exatamente no lugar certo. Um elo perdido quebra o significado. Em uma rota de frete, uma conexão perdida interrompe a viagem. É por isso que a restauração bem-sucedida é importante para além do comprimento total da rocha escavada ou do pavimento colocado.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Uma ponte e um túnel também resolvem diferentes partes do alinhamento."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Um abrange uma lacuna; o outro passa através de uma barreira."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Entre eles, seções abertas mais curtas ainda devem se conectar com segurança à estrada circundante."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Pense em montar uma frase em que cada palavra tem que se encontrar com a próxima exatamente no lugar certo."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Um elo perdido quebra o significado."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Em uma rota de frete, uma conexão perdida interrompe a viagem."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "É por isso que a restauração bem-sucedida é importante para além do comprimento total da rocha escavada ou do pavimento colocado."
+    ]
+  ]
+}

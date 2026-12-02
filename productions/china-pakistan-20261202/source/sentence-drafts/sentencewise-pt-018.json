@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imagine uma abertura de drenagem ao lado de uma área de manutenção protegida. A água passa por baixo da estrada em vez de atravessar a sua superfície. A chuva e a água do derretimento precisam de algum lugar para ir; obstruir esse fluxo pode danificar a estrutura que carrega o tráfego. Um poço fornece uma passagem controlada. Pequenas estruturas carregam grandes responsabilidades. Ao longo de uma longa estrada de montanha, sua condição é importante ao lado dos famosos túneis, mesmo quando ninguém pára para fotografá-los.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "Imagine uma abertura de drenagem ao lado de uma área de manutenção protegida."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "A água passa por baixo da estrada em vez de atravessar a sua superfície."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "A chuva e a água do derretimento precisam de algum lugar para ir; obstruir esse fluxo pode danificar a estrutura que carrega o tráfego."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "Um poço fornece uma passagem controlada."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "Pequenas estruturas carregam grandes responsabilidades."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "Ao longo de uma longa estrada de montanha, sua condição é importante ao lado dos famosos túneis, mesmo quando ninguém pára para fotografá-los."
+    ]
+  ]
+}

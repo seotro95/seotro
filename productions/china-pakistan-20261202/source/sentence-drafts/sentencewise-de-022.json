@@ -1,0 +1,39 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Stellen Sie sich vor, Sie betreten einen dieser Tunnel in einem fahrenden Fahrzeug. Helles Tageslicht wird zum beleuchteten Innenraum. Die Route hält eine Linie durch Felsen, dann kehrt man zum offenen Seeufer zurück. Von außen markiert das Portal eine Begegnung zwischen zwei Umgebungen. Im Inneren benötigt ein Straßentunnel eine stabile Öffnung, eine Entwässerung, eine geeignete Fahrbahn und entsprechende Betriebsvorkehrungen. Die Fahrbahn ist nur der Teil, den der Reisende berührt. Ein Großteil der Technik existiert, um diesen nutzbaren Raum über die Zeit verfügbar zu halten.",
+  "source_sha256": "3533cb1521cace7a39ddb8478c0f199c8e3ccdd6bccbccd18306eed4d70a99ee",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine entering one of those tunnels in a moving vehicle.",
+      "Stellen Sie sich vor, Sie betreten einen dieser Tunnel in einem fahrenden Fahrzeug."
+    ],
+    [
+      "Bright daylight becomes an illuminated interior.",
+      "Helles Tageslicht wird zum beleuchteten Innenraum."
+    ],
+    [
+      "The route holds a line through rock, then returns you to the open lake shore.",
+      "Die Route hält eine Linie durch Felsen, dann kehrt man zum offenen Seeufer zurück."
+    ],
+    [
+      "From outside, the portal marks a meeting between two environments.",
+      "Von außen markiert das Portal eine Begegnung zwischen zwei Umgebungen."
+    ],
+    [
+      "Inside, a road tunnel requires a stable opening, drainage, a suitable roadway, and operating provisions appropriate to its design.",
+      "Im Inneren benötigt ein Straßentunnel eine stabile Öffnung, eine Entwässerung, eine geeignete Fahrbahn und entsprechende Betriebsvorkehrungen."
+    ],
+    [
+      "The driving surface is only the part the traveller touches.",
+      "Die Fahrbahn ist nur der Teil, den der Reisende berührt."
+    ],
+    [
+      "Much of the engineering exists to keep that usable space available over time.",
+      "Ein Großteil der Technik existiert, um diesen nutzbaren Raum über die Zeit verfügbar zu halten."
+    ]
+  ]
+}

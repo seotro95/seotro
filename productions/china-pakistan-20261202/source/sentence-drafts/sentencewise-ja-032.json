@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "マスタープランは期待される未来を描き，開業は特定のマイルストーンを記録し，継続的なサービスはそれ自身の証拠を必要とする。 港湾と都市を判断するとき，これらは別々に保たなければならない。 空港やフリーゾーンはさらなる可能性をもたらすが，我々の輸送には依然として顧客に適した輸送連絡が必要である。 クレーンはボックスを埠頭に置くことができる。 内容に対する需要を生み出せない。 山と高速道路の後に残る最も難しい障害物は、全く劇的な形を持たないかもしれない。 航海スケジュールに空白があるかもしれない。",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "マスタープランは期待される未来を描き，開業は特定のマイルストーンを記録し，継続的なサービスはそれ自身の証拠を必要とする。"
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "港湾と都市を判断するとき，これらは別々に保たなければならない。"
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "空港やフリーゾーンはさらなる可能性をもたらすが，我々の輸送には依然として顧客に適した輸送連絡が必要である。"
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "クレーンはボックスを埠頭に置くことができる。"
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "内容に対する需要を生み出せない。"
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "山と高速道路の後に残る最も難しい障害物は、全く劇的な形を持たないかもしれない。"
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "航海スケジュールに空白があるかもしれない。"
+    ]
+  ]
+}

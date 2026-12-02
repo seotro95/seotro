@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Sett en trepakke ved siden av en tilhengerfeste. Begge objektene svarer på et spørsmål: Hvordan forblir lasten festet mens bæreren beveger seg? Nå utvide visningen. En campingvogn må finne sitt neste stoppested. En lastebil må finne drivstoff, et trygt parkeringsområde og en pålitelig kryssing. Denne sammenligningen forklarer et tilbakevendende transportproblem. Det gjør ikke en moderne motorvei identisk med en bestemt gammel sti. Daler kan kanalisere bevegelse på tvers av mange perioder uten å bevare en uavbrutt rute gjennom hvert århundre.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Sett en trepakke ved siden av en tilhengerfeste."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Begge objektene svarer på et spørsmål: Hvordan forblir lasten festet mens bæreren beveger seg?"
+    ],
+    [
+      "Now widen the view.",
+      "Nå utvide visningen."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "En campingvogn må finne sitt neste stoppested."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "En lastebil må finne drivstoff, et trygt parkeringsområde og en pålitelig kryssing."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Denne sammenligningen forklarer et tilbakevendende transportproblem."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Det gjør ikke en moderne motorvei identisk med en bestemt gammel sti."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Daler kan kanalisere bevegelse på tvers av mange perioder uten å bevare en uavbrutt rute gjennom hvert århundre."
+    ]
+  ]
+}

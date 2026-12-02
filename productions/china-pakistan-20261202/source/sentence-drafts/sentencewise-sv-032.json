@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "En övergripande plan skildrar en avsedd framtid; en invigning registrerar en viss milstolpe; fortsatt tjänst kräver sitt eget bevis. Dessa bör hållas åtskilda när man bedömer hamnen och staden. Flygplatsen och frizonen lägger till ytterligare möjligheter, men vår försändelse behöver fortfarande en fraktförbindelse som passar dess kund. Kranen kan lägga en låda på en kaj. Det kan inte skapa efterfrågan på innehållet. Efter bergen och motorvägen kanske det svåraste återstående hindret inte har någon dramatisk form alls. Det kan vara ett tomt utrymme på en seglingsschema.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "En övergripande plan skildrar en avsedd framtid; en invigning registrerar en viss milstolpe; fortsatt tjänst kräver sitt eget bevis."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Dessa bör hållas åtskilda när man bedömer hamnen och staden."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "Flygplatsen och frizonen lägger till ytterligare möjligheter, men vår försändelse behöver fortfarande en fraktförbindelse som passar dess kund."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "Kranen kan lägga en låda på en kaj."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Det kan inte skapa efterfrågan på innehållet."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Efter bergen och motorvägen kanske det svåraste återstående hindret inte har någon dramatisk form alls."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Det kan vara ett tomt utrymme på en seglingsschema."
+    ]
+  ]
+}

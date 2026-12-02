@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Bei Khunjerab erreicht die Straße einen Grenzübergang auf fast fünftausend Metern über dem Meeresspiegel. Schnee und freiliegender Boden können die gleiche Ansicht einnehmen. Stellen Sie sich vor, Sie treten aus einem geparkten Fahrzeug heraus. Die Luft ist dünn, der Wind reicht über die offenen Hänge und das warme Tal fühlt sich sehr weit entfernt an. Ein LKW hat seine Ladung auf den Kamm gebracht, aber die Ankunft an der Grenze ist nur eine Etappe. Fahrer, Fahrzeuge, Dokumente, Zollverfahren und die Weiterfahrt müssen den Bedingungen an diesem hohen Tor entsprechen.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "Bei Khunjerab erreicht die Straße einen Grenzübergang auf fast fünftausend Metern über dem Meeresspiegel."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Schnee und freiliegender Boden können die gleiche Ansicht einnehmen."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Stellen Sie sich vor, Sie treten aus einem geparkten Fahrzeug heraus."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "Die Luft ist dünn, der Wind reicht über die offenen Hänge und das warme Tal fühlt sich sehr weit entfernt an."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Ein LKW hat seine Ladung auf den Kamm gebracht, aber die Ankunft an der Grenze ist nur eine Etappe."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Fahrer, Fahrzeuge, Dokumente, Zollverfahren und die Weiterfahrt müssen den Bedingungen an diesem hohen Tor entsprechen."
+    ]
+  ]
+}

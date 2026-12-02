@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "L'autorità portuale di Gwadar elenca tre ormeggi polivalenti lungo una banchina lunga circa seicento metri. Immagina una nave che si avvicina dal Mar Arabico. Ha bisogno di un canale adatto, abbastanza acqua sotto di esso, e lo spazio per girare e ormeggiare. Il suo carico ha quindi bisogno di movimentazione e successivo trasporto. La costa fornisce una posizione. Il servizio deve essere costruito, attraverso attrezzature e persone che coordinano i movimenti delle navi effettive e dei loro carichi.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "L'autorità portuale di Gwadar elenca tre ormeggi polivalenti lungo una banchina lunga circa seicento metri."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Immagina una nave che si avvicina dal Mar Arabico."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Ha bisogno di un canale adatto, abbastanza acqua sotto di esso, e lo spazio per girare e ormeggiare."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "Il suo carico ha quindi bisogno di movimentazione e successivo trasporto."
+    ],
+    [
+      "The coastline supplies a position.",
+      "La costa fornisce una posizione."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "Il servizio deve essere costruito, attraverso attrezzature e persone che coordinano i movimenti delle navi effettive e dei loro carichi."
+    ]
+  ]
+}

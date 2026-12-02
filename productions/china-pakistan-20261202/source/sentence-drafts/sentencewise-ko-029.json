@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "구아다르의 항구 당국은 약 600m 길이의 부두를 따라 세 개의 다목적 부두를 나열하고 있다. 아라비아 해에서 접근하는 배를 상상해보세요. 그것은 적절한 채널, 그 아래에 충분한 물, 그리고 돌아와 항구 공간이 필요합니다. 화물을 취급하고 운송하는 업무를 담당한다. 해안선은 위치를 제공합니다. 서비스는 실제 선박과 그 화물의 이동을 조정하는 장비와 사람들을 통해 구축되어야합니다.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "구아다르의 항구 당국은 약 600m 길이의 부두를 따라 세 개의 다목적 부두를 나열하고 있다."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "아라비아 해에서 접근하는 배를 상상해보세요."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "그것은 적절한 채널, 그 아래에 충분한 물, 그리고 돌아와 항구 공간이 필요합니다."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "화물을 취급하고 운송하는 업무를 담당한다."
+    ],
+    [
+      "The coastline supplies a position.",
+      "해안선은 위치를 제공합니다."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "서비스는 실제 선박과 그 화물의 이동을 조정하는 장비와 사람들을 통해 구축되어야합니다."
+    ]
+  ]
+}

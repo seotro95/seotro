@@ -1,0 +1,35 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Olie gør problemet med aflejringer særligt tydeligt. En tankbil flytter en enorm last. At sende olie ind i landet ad vej indebærer køretøjer, håndtering, opbevaring og bjergrejser. En motorvej alene giver ikke den kontinuerlige strøm af en specialbygget rørledning. Påstande om en havbypass skal derfor identificere de faktiske transportfaciliteter og deres driftskapacitet. Korridoren kan have regional værdi gennem særlig handel, tjenesteydelser og forbindelser, mens hovedparten af de fjerne søtransporter fortsat er afhængige af andre ruter.",
+  "source_sha256": "eb15fe7925b474f11da21aa79975d3d5d35c20a8909f1bdc78e3739497349d85",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Oil makes the scale problem especially clear.",
+      "Olie gør problemet med aflejringer særligt tydeligt."
+    ],
+    [
+      "A tanker moves an enormous load.",
+      "En tankbil flytter en enorm last."
+    ],
+    [
+      "Sending oil inland by road introduces vehicles, handling, storage, and mountain travel.",
+      "At sende olie ind i landet ad vej indebærer køretøjer, håndtering, opbevaring og bjergrejser."
+    ],
+    [
+      "A highway alone does not provide the continuous flow of a purpose-built pipeline.",
+      "En motorvej alene giver ikke den kontinuerlige strøm af en specialbygget rørledning."
+    ],
+    [
+      "Claims about an ocean bypass therefore need to identify the actual transport facilities and their operating capacity.",
+      "Påstande om en havbypass skal derfor identificere de faktiske transportfaciliteter og deres driftskapacitet."
+    ],
+    [
+      "The corridor can have regional value through particular trades, services, and connections while the bulk of distant maritime movements continues to depend on other routes.",
+      "Korridoren kan have regional værdi gennem særlig handel, tjenesteydelser og forbindelser, mens hovedparten af de fjerne søtransporter fortsat er afhængige af andre ruter."
+    ]
+  ]
+}

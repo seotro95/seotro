@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "ディスペンサーが２つの実際のオファーを比較していると想像してください。 １つのルートはより長い距離を持つが，予測可能な接続である。 もう一つは短く見えるが，転換点での不確実な待ち時間を含んでいる。 紙上の安い選択は，荷物が次の出発を見逃すと高価になる。 貯蔵，追加の取り扱い，受取工場での遅延は結果を変える。 この例では回廊に対するユニバーサル価格を計算しない。 公平な比較は，あるルートを明らかな勝者と宣言する前に何を問うべきかを説明した。",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "ディスペンサーが２つの実際のオファーを比較していると想像してください。"
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "１つのルートはより長い距離を持つが，予測可能な接続である。"
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "もう一つは短く見えるが，転換点での不確実な待ち時間を含んでいる。"
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "紙上の安い選択は，荷物が次の出発を見逃すと高価になる。"
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "貯蔵，追加の取り扱い，受取工場での遅延は結果を変える。"
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "この例では回廊に対するユニバーサル価格を計算しない。"
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "公平な比較は，あるルートを明らかな勝者と宣言する前に何を問うべきかを説明した。"
+    ]
+  ]
+}

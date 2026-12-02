@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "쿠네예랍에서 도로는 해발 약 5,000m의 국경을 넘는다. 눈과 노출된 땅은 동일한 보기를 차지할 수 있습니다. 여기에 주차된 차량 밖으로 걸어가는 것을 상상해보세요. 공기는 희박하고, 바람은 열린 경사면을 가로지르며, 따뜻한 계곡은 아주 멀리 느껴집니다. 트럭이 화물을 봉우리까지 운반했지만, 국경에 도착하는 것은 단지 한 단계에 불과하다. 드라이버, 차량, 서류, 세관 절차, 그리고 계속 여행 모두이 높은 게이트에서 조건에 맞게해야합니다.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "쿠네예랍에서 도로는 해발 약 5,000m의 국경을 넘는다."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "눈과 노출된 땅은 동일한 보기를 차지할 수 있습니다."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "여기에 주차된 차량 밖으로 걸어가는 것을 상상해보세요."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "공기는 희박하고, 바람은 열린 경사면을 가로지르며, 따뜻한 계곡은 아주 멀리 느껴집니다."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "트럭이 화물을 봉우리까지 운반했지만, 국경에 도착하는 것은 단지 한 단계에 불과하다."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "드라이버, 차량, 서류, 세관 절차, 그리고 계속 여행 모두이 높은 게이트에서 조건에 맞게해야합니다."
+    ]
+  ]
+}

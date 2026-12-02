@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "To identiske containere kan have meget forskellige transportøkonomier. Den ene bærer værdifulde varer, der vejer relativt lidt; en anden holder et tungt, billigt produkt. Deres ejere kan vælge forskellige ruter fra samme by. Belastningen ændrer svaret. En deadline, en returlast eller en ny destination ændrer beregningen igen. En nyttig korridor tiltrækker kunder gentagne gange. Succes betyder, at nok virksomheder finder den komplette service værd at købe, snarere end et køretøj, der fuldfører rejsen.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "To identiske containere kan have meget forskellige transportøkonomier."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Den ene bærer værdifulde varer, der vejer relativt lidt; en anden holder et tungt, billigt produkt."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Deres ejere kan vælge forskellige ruter fra samme by."
+    ],
+    [
+      "The load changes the answer.",
+      "Belastningen ændrer svaret."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "En deadline, en returlast eller en ny destination ændrer beregningen igen."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "En nyttig korridor tiltrækker kunder gentagne gange."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Succes betyder, at nok virksomheder finder den komplette service værd at købe, snarere end et køretøj, der fuldfører rejsen."
+    ]
+  ]
+}

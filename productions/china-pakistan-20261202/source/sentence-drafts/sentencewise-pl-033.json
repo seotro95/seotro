@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dwa identyczne kontenery mogą mieć bardzo różną ekonomię transportu. Jeden przewozi cenne towary, które ważą stosunkowo niewiele; inny trzyma ciężki, niedrogi produkt. Ich właściciele mogą wybrać różne trasy z tego samego miasta. Obciążenie zmienia odpowiedź. Termin, ładunek powrotny lub nowe miejsce przeznaczenia ponownie zmieniają obliczenia. Przydatny korytarz wielokrotnie przyciąga klientów. Sukces oznacza, że wystarczająca liczba firm znajdzie kompletną usługę wartą zakupu, a nie jeden pojazd kończący podróż.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Dwa identyczne kontenery mogą mieć bardzo różną ekonomię transportu."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Jeden przewozi cenne towary, które ważą stosunkowo niewiele; inny trzyma ciężki, niedrogi produkt."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Ich właściciele mogą wybrać różne trasy z tego samego miasta."
+    ],
+    [
+      "The load changes the answer.",
+      "Obciążenie zmienia odpowiedź."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Termin, ładunek powrotny lub nowe miejsce przeznaczenia ponownie zmieniają obliczenia."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Przydatny korytarz wielokrotnie przyciąga klientów."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Sukces oznacza, że wystarczająca liczba firm znajdzie kompletną usługę wartą zakupu, a nie jeden pojazd kończący podróż."
+    ]
+  ]
+}

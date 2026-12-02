@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Un vehículo de limpieza de nieve le da a la póliza una forma física. Su cuchilla empuja el material lejos de la calzada, pero una sección despejada es solo una parte de la ruta. Los conductores todavía dependen de la visibilidad, los servicios disponibles y las decisiones tomadas en la carretera. La próxima nevada se convierte en la prueba. Mantener esta puerta disponible requiere trabajo recurrente, equipo y personas capaces de operar durante los meses fríos. Un anuncio crea una tarea que debe llevarse a cabo sobre el terreno.",
+  "source_sha256": "e74256bfa92a662d63bbd8a29ee79584a1c54d6b2a8bfa5ea6a24383682718df",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A snow-clearing vehicle gives the policy a physical form.",
+      "Un vehículo de limpieza de nieve le da a la póliza una forma física."
+    ],
+    [
+      "Its blade pushes material away from the carriageway, but one cleared section is only part of the route.",
+      "Su cuchilla empuja el material lejos de la calzada, pero una sección despejada es solo una parte de la ruta."
+    ],
+    [
+      "Drivers still depend on visibility, available services, and decisions made along the road.",
+      "Los conductores todavía dependen de la visibilidad, los servicios disponibles y las decisiones tomadas en la carretera."
+    ],
+    [
+      "The next snowfall becomes the test.",
+      "La próxima nevada se convierte en la prueba."
+    ],
+    [
+      "Keeping this gate available requires recurring work, equipment, and people able to operate through the cold months.",
+      "Mantener esta puerta disponible requiere trabajo recurrente, equipo y personas capaces de operar durante los meses fríos."
+    ],
+    [
+      "An announcement creates a task that must be carried out on the ground.",
+      "Un anuncio crea una tarea que debe llevarse a cabo sobre el terreno."
+    ]
+  ]
+}

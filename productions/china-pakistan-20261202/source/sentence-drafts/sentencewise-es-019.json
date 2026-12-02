@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Ahora mira hacia arriba. La roca suelta puede llegar a la ruta desde arriba, mientras que un río puede atacar su soporte desde abajo. Los ingenieros estudian el terreno, eligen las alineaciones y usan medidas de protección adecuadas para ubicaciones particulares. Los equipos de mantenimiento inspeccionan, limpian y reparan. Un conductor experimenta el resultado como una carretera que está abierta, estrecha o temporalmente no disponible. El cliente del envío lo experimenta como una entrega que llega a tiempo o necesita un nuevo plan. Los procesos geológicos se convierten en parte de un calendario comercial a través de una cadena muy directa de consecuencias.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Ahora mira hacia arriba."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "La roca suelta puede llegar a la ruta desde arriba, mientras que un río puede atacar su soporte desde abajo."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Los ingenieros estudian el terreno, eligen las alineaciones y usan medidas de protección adecuadas para ubicaciones particulares."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Los equipos de mantenimiento inspeccionan, limpian y reparan."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "Un conductor experimenta el resultado como una carretera que está abierta, estrecha o temporalmente no disponible."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "El cliente del envío lo experimenta como una entrega que llega a tiempo o necesita un nuevo plan."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Los procesos geológicos se convierten en parte de un calendario comercial a través de una cadena muy directa de consecuencias."
+    ]
+  ]
+}

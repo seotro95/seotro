@@ -1,0 +1,35 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "I september två tusen femton, tjugofyra kilometer omriktad väg återställde Attabad-förbindelsen, inklusive fem tunnlar. Sjön blev kvar. Vägen hittade en annan väg. Ingenjörer placerade trafiken på en ny inriktning genom bergssidan bredvid en dal som förändrats av katastrofen. Den skillnaden förklarar prestation: att anpassa förbindelsen till det landskap som nu fanns. Stora transportkorridorer växer genom såväl ombyggnad som nybyggnation.",
+  "source_sha256": "119b852cdd6db75d24d226bbf3da1f93c93abbb14e389f7ce11debe61a05026e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "In September two thousand fifteen, twenty-four kilometres of realigned road restored the Attabad connection, including five tunnels.",
+      "I september två tusen femton, tjugofyra kilometer omriktad väg återställde Attabad-förbindelsen, inklusive fem tunnlar."
+    ],
+    [
+      "The lake remained.",
+      "Sjön blev kvar."
+    ],
+    [
+      "The road found another way.",
+      "Vägen hittade en annan väg."
+    ],
+    [
+      "Engineers placed traffic on a new alignment through the mountainside beside a valley changed by disaster.",
+      "Ingenjörer placerade trafiken på en ny inriktning genom bergssidan bredvid en dal som förändrats av katastrofen."
+    ],
+    [
+      "That distinction explains the achievement: adapting the connection to the landscape that now existed.",
+      "Den skillnaden förklarar prestation: att anpassa förbindelsen till det landskap som nu fanns."
+    ],
+    [
+      "Major transport corridors grow through rebuilding as well as new construction.",
+      "Stora transportkorridorer växer genom såväl ombyggnad som nybyggnation."
+    ]
+  ]
+}

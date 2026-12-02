@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Vers le sud, la route mène vers Tashkurgan et le haut pays près de la frontière pakistanaise. Les colonies, les pâturages, les pentes pâles et les sommets enneigés remplacent l’idée d’un espace vide entre deux points. Les voyageurs plus âgés ont également dû trouver des passages praticables à travers ces paysages. Les routes de la soie formaient un réseau d'itinéraires changeants et de lieux d'arrêt. Les marchands avaient besoin d'eau, de nourriture, d'abris, d'animaux et d'accords avec les gens le long du chemin. Leurs déplacements dépendaient d’une chaîne de liaisons locales, tout comme une expédition moderne dépend de services au-delà de la surface pavée.",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "Vers le sud, la route mène vers Tashkurgan et le haut pays près de la frontière pakistanaise."
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "Les colonies, les pâturages, les pentes pâles et les sommets enneigés remplacent l’idée d’un espace vide entre deux points."
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "Les voyageurs plus âgés ont également dû trouver des passages praticables à travers ces paysages."
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "Les routes de la soie formaient un réseau d'itinéraires changeants et de lieux d'arrêt."
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "Les marchands avaient besoin d'eau, de nourriture, d'abris, d'animaux et d'accords avec les gens le long du chemin."
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "Leurs déplacements dépendaient d’une chaîne de liaisons locales, tout comme une expédition moderne dépend de services au-delà de la surface pavée."
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "中国の西端に近い カシュガルの外にある 貨物倉庫を想像してください 成人運転者がトレーラの固定を確認し，カブに戻る。 荷物には目的地，重量，文書がある。 貨物は質問を具体的にする。 最初の山が曲がる前に 誰かが決めなければならない どのように移動するか どこで止まるか どこで手を変えるか 旅はその実践的な決断から始まる。",
+  "source_sha256": "12ae609e0e7609035d1ee0a5b6b00517eef5423e8a1b973648e370fa1cd4c733",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a freight yard outside Kashgar, near China's western edge.",
+      "中国の西端に近い カシュガルの外にある 貨物倉庫を想像してください"
+    ],
+    [
+      "An adult driver checks a trailer fastening and returns to the cab.",
+      "成人運転者がトレーラの固定を確認し，カブに戻る。"
+    ],
+    [
+      "The load has a destination, a weight, and documents.",
+      "荷物には目的地，重量，文書がある。"
+    ],
+    [
+      "The cargo makes the question concrete.",
+      "貨物は質問を具体的にする。"
+    ],
+    [
+      "Before the first mountain bend, somebody must decide how it will travel, where it will stop, and where it might change hands.",
+      "最初の山が曲がる前に 誰かが決めなければならない どのように移動するか どこで止まるか どこで手を変えるか"
+    ],
+    [
+      "The journey begins with those practical decisions.",
+      "旅はその実践的な決断から始まる。"
+    ]
+  ]
+}

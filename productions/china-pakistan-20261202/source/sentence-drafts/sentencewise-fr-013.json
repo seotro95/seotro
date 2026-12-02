@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "A Khunjerab, la route atteint un poste frontière à près de cinq mille mètres d’altitude. La neige et le sol exposé peuvent occuper la même vue. Imaginez sortir d'un véhicule garé ici. L’air est mince, le vent traverse les pentes ouvertes et la vallée chaude semble très loin. Un camion a amené sa cargaison jusqu’à la crête, mais l’arrivée à la frontière n’est qu’une étape. Les conducteurs, les véhicules, les documents, les procédures douanières et la suite du voyage doivent tous répondre aux conditions de cette porte haute.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "A Khunjerab, la route atteint un poste frontière à près de cinq mille mètres d’altitude."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "La neige et le sol exposé peuvent occuper la même vue."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Imaginez sortir d'un véhicule garé ici."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "L’air est mince, le vent traverse les pentes ouvertes et la vallée chaude semble très loin."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Un camion a amené sa cargaison jusqu’à la crête, mais l’arrivée à la frontière n’est qu’une étape."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Les conducteurs, les véhicules, les documents, les procédures douanières et la suite du voyage doivent tous répondre aux conditions de cette porte haute."
+    ]
+  ]
+}

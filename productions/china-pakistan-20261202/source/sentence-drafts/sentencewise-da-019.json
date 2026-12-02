@@ -1,0 +1,39 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Se nu opad. Løs klippe kan nå ruten ovenfra, mens en flod kan angribe dens støtte nedefra. Ingeniører studerer jorden, vælger retninger og bruger beskyttelsesforanstaltninger, der passer til bestemte steder. Vedligeholdelseshold inspicerer, rydder og reparerer. En chauffør oplever resultatet som en vej, der er åben, indsnævret eller midlertidigt utilgængelig. Forsendelseskunden oplever det som en levering, der kommer til tiden eller har brug for en ny plan. Geologiske processer bliver en del af en kommerciel tidsplan gennem en meget direkte kæde af konsekvenser.",
+  "source_sha256": "4454f3a4af878d48387c747d2df4f7d9899fe9d0775efb9149ec0a50a90a1567",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Now look upwards.",
+      "Se nu opad."
+    ],
+    [
+      "Loose rock can reach the route from above, while a river can attack its support from below.",
+      "Løs klippe kan nå ruten ovenfra, mens en flod kan angribe dens støtte nedefra."
+    ],
+    [
+      "Engineers study the ground, choose alignments, and use protective measures suited to particular locations.",
+      "Ingeniører studerer jorden, vælger retninger og bruger beskyttelsesforanstaltninger, der passer til bestemte steder."
+    ],
+    [
+      "Maintenance crews inspect, clear, and repair.",
+      "Vedligeholdelseshold inspicerer, rydder og reparerer."
+    ],
+    [
+      "A driver experiences the result as a road that is open, narrowed, or temporarily unavailable.",
+      "En chauffør oplever resultatet som en vej, der er åben, indsnævret eller midlertidigt utilgængelig."
+    ],
+    [
+      "The shipping customer experiences it as a delivery that arrives on time or needs a new plan.",
+      "Forsendelseskunden oplever det som en levering, der kommer til tiden eller har brug for en ny plan."
+    ],
+    [
+      "Geological processes become part of a commercial timetable through a very direct chain of consequences.",
+      "Geologiske processer bliver en del af en kommerciel tidsplan gennem en meget direkte kæde af konsekvenser."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Konttilaiva kuljettaa tuhansia teräslaatikoita. Jos samaa rahtia kuljetetaan maanteitse, siitä tulee valtava määrä erillisiä matkoja. Merellä vilkkaat reitit kohtaavat myös kapeita väyliä. Malaijan niemimaan ja Sumatran välissä sijaitseva Malakkasalmi yhdistää Intian valtameren Tyyneen valtamereen. Sen sijainnilla on merkitystä Lähi-idän ja Itä-Aasian väliselle kaupalle. Tällä pullonkaulalla on maailmanlaajuisia seurauksia. Vaihtoehtoisten reittien saatavilla pitäminen herättää kysymyksiä kestävyydestä sekä etäisyydestä.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Konttilaiva kuljettaa tuhansia teräslaatikoita."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Jos samaa rahtia kuljetetaan maanteitse, siitä tulee valtava määrä erillisiä matkoja."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "Merellä vilkkaat reitit kohtaavat myös kapeita väyliä."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Malaijan niemimaan ja Sumatran välissä sijaitseva Malakkasalmi yhdistää Intian valtameren Tyyneen valtamereen."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Sen sijainnilla on merkitystä Lähi-idän ja Itä-Aasian väliselle kaupalle."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Tällä pullonkaulalla on maailmanlaajuisia seurauksia."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Vaihtoehtoisten reittien saatavilla pitäminen herättää kysymyksiä kestävyydestä sekä etäisyydestä."
+    ]
+  ]
+}

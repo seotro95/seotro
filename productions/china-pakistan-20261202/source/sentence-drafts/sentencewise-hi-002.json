@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "4जनवरी, 2000 को, एक भूस्खलन ने हुंज नदी को बंद कर दिया। चट्टान के पीछे पानी जमा हो गया और काराकोरम राजमार्ग के हिस्से को निगल गया, जिससे पाकिस्तान और चीन के बीच एक प्रमुख संपर्क टूट गया। अवशेषों को साफ करना कभी भी पर्याप्त नहीं होगा. यह सड़क भी पानी के नीचे थी। इंजीनियरों ने अंततः एक नई पंक्तिबद्धता के साथ लिंक को पुनर्स्थापित किया, जिसमें पांच सुरंग शामिल थे। इसका मुख्य कारण यह है कि समुद्र के ऊपरी भाग में जल की मात्रा अधिक होती है। इसका कारण यह था कि इसका वजन कम हो गया था और इसे बदलने के लिए एक नया मार्ग ढूंढना पड़ा।",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "4जनवरी, 2000 को, एक भूस्खलन ने हुंज नदी को बंद कर दिया।"
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "चट्टान के पीछे पानी जमा हो गया और काराकोरम राजमार्ग के हिस्से को निगल गया, जिससे पाकिस्तान और चीन के बीच एक प्रमुख संपर्क टूट गया।"
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "अवशेषों को साफ करना कभी भी पर्याप्त नहीं होगा."
+    ],
+    [
+      "The road itself was under water.",
+      "यह सड़क भी पानी के नीचे थी।"
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "इंजीनियरों ने अंततः एक नई पंक्तिबद्धता के साथ लिंक को पुनर्स्थापित किया, जिसमें पांच सुरंग शामिल थे।"
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "इसका मुख्य कारण यह है कि समुद्र के ऊपरी भाग में जल की मात्रा अधिक होती है।"
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "इसका कारण यह था कि इसका वजन कम हो गया था और इसे बदलने के लिए एक नया मार्ग ढूंढना पड़ा।"
+    ]
+  ]
+}

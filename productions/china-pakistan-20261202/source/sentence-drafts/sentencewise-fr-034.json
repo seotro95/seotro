@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Imaginez un répartiteur comparant deux offres réelles. Un itinéraire a une distance plus longue mais une connexion prévisible. Un autre semble plus court, mais comprend une attente incertaine à un point de transfert. Le choix le moins cher sur le papier peut devenir coûteux si la cargaison manque son prochain départ. Le stockage, la manutention supplémentaire et les retards à l'usine de réception peuvent modifier le résultat. Cet exemple ne calcule pas un prix universel pour le couloir. Il explique quelles questions une comparaison équitable doit se poser avant de déclarer une route gagnante évidente.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Imaginez un répartiteur comparant deux offres réelles."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Un itinéraire a une distance plus longue mais une connexion prévisible."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Un autre semble plus court, mais comprend une attente incertaine à un point de transfert."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Le choix le moins cher sur le papier peut devenir coûteux si la cargaison manque son prochain départ."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Le stockage, la manutention supplémentaire et les retards à l'usine de réception peuvent modifier le résultat."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Cet exemple ne calcule pas un prix universel pour le couloir."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Il explique quelles questions une comparaison équitable doit se poser avant de déclarer une route gagnante évidente."
+    ]
+  ]
+}

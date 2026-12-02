@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "En bro og en tunnel løser også forskellige dele af tilpasningen. Den ene spænder over en kløft, den anden passerer gennem en barriere. Mellem dem skal kortere åbne strækninger stadig forbindes sikkert med den omgivende vej. Tænk på at samle en sætning, hvor hvert ord skal møde det næste på præcis det rigtige sted. Et manglende led bryder meningen. På en fragtrute afbryder en manglende forbindelse rejsen. Derfor er en vellykket restaurering vigtigere end den samlede længde af udgravet klippe eller lagt belægning.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "En bro og en tunnel løser også forskellige dele af tilpasningen."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Den ene spænder over en kløft, den anden passerer gennem en barriere."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Mellem dem skal kortere åbne strækninger stadig forbindes sikkert med den omgivende vej."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Tænk på at samle en sætning, hvor hvert ord skal møde det næste på præcis det rigtige sted."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Et manglende led bryder meningen."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "På en fragtrute afbryder en manglende forbindelse rejsen."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Derfor er en vellykket restaurering vigtigere end den samlede længde af udgravet klippe eller lagt belægning."
+    ]
+  ]
+}

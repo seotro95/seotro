@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "En bro och en tunnel löser också olika delar av inriktningen. Den ena spänner över en klyfta, den andra passerar genom en barriär. Mellan dem måste kortare öppna sektioner fortfarande ansluta säkert till den omgivande vägen. Tänk dig att sätta ihop en mening där varje ord måste möta nästa på exakt rätt plats. En saknad länk bryter innebörden. På en godstrafikrutt avbryts resan av en saknad förbindelse. Därför är en lyckad restaurering viktigare än den totala längden av utgrävd berggrund eller utlagd beläggning.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "En bro och en tunnel löser också olika delar av inriktningen."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "Den ena spänner över en klyfta, den andra passerar genom en barriär."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Mellan dem måste kortare öppna sektioner fortfarande ansluta säkert till den omgivande vägen."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Tänk dig att sätta ihop en mening där varje ord måste möta nästa på exakt rätt plats."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "En saknad länk bryter innebörden."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "På en godstrafikrutt avbryts resan av en saknad förbindelse."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "Därför är en lyckad restaurering viktigare än den totala längden av utgrävd berggrund eller utlagd beläggning."
+    ]
+  ]
+}

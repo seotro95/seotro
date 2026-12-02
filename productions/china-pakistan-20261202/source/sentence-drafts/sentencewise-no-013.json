@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Ved Khunjerab når veien en grenseovergang på nesten fem tusen meter over havet. Snø og utsatt bakke kan oppta samme visning. Tenk deg å gå ut av et parkert kjøretøy her. Luften er tynn, vinden rekker over de åpne skråningene, og den varme dalen føles veldig langt borte. En lastebil har brakt lasten sin til toppen, men ankomsten til grensen er bare en etappe. Sjåfører, kjøretøy, dokumenter, tollprosedyrer og den videre reisen må alle passe til forholdene ved denne høye porten.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "Ved Khunjerab når veien en grenseovergang på nesten fem tusen meter over havet."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Snø og utsatt bakke kan oppta samme visning."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Tenk deg å gå ut av et parkert kjøretøy her."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "Luften er tynn, vinden rekker over de åpne skråningene, og den varme dalen føles veldig langt borte."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "En lastebil har brakt lasten sin til toppen, men ankomsten til grensen er bare en etappe."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Sjåfører, kjøretøy, dokumenter, tollprosedyrer og den videre reisen må alle passe til forholdene ved denne høye porten."
+    ]
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Dlaczego więc wybrać się trasą przez te góry w kierunku oceanu? Ponieważ oferuje inny kierunek dojazdu dla poszczególnych miejsc i poszczególnych ruchów, a także dlatego, że połączenia mogą również służyć społecznościom i przedsiębiorstwom po drodze. To, czy przesyłka skorzysta, zależy od pełnej obsługi, która jest dla niej dostępna. Projekty stwarzają możliwości budowania tej usługi. Nie usuwają potrzeby utrzymania drogi, zaopatrzenia miasta, obsługi przejścia, obsługi ładunku lub znalezienia klientów chętnych do powrotu z kolejnym zamówieniem.",
+  "source_sha256": "4232b73dad0299051fe96fca8e4661f25d44566d0d0f0376be7dea8e42f0d06e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "So why take a route through these mountains towards the ocean?",
+      "Dlaczego więc wybrać się trasą przez te góry w kierunku oceanu?"
+    ],
+    [
+      "Because it offers another direction of access for particular places and particular movements, and because the links can also serve communities and businesses along the way.",
+      "Ponieważ oferuje inny kierunek dojazdu dla poszczególnych miejsc i poszczególnych ruchów, a także dlatego, że połączenia mogą również służyć społecznościom i przedsiębiorstwom po drodze."
+    ],
+    [
+      "Whether a shipment benefits depends on the full service available to it.",
+      "To, czy przesyłka skorzysta, zależy od pełnej obsługi, która jest dla niej dostępna."
+    ],
+    [
+      "The projects provide opportunities to build that service.",
+      "Projekty stwarzają możliwości budowania tej usługi."
+    ],
+    [
+      "They do not remove the need to maintain the road, supply the city, operate the crossing, handle cargo, or find customers willing to return with the next order.",
+      "Nie usuwają potrzeby utrzymania drogi, zaopatrzenia miasta, obsługi przejścia, obsługi ładunku lub znalezienia klientów chętnych do powrotu z kolejnym zamówieniem."
+    ]
+  ]
+}

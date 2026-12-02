@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "運転手が長い一日の終わりに 同じ締め付けをチェックしていると想像してください。 どこで止まるか、誰に連絡するか、いつ進むかという大路線は日常的な決断となっている。 もっと南では、別の労働者が泊地を準備したり、コンテナの移動をチェックしたりしている。 彼らの任務は一致しなければならない。 信頼性は繰り返しによって構築される。 これが開幕式が始めることができるが、終わらせることができないことである： 難しい旅を十分に信頼できるものにし、見知らぬ人々がその周りで仕事を組織化できるようにする。",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "運転手が長い一日の終わりに 同じ締め付けをチェックしていると想像してください。"
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "どこで止まるか、誰に連絡するか、いつ進むかという大路線は日常的な決断となっている。"
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "もっと南では、別の労働者が泊地を準備したり、コンテナの移動をチェックしたりしている。"
+    ],
+    [
+      "Their tasks must meet.",
+      "彼らの任務は一致しなければならない。"
+    ],
+    [
+      "Reliability is built through repetition.",
+      "信頼性は繰り返しによって構築される。"
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "これが開幕式が始めることができるが、終わらせることができないことである： 難しい旅を十分に信頼できるものにし、見知らぬ人々がその周りで仕事を組織化できるようにする。"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Een containerschip vervoert duizenden stalen kisten. Verplaats dezelfde lading over de weg en het wordt een immens aantal afzonderlijke reizen. Op zee komen drukke routes ook smalle passages tegen. Tussen het Maleisische schiereiland en Sumatra verbindt de Straat van Malacca de Indische en de Stille Oceaan. Zijn positie is van belang voor de handel tussen het Midden-Oosten en Oost-Azië. Het knelpunt heeft wereldwijde gevolgen. Het beschikbaar houden van alternatieve routes roept vragen op over veerkracht en afstand.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Een containerschip vervoert duizenden stalen kisten."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Verplaats dezelfde lading over de weg en het wordt een immens aantal afzonderlijke reizen."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "Op zee komen drukke routes ook smalle passages tegen."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Tussen het Maleisische schiereiland en Sumatra verbindt de Straat van Malacca de Indische en de Stille Oceaan."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Zijn positie is van belang voor de handel tussen het Midden-Oosten en Oost-Azië."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Het knelpunt heeft wereldwijde gevolgen."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Het beschikbaar houden van alternatieve routes roept vragen op over veerkracht en afstand."
+    ]
+  ]
+}

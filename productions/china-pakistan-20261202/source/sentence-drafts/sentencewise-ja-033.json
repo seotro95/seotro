@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "２つの同一のコンテナは非常に異なる輸送経済性を持つことができる。 １つは比較的軽い価値のある商品を運ぶもので，もう１つは重い安価な商品を運ぶものである。 同じ都市から異なるルートを選ぶこともある。 負荷は答えを変える。 期限，返品荷重，新しい目的地は計算を再び変更する。 有用な回廊は顧客を繰り返し引きつける。 成功とは，１台の車両が旅を完了するよりも，買う価値のある完全なサービスを見つける十分な企業を意味する。",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "２つの同一のコンテナは非常に異なる輸送経済性を持つことができる。"
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "１つは比較的軽い価値のある商品を運ぶもので，もう１つは重い安価な商品を運ぶものである。"
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "同じ都市から異なるルートを選ぶこともある。"
+    ],
+    [
+      "The load changes the answer.",
+      "負荷は答えを変える。"
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "期限，返品荷重，新しい目的地は計算を再び変更する。"
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "有用な回廊は顧客を繰り返し引きつける。"
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "成功とは，１台の車両が旅を完了するよりも，買う価値のある完全なサービスを見つける十分な企業を意味する。"
+    ]
+  ]
+}

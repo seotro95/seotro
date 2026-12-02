@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "V Khunjerabu silnice dosáhne hraničního přechodu ve výšce téměř pěti tisíc metrů nad mořem. Sníh a odkrytý terén mohou zabírat stejný pohled. Představte si, že vystoupíte ze zaparkovaného vozidla. Vzduch je řídký, vítr se táhne přes otevřené svahy a teplé údolí se zdá být velmi vzdálené. Kamion přivezl svůj náklad na hřeben, ale příjezd na hranici je jen jedna etapa. Řidiči, vozidla, doklady, celní postupy a další cesta – to vše musí splňovat podmínky této vysoké brány.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "V Khunjerabu silnice dosáhne hraničního přechodu ve výšce téměř pěti tisíc metrů nad mořem."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Sníh a odkrytý terén mohou zabírat stejný pohled."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Představte si, že vystoupíte ze zaparkovaného vozidla."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "Vzduch je řídký, vítr se táhne přes otevřené svahy a teplé údolí se zdá být velmi vzdálené."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Kamion přivezl svůj náklad na hřeben, ale příjezd na hranici je jen jedna etapa."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Řidiči, vozidla, doklady, celní postupy a další cesta – to vše musí splňovat podmínky této vysoké brány."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Představte si dispečera porovnávajícího dvě skutečné nabídky. Jedna trasa má delší vzdálenost, ale předvídatelné spojení. Další vypadá kratší, ale zahrnuje nejisté čekání na přestupním místě. Levnější volba na papíře se může stát drahou, pokud náklad zmešká svůj další odjezd. Skladování, dodatečná manipulace a zpoždění v přijímajícím závodě mohou změnit výsledek. Tento příklad nepočítá univerzální cenu pro koridor. Vysvětluje, jaké otázky si musí spravedlivé srovnání položit, než prohlásí jednu trasu za zjevného vítěze.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Představte si dispečera porovnávajícího dvě skutečné nabídky."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "Jedna trasa má delší vzdálenost, ale předvídatelné spojení."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "Další vypadá kratší, ale zahrnuje nejisté čekání na přestupním místě."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Levnější volba na papíře se může stát drahou, pokud náklad zmešká svůj další odjezd."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Skladování, dodatečná manipulace a zpoždění v přijímajícím závodě mohou změnit výsledek."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Tento příklad nepočítá univerzální cenu pro koridor."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Vysvětluje, jaké otázky si musí spravedlivé srovnání položit, než prohlásí jednu trasu za zjevného vítěze."
+    ]
+  ]
+}

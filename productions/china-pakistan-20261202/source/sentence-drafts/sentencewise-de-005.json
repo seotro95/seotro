@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Ein Containerschiff trägt Tausende von Stahlkisten. Befördert man dieselbe Fracht auf der Straße, entsteht eine immense Anzahl von separaten Fahrten. Auch auf See treffen befahrene Routen auf enge Passagen. Zwischen der malaysischen Halbinsel und Sumatra verbindet die Straße von Malakka den Indischen und den Pazifischen Ozean. Seine Lage ist wichtig für den Handel zwischen dem Nahen Osten und Ostasien. Der Engpass hat globale Auswirkungen. Die Bereitstellung alternativer Routen wirft Fragen der Widerstandsfähigkeit sowie der Entfernung auf.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Ein Containerschiff trägt Tausende von Stahlkisten."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Befördert man dieselbe Fracht auf der Straße, entsteht eine immense Anzahl von separaten Fahrten."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "Auch auf See treffen befahrene Routen auf enge Passagen."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Zwischen der malaysischen Halbinsel und Sumatra verbindet die Straße von Malakka den Indischen und den Pazifischen Ozean."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "Seine Lage ist wichtig für den Handel zwischen dem Nahen Osten und Ostasien."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Der Engpass hat globale Auswirkungen."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Die Bereitstellung alternativer Routen wirft Fragen der Widerstandsfähigkeit sowie der Entfernung auf."
+    ]
+  ]
+}

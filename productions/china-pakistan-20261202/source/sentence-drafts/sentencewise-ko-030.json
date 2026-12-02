@@ -1,0 +1,35 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "컨테이너를 따라 육지에 도달합니다. 엘리베이터가 기다리는 트레일러 위에 놓여있다. 트럭은 크레인에서 여정을 끝내는 대신 항구 연결로 향합니다. Gwadar의 이스트 베이 익스프레스웨이, 19 킬로미터 링크는 6 월 2 천 22 개 개장, 해안 고속도로 네트워크를 향해 항구와 자유 지대를 연결합니다. 실질적인 질문을 다루고 있습니다: 어떻게 화물이 항구와 그 밖의 도로 사이를 이동합니까? 심지어 긴 국제 복도는 최종 지역 연결의 품질에 달려 있습니다.",
+  "source_sha256": "915adbbd765d8a1767fb157867939e9dca1f44d46b47795a0c29ac01fb5f5637",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Follow a container as it reaches land.",
+      "컨테이너를 따라 육지에 도달합니다."
+    ],
+    [
+      "A lift places it on a waiting trailer.",
+      "엘리베이터가 기다리는 트레일러 위에 놓여있다."
+    ],
+    [
+      "The truck heads for the port connection rather than ending its journey at the crane.",
+      "트럭은 크레인에서 여정을 끝내는 대신 항구 연결로 향합니다."
+    ],
+    [
+      "Gwadar's East Bay Expressway, a nineteen-kilometre link inaugurated in June two thousand twenty-two, connects the port and free zone towards the coastal highway network.",
+      "Gwadar의 이스트 베이 익스프레스웨이, 19 킬로미터 링크는 6 월 2 천 22 개 개장, 해안 고속도로 네트워크를 향해 항구와 자유 지대를 연결합니다."
+    ],
+    [
+      "It addresses a practical question: how does freight move between the harbour and the roads beyond it?",
+      "실질적인 질문을 다루고 있습니다: 어떻게 화물이 항구와 그 밖의 도로 사이를 이동합니까?"
+    ],
+    [
+      "Even a long international corridor can depend on the quality of its final local connection.",
+      "심지어 긴 국제 복도는 최종 지역 연결의 품질에 달려 있습니다."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "검은 도로의 스트립은 청록색 물 아래에 사라집니다. 왜 바다로 가는 고속도로가 호수 바닥에서 끝나는 거죠? 이곳은 파키스탄 북부의 아타바드입니다. 물 너머로, 트럭은 이제 산을 가로지르는 터널로 들어갑니다. 중국 서부에서 아라비아 해까지 한 척의 선박을 따라가면 더 큰 질문이 나타납니다. 이 산악 루트를 매일매일 유용하게 만들기 위해서는 무엇이 필요합니까? 답은 갑자기 움직임을 멈춘 강으로부터 시작됩니다.",
+  "source_sha256": "b29a3a06b24feb4f7a94706e754ec377658be84932a9bbc983b33212a6cea7f4",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A strip of black road disappears beneath turquoise water.",
+      "검은 도로의 스트립은 청록색 물 아래에 사라집니다."
+    ],
+    [
+      "Why would a highway to the ocean end at the bottom of a lake?",
+      "왜 바다로 가는 고속도로가 호수 바닥에서 끝나는 거죠?"
+    ],
+    [
+      "This is Attabad, in northern Pakistan.",
+      "이곳은 파키스탄 북부의 아타바드입니다."
+    ],
+    [
+      "Beyond the water, trucks now enter tunnels cut through the mountainside.",
+      "물 너머로, 트럭은 이제 산을 가로지르는 터널로 들어갑니다."
+    ],
+    [
+      "Follow one shipment from western China to the Arabian Sea, and a bigger question appears.",
+      "중국 서부에서 아라비아 해까지 한 척의 선박을 따라가면 더 큰 질문이 나타납니다."
+    ],
+    [
+      "What does it take to make this mountain route useful, day after day?",
+      "이 산악 루트를 매일매일 유용하게 만들기 위해서는 무엇이 필요합니까?"
+    ],
+    [
+      "The answer begins with a river that suddenly stopped moving.",
+      "답은 갑자기 움직임을 멈춘 강으로부터 시작됩니다."
+    ]
+  ]
+}

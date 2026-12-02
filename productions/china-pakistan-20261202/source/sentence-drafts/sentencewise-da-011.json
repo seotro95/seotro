@@ -1,0 +1,43 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Sæt en træ pakke sadel ved siden af en trailer fastgørelse. Begge objekter besvarer et spørgsmål: Hvordan forbliver lasten fastgjort, mens bæreren bevæger sig? Nu udvide udsigten. En campingvogn skal finde sit næste stoppested. En lastbil skal finde brændstof, en sikker parkeringsplads, og en pålidelig overgang. Denne sammenligning forklarer et tilbagevendende transportproblem. Det gør ikke en moderne motorvej identisk med en bestemt gammel sti. Dalene kan kanalisere bevægelse på tværs af mange perioder uden at bevare en ubrudt rute gennem hvert århundrede.",
+  "source_sha256": "c92e2dc042a88c1e2eaabe74df9bd258cdaf21ab50128b63c4e57347bb56a35d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Put a wooden pack saddle beside a trailer fastening.",
+      "Sæt en træ pakke sadel ved siden af en trailer fastgørelse."
+    ],
+    [
+      "Both objects answer a question: how does the load stay attached while the carrier moves?",
+      "Begge objekter besvarer et spørgsmål: Hvordan forbliver lasten fastgjort, mens bæreren bevæger sig?"
+    ],
+    [
+      "Now widen the view.",
+      "Nu udvide udsigten."
+    ],
+    [
+      "A caravan must find its next stopping place.",
+      "En campingvogn skal finde sit næste stoppested."
+    ],
+    [
+      "A truck must find fuel, a safe parking area, and a reliable crossing.",
+      "En lastbil skal finde brændstof, en sikker parkeringsplads, og en pålidelig overgang."
+    ],
+    [
+      "This comparison explains a recurring transport problem.",
+      "Denne sammenligning forklarer et tilbagevendende transportproblem."
+    ],
+    [
+      "It does not make a modern highway identical to a particular ancient trail.",
+      "Det gør ikke en moderne motorvej identisk med en bestemt gammel sti."
+    ],
+    [
+      "Valleys can channel movement across many periods without preserving one unbroken route through every century.",
+      "Dalene kan kanalisere bevægelse på tværs af mange perioder uden at bevare en ubrudt rute gennem hvert århundrede."
+    ]
+  ]
+}

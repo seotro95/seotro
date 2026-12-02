@@ -1,0 +1,35 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "De havenautoriteit van Gwadar vermeldt drie multifunctionele ligplaatsen langs een kade van ongeveer zeshonderd meter lang. Stel je een schip voor dat nadert vanuit de Arabische Zee. Hij heeft een geschikt kanaal nodig, voldoende water eronder en ruimte om te draaien en aan te leggen. De lading moet vervolgens worden verwerkt en verder worden vervoerd. De kustlijn biedt een positie. De dienst moet worden opgebouwd, door middel van apparatuur en mensen die de bewegingen van daadwerkelijke schepen en hun ladingen coördineren.",
+  "source_sha256": "d5fba2f92c0e227778b6f3c5ba0c0ab204da0c9156d2a582ebea47c4c86886f6",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Gwadar's port authority lists three multipurpose berths along a quay about six hundred metres long.",
+      "De havenautoriteit van Gwadar vermeldt drie multifunctionele ligplaatsen langs een kade van ongeveer zeshonderd meter lang."
+    ],
+    [
+      "Imagine a ship approaching from the Arabian Sea.",
+      "Stel je een schip voor dat nadert vanuit de Arabische Zee."
+    ],
+    [
+      "It needs a suitable channel, enough water beneath it, and space to turn and berth.",
+      "Hij heeft een geschikt kanaal nodig, voldoende water eronder en ruimte om te draaien en aan te leggen."
+    ],
+    [
+      "Its cargo then needs handling and onward transport.",
+      "De lading moet vervolgens worden verwerkt en verder worden vervoerd."
+    ],
+    [
+      "The coastline supplies a position.",
+      "De kustlijn biedt een positie."
+    ],
+    [
+      "The service must be built, through equipment and people coordinating the movements of actual vessels and their loads.",
+      "De dienst moet worden opgebouwd, door middel van apparatuur en mensen die de bewegingen van daadwerkelijke schepen en hun ladingen coördineren."
+    ]
+  ]
+}

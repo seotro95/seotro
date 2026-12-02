@@ -1,0 +1,35 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Bij Khunjerab bereikt de weg een grensovergang op bijna vijfduizend meter boven zeeniveau. Sneeuw en blootgestelde grond kunnen hetzelfde beeld innemen. Stel je voor dat je buiten een geparkeerd voertuig stapt. De lucht is dun, de wind waait over de open hellingen en het warme dal voelt heel ver weg. Een vrachtwagen heeft zijn lading naar de bergkam gebracht, maar de aankomst aan de grens is slechts één etappe. Chauffeurs, voertuigen, documenten, douaneprocedures en de verdere reis moeten allemaal voldoen aan de omstandigheden bij deze hoge poort.",
+  "source_sha256": "1d8a860f47c5557c2db1bb6b2dcf2735bb5522ce37f4ca1af0a23e234e2dbbaf",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "At Khunjerab, the road reaches a border crossing nearly five thousand metres above sea level.",
+      "Bij Khunjerab bereikt de weg een grensovergang op bijna vijfduizend meter boven zeeniveau."
+    ],
+    [
+      "Snow and exposed ground can occupy the same view.",
+      "Sneeuw en blootgestelde grond kunnen hetzelfde beeld innemen."
+    ],
+    [
+      "Imagine stepping outside a parked vehicle here.",
+      "Stel je voor dat je buiten een geparkeerd voertuig stapt."
+    ],
+    [
+      "The air is thin, the wind reaches across the open slopes, and the warm valley feels very far away.",
+      "De lucht is dun, de wind waait over de open hellingen en het warme dal voelt heel ver weg."
+    ],
+    [
+      "A truck has brought its cargo to the crest, but arrival at the border is only one stage.",
+      "Een vrachtwagen heeft zijn lading naar de bergkam gebracht, maar de aankomst aan de grens is slechts één etappe."
+    ],
+    [
+      "Drivers, vehicles, documents, customs procedures, and the onward journey all have to fit the conditions at this high gate.",
+      "Chauffeurs, voertuigen, documenten, douaneprocedures en de verdere reis moeten allemaal voldoen aan de omstandigheden bij deze hoge poort."
+    ]
+  ]
+}

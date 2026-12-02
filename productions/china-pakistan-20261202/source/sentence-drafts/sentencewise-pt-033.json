@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Dois contentores idênticos podem ter economias de transporte muito diferentes. Um carrega mercadorias valiosas que pesam relativamente pouco; outro carrega um produto pesado e barato. Seus proprietários podem escolher rotas diferentes a partir da mesma cidade. A carga muda a resposta. Um prazo, uma carga de retorno ou um novo destino alteram novamente o cálculo. Um corredor útil atrai clientes repetidamente. O sucesso significa que empresas suficientes encontram o serviço completo que vale a pena comprar, em vez de um veículo completando a jornada.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "Dois contentores idênticos podem ter economias de transporte muito diferentes."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "Um carrega mercadorias valiosas que pesam relativamente pouco; outro carrega um produto pesado e barato."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Seus proprietários podem escolher rotas diferentes a partir da mesma cidade."
+    ],
+    [
+      "The load changes the answer.",
+      "A carga muda a resposta."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "Um prazo, uma carga de retorno ou um novo destino alteram novamente o cálculo."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "Um corredor útil atrai clientes repetidamente."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "O sucesso significa que empresas suficientes encontram o serviço completo que vale a pena comprar, em vez de um veículo completando a jornada."
+    ]
+  ]
+}

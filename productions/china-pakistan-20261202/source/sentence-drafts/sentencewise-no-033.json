@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "To identiske containere kan ha svært forskjellig transportøkonomi. En bærer verdifulle varer som veier relativt lite, en annen holder et tungt, billig produkt. Deres eiere kan velge forskjellige ruter fra samme by. Belastningen endrer svaret. En tidsfrist, en returlast eller en ny destinasjon endrer beregningen igjen. En nyttig korridor tiltrekker kunder gjentatte ganger. Suksess betyr at nok bedrifter finner den komplette tjenesten verdt å kjøpe, i stedet for ett kjøretøy som fullfører reisen.",
+  "source_sha256": "efe3230411375aa4d3125f17d95809dbb6a48aebd84c598be087018ba247f051",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Two identical containers can have very different transport economics.",
+      "To identiske containere kan ha svært forskjellig transportøkonomi."
+    ],
+    [
+      "One carries valuable goods that weigh relatively little; another holds a heavy, inexpensive product.",
+      "En bærer verdifulle varer som veier relativt lite, en annen holder et tungt, billig produkt."
+    ],
+    [
+      "Their owners may choose different routes from the same city.",
+      "Deres eiere kan velge forskjellige ruter fra samme by."
+    ],
+    [
+      "The load changes the answer.",
+      "Belastningen endrer svaret."
+    ],
+    [
+      "A deadline, a return load, or a new destination changes the calculation again.",
+      "En tidsfrist, en returlast eller en ny destinasjon endrer beregningen igjen."
+    ],
+    [
+      "A useful corridor attracts customers repeatedly.",
+      "En nyttig korridor tiltrekker kunder gjentatte ganger."
+    ],
+    [
+      "Success means enough businesses finding the complete service worth buying, rather than one vehicle completing the journey.",
+      "Suksess betyr at nok bedrifter finner den komplette tjenesten verdt å kjøpe, i stedet for ett kjøretøy som fullfører reisen."
+    ]
+  ]
+}

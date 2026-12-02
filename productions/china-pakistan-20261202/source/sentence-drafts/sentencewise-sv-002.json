@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Den fjärde januari, två tusen tio, blockerade ett jordskred Hunza-floden. Vatten ackumulerades bakom berget och sväljde delar av Karakoram Highway, vilket avbröt en viktig förbindelse mellan Pakistan och Kina. Att rensa upp skräp skulle aldrig vara tillräckligt. Själva vägen var under vatten. Ingenjörer återställde så småningom förbindelsen med en ny inriktning som inkluderade fem tunnlar. Här är den första överraskningen: att nå havet beror på att överleva en sjö högt uppe i bergen. Dalen hade blivit ett hinder, och ersättaren skulle behöva hitta en annan väg genom den.",
+  "source_sha256": "0120ab5bb4b6be34d046d4df620c7f544babc3b7c07f97fe3e5c111aed85f116",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "On the fourth of January, two thousand ten, a landslide blocked the Hunza River.",
+      "Den fjärde januari, två tusen tio, blockerade ett jordskred Hunza-floden."
+    ],
+    [
+      "Water accumulated behind the rock and swallowed sections of the Karakoram Highway, severing a major connection between Pakistan and China.",
+      "Vatten ackumulerades bakom berget och sväljde delar av Karakoram Highway, vilket avbröt en viktig förbindelse mellan Pakistan och Kina."
+    ],
+    [
+      "Clearing debris would never be enough.",
+      "Att rensa upp skräp skulle aldrig vara tillräckligt."
+    ],
+    [
+      "The road itself was under water.",
+      "Själva vägen var under vatten."
+    ],
+    [
+      "Engineers eventually restored the link with a new alignment that included five tunnels.",
+      "Ingenjörer återställde så småningom förbindelsen med en ny inriktning som inkluderade fem tunnlar."
+    ],
+    [
+      "Here is the first surprise: reaching the sea depends on surviving a lake high in the mountains.",
+      "Här är den första överraskningen: att nå havet beror på att överleva en sjö högt uppe i bergen."
+    ],
+    [
+      "The valley had become the obstacle, and the replacement would have to find another way through it.",
+      "Dalen hade blivit ett hinder, och ersättaren skulle behöva hitta en annan väg genom den."
+    ]
+  ]
+}

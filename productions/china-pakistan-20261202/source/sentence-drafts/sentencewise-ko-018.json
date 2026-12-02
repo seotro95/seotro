@@ -1,0 +1,35 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "보호된 유지보수 구역 옆에 배수구가 있다고 상상해 보세요. 물은 도로 표면 대신 아래로 흐른다. 비와 녹는 물은 어딘가로 가야 합니다; 그 흐름을 방해하면 교통을 운반하는 구조물을 손상시킬 수 있습니다. 통제된 통로를 제공하는 굴뚝. 작은 구조물은 큰 책임을 지고 있습니다. 긴 산길을 가로질러 유명한 터널과 맞닿아 있으며, 아무도 사진을 찍기 위해 멈추지 않더라도 그들의 상태는 중요합니다.",
+  "source_sha256": "dfa49558efd36a2e4f7c5e6eff2d8937362048655b629f336241f2fa3c7bec7d",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a drainage opening beside a protected maintenance area.",
+      "보호된 유지보수 구역 옆에 배수구가 있다고 상상해 보세요."
+    ],
+    [
+      "Water passes beneath the road instead of across its surface.",
+      "물은 도로 표면 대신 아래로 흐른다."
+    ],
+    [
+      "Rain and meltwater need somewhere to go; obstructing that flow can damage the structure carrying the traffic.",
+      "비와 녹는 물은 어딘가로 가야 합니다; 그 흐름을 방해하면 교통을 운반하는 구조물을 손상시킬 수 있습니다."
+    ],
+    [
+      "A culvert provides a controlled passage.",
+      "통제된 통로를 제공하는 굴뚝."
+    ],
+    [
+      "Small structures carry large responsibilities.",
+      "작은 구조물은 큰 책임을 지고 있습니다."
+    ],
+    [
+      "Across a long mountain road, their condition matters alongside the famous tunnels, even when nobody stops to photograph them.",
+      "긴 산길을 가로질러 유명한 터널과 맞닿아 있으며, 아무도 사진을 찍기 위해 멈추지 않더라도 그들의 상태는 중요합니다."
+    ]
+  ]
+}

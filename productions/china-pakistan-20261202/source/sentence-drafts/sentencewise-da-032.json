@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "En masterplan skildrer en tilsigtet fremtid; en indvielse registrerer en bestemt milepæl; fortsat tjeneste kræver sit eget bevis. Disse bør holdes adskilt, når man bedømmer havnen og byen. Lufthavnen og frizonen tilføjer yderligere muligheder, men vores forsendelse har stadig brug for en forsendelsesforbindelse, der passer til sin kunde. Kranen kan sætte en kasse på en kaj. Det kan ikke skabe efterspørgsel efter indholdet. Efter bjergene og motorvejen har den hårdeste tilbageværende forhindring måske slet ingen dramatisk form. Det kan være en tom plads på en sejlplan.",
+  "source_sha256": "b6975182bc8a80a75b514180a4fd81bc23a14ac27d007ef646b82abe7ae2e2a0",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A master plan depicts an intended future; an inauguration records a particular milestone; continuing service requires its own evidence.",
+      "En masterplan skildrer en tilsigtet fremtid; en indvielse registrerer en bestemt milepæl; fortsat tjeneste kræver sit eget bevis."
+    ],
+    [
+      "These should remain separate when judging the port and city.",
+      "Disse bør holdes adskilt, når man bedømmer havnen og byen."
+    ],
+    [
+      "The airport and free zone add further possibilities, but our shipment still needs a shipping connection that suits its customer.",
+      "Lufthavnen og frizonen tilføjer yderligere muligheder, men vores forsendelse har stadig brug for en forsendelsesforbindelse, der passer til sin kunde."
+    ],
+    [
+      "The crane can put a box on a quay.",
+      "Kranen kan sætte en kasse på en kaj."
+    ],
+    [
+      "It cannot create demand for the contents.",
+      "Det kan ikke skabe efterspørgsel efter indholdet."
+    ],
+    [
+      "After the mountains and the highway, the hardest remaining obstacle may have no dramatic shape at all.",
+      "Efter bjergene og motorvejen har den hårdeste tilbageværende forhindring måske slet ingen dramatisk form."
+    ],
+    [
+      "It may be an empty space on a sailing schedule.",
+      "Det kan være en tom plads på en sejlplan."
+    ]
+  ]
+}

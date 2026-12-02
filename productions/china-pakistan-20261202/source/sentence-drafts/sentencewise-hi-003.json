@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "एक लोड ट्रक की कल्पना करें जो पानी के पास आ रहा है उस प्रतिस्थापन को खोलने से पहले. इसकी पत्तियाँ तैर नहीं सकतीं। एक नौका पार एक और स्थानांतरण जोड़ता है, एक और कतार, और एक लापता वितरण के लिए एक और मौका। दूर, एक जहाज का अपना छुट्टी का समय होता है. एक परिवहन गलियारे में वास्तव में यही होता है: अलग-अलग यात्राएं जो एक-दूसरे से सहमत होनी चाहिए। एक सुंदर सड़क समस्या का केवल एक हिस्सा हल करता है। अटाबाद में, लापता कनेक्शन ने इस निर्भरता को स्पष्ट कर दिया। एक टूटी हुई रेखा घाटी से बहुत दूर तक आंदोलनों को रोक सकती है।",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "एक लोड ट्रक की कल्पना करें जो पानी के पास आ रहा है उस प्रतिस्थापन को खोलने से पहले."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "इसकी पत्तियाँ तैर नहीं सकतीं।"
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "एक नौका पार एक और स्थानांतरण जोड़ता है, एक और कतार, और एक लापता वितरण के लिए एक और मौका।"
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "दूर, एक जहाज का अपना छुट्टी का समय होता है."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "एक परिवहन गलियारे में वास्तव में यही होता है: अलग-अलग यात्राएं जो एक-दूसरे से सहमत होनी चाहिए।"
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "एक सुंदर सड़क समस्या का केवल एक हिस्सा हल करता है।"
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "अटाबाद में, लापता कनेक्शन ने इस निर्भरता को स्पष्ट कर दिया।"
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "एक टूटी हुई रेखा घाटी से बहुत दूर तक आंदोलनों को रोक सकती है।"
+    ]
+  ]
+}

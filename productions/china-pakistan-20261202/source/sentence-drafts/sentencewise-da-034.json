@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Forestil dig en afsender, der sammenligner to faktiske tilbud. En rute har en længere afstand, men en forudsigelig forbindelse. En anden ser kortere ud, men indeholder usikker ventetid ved et transferpunkt. Det billigere valg på papiret kan blive dyrt, hvis lasten går glip af sin næste afgang. Opbevaring, yderligere håndtering og forsinkelser på modtagefabrikken kan ændre resultatet. Dette eksempel beregner ikke en universel pris for korridoren. Den forklarer, hvilke spørgsmål en retfærdig sammenligning skal stille, før man erklærer en rute for den åbenlyse vinder.",
+  "source_sha256": "2646068280f8a339c4df0d6564afdccfb377f31205758a514348993bc17e99b2",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine a dispatcher comparing two actual offers.",
+      "Forestil dig en afsender, der sammenligner to faktiske tilbud."
+    ],
+    [
+      "One route has a longer distance but a predictable connection.",
+      "En rute har en længere afstand, men en forudsigelig forbindelse."
+    ],
+    [
+      "Another looks shorter but includes uncertain waiting at a transfer point.",
+      "En anden ser kortere ud, men indeholder usikker ventetid ved et transferpunkt."
+    ],
+    [
+      "The cheaper choice on paper can become expensive if the load misses its next departure.",
+      "Det billigere valg på papiret kan blive dyrt, hvis lasten går glip af sin næste afgang."
+    ],
+    [
+      "Storage, additional handling, and delays at the receiving factory can change the result.",
+      "Opbevaring, yderligere håndtering og forsinkelser på modtagefabrikken kan ændre resultatet."
+    ],
+    [
+      "This example does not calculate a universal price for the corridor.",
+      "Dette eksempel beregner ikke en universel pris for korridoren."
+    ],
+    [
+      "It explains which questions a fair comparison must ask before declaring one route the obvious winner.",
+      "Den forklarer, hvilke spørgsmål en retfærdig sammenligning skal stille, før man erklærer en rute for den åbenlyse vinder."
+    ]
+  ]
+}

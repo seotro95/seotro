@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Forestill deg en lastet lastebil som nærmer seg vannet før den erstatningen åpnet. Lasten kan ikke svømme. En båt kryssing legger til en annen overføring, en annen kø, og en annen sjanse for en manglende levering. Langt borte har et skip sin egen avgangstid. Det er dette en transportkorridor egentlig inneholder: separate reiser som må stemme overens med hverandre. En vakker vei løser bare en del av problemet. I Attabad gjorde den manglende forbindelsen denne avhengigheten synlig. En brutt strekning kunne holde opp bevegelser langt utover dalen.",
+  "source_sha256": "106a9c6e06ac954e3a5184ba026239b6eadbfeb3c1b055978302599118a4fa8e",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Picture a loaded truck approaching the water before that replacement opened.",
+      "Forestill deg en lastet lastebil som nærmer seg vannet før den erstatningen åpnet."
+    ],
+    [
+      "Its cargo cannot swim.",
+      "Lasten kan ikke svømme."
+    ],
+    [
+      "A boat crossing adds another transfer, another queue, and another chance for a missed delivery.",
+      "En båt kryssing legger til en annen overføring, en annen kø, og en annen sjanse for en manglende levering."
+    ],
+    [
+      "Far away, a ship has its own departure time.",
+      "Langt borte har et skip sin egen avgangstid."
+    ],
+    [
+      "This is what a transport corridor really contains: separate journeys that must agree with one another.",
+      "Det er dette en transportkorridor egentlig inneholder: separate reiser som må stemme overens med hverandre."
+    ],
+    [
+      "A beautiful road solves only part of the problem.",
+      "En vakker vei løser bare en del av problemet."
+    ],
+    [
+      "At Attabad, the missing connection made that dependence visible.",
+      "I Attabad gjorde den manglende forbindelsen denne avhengigheten synlig."
+    ],
+    [
+      "One broken stretch could hold up movements far beyond the valley.",
+      "En brutt strekning kunne holde opp bevegelser langt utover dalen."
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Un pont et un tunnel résolvent également différents morceaux de l'alignement. L'un traverse une brèche, l'autre traverse une barrière. Entre eux, des sections ouvertes plus courtes doivent encore se connecter en toute sécurité à la route environnante. Pensez à assembler une phrase dans laquelle chaque mot doit rencontrer le suivant exactement au bon endroit. Un chaînon manquant brise le sens. Sur une route de fret, une liaison manquante interrompt le voyage. C’est pourquoi la réussite de la restauration va au-delà de la longueur totale de la roche excavée ou du pavage posé.",
+  "source_sha256": "ba4a618849af143bb7564450f0d32e35cc18042be9919b81a4b0160981c25d86",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A bridge and a tunnel also solve different pieces of the alignment.",
+      "Un pont et un tunnel résolvent également différents morceaux de l'alignement."
+    ],
+    [
+      "One spans a gap; the other passes through a barrier.",
+      "L'un traverse une brèche, l'autre traverse une barrière."
+    ],
+    [
+      "Between them, shorter open sections must still connect safely to the surrounding road.",
+      "Entre eux, des sections ouvertes plus courtes doivent encore se connecter en toute sécurité à la route environnante."
+    ],
+    [
+      "Think of assembling a sentence in which every word has to meet the next one at exactly the right place.",
+      "Pensez à assembler une phrase dans laquelle chaque mot doit rencontrer le suivant exactement au bon endroit."
+    ],
+    [
+      "A missing link breaks the meaning.",
+      "Un chaînon manquant brise le sens."
+    ],
+    [
+      "On a freight route, a missing connection breaks the journey.",
+      "Sur une route de fret, une liaison manquante interrompt le voyage."
+    ],
+    [
+      "That is why the successful restoration matters beyond the total length of rock excavated or pavement laid.",
+      "C’est pourquoi la réussite de la restauration va au-delà de la longueur totale de la roche excavée ou du pavage posé."
+    ]
+  ]
+}

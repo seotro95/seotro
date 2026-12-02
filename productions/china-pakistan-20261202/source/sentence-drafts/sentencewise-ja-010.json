@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "南はタシュクルガンとパキスタン国境付近の高地に向かう。 定住地，牧草地，淡い斜面，雪山が２点間の空間の概念に取って代わった。 高齢者の旅行者もこれらの景観を通る実用的な通路を見つけなければならなかった。 シルクロードは経路を変え、停留所のネットワークを形成した。 商人は水、食料、住居、動物、そして途中の人々との合意が必要だった。 彼らの旅行は、現代の輸送が舗装された表面を越えたサービスに依存するように、地元の接続の連鎖に依存していた。",
+  "source_sha256": "319620ca6a0e20299b702688a2d7e23151c114628d7d18b0bd34de7074f3233f",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Southward, the road leads towards Tashkurgan and the high country near the Pakistan border.",
+      "南はタシュクルガンとパキスタン国境付近の高地に向かう。"
+    ],
+    [
+      "Settlements, grazing land, pale slopes, and snow peaks replace the idea of an empty space between two points.",
+      "定住地，牧草地，淡い斜面，雪山が２点間の空間の概念に取って代わった。"
+    ],
+    [
+      "Older travellers also had to find workable passages through these landscapes.",
+      "高齢者の旅行者もこれらの景観を通る実用的な通路を見つけなければならなかった。"
+    ],
+    [
+      "The Silk Roads formed a network of changing routes and stopping places.",
+      "シルクロードは経路を変え、停留所のネットワークを形成した。"
+    ],
+    [
+      "Merchants needed water, food, shelter, animals, and agreements with the people along the way.",
+      "商人は水、食料、住居、動物、そして途中の人々との合意が必要だった。"
+    ],
+    [
+      "Their journeys depended on a chain of local connections, just as a modern shipment depends on services beyond the paved surface.",
+      "彼らの旅行は、現代の輸送が舗装された表面を越えたサービスに依存するように、地元の接続の連鎖に依存していた。"
+    ]
+  ]
+}

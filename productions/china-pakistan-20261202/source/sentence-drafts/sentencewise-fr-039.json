@@ -1,0 +1,35 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Imaginez que le conducteur vérifie la même fixation à la fin d’une longue journée. La grande route est devenue des décisions ordinaires: où s'arrêter, qui contacter et quand continuer. Plus au sud, un autre travailleur prépare une couchette ou contrôle un mouvement de conteneur. Leurs tâches doivent se rencontrer. La fiabilité se construit par la répétition. C’est ce qu’une cérémonie d’ouverture peut commencer mais ne peut pas terminer : rendre un voyage difficile suffisamment fiable pour que des étrangers puissent organiser leur travail autour de lui.",
+  "source_sha256": "69a9cd3acbf5ed68cd55538287fe94ddbd4e9f9810811d71eee4dd2183c8aaa9",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "Imagine the driver checking the same fastening at the end of a long day.",
+      "Imaginez que le conducteur vérifie la même fixation à la fin d’une longue journée."
+    ],
+    [
+      "The grand route has become ordinary decisions: where to stop, whom to contact, and when to proceed.",
+      "La grande route est devenue des décisions ordinaires: où s'arrêter, qui contacter et quand continuer."
+    ],
+    [
+      "Farther south, another worker prepares a berth or checks a container movement.",
+      "Plus au sud, un autre travailleur prépare une couchette ou contrôle un mouvement de conteneur."
+    ],
+    [
+      "Their tasks must meet.",
+      "Leurs tâches doivent se rencontrer."
+    ],
+    [
+      "Reliability is built through repetition.",
+      "La fiabilité se construit par la répétition."
+    ],
+    [
+      "This is what an opening ceremony can begin but cannot finish: making a difficult journey dependable enough that strangers can organize their work around it.",
+      "C’est ce qu’une cérémonie d’ouverture peut commencer mais ne peut pas terminer : rendre un voyage difficile suffisamment fiable pour que des étrangers puissent organiser leur travail autour de lui."
+    ]
+  ]
+}

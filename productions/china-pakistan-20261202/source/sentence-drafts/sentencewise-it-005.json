@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Una nave portacontainer trasporta migliaia di scatole di acciaio. Spostare lo stesso carico su strada e diventa un numero immenso di viaggi separati. In mare, le rotte trafficate incontrano anche passaggi stretti. Tra la penisola malese e Sumatra, lo stretto di Malacca collega gli oceani Indiano e Pacifico. La sua posizione è importante per il commercio tra il Medio Oriente e l'Asia orientale. Il collo di bottiglia ha conseguenze globali. Mantenere disponibili percorsi alternativi solleva questioni di resilienza e di distanza.",
+  "source_sha256": "ed892c793eeaec3ef2dfbc3952a20bb688b00e3b22b383f6bab04b5dc617cafc",
+  "provider": "MADLAD sentencewise revision fd0b557",
+  "editorial_reviewed": false,
+  "sentence_pairs": [
+    [
+      "A container ship carries thousands of steel boxes.",
+      "Una nave portacontainer trasporta migliaia di scatole di acciaio."
+    ],
+    [
+      "Move the same cargo by road and it becomes an immense number of separate trips.",
+      "Spostare lo stesso carico su strada e diventa un numero immenso di viaggi separati."
+    ],
+    [
+      "At sea, busy routes also encounter narrow passages.",
+      "In mare, le rotte trafficate incontrano anche passaggi stretti."
+    ],
+    [
+      "Between the Malay Peninsula and Sumatra, the Strait of Malacca links the Indian and Pacific Oceans.",
+      "Tra la penisola malese e Sumatra, lo stretto di Malacca collega gli oceani Indiano e Pacifico."
+    ],
+    [
+      "Its position matters to trade between the Middle East and East Asia.",
+      "La sua posizione è importante per il commercio tra il Medio Oriente e l'Asia orientale."
+    ],
+    [
+      "The bottleneck has global consequences.",
+      "Il collo di bottiglia ha conseguenze globali."
+    ],
+    [
+      "Keeping alternative routes available raises questions of resilience as well as distance.",
+      "Mantenere disponibili percorsi alternativi solleva questioni di resilienza e di distanza."
+    ]
+  ]
+}
