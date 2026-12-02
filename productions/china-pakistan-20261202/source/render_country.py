@@ -32,14 +32,15 @@ def main(lang):
  if profile['voice_id'].startswith('piper:'):import fast_backend as backend
  elif profile['voice_id'].startswith('supertonic:'):import multilingual_backend as backend
  def one(row):
-  parts=[row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170)
-  files=[];words=None
+  parts=pieces(row['text'],170) if lang=='fi' else ([row['text']] if edge else pieces(row['text'],110 if lang in ['ja','ko'] else 170))
+  files=[];words=[] if edge else None
   for i,text in enumerate(parts):
    path=out/f'raw-{row["id"]:03}-{i+1:02}.wav';meta=path.with_suffix('.json');sig=hashlib.sha256((text+'\0'+profile['voice_id']).encode()).hexdigest()
    if edge:
     from edge_transport import render
     result=render(text,profile['voice_id'],path,{'vi':'vi-VN','es':'es-ES','fr':'fr-FR','pt':'pt-PT','fi':'fi-FI'}[lang],attempts=4)
-    words=json.loads(path.with_suffix('.edge.words.json').read_text())
+    chunk_words=json.loads(path.with_suffix('.edge.words.json').read_text());base_offset=round(sum(p['seconds'] for p in files)*1e7)
+    words.extend([dict(w,offset=w['offset']+base_offset) for w in chunk_words])
    elif not(path.exists() and meta.exists() and json.loads(meta.read_text()).get('signature')==sig and json.loads(meta.read_text()).get('sha256')==sha(path)):
     result=backend.handle(dict(op='render',language=profile['backend_language'],voice=profile['voice_id'],text=text,output=str(path),threads=int(os.environ.get('VOICE_THREADS','2'))))
     result.update(signature=sig,sha256=sha(path),text_sha256=hashlib.sha256(text.encode()).hexdigest());meta.write_text(json.dumps(result,ensure_ascii=False,indent=2))
