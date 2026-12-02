@@ -1,5 +1,8 @@
 name: Karakoram collect translation drafts
 on:
+  push:
+    branches: [codex/china-pakistan-20m42s-20261202]
+    paths: [.github/workflows/karakoram-20261202-collect.yml]
   workflow_dispatch:
 permissions:
   actions: read
