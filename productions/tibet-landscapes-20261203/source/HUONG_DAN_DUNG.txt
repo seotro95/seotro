@@ -1,0 +1,39 @@
+HƯỚNG DẪN DỰNG — TIBET LANDSCAPES — 20:42
+
+Thời lượng phim: 1.242 giây. Bản chính dùng voice Mỹ Andrew. Các bản lồng tiếng khác có cùng tổng thời lượng; mười hai giọng căn từng đoạn theo timeline Anh, năm giọng đánh dấu sao giữ tốc độ 0,98× và căn theo chương. Không đổi cao độ.
+
+CẤU TRÚC:
+00:00–02:04: Cửa trên vách đá, câu hỏi chính, lịch sử kết thúc quyền lực Guge.
+02:04–04:08: Kinh thành như mạng đi lại, cung ứng và bảo trì.
+04:08–06:12: Lớp trầm tích và xâm thực Zanda.
+06:12–08:16: Tranh và không gian hang Dungkar/Piyang.
+08:16–10:20: Kailash, hành hương và các vùng đầu nguồn.
+10:20–12:24: Khyunglung, những địa điểm ứng viên cho kinh đô Zhangzhung.
+12:24–14:28: Yamdrok, màu hồ và cân bằng nước.
+14:28–16:32: Mustang thuộc Nepal, lối tiếp cận đã mất.
+16:32–18:36: Đồ vật, trao đổi và các bối cảnh sử dụng hang.
+18:36–20:42: Trở lại Tsaparang, trả lời và câu hỏi cuối.
+
+125 clip nguồn, mỗi clip tạo mười giây. Tổng nguyên liệu 1.250 giây, timeline dùng 1.242 giây: clip cuối chỉ dùng hai giây. 13 tệp TXT: mười hai tệp đầu mỗi tệp mười prompt, tệp cuối năm prompt. Không có cảnh bị bỏ ngầm; mã liên tục 001–125. Một số mô-típ quay lại để kết mạch kể nhưng hành động/góc quay khác nhau, không cần sinh lại một clip trùng nguyên xi.
+
+Mỗi prompt là một cú máy liên tục, không yêu cầu công cụ sinh tự dựng nhiều cú máy trong mười giây. Tệp TIMELINE_125_CANH.csv và ALL_PROMPTS.json ghi mốc dùng, chương và lời Anh thực tế trùng cảnh; một cảnh có thể đi qua ranh giới hai đoạn hoặc hai chương. Dùng dữ liệu lời đọc thực, không chia đều số chữ rồi coi là căn khớp.
+
+BA MƯƠI GIÂY ĐẦU:
+00:00–00:10 giữ cửa trên vách làm hình trung tâm, bắt đầu bằng chi tiết rõ; không logo mở đầu, không lời chào, không cảnh tổng quan trước câu hỏi.
+00:10–00:20 mở rộng để nhận ra cửa là một phần của sườn di tích; tiếp tục câu hỏi về cách sống ở đây.
+00:20–00:30 dùng dấu tường và lớp nền để dẫn tới thông tin cụ thể về Guge. Điểm trả thông tin đầu tiên nằm trong đoạn hai, không kéo hết phát hiện tới nửa sau phim.
+
+NHỊP VÀ HIỆU ỨNG:
+Cắt thẳng theo dấu câu/đổi vật thể là lựa chọn chính. Toàn cảnh cho quan hệ địa hình, trung cảnh cho đường đi và thao tác, cận cho vật liệu, mặt cắt cho cơ chế. Cứ khoảng một phút đưa người xem tới một chi tiết hoặc câu hỏi mới. Không ép mọi câu bằng nhau; tệp nhịp đọc chia khối ba đến mười giây.
+Chuyển mềm ngắn khoảng 0,2–0,4 giây chỉ ở đổi không gian/thời gian phù hợp. Nếu dùng chuyển cảnh chồng, phải bù phần chồng bằng handles hoặc kéo tổng độ dài cảnh từ nguyên liệu để tổng phim vẫn đúng 1.242 giây. Đừng trừ thời gian mỗi chỗ nối rồi làm voice dài hơn hình.
+Có thể tăng tương phản cục bộ nhẹ, giữ màu đất/đá tự nhiên và vùng sáng tuyết còn chi tiết. Tránh lạm dụng rung, flash, zoom cực nhanh hoặc hiệu ứng “khám phá bí mật” làm giả chứng cứ. Clip đã có chuyển động máy thì không thêm Ken Burns mạnh chồng lên.
+Mô phỏng địa tầng, lối tiếp cận, đường đi hoặc lịch sử là minh họa; khi xuất phim nên thêm nhãn nhỏ do người dựng thực hiện nếu cần để người xem phân biệt. Prompt không yêu cầu sinh chữ vào ảnh. Phụ đề dùng tệp SRT Anh, tùy chọn bật/tắt, không che vật thể đang giải thích.
+
+ÂM THANH:
+Bỏ toàn bộ audio của clip nguồn. Bản phim chính chỉ voice Anh; không nhạc, tiếng gió, hiệu ứng hay thoại phát sinh. MP3 được chuẩn hóa âm lượng và kiểm tra trọn tệp. Những bản quốc gia khác lưu riêng để thay vào cùng bản dựng.
+
+GIỚI HẠN HÌNH:
+Không trẻ em hoặc nhân vật có vẻ chưa trưởng thành, kể cả tượng, tranh, đám đông xa hoặc phản chiếu. Chỉ người trưởng thành tối thiểu hai mươi lăm tuổi khi cần người lấy tỷ lệ. Không phòng thí nghiệm. Không cảnh chôn cất/hài cốt. Không leo đỉnh Kailash, cung điện Zhangzhung được mô tả như đã xác nhận, đường hầm Yamdrok bị phát hiện hay thành phố kim tự tháp giả. Cảnh có người ngoài trời phải dùng lối đi ổn định, không đứng dưới khối đá nguy hiểm hoặc sát mép vực. Không khẳng định đã có phép quay tại di tích.
+
+ĐẦU RA HIỆN TẠI:
+Bộ này gồm kịch bản, prompt, phụ đề, hướng dẫn và voice. Chưa sinh 125 clip và chưa xuất MP4 dựng cuối. Chất lượng khớp vật thể thực tế còn cần kiểm tra các clip sau khi sinh, vì prompt không bảo đảm mô hình video luôn tạo đúng chi tiết.

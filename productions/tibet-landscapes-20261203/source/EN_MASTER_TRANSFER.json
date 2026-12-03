@@ -1,0 +1,57 @@
+{
+  "filename": "TIBET_LANDSCAPES_My_Tieng_Anh.mp3",
+  "bytes": 19872812,
+  "sha256": "3d9ed5fce5deab8857447fccaa3bb2258794330c4ed0b4e9fb66d4dd8b55a46b",
+  "parts": [
+    {
+      "name": "EN_001.bin",
+      "bytes": 2097152,
+      "sha256": "5fa6d14695ea29b67f14ffcc5fec472b4b2bc83e10b69c595418a1b06b900977"
+    },
+    {
+      "name": "EN_002.bin",
+      "bytes": 2097152,
+      "sha256": "9154f60a9b7a2be568fbf9d94b6ffd2cbbb7d37bfaad58d41a319900b64e14e1"
+    },
+    {
+      "name": "EN_003.bin",
+      "bytes": 2097152,
+      "sha256": "56b1663614212494bcfa025463ef3d761d9aafc20eb064419f2b0229c54296f7"
+    },
+    {
+      "name": "EN_004.bin",
+      "bytes": 2097152,
+      "sha256": "5a85ca6ee49082038d2fac18de6ba06463b8025f1a6a500f4af626ddaa8ed223"
+    },
+    {
+      "name": "EN_005.bin",
+      "bytes": 2097152,
+      "sha256": "543973134de9386772468f4d78e960fc15a3f63499f1a25566daa4f563782a4b"
+    },
+    {
+      "name": "EN_006.bin",
+      "bytes": 2097152,
+      "sha256": "76c35396551984d132301a0105f5bac34465de44835d8d50f9fa425cfbe3d101"
+    },
+    {
+      "name": "EN_007.bin",
+      "bytes": 2097152,
+      "sha256": "d4bab913f70030a1755aa9bfbbe3047224c026b2fae312f8106a473039ec4357"
+    },
+    {
+      "name": "EN_008.bin",
+      "bytes": 2097152,
+      "sha256": "ec09e58085eb7e699a9ccd27f379b9f57fbb27e8592aefb03570c939e5f71bbc"
+    },
+    {
+      "name": "EN_009.bin",
+      "bytes": 2097152,
+      "sha256": "9a976c83208fd0eb018fc2506335f423e40d525b4c566e9944df8c94a038c730"
+    },
+    {
+      "name": "EN_010.bin",
+      "bytes": 998444,
+      "sha256": "a73b2805d91c27e5235d07a584eedde08cf09dab5bec1948fcde0f3864832452"
+    }
+  ]
+}
