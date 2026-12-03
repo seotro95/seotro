@@ -304,7 +304,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Yksi yhteys oli henkilökohtainen ja uskonnollinen. Akbar kunnioitti suufiopettajaa Shaikh Salim Chishtiä, joka asui Sikrissä. Vuonna 1569 kaupungissa syntyi keisarin poika Salim, joka hallitsi myöhemmin nimellä Jahangir. Kertomukset pyhimyksen siunauksesta kuuluvat tarinaan Akbarin kiintymyksestä tähän paikkaan. Kuvittele keisarilliseen hoviin kuuluva sanansaattaja kiipeämässä kohti asutusta tuomassa uutisia, joilla on merkitystä dynastialle. Rakentaminen pyhimyksen lähelle yhdisti keisarin tulevaisuuden jo muille tärkeään paikkaan.",
+    "text": "Akbar kunnioitti Sikrissä asuvaa suufiopettajaa Shaikh Salim Chishtiä. Vuonna 1569 täällä syntyi keisarin poika Salim, tuleva Jahangir. Kertomukset pyhimyksen siunauksesta kuvaavat Akbarin kiintymystä paikkaan. Kuvittele hovin sanansaattaja nousemassa kohti asutusta tärkeine uutisineen. Pyhimyksen lähelle rakentaminen liitti keisarin tulevaisuuden jo muille tärkeään paikkaan.",
     "source_sha256": "f238423b5aed290ac1be01cda3124b75986281b0cb842e86ce56f09579f3d94f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "45ae2fa6d9c6f8887b529e6f0f372f4bfb3f5d4598843aadced5052725131ba8",
@@ -356,7 +356,8 @@
     "omitted_secondary_source_sentences": [
       "A location can acquire political weight through such associations."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Third measured chapter timing edit, .98 tempo and original pitch unchanged; meaning retained in more concise wording."
   },
   {
     "id": 7,
@@ -1329,7 +1330,7 @@
     "id": 24,
     "section": 6,
     "paragraph": 4,
-    "text": "Nämä kohtaamiset paljastavat Akbarin keisarillisen hovin kunnianhimon ja hänen rauhan periaatteensa kaikkien kanssa. Heidän ei pitäisi tehdä keisarin kaupungista pelkkää kuvaa nykyaikaisesta tasa-arvosta. Keisarillinen auktoriteetti säilyi. Myös keskustelurakennuksen tarkka tunnistaminen ja jälleenrakentaminen vaatii huolellisuutta; myöhempi kuva ei ole koskematon näky eräästä illasta. Pidä nämä rajat yhdessä. Mitä hovia palvelevalle kaupungille tapahtuu, kun hovi muuttaa muualle?",
+    "text": "Akbarin periaate rauhasta kaikkien kanssa ei tarkoittanut nykyajan tasa-arvoa. Keisarillinen valta säilyi. Keskustelutalon tarkka tunnistaminen on epävarmaa. Myöhempi piirros ei ole valokuva menneestä illasta. Hovi kokosi ihmisiä, taitoja ja varoja. Mitä niitä tuottavalle kaupungille tapahtui hovin muuttaessa muualle?",
     "source_sha256": "de61ba7b754cc92bf8b4feeb86ca4dc1e65ee6bcaac4e5cde57591627a4600fc",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "f7dcd9f778f31d01ce9b4427f7c0a158d03eb325922d3ba693682f33d15c5d23",
@@ -1377,7 +1378,8 @@
     "omitted_secondary_source_sentences": [
       "The books and accounts still reveal a court able to gather people, skills, and resources."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Third measured chapter timing edit, .98 tempo and original pitch unchanged; meaning retained in more concise wording."
   },
   {
     "id": 25,
