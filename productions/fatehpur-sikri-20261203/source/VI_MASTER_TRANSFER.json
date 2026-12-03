@@ -1,0 +1,62 @@
+{
+  "filename": "FATEHPUR_SIKRI_Viet_Nam_Nam_Minh.mp3",
+  "bytes": 21792812,
+  "sha256": "1e53ff7ae6902ea107361094df6dc295704e797dfe5901fb2e799672e6862f04",
+  "parts": [
+    {
+      "name": "VI_001.bin",
+      "bytes": 2097152,
+      "sha256": "f235e5502f2d9863e06fe9783a179480bfa35c40892b4ab6759b8c0788469dbb"
+    },
+    {
+      "name": "VI_002.bin",
+      "bytes": 2097152,
+      "sha256": "251d7a4c91cb1550e43b9ff5be1819008443542f2c6d7aa1eaafa3f9fb4dc503"
+    },
+    {
+      "name": "VI_003.bin",
+      "bytes": 2097152,
+      "sha256": "dfd24c5270277d2f9b515597103f0c5e6494de093cca26bc5b646c9f870c7a63"
+    },
+    {
+      "name": "VI_004.bin",
+      "bytes": 2097152,
+      "sha256": "7397a536659dc4625c4b825342bdc112c4af623ccd06c93fbe5cd073fd0105d4"
+    },
+    {
+      "name": "VI_005.bin",
+      "bytes": 2097152,
+      "sha256": "6f220dcf784155598b161e4f760182386e2677befcf2b8952c3a482f66e807a9"
+    },
+    {
+      "name": "VI_006.bin",
+      "bytes": 2097152,
+      "sha256": "92d9d383f520c37ba6058cf24a0d81a3d2d4a89349012105f6c8304b93c2993f"
+    },
+    {
+      "name": "VI_007.bin",
+      "bytes": 2097152,
+      "sha256": "a9ee274d59697997ccdbe1c5315b5a9290e3557aa8a86eca62198f357371e978"
+    },
+    {
+      "name": "VI_008.bin",
+      "bytes": 2097152,
+      "sha256": "f589ff51e51722105810d0a0c8f3c602c7e7c56480196f33b416c4351c83ae3c"
+    },
+    {
+      "name": "VI_009.bin",
+      "bytes": 2097152,
+      "sha256": "1403cb06cc7f60bf6458c174cfb4ffb3902da1f1b85585cdd4aa8366f2508a79"
+    },
+    {
+      "name": "VI_010.bin",
+      "bytes": 2097152,
+      "sha256": "2ed8b2304b686e13a51328569b629c23a86169cc33e99ca519a3720a75e8dd63"
+    },
+    {
+      "name": "VI_011.bin",
+      "bytes": 821292,
+      "sha256": "c9db3078f73cca6d340a633a6e253ac1bebb9c5d92e721fbd8332d4feca99837"
+    }
+  ]
+}
