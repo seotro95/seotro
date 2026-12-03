@@ -1,0 +1,28 @@
+import hashlib,json,sys,re,os,unicodedata
+from pathlib import Path
+import ctranslate2
+from transformers import AutoTokenizer
+R=Path(__file__).parent;D=R/'translations';D.mkdir(exist_ok=True);M=json.loads((R/'MASTER_EN.json').read_text());P=R/'runtime/madlad';tok=AutoTokenizer.from_pretrained(str(P),local_files_only=True);tr=ctranslate2.Translator(str(P),device='cpu',compute_type='int8',inter_threads=1,intra_threads=int(os.environ.get('MT_THREADS','4')))
+VERSION='tibet-landscapes-sentencewise-v1'
+def mt_source(t):
+ table={'sixteen thirty':'1630','fifteenth century':'15th century'}
+ for words,digits in table.items():
+  t=re.sub(r'\b'+re.escape(words)+r'\b',digits,t,flags=re.IGNORECASE)
+ return t
+def numbers(t):
+ t=''.join(str(unicodedata.digit(c)) if c.isdigit() else c for c in t);return sorted(set(re.findall(r'\d{2,}',t)))
+for lang in sys.argv[1:]:
+ assert '<2'+lang+'>' in tok.get_vocab(),lang
+ out=[]
+ for r in M['paragraphs']:
+  fp=D/f'checked-{lang}-{r["id"]:03}.json';signature=hashlib.sha256((r['text']+VERSION).encode()).hexdigest()
+  if fp.exists():
+   j=json.loads(fp.read_text())
+   if j.get('mt_input_signature')==signature:out.append(j);continue
+  sentences=re.split(r'(?<=[.!?])\s+',r['text']);inputs=[mt_source(s) for s in sentences]
+  res=tr.translate_batch([tok.convert_ids_to_tokens(tok('<2'+lang+'> '+s).input_ids) for s in inputs],beam_size=3,max_decoding_length=384,max_input_length=512)
+  texts=[tok.decode(tok.convert_tokens_to_ids(x.hypotheses[0]),skip_special_tokens=True).strip() for x in res];assert all(texts) and all(len(x.hypotheses[0])<384 for x in res),(lang,r['id'])
+  text=' '.join(texts);expected=numbers(' '.join(inputs));seen=numbers(text)
+  row=dict(id=r['id'],section=r['section'],paragraph=r['paragraph'],text=text,source_sha256=hashlib.sha256(r['text'].encode()).hexdigest(),provider='MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing',mt_input_signature=signature,editorial_reviewed=False,numeric_expected=expected,numeric_seen=seen,numeric_review_required=not set(expected).issubset(seen),sentence_pairs=[dict(source=s,mt_input=inp,translation=t) for s,inp,t in zip(sentences,inputs,texts)])
+  fp.write_text(json.dumps(row,ensure_ascii=False,indent=2));out.append(row);print('DRAFT_PARAGRAPH_COMPLETE',lang,r['id'],flush=True)
+ (D/f'{lang}.json').write_text(json.dumps(out,ensure_ascii=False,indent=2));print('FULL_TRANSLATION_DRAFT_COMPLETE',lang,len(out),flush=True)

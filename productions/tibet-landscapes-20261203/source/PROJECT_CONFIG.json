@@ -1,0 +1,15 @@
+{
+  "project": "tibet-landscapes",
+  "target_seconds": 1242,
+  "frames_48000": 59616000,
+  "source_prefix": "productions/tibet-landscapes-20261203/source/",
+  "branch": "codex/tibet-landscapes-20m42s-20261203",
+  "release": "tibet-landscapes-20m42s-20261203",
+  "base_name": "TIBET_LANDSCAPES",
+  "voice_count_requested": 17,
+  "prompt_count": 125,
+  "prompt_txt_count": 13,
+  "finnish_voice": "fi-FI-HarriNeural",
+  "finnish_requested": "fi-FI-HarriNeural",
+  "finnish_choice_pending": false
+}
