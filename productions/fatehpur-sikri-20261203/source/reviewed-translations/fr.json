@@ -531,7 +531,7 @@
     "id": 10,
     "section": 3,
     "paragraph": 2,
-    "text": "Imaginez un ouvrier remplissant un récipient sous le niveau du palais. Dans une illustration historique, un mécanisme de levage peut montrer comment le travail humain ou animal soulève l'eau avant que les canaux ne la transportent plus loin. Le principe est simple : soulever, stocker, distribuer. Il crée également des tâches pratiques. Quelqu'un doit faire fonctionner l'équipement, inspecter le parcours et remarquer lorsqu'un blocage interrompt le débit. Le tribunal reçoit l’eau ; les travailleurs rendent cette arrivée possible.",
+    "text": "Imaginez un ouvrier remplissant un récipient sous le niveau du palais. Dans une illustration historique, un mécanisme de levage peut montrer comment le travail humain ou animal soulève l'eau avant que les canaux ne la transportent plus loin. Le principe est simple : soulever, stocker, distribuer. Il crée également des tâches pratiques. Quelqu'un doit faire fonctionner l'équipement, inspecter le parcours et remarquer lorsqu'un blocage interrompt le débit. La cour reçoit l’eau ; les travailleurs rendent cette arrivée possible.",
     "source_sha256": "4f349c650c1eb7d60a9f58f7cc0c846dfc831ce4ac66c462b7fea52cade47ca8",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "f8ce8707477ffb01d576953bc6454af79cbc7b190d673bd311f7484ebf6bbf97",
@@ -591,7 +591,7 @@
     "id": 11,
     "section": 3,
     "paragraph": 3,
-    "text": "Descendez vers un niveau d'eau plus bas, en passant des marches de pierre plutôt que de regarder seulement la surface d'en haut. Ailleurs, un réservoir peut contenir une réserve tandis que des canaux relient des espaces séparés. Cette ville avait clairement l'ingénierie de l'eau. La question devient de savoir comment ces arrangements ont servi différents utilisateurs, à différentes hauteurs, à travers les changements de l'offre et de la demande. Le réseau doit fonctionner, pas seulement exister.",
+    "text": "Descendez vers un niveau d'eau plus bas, en passant des marches de pierre plutôt que de regarder seulement la surface d'en haut. Le stockage, l’accès et les variations saisonnières deviennent ainsi des expériences concrètes pour le visiteur. Ailleurs, un réservoir peut contenir une réserve tandis que des canaux relient des espaces séparés. Cette ville avait clairement l'ingénierie de l'eau. La question devient de savoir comment ces arrangements ont servi différents utilisateurs, à différentes hauteurs, à travers les changements de l'offre et de la demande. Le réseau doit fonctionner, pas seulement exister.",
     "source_sha256": "020d8a524a633a5291f54e1fc46acfea04113ff84c8ae24b9289be9ac6d334e0",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7d1def1b34b8239adadf1b272f1a9c62c7975f97bb50b586c185fca8226996c7",
@@ -2214,7 +2214,7 @@
     "id": 40,
     "section": 10,
     "paragraph": 4,
-    "text": "Les données probantes ne donnent pas la décision de chaque résident ni ne déterminent l'eau disponible à chaque saison. Cela donne une réponse plus claire à la question centrale: la cour impériale d'Akbar est partie, tandis que le lieu a continué à travers différentes utilisations, des visites ultérieures et un centre sacré vivant. Le pont de pierre mène toujours vers sa plate-forme surélevée. Combien de la vie quotidienne a-t-elle continué en dehors du registre impérial?",
+    "text": "Les données probantes ne donnent pas la décision de chaque résident ni ne déterminent l'eau disponible à chaque saison. Cela donne une réponse plus claire à la question centrale: la cour impériale d'Akbar est partie, tandis que le lieu a continué à travers différentes utilisations, des visites ultérieures et un centre sacré vivant. Le pont de pierre mène toujours vers sa plate-forme surélevée. Dehors, la lumière atteint la cour et le chemin vers la mosquée, au-delà du silence du palais. Combien de la vie quotidienne a-t-elle continué en dehors du registre impérial?",
     "source_sha256": "9fd9b6d1edcf60588302ba14e3f6e302605493e7b1773078c75cacc054cebba7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "974cfd4339e183626b8f9ec5e91bb149ab9854340828e817b34f3d43646cbeed",
@@ -2258,6 +2258,7 @@
       "Outside, light reaches the courtyard and the route towards the mosque.",
       "What we have recovered is a more precise ending to a capital, and a less complete ending to a city."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Restore concrete source scenes in chapters3 and10 to avoid excessive silence at fixed.98; correct court terminology."
   }
 ]
