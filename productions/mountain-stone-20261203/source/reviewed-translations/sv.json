@@ -1,0 +1,2085 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "En rak spricka skär över en bergsvägg. Har någon byggt det här, eller har berget gått sönder på det sättet? På nio platser blir stenen en terrass, ett torn, en kyrka och ibland bara en antydan till en mur. Den verkliga frågan är skarpare än vem som möjligen kunde ha gjort det. Vilka ledtrådar avslöjar mänskligt arbete och vilka ser bara övertygande ut? Vårt första svar väntar under en grön kulle i Java, där åldern på ett prov blev en mycket större historia.",
+    "source_sha256": "62f3fe33dd0bf981a1590b6bd57514e55bc6170fe57a8d0f65e8274d07edfb9b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d57705d3415916bf8a0a26018fcf53ee31d9ac29181b0b23594180b5c7c94f2b",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A straight seam cuts across a mountain face.",
+        "mt_input": "A straight seam cuts across a mountain face.",
+        "translation": "En rak spricka skär över en bergsvägg."
+      },
+      {
+        "source": "Did someone build this, or did the rock break that way?",
+        "mt_input": "Did someone build this, or did the rock break that way?",
+        "translation": "Har någon byggt det här, eller har berget gått sönder på det sättet?"
+      },
+      {
+        "source": "Across nine places, stone becomes a terrace, a tower, a church, and sometimes only the suggestion of a wall.",
+        "mt_input": "Across nine places, stone becomes a terrace, a tower, a church, and sometimes only the suggestion of a wall.",
+        "translation": "På nio platser blir stenen en terrass, ett torn, en kyrka och ibland bara en antydan till en mur."
+      },
+      {
+        "source": "The real question is sharper than who could possibly have done it.",
+        "mt_input": "The real question is sharper than who could possibly have done it.",
+        "translation": "Den verkliga frågan är skarpare än vem som möjligen kunde ha gjort det."
+      },
+      {
+        "source": "Which clues reveal human work, and which merely look convincing?",
+        "mt_input": "Which clues reveal human work, and which merely look convincing?",
+        "translation": "Vilka ledtrådar avslöjar mänskligt arbete och vilka ser bara övertygande ut?"
+      },
+      {
+        "source": "Our first answer waits beneath a green hill in Java, where the age of a sample became a much bigger story.",
+        "mt_input": "Our first answer waits beneath a green hill in Java, where the age of a sample became a much bigger story.",
+        "translation": "Vårt första svar väntar under en grön kulle i Java, där åldern på ett prov blev en mycket större historia."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Gunung Padang har stenterrasser på en vulkanisk kulle. Men påståendet att hela kullen dolde en utomordentligt uråldrig pyramid stötte på ett specifikt problem. År 2024 drog tidskriften tillbaka artikeln bakom detta påstående. De avgörande jordproverna hade inte varit säkert kopplade till byggnadsdetaljer. Ett datum för organiskt material blir inte automatiskt ett datum för en byggnad. Tänk dig att hitta gammalt kol under din dörr. Det kan vara äldre än huset. Den saknade länken är viktigare än den imponerande siffran.",
+    "source_sha256": "3ea4afb860c353d3261bf7f034494597014fa00bfeec941db3f015d5fb4005d7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "63705dafbec6ac7c22812d976baa33038237090a8548515db19daa4348bf3a03",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "2024"
+    ],
+    "numeric_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Gunung Padang has stone terraces on a volcanic hill.",
+        "mt_input": "Gunung Padang has stone terraces on a volcanic hill.",
+        "translation": "Gunung Padang har stenterrasser på en vulkanisk kulle."
+      },
+      {
+        "source": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+        "mt_input": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+        "translation": "Men påståendet att hela kullen dolde en utomordentligt uråldrig pyramid stötte på ett specifikt problem."
+      },
+      {
+        "source": "In twenty twenty-four, the journal retracted the paper behind that claim.",
+        "mt_input": "In 2024, the journal retracted the paper behind that claim.",
+        "translation": "År 2024 drog tidskriften tillbaka artikeln bakom detta påstående."
+      },
+      {
+        "source": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+        "mt_input": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+        "translation": "De avgörande jordproverna hade inte varit säkert kopplade till byggnadsdetaljer."
+      },
+      {
+        "source": "A date for organic material does not automatically become a date for a building.",
+        "mt_input": "A date for organic material does not automatically become a date for a building.",
+        "translation": "Ett datum för organiskt material blir inte automatiskt ett datum för en byggnad."
+      },
+      {
+        "source": "Imagine finding old charcoal beneath your doorstep.",
+        "mt_input": "Imagine finding old charcoal beneath your doorstep.",
+        "translation": "Tänk dig att hitta gammalt kol under din dörr."
+      },
+      {
+        "source": "It might be older than the house.",
+        "mt_input": "It might be older than the house.",
+        "translation": "Det kan vara äldre än huset."
+      },
+      {
+        "source": "The missing link matters more than the impressive number.",
+        "mt_input": "The missing link matters more than the impressive number.",
+        "translation": "Den saknade länken är viktigare än den imponerande siffran."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Klättra nu mot de synliga terrasserna. Mörka stenpelare ligger i arrangemang som gör toppen till en mänsklig plats i ett vulkaniskt landskap. Naturen tillhandahåller material, människor kan välja och omarrangera det. Det är separata händelser. Föreställ dig en illustration där lösa bitar blir en jämn gångyta, med stödstenar vid kanten. Ta sedan bort människorna från bilden och fråga vilka bevis deras aktivitet ska lämna. Den användbara sökningen är för relationer: placerade stenar, störd mark, associerade objekt och sekvenser som passar ihop.",
+    "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now climb towards the visible terraces.",
+        "mt_input": "Now climb towards the visible terraces.",
+        "translation": "Klättra nu mot de synliga terrasserna."
+      },
+      {
+        "source": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+        "mt_input": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+        "translation": "Mörka stenpelare ligger i arrangemang som gör toppen till en mänsklig plats i ett vulkaniskt landskap."
+      },
+      {
+        "source": "Nature supplies material; people can select and rearrange it.",
+        "mt_input": "Nature supplies material; people can select and rearrange it.",
+        "translation": "Naturen tillhandahåller material, människor kan välja och omarrangera det."
+      },
+      {
+        "source": "Those are separate events.",
+        "mt_input": "Those are separate events.",
+        "translation": "Det är separata händelser."
+      },
+      {
+        "source": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+        "mt_input": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+        "translation": "Föreställ dig en illustration där lösa bitar blir en jämn gångyta, med stödstenar vid kanten."
+      },
+      {
+        "source": "Then remove the people from the image and ask what evidence their activity should leave.",
+        "mt_input": "Then remove the people from the image and ask what evidence their activity should leave.",
+        "translation": "Ta sedan bort människorna från bilden och fråga vilka bevis deras aktivitet ska lämna."
+      },
+      {
+        "source": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+        "mt_input": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+        "translation": "Den användbara sökningen är för relationer: placerade stenar, störd mark, associerade objekt och sekvenser som passar ihop."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Indragningen raderar inte terrasserna eller reglerar varje fas av backens användning. Det tar bort stöd för en spektakulär tolkning av djupa datum. Det är vår första regel: datum för den händelse du försöker förklara. Vi kan behålla utsikten, klättringen och nyfikenheten samtidigt som vi ändrar slutsatsen. Nästa plats vänder problemet runt. Där är murverket omisskännligt och byggarnas kulturella identitet är etablerad. Varför beskrevs då en hel afrikansk stad en gång som någon annans prestation?",
+    "source_sha256": "2ecb6a6e56fc4ba2184b250b228e62d2b426489a2a6f074c38927050592e1519",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c37a15dc35eb54024a0f98852db69973f25512a2761389e16292ed2b087c127a",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The retraction does not erase the terraces or settle every phase of the hill's use.",
+        "mt_input": "The retraction does not erase the terraces or settle every phase of the hill's use.",
+        "translation": "Indragningen raderar inte terrasserna eller reglerar varje fas av backens användning."
+      },
+      {
+        "source": "It removes support for one spectacular interpretation of deep dates.",
+        "mt_input": "It removes support for one spectacular interpretation of deep dates.",
+        "translation": "Det tar bort stöd för en spektakulär tolkning av djupa datum."
+      },
+      {
+        "source": "That is our first rule: date the event you are trying to explain.",
+        "mt_input": "That is our first rule: date the event you are trying to explain.",
+        "translation": "Det är vår första regel: datum för den händelse du försöker förklara."
+      },
+      {
+        "source": "We can keep the view, the climb, and the curiosity while changing the conclusion.",
+        "mt_input": "We can keep the view, the climb, and the curiosity while changing the conclusion.",
+        "translation": "Vi kan behålla utsikten, klättringen och nyfikenheten samtidigt som vi ändrar slutsatsen."
+      },
+      {
+        "source": "The next place turns the problem around.",
+        "mt_input": "The next place turns the problem around.",
+        "translation": "Nästa plats vänder problemet runt."
+      },
+      {
+        "source": "There the masonry is unmistakable, and the builders' cultural identity is established.",
+        "mt_input": "There the masonry is unmistakable, and the builders' cultural identity is established.",
+        "translation": "Där är murverket omisskännligt och byggarnas kulturella identitet är etablerad."
+      },
+      {
+        "source": "Why, then, was a whole African city once described as somebody else's achievement?",
+        "mt_input": "Why, then, was a whole African city once described as somebody else's achievement?",
+        "translation": "Varför beskrevs då en hel afrikansk stad en gång som någon annans prestation?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Vid Stora Zimbabwe böjer sig en mur bort tills dess bortre ände glider ur sikte. Granitblock vilar på granitblock utan en murbruksfog som håller ihop dem. Dessa var verk av afrikanska samhällen som var förknippade med shonafolkets förfäder. Stadens huvudsakliga medeltida historia tillhör århundradena före det europeiska kolonialstyret. Dess enorma omfattning uppmuntrade en gång utomstående att uppfinna utländska byggare. Arkeologin vände upp och ner på dessa berättelser. Det olösta syftet med en byggnad får aldrig förväxlas med en olöslig identitet för den civilisation som byggde den.",
+    "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+        "mt_input": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+        "translation": "Vid Stora Zimbabwe böjer sig en mur bort tills dess bortre ände glider ur sikte."
+      },
+      {
+        "source": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+        "mt_input": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+        "translation": "Granitblock vilar på granitblock utan en murbruksfog som håller ihop dem."
+      },
+      {
+        "source": "These were the works of African communities associated with the ancestors of the Shona.",
+        "mt_input": "These were the works of African communities associated with the ancestors of the Shona.",
+        "translation": "Dessa var verk av afrikanska samhällen som var förknippade med shonafolkets förfäder."
+      },
+      {
+        "source": "The city's main medieval history belongs to the centuries before European colonial rule.",
+        "mt_input": "The city's main medieval history belongs to the centuries before European colonial rule.",
+        "translation": "Stadens huvudsakliga medeltida historia tillhör århundradena före det europeiska kolonialstyret."
+      },
+      {
+        "source": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+        "mt_input": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+        "translation": "Dess enorma omfattning uppmuntrade en gång utomstående att uppfinna utländska byggare."
+      },
+      {
+        "source": "Archaeology overturned those stories.",
+        "mt_input": "Archaeology overturned those stories.",
+        "translation": "Arkeologin vände upp och ner på dessa berättelser."
+      },
+      {
+        "source": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+        "mt_input": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+        "translation": "Det olösta syftet med en byggnad får aldrig förväxlas med en olöslig identitet för den civilisation som byggde den."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Föreställ dig att du rör dig bredvid väggen i gånghastighet. Stenlagren behöver inte vara identiska för att bära tillsammans. Tyngden färdas ner genom stenarna, medan väggens tjocklek och inåtgående lutning hjälper till att hålla vikten stödd. En gipsvägg är inte en stapel som på något sätt ignorerar gravitationen. Dess arrangemang beror på gravitationen. Den omgivande graniten kunde delas upp i användbara bitar som byggare sedan valde ut och monterade. Titta på en kontakt och sedan på nästa. Prestationen växer genom upprepade val, gjorda över en mycket större bit arkitektur.",
+    "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine moving beside the wall at walking speed.",
+        "mt_input": "Imagine moving beside the wall at walking speed.",
+        "translation": "Föreställ dig att du rör dig bredvid väggen i gånghastighet."
+      },
+      {
+        "source": "Its courses do not have to be identical to work together.",
+        "mt_input": "Its courses do not have to be identical to work together.",
+        "translation": "Stenlagren behöver inte vara identiska för att bära tillsammans."
+      },
+      {
+        "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+        "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+        "translation": "Tyngden färdas ner genom stenarna, medan väggens tjocklek och inåtgående lutning hjälper till att hålla vikten stödd."
+      },
+      {
+        "source": "A dry wall is not a stack that somehow ignores gravity.",
+        "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+        "translation": "En gipsvägg är inte en stapel som på något sätt ignorerar gravitationen."
+      },
+      {
+        "source": "Its arrangement depends on gravity.",
+        "mt_input": "Its arrangement depends on gravity.",
+        "translation": "Dess arrangemang beror på gravitationen."
+      },
+      {
+        "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+        "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+        "translation": "Den omgivande graniten kunde delas upp i användbara bitar som byggare sedan valde ut och monterade."
+      },
+      {
+        "source": "Look at one contact, then the next.",
+        "mt_input": "Look at one contact, then the next.",
+        "translation": "Titta på en kontakt och sedan på nästa."
+      },
+      {
+        "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+        "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+        "translation": "Prestationen växer genom upprepade val, gjorda över en mycket större bit arkitektur."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "En smal väg leder oss mot det koniska tornet inne i Stora Inhägnaden. Formen är slående: massivt murverk som reser sig utan ett vanligt rum inuti. Här överlever ett mer exakt mysterium. Vilket socialt eller symboliskt arbete utförde den formen? Ett torn kan tillkännage auktoritet utan att fungera som en utkiksplats. Väggar kan organisera tillträde, visa resurser och forma möten samt skydda en entré. Föreställ dig att någon passerar mellan höga stenytor, med nästa utrymme dolt framför. Arkitekturen kan göra makt till något som en människa känner när hon går.",
+    "source_sha256": "af38e0fdda92bdeead6856e08d77849717ae03b068e77a7b518a506074d62787",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "eea5f99e1f2c9f96b5e1649f4272639cdfc12e5dd4444309bb2fd71a339d48c0",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+        "mt_input": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+        "translation": "En smal väg leder oss mot det koniska tornet inne i Stora Inhägnaden."
+      },
+      {
+        "source": "The form is striking: solid masonry rising without an ordinary room inside.",
+        "mt_input": "The form is striking: solid masonry rising without an ordinary room inside.",
+        "translation": "Formen är slående: massivt murverk som reser sig utan ett vanligt rum inuti."
+      },
+      {
+        "source": "Here a more precise mystery survives.",
+        "mt_input": "Here a more precise mystery survives.",
+        "translation": "Här överlever ett mer exakt mysterium."
+      },
+      {
+        "source": "What social or symbolic work did that shape perform?",
+        "mt_input": "What social or symbolic work did that shape perform?",
+        "translation": "Vilket socialt eller symboliskt arbete utförde den formen?"
+      },
+      {
+        "source": "A tower can announce authority without acting as a lookout.",
+        "mt_input": "A tower can announce authority without acting as a lookout.",
+        "translation": "Ett torn kan tillkännage auktoritet utan att fungera som en utkiksplats."
+      },
+      {
+        "source": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+        "mt_input": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+        "translation": "Väggar kan organisera tillträde, visa resurser och forma möten samt skydda en entré."
+      },
+      {
+        "source": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+        "mt_input": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+        "translation": "Föreställ dig att någon passerar mellan höga stenytor, med nästa utrymme dolt framför."
+      },
+      {
+        "source": "Architecture can make power something a person feels while walking.",
+        "mt_input": "Architecture can make power something a person feels while walking.",
+        "translation": "Arkitekturen kan göra makt till något som en människa känner när hon går."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Vi bör inte tilldela varje mur en försvarsfunktion, eller låtsas att det koniska tornets betydelse är slutgiltigt avgjord. Men ingen av dessa osäkerheter återupplivar den förkastade historien om okända utländska grundare. Separera de kända byggarna från frågorna om enskilda utrymmen. På nästa plats är problemet varken en försvunnen civilisation eller en enorm mur. Det är en liten belastning, en exponerad kant och en mycket lång droppe. Hur når vanligt byggnadsmaterial upp till toppen av en kalkstenspelare?",
+    "source_sha256": "d3cef4de8628cd87dfa968c1a8f9969e41eeb873e539f43caf2e678f134d9bea",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4cbec6bc31bfa464538806b81e971130945629c70779888958e04ad57f356be9",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "We should not assign every wall one defensive function, or pretend that the conical tower's meaning is finally settled.",
+        "mt_input": "We should not assign every wall one defensive function, or pretend that the conical tower's meaning is finally settled.",
+        "translation": "Vi bör inte tilldela varje mur en försvarsfunktion, eller låtsas att det koniska tornets betydelse är slutgiltigt avgjord."
+      },
+      {
+        "source": "But neither uncertainty revives the rejected story of unknown foreign founders.",
+        "mt_input": "But neither uncertainty revives the rejected story of unknown foreign founders.",
+        "translation": "Men ingen av dessa osäkerheter återupplivar den förkastade historien om okända utländska grundare."
+      },
+      {
+        "source": "Separate the known builders from the questions about particular spaces.",
+        "mt_input": "Separate the known builders from the questions about particular spaces.",
+        "translation": "Separera de kända byggarna från frågorna om enskilda utrymmen."
+      },
+      {
+        "source": "At the next site, the problem is neither a vanished civilization nor an enormous wall.",
+        "mt_input": "At the next site, the problem is neither a vanished civilization nor an enormous wall.",
+        "translation": "På nästa plats är problemet varken en försvunnen civilisation eller en enorm mur."
+      },
+      {
+        "source": "It is a small load, an exposed edge, and a very long drop.",
+        "mt_input": "It is a small load, an exposed edge, and a very long drop.",
+        "translation": "Det är en liten belastning, en exponerad kant och en mycket lång droppe."
+      },
+      {
+        "source": "How does ordinary building material reach the top of a limestone pillar?",
+        "mt_input": "How does ordinary building material reach the top of a limestone pillar?",
+        "translation": "Hur når vanligt byggnadsmaterial upp till toppen av en kalkstenspelare?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Katskhi-pelaren reser sig cirka 40 meter över marken i västra Georgien. Den naturliga pelaren bär resterna av en liten religiös inrättning på sin topp. Dess storlek är nästan intim jämfört med en stad, men ändå har varje användbart föremål en extra resa innan det kan anlända. Sten, timmer, mat och vatten måste övervinna samma höjd. Föreställ dig att du står på botten med en behållare i händerna. Att titta upp är lätt. Att leverera det du bär är det verkliga ingenjörsproblemet.",
+    "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "40"
+    ],
+    "numeric_seen": [
+      "40"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Katskhi Pillar rises around forty metres above the ground in western Georgia.",
+        "mt_input": "Katskhi Pillar rises around 40 metres above the ground in western Georgia.",
+        "translation": "Katskhi-pelaren reser sig cirka 40 meter över marken i västra Georgien."
+      },
+      {
+        "source": "The natural column carries the remains of a small religious establishment on its summit.",
+        "mt_input": "The natural column carries the remains of a small religious establishment on its summit.",
+        "translation": "Den naturliga pelaren bär resterna av en liten religiös inrättning på sin topp."
+      },
+      {
+        "source": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+        "mt_input": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+        "translation": "Dess storlek är nästan intim jämfört med en stad, men ändå har varje användbart föremål en extra resa innan det kan anlända."
+      },
+      {
+        "source": "Stone, timber, food, and water must overcome the same height.",
+        "mt_input": "Stone, timber, food, and water must overcome the same height.",
+        "translation": "Sten, timmer, mat och vatten måste övervinna samma höjd."
+      },
+      {
+        "source": "Imagine standing at the bottom with a container in your hands.",
+        "mt_input": "Imagine standing at the bottom with a container in your hands.",
+        "translation": "Föreställ dig att du står på botten med en behållare i händerna."
+      },
+      {
+        "source": "Looking up is easy.",
+        "mt_input": "Looking up is easy.",
+        "translation": "Att titta upp är lätt."
+      },
+      {
+        "source": "Delivering what you carry is the real engineering problem.",
+        "mt_input": "Delivering what you carry is the real engineering problem.",
+        "translation": "Att leverera det du bär är det verkliga ingenjörsproblemet."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "En modern kartläggningsexpedition nådde toppen 1944. Det var en dokumenterad modern undersökning, inte den första mänskliga ankomsten till en plats som redan bär byggnader. Bergets kvarlevor hör till Georgiens kristna historia och traditioner av religiös reträtt. Stenpelaren är naturlig, sysselsättningen ovanför den är mänsklig. Från skogen kan dessa två historier framstå som ett enda omöjligt monument. Flytta närmare och de separerar. Klippan ger en svår plats. Människor bestämmer sig för att bo där och måste organisera ett sätt att fortsätta leva där.",
+    "source_sha256": "85712cd7c085d132491b9e16c2a3abeb80d0ff5177d0b9625401f47a501aff57",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3b773929ecffe4f0da8440fed4cc3b266276d7731142bd5ca117f886bfd60758",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1944"
+    ],
+    "numeric_seen": [
+      "1944"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A modern survey expedition reached the summit in nineteen forty-four.",
+        "mt_input": "A modern survey expedition reached the summit in 1944.",
+        "translation": "En modern kartläggningsexpedition nådde toppen 1944."
+      },
+      {
+        "source": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+        "mt_input": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+        "translation": "Det var en dokumenterad modern undersökning, inte den första mänskliga ankomsten till en plats som redan bär byggnader."
+      },
+      {
+        "source": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+        "mt_input": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+        "translation": "Bergets kvarlevor hör till Georgiens kristna historia och traditioner av religiös reträtt."
+      },
+      {
+        "source": "The stone column is natural; the occupation above it is human.",
+        "mt_input": "The stone column is natural; the occupation above it is human.",
+        "translation": "Stenpelaren är naturlig, sysselsättningen ovanför den är mänsklig."
+      },
+      {
+        "source": "From the forest, those two histories can appear to be one impossible monument.",
+        "mt_input": "From the forest, those two histories can appear to be one impossible monument.",
+        "translation": "Från skogen kan dessa två historier framstå som ett enda omöjligt monument."
+      },
+      {
+        "source": "Move closer and they separate.",
+        "mt_input": "Move closer and they separate.",
+        "translation": "Flytta närmare och de separerar."
+      },
+      {
+        "source": "The rock provides a difficult location.",
+        "mt_input": "The rock provides a difficult location.",
+        "translation": "Klippan ger en svår plats."
+      },
+      {
+        "source": "People decide to live there and must organize a way to keep living there.",
+        "mt_input": "People decide to live there and must organize a way to keep living there.",
+        "translation": "Människor bestämmer sig för att bo där och måste organisera ett sätt att fortsätta leva där."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Tänk på en möjlig leveransoperation som en illustration, inte en återvunnen scen. En säkrad container höjs medan arbetarna kontrollerar den från skyddade positioner. Behållaren måste undvika att träffa berget. Någon måste ta emot den utan att gå utanför en säker kant. Rep, fäste, last och kommunikation blir delar av ett system. Att minska storleken på varje leverans kan göra en svår höjd mer hanterbar, även om upprepade resor ökar arbetet. Ett blygsamt rum ovanför skogen innebär därför aktivitet under den. Ensamhet på toppen kräver fortfarande kontakter.",
+    "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Consider a possible supply operation as an illustration, not a recovered scene.",
+        "mt_input": "Consider a possible supply operation as an illustration, not a recovered scene.",
+        "translation": "Tänk på en möjlig leveransoperation som en illustration, inte en återvunnen scen."
+      },
+      {
+        "source": "A secured container rises while workers control it from protected positions.",
+        "mt_input": "A secured container rises while workers control it from protected positions.",
+        "translation": "En säkrad container höjs medan arbetarna kontrollerar den från skyddade positioner."
+      },
+      {
+        "source": "The container must avoid striking the rock.",
+        "mt_input": "The container must avoid striking the rock.",
+        "translation": "Behållaren måste undvika att träffa berget."
+      },
+      {
+        "source": "Someone must receive it without stepping beyond a safe edge.",
+        "mt_input": "Someone must receive it without stepping beyond a safe edge.",
+        "translation": "Någon måste ta emot den utan att gå utanför en säker kant."
+      },
+      {
+        "source": "Rope, attachment, load, and communication become parts of one system.",
+        "mt_input": "Rope, attachment, load, and communication become parts of one system.",
+        "translation": "Rep, fäste, last och kommunikation blir delar av ett system."
+      },
+      {
+        "source": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+        "mt_input": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+        "translation": "Att minska storleken på varje leverans kan göra en svår höjd mer hanterbar, även om upprepade resor ökar arbetet."
+      },
+      {
+        "source": "A modest room above the forest therefore implies activity below it.",
+        "mt_input": "A modest room above the forest therefore implies activity below it.",
+        "translation": "Ett blygsamt rum ovanför skogen innebär därför aktivitet under den."
+      },
+      {
+        "source": "Solitude at the top still requires connections.",
+        "mt_input": "Solitude at the top still requires connections.",
+        "translation": "Ensamhet på toppen kräver fortfarande kontakter."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "De bevarade byggnaderna ger oss inte en fullständig bruksanvisning för varje tidig bestigning. Inte heller bör dagens stege projiceras oförändrad in i det förflutna. Den breda inställningen av religiös ockupation är mycket tydligare än den exakta sekvensen av leveranser. Håll den distinktionen medan du tittar på den lilla toppen. Vid Ellora i Indien ställdes nästa byggare inför en annan typ av problem. Istället för att bära sten upp till ett rum, lämnade de ett rum inuti stenen. Vad måste tas bort innan byggnaden kan visas?",
+    "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+        "mt_input": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+        "translation": "De bevarade byggnaderna ger oss inte en fullständig bruksanvisning för varje tidig bestigning."
+      },
+      {
+        "source": "Nor should today's ladder be projected unchanged into the past.",
+        "mt_input": "Nor should today's ladder be projected unchanged into the past.",
+        "translation": "Inte heller bör dagens stege projiceras oförändrad in i det förflutna."
+      },
+      {
+        "source": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+        "mt_input": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+        "translation": "Den breda inställningen av religiös ockupation är mycket tydligare än den exakta sekvensen av leveranser."
+      },
+      {
+        "source": "Keep that distinction while looking at the tiny summit.",
+        "mt_input": "Keep that distinction while looking at the tiny summit.",
+        "translation": "Håll den distinktionen medan du tittar på den lilla toppen."
+      },
+      {
+        "source": "At Ellora in India, the next builders faced another kind of problem.",
+        "mt_input": "At Ellora in India, the next builders faced another kind of problem.",
+        "translation": "Vid Ellora i Indien ställdes nästa byggare inför en annan typ av problem."
+      },
+      {
+        "source": "Instead of carrying stone up to a room, they left a room inside the stone.",
+        "mt_input": "Instead of carrying stone up to a room, they left a room inside the stone.",
+        "translation": "Istället för att bära sten upp till ett rum, lämnade de ett rum inuti stenen."
+      },
+      {
+        "source": "What must be removed before the building can appear?",
+        "mt_input": "What must be removed before the building can appear?",
+        "translation": "Vad måste tas bort innan byggnaden kan visas?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "Vid Kailasa reser sig en huggen pelare från samma bergsmassiv som arkitekturen runt den. Detta är grotta sexton i Ellora, associerad med Rashtrakuta härskare Krishna den första på 700-talet. Den mänskliga och historiska miljön är inte tom. Det häpnadsväckande inslaget är metoden. Utgrävning från sluttningen skapade arkitektur genom att ta bort material. Gå in på den öppna gården och titta mot den kvarvarande stenen runt templet. Det utrymme du upptar är en del av verket, inte bara bakgrunden bakom det.",
+    "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [
+      "700"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+        "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+        "translation": "Vid Kailasa reser sig en huggen pelare från samma bergsmassiv som arkitekturen runt den."
+      },
+      {
+        "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+        "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+        "translation": "Detta är grotta sexton i Ellora, associerad med Rashtrakuta härskare Krishna den första på 700-talet."
+      },
+      {
+        "source": "The human and historical setting is not blank.",
+        "mt_input": "The human and historical setting is not blank.",
+        "translation": "Den mänskliga och historiska miljön är inte tom."
+      },
+      {
+        "source": "The astonishing feature is the method.",
+        "mt_input": "The astonishing feature is the method.",
+        "translation": "Det häpnadsväckande inslaget är metoden."
+      },
+      {
+        "source": "Excavation from the hillside created architecture by taking material away.",
+        "mt_input": "Excavation from the hillside created architecture by taking material away.",
+        "translation": "Utgrävning från sluttningen skapade arkitektur genom att ta bort material."
+      },
+      {
+        "source": "Walk into the open court and look towards the remaining rock around the temple.",
+        "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+        "translation": "Gå in på den öppna gården och titta mot den kvarvarande stenen runt templet."
+      },
+      {
+        "source": "The space you occupy is part of the work, not merely the background behind it.",
+        "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+        "translation": "Det utrymme du upptar är en del av verket, inte bara bakgrunden bakom det."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Föreställ dig en illustrerande sekvens som börjar på toppen av en fast massa. Arbetsytan öppnas runt den avsedda strukturen. Mer sten kommer ut, medan utvalt material stannar kvar för att bli väggar, pelare och skulpterade ytor. Arbetarna måste hålla reda på vad de sparar lika noggrant som vad de tar bort. En bit bortklippt kan inte sättas tillbaka som obruten klippa. Därför är planering och kontroll viktigt. Det gör inte kvalificerat mänskligt arbete omöjligt. Det negativa utrymmet är en uppteckning av beslut lika mycket som själva templet.",
+    "source_sha256": "0f85e7c83f0264aacc1b044a262edef9736ca121bf0da9a2c3ea8414cef5c703",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e5270db0e11f06dd38a320aad483cad061751b777e143a8d88a3d7653745087c",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+        "mt_input": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+        "translation": "Föreställ dig en illustrerande sekvens som börjar på toppen av en fast massa."
+      },
+      {
+        "source": "Working space opens around the intended structure.",
+        "mt_input": "Working space opens around the intended structure.",
+        "translation": "Arbetsytan öppnas runt den avsedda strukturen."
+      },
+      {
+        "source": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+        "mt_input": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+        "translation": "Mer sten kommer ut, medan utvalt material stannar kvar för att bli väggar, pelare och skulpterade ytor."
+      },
+      {
+        "source": "The workers must keep track of what they are saving as carefully as what they are removing.",
+        "mt_input": "The workers must keep track of what they are saving as carefully as what they are removing.",
+        "translation": "Arbetarna måste hålla reda på vad de sparar lika noggrant som vad de tar bort."
+      },
+      {
+        "source": "A piece cut away cannot be put back as unbroken rock.",
+        "mt_input": "A piece cut away cannot be put back as unbroken rock.",
+        "translation": "En bit bortklippt kan inte sättas tillbaka som obruten klippa."
+      },
+      {
+        "source": "That makes planning and control important.",
+        "mt_input": "That makes planning and control important.",
+        "translation": "Därför är planering och kontroll viktigt."
+      },
+      {
+        "source": "It does not make skilled human work impossible.",
+        "mt_input": "It does not make skilled human work impossible.",
+        "translation": "Det gör inte kvalificerat mänskligt arbete omöjligt."
+      },
+      {
+        "source": "The negative space is a record of decisions as much as the temple itself.",
+        "mt_input": "The negative space is a record of decisions as much as the temple itself.",
+        "translation": "Det negativa utrymmet är en uppteckning av beslut lika mycket som själva templet."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Det omgivande Ellora-komplexet innehåller buddhistiska, hinduiska och jainistiska monument. Kailasa tillhör det bredare landskapet av klipphuggen erfarenhet, snarare än att framträda i isolering utan föregångare eller grannar. Föreställ dig en arbetare som undersöker en yta innan nästa snitt. Textur och befintliga frakturer påverkar var ansträngning kan appliceras. Indiens arkeologiska myndighet beskriver hur byggarna utnyttjade bergets naturliga sprickmönster vid uthuggningen. Materiell kunskap hör hemma i berättelsen. Verktyg är bara en del; sekvensering, arbetskraft, åtkomst och inspektion möjliggör den större operationen.",
+    "source_sha256": "9b22ac9329fe77af2dedbbbb7df5fec4577cd738c04a02222248d71d9a05fbf2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d2d5509d2197edd0cefe864d3dbdb69adee808817657b4de79e0666b8b1f7c1d",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+        "mt_input": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+        "translation": "Det omgivande Ellora-komplexet innehåller buddhistiska, hinduiska och jainistiska monument."
+      },
+      {
+        "source": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+        "mt_input": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+        "translation": "Kailasa tillhör det bredare landskapet av klipphuggen erfarenhet, snarare än att framträda i isolering utan föregångare eller grannar."
+      },
+      {
+        "source": "Picture a worker examining a surface before the next cut.",
+        "mt_input": "Picture a worker examining a surface before the next cut.",
+        "translation": "Föreställ dig en arbetare som undersöker en yta innan nästa snitt."
+      },
+      {
+        "source": "Texture and existing fractures affect where effort can be applied.",
+        "mt_input": "Texture and existing fractures affect where effort can be applied.",
+        "translation": "Textur och befintliga frakturer påverkar var ansträngning kan appliceras."
+      },
+      {
+        "source": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+        "mt_input": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+        "translation": "Indiens arkeologiska myndighet beskriver hur byggarna utnyttjade bergets naturliga sprickmönster vid uthuggningen."
+      },
+      {
+        "source": "Material knowledge belongs inside the story.",
+        "mt_input": "Material knowledge belongs inside the story.",
+        "translation": "Materiell kunskap hör hemma i berättelsen."
+      },
+      {
+        "source": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+        "mt_input": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+        "translation": "Verktyg är bara en del; sekvensering, arbetskraft, åtkomst och inspektion möjliggör den större operationen."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "En exakt arbetsplan och en fullständig lista över enskilda hantverkare har inte överlevt för oss att återge. Det skiljer sig från att inte ha någon historisk tillskrivning eller ingen förståelig teknik. Påståenden om att varje yta var felfri, att ställningar var onödiga överallt, eller att ett misstag måste förstöra hela projektet går utöver bevisen. Templet förblir anmärkningsvärt utan dessa tillägg. Följ nu idén om utgrävning över till Etiopien. Vad förändras när man når en kyrka genom att stiga ner under den omgivande marken?",
+    "source_sha256": "84fe09f8eb26271c12a25bb7546577207ac5ffc5281e767b48ae8eb9a5b3a6d2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "be64d3c567e4fb51f0e68e177f9fa3f275254808717cc3bb10ed6a795779fd6b",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+        "mt_input": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+        "translation": "En exakt arbetsplan och en fullständig lista över enskilda hantverkare har inte överlevt för oss att återge."
+      },
+      {
+        "source": "That is different from having no historical attribution or no understandable technique.",
+        "mt_input": "That is different from having no historical attribution or no understandable technique.",
+        "translation": "Det skiljer sig från att inte ha någon historisk tillskrivning eller ingen förståelig teknik."
+      },
+      {
+        "source": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+        "mt_input": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+        "translation": "Påståenden om att varje yta var felfri, att ställningar var onödiga överallt, eller att ett misstag måste förstöra hela projektet går utöver bevisen."
+      },
+      {
+        "source": "The temple remains remarkable without those additions.",
+        "mt_input": "The temple remains remarkable without those additions.",
+        "translation": "Templet förblir anmärkningsvärt utan dessa tillägg."
+      },
+      {
+        "source": "Now follow the idea of excavation across to Ethiopia.",
+        "mt_input": "Now follow the idea of excavation across to Ethiopia.",
+        "translation": "Följ nu idén om utgrävning över till Etiopien."
+      },
+      {
+        "source": "What changes when a church is reached by descending below the surrounding ground?",
+        "mt_input": "What changes when a church is reached by descending below the surrounding ground?",
+        "translation": "Vad förändras när man når en kyrka genom att stiga ner under den omgivande marken?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "I Lalibela syns det korsformade taket på Biete Ghiorgis under marken runt omkring dig. Gå mot kanten och formen öppnar sig till en kyrka i en djup klipphuggen innergård. Den berömda gruppen innehåller elva kyrkor, knutna till Etiopiens medeltida kristna historia och traditionen om kung Lalibela. Deras vägar och heliga betydelser förbinder dem också med idén om ett nytt Jerusalem. Detta är ett levande religiöst landskap. Dess historia inkluderar de människor som fortsätter att närma sig kyrkorna, inte bara ögonblicket av utgrävning.",
+    "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+        "mt_input": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+        "translation": "I Lalibela syns det korsformade taket på Biete Ghiorgis under marken runt omkring dig."
+      },
+      {
+        "source": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+        "mt_input": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+        "translation": "Gå mot kanten och formen öppnar sig till en kyrka i en djup klipphuggen innergård."
+      },
+      {
+        "source": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+        "mt_input": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+        "translation": "Den berömda gruppen innehåller elva kyrkor, knutna till Etiopiens medeltida kristna historia och traditionen om kung Lalibela."
+      },
+      {
+        "source": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+        "mt_input": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+        "translation": "Deras vägar och heliga betydelser förbinder dem också med idén om ett nytt Jerusalem."
+      },
+      {
+        "source": "This is a living religious landscape.",
+        "mt_input": "This is a living religious landscape.",
+        "translation": "Detta är ett levande religiöst landskap."
+      },
+      {
+        "source": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+        "mt_input": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+        "translation": "Dess historia inkluderar de människor som fortsätter att närma sig kyrkorna, inte bara ögonblicket av utgrävning."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Tänk dig att följa en passage ner mot en dörröppning. Klippan ligger kvar bredvid dig medan himlen blir en smalare remsa ovanför dig. Byggarna organiserade tomt utrymme runt fast utrymme: tillvägagångssätt, gårdar, ingångar och rum. Vissa kyrkor är fristående klipphuggna former, andra förblir delvis förbundna med den omgivande massan. Att kalla varje exempel för ett identiskt isolerat block skulle dölja skillnaderna. Låt kameran följa en rutt istället. En nedåtgående väg förvandlar en enorm utgrävning till en sekvens som kroppen kan förstå, en nivåförändring i taget.",
+    "source_sha256": "ab28f231117de1ad3b8e3585b1425e5298d41bc55e1ba6fccf7b81227ada1a31",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8d92a4a0545a6c04d06fcf86bad1de9be4b699024fa0ce9305da0c98b93c23ae",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine following a passage down towards a doorway.",
+        "mt_input": "Imagine following a passage down towards a doorway.",
+        "translation": "Tänk dig att följa en passage ner mot en dörröppning."
+      },
+      {
+        "source": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+        "mt_input": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+        "translation": "Klippan ligger kvar bredvid dig medan himlen blir en smalare remsa ovanför dig."
+      },
+      {
+        "source": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+        "mt_input": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+        "translation": "Byggarna organiserade tomt utrymme runt fast utrymme: tillvägagångssätt, gårdar, ingångar och rum."
+      },
+      {
+        "source": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+        "mt_input": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+        "translation": "Vissa kyrkor är fristående klipphuggna former, andra förblir delvis förbundna med den omgivande massan."
+      },
+      {
+        "source": "Calling every example an identical isolated block would hide the differences.",
+        "mt_input": "Calling every example an identical isolated block would hide the differences.",
+        "translation": "Att kalla varje exempel för ett identiskt isolerat block skulle dölja skillnaderna."
+      },
+      {
+        "source": "Let the camera follow one route instead.",
+        "mt_input": "Let the camera follow one route instead.",
+        "translation": "Låt kameran följa en rutt istället."
+      },
+      {
+        "source": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+        "mt_input": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+        "translation": "En nedåtgående väg förvandlar en enorm utgrävning till en sekvens som kroppen kan förstå, en nivåförändring i taget."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Vatten introducerar en annan aktör. I en öppen utgrävning har regnet någonstans att samlas om inte dränering ger en väg bort. Titta på en liten vattenresa genom en illustrativ kanal bredvid en klipphuggen domstol. Frågan är inte bara hur en kyrka exponerades från berget, utan hur dess omgivningar förblir användbara efteråt. Byggandet skapar förpliktelser som varar längre än skärningen. Underhåll och dyrkan fortsätter efter det första arbetet. En besökare ser en spektakulär form, de ansvariga för platsen måste också lägga märke till ytor, tillfartsvägar och vart vattnet går.",
+    "source_sha256": "bd641f1e579a37984c8e2cf22e390cd7bca17847335f15c3b46093e01d2c7ece",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "929a159550862b770c4ef413b74dc4e433d4ab9d2b47bb7c895a9574cb7ff7e8",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Water introduces another actor.",
+        "mt_input": "Water introduces another actor.",
+        "translation": "Vatten introducerar en annan aktör."
+      },
+      {
+        "source": "In an open excavation, rain has somewhere to collect unless drainage provides a route away.",
+        "mt_input": "In an open excavation, rain has somewhere to collect unless drainage provides a route away.",
+        "translation": "I en öppen utgrävning har regnet någonstans att samlas om inte dränering ger en väg bort."
+      },
+      {
+        "source": "Watch a little water travel through an illustrative channel beside a rock-cut court.",
+        "mt_input": "Watch a little water travel through an illustrative channel beside a rock-cut court.",
+        "translation": "Titta på en liten vattenresa genom en illustrativ kanal bredvid en klipphuggen domstol."
+      },
+      {
+        "source": "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
+        "mt_input": "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
+        "translation": "Frågan är inte bara hur en kyrka exponerades från berget, utan hur dess omgivningar förblir användbara efteråt."
+      },
+      {
+        "source": "Building creates obligations that outlast the cutting.",
+        "mt_input": "Building creates obligations that outlast the cutting.",
+        "translation": "Byggandet skapar förpliktelser som varar längre än skärningen."
+      },
+      {
+        "source": "Maintenance and worship continue after the initial labour.",
+        "mt_input": "Maintenance and worship continue after the initial labour.",
+        "translation": "Underhåll och dyrkan fortsätter efter det första arbetet."
+      },
+      {
+        "source": "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going.",
+        "mt_input": "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going.",
+        "translation": "En besökare ser en spektakulär form, de ansvariga för platsen måste också lägga märke till ytor, tillfartsvägar och vart vattnet går."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Gruppen slutfördes inte nödvändigtvis som en enhetlig operation, och dess detaljerade sekvens förblir en forskningsfråga. Traditioner om mirakulös hjälp tillhör historien om tro, inte ett substitut för bevis för konstruktion. Det religiösa syftet är verkligt även där den fullständiga kronologin är oklar. Vår nästa destination är ett skarpare test. På bilder från Sibirien verkar enorma block bilda en vägg. Innan vi frågar vem som byggde det, måste vi fastställa något mer grundläggande: är det murverk alls?",
+    "source_sha256": "915a86c8ea719ba67191e6f952cb0ae25a6153aaf98bc656ae63f897a85009b7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c110c263bde2d5816230628e0b56c1274fd5e995cc633bccf54b11461906e6be",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+        "mt_input": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+        "translation": "Gruppen slutfördes inte nödvändigtvis som en enhetlig operation, och dess detaljerade sekvens förblir en forskningsfråga."
+      },
+      {
+        "source": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+        "mt_input": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+        "translation": "Traditioner om mirakulös hjälp tillhör historien om tro, inte ett substitut för bevis för konstruktion."
+      },
+      {
+        "source": "The religious purpose is real even where the full chronology is unsettled.",
+        "mt_input": "The religious purpose is real even where the full chronology is unsettled.",
+        "translation": "Det religiösa syftet är verkligt även där den fullständiga kronologin är oklar."
+      },
+      {
+        "source": "Our next destination is a sharper test.",
+        "mt_input": "Our next destination is a sharper test.",
+        "translation": "Vår nästa destination är ett skarpare test."
+      },
+      {
+        "source": "In pictures from Siberia, huge blocks seem to form a wall.",
+        "mt_input": "In pictures from Siberia, huge blocks seem to form a wall.",
+        "translation": "På bilder från Sibirien verkar enorma block bilda en vägg."
+      },
+      {
+        "source": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+        "mt_input": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+        "translation": "Innan vi frågar vem som byggde det, måste vi fastställa något mer grundläggande: är det murverk alls?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Återgå till sprickan från öppningen. Bilder från Gornaya Shoria i södra Sibirien visar berg som är uppdelade i stora, blockliknande former. En avlägsen vy kan göra att arrangemanget känns avsiktligt. Flytta synvinkeln lite och ett annat förhållande kan uppstå. Ett fotografi ger en yta, en vinkel och en skala som måste kontrolleras. Det avslöjar inte automatiskt den process som producerade dem. Det första användbara objektet här är inte ett imaginärt verktyg. Det är sprickan som löper bortom kanten av det uppenbara blocket.",
+    "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the seam from the opening.",
+        "mt_input": "Return to the seam from the opening.",
+        "translation": "Återgå till sprickan från öppningen."
+      },
+      {
+        "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+        "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+        "translation": "Bilder från Gornaya Shoria i södra Sibirien visar berg som är uppdelade i stora, blockliknande former."
+      },
+      {
+        "source": "A distant view can make the arrangement feel deliberate.",
+        "mt_input": "A distant view can make the arrangement feel deliberate.",
+        "translation": "En avlägsen vy kan göra att arrangemanget känns avsiktligt."
+      },
+      {
+        "source": "Move the viewpoint a little and a different relationship may emerge.",
+        "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+        "translation": "Flytta synvinkeln lite och ett annat förhållande kan uppstå."
+      },
+      {
+        "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+        "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+        "translation": "Ett fotografi ger en yta, en vinkel och en skala som måste kontrolleras."
+      },
+      {
+        "source": "It does not automatically reveal the process that produced them.",
+        "mt_input": "It does not automatically reveal the process that produced them.",
+        "translation": "Det avslöjar inte automatiskt den process som producerade dem."
+      },
+      {
+        "source": "The first useful object here is not an imaginary tool.",
+        "mt_input": "The first useful object here is not an imaginary tool.",
+        "translation": "Det första användbara objektet här är inte ett imaginärt verktyg."
+      },
+      {
+        "source": "It is the crack running beyond the edge of the apparent block.",
+        "mt_input": "It is the crack running beyond the edge of the apparent block.",
+        "translation": "Det är sprickan som löper bortom kanten av det uppenbara blocket."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Granit kan utveckla sprickor som delar den i ganska regelbundna block. Förväxling och erosion kan förstora dessa uppdelningar och exponera de återstående blocken. Tänk dig en medvetet förenklad utomhusmodell: en obruten bergmassa utvecklar korsande sprickor, sedan tas löst material bort mellan dem. Det som blir kvar börjar likna lager av jättelika stenar. Ingen murare har gått in i modellen. Detta visar en naturlig mekanism, inte en fullständig geologisk undersökning av varje egenskap i Sibirien. Det talar om för oss vad ett konstruktionsanspråk skulle behöva skilja sig från.",
+    "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Granite can develop joints that divide it into regular-looking masses.",
+        "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+        "translation": "Granit kan utveckla sprickor som delar den i ganska regelbundna block."
+      },
+      {
+        "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+        "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+        "translation": "Förväxling och erosion kan förstora dessa uppdelningar och exponera de återstående blocken."
+      },
+      {
+        "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+        "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+        "translation": "Tänk dig en medvetet förenklad utomhusmodell: en obruten bergmassa utvecklar korsande sprickor, sedan tas löst material bort mellan dem."
+      },
+      {
+        "source": "What remains begins to resemble courses of giant stone.",
+        "mt_input": "What remains begins to resemble courses of giant stone.",
+        "translation": "Det som blir kvar börjar likna lager av jättelika stenar."
+      },
+      {
+        "source": "No mason has entered the model.",
+        "mt_input": "No mason has entered the model.",
+        "translation": "Ingen murare har gått in i modellen."
+      },
+      {
+        "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+        "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+        "translation": "Detta visar en naturlig mekanism, inte en fullständig geologisk undersökning av varje egenskap i Sibirien."
+      },
+      {
+        "source": "It tells us what a construction claim would have to distinguish itself from.",
+        "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+        "translation": "Det talar om för oss vad ett konstruktionsanspråk skulle behöva skilja sig från."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Ändra nu kameran från en dramatisk låg vinkel till en sned vy längs utsprånget. Fortsätter de skenbara fogarna genom berget bakom den synliga ytan? Är bitarna faktiskt lossnade och placerade, eller fortfarande delar av en bruten massa? Titta bortom det snyggaste hörnet. Ett konstruktionsargument behöver sammanhang, till exempel övertygande placering, arbetade ytor, associerad sysselsättning eller andra bevis som passar en aktivitetssekvens. Ju större den föreslagna byggverksamheten är, desto fler frågor bör omgivningen väcka. Ett extraordinärt fotografi är början på den utredningen.",
+    "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+        "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+        "translation": "Ändra nu kameran från en dramatisk låg vinkel till en sned vy längs utsprånget."
+      },
+      {
+        "source": "Do the apparent joints continue through the rock behind the face?",
+        "mt_input": "Do the apparent joints continue through the rock behind the face?",
+        "translation": "Fortsätter de skenbara fogarna genom berget bakom den synliga ytan?"
+      },
+      {
+        "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+        "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+        "translation": "Är bitarna faktiskt lossnade och placerade, eller fortfarande delar av en bruten massa?"
+      },
+      {
+        "source": "Look beyond the neatest corner.",
+        "mt_input": "Look beyond the neatest corner.",
+        "translation": "Titta bortom det snyggaste hörnet."
+      },
+      {
+        "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+        "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+        "translation": "Ett konstruktionsargument behöver sammanhang, till exempel övertygande placering, arbetade ytor, associerad sysselsättning eller andra bevis som passar en aktivitetssekvens."
+      },
+      {
+        "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+        "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+        "translation": "Ju större den föreslagna byggverksamheten är, desto fler frågor bör omgivningen väcka."
+      },
+      {
+        "source": "An extraordinary photograph is the beginning of that investigation.",
+        "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+        "translation": "Ett extraordinärt fotografi är början på den utredningen."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Materialet som granskats för filmen belägger inte någon jättelik människobyggd mur vid Gornaya Shoria. Det är inte ett påstående om att ha kartlagt hela regionen. Det är en gräns för vad dessa bilder stöder. Ett blocks uppskattade vikt kan inte avgöra om någon flyttade det i första hand. På Sardinien är den första frågan mycket enklare. Stenarna sattes verkligen ihop till torn. Nästa problem gömmer sig ovanför besökarens huvud: hur kan en stenkammare stängas utan en konventionell båge?",
+    "source_sha256": "cf4d8630a1ec9daf62133346c15d9e923e567e56da4013d980200f2a6c746db8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "59381cac94fcab6ae439e21104f105cb3bc751f866a5f1a6b3ccabe46a102c99",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+        "mt_input": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+        "translation": "Materialet som granskats för filmen belägger inte någon jättelik människobyggd mur vid Gornaya Shoria."
+      },
+      {
+        "source": "That is not a claim to have surveyed the whole region.",
+        "mt_input": "That is not a claim to have surveyed the whole region.",
+        "translation": "Det är inte ett påstående om att ha kartlagt hela regionen."
+      },
+      {
+        "source": "It is a limit on what these images support.",
+        "mt_input": "It is a limit on what these images support.",
+        "translation": "Det är en gräns för vad dessa bilder stöder."
+      },
+      {
+        "source": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+        "mt_input": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+        "translation": "Ett blocks uppskattade vikt kan inte avgöra om någon flyttade det i första hand."
+      },
+      {
+        "source": "In Sardinia, that first question is much easier.",
+        "mt_input": "In Sardinia, that first question is much easier.",
+        "translation": "På Sardinien är den första frågan mycket enklare."
+      },
+      {
+        "source": "The stones really were assembled into towers.",
+        "mt_input": "The stones really were assembled into towers.",
+        "translation": "Stenarna sattes verkligen ihop till torn."
+      },
+      {
+        "source": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+        "mt_input": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+        "translation": "Nästa problem gömmer sig ovanför besökarens huvud: hur kan en stenkammare stängas utan en konventionell båge?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Gå in i en nurag på Sardinien och titta upp. Rummet smalnar när stenlagren närmar sig toppen. I ett utkragande valv skjuter varje nytt lager inåt och minskar öppningen ovanför. Det skiljer sig från en riktig båge av kilformade stenar. Det tjocka omgivande murverket bär upp konstruktionen. Föreställ dig att lägga en sten stadigt och sedan bedöma hur långt nästa lager kan skjuta ut. Det synliga rummet är bara en del av byggnaden. Mycket av den bärande stenen ligger utanför utrymmet där du kan stå.",
+    "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Enter a nuraghe in Sardinia and look upward.",
+        "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+        "translation": "Gå in i en nuraghe på Sardinien och titta uppåt."
+      },
+      {
+        "source": "The chamber narrows as its stone courses approach the top.",
+        "mt_input": "The chamber narrows as its stone courses approach the top.",
+        "translation": "Kammaren smalnar av när dess stenbanor närmar sig toppen."
+      },
+      {
+        "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+        "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+        "translation": "I ett korsvalv skjuter på varandra följande våningar inåt, vilket minskar öppningen ovanför dem."
+      },
+      {
+        "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+        "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+        "translation": "Detta skiljer sig från en sann båge gjord med kilformade enheter runt en kurva."
+      },
+      {
+        "source": "The thick surrounding masonry helps support the arrangement.",
+        "mt_input": "The thick surrounding masonry helps support the arrangement.",
+        "translation": "Det tjocka omgivande murverket bidrar till att stödja arrangemanget."
+      },
+      {
+        "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+        "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+        "translation": "Tänk dig att lägga en sten säkert, sedan överväga hur långt nästa kurs kan nå."
+      },
+      {
+        "source": "The visible chamber is only part of the structure.",
+        "mt_input": "The visible chamber is only part of the structure.",
+        "translation": "Den synliga kammaren är bara en del av strukturen."
+      },
+      {
+        "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+        "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+        "translation": "Mycket av stenen som stödjer är utanför det utrymme du kan stå i."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Su Nuraxi på Barumini gör den större miljön synlig. Ett centralt torn åtföljdes av sidotorn, murar och en omgivande bosättning. Det tillhör Sardiniens bronsålder Nuragic civilisation. Ruinerna är inte bevis på ett folk utan kulturell identitet. Gå förbi en torningång mot resterna av angränsande rum. Planen föreslår beslut om tillgång, insamling och skydd. Ett torn ensamt kan se ut som ett pussel med ett saknat svar. Ett torn bland andra byggnader blir en del av ett föränderligt samhälle.",
+    "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Su Nuraxi at Barumini makes the larger setting visible.",
+        "mt_input": "Su Nuraxi at Barumini makes the larger setting visible.",
+        "translation": "Su Nuraxi på Barumini gör den större miljön synlig."
+      },
+      {
+        "source": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+        "mt_input": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+        "translation": "Ett centralt torn åtföljdes av sidotorn, murar och en omgivande bosättning."
+      },
+      {
+        "source": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+        "mt_input": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+        "translation": "Det tillhör Sardiniens bronsålder Nuragic civilisation."
+      },
+      {
+        "source": "The ruins are not evidence of a people without a cultural identity.",
+        "mt_input": "The ruins are not evidence of a people without a cultural identity.",
+        "translation": "Ruinerna är inte bevis på ett folk utan kulturell identitet."
+      },
+      {
+        "source": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+        "mt_input": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+        "translation": "Gå förbi en torningång mot resterna av angränsande rum."
+      },
+      {
+        "source": "The plan suggests decisions about access, gathering, and protection.",
+        "mt_input": "The plan suggests decisions about access, gathering, and protection.",
+        "translation": "Planen föreslår beslut om tillgång, insamling och skydd."
+      },
+      {
+        "source": "A tower alone can look like a puzzle with one missing answer.",
+        "mt_input": "A tower alone can look like a puzzle with one missing answer.",
+        "translation": "Ett torn ensamt kan se ut som ett pussel med ett saknat svar."
+      },
+      {
+        "source": "A tower among other buildings becomes part of a changing community.",
+        "mt_input": "A tower among other buildings becomes part of a changing community.",
+        "translation": "Ett torn bland andra byggnader blir en del av ett föränderligt samhälle."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Över hela Sardinien förekommer tusentals nuragher i olika arrangemang. Den mångfalden är viktigare än att tilldela alla samma etikett. En byggnad kan tjäna försvar, auktoritet, bostad eller samhällsliv på sätt som också förändras över tiden. Tänk dig att återvända till samma entré efter att en vägg har lagts till i närheten. Stendörren har inte flyttats, men att närma sig den är nu en annan upplevelse. På Su Nuraxi, bevis på förändring och senare ockupation gör tid en del av planen. En överlevande vy kan innehålla flera användningsfaser.",
+    "source_sha256": "f4f66ad2d998e53bf1c3f46a5b4748ccbb2166fcf029c6a77d413fde48cc8eb7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "9a8990c5decfc0e9746c9133ce876a1b2b4f171d95034e4050ce1b973615a801",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+        "mt_input": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+        "translation": "Över hela Sardinien förekommer tusentals nuragher i olika arrangemang."
+      },
+      {
+        "source": "That variety matters more than assigning every one the same label.",
+        "mt_input": "That variety matters more than assigning every one the same label.",
+        "translation": "Den mångfalden är viktigare än att tilldela alla samma etikett."
+      },
+      {
+        "source": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+        "mt_input": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+        "translation": "En byggnad kan tjäna försvar, auktoritet, bostad eller samhällsliv på sätt som också förändras över tiden."
+      },
+      {
+        "source": "Imagine returning to the same entrance after a wall has been added nearby.",
+        "mt_input": "Imagine returning to the same entrance after a wall has been added nearby.",
+        "translation": "Tänk dig att återvända till samma entré efter att en vägg har lagts till i närheten."
+      },
+      {
+        "source": "The stone doorway has not moved, but approaching it is now a different experience.",
+        "mt_input": "The stone doorway has not moved, but approaching it is now a different experience.",
+        "translation": "Stendörren har inte flyttats, men att närma sig den är nu en annan upplevelse."
+      },
+      {
+        "source": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+        "mt_input": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+        "translation": "På Su Nuraxi, bevis på förändring och senare ockupation gör tid en del av planen."
+      },
+      {
+        "source": "One surviving view can contain several phases of use.",
+        "mt_input": "One surviving view can contain several phases of use.",
+        "translation": "En överlevande vy kan innehålla flera användningsfaser."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "De exakta aktiviteterna i varje rum är inte fastställda, men det lämnar inte hela klassen av byggnader utan förklaring. Arkitektur, tillhörande fynd och bosättningsmönster tillåter mer specifika frågor. Även en övertygande förklaring för en kammare bör inte automatiskt tillämpas på varje torn på ön. I New Hampshire tar ett annat stenkomplex upp datumproblemet igen. Ett mörkt fragment har en uråldrig ålder. Hur visar vi att den tillhör väggen bredvid den?",
+    "source_sha256": "e5ad4cc85167c1aa42ca522686ec5306c66b03eab2d827d28c815b7cc61cb618",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8dd39836cb626d464422846983c96e84481881f58efa346b07353acebf63087b",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+        "mt_input": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+        "translation": "De exakta aktiviteterna i varje rum är inte fastställda, men det lämnar inte hela klassen av byggnader utan förklaring."
+      },
+      {
+        "source": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+        "mt_input": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+        "translation": "Arkitektur, tillhörande fynd och bosättningsmönster tillåter mer specifika frågor."
+      },
+      {
+        "source": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+        "mt_input": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+        "translation": "Även en övertygande förklaring för en kammare bör inte automatiskt tillämpas på varje torn på ön."
+      },
+      {
+        "source": "In New Hampshire, another stone complex brings the date problem back.",
+        "mt_input": "In New Hampshire, another stone complex brings the date problem back.",
+        "translation": "I New Hampshire tar ett annat stenkomplex upp datumproblemet igen."
+      },
+      {
+        "source": "A dark fragment has an ancient age.",
+        "mt_input": "A dark fragment has an ancient age.",
+        "translation": "Ett mörkt fragment har en uråldrig ålder."
+      },
+      {
+        "source": "How do we show that it belongs to the wall beside it?",
+        "mt_input": "How do we show that it belongs to the wall beside it?",
+        "translation": "Hur visar vi att den tillhör väggen bredvid den?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "På Mystery Hill i Salem, New Hampshire, låga kammare och stenmurar sitter i ett skogslandskap. Attraktionen kallas nu Amerikas Stonehenge. Det namnet kopplar inte samman det historiskt med monumentet i Storbritannien. Kullen har bevis och redogörelser för olika typer av verksamhet, inklusive ursprungsbefolkningens närvaro och senare jordbruk. Dess operatörer argumenterar för mycket tidigt byggande. Uppgiften är att undersöka de stödjande relationerna, snarare än att låta platsens namn eller ett suggestivt stenarrangemang ge ett svar på förhand.",
+    "source_sha256": "3a207418c86635b61d2fd565a49dd87b4cd605a902a65806ca7259c56e0d2025",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8605f46b39260b4fbcac765660a4c6de4c9457943942f837ba98bc264e8b48c3",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+        "mt_input": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+        "translation": "På Mystery Hill i Salem, New Hampshire, låga kammare och stenmurar sitter i ett skogslandskap."
+      },
+      {
+        "source": "The attraction is now called America's Stonehenge.",
+        "mt_input": "The attraction is now called America's Stonehenge.",
+        "translation": "Attraktionen kallas nu Amerikas Stonehenge."
+      },
+      {
+        "source": "That name does not connect it historically to the monument in Britain.",
+        "mt_input": "That name does not connect it historically to the monument in Britain.",
+        "translation": "Det namnet kopplar inte samman det historiskt med monumentet i Storbritannien."
+      },
+      {
+        "source": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+        "mt_input": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+        "translation": "Kullen har bevis och redogörelser för olika typer av verksamhet, inklusive ursprungsbefolkningens närvaro och senare jordbruk."
+      },
+      {
+        "source": "Its operators argue for very early construction.",
+        "mt_input": "Its operators argue for very early construction.",
+        "translation": "Dess operatörer argumenterar för mycket tidigt byggande."
+      },
+      {
+        "source": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+        "mt_input": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+        "translation": "Uppgiften är att undersöka de stödjande relationerna, snarare än att låta platsens namn eller ett suggestivt stenarrangemang ge ett svar på förhand."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Föreställ dig att undersöka en liten bit av kol inspelad nära en sten funktion. Ett radiokarbonresultat avser det organiska materialet i provet. För att koppla det till byggandet, måste vi veta hur det kom in i den positionen. Var det förseglat av byggnadshändelsen? Tillhörde den en tidigare eld? Kunde senare störningar ha flyttat den? Frågorna kopplar datumet till en handling. Detta är samma problem som gjorde en djup jordålder otillräcklig vid Gunung Padang. Gammal aktivitet på en kulle dateras inte varje struktur på den.",
+    "source_sha256": "dc5e74a767a68158525909734e299e3aed9c6f66647a8ec7c71e1407e0013fec",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7e39af860eb037cf7bad2edd7dc7d2531263d78b7d0dc8bafb824b51382b2bdb",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+        "mt_input": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+        "translation": "Föreställ dig att undersöka en liten bit av kol inspelad nära en sten funktion."
+      },
+      {
+        "source": "A radiocarbon result concerns the organic material in that sample.",
+        "mt_input": "A radiocarbon result concerns the organic material in that sample.",
+        "translation": "Ett radiokarbonresultat avser det organiska materialet i provet."
+      },
+      {
+        "source": "To link it to construction, we need to know how it entered that position.",
+        "mt_input": "To link it to construction, we need to know how it entered that position.",
+        "translation": "För att koppla det till byggandet, måste vi veta hur det kom in i den positionen."
+      },
+      {
+        "source": "Was it sealed by the building event?",
+        "mt_input": "Was it sealed by the building event?",
+        "translation": "Var det förseglat av byggnadshändelsen?"
+      },
+      {
+        "source": "Did it belong to an earlier fire?",
+        "mt_input": "Did it belong to an earlier fire?",
+        "translation": "Tillhörde den en tidigare eld?"
+      },
+      {
+        "source": "Could later disturbance have moved it?",
+        "mt_input": "Could later disturbance have moved it?",
+        "translation": "Kunde senare störningar ha flyttat den?"
+      },
+      {
+        "source": "The questions connect the date to an action.",
+        "mt_input": "The questions connect the date to an action.",
+        "translation": "Frågorna kopplar datumet till en handling."
+      },
+      {
+        "source": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+        "mt_input": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+        "translation": "Detta är samma problem som gjorde en djup jordålder otillräcklig vid Gunung Padang."
+      },
+      {
+        "source": "Old activity on a hill does not date every structure on it.",
+        "mt_input": "Old activity on a hill does not date every structure on it.",
+        "translation": "Gammal aktivitet på en kulle dateras inte varje struktur på den."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "En påstådd solriktning behöver sin egen kedja av resonemang. Placera ögat på en föreslagen synpunkt och följ linjen mot horisonten. Fråga sedan om de relevanta stenarna förblir i sina tidigare positioner, om den ursprungliga horisonten är förstådd, och om andra bevis stöder avsiktlig observation. En visuellt tillfredsställande soluppgång är en observation, inte en komplett byggnadshistoria. Föreställ dig samma plats vid en annan årstid och från en annan ståndpunkt. Att testa förslaget innebär att registrera alternativen, inte bara välja det mest övertygande fotot.",
+    "source_sha256": "e620ccff6b1ac5478aea9c2559934af4c25189462d955b4fd7adc3ad7ad61a50",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4ba8a7b2ca472ba9fc0fd69d60d834213f80f6618676f25cc7870e3296fba18d",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A claimed solar alignment needs its own chain of reasoning.",
+        "mt_input": "A claimed solar alignment needs its own chain of reasoning.",
+        "translation": "En påstådd solriktning behöver sin egen kedja av resonemang."
+      },
+      {
+        "source": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+        "mt_input": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+        "translation": "Placera ögat på en föreslagen synpunkt och följ linjen mot horisonten."
+      },
+      {
+        "source": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+        "mt_input": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+        "translation": "Fråga sedan om de relevanta stenarna förblir i sina tidigare positioner, om den ursprungliga horisonten är förstådd, och om andra bevis stöder avsiktlig observation."
+      },
+      {
+        "source": "A visually satisfying sunrise is one observation, not a complete construction history.",
+        "mt_input": "A visually satisfying sunrise is one observation, not a complete construction history.",
+        "translation": "En visuellt tillfredsställande soluppgång är en observation, inte en komplett byggnadshistoria."
+      },
+      {
+        "source": "Picture the same place at a different season and from a different standing point.",
+        "mt_input": "Picture the same place at a different season and from a different standing point.",
+        "translation": "Föreställ dig samma plats vid en annan årstid och från en annan ståndpunkt."
+      },
+      {
+        "source": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+        "mt_input": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+        "translation": "Att testa förslaget innebär att registrera alternativen, inte bara välja det mest övertygande fotot."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "De konsulterade källorna rättfärdigar inte att hela komplexet presenteras som en säkert etablerad förhistorisk utomeuropeisk bosättning, inte heller raderar de ursprungsbefolkningens historia från landskapet. Olika objekt och strukturer kräver sitt eget sammanhang. Vi bör inte ersätta en oprövad berättelse med en annan som är helt säker. I Baalbek i Libanon är själva stenen mindre tvetydig. Några jätteblock finns i tempelplattformen. Andra stannar kvar i stenbrottet. Dessa två platser håller nyckeln till en mycket bättre fråga om att flytta vikt.",
+    "source_sha256": "fc92e46b899c6e063249067416f4e571533e8eae1f7d619b2ceff311fe4fbe0e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8cdfb0065c9ae54cf7f809fe22e30eb1c1939723641fb76e9d9ac6a40da981e7",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+        "mt_input": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+        "translation": "De konsulterade källorna rättfärdigar inte att hela komplexet presenteras som en säkert etablerad förhistorisk utomeuropeisk bosättning, inte heller raderar de ursprungsbefolkningens historia från landskapet."
+      },
+      {
+        "source": "Different objects and structures require their own context.",
+        "mt_input": "Different objects and structures require their own context.",
+        "translation": "Olika objekt och strukturer kräver sitt eget sammanhang."
+      },
+      {
+        "source": "We should not replace one untested story with another total certainty.",
+        "mt_input": "We should not replace one untested story with another total certainty.",
+        "translation": "Vi bör inte ersätta en oprövad berättelse med en annan som är helt säker."
+      },
+      {
+        "source": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+        "mt_input": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+        "translation": "I Baalbek i Libanon är själva stenen mindre tvetydig."
+      },
+      {
+        "source": "Some giant blocks are in the temple platform.",
+        "mt_input": "Some giant blocks are in the temple platform.",
+        "translation": "Några jätteblock finns i tempelplattformen."
+      },
+      {
+        "source": "Others remain in the quarry.",
+        "mt_input": "Others remain in the quarry.",
+        "translation": "Andra stannar kvar i stenbrottet."
+      },
+      {
+        "source": "Those two locations hold the key to a much better question about moving weight.",
+        "mt_input": "Those two locations hold the key to a much better question about moving weight.",
+        "translation": "Dessa två platser håller nyckeln till en mycket bättre fråga om att flytta vikt."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "I Baalbek är tre enorma block kända som Trilithon införlivade i den monumentala tempelplattformen. Deras vikt uppskattas vanligen till omkring 800 ton vardera. Närliggande stenbrottsblock är ännu större. En utgrävning 2014 avslöjade en uppskattad till ungefär 1650 ton. Märk skillnaden. Stenbrottsjätten gjorde inte samma resa som de installerade blocken. En sten som delvis befriats från sin botten och en sten som placerats i en vägg registrerar olika stadier av arbetet.",
+    "source_sha256": "d3ccf701944b4593f59b2f522a554368df451cd4e1234823150fa48391781b5d",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "028da2cb603aac1741992dde0e97f3fa8c7f1d2745d8998819f40157d4ec6ef5",
+    "editorial_reviewed": true,
+    "numeric_expected": [
+      "1650",
+      "2014",
+      "800"
+    ],
+    "numeric_seen": [
+      "1650",
+      "2014",
+      "800"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+        "mt_input": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+        "translation": "I Baalbek är tre enorma block kända som Trilithon införlivade i den monumentala tempelplattformen."
+      },
+      {
+        "source": "Their weights are commonly estimated around eight hundred tonnes each.",
+        "mt_input": "Their weights are commonly estimated around 800 tonnes each.",
+        "translation": "Deras vikt uppskattas vanligen till omkring 800 ton vardera."
+      },
+      {
+        "source": "Nearby quarry blocks are even larger.",
+        "mt_input": "Nearby quarry blocks are even larger.",
+        "translation": "Närliggande stenbrottsblock är ännu större."
+      },
+      {
+        "source": "An excavation in two thousand fourteen exposed one estimated at roughly one thousand six hundred and fifty tonnes.",
+        "mt_input": "An excavation in 2014 exposed one estimated at roughly 1650 tonnes.",
+        "translation": "En utgrävning 2014 avslöjade en uppskattad till ungefär 1650 ton."
+      },
+      {
+        "source": "Notice the distinction.",
+        "mt_input": "Notice the distinction.",
+        "translation": "Märk skillnaden."
+      },
+      {
+        "source": "The quarry giant did not make the same journey as the installed blocks.",
+        "mt_input": "The quarry giant did not make the same journey as the installed blocks.",
+        "translation": "Stenbrottsjätten gjorde inte samma resa som de installerade blocken."
+      },
+      {
+        "source": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+        "mt_input": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+        "translation": "En sten som delvis befriats från sin botten och en sten som placerats i en vägg registrerar olika stadier av arbetet."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Tänk dig att gå längs ett oavslutat stenbrott. Materialet förbinder fortfarande det avsedda blocket med dess omgivning. Innan transporten måste arbetarna separera den, tillhandahålla arbetsutrymme och förbereda för att dess vikt ska stödjas någon annanstans. Flytta nu utsiktspunkten mot tempelplattformen. Mellan dessa platser ligger en operation som involverar markförhållanden, riktning, kraft och kontroll. Att säga att det var tungt beskriver problemet, det förklarar inte metoden. Att säga att det var omöjligt beskriver vår reaktion. Inget av uttalandena ger den sekvens som stenarna kräver.",
+    "source_sha256": "84d96ddfb672e86757621749892d41b0d92cc7b9551debc44496bdfac4c70999",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4053d88bd631102e2af373656874ca412f822d9fcee37af98a2d93a3bdbf8eaf",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine walking along an unfinished quarry cut.",
+        "mt_input": "Imagine walking along an unfinished quarry cut.",
+        "translation": "Tänk dig att gå längs ett oavslutat stenbrott."
+      },
+      {
+        "source": "Material still connects the intended block to its surroundings.",
+        "mt_input": "Material still connects the intended block to its surroundings.",
+        "translation": "Materialet förbinder fortfarande det avsedda blocket med dess omgivning."
+      },
+      {
+        "source": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+        "mt_input": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+        "translation": "Innan transporten måste arbetarna separera den, tillhandahålla arbetsutrymme och förbereda för att dess vikt ska stödjas någon annanstans."
+      },
+      {
+        "source": "Now move the viewpoint towards the temple platform.",
+        "mt_input": "Now move the viewpoint towards the temple platform.",
+        "translation": "Flytta nu utsiktspunkten mot tempelplattformen."
+      },
+      {
+        "source": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+        "mt_input": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+        "translation": "Mellan dessa platser ligger en operation som involverar markförhållanden, riktning, kraft och kontroll."
+      },
+      {
+        "source": "Saying that it was heavy describes the problem; it does not explain the method.",
+        "mt_input": "Saying that it was heavy describes the problem; it does not explain the method.",
+        "translation": "Att säga att det var tungt beskriver problemet, det förklarar inte metoden."
+      },
+      {
+        "source": "Saying that it was impossible describes our reaction.",
+        "mt_input": "Saying that it was impossible describes our reaction.",
+        "translation": "Att säga att det var omöjligt beskriver vår reaktion."
+      },
+      {
+        "source": "Neither statement gives the sequence that the stones demand.",
+        "mt_input": "Neither statement gives the sequence that the stones demand.",
+        "translation": "Inget av uttalandena ger den sekvens som stenarna kräver."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Möjliga transportillustrationer kan utforska en förberedd rutt, kontrollerad dragning, stöd och inkrementell positionering. De måste förbli förslag om de inte är kopplade till bevis för den faktiska verksamheten. Föreställ dig en kort rörelse följt av inspektion, snarare än ett spektakulärt lyft över öppen luft. Den lilla scenen är lättare att ifrågasätta: var verkar kraften, vad bär lasten och vad förhindrar oönskade rörelser? En linje på ett diagram drar inte en sten. Människor, utrustning, markförberedelser och samordning skulle alla behövas för att få det föreslagna systemet att fungera tillsammans.",
+    "source_sha256": "770d8a2766eb70181f3b6682968f6c269a20e7c986586fd3a164338ce0c58b92",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "72262ce69a7a59187a62e2ebbf06238049ce6f471be79435c0fc93d7c00b90cc",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+        "mt_input": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+        "translation": "Möjliga transportillustrationer kan utforska en förberedd rutt, kontrollerad dragning, stöd och inkrementell positionering."
+      },
+      {
+        "source": "They must remain proposals unless tied to evidence of the actual operation.",
+        "mt_input": "They must remain proposals unless tied to evidence of the actual operation.",
+        "translation": "De måste förbli förslag om de inte är kopplade till bevis för den faktiska verksamheten."
+      },
+      {
+        "source": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+        "mt_input": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+        "translation": "Föreställ dig en kort rörelse följt av inspektion, snarare än ett spektakulärt lyft över öppen luft."
+      },
+      {
+        "source": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+        "mt_input": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+        "translation": "Den lilla scenen är lättare att ifrågasätta: var verkar kraften, vad bär lasten och vad förhindrar oönskade rörelser?"
+      },
+      {
+        "source": "A line on a diagram does not pull a stone.",
+        "mt_input": "A line on a diagram does not pull a stone.",
+        "translation": "En linje på ett diagram drar inte en sten."
+      },
+      {
+        "source": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+        "mt_input": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+        "translation": "Människor, utrustning, markförberedelser och samordning skulle alla behövas för att få det föreslagna systemet att fungera tillsammans."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Den exakta transportsekvensen är inte helt återställd, men den monumentala plattformen hör hemma inom Baalbeks antika arkitektoniska historia, inklusive dess romerska helgedom. Påståenden om att moderna maskiner inte kan lyfta jämförbara vikter är felaktiga: specialiserade kranar har nominella kapaciteter över dem under specifika förhållanden. Det löser inte den gamla operationen. Det tar bort en vilseledande jämförelse. Låt oss nu återvända till sprickan från början. Vilka frågor återstår när vi slutar förvandla varje saknad detalj till en saknad civilisation?",
+    "source_sha256": "387b5e8b6d55457d4569d36e904b2ce3e1d8ba75ad7697e3efbd8b5d06ddb4f3",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+        "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+        "translation": "Den exakta transportsekvensen är inte helt återställd, men den monumentala plattformen hör hemma inom Baalbeks antika arkitektoniska historia, inklusive dess romerska helgedom."
+      },
+      {
+        "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+        "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+        "translation": "Påståenden om att moderna maskiner inte kan lyfta jämförbara vikter är felaktiga: specialiserade kranar har nominella kapaciteter över dem under specifika förhållanden."
+      },
+      {
+        "source": "That does not solve the ancient operation.",
+        "mt_input": "That does not solve the ancient operation.",
+        "translation": "Det löser inte den gamla operationen."
+      },
+      {
+        "source": "It removes a misleading comparison.",
+        "mt_input": "It removes a misleading comparison.",
+        "translation": "Det tar bort en vilseledande jämförelse."
+      },
+      {
+        "source": "Now return to our opening seam.",
+        "mt_input": "Now return to our opening seam.",
+        "translation": "Låt oss nu återvända till sprickan från början."
+      },
+      {
+        "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+        "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+        "translation": "Vilka frågor återstår när vi slutar förvandla varje saknad detalj till en saknad civilisation?"
+      }
+    ],
+    "editorial_sync_note": "Final English paragraph36 transition shortened; corresponding sentence manually synchronized.",
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Återvänd till bergssidan. Den raka sprickan har inte förändrats, men våra frågor har. På Gunung Padang separerade vi materialets ålder från en byggnadshändelse. Vid Stora Zimbabwe separerade vi byggarnas identitet från innebörden av ett torn. Vid Katskhi avslöjade en bebodd topp ett försörjningsproblem. Dessa är inte utbytbara mysterier. Föreställ dig att lägga en ledtråd från varje plats bredvid varandra: ett jordlager, en monterad sten, en behållare som väntar under en klippa. Var och en ber om en annan koppling innan dess berättelse kan lita på.",
+    "source_sha256": "8252a7ce2e088f62b6029c5687d2af5dc5f0fdbf2cecd55d6cdb6e0bfabe65b0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e691a74f4bcf518157dec7ebfddffac1c7853b358b52563a752b6788353fbdbf",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the mountain face.",
+        "mt_input": "Return to the mountain face.",
+        "translation": "Återvänd till bergssidan."
+      },
+      {
+        "source": "The straight seam has not changed, but our questions have.",
+        "mt_input": "The straight seam has not changed, but our questions have.",
+        "translation": "Den raka sprickan har inte förändrats, men våra frågor har."
+      },
+      {
+        "source": "At Gunung Padang, we separated a material's age from a building event.",
+        "mt_input": "At Gunung Padang, we separated a material's age from a building event.",
+        "translation": "På Gunung Padang separerade vi materialets ålder från en byggnadshändelse."
+      },
+      {
+        "source": "At Great Zimbabwe, we separated the identity of the builders from the meaning of one tower.",
+        "mt_input": "At Great Zimbabwe, we separated the identity of the builders from the meaning of one tower.",
+        "translation": "Vid Stora Zimbabwe separerade vi byggarnas identitet från innebörden av ett torn."
+      },
+      {
+        "source": "At Katskhi, an inhabited summit revealed a supply problem.",
+        "mt_input": "At Katskhi, an inhabited summit revealed a supply problem.",
+        "translation": "Vid Katskhi avslöjade en bebodd topp ett försörjningsproblem."
+      },
+      {
+        "source": "These are not interchangeable mysteries.",
+        "mt_input": "These are not interchangeable mysteries.",
+        "translation": "Dessa är inte utbytbara mysterier."
+      },
+      {
+        "source": "Imagine setting one clue from each place beside another: a soil layer, a fitted stone, a container waiting below a cliff.",
+        "mt_input": "Imagine setting one clue from each place beside another: a soil layer, a fitted stone, a container waiting below a cliff.",
+        "translation": "Föreställ dig att lägga en ledtråd från varje plats bredvid varandra: ett jordlager, en monterad sten, en behållare som väntar under en klippa."
+      },
+      {
+        "source": "Each asks for a different connection before its story can be trusted.",
+        "mt_input": "Each asks for a different connection before its story can be trusted.",
+        "translation": "Var och en ber om en annan koppling innan dess berättelse kan lita på."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Kailasa och Lalibela visar varför tomt utrymme förtjänar lika mycket uppmärksamhet som överlevande berg. Det som avlägsnades öppnade en gård, en passage eller ett rum. Det återstående materialet skulle bära vikt och tjäna ett syfte. Vid nuragherna omger det stödjande murverket kammaren och klättrar ovanför den. Föreställ dig att kameran rör sig från en bred kontur mot en enda kontakt mellan stenar. Den närmare titten minskar inte prestationen. Det återställer de beslut som är dolda av det avlägsna skådespelet. Färdigheter blir synliga genom relationer, upprepade över en större uppgift.",
+    "source_sha256": "77531807c7c9baf5a309ef97169638f58b455e6238c5d230fc8198d5961cac11",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "177f88a69c0447617b8c72f77b0234f60a8ead0f763ca5fa2ca151e704794fa8",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+        "mt_input": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+        "translation": "Kailasa och Lalibela visar varför tomt utrymme förtjänar lika mycket uppmärksamhet som överlevande berg."
+      },
+      {
+        "source": "What was removed opened a court, a passage, or a room.",
+        "mt_input": "What was removed opened a court, a passage, or a room.",
+        "translation": "Det som avlägsnades öppnade en gård, en passage eller ett rum."
+      },
+      {
+        "source": "The remaining material had to carry weight and serve a purpose.",
+        "mt_input": "The remaining material had to carry weight and serve a purpose.",
+        "translation": "Det återstående materialet skulle bära vikt och tjäna ett syfte."
+      },
+      {
+        "source": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+        "mt_input": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+        "translation": "Vid nuragherna omger det stödjande murverket kammaren och klättrar ovanför den."
+      },
+      {
+        "source": "Picture the camera moving from a broad outline towards a single contact between stones.",
+        "mt_input": "Picture the camera moving from a broad outline towards a single contact between stones.",
+        "translation": "Föreställ dig att kameran rör sig från en bred kontur mot en enda kontakt mellan stenar."
+      },
+      {
+        "source": "The closer view does not reduce the achievement.",
+        "mt_input": "The closer view does not reduce the achievement.",
+        "translation": "Den närmare titten minskar inte prestationen."
+      },
+      {
+        "source": "It restores the decisions hidden by the distant spectacle.",
+        "mt_input": "It restores the decisions hidden by the distant spectacle.",
+        "translation": "Det återställer de beslut som är dolda av det avlägsna skådespelet."
+      },
+      {
+        "source": "Skill becomes visible through relationships, repeated across a larger task.",
+        "mt_input": "Skill becomes visible through relationships, repeated across a larger task.",
+        "translation": "Färdigheter blir synliga genom relationer, upprepade över en större uppgift."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Vid Gornaya Shoria måste ett påstående om människobyggt murverk prövas mot naturlig sprickbildning. På Mystery Hill, datering och justering påståenden beror på sammanhanget. I Baalbek tillhör de installerade blocken och de oavslutade stenbrottsstenarna olika steg. Lägg ihop dessa lärdomar och det centrala svaret blir tydligare. Det finns ingen enskild klass av omöjliga monument som kräver en förlorad förklaring. Det finns mänskliga verk, naturliga former, ofullständiga register och påståenden av mycket olika kvalitet. Det mest användbara svaret på en spektakulär bild är ett test som kan skilja mellan dess möjliga orsaker.",
+    "source_sha256": "730dde52509b3c3a48ad8b30fcb41b26b39ce776fcf45d75e54d7327c74d39d5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "369d6945e4a8b6e74bf731287c678245487c360410ac80e079627bdb53450d42",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+        "mt_input": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+        "translation": "Vid Gornaya Shoria måste ett påstående om människobyggt murverk prövas mot naturlig sprickbildning."
+      },
+      {
+        "source": "At Mystery Hill, dating and alignment claims depend on context.",
+        "mt_input": "At Mystery Hill, dating and alignment claims depend on context.",
+        "translation": "På Mystery Hill, datering och justering påståenden beror på sammanhanget."
+      },
+      {
+        "source": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+        "mt_input": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+        "translation": "I Baalbek tillhör de installerade blocken och de oavslutade stenbrottsstenarna olika steg."
+      },
+      {
+        "source": "Put those lessons together and the central answer becomes clearer.",
+        "mt_input": "Put those lessons together and the central answer becomes clearer.",
+        "translation": "Lägg ihop dessa lärdomar och det centrala svaret blir tydligare."
+      },
+      {
+        "source": "There is no single class of impossible monument requiring one lost explanation.",
+        "mt_input": "There is no single class of impossible monument requiring one lost explanation.",
+        "translation": "Det finns ingen enskild klass av omöjliga monument som kräver en förlorad förklaring."
+      },
+      {
+        "source": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+        "mt_input": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+        "translation": "Det finns mänskliga verk, naturliga former, ofullständiga register och påståenden av mycket olika kvalitet."
+      },
+      {
+        "source": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+        "mt_input": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+        "translation": "Det mest användbara svaret på en spektakulär bild är ett test som kan skilja mellan dess möjliga orsaker."
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Enskilda arbetares namn är ofta förlorade, och vissa byggsekvenser förblir ofullständiga. Det är gränsen för svaret, inte en anledning att sluta undersöka. Följ stenbrottsmärkena, de nedgrävda ytorna, nivåförändringen och rutterna mellan användbara platser. Var och en av dem kan föra en person eller en verksamhet tillbaka i fokus. Vår öppningsspricka ber äntligen om bevis istället för en legend. Stenarna kan berätta mer om vi ställer en exakt fråga. Vilket överlevande spår kommer att avslöja nästa steg i Baalbeks oavslutade transporthistoria?",
+    "source_sha256": "b3140a9ef228dcec64d7a6874a3d683ab83f14645726bbca8918142e217a4909",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0e28515cbc33ed66f8d559c7472c9b44d4ba74c045be028798b991208316fbca",
+    "editorial_reviewed": true,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+        "mt_input": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+        "translation": "Enskilda arbetares namn är ofta förlorade, och vissa byggsekvenser förblir ofullständiga."
+      },
+      {
+        "source": "That is the boundary of the answer, not a reason to stop investigating.",
+        "mt_input": "That is the boundary of the answer, not a reason to stop investigating.",
+        "translation": "Det är gränsen för svaret, inte en anledning att sluta undersöka."
+      },
+      {
+        "source": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+        "mt_input": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+        "translation": "Följ stenbrottsmärkena, de nedgrävda ytorna, nivåförändringen och rutterna mellan användbara platser."
+      },
+      {
+        "source": "Each can bring a person or an operation back into view.",
+        "mt_input": "Each can bring a person or an operation back into view.",
+        "translation": "Var och en av dem kan föra en person eller en verksamhet tillbaka i fokus."
+      },
+      {
+        "source": "Our opening seam finally asks for evidence instead of a legend.",
+        "mt_input": "Our opening seam finally asks for evidence instead of a legend.",
+        "translation": "Vår öppningsspricka ber äntligen om bevis istället för en legend."
+      },
+      {
+        "source": "The stones can tell us more when we ask a precise question.",
+        "mt_input": "The stones can tell us more when we ask a precise question.",
+        "translation": "Stenarna kan berätta mer om vi ställer en exakt fråga."
+      },
+      {
+        "source": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+        "mt_input": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+        "translation": "Vilket överlevande spår kommer att avslöja nästa steg i Baalbeks oavslutade transporthistoria?"
+      }
+    ],
+    "review_scope": "All source sentence coverage and key dates checked; masonry courses, natural joints, corbel vault and construction claims corrected. Paragraph25 rewritten directly. No independent native listening review."
+  }
+]
