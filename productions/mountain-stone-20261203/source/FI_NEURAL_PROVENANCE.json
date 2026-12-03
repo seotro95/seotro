@@ -1,0 +1,10 @@
+{
+  "voice_id": "fi-FI-HarriNeural",
+  "selection": "Exact ID in current user table",
+  "tempo": 0.98,
+  "pitch_shift": false,
+  "short_synthesis_probes_passed": 2,
+  "date": "2026-12-03",
+  "previous_episode_voice": "piper:fi_FI-harri-medium:0",
+  "previous_episode_preserved": true
+}
