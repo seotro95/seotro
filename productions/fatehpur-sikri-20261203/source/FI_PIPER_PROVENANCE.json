@@ -1,0 +1,9 @@
+{
+  "voice_id": "piper:fi_FI-harri-medium:0",
+  "previous_request": "fi-FI-HarriNeural",
+  "user_selection": "Dùng Harri Piper như tập trước",
+  "consent": "explicit user answer in this conversation",
+  "tempo": 0.98,
+  "pitch_shift": false,
+  "scope": "Fatehpur Sikri and reusable current voice preset"
+}
