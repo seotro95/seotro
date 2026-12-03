@@ -1,0 +1,57 @@
+{
+  "filename": "MOUNTAIN_STONE_Viet_Nam_Nam_Minh.mp3",
+  "bytes": 20832812,
+  "sha256": "e836d3b9f8eab05750b8a06b7e9ddd0c71a4b331730b53b4f7e91319a41da805",
+  "parts": [
+    {
+      "name": "VI_001.bin",
+      "bytes": 2097152,
+      "sha256": "c3e717786fb5f0c5ce6ca6bcce2f0d17a8c75a973ea8aa8dcccba9a87f47c98c"
+    },
+    {
+      "name": "VI_002.bin",
+      "bytes": 2097152,
+      "sha256": "ea8a182f90618e42700e96b4b61b601e40827adc2a9990186902d247032cce14"
+    },
+    {
+      "name": "VI_003.bin",
+      "bytes": 2097152,
+      "sha256": "092309bc05254f5afc23d4465e9d1764d39b1009b5b550a3303bf2991279d146"
+    },
+    {
+      "name": "VI_004.bin",
+      "bytes": 2097152,
+      "sha256": "06947b3fc68190f1df7aea4821bde5ea7528304d8dc18b5b4e52d6b6c58dea2e"
+    },
+    {
+      "name": "VI_005.bin",
+      "bytes": 2097152,
+      "sha256": "135fedb7417eafb42c3ba0df6da78d13a27732a27466ccc6e1691e0fd4bee59c"
+    },
+    {
+      "name": "VI_006.bin",
+      "bytes": 2097152,
+      "sha256": "f6dcd7d40e19bb9a09beb3b14ff8ee99a04ab4c55a295123a12d2b05fbf70f60"
+    },
+    {
+      "name": "VI_007.bin",
+      "bytes": 2097152,
+      "sha256": "5772439c3a7d28ddb1c54a0ebc517bd6e95df2632993f189987be6d114550e86"
+    },
+    {
+      "name": "VI_008.bin",
+      "bytes": 2097152,
+      "sha256": "f7a8b717ba48e55bf72a27ad6900238ae32984c881ef76cb02fa957a45a872bd"
+    },
+    {
+      "name": "VI_009.bin",
+      "bytes": 2097152,
+      "sha256": "a03cc6dc6eef976f07db456c2970c17add03cea47a8024c84cf9366b36f0c7ba"
+    },
+    {
+      "name": "VI_010.bin",
+      "bytes": 1958444,
+      "sha256": "31af6639eaf8c0805050b5acab5c9591a32207277b9d93dabd6446acb65b793b"
+    }
+  ]
+}
