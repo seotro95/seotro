@@ -1,0 +1,57 @@
+{
+  "filename": "MOUNTAIN_STONE_Phan_Lan.mp3",
+  "bytes": 20832812,
+  "sha256": "cf099f2f29678f2ec1fd1dba2f3040ce6dc1f56f6184a0065514a81912773ec6",
+  "parts": [
+    {
+      "name": "FI_001.bin",
+      "bytes": 2097152,
+      "sha256": "0a1509e9bd2e3192216231745d4f68c6b49251cd5385fedd26a2ff5876f8e97f"
+    },
+    {
+      "name": "FI_002.bin",
+      "bytes": 2097152,
+      "sha256": "00ea794dedd502dbe5451b8c2e0bf7d8ea276e916ba01b49ae878bc4598e808c"
+    },
+    {
+      "name": "FI_003.bin",
+      "bytes": 2097152,
+      "sha256": "917648233c4ac4d6a8c1efe1d3ef4ef365d2d114b33156b548850bb9faad47e7"
+    },
+    {
+      "name": "FI_004.bin",
+      "bytes": 2097152,
+      "sha256": "2836c8c80fe4503e0b02c5cb4edec712a82ef7adfcf879eac845ea64636dabc4"
+    },
+    {
+      "name": "FI_005.bin",
+      "bytes": 2097152,
+      "sha256": "9e6cdc2c0cc2c53c625684dec0eec98eeb649ed3127ac983f512038937483e57"
+    },
+    {
+      "name": "FI_006.bin",
+      "bytes": 2097152,
+      "sha256": "b595e6ace5df590683f5d771cb4673e17d4477e774cccccffa8f8ca3bb500d7f"
+    },
+    {
+      "name": "FI_007.bin",
+      "bytes": 2097152,
+      "sha256": "fa313653490916e917f7fdab58f193eaf785357655bf07c804468d671f2ff7dd"
+    },
+    {
+      "name": "FI_008.bin",
+      "bytes": 2097152,
+      "sha256": "5ac8dbc110b55625cf128126633dfaec34b02e622416bab3ccc9908129534da6"
+    },
+    {
+      "name": "FI_009.bin",
+      "bytes": 2097152,
+      "sha256": "9e48755f8af56aacd08ccbd23f081989c04406d16462fd7f3fb4aae09457f62e"
+    },
+    {
+      "name": "FI_010.bin",
+      "bytes": 1958444,
+      "sha256": "80e87bbdbf7307e8967dcdda4412d2af2a1f07b0e76a76feacfed965adf73fce"
+    }
+  ]
+}

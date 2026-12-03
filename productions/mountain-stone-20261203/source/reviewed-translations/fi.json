@@ -43,17 +43,17 @@
         "translation": "Ensimmäinen vastauksemme odottaa meitä vihreän kukkulan alla Jaavalla, jossa näytteen iästä tuli paljon suurempi tarina."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The real question is sharper than who could possibly have done it."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 2,
     "section": 1,
     "paragraph": 2,
-    "text": "Gunung Padangissa on kiviterasseja tulivuoriperäisellä kukkulalla. Mutta väittämä, että koko kukkulan takana piileksii poikkeuksellisen muinainen pyramidi, törmäsi erityiseen ongelmaan. Vuonna 2024 lehti peruutti väitteen takana olevan artikkelin. Tärkeitä maaperänäytteitä ei ollut yhdistetty luotettavasti rakentamista osoittaviin piirteisiin. Orgaanisen materiaalin päivämäärästä ei automaattisesti tule myös rakennuksen päivämäärää. Kuvittele, että löydät vanhaa puuhiiltä kynnyksen alta. Se voi olla vanhempi kuin talo.",
+    "text": "Gunung Padangissa on kiviterasseja tulivuoriperäisellä kukkulalla. Väite koko kukkulan alle kätkeytyvästä ikivanhasta pyramidista kohtasi ongelman. Vuonna 2024 lehti veti tutkimuksen takaisin. Maaperänäytteitä ei ollut yhdistetty luotettavasti rakentamisen jälkiin. Orgaanisen aineen ikä ei sellaisenaan kerro rakennuksen ikää. Kuvittele löytäväsi vanhaa puuhiiltä kynnyksen alta. Hiili voi olla taloa vanhempaa.",
     "source_sha256": "3ea4afb860c353d3261bf7f034494597014fa00bfeec941db3f015d5fb4005d7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "63705dafbec6ac7c22812d976baa33038237090a8548515db19daa4348bf3a03",
@@ -107,17 +107,17 @@
         "translation": "Puuttuvalla lenkillä on enemmän merkitystä kuin vaikuttavalla luvulla."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The missing link matters more than the impressive number."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 3,
     "section": 1,
     "paragraph": 3,
-    "text": "Kiipeä nyt kohti näkyviä terasseja. Tummat kivipylväät sijaitsevat järjestelyissä, jotka tekevät huipusta ihmisen paikan tulivuorimaisemassa. Luonto tarjoaa materiaalia, ihmiset voivat valita ja järjestää sen uudelleen. Nämä ovat erillisiä tapahtumia. Kuvittele kuva, jossa irtonaisista kappaleista tulee tasainen kävelypinta, jonka reunalla on tukikiviä. Hyödyllinen haku on suhteita: sijoitettu kiviä, häiriintynyt maa, liittyvät kohteet, ja sekvenssejä, jotka sopivat yhteen.",
+    "text": "Nouse näkyville terasseille. Tummat kivipylväät tekevät huipusta ihmisen käyttämän paikan tulivuorimaisemassa. Luonto tarjoaa materiaalin, ihminen voi valita ja järjestää sen. Kuvittele selittävä kuva: irtokivistä tulee tasainen kulkupinta, jota reunakivet tukevat. Ilman kuvassa näkyviä työntekijöitäkin toiminnan pitäisi jättää jälkiä. Tutki asetettujen kivien, muutetun maan ja esineiden suhteita sekä yhteensopivia työvaiheita.",
     "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
@@ -162,17 +162,17 @@
         "translation": "Hyödyllinen haku on suhteita: sijoitettu kiviä, häiriintynyt maa, liittyvät kohteet, ja sekvenssejä, jotka sopivat yhteen."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Then remove the people from the image and ask what evidence their activity should leave."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 4,
     "section": 1,
     "paragraph": 4,
-    "text": "Vetäytyminen ei pyyhi pois terasseja tai ratkaise mäen käytön jokaista vaihetta. Se poistaa tuen yhdelle näyttävälle tulkinnalle syvistä päivämääristä. Tämä on ensimmäinen sääntömme: päivätä se tapahtuma, jota yrität selittää. Seuraava paikka kääntää ongelman ympäri. Siellä muuraus on erottamaton, ja rakentajien kulttuuri-identiteetti on vakiintunut. Miksi sitten kokonainen afrikkalainen kaupunki kuvattiin kerran jonkun toisen saavutukseksi?",
+    "text": "Artikkelin vetäminen takaisin ei poista terasseja eikä ratkaise kukkulan kaikkia käyttövaiheita. Se poistaa tuen yhdeltä näyttävältä tulkinnalta syvien näytteiden iästä. Ensimmäinen sääntö on ajoittaa tapahtuma, jota selität. Seuraavassa paikassa ongelma vaihtuu. Siellä kivimuuri ja rakentajien kulttuurinen tausta tunnetaan. Miksi kokonainen afrikkalainen kaupunki silti esitettiin joskus muiden saavutuksena?",
     "source_sha256": "2ecb6a6e56fc4ba2184b250b228e62d2b426489a2a6f074c38927050592e1519",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "c37a15dc35eb54024a0f98852db69973f25512a2761389e16292ed2b087c127a",
@@ -217,17 +217,17 @@
         "translation": "Miksi sitten kokonainen afrikkalainen kaupunki kuvattiin kerran jonkun toisen saavutukseksi?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "We can keep the view, the climb, and the curiosity while changing the conclusion."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 5,
     "section": 2,
     "paragraph": 1,
-    "text": "Suuren Zimbabwen kohdalla muuri kaartaa poispäin, kunnes sen toinen pää katoaa näköpiiristä. Graniittilohkot lepäävät graniittilohkojen päällä ilman laastiliitosta, joka pitäisi ne yhdessä. Nämä olivat afrikkalaisten yhteisöjen teoksia, jotka liittyivät shona-kansan esi-isiin. Sen valtava mittakaava kannusti kerran ulkopuolisia keksimään ulkomaisia rakentajia. Arkeologia on kumonnut nämä tarinat. Yhden ominaisuuden ratkaisematonta tarkoitusta ei pidä koskaan sekoittaa sen rakentaneen sivilisaation ratkaisemattomaan identiteettiin.",
+    "text": "Suuren Zimbabwen kohdalla muuri kaartaa poispäin, kunnes sen toinen pää katoaa näköpiiristä. Graniittilohkot lepäävät graniittilohkojen päällä ilman laastiliitosta, joka pitäisi ne yhdessä. Nämä olivat afrikkalaisten yhteisöjen teoksia, jotka liittyivät shona-kansan esi-isiin. Sen mittakaava kannusti ulkopuolisia keksimään ulkomaisia rakentajia. Arkeologia on kumonnut nämä tarinat. Yhden ominaisuuden ratkaisematonta tarkoitusta ei pidä koskaan sekoittaa sen rakentaneen sivilisaation ratkaisemattomaan identiteettiin.",
     "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
@@ -272,17 +272,17 @@
         "translation": "Yhden ominaisuuden ratkaisematonta tarkoitusta ei pidä koskaan sekoittaa sen rakentaneen sivilisaation ratkaisemattomaan identiteettiin."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The city's main medieval history belongs to the centuries before European colonial rule."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Kuvittele liikkuvasi seinän vieressä kävelynopeudella. Kivikerrosten ei tarvitse olla samanlaisia kantaakseen yhdessä. Paino kulkee alaspäin kivien läpi, kun taas seinän paksuus ja sisäänpäin suuntautuva kaltevuus auttavat pitämään painon tukevana. Kipsilevy ei ole pino, joka jotenkin jättää huomiotta painovoiman. Ympäröivä graniitti saattoi jakautua hyödyllisiksi paloiksi, jotka rakentajat sitten valitsivat ja sovittivat.",
+    "text": "Kuvittele liikkuvasi muurin vieressä kävelynopeudella. Kivikerrosten ei tarvitse olla samanlaisia kantaakseen yhdessä. Paino kulkee alaspäin kivien läpi, kun taas seinän paksuus ja sisäänpäin suuntautuva kaltevuus auttavat pitämään painon tukevana. Kuivamuurattu kivimuuri ei ole pino, joka jotenkin jättää painovoiman huomiotta. Ympäröivä graniitti saattoi jakautua hyödyllisiksi paloiksi, jotka rakentajat sitten valitsivat ja sovittivat.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -332,13 +332,13 @@
         "translation": "Saavutus kasvaa toistuvien valintojen kautta, jotka tehdään paljon suuremman arkkitehtuurin osalta."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Its arrangement depends on gravity.",
       "Look at one contact, then the next.",
       "The achievement grows through repeated choices, made across a much larger piece of architecture."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 7,
@@ -394,19 +394,19 @@
         "translation": "Arkkitehtuuri voi tehdä voimasta jotakin, minkä ihminen tuntee kävellessään."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Here a more precise mystery survives.",
       "A tower can announce authority without acting as a lookout.",
       "Architecture can make power something a person feels while walking."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 8,
     "section": 2,
     "paragraph": 4,
-    "text": "Meidän ei pidä antaa jokaiselle muurille yhtä puolustustehtävää tai teeskennellä, että kartiomaisen tornin merkitys on lopullisesti selvillä. Kumpikaan epävarmuus ei kuitenkaan herätä tuntemattomien ulkomaisten perustajien hylättyä tarinaa henkiin. Seuraavalla alueella ongelmana ei ole kadonnut sivilisaatio eikä valtava muuri. Se on pieni kuormitus, altis reuna ja erittäin pitkä pudotus. Miten tavallinen rakennusmateriaali pääsee kalkkikivipilarin huipulle?",
+    "text": "Meidän ei pidä antaa jokaiselle muurille yhtä puolustustehtävää tai teeskennellä, että kartiomaisen tornin merkitys on lopullisesti selvillä. Kumpikaan epävarmuus ei kuitenkaan herätä tuntemattomien ulkomaisten perustajien hylättyä tarinaa henkiin. Seuraavalla alueella ongelmana ei ole kadonnut sivilisaatio eikä valtava muuri. Se on pieni kuormitus, paljas reuna ja erittäin pitkä pudotus. Miten tavallinen rakennusmateriaali pääsee kalkkikivipilarin huipulle?",
     "source_sha256": "d3cef4de8628cd87dfa968c1a8f9969e41eeb873e539f43caf2e678f134d9bea",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "4cbec6bc31bfa464538806b81e971130945629c70779888958e04ad57f356be9",
@@ -446,17 +446,17 @@
         "translation": "Miten tavallinen rakennusmateriaali pääsee kalkkikivipilarin huipulle?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Separate the known builders from the questions about particular spaces."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 9,
     "section": 3,
     "paragraph": 1,
-    "text": "Katskhi Pillar kohoaa noin 40 metriä maanpinnan yläpuolelle Länsi-Georgiassa. Luonnollinen pylväs kantaa pienen uskonnollisen rakennuksen jäänteitä sen huipulla. Kivi, puu, ruoka ja vesi on voitettava sama korkeus. Kuvittele, että seisot pohjassa ja sinulla on astia kädessäsi. Ylös hakeminen on helppoa. Todellinen suunnitteluongelma on sen toimittaminen, mitä kuljetat.",
+    "text": "Katskhin pylväs kohoaa noin 40 metriä maanpinnasta Länsi-Georgiassa. Luonnonkallion huipulla on pienen uskonnollisen rakennusryhmän jäänteitä. Kivi, puu, ruoka ja vesi pitää saada saman korkeuseron yli. Kuvittele seisovasi alhaalla astia kädessäsi. Ylös katsominen on helppoa. Sen sijaan käsissäsi olevan tavaran toimittaminen huipulle on varsinainen tekninen ongelma.",
     "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
@@ -505,17 +505,17 @@
         "translation": "Todellinen suunnitteluongelma on sen toimittaminen, mitä kuljetat."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 10,
     "section": 3,
     "paragraph": 2,
-    "text": "Nykyaikainen tutkimusretkikunta saavutti huipun vuonna 1944. Se oli dokumentoitu moderni tutkimus, ei ensimmäinen ihmisen saapuminen paikkaan, jossa oli jo rakennuksia. Huippuvuoren jäännökset kuuluvat Georgian kristilliseen historiaan ja uskonnollisen vetäytymisen perinteisiin. Kivipatsas on luonnollinen, sen yläpuolella oleva asuinpaikka on ihmisen tekemä. Siirry lähemmäksi ja ne eroavat. Kallio tarjoaa vaikean sijainnin. Ihmiset päättävät asua siellä ja on järjestettävä tapa jatkaa asumista siellä.",
+    "text": "Nykyajan tutkimusretkikunta saavutti huipun vuonna 1944. Se oli dokumentoitu tutkimus, ei ihmisen ensimmäinen saapuminen jo rakennettuun paikkaan. Huipun jäänteet kuuluvat Georgian kristilliseen historiaan ja erakkoperinteeseen. Kallio on luonnollinen, sen päällä asuminen ihmisen toimintaa. Luonto antaa vaikean paikan. Ihmiset valitsevat sen ja järjestävät elämän jatkumisen.",
     "source_sha256": "85712cd7c085d132491b9e16c2a3abeb80d0ff5177d0b9625401f47a501aff57",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "3b773929ecffe4f0da8440fed4cc3b266276d7731142bd5ca117f886bfd60758",
@@ -569,17 +569,17 @@
         "translation": "Ihmiset päättävät asua siellä ja on järjestettävä tapa jatkaa asumista siellä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "From the forest, those two histories can appear to be one impossible monument."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 11,
     "section": 3,
     "paragraph": 3,
-    "text": "Harkitse mahdollista toimitusoperaatiota havainnollistavana, ei palautettuna kohtauksena. Turvallinen kontti nousee, kun työntekijät ohjaavat sitä suojatuista paikoista. Säiliön on vältettävä osumasta kiveen. Jonkun on otettava se vastaan astumatta turvallisen reunan yli. Köysi, kiinnitys, kuorma ja viestintä ovat osa yhtä järjestelmää. Kunkin toimituksen koon pienentäminen voi tehdä vaikeasta korkeudesta helpommin hallittavissa olevan, vaikka toistuvat kuljetukset lisäävät työtä. Yksinäisyys huipulla vaatii silti yhteyksiä.",
+    "text": "Ajattele mahdollista huoltotapaa, ei todistetusti palautettua tapahtumaa. Kiinnitetty astia nousee suojaisista paikoista ohjattuna. Se ei saa osua kallioon, eikä vastaanottaja saa astua turvareunan yli. Köysi, kiinnitys, kuorma ja yhteydenpito muodostavat järjestelmän. Pienemmät toimitukset helpottavat korkeuseron hallintaa mutta lisäävät matkoja. Huipun pieni huone edellyttää toimintaa myös alhaalla. Yksinäisyyskin tarvitsee yhteyksiä.",
     "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
@@ -629,17 +629,17 @@
         "translation": "Yksinäisyys huipulla vaatii silti yhteyksiä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "A modest room above the forest therefore implies activity below it."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 12,
     "section": 3,
     "paragraph": 4,
-    "text": "Säilyneet rakennukset eivät anna meille täydellistä käyttöohjetta jokaiselle varhaiselle nousulle. Tämän päivän asteikkoa ei myöskään pidä projisoida muuttumattomana menneisyyteen. Intiassa sijaitsevassa Ellorassa seuraavat rakentajat kohtasivat toisenlaisen ongelman. Sen sijaan, että he olisivat kantaneet kiveä ylös huoneeseen, he jättivät huoneen kiven sisään. Mitä on poistettava ennen kuin rakennus voi tulla näkyviin?",
+    "text": "Jäljellä olevat rakennukset eivät anna täydellistä ohjetta jokaiseen varhaiseen nousuun. Nykyisiä tikkaita ei voi siirtää sellaisinaan menneisyyteen. Ellorassa Intiassa rakentajat kohtasivat toisen tehtävän. Sen sijaan että he kuljettaisivat kiviä huoneen paikalle, he jättivät huoneen kallion sisään. Mitä pitää poistaa, ennen kuin rakennus tulee näkyviin?",
     "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
@@ -684,18 +684,18 @@
         "translation": "Mitä on poistettava ennen kuin rakennus voi tulla näkyviin?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
       "Keep that distinction while looking at the tiny summit."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 13,
     "section": 4,
     "paragraph": 1,
-    "text": "Kailassa on veistetty pylväs, joka kohoaa samasta kalliomassoista kuin sitä ympäröivä arkkitehtuuri. Tämä on Luola Kuusitoista Ellorassa, joka liittyy Rashtrakuta-hallitsijaan Krishna Ensimmäiseen 700-luvulla. Kaivaminen rinteestä loi arkkitehtuuria ottamalla pois materiaalia. Kävele avoimelle sisäpihalle ja katso kohti jäljellä olevaa kiveä temppelin ympärillä. Tila, jossa olet, on osa teosta, ei pelkästään tausta sen takana.",
+    "text": "Kailasassa veistetty pylväs kohoaa samasta kalliosta kuin sitä ympäröivä arkkitehtuuri. Tämä on Luola Kuusitoista Ellorassa, joka liittyy Rashtrakuta-hallitsijaan Krishna Ensimmäiseen 700-luvulla. Kaivaminen rinteestä loi arkkitehtuuria ottamalla pois materiaalia. Kävele avoimelle sisäpihalle ja katso kohti jäljellä olevaa kiveä temppelin ympärillä. Tila, jossa olet, on osa teosta, ei pelkästään tausta sen takana.",
     "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
@@ -742,18 +742,18 @@
         "translation": "Tila, jossa olet, on osa teosta, ei pelkästään tausta sen takana."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The human and historical setting is not blank.",
       "The astonishing feature is the method."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 14,
     "section": 4,
     "paragraph": 2,
-    "text": "Kuvittele havainnollistava sarja, joka alkaa kiinteän massan yläosasta. Työtila avautuu suunnitellun rakenteen ympärille. Lisää kiveä tulee esiin, kun taas valittu materiaali jää muodostamaan seiniä, pylväitä ja veistettyjä pintoja. Työntekijät on pidettävä kirjaa siitä, mitä he säästävät yhtä huolellisesti kuin mitä he poistavat. Palaa, joka on leikattu pois, ei voida asettaa takaisin rikkoutumattomaksi kallioksi. Se ei tee ammattitaitoisesta ihmistyöstä mahdotonta.",
+    "text": "Kuvittele selittävä työjärjestys kiinteän kallion yläosasta alkaen. Suunnitellun rakenteen ympärille avataan työtilaa. Kiveä poistetaan, valitut osat jäävät seiniksi, pylväiksi ja veistetyiksi pinnoiksi. Työntekijän on seurattava säästettävää yhtä tarkasti kuin poistettavaa. Irti leikattua palaa ei voi palauttaa ehjäksi kallioksi. Siksi suunnittelu ja valvonta ovat tärkeitä. Se ei tee taitavasta ihmistyöstä mahdotonta.",
     "source_sha256": "0f85e7c83f0264aacc1b044a262edef9736ca121bf0da9a2c3ea8414cef5c703",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "e5270db0e11f06dd38a320aad483cad061751b777e143a8d88a3d7653745087c",
@@ -803,18 +803,18 @@
         "translation": "Negatiivinen tila on yhtä paljon päätösten kirjaa kuin itse temppeli."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "That makes planning and control important.",
       "The negative space is a record of decisions as much as the temple itself."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 15,
     "section": 4,
     "paragraph": 3,
-    "text": "Ympäröivä Ellora-kompleksi sisältää buddhalaisia, hindulaisia ja jainilaisia monumentteja. Kailasa kuuluu tuohon kallioon kaiverretun kokemuksen laajempaan maisemaan, sen sijaan, että se esiintyisi eristyksissä ilman edeltäjiä tai naapureita. Rakenne ja olemassa olevat murtumat vaikuttavat siihen, mihin voimaa voidaan soveltaa. Intian arkeologinen virasto kuvaa, miten rakentajat hyödynsivät kallion luonnollisia halkeamia louhinnassa. Työkalut ovat vain yksi osa; sekvensointi, työvoima, pääsy ja tarkastus mahdollistavat suuremman toiminnan.",
+    "text": "Elloran alueella on buddhalaisia, hindulaisia ja jainalaisia monumentteja. Kailasa kuuluu laajempaan kalliontyöstön perinteeseen, ei ilmesty yksin ilman edeltäjiä tai naapureita. Kiven rakenne ja halkeamat ohjaavat voiman käyttöä. Intian arkeologinen virasto kuvaa rakentajien hyödyntäneen luonnollisia halkeamia louhinnassa. Työkalujen lisäksi tarvitaan työjärjestys, työvoimaa, kulkureittejä ja tarkastuksia.",
     "source_sha256": "9b22ac9329fe77af2dedbbbb7df5fec4577cd738c04a02222248d71d9a05fbf2",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "d2d5509d2197edd0cefe864d3dbdb69adee808817657b4de79e0666b8b1f7c1d",
@@ -859,12 +859,12 @@
         "translation": "Työkalut ovat vain yksi osa; sekvensointi, työvoima, pääsy ja tarkastus mahdollistavat suuremman toiminnan."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Picture a worker examining a surface before the next cut.",
       "Material knowledge belongs inside the story."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 16,
@@ -910,18 +910,18 @@
         "translation": "Mitä muutoksia tapahtuu, kun kirkkoon pääsee laskeutumalla ympäröivän maan alle?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "That is different from having no historical attribution or no understandable technique.",
       "The temple remains remarkable without those additions."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 17,
     "section": 5,
     "paragraph": 1,
-    "text": "Lalibelassa Biete Ghiorgisin ristin muotoinen katto näkyy maan alla ympärilläsi. Kun siirryt reunaa kohti, muoto avautuu kirkoksi, joka sijaitsee syvällä kallioon hakatulla sisäpihalla. Kuuluisa ryhmä sisältää yksitoista kirkkoa, jotka liittyvät Etiopian keskiaikaiseen kristilliseen historiaan ja kuningas Lalibelan perinteeseen. Niiden polut ja pyhät merkitykset yhdistävät ne myös Uuden Jerusalemin ideaan. Tämä on elävä uskonnollinen maisema.",
+    "text": "Lalibelassa Biete Ghiorgisin ristin muotoinen katto näkyy ympäröivää maanpintaa alempana. Kun siirryt reunaa kohti, muoto avautuu kirkoksi, joka sijaitsee syvällä kallioon hakatulla sisäpihalla. Kuuluisa ryhmä sisältää yksitoista kirkkoa, jotka liittyvät Etiopian keskiaikaiseen kristilliseen historiaan ja kuningas Lalibelan perinteeseen. Niiden polut ja pyhät merkitykset yhdistävät ne myös Uuden Jerusalemin ideaan. Tämä on elävä uskonnollinen maisema.",
     "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
@@ -961,17 +961,17 @@
         "translation": "Sen tarina sisältää ihmiset, jotka jatkavat kirkkojen lähestymistä, ei vain kaivausten hetkeä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Its story includes the people who continue to approach the churches, not only the moment of excavation."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 18,
     "section": 5,
     "paragraph": 2,
-    "text": "Kuvittele, että seuraat käytävää alas kohti ovea. Rock pysyy vieressäsi, kun taivas muuttuu kapeammaksi kaistaleeksi pään yläpuolella. Rakentajat organisoivat tyhjää tilaa kiinteän tilan ympärille: lähestymistapoja, pihoja, sisäänkäyntejä ja huoneita. Jotkut kirkot ovat vapaasti seisovia kallioon hakattuja muotoja, toiset ovat osittain yhteydessä ympäröivään massaan. Jokaisen esimerkin kutsuminen identtiseksi eristetyksi lohkoksi piilottaisi erot. Anna sen sijaan kameran seurata yhtä reittiä.",
+    "text": "Kuvittele seuraavasi käytävää alas ovelle. Kallio pysyy vieressä, taivas kapenee yläpuolella. Rakentajat järjestivät tyhjää tilaa kiinteän kiven ympärille: reittejä, pihoja, sisäänkäyntejä ja huoneita. Osa kirkoista on irrotettu ympäröivästä kalliosta, osa jää siihen osittain kiinni. Kaikkien kutsuminen samanlaisiksi irrallisiksi lohkoiksi peittäisi erot. Seuraa mieluummin yhtä reittiä ja sen korkeuden muutoksia.",
     "source_sha256": "ab28f231117de1ad3b8e3585b1425e5298d41bc55e1ba6fccf7b81227ada1a31",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "8d92a4a0545a6c04d06fcf86bad1de9be4b699024fa0ce9305da0c98b93c23ae",
@@ -1016,17 +1016,17 @@
         "translation": "Laskeutuva polku muuttaa valtavan kaivauksen sarjaksi, jonka keho voi ymmärtää, yksi tason muutos kerrallaan."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 19,
     "section": 5,
     "paragraph": 3,
-    "text": "Vesi esittelee toisen näyttelijän. Avolouhoksessa sateella on jonnekin kerääntyä, ellei viemäröinti tarjoa tietä pois. Katso, kuinka pieni vesivirta kulkee havainnollistavan kanavan läpi kallioon kaiverretun kentän vieressä. Rakentaminen luo velvoitteita, jotka kestävät leikkaamista pidempään. Huolto ja palvonta jatkuvat alkuperäisen työn jälkeen.",
+    "text": "Vesi tuo mukaan uuden tekijän. Avoimeen kaivantoon kertyy sadetta, ellei sillä ole poistumisreittiä. Katso pienen vesivirran kulkua havainnollistavassa kanavassa kallioon hakatun pihan vierellä. Rakentaminen synnyttää louhintaa pitkäikäisempiä velvollisuuksia. Kunnossapito ja jumalanpalvelukset jatkuvat alkuperäisen työn jälkeen.",
     "source_sha256": "bd641f1e579a37984c8e2cf22e390cd7bca17847335f15c3b46093e01d2c7ece",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "929a159550862b770c4ef413b74dc4e433d4ab9d2b47bb7c895a9574cb7ff7e8",
@@ -1071,18 +1071,18 @@
         "translation": "Vierailija näkee upean muodon, paikasta vastaavien ihmisten on myös kiinnitettävä huomiota pintoihin, kulkureitteihin ja siihen, minne vesi menee."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
       "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 20,
     "section": 5,
     "paragraph": 4,
-    "text": "Ryhmä ei välttämättä valmistunut yhtenä yhtenäisenä operaationa, ja sen yksityiskohtainen järjestys on edelleen tutkimuskysymys. Ihmeellisen avun perinteet kuuluvat uskon historiaan, eivätkä ne korvaa todisteita rakentamisesta. Uskonnollinen tarkoitus on todellinen silloinkin, kun koko kronologia on epäselvä. Seuraava kohteemme on terävämpi testi. Siperiasta otettuissa kuvissa valtavat lohkot näyttävät muodostavan seinän. Ennen kuin kysymme, kuka sen rakensi, meidän on selvitettävä jotakin perustavampaa: onko se muurausta ollenkaan?",
+    "text": "Kirkkoja ei välttämättä tehty yhtenä yhtenäisenä työnä. Tarkka järjestys on tutkimuskysymys. Ihmeellisestä avusta kertovat perinteet kuuluvat uskon historiaan, eivät korvaa rakentamisen todisteita. Uskonnollinen tarkoitus on todellinen, vaikka ajoitus on osin avoin. Seuraavaksi Siperian kuvissa valtavat lohkot muistuttavat muuria. Ennen rakentajan nimeämistä on ratkaistava perustavampi asia: onko kyse lainkaan muurauksesta?",
     "source_sha256": "915a86c8ea719ba67191e6f952cb0ae25a6153aaf98bc656ae63f897a85009b7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "c110c263bde2d5816230628e0b56c1274fd5e995cc633bccf54b11461906e6be",
@@ -1122,15 +1122,15 @@
         "translation": "Ennen kuin kysymme, kuka sen rakensi, meidän on selvitettävä jotakin perustavampaa: onko se muurausta ollenkaan?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 21,
     "section": 6,
     "paragraph": 1,
-    "text": "Palaa aukosta halkeamaan. Etelä-Siperiassa sijaitsevaan Gornaya Shoriaan liittyvät kuvat osoittavat, että kivi on jakautunut suuriksi lohkomaisiksi muodoiksi. Valokuva antaa pinta-alan, kulman ja mittakaavan, jotka on tarkistettava. Se ei automaattisesti paljasta prosessia, joka tuotti ne. Ensimmäinen hyödyllinen esine tässä ei ole kuvitteellinen työkalu. Se on halkeama, joka kulkee näennäisen lohkon reunan yli.",
+    "text": "Palaa alun halkeamaan. Etelä-Siperian Gornaya Shoriaan liitetyt kuvat näyttävät suuriksi lohkoiksi jakautunutta kalliota. Kuva antaa pinnan, kuvakulman ja tarkistettavan mittakaavan. Se ei yksin paljasta syntytapaa. Ensimmäinen hyödyllinen kohde ei ole kuviteltu työkalu, vaan halkeama, joka jatkuu näennäisen lohkon reunan yli. Juuri sen jatkumista pitää seurata.",
     "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
@@ -1180,18 +1180,18 @@
         "translation": "Se on halkeama, joka kulkee näennäisen lohkon reunan yli."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "A distant view can make the arrangement feel deliberate.",
       "Move the viewpoint a little and a different relationship may emerge."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "Graniittiin voi syntyä halkeamia, jotka jakavat sen säännöllisen näköisiin lohkoihin. Ilmastonmuutos ja eroosio voivat laajentaa näitä jakoja ja paljastaa jäljellä olevat lohkot. Kuvittele tarkoituksellisesti yksinkertaistettu ulkoilmamalli: rikkoutumaton kivimassa muodostaa risteäviä halkeamia, minkä jälkeen irtonainen materiaali poistetaan niiden välistä. Jäljelle jäävä alkaa muistuttaa valtavien kivien kerroksia. Tämä osoittaa luonnollisen mekanismin, ei täydellistä geologista tutkimusta kaikista Siperian ominaisuuksista.",
+    "text": "Graniittiin voi syntyä säännöllisen näköisiä lohkoja rajaavia halkeamia. Rapautuminen ja eroosio voivat avartaa niitä ja paljastaa jäljelle jäävän kiven. Kuvittele yksinkertaistettu ulkoilmamalli: ehjään kallioon syntyy risteäviä halkeamia ja niiden välistä poistuu irtoainesta. Jäännös alkaa muistuttaa suurten kivien kerroksia. Tämä havainnollistaa luonnollista mekanismia, ei ole täydellinen geologinen selvitys Siperian jokaisesta muodosta.",
     "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
@@ -1236,18 +1236,18 @@
         "translation": "Se kertoo meille, mistä rakennusväitteen pitäisi erottaa itsensä toisistaan."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "No mason has entered the model.",
       "It tells us what a construction claim would have to distinguish itself from."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 23,
     "section": 6,
     "paragraph": 3,
-    "text": "Vaihda nyt kameran kuvakulma dramaattisesta alhaisesta näkymästä vinoon näkymään, joka kulkee kalliota pitkin. Jatkuvatko näennäiset saumat kallioon näkyvän pinnan taakse? Ovatko palaset todella irronneet ja asettuneet paikoilleen vai ovatko ne edelleen osa murtunutta massaa? Rakennusargumentti tarvitsee kontekstin, kuten vakuuttavan sijoittelun, työstetyt pinnat, niihin liittyvät ammatit tai muut todisteet, jotka sopivat toimintasekvenssiin. Mitä suurempi ehdotettu rakennustoiminta on, sitä enemmän kysymyksiä sen ympäristöstä pitäisi herättää.",
+    "text": "Vaihda matalasta dramaattisesta kuvakulmasta vinosti kallion sivulle. Jatkuvatko näennäiset saumat näkyvän pinnan taakse? Onko paloja irrotettu ja asetettu vai ovatko ne yhä osa halkeillutta kalliota? Rakentamisväite tarvitsee asiayhteyden: tarkoituksellista sijoittelua, työstettyjä pintoja, asutuksen jälkiä tai työjärjestykseen sopivia todisteita. Mitä suurempaa rakennustyötä ehdotetaan, sitä enemmän kysymyksiä ympäristön pitäisi herättää.",
     "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
@@ -1292,18 +1292,18 @@
         "translation": "Epätavallinen valokuva on tämän tutkimuksen alku."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Look beyond the neatest corner.",
       "An extraordinary photograph is the beginning of that investigation."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 24,
     "section": 6,
     "paragraph": 4,
-    "text": "Tätä elokuvaa varten tutkittu aineisto ei osoita Gornaya Shoriassa olevan ihmisten rakentamaa jättimuuria. Tämä ei tarkoita sitä, että olisimme tutkineet koko aluetta. Lohkon arvioitu paino ei voi päättää, onko joku siirtänyt sitä alun perin. Kivet todellakin koottiin torneiksi. Seuraava ongelma piilee kävijän pään yläpuolella: miten kivikammio voi sulkeutua ilman tavanomaista kaaria?",
+    "text": "Tässä elokuvassa tarkasteltu aineisto ei osoita Gornaya Shoriassa ihmisten rakentamaa jättimuuria. Emme väitä tutkineemme koko aluetta. Lohkon painoarvio ei ratkaise, siirsikö sitä kukaan. Sardiniassa ensimmäinen kysymys on helpompi: siellä kivet todella koottiin torneiksi. Seuraava ongelma on kävijän pään yllä. Miten kivikammio sulkeutuu ilman tavallista kaarta?",
     "source_sha256": "cf4d8630a1ec9daf62133346c15d9e923e567e56da4013d980200f2a6c746db8",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "59381cac94fcab6ae439e21104f105cb3bc751f866a5f1a6b3ccabe46a102c99",
@@ -1348,18 +1348,18 @@
         "translation": "Seuraava ongelma piilee kävijän pään yläpuolella: miten kivikammio voi sulkeutua ilman tavanomaista kaaria?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "It is a limit on what these images support.",
       "In Sardinia, that first question is much easier."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 25,
     "section": 7,
     "paragraph": 1,
-    "text": "Astu nuragheen Sardiniassa ja katso ylös. Kammio kapenee kivikerrosten noustessa. Tässä valeholvissa jokainen uusi kerros työntyy sisäänpäin ja pienentää yläpuolista aukkoa. Se eroaa oikeasta kaaresta, joka kootaan kiilamaisista kivistä. Paksu ympäröivä muuraus tukee rakennetta. Kuvittele asettavasi kiven tukevasti ja arvioivasi, kuinka pitkälle seuraava kerros voi ulottua. Näkyvä kammio on vain osa rakennetta. Suuri osa kantavista kivistä on sen tilan ulkopuolella, jossa voit seistä.",
+    "text": "Astu nuragheen Sardiniassa ja katso ylös. Kammio kapenee kerrosten noustessa. Valeholvissa jokainen kivikerros työntyy sisäänpäin ja pienentää yläpuolista aukkoa. Oikeassa kaaressa käytetään kiilamaisia kiviä. Paksu ympäröivä muuraus tukee rakennetta. Kuvittele asettavasi kiven tukevasti ja arvioivasi seuraavan kerroksen ulkonemaa. Näkyvä kammio on vain osa rakennetta: paljon kantavaa kiveä jää sen ulkopuolelle.",
     "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
@@ -1410,15 +1410,15 @@
       }
     ],
     "manual_override": true,
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 26,
     "section": 7,
     "paragraph": 2,
-    "text": "Su Nuraxi Baruminissa tekee suuremman kokonaisuuden näkyväksi. Keskustorniin liittyivät toissijaiset tornit, muurit ja ympäröivä asutus. Se kuuluu Sardinian pronssikauden nuragic sivilisaatioon. Kävele tornin sisäänkäynnin ohi kohti viereisten huoneiden jäänteitä. Suunnitelmassa ehdotetaan päätöksiä pääsystä, keräämisestä ja suojelusta. Torni muiden rakennusten joukossa tulee osaksi muuttuvaa yhteisöä.",
+    "text": "Su Nuraxi Baruminissa näyttää laajemman kokonaisuuden. Keskustorniin liittyivät pienemmät tornit, muurit ja ympäröivä asutus. Se kuuluu Sardinian pronssikauden nuragikulttuuriin. Kävele tornin ovelta viereisten huoneiden jäänteille. Pohjapiirros kertoo kulusta, kokoontumisesta ja suojasta tehdyistä ratkaisuista. Yksittäinen torni näyttää arvoitukselta. Muiden rakennusten joukossa siitä tulee muuttuvan yhteisön osa.",
     "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
@@ -1468,18 +1468,18 @@
         "translation": "Torni muiden rakennusten joukossa tulee osaksi muuttuvaa yhteisöä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The ruins are not evidence of a people without a cultural identity.",
       "A tower alone can look like a puzzle with one missing answer."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 27,
     "section": 7,
     "paragraph": 3,
-    "text": "Eri puolilla Sardiniaa on tuhansia nurakkeja erilaisissa järjestelyissä. Rakenne voi palvella puolustusta, auktoriteettia, asumista tai yhteisöllisyyttä tavoilla, jotka myös muuttuvat ajan myötä. Kuvittele, että palaat samaan sisäänkäyntiin sen jälkeen, kun lähelle on lisätty seinä. Su Nuraxissa todisteet muutoksista ja myöhemmästä asumisesta tekevät ajasta osan suunnitelmaa. Yksi säilynyt näkymä voi sisältää useita käyttövaiheita.",
+    "text": "Eri puolilla Sardiniaa on tuhansia nuragheja erilaisissa järjestelyissä. Rakenne voi palvella puolustusta, auktoriteettia, asumista tai yhteisöllisyyttä tavoilla, jotka myös muuttuvat ajan myötä. Kuvittele, että palaat samaan sisäänkäyntiin sen jälkeen, kun lähelle on lisätty seinä. Su Nuraxissa todisteet muutoksista ja myöhemmästä asumisesta tekevät ajasta osan suunnitelmaa. Yksi säilynyt näkymä voi sisältää useita käyttövaiheita.",
     "source_sha256": "f4f66ad2d998e53bf1c3f46a5b4748ccbb2166fcf029c6a77d413fde48cc8eb7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "9a8990c5decfc0e9746c9133ce876a1b2b4f171d95034e4050ce1b973615a801",
@@ -1524,18 +1524,18 @@
         "translation": "Yksi säilynyt näkymä voi sisältää useita käyttövaiheita."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "That variety matters more than assigning every one the same label.",
       "The stone doorway has not moved, but approaching it is now a different experience."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 28,
     "section": 7,
     "paragraph": 4,
-    "text": "Jokaisen huoneen tarkkaa toimintaa ei ole selvitetty, mutta se ei jätä koko rakennusluokkaa selittämättömäksi. Arkkitehtuuri, siihen liittyvät löydöt ja asutusmallit mahdollistavat tarkempia kysymyksiä. Edes vakuuttavaa selitystä yhdelle kammiolle ei pitäisi soveltaa automaattisesti kaikkiin saaren torneihin. New Hampshiressa toinen kivikompleksi tuo päivämääräongelman takaisin. Pimeällä fragmentilla on muinainen ikä. Miten voimme osoittaa, että se kuuluu sen vieressä olevaan seinään?",
+    "text": "Jokaisen huoneen tarkkaa käyttöä ei tiedetä, mutta koko rakennustyyppi ei siksi jää selitystä vaille. Rakenteet, löydöt ja asutus auttavat kysymään tarkemmin. Yhden huoneen vakuuttava selitys ei automaattisesti koske kaikkia saaren torneja. New Hampshiressa tumma kappale tuo ajoitusongelman takaisin. Miten osoitamme sen kuuluvan viereisen muurin rakentamiseen?",
     "source_sha256": "e5ad4cc85167c1aa42ca522686ec5306c66b03eab2d827d28c815b7cc61cb618",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "8dd39836cb626d464422846983c96e84481881f58efa346b07353acebf63087b",
@@ -1575,15 +1575,15 @@
         "translation": "Miten voimme osoittaa, että se kuuluu sen vieressä olevaan seinään?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 29,
     "section": 8,
     "paragraph": 1,
-    "text": "Mystery Hillissä Salemissa, New Hampshiressa, matalat kammiot ja kiviseinät istuvat metsäisessä maisemassa. Nykyään nähtävyyttä kutsutaan nimellä America's Stonehenge. Tämä nimi ei liitä sitä historiallisesti Britanniassa sijaitsevaan muistomerkkiin. Kukkulalla on todisteita ja kertomuksia erilaisista toiminnoista, mukaan lukien alkuperäiskansojen läsnäolo ja myöhempi viljely. Sen operaattorit puhuvat hyvin varhaisen rakentamisen puolesta.",
+    "text": "Mystery Hillissä Salemissa, New Hampshiressa, matalat kammiot ja kiviseinät istuvat metsäisessä maisemassa. Nykyään nähtävyyttä kutsutaan nimellä America's Stonehenge. Tämä nimi ei liitä sitä historiallisesti Britanniassa sijaitsevaan muistomerkkiin. Kukkulalla on todisteita ja kertomuksia erilaisista toiminnoista, mukaan lukien alkuperäiskansojen läsnäolo ja myöhempi viljely. Paikan ylläpitäjät puhuvat hyvin varhaisen rakentamisen puolesta.",
     "source_sha256": "3a207418c86635b61d2fd565a49dd87b4cd605a902a65806ca7259c56e0d2025",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "8605f46b39260b4fbcac765660a4c6de4c9457943942f837ba98bc264e8b48c3",
@@ -1623,17 +1623,17 @@
         "translation": "Tehtävänä on tutkia tukevia suhteita, eikä antaa paikan nimen tai mielikuvituksellisen kivijärjestelyn antaa vastausta etukäteen."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 30,
     "section": 8,
     "paragraph": 2,
-    "text": "Kuvittele, että tutkit pientä palaa puuhiiltä, joka on tallennettu kivimuodon lähelle. Radiohiilitulos koskee kyseisen näytteen orgaanista ainetta. Jotta voimme yhdistää sen rakentamiseen, meidän on tiedettävä, miten se tuli tähän asemaan. Oliko se sinetöity rakennustapahtumalla? Kuuluiko se aikaisempaan tulipaloon? Voisiko myöhempi häiriö olla siirtänyt sitä? Kysymykset yhdistävät päivämäärän toimintaan. Vanha toiminta mäellä ei anna tietoa jokaisen rakennuksen iästä.",
+    "text": "Kuvittele tutkivasi kivirakenteen läheltä kirjattua hiilenpalaa. Radiohiilitulos koskee näytteen orgaanista ainetta. Rakentamiseen yhdistäminen vaatii tiedon sen päätymisestä paikalle. Jäikö se rakennusvaiheessa suljetun kerroksen alle? Onko se vanhemmasta nuotiosta? Siirsikö myöhempi häiriö sitä? Näin ajoitus liitetään toimintaan. Vanha toiminta kukkulalla ei ajoita jokaista siellä olevaa rakennetta.",
     "source_sha256": "dc5e74a767a68158525909734e299e3aed9c6f66647a8ec7c71e1407e0013fec",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7e39af860eb037cf7bad2edd7dc7d2531263d78b7d0dc8bafb824b51382b2bdb",
@@ -1688,11 +1688,11 @@
         "translation": "Vanha toiminta mäellä ei anna tietoa jokaisen rakennuksen iästä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "This is the same problem that made a deep soil age insufficient at Gunung Padang."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 31,
@@ -1738,17 +1738,17 @@
         "translation": "Ehdotuksen testaaminen tarkoittaa vaihtoehtojen kirjaamista, ei pelkästään vakuuttavimman kuvan valitsemista."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 32,
     "section": 8,
     "paragraph": 4,
-    "text": "Käytetyt lähteet eivät oikeuta koko kompleksin esittämistä turvallisesti vakiintuneena esihistoriallisena merentakaisena asutuskeskuksena, eivätkä ne pyyhi pois alkuperäiskansojen historiaa maisemasta. Erilaiset esineet ja rakenteet tarvitsevat oman kontekstinsa. Meidän ei pitäisi korvata yhtä testaamatonta tarinaa toisella täydellä varmuudella. Libanonissa sijaitsevassa Baalbekin kaupungissa kivi itsessään on vähemmän epäselvä. Joitakin jättimäisiä lohkoja on temppelin lattialla. Toiset jäävät louhokseen. Näillä kahdella sijainnilla on avain paljon parempaan kysymykseen painon siirtämisestä.",
+    "text": "Lähteet eivät oikeuta esittämään koko paikkaa varmasti osoitettuna esihistoriallisena merentakaisena siirtokuntana. Ne eivät myöskään pyyhi pois alkuperäiskansojen historiaa. Jokainen esine ja rakenne tarvitsee asiayhteytensä. Baalbekissa Libanonissa tilanne on selkeämpi: osa jättilohkoista on temppelin perustuksessa, toiset louhoksessa. Nämä paikat avaavat paremman kysymyksen painon siirtämisestä.",
     "source_sha256": "fc92e46b899c6e063249067416f4e571533e8eae1f7d619b2ceff311fe4fbe0e",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "8cdfb0065c9ae54cf7f809fe22e30eb1c1939723641fb76e9d9ac6a40da981e7",
@@ -1793,15 +1793,15 @@
         "translation": "Näillä kahdella sijainnilla on avain paljon parempaan kysymykseen painon siirtämisestä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 33,
     "section": 9,
     "paragraph": 1,
-    "text": "Baalbekissa kolme valtavaa lohkoa, jotka tunnetaan nimellä Trilithon, on liitetty monumentaaliseen temppelialustaan. Niiden paino on yleisesti arvioitu olevan noin 800 tonnia kukin. Vuonna 2014 tehdyssä kaivauksessa paljastui noin 1650 tonnin painoinen. Kivi, joka on osittain vapautunut pohjastaan, ja kivi, joka on sijoitettu seinään, kuvaavat työn eri vaiheita.",
+    "text": "Baalbekin temppeliperustuksessa on kolme Trilithon-lohkoa, joista kukin painaa arviolta noin 800 tonnia. Vuonna 2014 läheisestä louhoksesta paljastui noin 1650 tonnin lohko. Se ei kulkenut perustukseen asetettujen kivien matkaa. Louhoksesta osittain irrotettu kivi ja muuriin sijoitettu lohko tallentavat eri työvaiheet. Suurin louhoskivi ei siis todista suurinta toteutunutta kuljetusta.",
     "source_sha256": "d3ccf701944b4593f59b2f522a554368df451cd4e1234823150fa48391781b5d",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "028da2cb603aac1741992dde0e97f3fa8c7f1d2745d8998819f40157d4ec6ef5",
@@ -1854,19 +1854,19 @@
         "translation": "Kivi, joka on osittain vapautunut pohjastaan, ja kivi, joka on sijoitettu seinään, kuvaavat työn eri vaiheita."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Nearby quarry blocks are even larger.",
       "Notice the distinction.",
       "The quarry giant did not make the same journey as the installed blocks."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 34,
     "section": 9,
     "paragraph": 2,
-    "text": "Kuvittele käveleväsi kesken jäänyttä louhosleikkausta pitkin. Materiaali yhdistää edelleen tarkoitetun lohkon sen ympäristöön. Ennen kuljetusta työntekijöiden on erotettava se, tarjottava työtilaa ja valmistauduttava siihen, että sen painoa tuetaan muualla. Siirrä nyt näkökulma kohti temppelin tasoa. Näiden paikkojen välillä on operaatio, johon liittyy maaperän olosuhteet, suunta, voima ja hallinta. Sanomalla, että se oli raskas kuvaa ongelmaa; se ei selitä menetelmää. Se, että se oli mahdotonta, kuvaa reaktiotamme. Kumpikaan lausunto ei anna järjestystä, jota kivet vaativat.",
+    "text": "Kuvittele kulkevasi keskeneräisen louhosuran vieressä. Kallio yhdistää vielä aiotun lohkon ympäristöönsä. Ennen kuljetusta kivi pitää irrottaa, työtila avata ja painolle valmistella toinen tuki. Katso sitten temppelin perustukseen. Väliin jää tehtävä, jossa ratkaisevat maa, suunta, voima ja hallinta. Raskas kuvaa ongelmaa, mahdoton omaa reaktiotamme. Kumpikaan ei selitä kivien edellyttämää työjärjestystä.",
     "source_sha256": "84d96ddfb672e86757621749892d41b0d92cc7b9551debc44496bdfac4c70999",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "4053d88bd631102e2af373656874ca412f822d9fcee37af98a2d93a3bdbf8eaf",
@@ -1916,15 +1916,15 @@
         "translation": "Kumpikaan lausunto ei anna järjestystä, jota kivet vaativat."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 35,
     "section": 9,
     "paragraph": 3,
-    "text": "Mahdolliset kuljetuskuvaukset voivat tutkia valmisteltua reittiä, hallittua vetoa, tukea ja asteittaista paikannusta. Niiden on pysyttävä ehdotuksina, ellei niihin liity todisteita varsinaisesta toiminnasta. Kuvittele lyhyt liike, jota seuraa tarkastus, pikemminkin kuin yksi näyttävä nosto avoimessa ilmassa. Pieni näyttämö on helpompi kyseenalaistaa: missä voima vaikuttaa, mikä kantaa kuormaa ja mikä estää ei-toivotun liikkeen? Ihmisten, laitteiden, maaperän valmistelun ja koordinoinnin on saatava ehdotettu järjestelmä toimimaan yhdessä.",
+    "text": "Kuljetusmallissa voidaan tutkia valmisteltua reittiä, hallittua vetoa, tukea ja pieniä asemointiliikkeitä. Malli on ehdotus, kunnes se yhdistyy todellisen työn jälkiin. Kuvittele lyhyt siirto ja tarkastus suuren ilmannoston sijasta. Missä voima vaikuttaa, mikä kantaa ja mikä estää väärän liikkeen? Piirroksen viiva ei vedä kiveä. Ihmisten, välineiden, maan valmistelun ja yhteistoiminnan pitää toteuttaa järjestelmä.",
     "source_sha256": "770d8a2766eb70181f3b6682968f6c269a20e7c986586fd3a164338ce0c58b92",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "72262ce69a7a59187a62e2ebbf06238049ce6f471be79435c0fc93d7c00b90cc",
@@ -1964,17 +1964,17 @@
         "translation": "Ihmisten, laitteiden, maaperän valmistelun ja koordinoinnin on saatava ehdotettu järjestelmä toimimaan yhdessä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "A line on a diagram does not pull a stone."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 36,
     "section": 9,
     "paragraph": 4,
-    "text": "Tarkkaa kuljetusjärjestystä ei ole täysin selvitetty, mutta monumentaalinen taso kuuluu Baalbekin muinaiseen arkkitehtoniseen historiaan, mukaan lukien sen roomalainen pyhäkkö. Väitteet, joiden mukaan nykyaikaiset koneet eivät pysty nostamaan vastaavia painoja, ovat virheellisiä: erikoisnostureilla on niitä suuremmat nimelliskapasiteetit tietyissä olosuhteissa. Se ei ratkaise muinaista operaatiota. Mitä kysymyksiä jää jäljelle, kun lakkaamme muuttamasta jokaista puuttuvaa yksityiskohtaa puuttuvaksi sivilisaatioksi?",
+    "text": "Tarkkaa kuljetusjärjestystä ei tunneta kokonaan. Perustus kuuluu silti Baalbekin muinaiseen rakennushistoriaan, johon kuuluu roomalainen pyhäkkö. Väite nykykoneiden kyvyttömyydestä nostaa vastaavia kuormia on väärä: erikoisnostureiden nimelliskapasiteetti ylittää ne määrätyissä oloissa. Se ei ratkaise muinaista menetelmää, vaan poistaa harhaanjohtavan vertailun. Mitkä kysymykset jäävät, kun puuttuva yksityiskohta ei muutu kadonneeksi sivilisaatioksi?",
     "source_sha256": "387b5e8b6d55457d4569d36e904b2ce3e1d8ba75ad7697e3efbd8b5d06ddb4f3",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
@@ -2015,12 +2015,12 @@
       }
     ],
     "editorial_sync_note": "Final English paragraph36 transition shortened; corresponding sentence manually synchronized.",
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "It removes a misleading comparison.",
       "Now return to our opening seam."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 37,
@@ -2076,18 +2076,18 @@
         "translation": "Jokainen pyytää eri yhteyttä ennen kuin sen tarinaan voidaan luottaa."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "These are not interchangeable mysteries.",
       "Each asks for a different connection before its story can be trusted."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 38,
     "section": 10,
     "paragraph": 2,
-    "text": "Kailasa ja Lalibela osoittavat, miksi tyhjä tila ansaitsee yhtä paljon huomiota kuin säilynyt kivi. Se, mikä poistettiin, avasi pihan, käytävän tai huoneen. Jäljelle jääneen materiaalin piti kantaa painoa ja palvella jotakin tarkoitusta. Nuraghissa tukirakenteet ympäröivät kammion ja nousevat sen yläpuolelle. Kuvittele, että kamera siirtyy leveästä ääriviivasta kohti yksittäistä kosketusta kivien välillä. Lähempi tarkastelu ei vähennä saavutusta. Se palauttaa päätökset, jotka ovat kaukaisen spektaakkelin piilossa.",
+    "text": "Kailasa ja Lalibela näyttävät, että tyhjä tila ansaitsee saman huomion kuin säilynyt kivi. Poistettu materiaali avasi pihan, käytävän tai huoneen. Jäljelle jäävä kantoi painoa ja palveli tarkoitusta. Nuragheissa tukimuuraus ympäröi kammiota ja jatkuu yläpuolelle. Kuvittele kameran siirtyvän kokonaisuudesta kivien kosketukseen. Lähempi kuva palauttaa kaukaisen näkymän peittämät päätökset eikä pienennä saavutusta.",
     "source_sha256": "77531807c7c9baf5a309ef97169638f58b455e6238c5d230fc8198d5961cac11",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "177f88a69c0447617b8c72f77b0234f60a8ead0f763ca5fa2ca151e704794fa8",
@@ -2137,17 +2137,17 @@
         "translation": "Taito tulee näkyviin suhteiden kautta, jotka toistuvat suuremmassa tehtävässä."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Skill becomes visible through relationships, repeated across a larger task."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 39,
     "section": 10,
     "paragraph": 3,
-    "text": "Gornaya Shoriassa väitettä ihmisten rakentamasta muurista on verrattava kallion luonnolliseen halkeiluun. Mystery Hillissä päiväys- ja kohdistusväitteet riippuvat asiayhteydestä. Baalbekissa asennetut lohkot ja keskeneräiset louhoskivet kuuluvat eri vaiheisiin. Ei ole olemassa yhtä ainoaa mahdotonta monumenttia, joka edellyttäisi yhtä kadonnutta selitystä. On ihmisen tekemiä, luonnollisia muotoja, epätäydellisiä tietoja ja hyvin erilaisia väitteitä. Hyödyllisin vastaus näyttävään kuvaan on testi, joka pystyy erottamaan sen mahdolliset syyt.",
+    "text": "Gornaya Shoriassa muurausväitettä on verrattava luonnolliseen halkeiluun. Mystery Hillissä ajoitus ja suuntaukset tarvitsevat asiayhteyden. Baalbekin asetetut lohkot ja keskeneräiset louhoskivet kuuluvat eri vaiheisiin. Kaikille näille paikoille ei tarvita yhtä kadonnutta selitystä. On ihmistyötä, luonnonmuotoja, puuttuvia tietoja ja eritasoisia väitteitä. Näyttävää kuvaa kannattaa testata tavalla, joka erottaa mahdolliset syyt toisistaan.",
     "source_sha256": "730dde52509b3c3a48ad8b30fcb41b26b39ce776fcf45d75e54d7327c74d39d5",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "369d6945e4a8b6e74bf731287c678245487c360410ac80e079627bdb53450d42",
@@ -2192,17 +2192,17 @@
         "translation": "Hyödyllisin vastaus näyttävään kuvaan on testi, joka pystyy erottamaan sen mahdolliset syyt."
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "Put those lessons together and the central answer becomes clearer."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   },
   {
     "id": 40,
     "section": 10,
     "paragraph": 4,
-    "text": "Yksittäisten työntekijöiden nimet ovat usein kadonneet, ja jotkut rakennusjaksot ovat jääneet kesken. Seuraa louhosmerkkejä, maan alle jääneitä pintoja, tasonvaihdoksia ja reittejä hyödyllisten kohteiden välillä. Jokainen niistä voi tuoda ihmisen tai toiminnan takaisin näkyviin. Avausaukkomme pyytää vihdoin todisteita legendan sijaan. Mikä jäljellä oleva jälki paljastaa Baalbekin keskeneräisen kuljetustarinan seuraavan vaiheen?",
+    "text": "Yksittäisten työntekijöiden nimet ovat usein kadonneet, ja jotkut rakennusjaksot ovat jääneet kesken. Seuraa louhosmerkkejä, maan alle jääneitä pintoja, tasonvaihdoksia ja reittejä hyödyllisten kohteiden välillä. Jokainen niistä voi tuoda ihmisen tai toiminnan takaisin näkyviin. Alun halkeama pyytää lopulta todisteita legendan sijaan. Mikä jäljellä oleva jälki paljastaa Baalbekin keskeneräisen kuljetustarinan seuraavan vaiheen?",
     "source_sha256": "b3140a9ef228dcec64d7a6874a3d683ab83f14645726bbca8918142e217a4909",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "0e28515cbc33ed66f8d559c7472c9b44d4ba74c045be028798b991208316fbca",
@@ -2247,11 +2247,11 @@
         "translation": "Mikä jäljellä oleva jälki paljastaa Baalbekin keskeneräisen kuljetustarinan seuraavan vaiheen?"
       }
     ],
-    "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
+    "review_scope": "Complete current Finnish text reviewed against English; major paragraphs rewritten for natural Finnish, factual and technical terms corrected; measured .98 timing used. Independent native listening review not performed.",
     "omitted_secondary_source_sentences": [
       "That is the boundary of the answer, not a reason to stop investigating.",
       "The stones can tell us more when we ask a precise question."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured complete Harri Neural audio; concise source-based rewrite, .98tempo unchanged and original pitch."
   }
 ]

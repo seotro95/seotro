@@ -12,5 +12,6 @@
   "finnish_requested": "fi-FI-HarriNeural",
   "finnish_choice_pending": false,
   "finnish_voice": "fi-FI-HarriNeural",
-  "finnish_probe_passed": 2
+  "finnish_probe_passed": 2,
+  "finnish_master_path": "local original Melo Edge backend, exact Harri Neural; GHA initial finished, no outstanding publisher"
 }
