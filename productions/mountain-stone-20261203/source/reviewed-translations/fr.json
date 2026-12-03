@@ -282,7 +282,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Imaginez que vous vous déplacez à côté du mur à la vitesse de la marche. Les assises de pierre ne doivent pas être identiques pour porter ensemble. Le poids se déplace vers le bas à travers les pierres, tandis que l'épaisseur du mur et la pente vers l'intérieur aident à maintenir ce poids soutenu. Une cloison sèche n'est pas une pile qui ignore la gravité. Le granit environnant pouvait se diviser en morceaux utiles que les constructeurs sélectionnaient et assemblaient.",
+    "text": "Imaginez que vous vous déplacez à côté du mur à la vitesse de la marche. Les assises de pierre ne doivent pas être identiques pour porter ensemble. Le poids se déplace vers le bas à travers les pierres, tandis que l'épaisseur du mur et la pente vers l'intérieur aident à maintenir ce poids soutenu. Un mur de pierres sèches ne peut pas ignorer les lois de la gravité. Le granit environnant pouvait se diviser en morceaux utiles que les constructeurs sélectionnaient et assemblaient.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -309,7 +309,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "Une cloison sèche n'est pas une pile qui ignore la gravité."
+        "translation": "Un mur de pierres sèches ne peut pas ignorer les lois de la gravité."
       },
       {
         "source": "Its arrangement depends on gravity.",

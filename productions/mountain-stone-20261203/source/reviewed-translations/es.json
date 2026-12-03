@@ -284,7 +284,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Imagínese moviéndose al lado de la pared a la velocidad de la marcha. Las hiladas de piedra no necesitan ser idénticas para trabajar juntas. El peso viaja hacia abajo a través de las piedras, mientras que el grosor de la pared y la inclinación hacia adentro ayudan a mantener ese peso soportado. Un muro de yeso no es una pila que de alguna manera ignora la gravedad. El granito circundante podía dividirse en piezas útiles que los constructores luego seleccionaban y montaban.",
+    "text": "Imagínese moviéndose al lado de la pared a la velocidad de la marcha. Las hiladas de piedra no necesitan ser idénticas para trabajar juntas. El peso viaja hacia abajo a través de las piedras, mientras que el grosor de la pared y la inclinación hacia adentro ayudan a mantener ese peso soportado. Un muro de piedra seca no es una pila que ignore la gravedad. El granito circundante podía dividirse en piezas útiles que los constructores luego seleccionaban y montaban.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -311,7 +311,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "Un muro de yeso no es una pila que de alguna manera ignora la gravedad."
+        "translation": "Un muro de piedra seca no es una pila que ignore la gravedad."
       },
       {
         "source": "Its arrangement depends on gravity.",

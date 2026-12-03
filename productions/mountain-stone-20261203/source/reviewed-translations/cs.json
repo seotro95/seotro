@@ -262,7 +262,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Představte si, že se pohybujete podél zdi rychlostí chůze. Vrstvy kamenů nemusejí být stejné, aby společně nesly zatížení. Váha se pohybuje dolů skrz kameny, zatímco tloušťka zdi a sklon dovnitř pomáhají udržet tuto váhu. Sádrokarton není hromada, která nějakým způsobem ignoruje gravitaci. Jeho uspořádání závisí na gravitaci. Okolní žula se mohla rozdělit na užitečné kusy, které pak stavitelé vybrali a namontovali. Podívejte se na jeden kontakt, pak na další. Úspěch roste prostřednictvím opakovaných rozhodnutí, učiněných napříč mnohem větším kusem architektury.",
+    "text": "Představte si, že se pohybujete podél zdi rychlostí chůze. Vrstvy kamenů nemusejí být stejné, aby společně nesly zatížení. Váha se pohybuje dolů skrz kameny, zatímco tloušťka zdi a sklon dovnitř pomáhají udržet tuto váhu. Zeď z kamenů bez malty není hromada, která by mohla ignorovat gravitaci. Jeho uspořádání závisí na gravitaci. Okolní žula se mohla rozdělit na užitečné kusy, které pak stavitelé vybrali a namontovali. Podívejte se na jeden kontakt, pak na další. Úspěch roste prostřednictvím opakovaných rozhodnutí, učiněných napříč mnohem větším kusem architektury.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -289,7 +289,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "Sádrokarton není hromada, která nějakým způsobem ignoruje gravitaci."
+        "translation": "Zeď z kamenů bez malty není hromada, která by mohla ignorovat gravitaci."
       },
       {
         "source": "Its arrangement depends on gravity.",

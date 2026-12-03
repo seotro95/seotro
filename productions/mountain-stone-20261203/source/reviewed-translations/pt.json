@@ -274,7 +274,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Imagine se movendo ao lado da parede na velocidade de uma caminhada. As fiadas de pedra não têm de ser idênticas para trabalharem em conjunto. O peso viaja para baixo através das pedras, enquanto a espessura da parede e a inclinação interna ajudam a manter esse peso suportado. Um drywall não é uma pilha que de alguma forma ignora a gravidade. Seu arranjo depende da gravidade. O granito circundante poderia dividir-se em peças úteis que os construtores então selecionaram e encaixaram. Olhe para um contato, depois para o próximo.",
+    "text": "Imagine se movendo ao lado da parede na velocidade de uma caminhada. As fiadas de pedra não têm de ser idênticas para trabalharem em conjunto. O peso viaja para baixo através das pedras, enquanto a espessura da parede e a inclinação interna ajudam a manter esse peso suportado. Um muro de pedra seca não é uma pilha que ignora as forças da gravidade. Seu arranjo depende da gravidade. O granito circundante poderia dividir-se em peças úteis que os construtores então selecionaram e encaixaram. Olhe para um contato, depois para o próximo.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -301,7 +301,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "Um drywall não é uma pilha que de alguma forma ignora a gravidade."
+        "translation": "Um muro de pedra seca não é uma pilha que ignora as forças da gravidade."
       },
       {
         "source": "Its arrangement depends on gravity.",
@@ -1156,7 +1156,7 @@
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "O granito pode desenvolver fraturas que o dividem em massas de aspeto regular. A intemperismo e a erosão podem ampliar essas divisões e expor os blocos restantes. Imagine um modelo ao ar livre deliberadamente simplificado: uma massa de rocha ininterrupta desenvolve rachaduras que se cruzam, então o material solto é removido entre elas. O que resta começa a parecer fiadas de pedras gigantes. Nenhum pedreiro entrou no modelo. Isso demonstra um mecanismo natural, não um levantamento geológico completo de todas as características da Sibéria.",
+    "text": "O granito pode desenvolver fraturas que o dividem em massas de aspeto regular. A meteorização e a erosão podem alargar essas fraturas e expor os blocos restantes. Imagine um modelo ao ar livre deliberadamente simplificado: uma massa de rocha ininterrupta desenvolve rachaduras que se cruzam, então o material solto é removido entre elas. O que resta começa a parecer fiadas de pedras gigantes. Nenhum pedreiro entrou no modelo. Isso demonstra um mecanismo natural, não um levantamento geológico completo de todas as características da Sibéria.",
     "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
@@ -1173,7 +1173,7 @@
       {
         "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
         "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
-        "translation": "A intemperismo e a erosão podem ampliar essas divisões e expor os blocos restantes."
+        "translation": "A meteorização e a erosão podem alargar essas fraturas e expor os blocos restantes."
       },
       {
         "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",

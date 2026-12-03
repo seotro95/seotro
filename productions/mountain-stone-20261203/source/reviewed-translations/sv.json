@@ -262,7 +262,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Föreställ dig att du rör dig bredvid väggen i gånghastighet. Stenlagren behöver inte vara identiska för att bära tillsammans. Tyngden färdas ner genom stenarna, medan väggens tjocklek och inåtgående lutning hjälper till att hålla vikten stödd. En gipsvägg är inte en stapel som på något sätt ignorerar gravitationen. Dess arrangemang beror på gravitationen. Den omgivande graniten kunde delas upp i användbara bitar som byggare sedan valde ut och monterade. Titta på en kontakt och sedan på nästa. Prestationen växer genom upprepade val, gjorda över en mycket större bit arkitektur.",
+    "text": "Föreställ dig att du rör dig bredvid väggen i gånghastighet. Stenlagren behöver inte vara identiska för att bära tillsammans. Tyngden färdas ner genom stenarna, medan väggens tjocklek och inåtgående lutning hjälper till att hålla vikten stödd. En kallmur är ingen stenhög som kan strunta i tyngdkraften. Dess arrangemang beror på gravitationen. Den omgivande graniten kunde delas upp i användbara bitar som byggare sedan valde ut och monterade. Titta på en kontakt och sedan på nästa. Prestationen växer genom upprepade val, gjorda över en mycket större bit arkitektur.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -289,7 +289,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "En gipsvägg är inte en stapel som på något sätt ignorerar gravitationen."
+        "translation": "En kallmur är ingen stenhög som kan strunta i tyngdkraften."
       },
       {
         "source": "Its arrangement depends on gravity.",
@@ -1098,7 +1098,7 @@
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "Granit kan utveckla sprickor som delar den i ganska regelbundna block. Förväxling och erosion kan förstora dessa uppdelningar och exponera de återstående blocken. Tänk dig en medvetet förenklad utomhusmodell: en obruten bergmassa utvecklar korsande sprickor, sedan tas löst material bort mellan dem. Det som blir kvar börjar likna lager av jättelika stenar. Ingen murare har gått in i modellen. Detta visar en naturlig mekanism, inte en fullständig geologisk undersökning av varje egenskap i Sibirien. Det talar om för oss vad ett konstruktionsanspråk skulle behöva skilja sig från.",
+    "text": "Granit kan utveckla sprickor som delar den i ganska regelbundna block. Vittring och erosion kan vidga sprickorna och blottlägga de kvarvarande blocken. Tänk dig en medvetet förenklad utomhusmodell: en obruten bergmassa utvecklar korsande sprickor, sedan tas löst material bort mellan dem. Det som blir kvar börjar likna lager av jättelika stenar. Ingen murare har gått in i modellen. Detta visar en naturlig mekanism, inte en fullständig geologisk undersökning av varje egenskap i Sibirien. Det talar om för oss vad ett konstruktionsanspråk skulle behöva skilja sig från.",
     "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
@@ -1115,7 +1115,7 @@
       {
         "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
         "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
-        "translation": "Förväxling och erosion kan förstora dessa uppdelningar och exponera de återstående blocken."
+        "translation": "Vittring och erosion kan vidga sprickorna och blottlägga de kvarvarande blocken."
       },
       {
         "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",

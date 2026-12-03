@@ -262,7 +262,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Wyobraź sobie poruszanie się obok ściany z prędkością chodzenia. Warstwy kamieni nie muszą być identyczne, aby wspólnie przenosić ciężar. Ciężar przemieszcza się w dół przez kamienie, podczas gdy grubość ściany i pochylenie do wewnątrz pomagają utrzymać ten ciężar. Sucha ściana nie jest stosem, który w jakiś sposób ignoruje grawitację. Jego układ zależy od grawitacji. Okoliczny granit mógł podzielić się na użyteczne kawałki, które budowniczowie następnie wybierali i montowali. Spójrz na jeden kontakt, a następnie na następny. Osiągnięcie rośnie poprzez powtarzające się wybory, dokonywane na znacznie większym kawałku architektury.",
+    "text": "Wyobraź sobie poruszanie się obok ściany z prędkością chodzenia. Warstwy kamieni nie muszą być identyczne, aby wspólnie przenosić ciężar. Ciężar przemieszcza się w dół przez kamienie, podczas gdy grubość ściany i pochylenie do wewnątrz pomagają utrzymać ten ciężar. Mur z kamienia bez zaprawy nie jest stosem, który ignoruje grawitację. Jego układ zależy od grawitacji. Okoliczny granit mógł podzielić się na użyteczne kawałki, które budowniczowie następnie wybierali i montowali. Spójrz na jeden kontakt, a następnie na następny. Osiągnięcie rośnie poprzez powtarzające się wybory, dokonywane na znacznie większym kawałku architektury.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -289,7 +289,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "Sucha ściana nie jest stosem, który w jakiś sposób ignoruje grawitację."
+        "translation": "Mur z kamienia bez zaprawy nie jest stosem, który ignoruje grawitację."
       },
       {
         "source": "Its arrangement depends on gravity.",
@@ -1096,7 +1096,7 @@
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "Granit może pękać w sposób dzielący go na dość regularne bloki. Powietrze i erozja mogą powiększyć te podziały i odsłonić pozostałe bloki. Wyobraź sobie celowo uproszczony model zewnętrzny: nieprzerwana masa skalna rozwija przecinająca się pęknięcia, a następnie luźny materiał jest usuwany między nimi. Pozostałe fragmenty zaczynają przypominać warstwy ogromnych kamieni. Żaden murarz nie wszedł do modelu. To pokazuje naturalny mechanizm, a nie zakończone badania geologiczne każdej cechy na Syberii. Mówi nam, od czego roszczenie budowlane powinno się odróżniać.",
+    "text": "Granit może pękać w sposób dzielący go na dość regularne bloki. Wietrzenie i erozja mogą poszerzać spękania i odsłaniać pozostałe bloki. Wyobraź sobie celowo uproszczony model zewnętrzny: nieprzerwana masa skalna rozwija przecinająca się pęknięcia, a następnie luźny materiał jest usuwany między nimi. Pozostałe fragmenty zaczynają przypominać warstwy ogromnych kamieni. Żaden murarz nie wszedł do modelu. To pokazuje naturalny mechanizm, a nie zakończone badania geologiczne każdej cechy na Syberii. Mówi nam, od czego roszczenie budowlane powinno się odróżniać.",
     "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
@@ -1113,7 +1113,7 @@
       {
         "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
         "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
-        "translation": "Powietrze i erozja mogą powiększyć te podziały i odsłonić pozostałe bloki."
+        "translation": "Wietrzenie i erozja mogą poszerzać spękania i odsłaniać pozostałe bloki."
       },
       {
         "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",

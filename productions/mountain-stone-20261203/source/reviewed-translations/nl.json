@@ -262,7 +262,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Stel je voor dat je op loopsnelheid langs de muur beweegt. De steenlagen hoeven niet allemaal identiek te zijn om samen te dragen. Het gewicht beweegt zich naar beneden door de stenen, terwijl de dikte van de muur en de leun naar binnen helpen om dat gewicht te ondersteunen. Een droge muur is geen stapel die op de een of andere manier de zwaartekracht negeert. De opstelling hangt af van de zwaartekracht. Het omringende graniet kon worden gesplitst in bruikbare stukken die vervolgens door de bouwers werden geselecteerd en gemonteerd. Kijk eerst naar het ene contact en dan naar het volgende. De prestatie groeit door herhaalde keuzes, gemaakt over een veel groter stuk architectuur.",
+    "text": "Stel je voor dat je op loopsnelheid langs de muur beweegt. De steenlagen hoeven niet allemaal identiek te zijn om samen te dragen. Het gewicht beweegt zich naar beneden door de stenen, terwijl de dikte van de muur en de leun naar binnen helpen om dat gewicht te ondersteunen. Een drooggestapelde stenen muur is geen stapel die de zwaartekracht zomaar negeert. De opstelling hangt af van de zwaartekracht. Het omringende graniet kon worden gesplitst in bruikbare stukken die vervolgens door de bouwers werden geselecteerd en gemonteerd. Kijk eerst naar het ene contact en dan naar het volgende. De prestatie groeit door herhaalde keuzes, gemaakt over een veel groter stuk architectuur.",
     "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
@@ -289,7 +289,7 @@
       {
         "source": "A dry wall is not a stack that somehow ignores gravity.",
         "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
-        "translation": "Een droge muur is geen stapel die op de een of andere manier de zwaartekracht negeert."
+        "translation": "Een drooggestapelde stenen muur is geen stapel die de zwaartekracht zomaar negeert."
       },
       {
         "source": "Its arrangement depends on gravity.",
