@@ -6,5 +6,7 @@
   "short_synthesis_probes_passed": 2,
   "date": "2026-12-03",
   "previous_episode_voice": "piper:fi_FI-harri-medium:0",
-  "previous_episode_preserved": true
+  "previous_episode_preserved": true,
+  "full_paragraph_probe_passed": true,
+  "full_paragraph_probe_seconds": 27.288
 }
