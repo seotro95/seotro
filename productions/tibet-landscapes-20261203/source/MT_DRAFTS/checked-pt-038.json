@@ -1,0 +1,45 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Em Dungkar e Piyang, uma linha pintada carrega outro tipo de conexão. Em Kailash, um circuito a pé é mais importante para os peregrinos do que a posse do cume. Na região superior de Sutlej, a identidade de uma capital permanece uma questão a ser testada contra locais. Em Yamdrok, uma linha costeira registra um balanço de água em mudança. Imagine essas pistas uma ao lado da outra: uma porta, uma pincelada, um caminho, uma parede, uma linha d'água. Nenhum precisa se tornar o mesmo tipo de mistério.",
+  "source_sha256": "50d332dd8c16a0edc91f37e1755d898bae04ee9004b7d693a955d07876cdc5f4",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d38802340ca2e38615a0575eba8027f516b5a45e17b514fca4724043a425b4e5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+      "mt_input": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+      "translation": "Em Dungkar e Piyang, uma linha pintada carrega outro tipo de conexão."
+    },
+    {
+      "source": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+      "mt_input": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+      "translation": "Em Kailash, um circuito a pé é mais importante para os peregrinos do que a posse do cume."
+    },
+    {
+      "source": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+      "mt_input": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+      "translation": "Na região superior de Sutlej, a identidade de uma capital permanece uma questão a ser testada contra locais."
+    },
+    {
+      "source": "At Yamdrok, a shoreline records a changing water balance.",
+      "mt_input": "At Yamdrok, a shoreline records a changing water balance.",
+      "translation": "Em Yamdrok, uma linha costeira registra um balanço de água em mudança."
+    },
+    {
+      "source": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+      "mt_input": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+      "translation": "Imagine essas pistas uma ao lado da outra: uma porta, uma pincelada, um caminho, uma parede, uma linha d'água."
+    },
+    {
+      "source": "None needs to become the same kind of mystery.",
+      "mt_input": "None needs to become the same kind of mystery.",
+      "translation": "Nenhum precisa se tornar o mesmo tipo de mistério."
+    }
+  ]
+}

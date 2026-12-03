@@ -1,0 +1,45 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "डुंगकर और पियांग में, एक चित्रित रेखा एक अन्य प्रकार के कनेक्शन को ले जाती है। कैलाश में, शिखर के स्वामित्व की तुलना में तीर्थयात्रियों के लिए एक पैदल सर्किट अधिक महत्वपूर्ण है। ऊपरी सुल्तानगंज क्षेत्र में, राजधानी की पहचान साइटों के खिलाफ परीक्षण करने के लिए एक सवाल बना हुआ है। यामड्रोक में, एक तटरेखा एक बदलते पानी के संतुलन को दर्ज करती है। इन संकेतों को एक दूसरे के पास देखो: एक दरवाज़ा, एक ब्रशस्ट्रोक, एक रास्ता, एक दीवार, एक जलरेखा। कोई भी एक ही तरह का रहस्य बनने की जरूरत नहीं है.",
+  "source_sha256": "50d332dd8c16a0edc91f37e1755d898bae04ee9004b7d693a955d07876cdc5f4",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d38802340ca2e38615a0575eba8027f516b5a45e17b514fca4724043a425b4e5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+      "mt_input": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+      "translation": "डुंगकर और पियांग में, एक चित्रित रेखा एक अन्य प्रकार के कनेक्शन को ले जाती है।"
+    },
+    {
+      "source": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+      "mt_input": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+      "translation": "कैलाश में, शिखर के स्वामित्व की तुलना में तीर्थयात्रियों के लिए एक पैदल सर्किट अधिक महत्वपूर्ण है।"
+    },
+    {
+      "source": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+      "mt_input": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+      "translation": "ऊपरी सुल्तानगंज क्षेत्र में, राजधानी की पहचान साइटों के खिलाफ परीक्षण करने के लिए एक सवाल बना हुआ है।"
+    },
+    {
+      "source": "At Yamdrok, a shoreline records a changing water balance.",
+      "mt_input": "At Yamdrok, a shoreline records a changing water balance.",
+      "translation": "यामड्रोक में, एक तटरेखा एक बदलते पानी के संतुलन को दर्ज करती है।"
+    },
+    {
+      "source": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+      "mt_input": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+      "translation": "इन संकेतों को एक दूसरे के पास देखो: एक दरवाज़ा, एक ब्रशस्ट्रोक, एक रास्ता, एक दीवार, एक जलरेखा।"
+    },
+    {
+      "source": "None needs to become the same kind of mystery.",
+      "mt_input": "None needs to become the same kind of mystery.",
+      "translation": "कोई भी एक ही तरह का रहस्य बनने की जरूरत नहीं है."
+    }
+  ]
+}

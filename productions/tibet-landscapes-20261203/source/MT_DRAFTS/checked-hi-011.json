@@ -1,0 +1,60 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "एक कठोर बैंड इसके नीचे नरम सामग्री को सुरक्षित कर सकता है। यह छोटे-छोटे चैनलों में इकट्ठा होता है, उन्हें बड़ा करता है और उन चोटियों को अलग करता है जो एक बार एक अधिक निरंतर सतह से संबंधित थीं। बारिश के पानी को एक नल के जरिए बाहर निकाला जाता है। अगले ट्रेक का रास्ता आंशिक रूप से पिछले एक के द्वारा छोड़े गए ग्रूव पर निर्भर करता है। इस तरह के परिवर्तनों के कारण पृथ्वी की सतह पर वायुमंडलीय दबाव बढ़ता जाता है और वायुमंडलीय दबाव के बिना पृथ्वी की सतह स्थिर नहीं रह सकती। इसका आकार नाटकीय है। एक बार में एक छोटा सा कार्य करने के लिए यह तंत्र काम करता है। नीचे की ओर एक छोटी सी खाई है जिसके नीचे एक गुफा है। इसका आकार बदलता रहता है और इसकी बनावट भी थोड़ी अलग होती है।",
+  "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A harder band can shelter softer material below it.",
+      "mt_input": "A harder band can shelter softer material below it.",
+      "translation": "एक कठोर बैंड इसके नीचे नरम सामग्री को सुरक्षित कर सकता है।"
+    },
+    {
+      "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "translation": "यह छोटे-छोटे चैनलों में इकट्ठा होता है, उन्हें बड़ा करता है और उन चोटियों को अलग करता है जो एक बार एक अधिक निरंतर सतह से संबंधित थीं।"
+    },
+    {
+      "source": "Picture rain moving down a bare slope.",
+      "mt_input": "Picture rain moving down a bare slope.",
+      "translation": "बारिश के पानी को एक नल के जरिए बाहर निकाला जाता है।"
+    },
+    {
+      "source": "The route of the next trickle depends partly on the groove left by the last one.",
+      "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+      "translation": "अगले ट्रेक का रास्ता आंशिक रूप से पिछले एक के द्वारा छोड़े गए ग्रूव पर निर्भर करता है।"
+    },
+    {
+      "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "translation": "इस तरह के परिवर्तनों के कारण पृथ्वी की सतह पर वायुमंडलीय दबाव बढ़ता जाता है और वायुमंडलीय दबाव के बिना पृथ्वी की सतह स्थिर नहीं रह सकती।"
+    },
+    {
+      "source": "The shape is dramatic.",
+      "mt_input": "The shape is dramatic.",
+      "translation": "इसका आकार नाटकीय है।"
+    },
+    {
+      "source": "The mechanism works one small removal at a time.",
+      "mt_input": "The mechanism works one small removal at a time.",
+      "translation": "एक बार में एक छोटा सा कार्य करने के लिए यह तंत्र काम करता है।"
+    },
+    {
+      "source": "Follow a fallen grain toward the gully below.",
+      "mt_input": "Follow a fallen grain toward the gully below.",
+      "translation": "नीचे की ओर एक छोटी सी खाई है जिसके नीचे एक गुफा है।"
+    },
+    {
+      "source": "The material has changed position, leaving the remaining outline a little different.",
+      "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+      "translation": "इसका आकार बदलता रहता है और इसकी बनावट भी थोड़ी अलग होती है।"
+    }
+  ]
+}

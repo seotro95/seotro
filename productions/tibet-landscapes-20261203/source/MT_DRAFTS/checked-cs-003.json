@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Představte si, že stojíte pod troskami. Vaše oči cestují z otvorů nízko ve svahu ke stěnám blízko vrcholu. Pro návštěvníka se celý kopec stává jedním mimořádným objektem. Pro někoho, kdo zde žije, by to byla řada menších rozhodnutí. Kam nosíte vodu? Kam potraviny dorazí? Kterým průchodem se dostaneš domů, než zhasnou světla? Výška, která dělá město nezapomenutelným, dělá také každou obyčejnou cestu úkolem. Představte si, že se dostanete k jednomu vchodu s rukama plnými práce a pak se podíváte směrem k dalšímu stoupání. Obraz tyto vzdálenosti zplošťuje. Chůze je obnovuje. Mezi řekou dole a místností nahoře leží dílo, které může jediný pohled na panorama snadno skrýt.",
+  "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing below the ruins.",
+      "mt_input": "Imagine standing below the ruins.",
+      "translation": "Představte si, že stojíte pod troskami."
+    },
+    {
+      "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "translation": "Vaše oči cestují z otvorů nízko ve svahu ke stěnám blízko vrcholu."
+    },
+    {
+      "source": "To a visitor, the whole hill becomes one extraordinary object.",
+      "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+      "translation": "Pro návštěvníka se celý kopec stává jedním mimořádným objektem."
+    },
+    {
+      "source": "To someone living here, it would have been a sequence of smaller decisions.",
+      "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+      "translation": "Pro někoho, kdo zde žije, by to byla řada menších rozhodnutí."
+    },
+    {
+      "source": "Where do you carry water?",
+      "mt_input": "Where do you carry water?",
+      "translation": "Kam nosíte vodu?"
+    },
+    {
+      "source": "Where does food arrive?",
+      "mt_input": "Where does food arrive?",
+      "translation": "Kam potraviny dorazí?"
+    },
+    {
+      "source": "Which passage gets you home before the light goes?",
+      "mt_input": "Which passage gets you home before the light goes?",
+      "translation": "Kterým průchodem se dostaneš domů, než zhasnou světla?"
+    },
+    {
+      "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "translation": "Výška, která dělá město nezapomenutelným, dělá také každou obyčejnou cestu úkolem."
+    },
+    {
+      "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "translation": "Představte si, že se dostanete k jednomu vchodu s rukama plnými práce a pak se podíváte směrem k dalšímu stoupání."
+    },
+    {
+      "source": "A picture flattens those distances.",
+      "mt_input": "A picture flattens those distances.",
+      "translation": "Obraz tyto vzdálenosti zplošťuje."
+    },
+    {
+      "source": "Walking restores them.",
+      "mt_input": "Walking restores them.",
+      "translation": "Chůze je obnovuje."
+    },
+    {
+      "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "translation": "Mezi řekou dole a místností nahoře leží dílo, které může jediný pohled na panorama snadno skrýt."
+    }
+  ]
+}

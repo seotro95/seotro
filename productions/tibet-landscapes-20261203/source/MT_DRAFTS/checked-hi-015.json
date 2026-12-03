@@ -1,0 +1,55 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "इसका अर्थ यह है कि किसी रेखा को रेखांकित करने के लिये उस रेखा को रेखांकित बिंदु या बिंदु रेखा कहा जाता है। एक जीवंत जीवित पैच का मतलब यह नहीं है कि पूरी छवि अपरिवर्तित रही है। एक गुफा में अभी भी एक प्रवेश द्वार, एक छत और बाहरी दुनिया के साथ संपर्क होता है। इसकी एक विशेषता यह है कि इसकी सतह पर कोई प्रकाश नहीं पड़ता है। चित्र में दिखाई देने वाली सामग्री कहानी का एक हिस्सा है। एक छवि को संरक्षित करने के लिए उस सामग्री को उस स्थान पर रखने की आवश्यकता होती है, न कि केवल याद रखने के लिए कि एक बार तस्वीर ने क्या दिखाया था। एक पूर्ण पंक्ति और एक गुम पैच के बीच की सीमा को देखें. एक छोटा सा नुकसान भी उस कनेक्शन को तोड़ सकता है जो एक बार पूरे दृश्य को पढ़ने योग्य बना देता था।",
+  "source_sha256": "0f21ff9c0454c0b99fcd00696113a3fe754bb4d6a367b058e00e107a237612cf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "22b90f61d15808cfdb6a0180fe2178eb522db84984bab1580fb9becdcca56a05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "mt_input": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "translation": "इसका अर्थ यह है कि किसी रेखा को रेखांकित करने के लिये उस रेखा को रेखांकित बिंदु या बिंदु रेखा कहा जाता है।"
+    },
+    {
+      "source": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "mt_input": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "translation": "एक जीवंत जीवित पैच का मतलब यह नहीं है कि पूरी छवि अपरिवर्तित रही है।"
+    },
+    {
+      "source": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "mt_input": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "translation": "एक गुफा में अभी भी एक प्रवेश द्वार, एक छत और बाहरी दुनिया के साथ संपर्क होता है।"
+    },
+    {
+      "source": "Imagine light moving across a flaking edge without anyone touching it.",
+      "mt_input": "Imagine light moving across a flaking edge without anyone touching it.",
+      "translation": "इसकी एक विशेषता यह है कि इसकी सतह पर कोई प्रकाश नहीं पड़ता है।"
+    },
+    {
+      "source": "The material carrying the picture is part of the story.",
+      "mt_input": "The material carrying the picture is part of the story.",
+      "translation": "चित्र में दिखाई देने वाली सामग्री कहानी का एक हिस्सा है।"
+    },
+    {
+      "source": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "mt_input": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "translation": "एक छवि को संरक्षित करने के लिए उस सामग्री को उस स्थान पर रखने की आवश्यकता होती है, न कि केवल याद रखने के लिए कि एक बार तस्वीर ने क्या दिखाया था।"
+    },
+    {
+      "source": "Watch the boundary between a complete line and a missing patch.",
+      "mt_input": "Watch the boundary between a complete line and a missing patch.",
+      "translation": "एक पूर्ण पंक्ति और एक गुम पैच के बीच की सीमा को देखें."
+    },
+    {
+      "source": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "mt_input": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "translation": "एक छोटा सा नुकसान भी उस कनेक्शन को तोड़ सकता है जो एक बार पूरे दृश्य को पढ़ने योग्य बना देता था।"
+    }
+  ]
+}

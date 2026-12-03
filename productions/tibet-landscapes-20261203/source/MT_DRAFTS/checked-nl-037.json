@@ -1,0 +1,60 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Terug naar Tsaparang. De deuropening is nog steeds leeg, maar leegte is niet langer het hele verhaal. De politieke val van Guge behoort tot het verleden. De gebouwen behouden verschillende fasen van werk en gebruik. De omringende badlands behouden lagen die lang voor die kamers bestonden. Stel je voor dat je weer vanuit de vallei naar een ingang gaat. Deze keer zoek je naar relaties: tussen muur en helling, doorgang en binnenplaats, overlevend oppervlak en ontbrekende verbinding. De details veranderen wat de grote omtrek betekent. Een klein overlevend contact kan meer betekenen dan het hele verre silhouet.",
+  "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to Tsaparang.",
+      "mt_input": "Return to Tsaparang.",
+      "translation": "Terug naar Tsaparang."
+    },
+    {
+      "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "translation": "De deuropening is nog steeds leeg, maar leegte is niet langer het hele verhaal."
+    },
+    {
+      "source": "Guge's political fall belongs to history.",
+      "mt_input": "Guge's political fall belongs to history.",
+      "translation": "De politieke val van Guge behoort tot het verleden."
+    },
+    {
+      "source": "Its buildings preserve different phases of work and use.",
+      "mt_input": "Its buildings preserve different phases of work and use.",
+      "translation": "De gebouwen behouden verschillende fasen van werk en gebruik."
+    },
+    {
+      "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "translation": "De omringende badlands behouden lagen die lang voor die kamers bestonden."
+    },
+    {
+      "source": "Imagine moving from the valley toward one entrance again.",
+      "mt_input": "Imagine moving from the valley toward one entrance again.",
+      "translation": "Stel je voor dat je weer vanuit de vallei naar een ingang gaat."
+    },
+    {
+      "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "translation": "Deze keer zoek je naar relaties: tussen muur en helling, doorgang en binnenplaats, overlevend oppervlak en ontbrekende verbinding."
+    },
+    {
+      "source": "The details change what the great outline means.",
+      "mt_input": "The details change what the great outline means.",
+      "translation": "De details veranderen wat de grote omtrek betekent."
+    },
+    {
+      "source": "A small surviving contact can matter more than the whole distant silhouette.",
+      "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+      "translation": "Een klein overlevend contact kan meer betekenen dan het hele verre silhouet."
+    }
+  ]
+}

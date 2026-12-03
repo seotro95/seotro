@@ -1,0 +1,60 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "वापसी के लिए आभारी। द्वार अभी भी खाली है, लेकिन खालीपन पूरी कहानी बनना बंद कर दिया है। गुर्जर जाति का इतिहास बहुत पुराना है। इसकी इमारतें काम और उपयोग के विभिन्न चरणों को संरक्षित करती हैं। इस क्षेत्र के आसपास के बडे़-बडे़ क्षेत्रों में इनके अस्तित्व से बहुत पहले से ही बसे हुए हिस्से हैं। एक बार फिर से एक प्रवेश द्वार से घाटी से आगे बढ़ने की कल्पना करें। इस बार, आप संबंधों की तलाश कर रहे हैं: दीवार और ढाल, मार्ग और आंगन, जीवित सतह और लापता कनेक्शन के बीच. इसका अर्थ यह है कि परिवर्तन का अर्थ है नए विचारों का विकास। एक छोटा जीवित संपर्क पूरी दूर की छवि से अधिक मायने रख सकता है।",
+  "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to Tsaparang.",
+      "mt_input": "Return to Tsaparang.",
+      "translation": "वापसी के लिए आभारी।"
+    },
+    {
+      "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "translation": "द्वार अभी भी खाली है, लेकिन खालीपन पूरी कहानी बनना बंद कर दिया है।"
+    },
+    {
+      "source": "Guge's political fall belongs to history.",
+      "mt_input": "Guge's political fall belongs to history.",
+      "translation": "गुर्जर जाति का इतिहास बहुत पुराना है।"
+    },
+    {
+      "source": "Its buildings preserve different phases of work and use.",
+      "mt_input": "Its buildings preserve different phases of work and use.",
+      "translation": "इसकी इमारतें काम और उपयोग के विभिन्न चरणों को संरक्षित करती हैं।"
+    },
+    {
+      "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "translation": "इस क्षेत्र के आसपास के बडे़-बडे़ क्षेत्रों में इनके अस्तित्व से बहुत पहले से ही बसे हुए हिस्से हैं।"
+    },
+    {
+      "source": "Imagine moving from the valley toward one entrance again.",
+      "mt_input": "Imagine moving from the valley toward one entrance again.",
+      "translation": "एक बार फिर से एक प्रवेश द्वार से घाटी से आगे बढ़ने की कल्पना करें।"
+    },
+    {
+      "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "translation": "इस बार, आप संबंधों की तलाश कर रहे हैं: दीवार और ढाल, मार्ग और आंगन, जीवित सतह और लापता कनेक्शन के बीच."
+    },
+    {
+      "source": "The details change what the great outline means.",
+      "mt_input": "The details change what the great outline means.",
+      "translation": "इसका अर्थ यह है कि परिवर्तन का अर्थ है नए विचारों का विकास।"
+    },
+    {
+      "source": "A small surviving contact can matter more than the whole distant silhouette.",
+      "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+      "translation": "एक छोटा जीवित संपर्क पूरी दूर की छवि से अधिक मायने रख सकता है।"
+    }
+  ]
+}

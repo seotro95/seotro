@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Em Samdzong, a pesquisa examinou objetos metálicos de contextos de enterro, incluindo uma máscara de ouro, espelhos e pulseiras. Esses materiais transformam um penhasco distante em um lugar de trabalho qualificado e escolhas sociais. Imagine o contraste entre a encosta externa seca e um objeto cuidadosamente preparado destinado a uma pessoa dentro. Não precisamos recriar o enterro para reconhecer o esforço. A evidência traz as relações humanas em uma paisagem muito facilmente descrita como vazia e inacessível. Mesmo uma pequena superfície trabalhada pode mudar a escala da história, de montanhas a mãos humanas.",
+  "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "translation": "Em Samdzong, a pesquisa examinou objetos metálicos de contextos de enterro, incluindo uma máscara de ouro, espelhos e pulseiras."
+    },
+    {
+      "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "translation": "Esses materiais transformam um penhasco distante em um lugar de trabalho qualificado e escolhas sociais."
+    },
+    {
+      "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "translation": "Imagine o contraste entre a encosta externa seca e um objeto cuidadosamente preparado destinado a uma pessoa dentro."
+    },
+    {
+      "source": "We do not need to recreate the burial to recognize the effort.",
+      "mt_input": "We do not need to recreate the burial to recognize the effort.",
+      "translation": "Não precisamos recriar o enterro para reconhecer o esforço."
+    },
+    {
+      "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "translation": "A evidência traz as relações humanas em uma paisagem muito facilmente descrita como vazia e inacessível."
+    },
+    {
+      "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "translation": "Mesmo uma pequena superfície trabalhada pode mudar a escala da história, de montanhas a mãos humanas."
+    }
+  ]
+}

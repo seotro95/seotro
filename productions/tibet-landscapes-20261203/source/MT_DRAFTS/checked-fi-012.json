@@ -1,0 +1,45 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Tämä sekvenssi on geologinen selitys, ei tarkka rekonstruktio jokaisesta pylväästä tai jokaisesta eroosion jaksosta. Pelkästään tornin muoto ei voi antaa tietoa muinaisen rakennuksen iästä tai maanmuodostuksesta. Tsaparangissa aito arkkitehtuuri ja eroosion aiheuttama sedimentti ovat lähellä toisiaan, joten erottelulla on merkitystä. Luonto on tehnyt materiaalin ja suuren osan reliefistä. Ihmiset sopeutuivat siihen. Mutta toinen osa tästä sopeutumisesta oli suunniteltu näkymään vasta sen jälkeen, kun olit astunut pimeyteen.",
+  "source_sha256": "5dfbfd2230353ce454d674f6f57c841f6c6edc962e70e0b67fce927b15bf8f75",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6bdc7aa27944972e0ce7ca4f0ed65e634f7f9cd57f85e80fab73bbd5c418137b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+      "mt_input": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+      "translation": "Tämä sekvenssi on geologinen selitys, ei tarkka rekonstruktio jokaisesta pylväästä tai jokaisesta eroosion jaksosta."
+    },
+    {
+      "source": "A tower shape alone cannot date a landform or identify an ancient building.",
+      "mt_input": "A tower shape alone cannot date a landform or identify an ancient building.",
+      "translation": "Pelkästään tornin muoto ei voi antaa tietoa muinaisen rakennuksen iästä tai maanmuodostuksesta."
+    },
+    {
+      "source": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+      "mt_input": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+      "translation": "Tsaparangissa aito arkkitehtuuri ja eroosion aiheuttama sedimentti ovat lähellä toisiaan, joten erottelulla on merkitystä."
+    },
+    {
+      "source": "Nature made the material and much of the relief.",
+      "mt_input": "Nature made the material and much of the relief.",
+      "translation": "Luonto on tehnyt materiaalin ja suuren osan reliefistä."
+    },
+    {
+      "source": "People adapted it.",
+      "mt_input": "People adapted it.",
+      "translation": "Ihmiset sopeutuivat siihen."
+    },
+    {
+      "source": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+      "mt_input": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+      "translation": "Mutta toinen osa tästä sopeutumisesta oli suunniteltu näkymään vasta sen jälkeen, kun olit astunut pimeyteen."
+    }
+  ]
+}

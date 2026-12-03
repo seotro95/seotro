@@ -1,0 +1,45 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "U Dungkaru a Piyanga nese malovaná čára jiný druh spojení. Na Kailaši je pro poutníky důležitější pěší okruh než vlastnictví vrcholu. V oblasti horního toku řeky Sutledž zůstává totožnost hlavního města otázkou, která musí být prověřena proti jiným lokalitám. U Yamdroku zaznamenává pobřeží měnící se vodní bilanci. Představte si tyto stopy vedle sebe: dveře, tah štětcem, cesta, zeď, vodní linie. Žádný z nich se nemusí stát stejným druhem tajemství.",
+  "source_sha256": "50d332dd8c16a0edc91f37e1755d898bae04ee9004b7d693a955d07876cdc5f4",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d38802340ca2e38615a0575eba8027f516b5a45e17b514fca4724043a425b4e5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+      "mt_input": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+      "translation": "U Dungkaru a Piyanga nese malovaná čára jiný druh spojení."
+    },
+    {
+      "source": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+      "mt_input": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+      "translation": "Na Kailaši je pro poutníky důležitější pěší okruh než vlastnictví vrcholu."
+    },
+    {
+      "source": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+      "mt_input": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+      "translation": "V oblasti horního toku řeky Sutledž zůstává totožnost hlavního města otázkou, která musí být prověřena proti jiným lokalitám."
+    },
+    {
+      "source": "At Yamdrok, a shoreline records a changing water balance.",
+      "mt_input": "At Yamdrok, a shoreline records a changing water balance.",
+      "translation": "U Yamdroku zaznamenává pobřeží měnící se vodní bilanci."
+    },
+    {
+      "source": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+      "mt_input": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+      "translation": "Představte si tyto stopy vedle sebe: dveře, tah štětcem, cesta, zeď, vodní linie."
+    },
+    {
+      "source": "None needs to become the same kind of mystery.",
+      "mt_input": "None needs to become the same kind of mystery.",
+      "translation": "Žádný z nich se nemusí stát stejným druhem tajemství."
+    }
+  ]
+}

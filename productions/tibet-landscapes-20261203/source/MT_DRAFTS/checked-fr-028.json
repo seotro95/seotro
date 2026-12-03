@@ -1,0 +1,40 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Différentes études et périodes donnent des évaluations différentes du rôle des conditions météorologiques, du climat, des eaux de fonte et des opérations hydroélectriques. C'est pourquoi un lac bleu ne peut pas prouver un réseau caché de tunnels de rinçage. Un tel réseau aurait besoin de ses propres preuves. L'importance culturelle de Yamdrok mérite également une place à côté de son histoire physique. Mais maintenant nous quittons le Tibet pour le Népal voisin, où une autre falaise exposée détient une première impression tout aussi trompeuse: des portes qui semblent impossibles à atteindre.",
+  "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "translation": "Différentes études et périodes donnent des évaluations différentes du rôle des conditions météorologiques, du climat, des eaux de fonte et des opérations hydroélectriques."
+    },
+    {
+      "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "translation": "C'est pourquoi un lac bleu ne peut pas prouver un réseau caché de tunnels de rinçage."
+    },
+    {
+      "source": "Such a network would need its own evidence.",
+      "mt_input": "Such a network would need its own evidence.",
+      "translation": "Un tel réseau aurait besoin de ses propres preuves."
+    },
+    {
+      "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "translation": "L'importance culturelle de Yamdrok mérite également une place à côté de son histoire physique."
+    },
+    {
+      "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "translation": "Mais maintenant nous quittons le Tibet pour le Népal voisin, où une autre falaise exposée détient une première impression tout aussi trompeuse: des portes qui semblent impossibles à atteindre."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "जैन और बौद्ध धर्म के अनुयायियों के अनुसार, सभी ग्रहों की स्थिति एक समान नहीं होती है और सभी ग्रहों की स्थिति अलग-अलग होती है। इसका अर्थ यह नहीं है कि कोई भी व्यक्ति इतिहास का एक अभिन्न अंग है, न ही यह कि कोई व्यक्ति इतिहास का एक अभिन्न अंग है। इन स्थानों को देखने के लिए पर्यटक आते रहते हैं। अगले दृश्य में एक और पहचान की समस्या है, इस बार चमकती हुई दिन की रोशनी में। यह झील टर्की की खाड़ी से लगती है। उस रंग वास्तव में हमें अपने पानी के बारे में क्या बता सकता है?",
+  "source_sha256": "ff156d2b615c55b7c936f8705de406080178a44982435b357281ffcd7b637d34",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0b0d21bb7cdf1ff32a732f593f7c12e80e6a3a828b513fb5b23305d396860695",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+      "mt_input": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+      "translation": "जैन और बौद्ध धर्म के अनुयायियों के अनुसार, सभी ग्रहों की स्थिति एक समान नहीं होती है और सभी ग्रहों की स्थिति अलग-अलग होती है।"
+    },
+    {
+      "source": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+      "mt_input": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+      "translation": "इसका अर्थ यह नहीं है कि कोई भी व्यक्ति इतिहास का एक अभिन्न अंग है, न ही यह कि कोई व्यक्ति इतिहास का एक अभिन्न अंग है।"
+    },
+    {
+      "source": "Let the competing locations stay visible.",
+      "mt_input": "Let the competing locations stay visible.",
+      "translation": "इन स्थानों को देखने के लिए पर्यटक आते रहते हैं।"
+    },
+    {
+      "source": "The next landscape poses another identification problem, this time in bright daylight.",
+      "mt_input": "The next landscape poses another identification problem, this time in bright daylight.",
+      "translation": "अगले दृश्य में एक और पहचान की समस्या है, इस बार चमकती हुई दिन की रोशनी में।"
+    },
+    {
+      "source": "A lake looks turquoise from the pass.",
+      "mt_input": "A lake looks turquoise from the pass.",
+      "translation": "यह झील टर्की की खाड़ी से लगती है।"
+    },
+    {
+      "source": "What can that colour actually tell us about its water?",
+      "mt_input": "What can that colour actually tell us about its water?",
+      "translation": "उस रंग वास्तव में हमें अपने पानी के बारे में क्या बता सकता है?"
+    }
+  ]
+}

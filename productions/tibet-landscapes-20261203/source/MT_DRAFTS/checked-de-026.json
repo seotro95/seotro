@@ -1,0 +1,45 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Yamdrok wird als geschlossenes Binnenseesystem untersucht. Wasser kann durch Niederschlag und Abfluss ankommen, während Verdunstung Wasser zurück in die Atmosphäre trägt. Ein See braucht keinen sichtbaren Fluss, der herausfließt, um Wasser zu verlieren. Stellen Sie sich die Oberfläche an einem gewöhnlichen Tag vor: Es öffnet sich kein riesiger Abfluss, doch der Austausch setzt sich über die gesamte exponierte Fläche fort. Im Laufe der Zeit verändert das Gleichgewicht zwischen Inputs, Verlusten und Speichern die Position der Küstenlinie. Die ruhige Oberfläche ist Teil eines aktiven Systems.",
+  "source_sha256": "5da9a77c0946380ed52c5ba9535f8bff533abdba6a05da9bc7ae1617fb3572bf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "94b11f7e95e0bab6b0481fa4d8a05151c244882d6897a656ac950a80ba18b024",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Yamdrok is studied as a closed inland lake system.",
+      "mt_input": "Yamdrok is studied as a closed inland lake system.",
+      "translation": "Yamdrok wird als geschlossenes Binnenseesystem untersucht."
+    },
+    {
+      "source": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+      "mt_input": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+      "translation": "Wasser kann durch Niederschlag und Abfluss ankommen, während Verdunstung Wasser zurück in die Atmosphäre trägt."
+    },
+    {
+      "source": "A lake does not need a visible river flowing out to lose water.",
+      "mt_input": "A lake does not need a visible river flowing out to lose water.",
+      "translation": "Ein See braucht keinen sichtbaren Fluss, der herausfließt, um Wasser zu verlieren."
+    },
+    {
+      "source": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+      "mt_input": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+      "translation": "Stellen Sie sich die Oberfläche an einem gewöhnlichen Tag vor: Es öffnet sich kein riesiger Abfluss, doch der Austausch setzt sich über die gesamte exponierte Fläche fort."
+    },
+    {
+      "source": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+      "mt_input": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+      "translation": "Im Laufe der Zeit verändert das Gleichgewicht zwischen Inputs, Verlusten und Speichern die Position der Küstenlinie."
+    },
+    {
+      "source": "The quiet surface is part of an active system.",
+      "mt_input": "The quiet surface is part of an active system.",
+      "translation": "Die ruhige Oberfläche ist Teil eines aktiven Systems."
+    }
+  ]
+}

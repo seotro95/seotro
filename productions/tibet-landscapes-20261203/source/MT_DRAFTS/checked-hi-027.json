@@ -1,0 +1,45 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "अब पानी पीछे छोड़ता है क्या का पालन करें. विघटित सामग्री आसपास की चट्टानों और धाराओं से आती है; वाष्पीकरण और खनिज प्रक्रियाएं झील के रसायन को प्रभावित करती हैं। वैज्ञानिकों ने पानी के नमूने लिए हैं और इस बेसिन में झीलों की तुलना की है। उन्होंने क्षेत्र और स्तर में परिवर्तन की जांच करने के लिए अवलोकनों और उपग्रह रिकॉर्डों का भी उपयोग किया है। एक ही खाड़ी की तुलना कई सालों से अलग-अलग तस्वीरों से की जा रही है। एक तटरेखा शिफ्ट पूरे जलग्रहण क्षेत्र के बारे में एक सवाल बन जाता है, न केवल रंग जो पहली बार आपकी आंखों को पकड़ लिया।",
+  "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now follow what water leaves behind.",
+      "mt_input": "Now follow what water leaves behind.",
+      "translation": "अब पानी पीछे छोड़ता है क्या का पालन करें."
+    },
+    {
+      "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "translation": "विघटित सामग्री आसपास की चट्टानों और धाराओं से आती है; वाष्पीकरण और खनिज प्रक्रियाएं झील के रसायन को प्रभावित करती हैं।"
+    },
+    {
+      "source": "Researchers have sampled waters and compared lakes across this basin.",
+      "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+      "translation": "वैज्ञानिकों ने पानी के नमूने लिए हैं और इस बेसिन में झीलों की तुलना की है।"
+    },
+    {
+      "source": "They have also used observations and satellite records to investigate changing area and level.",
+      "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+      "translation": "उन्होंने क्षेत्र और स्तर में परिवर्तन की जांच करने के लिए अवलोकनों और उपग्रह रिकॉर्डों का भी उपयोग किया है।"
+    },
+    {
+      "source": "Imagine comparing the same bay in images taken years apart.",
+      "mt_input": "Imagine comparing the same bay in images taken years apart.",
+      "translation": "एक ही खाड़ी की तुलना कई सालों से अलग-अलग तस्वीरों से की जा रही है।"
+    },
+    {
+      "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "translation": "एक तटरेखा शिफ्ट पूरे जलग्रहण क्षेत्र के बारे में एक सवाल बन जाता है, न केवल रंग जो पहली बार आपकी आंखों को पकड़ लिया।"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "इसके अलावा, ज़ांडा बेडलैंड्स हल्के रेंज, स्तंभों और चट्टानी कट चेहरे में बढ़ते हैं। एक कोण से, एक ridge एक किले की तरह लगता है। इसकी पत्तियाँ हरी होती हैं और पत्तियां एक वृक्ष के रूप में विकसित होती हैं। यह प्रभाव शक्तिशाली है क्योंकि हमारी आँखें सामग्री की जांच करने से पहले परिचित रूपरेखाओं को पहचानती हैं। यहाँ एक पहला परीक्षण है जो आप कुछ भी छूने के बिना कर सकते हैं. चेहरे पर एक परत का अनुसरण करें. यह कई अलग-अलग स्थानों से जुड़ा हुआ है।",
+  "source_sha256": "51288e396594a2ad2d53daad1f90fbec6ef97af7a7b3418887d2685e3c21c748",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0aef0c1971b3b4c9973cc96322b01e4a00a86aa731a71da5a22091a4f824e7d5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "mt_input": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "translation": "इसके अलावा, ज़ांडा बेडलैंड्स हल्के रेंज, स्तंभों और चट्टानी कट चेहरे में बढ़ते हैं।"
+    },
+    {
+      "source": "From one angle, a ridge resembles a fortress.",
+      "mt_input": "From one angle, a ridge resembles a fortress.",
+      "translation": "एक कोण से, एक ridge एक किले की तरह लगता है।"
+    },
+    {
+      "source": "Walk sideways and the fortress turns into a branching gully.",
+      "mt_input": "Walk sideways and the fortress turns into a branching gully.",
+      "translation": "इसकी पत्तियाँ हरी होती हैं और पत्तियां एक वृक्ष के रूप में विकसित होती हैं।"
+    },
+    {
+      "source": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "mt_input": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "translation": "यह प्रभाव शक्तिशाली है क्योंकि हमारी आँखें सामग्री की जांच करने से पहले परिचित रूपरेखाओं को पहचानती हैं।"
+    },
+    {
+      "source": "Here is a first test you can perform without touching anything.",
+      "mt_input": "Here is a first test you can perform without touching anything.",
+      "translation": "यहाँ एक पहला परीक्षण है जो आप कुछ भी छूने के बिना कर सकते हैं."
+    },
+    {
+      "source": "Follow a layer across the face.",
+      "mt_input": "Follow a layer across the face.",
+      "translation": "चेहरे पर एक परत का अनुसरण करें."
+    },
+    {
+      "source": "Does it continue through several apparently separate towers?",
+      "mt_input": "Does it continue through several apparently separate towers?",
+      "translation": "यह कई अलग-अलग स्थानों से जुड़ा हुआ है।"
+    }
+  ]
+}

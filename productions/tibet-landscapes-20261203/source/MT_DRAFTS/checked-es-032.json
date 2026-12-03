@@ -1,0 +1,40 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Los sistemas de cuevas no fueron todos construidos en una fecha o utilizados para un propósito, y la evidencia de acceso de un sitio no puede aplicarse sin cambios a cada abertura en el valle. La explicación útil es un paisaje cambiante, examinado sitio por sitio. Una escalera perdida responde solo a la primera pregunta. Una vez que la gente llegaba a una cámara, ¿qué hacían allí? Los objetos del interior revelan una historia mucho menos uniforme de lo que sugieren las repetidas aberturas oscuras.",
+  "source_sha256": "7ce3ea7b4d0ac0579faab4f878c8d47e0256a003170905fb75857b9dc21a1495",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b31ee53330ee37e0a018192af1d3bb2a71c5f3d1aec69fe7c66d3cc057953d0a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+      "mt_input": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+      "translation": "Los sistemas de cuevas no fueron todos construidos en una fecha o utilizados para un propósito, y la evidencia de acceso de un sitio no puede aplicarse sin cambios a cada abertura en el valle."
+    },
+    {
+      "source": "The useful explanation is a changing landscape, examined site by site.",
+      "mt_input": "The useful explanation is a changing landscape, examined site by site.",
+      "translation": "La explicación útil es un paisaje cambiante, examinado sitio por sitio."
+    },
+    {
+      "source": "A lost staircase answers only the first question.",
+      "mt_input": "A lost staircase answers only the first question.",
+      "translation": "Una escalera perdida responde solo a la primera pregunta."
+    },
+    {
+      "source": "Once people reached a chamber, what did they do there?",
+      "mt_input": "Once people reached a chamber, what did they do there?",
+      "translation": "Una vez que la gente llegaba a una cámara, ¿qué hacían allí?"
+    },
+    {
+      "source": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+      "mt_input": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+      "translation": "Los objetos del interior revelan una historia mucho menos uniforme de lo que sugieren las repetidas aberturas oscuras."
+    }
+  ]
+}

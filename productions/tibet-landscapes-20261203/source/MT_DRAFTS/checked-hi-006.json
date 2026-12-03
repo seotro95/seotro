@@ -1,0 +1,50 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "गुगे ने एक क्षेत्र पर कब्जा कर लिया था जो व्यापक हिमालयन नेटवर्क से जुड़ा हुआ था। धार्मिक विचार, कलात्मक प्रथाएं और लोग पश्चिमी तिब्बत के माध्यम से चले गए, बजाय इसके आसपास एक अदृश्य दीवार पर रुकने के। इस मंदिर में स्थापित शिवलिंग का इतिहास बहुत पुराना है। एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ। इस यात्रा में चरणों, निर्णयों और स्थानीय ज्ञान की जरूरत पड़ी है। यह यात्रा का अंत नहीं है। वस्तुओं और समाचार अभी भी पहाड़ी पर अपना रास्ता ढूंढना है.",
+  "source_sha256": "e9e9e26b527977dc18ff92d763456270a58bf0daad8f5f7a5ec7fd890450c17a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31fe289be1421084b6a8ddf4e47b5e4e8fdcf70f58c97116e88456288caa4f88",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Guge occupied a region connected to wider Himalayan networks.",
+      "mt_input": "Guge occupied a region connected to wider Himalayan networks.",
+      "translation": "गुगे ने एक क्षेत्र पर कब्जा कर लिया था जो व्यापक हिमालयन नेटवर्क से जुड़ा हुआ था।"
+    },
+    {
+      "source": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+      "mt_input": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+      "translation": "धार्मिक विचार, कलात्मक प्रथाएं और लोग पश्चिमी तिब्बत के माध्यम से चले गए, बजाय इसके आसपास एक अदृश्य दीवार पर रुकने के।"
+    },
+    {
+      "source": "The art preserved at Tsaparang belongs within that history of contact.",
+      "mt_input": "The art preserved at Tsaparang belongs within that history of contact.",
+      "translation": "इस मंदिर में स्थापित शिवलिंग का इतिहास बहुत पुराना है।"
+    },
+    {
+      "source": "Imagine a traveler approaching a settlement with a loaded animal.",
+      "mt_input": "Imagine a traveler approaching a settlement with a loaded animal.",
+      "translation": "एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ।"
+    },
+    {
+      "source": "The journey has required stages, decisions, and local knowledge.",
+      "mt_input": "The journey has required stages, decisions, and local knowledge.",
+      "translation": "इस यात्रा में चरणों, निर्णयों और स्थानीय ज्ञान की जरूरत पड़ी है।"
+    },
+    {
+      "source": "Arrival is not the end of the route.",
+      "mt_input": "Arrival is not the end of the route.",
+      "translation": "यह यात्रा का अंत नहीं है।"
+    },
+    {
+      "source": "Goods and news still have to find their way uphill.",
+      "mt_input": "Goods and news still have to find their way uphill.",
+      "translation": "वस्तुओं और समाचार अभी भी पहाड़ी पर अपना रास्ता ढूंढना है."
+    }
+  ]
+}

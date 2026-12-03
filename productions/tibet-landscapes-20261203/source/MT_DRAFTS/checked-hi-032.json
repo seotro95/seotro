@@ -1,0 +1,40 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "सभी गुफा प्रणालियों को एक ही तिथि पर बनाया नहीं गया था या एक ही उद्देश्य के लिए इस्तेमाल नहीं किया गया था, और एक साइट से प्राप्त साक्ष्य को घाटी में हर खुलने के लिए अपरिवर्तित रूप से लागू नहीं किया जा सकता है। इसकी उपयोगी व्याख्या एक बदलती परिदृश्य है, जिसे साइट से साइट जांचा जाता है। एक खोई सीढ़ी केवल पहले प्रश्न का जवाब देती है। जब लोग एक कमरे में पहुंचे, तो उन्होंने वहां क्या किया? इसका अर्थ यह नहीं है कि नए आविष्कारों की तुलना में पुराने आविष्कारों की संख्या कम है।",
+  "source_sha256": "7ce3ea7b4d0ac0579faab4f878c8d47e0256a003170905fb75857b9dc21a1495",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b31ee53330ee37e0a018192af1d3bb2a71c5f3d1aec69fe7c66d3cc057953d0a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+      "mt_input": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+      "translation": "सभी गुफा प्रणालियों को एक ही तिथि पर बनाया नहीं गया था या एक ही उद्देश्य के लिए इस्तेमाल नहीं किया गया था, और एक साइट से प्राप्त साक्ष्य को घाटी में हर खुलने के लिए अपरिवर्तित रूप से लागू नहीं किया जा सकता है।"
+    },
+    {
+      "source": "The useful explanation is a changing landscape, examined site by site.",
+      "mt_input": "The useful explanation is a changing landscape, examined site by site.",
+      "translation": "इसकी उपयोगी व्याख्या एक बदलती परिदृश्य है, जिसे साइट से साइट जांचा जाता है।"
+    },
+    {
+      "source": "A lost staircase answers only the first question.",
+      "mt_input": "A lost staircase answers only the first question.",
+      "translation": "एक खोई सीढ़ी केवल पहले प्रश्न का जवाब देती है।"
+    },
+    {
+      "source": "Once people reached a chamber, what did they do there?",
+      "mt_input": "Once people reached a chamber, what did they do there?",
+      "translation": "जब लोग एक कमरे में पहुंचे, तो उन्होंने वहां क्या किया?"
+    },
+    {
+      "source": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+      "mt_input": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+      "translation": "इसका अर्थ यह नहीं है कि नए आविष्कारों की तुलना में पुराने आविष्कारों की संख्या कम है।"
+    }
+  ]
+}

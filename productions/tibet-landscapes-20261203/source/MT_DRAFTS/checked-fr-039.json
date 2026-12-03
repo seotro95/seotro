@@ -1,0 +1,45 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Mustang rend la leçon particulièrement visible. Une pièce peut survivre après que son approche a disparu. Un paysage peut apparaître isolé alors que ses objets enregistrent des échanges. Une absence apparente peut être la perte d'un matériel particulier, l'effondrement d'une section de falaise ou l'absence d'une partie du document. Imaginez-vous regarder les ouvertures une fois de plus. La question n’est plus de savoir si les gens ont pu y vivre, mais comment les preuves survivantes peuvent récupérer la vie qu’ils ont vécue.",
+  "source_sha256": "d844c8f66305a37f6c5047b8f5a77c8e4b3184350fbc995d1766683d0c4b1906",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31faf463f6fcc24d0b4cff2697a017fbf785941df272c6755ff8a672f97cfe1a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mustang makes the lesson especially visible.",
+      "mt_input": "Mustang makes the lesson especially visible.",
+      "translation": "Mustang rend la leçon particulièrement visible."
+    },
+    {
+      "source": "A room can survive after its approach is gone.",
+      "mt_input": "A room can survive after its approach is gone.",
+      "translation": "Une pièce peut survivre après que son approche a disparu."
+    },
+    {
+      "source": "A landscape can appear isolated while its objects record exchange.",
+      "mt_input": "A landscape can appear isolated while its objects record exchange.",
+      "translation": "Un paysage peut apparaître isolé alors que ses objets enregistrent des échanges."
+    },
+    {
+      "source": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+      "mt_input": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+      "translation": "Une absence apparente peut être la perte d'un matériel particulier, l'effondrement d'une section de falaise ou l'absence d'une partie du document."
+    },
+    {
+      "source": "Imagine looking up at the openings once more.",
+      "mt_input": "Imagine looking up at the openings once more.",
+      "translation": "Imaginez-vous regarder les ouvertures une fois de plus."
+    },
+    {
+      "source": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+      "mt_input": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+      "translation": "La question n’est plus de savoir si les gens ont pu y vivre, mais comment les preuves survivantes peuvent récupérer la vie qu’ils ont vécue."
+    }
+  ]
+}

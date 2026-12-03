@@ -1,0 +1,40 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Zeven landschappen hebben ons een duidelijk antwoord gegeven: mensen passen zich aan veeleisende plaatsen aan door beweging, bouwen, kunst en geloof, terwijl natuurlijke processen de grond om hen heen blijven veranderen. Belangrijke details blijven onopgelost, en het behoud bepaalt welke aanwijzingen nog kunnen worden onderzocht. Dat maakt het wachten op de volgende ontdekking de moeite waard zonder achter elke bergkam een geheim te verzinnen. Volg de gang terug de stad in, waar het licht over een lege drempel valt. Wat gebeurde er in de laatste bewoonde kamers van Tsaparang?",
+  "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "translation": "Zeven landschappen hebben ons een duidelijk antwoord gegeven: mensen passen zich aan veeleisende plaatsen aan door beweging, bouwen, kunst en geloof, terwijl natuurlijke processen de grond om hen heen blijven veranderen."
+    },
+    {
+      "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "translation": "Belangrijke details blijven onopgelost, en het behoud bepaalt welke aanwijzingen nog kunnen worden onderzocht."
+    },
+    {
+      "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "translation": "Dat maakt het wachten op de volgende ontdekking de moeite waard zonder achter elke bergkam een geheim te verzinnen."
+    },
+    {
+      "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "translation": "Volg de gang terug de stad in, waar het licht over een lege drempel valt."
+    },
+    {
+      "source": "What happened in the last inhabited rooms of Tsaparang?",
+      "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+      "translation": "Wat gebeurde er in de laatste bewoonde kamers van Tsaparang?"
+    }
+  ]
+}

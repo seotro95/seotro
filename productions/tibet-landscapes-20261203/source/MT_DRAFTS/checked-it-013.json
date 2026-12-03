@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "A Dungkar e Piyang, gli spazi delle grotte conservano un tipo di paesaggio molto diverso: quello fatto con linee dipinte. All’esterno, lo sguardo si muove tra burroni e pendii esposti. All'interno, incontra figure disposte, modelli e scene sacre. Il cambiamento di scala è la scoperta. Una cavità lontana diventa una stanza destinata all’attenzione umana. Questo non è semplicemente un buco vuoto che in seguito ha acquisito una storia. La superficie dipinta è la prova di un lavoro mirato.",
+  "source_sha256": "7318003e16e2fc07dc3cf8fb0c754453f3bb33bc5c6f900118a21cc780fd4993",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d180fdef514ed254e980dd180f7fafef6789118f5d3bd69b9952b0a00582c4f9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+      "mt_input": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+      "translation": "A Dungkar e Piyang, gli spazi delle grotte conservano un tipo di paesaggio molto diverso: quello fatto con linee dipinte."
+    },
+    {
+      "source": "Outside, the eye moves across gullies and exposed slopes.",
+      "mt_input": "Outside, the eye moves across gullies and exposed slopes.",
+      "translation": "All’esterno, lo sguardo si muove tra burroni e pendii esposti."
+    },
+    {
+      "source": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+      "mt_input": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+      "translation": "All'interno, incontra figure disposte, modelli e scene sacre."
+    },
+    {
+      "source": "The change in scale is the discovery.",
+      "mt_input": "The change in scale is the discovery.",
+      "translation": "Il cambiamento di scala è la scoperta."
+    },
+    {
+      "source": "A distant cavity becomes a room intended for human attention.",
+      "mt_input": "A distant cavity becomes a room intended for human attention.",
+      "translation": "Una cavità lontana diventa una stanza destinata all’attenzione umana."
+    },
+    {
+      "source": "This is not simply an empty hole that later acquired a story.",
+      "mt_input": "This is not simply an empty hole that later acquired a story.",
+      "translation": "Questo non è semplicemente un buco vuoto che in seguito ha acquisito una storia."
+    },
+    {
+      "source": "The painted surface is evidence of purposeful work.",
+      "mt_input": "The painted surface is evidence of purposeful work.",
+      "translation": "La superficie dipinta è la prova di un lavoro mirato."
+    }
+  ]
+}

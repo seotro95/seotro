@@ -1,0 +1,50 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "À Upper Mustang, des ouvertures perforent de hautes falaises au-dessus de la vallée de Kali Gandaki. Cette partie du voyage est au Népal, dans un paysage himalayen plus large de connexions historiques. Certaines ouvertures mènent à des espaces de grottes artificielles. En regardant vers le haut d'en bas, la question immédiate est pratique. Comment quelqu'un est-il arrivé là? Un grimpeur moderne descendant sur une corde fournit une réponse pour aujourd'hui. Il ne nous montre pas automatiquement la route utilisée il y a des siècles.",
+  "source_sha256": "36e0558b9976bd7ad73e3c90b32d7f7cfd6cfe4dc58e352801277a7d9d49e88e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f7994de697efec5a0cc967b93d020dc7387ef0dae79dc99855fb1ee4f3c25363",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+      "mt_input": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+      "translation": "À Upper Mustang, des ouvertures perforent de hautes falaises au-dessus de la vallée de Kali Gandaki."
+    },
+    {
+      "source": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+      "mt_input": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+      "translation": "Cette partie du voyage est au Népal, dans un paysage himalayen plus large de connexions historiques."
+    },
+    {
+      "source": "Some openings lead to human made cave spaces.",
+      "mt_input": "Some openings lead to human made cave spaces.",
+      "translation": "Certaines ouvertures mènent à des espaces de grottes artificielles."
+    },
+    {
+      "source": "Looking up from below, the immediate question is practical.",
+      "mt_input": "Looking up from below, the immediate question is practical.",
+      "translation": "En regardant vers le haut d'en bas, la question immédiate est pratique."
+    },
+    {
+      "source": "How did anyone get there?",
+      "mt_input": "How did anyone get there?",
+      "translation": "Comment quelqu'un est-il arrivé là?"
+    },
+    {
+      "source": "A modern climber descending on a rope provides one answer for today.",
+      "mt_input": "A modern climber descending on a rope provides one answer for today.",
+      "translation": "Un grimpeur moderne descendant sur une corde fournit une réponse pour aujourd'hui."
+    },
+    {
+      "source": "It does not automatically show us the route used centuries ago.",
+      "mt_input": "It does not automatically show us the route used centuries ago.",
+      "translation": "Il ne nous montre pas automatiquement la route utilisée il y a des siècles."
+    }
+  ]
+}

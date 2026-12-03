@@ -1,0 +1,45 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Assoziationen mit der Zhangzhung- und Bon-Geschichte verwandeln nicht jede nahegelegene Höhle in einen königlichen Palast oder geben allen Überresten das gleiche Alter. Die Hauptstadtfrage bleibt ein Problem der Identifizierung, kein Beweis dafür, dass ein ganzes Volk keine Geschichte hatte. Lassen Sie die konkurrierenden Standorte sichtbar bleiben. Die nächste Landschaft stellt ein weiteres Identifizierungsproblem dar, diesmal bei hellem Tageslicht. Vom Pass aus sieht ein See türkis aus. Was kann uns diese Farbe eigentlich über sein Wasser sagen?",
+  "source_sha256": "ff156d2b615c55b7c936f8705de406080178a44982435b357281ffcd7b637d34",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0b0d21bb7cdf1ff32a732f593f7c12e80e6a3a828b513fb5b23305d396860695",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+      "mt_input": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+      "translation": "Assoziationen mit der Zhangzhung- und Bon-Geschichte verwandeln nicht jede nahegelegene Höhle in einen königlichen Palast oder geben allen Überresten das gleiche Alter."
+    },
+    {
+      "source": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+      "mt_input": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+      "translation": "Die Hauptstadtfrage bleibt ein Problem der Identifizierung, kein Beweis dafür, dass ein ganzes Volk keine Geschichte hatte."
+    },
+    {
+      "source": "Let the competing locations stay visible.",
+      "mt_input": "Let the competing locations stay visible.",
+      "translation": "Lassen Sie die konkurrierenden Standorte sichtbar bleiben."
+    },
+    {
+      "source": "The next landscape poses another identification problem, this time in bright daylight.",
+      "mt_input": "The next landscape poses another identification problem, this time in bright daylight.",
+      "translation": "Die nächste Landschaft stellt ein weiteres Identifizierungsproblem dar, diesmal bei hellem Tageslicht."
+    },
+    {
+      "source": "A lake looks turquoise from the pass.",
+      "mt_input": "A lake looks turquoise from the pass.",
+      "translation": "Vom Pass aus sieht ein See türkis aus."
+    },
+    {
+      "source": "What can that colour actually tell us about its water?",
+      "mt_input": "What can that colour actually tell us about its water?",
+      "translation": "Was kann uns diese Farbe eigentlich über sein Wasser sagen?"
+    }
+  ]
+}

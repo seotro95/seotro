@@ -1,0 +1,51 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Tsaparang oli läntisessä Tiibetissä sijainneen Gugen kuningaskunnan poliittinen ja uskonnollinen keskus. Sen kuninkaallinen valta päättyi noin vuonna 1630, kun naapurivaltio Ladakh valloitti sen. Kuningaskunta ei yksinkertaisesti haihtunut 1400-luvulla. Päivämäärällä on merkitystä. Se siirtää tarinan sivilisaatiosta, jonka selittämätön tapahtuma on nielty, paikkaan, joka on jäänyt konfliktiin, muuttuvaan auktoriteettiin ja jokapäiväisen elämän hitaaseen muutokseen. Dynastia voi kaatua ennen kuin viimeinen perheenjäsen lähtee.",
+  "source_sha256": "a3bea8ab4e98b6d4d924c98c6ac92f38335c8323e3a18e931ac161da0d13f801",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "350c48b6bd30ab8b93b9e0ce27e57fa037fa4185596f5106be2614b1c3c09cf7",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "15",
+    "1630"
+  ],
+  "numeric_seen": [
+    "1400",
+    "1630"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+      "mt_input": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+      "translation": "Tsaparang oli läntisessä Tiibetissä sijainneen Gugen kuningaskunnan poliittinen ja uskonnollinen keskus."
+    },
+    {
+      "source": "Its royal power ended around sixteen thirty, following conquest by neighboring Ladakh.",
+      "mt_input": "Its royal power ended around 1630, following conquest by neighboring Ladakh.",
+      "translation": "Sen kuninkaallinen valta päättyi noin vuonna 1630, kun naapurivaltio Ladakh valloitti sen."
+    },
+    {
+      "source": "The kingdom did not simply evaporate in the fifteenth century.",
+      "mt_input": "The kingdom did not simply evaporate in the 15th century.",
+      "translation": "Kuningaskunta ei yksinkertaisesti haihtunut 1400-luvulla."
+    },
+    {
+      "source": "That date matters.",
+      "mt_input": "That date matters.",
+      "translation": "Päivämäärällä on merkitystä."
+    },
+    {
+      "source": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+      "mt_input": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+      "translation": "Se siirtää tarinan sivilisaatiosta, jonka selittämätön tapahtuma on nielty, paikkaan, joka on jäänyt konfliktiin, muuttuvaan auktoriteettiin ja jokapäiväisen elämän hitaaseen muutokseen."
+    },
+    {
+      "source": "A dynasty can fall before the last household leaves.",
+      "mt_input": "A dynasty can fall before the last household leaves.",
+      "translation": "Dynastia voi kaatua ennen kuin viimeinen perheenjäsen lähtee."
+    }
+  ]
+}

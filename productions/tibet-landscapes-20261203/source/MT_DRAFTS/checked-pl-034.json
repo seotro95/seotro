@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Niektóre komory były związane z pochówkiem. Inne zachowują sztukę buddyjską lub dowody różnych działań. Używania te należą do określonych kontekstów i okresów. Wyobraź sobie pustą komorę przed jakimkolwiek nowoczesnym usuwaniem materiału. Położenie obiektu, powierzchnia pod nim i jego związek z innymi znaleziskami mogą mieć tak samo duże znaczenie jak sam obiekt. Piękny pojedynczy przedmiot zaprasza do opowieści. Zarejestrowana grupa znalezisk pozwala na przetestowanie kilku części tej historii razem.",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "Niektóre komory były związane z pochówkiem."
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "Inne zachowują sztukę buddyjską lub dowody różnych działań."
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "Używania te należą do określonych kontekstów i okresów."
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "Wyobraź sobie pustą komorę przed jakimkolwiek nowoczesnym usuwaniem materiału."
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "Położenie obiektu, powierzchnia pod nim i jego związek z innymi znaleziskami mogą mieć tak samo duże znaczenie jak sam obiekt."
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "Piękny pojedynczy przedmiot zaprasza do opowieści."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "Zarejestrowana grupa znalezisk pozwala na przetestowanie kilku części tej historii razem."
+    }
+  ]
+}

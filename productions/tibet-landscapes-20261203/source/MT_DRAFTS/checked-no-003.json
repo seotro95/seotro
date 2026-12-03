@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Forestill deg å stå under ruinene. Øynene dine reiser fra åpninger lavt i skråningen mot vegger nær toppen. For en besøkende blir hele bakken ett ekstraordinært objekt. For noen som bor her, ville det ha vært en rekke mindre beslutninger. Hvor bærer du vann? Hvor kommer maten fra? Hvilken passasje får deg hjem før lyset går? Høyden som gjør byen minneverdig, gjør også hver vanlig reise til en oppgave. Tenk deg at du når en inngang med hendene opptatt, og deretter ser mot neste stigning. Et bilde flater ut disse avstandene. Å gå gjenoppretter dem. Mellom elven nedenfor og et rom ovenfor ligger verket som et enkelt blikk på skylinen lett kan skjule.",
+  "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing below the ruins.",
+      "mt_input": "Imagine standing below the ruins.",
+      "translation": "Forestill deg å stå under ruinene."
+    },
+    {
+      "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "translation": "Øynene dine reiser fra åpninger lavt i skråningen mot vegger nær toppen."
+    },
+    {
+      "source": "To a visitor, the whole hill becomes one extraordinary object.",
+      "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+      "translation": "For en besøkende blir hele bakken ett ekstraordinært objekt."
+    },
+    {
+      "source": "To someone living here, it would have been a sequence of smaller decisions.",
+      "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+      "translation": "For noen som bor her, ville det ha vært en rekke mindre beslutninger."
+    },
+    {
+      "source": "Where do you carry water?",
+      "mt_input": "Where do you carry water?",
+      "translation": "Hvor bærer du vann?"
+    },
+    {
+      "source": "Where does food arrive?",
+      "mt_input": "Where does food arrive?",
+      "translation": "Hvor kommer maten fra?"
+    },
+    {
+      "source": "Which passage gets you home before the light goes?",
+      "mt_input": "Which passage gets you home before the light goes?",
+      "translation": "Hvilken passasje får deg hjem før lyset går?"
+    },
+    {
+      "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "translation": "Høyden som gjør byen minneverdig, gjør også hver vanlig reise til en oppgave."
+    },
+    {
+      "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "translation": "Tenk deg at du når en inngang med hendene opptatt, og deretter ser mot neste stigning."
+    },
+    {
+      "source": "A picture flattens those distances.",
+      "mt_input": "A picture flattens those distances.",
+      "translation": "Et bilde flater ut disse avstandene."
+    },
+    {
+      "source": "Walking restores them.",
+      "mt_input": "Walking restores them.",
+      "translation": "Å gå gjenoppretter dem."
+    },
+    {
+      "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "translation": "Mellom elven nedenfor og et rom ovenfor ligger verket som et enkelt blikk på skylinen lett kan skjule."
+    }
+  ]
+}

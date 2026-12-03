@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Hora Kailash se tyčí nad západní tibetskou krajinou s ostře rozpoznatelným profilem. Pro hinduistické, buddhistické, jainské a bonské tradice nese hluboký náboženský význam. Návštěvníci se často ptají, kdo se dostal na vrchol jako první. Ale mnohem odhalující pohyb se odehrává kolem něj. Poutníci následují okruh, který je běžně popisován jako asi padesát dva kilometrů. Hora se stává středem cesty, jejíž význam se neměří tím, zda jste dosáhli nejvyššího bodu.",
+  "source_sha256": "f307666c765b8e31abdbcd6668c85db1992f87008874df73f860bf0f8d44f2b0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d3b22c08f0a180fe18dfe869a98c5671bf3cedbbe5b6c9798b226d32cdc9e4b9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "mt_input": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "translation": "Hora Kailash se tyčí nad západní tibetskou krajinou s ostře rozpoznatelným profilem."
+    },
+    {
+      "source": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "mt_input": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "translation": "Pro hinduistické, buddhistické, jainské a bonské tradice nese hluboký náboženský význam."
+    },
+    {
+      "source": "Visitors often ask who reached the summit first.",
+      "mt_input": "Visitors often ask who reached the summit first.",
+      "translation": "Návštěvníci se často ptají, kdo se dostal na vrchol jako první."
+    },
+    {
+      "source": "But the more revealing movement takes place around it.",
+      "mt_input": "But the more revealing movement takes place around it.",
+      "translation": "Ale mnohem odhalující pohyb se odehrává kolem něj."
+    },
+    {
+      "source": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "mt_input": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "translation": "Poutníci následují okruh, který je běžně popisován jako asi padesát dva kilometrů."
+    },
+    {
+      "source": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "mt_input": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "translation": "Hora se stává středem cesty, jejíž význam se neměří tím, zda jste dosáhli nejvyššího bodu."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Seitsemän maisemaa ovat antaneet meille selkeän vastauksen: ihmiset sopeutuivat vaativiin paikkoihin liikkumalla, rakentamalla, taiteella ja uskomuksilla, samalla kun luonnon prosessit muuttivat ympäröivää maata. Tärkeät yksityiskohdat jäävät ratkaisematta, ja säilyttäminen määrittää, mitä johtolankoja voidaan vielä tutkia. Se tekee seuraavasta löydöstä odotuksen arvoisen ilman, että jokaisen harjanteen taakse keksii salaisuuden. Seuraa käytävää takaisin kaupunkiin, jossa valo laskeutuu tyhjän kynnyksen yli. Mitä tapahtui Tsaparangin viimeisissä asutuissa huoneissa?",
+  "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "translation": "Seitsemän maisemaa ovat antaneet meille selkeän vastauksen: ihmiset sopeutuivat vaativiin paikkoihin liikkumalla, rakentamalla, taiteella ja uskomuksilla, samalla kun luonnon prosessit muuttivat ympäröivää maata."
+    },
+    {
+      "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "translation": "Tärkeät yksityiskohdat jäävät ratkaisematta, ja säilyttäminen määrittää, mitä johtolankoja voidaan vielä tutkia."
+    },
+    {
+      "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "translation": "Se tekee seuraavasta löydöstä odotuksen arvoisen ilman, että jokaisen harjanteen taakse keksii salaisuuden."
+    },
+    {
+      "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "translation": "Seuraa käytävää takaisin kaupunkiin, jossa valo laskeutuu tyhjän kynnyksen yli."
+    },
+    {
+      "source": "What happened in the last inhabited rooms of Tsaparang?",
+      "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+      "translation": "Mitä tapahtui Tsaparangin viimeisissä asutuissa huoneissa?"
+    }
+  ]
+}

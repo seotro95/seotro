@@ -1,0 +1,45 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Kuvittele käveleväsi tuolla kierroksella, jossa huippu ilmestyy, katoaa ja ilmestyy uudelleen maaston taittojen taakse. Vuori tieltä katsottuna on yksi näkymä. Vaativan matkan varrella kohtaamastaan vuoresta tulee näkymien ja fyysisen ponnistelun sarja. Jokainen käännös muuttaa asemaasi jonkin keskeisen asian ympärillä. Osallistujille reitti kuuluu elävään uskonnolliseen harjoitukseen. Tämän käytännön ulkopuolelta voimme silti ymmärtää, miksi huippukokouskuva ei sisällä suurta osaa kokemuksesta.",
+  "source_sha256": "5692b8ec03d15616679c9ad97815d17b60150f063a129abeabd6742d6b743666",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0d58b93b7962421151ed05b78b5a209998a4f22a947193ac0d126ccfb1ece9ee",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "mt_input": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "translation": "Kuvittele käveleväsi tuolla kierroksella, jossa huippu ilmestyy, katoaa ja ilmestyy uudelleen maaston taittojen taakse."
+    },
+    {
+      "source": "A mountain seen from a road is one view.",
+      "mt_input": "A mountain seen from a road is one view.",
+      "translation": "Vuori tieltä katsottuna on yksi näkymä."
+    },
+    {
+      "source": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "mt_input": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "translation": "Vaativan matkan varrella kohtaamastaan vuoresta tulee näkymien ja fyysisen ponnistelun sarja."
+    },
+    {
+      "source": "Each turn changes your position around something that remains central.",
+      "mt_input": "Each turn changes your position around something that remains central.",
+      "translation": "Jokainen käännös muuttaa asemaasi jonkin keskeisen asian ympärillä."
+    },
+    {
+      "source": "For participants, the route belongs to living religious practice.",
+      "mt_input": "For participants, the route belongs to living religious practice.",
+      "translation": "Osallistujille reitti kuuluu elävään uskonnolliseen harjoitukseen."
+    },
+    {
+      "source": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "mt_input": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "translation": "Tämän käytännön ulkopuolelta voimme silti ymmärtää, miksi huippukokouskuva ei sisällä suurta osaa kokemuksesta."
+    }
+  ]
+}

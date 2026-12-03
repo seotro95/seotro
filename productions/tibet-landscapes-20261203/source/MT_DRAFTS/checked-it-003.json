@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Immagina di essere sotto le rovine. I tuoi occhi viaggiano dalle aperture basse nel pendio verso le pareti vicino alla vetta. Per un visitatore, tutta la collina diventa un oggetto straordinario. Per qualcuno che vive qui, sarebbe stata una sequenza di decisioni più piccole. Dove portate l'acqua? Dove arriva il cibo? Quale passaggio ti porta a casa prima che la luce si spenga? L’altezza che rende la città memorabile rende anche ogni viaggio ordinario un compito. Immagina di raggiungere un ingresso con le mani occupate, poi di guardare verso la salita successiva. Un’immagine appiattisce queste distanze. Camminare li ripristina. Tra il fiume sottostante e una stanza soprastante si trova l’opera che una singola vista dello skyline può facilmente nascondere.",
+  "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing below the ruins.",
+      "mt_input": "Imagine standing below the ruins.",
+      "translation": "Immagina di essere sotto le rovine."
+    },
+    {
+      "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "translation": "I tuoi occhi viaggiano dalle aperture basse nel pendio verso le pareti vicino alla vetta."
+    },
+    {
+      "source": "To a visitor, the whole hill becomes one extraordinary object.",
+      "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+      "translation": "Per un visitatore, tutta la collina diventa un oggetto straordinario."
+    },
+    {
+      "source": "To someone living here, it would have been a sequence of smaller decisions.",
+      "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+      "translation": "Per qualcuno che vive qui, sarebbe stata una sequenza di decisioni più piccole."
+    },
+    {
+      "source": "Where do you carry water?",
+      "mt_input": "Where do you carry water?",
+      "translation": "Dove portate l'acqua?"
+    },
+    {
+      "source": "Where does food arrive?",
+      "mt_input": "Where does food arrive?",
+      "translation": "Dove arriva il cibo?"
+    },
+    {
+      "source": "Which passage gets you home before the light goes?",
+      "mt_input": "Which passage gets you home before the light goes?",
+      "translation": "Quale passaggio ti porta a casa prima che la luce si spenga?"
+    },
+    {
+      "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "translation": "L’altezza che rende la città memorabile rende anche ogni viaggio ordinario un compito."
+    },
+    {
+      "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "translation": "Immagina di raggiungere un ingresso con le mani occupate, poi di guardare verso la salita successiva."
+    },
+    {
+      "source": "A picture flattens those distances.",
+      "mt_input": "A picture flattens those distances.",
+      "translation": "Un’immagine appiattisce queste distanze."
+    },
+    {
+      "source": "Walking restores them.",
+      "mt_input": "Walking restores them.",
+      "translation": "Camminare li ripristina."
+    },
+    {
+      "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "translation": "Tra il fiume sottostante e una stanza soprastante si trova l’opera che una singola vista dello skyline può facilmente nascondere."
+    }
+  ]
+}

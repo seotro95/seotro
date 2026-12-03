@@ -1,0 +1,55 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Remarquez le bord où la peinture cède la place au plâtre endommagé ou à la surface nue. Un patch vivant ne signifie pas que toute l'image est restée inchangée. Une grotte a toujours une entrée, un plafond et un contact avec le monde extérieur. Imaginez que la lumière se déplace sur un bord écailleux sans que personne ne le touche. Le matériel qui porte l’image fait partie de l’histoire. La préservation d’une image nécessite de garder ce matériel en place, pas seulement de se souvenir de ce que l’image montrait autrefois. Regardez la frontière entre une ligne complète et un patch manquant. Une minuscule perte peut interrompre la connexion qui rendait autrefois toute la scène lisible.",
+  "source_sha256": "0f21ff9c0454c0b99fcd00696113a3fe754bb4d6a367b058e00e107a237612cf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "22b90f61d15808cfdb6a0180fe2178eb522db84984bab1580fb9becdcca56a05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "mt_input": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "translation": "Remarquez le bord où la peinture cède la place au plâtre endommagé ou à la surface nue."
+    },
+    {
+      "source": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "mt_input": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "translation": "Un patch vivant ne signifie pas que toute l'image est restée inchangée."
+    },
+    {
+      "source": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "mt_input": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "translation": "Une grotte a toujours une entrée, un plafond et un contact avec le monde extérieur."
+    },
+    {
+      "source": "Imagine light moving across a flaking edge without anyone touching it.",
+      "mt_input": "Imagine light moving across a flaking edge without anyone touching it.",
+      "translation": "Imaginez que la lumière se déplace sur un bord écailleux sans que personne ne le touche."
+    },
+    {
+      "source": "The material carrying the picture is part of the story.",
+      "mt_input": "The material carrying the picture is part of the story.",
+      "translation": "Le matériel qui porte l’image fait partie de l’histoire."
+    },
+    {
+      "source": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "mt_input": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "translation": "La préservation d’une image nécessite de garder ce matériel en place, pas seulement de se souvenir de ce que l’image montrait autrefois."
+    },
+    {
+      "source": "Watch the boundary between a complete line and a missing patch.",
+      "mt_input": "Watch the boundary between a complete line and a missing patch.",
+      "translation": "Regardez la frontière entre une ligne complète et un patch manquant."
+    },
+    {
+      "source": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "mt_input": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "translation": "Une minuscule perte peut interrompre la connexion qui rendait autrefois toute la scène lisible."
+    }
+  ]
+}

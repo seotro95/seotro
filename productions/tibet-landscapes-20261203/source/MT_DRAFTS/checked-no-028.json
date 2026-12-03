@@ -1,0 +1,40 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Ulike studier og tidsperioder gir ulike vurderinger av rollene til vær, klima, smeltevann og vannkraftvirksomhet. Det er derfor en blå innsjø ikke kan bevise et skjult nettverk av skyllende tunneler. Et slikt nettverk ville trenge sine egne bevis. Yamdroks kulturelle betydning fortjener også en plass ved siden av dens fysiske historie. Men nå forlater vi Tibet for nabolandet Nepal, hvor en annen utsatt klippe gir et like misvisende førsteinntrykk: dører som virker umulige å nå.",
+  "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "translation": "Ulike studier og tidsperioder gir ulike vurderinger av rollene til vær, klima, smeltevann og vannkraftvirksomhet."
+    },
+    {
+      "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "translation": "Det er derfor en blå innsjø ikke kan bevise et skjult nettverk av skyllende tunneler."
+    },
+    {
+      "source": "Such a network would need its own evidence.",
+      "mt_input": "Such a network would need its own evidence.",
+      "translation": "Et slikt nettverk ville trenge sine egne bevis."
+    },
+    {
+      "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "translation": "Yamdroks kulturelle betydning fortjener også en plass ved siden av dens fysiske historie."
+    },
+    {
+      "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "translation": "Men nå forlater vi Tibet for nabolandet Nepal, hvor en annen utsatt klippe gir et like misvisende førsteinntrykk: dører som virker umulige å nå."
+    }
+  ]
+}

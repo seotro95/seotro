@@ -1,0 +1,60 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Ein härteres Band kann weicheres Material darunter schützen. Der Abfluss sammelt sich in kleinen Kanälen, vergrößert sie und trennt Riffe, die einst zu einer zusammenhängenden Oberfläche gehörten. Stellen Sie sich Regen vor, der sich einen kahlen Hang hinunter bewegt. Die Route des nächsten Tropfens hängt teilweise von der Rille ab, die der letzte hinterlässt. Wiederholen Sie diesen Prozess durch wechselnde Jahreszeiten und die Oberfläche erwirbt Türme ohne einen Turmbauer. Die Form ist dramatisch. Der Mechanismus arbeitet eine kleine Entfernung auf einmal. Folgt einem gefallenen Korn in Richtung der Rinne unten. Das Material hat die Position geändert, so dass die restliche Kontur etwas anders aussieht.",
+  "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A harder band can shelter softer material below it.",
+      "mt_input": "A harder band can shelter softer material below it.",
+      "translation": "Ein härteres Band kann weicheres Material darunter schützen."
+    },
+    {
+      "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "translation": "Der Abfluss sammelt sich in kleinen Kanälen, vergrößert sie und trennt Riffe, die einst zu einer zusammenhängenden Oberfläche gehörten."
+    },
+    {
+      "source": "Picture rain moving down a bare slope.",
+      "mt_input": "Picture rain moving down a bare slope.",
+      "translation": "Stellen Sie sich Regen vor, der sich einen kahlen Hang hinunter bewegt."
+    },
+    {
+      "source": "The route of the next trickle depends partly on the groove left by the last one.",
+      "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+      "translation": "Die Route des nächsten Tropfens hängt teilweise von der Rille ab, die der letzte hinterlässt."
+    },
+    {
+      "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "translation": "Wiederholen Sie diesen Prozess durch wechselnde Jahreszeiten und die Oberfläche erwirbt Türme ohne einen Turmbauer."
+    },
+    {
+      "source": "The shape is dramatic.",
+      "mt_input": "The shape is dramatic.",
+      "translation": "Die Form ist dramatisch."
+    },
+    {
+      "source": "The mechanism works one small removal at a time.",
+      "mt_input": "The mechanism works one small removal at a time.",
+      "translation": "Der Mechanismus arbeitet eine kleine Entfernung auf einmal."
+    },
+    {
+      "source": "Follow a fallen grain toward the gully below.",
+      "mt_input": "Follow a fallen grain toward the gully below.",
+      "translation": "Folgt einem gefallenen Korn in Richtung der Rinne unten."
+    },
+    {
+      "source": "The material has changed position, leaving the remaining outline a little different.",
+      "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+      "translation": "Das Material hat die Position geändert, so dass die restliche Kontur etwas anders aussieht."
+    }
+  ]
+}

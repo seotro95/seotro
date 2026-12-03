@@ -1,0 +1,60 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Nyní si představte stejný svah během pracovního dne. Úzký průchod řídí, jak se lidé pohybují. Interiér nabízí úkryt před exponovaným svahem. Vyšší budova vypadá přes přístup. To jsou užitečné otázky pro architekturu, nikoli obnovené scény zahrnující pojmenované obyvatele. Sledujte jediný náklad z údolí směrem ke dveřím a zdánlivá nemožnost se promění v zvládnutelné akce. Město se stává systémem opakujících se cest, z nichž každá je závislá na té další. Zastavte se v zatáčce na cestě a podívejte se zpět. Krátký úsek za vámi je již skrytý svahem.",
+  "source_sha256": "7cd931f4cde0d3937fed5de358babef51e29d37cacb7488a91793c04aaebfb80",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "57e222a4510f3eba54157d7f5d7591201fb9b7e73707751318adb075fe799895",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now picture the same hillside through a working day.",
+      "mt_input": "Now picture the same hillside through a working day.",
+      "translation": "Nyní si představte stejný svah během pracovního dne."
+    },
+    {
+      "source": "A narrow passage controls how people move.",
+      "mt_input": "A narrow passage controls how people move.",
+      "translation": "Úzký průchod řídí, jak se lidé pohybují."
+    },
+    {
+      "source": "An interior offers shelter from the exposed slope.",
+      "mt_input": "An interior offers shelter from the exposed slope.",
+      "translation": "Interiér nabízí úkryt před exponovaným svahem."
+    },
+    {
+      "source": "A higher building looks across an approach.",
+      "mt_input": "A higher building looks across an approach.",
+      "translation": "Vyšší budova vypadá přes přístup."
+    },
+    {
+      "source": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "mt_input": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "translation": "To jsou užitečné otázky pro architekturu, nikoli obnovené scény zahrnující pojmenované obyvatele."
+    },
+    {
+      "source": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "mt_input": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "translation": "Sledujte jediný náklad z údolí směrem ke dveřím a zdánlivá nemožnost se promění v zvládnutelné akce."
+    },
+    {
+      "source": "The city becomes a system of repeated journeys, each depending on the next.",
+      "mt_input": "The city becomes a system of repeated journeys, each depending on the next.",
+      "translation": "Město se stává systémem opakujících se cest, z nichž každá je závislá na té další."
+    },
+    {
+      "source": "Stop at a turn in the path and look back.",
+      "mt_input": "Stop at a turn in the path and look back.",
+      "translation": "Zastavte se v zatáčce na cestě a podívejte se zpět."
+    },
+    {
+      "source": "A short stretch behind you is already hidden by the slope.",
+      "mt_input": "A short stretch behind you is already hidden by the slope.",
+      "translation": "Krátký úsek za vámi je již skrytý svahem."
+    }
+  ]
+}

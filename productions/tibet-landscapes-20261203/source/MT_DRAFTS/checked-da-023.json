@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Forestil dig at gå langs bunden af en ødelagt mur. Oversigten fortæller dig, at der stod noget her. Placeringen kan tyde på, hvordan det var relateret til en sti, en skråning eller en anden struktur. Men identiteten af dens beboere skal komme fra en længere kæde af beviser. En prøve skal tilhøre en meningsfuld sammenhæng. Et objekt skal registreres, hvor det blev fundet. Det stærkeste spor kan være lille nok til at forsvinde i et dramatisk luftfoto. Se nu tilbage langs væggen fra den modsatte retning. Den markante omrids forbliver, men dens forhold til jorden ændres. Det forhold er, hvor en sekvens af bygning og brug kan begynde at dukke op.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Forestil dig at gå langs bunden af en ødelagt mur."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "Oversigten fortæller dig, at der stod noget her."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "Placeringen kan tyde på, hvordan det var relateret til en sti, en skråning eller en anden struktur."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Men identiteten af dens beboere skal komme fra en længere kæde af beviser."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "En prøve skal tilhøre en meningsfuld sammenhæng."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Et objekt skal registreres, hvor det blev fundet."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "Det stærkeste spor kan være lille nok til at forsvinde i et dramatisk luftfoto."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Se nu tilbage langs væggen fra den modsatte retning."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "Den markante omrids forbliver, men dens forhold til jorden ændres."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "Det forhold er, hvor en sekvens af bygning og brug kan begynde at dukke op."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Różne badania i okresy czasu dają różne oceny roli pogody, klimatu, topnienia śniegu i działalności elektrowni wodnych. Dlatego też błękitne jezioro nie może być dowodem istnienia ukrytej sieci płuczących tuneli. Taka sieć potrzebowałaby własnych dowodów. Znaczenie kulturowe Yamdroku również zasługuje na miejsce obok jego fizycznej historii. Ale teraz opuszczamy Tybet i udajemy się do sąsiedniego Nepalu, gdzie kolejny odsłonięty klif sprawia równie mylące pierwsze wrażenie: drzwi, które wydają się niedostępne.",
+  "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "translation": "Różne badania i okresy czasu dają różne oceny roli pogody, klimatu, topnienia śniegu i działalności elektrowni wodnych."
+    },
+    {
+      "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "translation": "Dlatego też błękitne jezioro nie może być dowodem istnienia ukrytej sieci płuczących tuneli."
+    },
+    {
+      "source": "Such a network would need its own evidence.",
+      "mt_input": "Such a network would need its own evidence.",
+      "translation": "Taka sieć potrzebowałaby własnych dowodów."
+    },
+    {
+      "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "translation": "Znaczenie kulturowe Yamdroku również zasługuje na miejsce obok jego fizycznej historii."
+    },
+    {
+      "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "translation": "Ale teraz opuszczamy Tybet i udajemy się do sąsiedniego Nepalu, gdzie kolejny odsłonięty klif sprawia równie mylące pierwsze wrażenie: drzwi, które wydają się niedostępne."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Navnet Khyunglung fører oss mot den tidlige historien til det vestlige Tibet og kongedømmet kjent som Zhangzhung. Her må ruiner, senere tradisjoner og tidlige skriftlige referanser bringes inn i samme samtale. Den attraktive versjonen er enkel: pek på en klippe, kall den en tapt hovedstad, og la de tomme rommene forklare resten. Bevisene ber om en mer krevende reise. Hvilket nettsted identifiserer det gamle navnet egentlig?",
+  "source_sha256": "7cbbfff32e572821298e31810463b117d5aa6f96b0287f303af3b3887c7d0e5e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "00448d1c1cfb3bdaffeb6f6699165c12123af3e6e2a0eb1c9a14299557bba590",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+      "mt_input": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+      "translation": "Navnet Khyunglung fører oss mot den tidlige historien til det vestlige Tibet og kongedømmet kjent som Zhangzhung."
+    },
+    {
+      "source": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+      "mt_input": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+      "translation": "Her må ruiner, senere tradisjoner og tidlige skriftlige referanser bringes inn i samme samtale."
+    },
+    {
+      "source": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+      "mt_input": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+      "translation": "Den attraktive versjonen er enkel: pek på en klippe, kall den en tapt hovedstad, og la de tomme rommene forklare resten."
+    },
+    {
+      "source": "The evidence asks for a more demanding journey.",
+      "mt_input": "The evidence asks for a more demanding journey.",
+      "translation": "Bevisene ber om en mer krevende reise."
+    },
+    {
+      "source": "Which site does the old name actually identify?",
+      "mt_input": "Which site does the old name actually identify?",
+      "translation": "Hvilket nettsted identifiserer det gamle navnet egentlig?"
+    }
+  ]
+}

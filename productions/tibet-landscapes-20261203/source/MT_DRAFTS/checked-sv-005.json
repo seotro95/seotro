@@ -1,0 +1,45 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Titta på en vägg där jord, sten och en öppning möts. En kunglig huvudstad introduceras ofta genom sin högsta struktur, men dess överlevnad beror på saker som sällan dominerar ett fotografi. Förnödenheterna måste nå människorna. Människor måste nå varandra. Ett tempel behöver mer än en målad interiör; någon måste underhålla byggnaden runt det. Här börjar en övertygande berättelse med trafiken mellan platserna snarare än en spektakulär räkning av tomma kammare.",
+  "source_sha256": "7f56711cfbce8f6e30bfc935f89c9b7fd3187a8f95d8a0121f50c434bf81691f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e69f418ec34e168ffa83bc385278c66716abea27e5e071ed6c53ab1948565184",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look at a wall where earth, stone, and an opening meet.",
+      "mt_input": "Look at a wall where earth, stone, and an opening meet.",
+      "translation": "Titta på en vägg där jord, sten och en öppning möts."
+    },
+    {
+      "source": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "mt_input": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "translation": "En kunglig huvudstad introduceras ofta genom sin högsta struktur, men dess överlevnad beror på saker som sällan dominerar ett fotografi."
+    },
+    {
+      "source": "Supplies must reach people.",
+      "mt_input": "Supplies must reach people.",
+      "translation": "Förnödenheterna måste nå människorna."
+    },
+    {
+      "source": "People must reach one another.",
+      "mt_input": "People must reach one another.",
+      "translation": "Människor måste nå varandra."
+    },
+    {
+      "source": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "mt_input": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "translation": "Ett tempel behöver mer än en målad interiör; någon måste underhålla byggnaden runt det."
+    },
+    {
+      "source": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "mt_input": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "translation": "Här börjar en övertygande berättelse med trafiken mellan platserna snarare än en spektakulär räkning av tomma kammare."
+    }
+  ]
+}

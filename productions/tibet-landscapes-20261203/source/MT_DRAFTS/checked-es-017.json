@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "El Monte Kailash se eleva sobre el paisaje tibetano occidental con un perfil claramente reconocible. Para las tradiciones hindú, budista, jainista y bon, tiene un profundo significado religioso. Los visitantes a menudo preguntan quién llegó primero a la cumbre. Pero el movimiento más revelador tiene lugar alrededor de él. Los peregrinos siguen un circuito, comúnmente descrito como unos cincuenta y dos kilómetros. La montaña se convierte en el centro de una ruta cuyo significado no se mide por ganar el punto más alto.",
+  "source_sha256": "f307666c765b8e31abdbcd6668c85db1992f87008874df73f860bf0f8d44f2b0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d3b22c08f0a180fe18dfe869a98c5671bf3cedbbe5b6c9798b226d32cdc9e4b9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "mt_input": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "translation": "El Monte Kailash se eleva sobre el paisaje tibetano occidental con un perfil claramente reconocible."
+    },
+    {
+      "source": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "mt_input": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "translation": "Para las tradiciones hindú, budista, jainista y bon, tiene un profundo significado religioso."
+    },
+    {
+      "source": "Visitors often ask who reached the summit first.",
+      "mt_input": "Visitors often ask who reached the summit first.",
+      "translation": "Los visitantes a menudo preguntan quién llegó primero a la cumbre."
+    },
+    {
+      "source": "But the more revealing movement takes place around it.",
+      "mt_input": "But the more revealing movement takes place around it.",
+      "translation": "Pero el movimiento más revelador tiene lugar alrededor de él."
+    },
+    {
+      "source": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "mt_input": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "translation": "Los peregrinos siguen un circuito, comúnmente descrito como unos cincuenta y dos kilómetros."
+    },
+    {
+      "source": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "mt_input": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "translation": "La montaña se convierte en el centro de una ruta cuyo significado no se mide por ganar el punto más alto."
+    }
+  ]
+}

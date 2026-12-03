@@ -1,0 +1,60 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Ahora imagina la misma ladera durante un día de trabajo. Un pasaje estrecho controla cómo se mueve la gente. Un interior ofrece refugio de la pendiente expuesta. Un edificio más alto mira a través de un enfoque. Estas son preguntas útiles para hacer a la arquitectura, no escenas recuperadas que involucran a residentes nombrados. Sigue una sola carga desde el valle hacia una puerta y la aparente imposibilidad se convierte en acciones manejables. La ciudad se convierte en un sistema de viajes repetidos, cada uno dependiendo del siguiente. Deténgase en una curva del camino y mire hacia atrás. Un corto tramo detrás de usted ya está oculto por la pendiente.",
+  "source_sha256": "7cd931f4cde0d3937fed5de358babef51e29d37cacb7488a91793c04aaebfb80",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "57e222a4510f3eba54157d7f5d7591201fb9b7e73707751318adb075fe799895",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now picture the same hillside through a working day.",
+      "mt_input": "Now picture the same hillside through a working day.",
+      "translation": "Ahora imagina la misma ladera durante un día de trabajo."
+    },
+    {
+      "source": "A narrow passage controls how people move.",
+      "mt_input": "A narrow passage controls how people move.",
+      "translation": "Un pasaje estrecho controla cómo se mueve la gente."
+    },
+    {
+      "source": "An interior offers shelter from the exposed slope.",
+      "mt_input": "An interior offers shelter from the exposed slope.",
+      "translation": "Un interior ofrece refugio de la pendiente expuesta."
+    },
+    {
+      "source": "A higher building looks across an approach.",
+      "mt_input": "A higher building looks across an approach.",
+      "translation": "Un edificio más alto mira a través de un enfoque."
+    },
+    {
+      "source": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "mt_input": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "translation": "Estas son preguntas útiles para hacer a la arquitectura, no escenas recuperadas que involucran a residentes nombrados."
+    },
+    {
+      "source": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "mt_input": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "translation": "Sigue una sola carga desde el valle hacia una puerta y la aparente imposibilidad se convierte en acciones manejables."
+    },
+    {
+      "source": "The city becomes a system of repeated journeys, each depending on the next.",
+      "mt_input": "The city becomes a system of repeated journeys, each depending on the next.",
+      "translation": "La ciudad se convierte en un sistema de viajes repetidos, cada uno dependiendo del siguiente."
+    },
+    {
+      "source": "Stop at a turn in the path and look back.",
+      "mt_input": "Stop at a turn in the path and look back.",
+      "translation": "Deténgase en una curva del camino y mire hacia atrás."
+    },
+    {
+      "source": "A short stretch behind you is already hidden by the slope.",
+      "mt_input": "A short stretch behind you is already hidden by the slope.",
+      "translation": "Un corto tramo detrás de usted ya está oculto por la pendiente."
+    }
+  ]
+}

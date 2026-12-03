@@ -1,0 +1,45 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Följ nu vad vattnet lämnar efter sig. Upplöst material kommer från omgivande berg och bäckar, avdunstning och mineralprocesser påverkar sjöns kemi. Forskare har provtagit vatten och jämfört sjöar över hela detta avrinningsområde. De har också använt observationer och satellitbilder för att undersöka förändrad yta och nivå. Tänk dig att jämföra samma vik i bilder tagna med flera års mellanrum. En strandlinjeförskjutning blir en fråga om hela avrinningsområdet, inte bara den färg som först fångade ditt öga.",
+  "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now follow what water leaves behind.",
+      "mt_input": "Now follow what water leaves behind.",
+      "translation": "Följ nu vad vattnet lämnar efter sig."
+    },
+    {
+      "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "translation": "Upplöst material kommer från omgivande berg och bäckar, avdunstning och mineralprocesser påverkar sjöns kemi."
+    },
+    {
+      "source": "Researchers have sampled waters and compared lakes across this basin.",
+      "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+      "translation": "Forskare har provtagit vatten och jämfört sjöar över hela detta avrinningsområde."
+    },
+    {
+      "source": "They have also used observations and satellite records to investigate changing area and level.",
+      "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+      "translation": "De har också använt observationer och satellitbilder för att undersöka förändrad yta och nivå."
+    },
+    {
+      "source": "Imagine comparing the same bay in images taken years apart.",
+      "mt_input": "Imagine comparing the same bay in images taken years apart.",
+      "translation": "Tänk dig att jämföra samma vik i bilder tagna med flera års mellanrum."
+    },
+    {
+      "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "translation": "En strandlinjeförskjutning blir en fråga om hela avrinningsområdet, inte bara den färg som först fångade ditt öga."
+    }
+  ]
+}

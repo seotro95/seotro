@@ -1,0 +1,60 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Et hardere bånd kan beskytte mykere materiale under det. Avrenning samler seg i små kanaler, forstørrer dem og skiller rygger som en gang tilhørte en mer sammenhengende overflate. Forestill deg regn som beveger seg nedover en bar skråning. Ruten til neste drypp avhenger delvis av sporet etterlatt av den siste. Gjenta denne prosessen gjennom skiftende årstider og overflaten kjøper tårn uten en tårnbygger. Formen er dramatisk. Mekanismen fungerer en liten fjerning om gangen. Følg et fallt korn mot gulvet nedenfor. Materialet har endret posisjon, slik at den gjenværende konturen er litt annerledes.",
+  "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A harder band can shelter softer material below it.",
+      "mt_input": "A harder band can shelter softer material below it.",
+      "translation": "Et hardere bånd kan beskytte mykere materiale under det."
+    },
+    {
+      "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "translation": "Avrenning samler seg i små kanaler, forstørrer dem og skiller rygger som en gang tilhørte en mer sammenhengende overflate."
+    },
+    {
+      "source": "Picture rain moving down a bare slope.",
+      "mt_input": "Picture rain moving down a bare slope.",
+      "translation": "Forestill deg regn som beveger seg nedover en bar skråning."
+    },
+    {
+      "source": "The route of the next trickle depends partly on the groove left by the last one.",
+      "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+      "translation": "Ruten til neste drypp avhenger delvis av sporet etterlatt av den siste."
+    },
+    {
+      "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "translation": "Gjenta denne prosessen gjennom skiftende årstider og overflaten kjøper tårn uten en tårnbygger."
+    },
+    {
+      "source": "The shape is dramatic.",
+      "mt_input": "The shape is dramatic.",
+      "translation": "Formen er dramatisk."
+    },
+    {
+      "source": "The mechanism works one small removal at a time.",
+      "mt_input": "The mechanism works one small removal at a time.",
+      "translation": "Mekanismen fungerer en liten fjerning om gangen."
+    },
+    {
+      "source": "Follow a fallen grain toward the gully below.",
+      "mt_input": "Follow a fallen grain toward the gully below.",
+      "translation": "Følg et fallt korn mot gulvet nedenfor."
+    },
+    {
+      "source": "The material has changed position, leaving the remaining outline a little different.",
+      "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+      "translation": "Materialet har endret posisjon, slik at den gjenværende konturen er litt annerledes."
+    }
+  ]
+}

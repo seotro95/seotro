@@ -1,0 +1,60 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Uma faixa mais dura pode abrigar material mais macio abaixo dela. O escoamento se reúne em pequenos canais, aumentando-os e separando cordilheiras que antes pertenciam a uma superfície mais contínua. Imagine a chuva se movendo por uma encosta nua. A rota do próximo gotejamento depende em parte do sulco deixado pelo último. Repita esse processo através da mudança de estações e a superfície adquire torres sem um construtor de torres. A forma é dramática. O mecanismo funciona uma pequena remoção de cada vez. Siga um grão caído em direção à ravina abaixo. O material mudou de posição, deixando o contorno restante um pouco diferente.",
+  "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A harder band can shelter softer material below it.",
+      "mt_input": "A harder band can shelter softer material below it.",
+      "translation": "Uma faixa mais dura pode abrigar material mais macio abaixo dela."
+    },
+    {
+      "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "translation": "O escoamento se reúne em pequenos canais, aumentando-os e separando cordilheiras que antes pertenciam a uma superfície mais contínua."
+    },
+    {
+      "source": "Picture rain moving down a bare slope.",
+      "mt_input": "Picture rain moving down a bare slope.",
+      "translation": "Imagine a chuva se movendo por uma encosta nua."
+    },
+    {
+      "source": "The route of the next trickle depends partly on the groove left by the last one.",
+      "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+      "translation": "A rota do próximo gotejamento depende em parte do sulco deixado pelo último."
+    },
+    {
+      "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "translation": "Repita esse processo através da mudança de estações e a superfície adquire torres sem um construtor de torres."
+    },
+    {
+      "source": "The shape is dramatic.",
+      "mt_input": "The shape is dramatic.",
+      "translation": "A forma é dramática."
+    },
+    {
+      "source": "The mechanism works one small removal at a time.",
+      "mt_input": "The mechanism works one small removal at a time.",
+      "translation": "O mecanismo funciona uma pequena remoção de cada vez."
+    },
+    {
+      "source": "Follow a fallen grain toward the gully below.",
+      "mt_input": "Follow a fallen grain toward the gully below.",
+      "translation": "Siga um grão caído em direção à ravina abaixo."
+    },
+    {
+      "source": "The material has changed position, leaving the remaining outline a little different.",
+      "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+      "translation": "O material mudou de posição, deixando o contorno restante um pouco diferente."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "La recherche a considéré plus d'un candidat dans la région supérieure du Sutlej, y compris les ruines près du village de Khyunglung et le site de Khardong plus loin en amont. Les premiers documents établissent l'importance d'une puissance tibétaine à l'ouest, mais ne fournissent pas d'emplacement moderne direct pour son siège politique. Imaginez deux endroits sur un paysage plutôt que deux étiquettes sur une carte finie. Chacun doit être examiné à travers ses bâtiments, ses dépôts, sa chronologie et sa relation avec les routes environnantes.",
+  "source_sha256": "22b4c330d33854ca52aee0ed991acf3d4a86d4295bdb2a03ba99ee2977e13dea",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "36b4653e15797739b802adc4c53e453b4f8a9bd70b35db238f181a424fdd8ae8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+      "mt_input": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+      "translation": "La recherche a considéré plus d'un candidat dans la région supérieure du Sutlej, y compris les ruines près du village de Khyunglung et le site de Khardong plus loin en amont."
+    },
+    {
+      "source": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+      "mt_input": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+      "translation": "Les premiers documents établissent l'importance d'une puissance tibétaine à l'ouest, mais ne fournissent pas d'emplacement moderne direct pour son siège politique."
+    },
+    {
+      "source": "Picture two places on a landscape rather than two labels on a finished map.",
+      "mt_input": "Picture two places on a landscape rather than two labels on a finished map.",
+      "translation": "Imaginez deux endroits sur un paysage plutôt que deux étiquettes sur une carte finie."
+    },
+    {
+      "source": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+      "mt_input": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+      "translation": "Chacun doit être examiné à travers ses bâtiments, ses dépôts, sa chronologie et sa relation avec les routes environnantes."
+    }
+  ]
+}

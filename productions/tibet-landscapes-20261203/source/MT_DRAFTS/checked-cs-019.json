@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Nyní zvětšete mapu. Větší oblast Kailaš a Manasarovar je spojena s prameny hlavních asijských říčních systémů, včetně Indu, Sutledže, Karnali a Jarlung Tsangpo. Jedná se o samostatné odvodňovací oblasti. Čtyři velké řeky nevytékají ze čtyř stejných ústí na vrcholu. Představte si malé potoky, které začínají na různých stranách rozsáhlé hornaté oblasti a pak shromažďují vodu daleko za ní. Náboženská geografie hory a fyzická geografie regionu se setkávají, aniž by se staly jednou mapou.",
+  "source_sha256": "dc6e56e96f8bb719b0ce8d9eaef03f94c77c7bd7cee321f62f70ce1c17f98de2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5f71995f327a51bf7c676a8abf8eb0adad78b9e690d3a1d2e9250bbe40bde2bc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now widen the map.",
+      "mt_input": "Now widen the map.",
+      "translation": "Nyní zvětšete mapu."
+    },
+    {
+      "source": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+      "mt_input": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+      "translation": "Větší oblast Kailaš a Manasarovar je spojena s prameny hlavních asijských říčních systémů, včetně Indu, Sutledže, Karnali a Jarlung Tsangpo."
+    },
+    {
+      "source": "These are separate drainage areas.",
+      "mt_input": "These are separate drainage areas.",
+      "translation": "Jedná se o samostatné odvodňovací oblasti."
+    },
+    {
+      "source": "Four great rivers do not pour from four identical outlets on the summit.",
+      "mt_input": "Four great rivers do not pour from four identical outlets on the summit.",
+      "translation": "Čtyři velké řeky nevytékají ze čtyř stejných ústí na vrcholu."
+    },
+    {
+      "source": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+      "mt_input": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+      "translation": "Představte si malé potoky, které začínají na různých stranách rozsáhlé hornaté oblasti a pak shromažďují vodu daleko za ní."
+    },
+    {
+      "source": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+      "mt_input": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+      "translation": "Náboženská geografie hory a fyzická geografie regionu se setkávají, aniž by se staly jednou mapou."
+    }
+  ]
+}

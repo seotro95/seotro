@@ -1,0 +1,45 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Die volgorde is een geologische verklaring, niet een nauwkeurige reconstructie van iedere pijler of iedere erosie-episode. Een torenvorm alleen kan een landvorm niet dateren of een oud gebouw identificeren. Bij Tsaparang staan authentieke architectuur en geërodeerd sediment dicht bij elkaar, dus het onderscheid is belangrijk. De natuur maakte het materiaal en veel van het reliëf. Mensen hebben het aangepast. Maar een ander deel van die aanpassing was ontworpen om pas te worden gezien nadat je de duisternis bent binnengegaan.",
+  "source_sha256": "5dfbfd2230353ce454d674f6f57c841f6c6edc962e70e0b67fce927b15bf8f75",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6bdc7aa27944972e0ce7ca4f0ed65e634f7f9cd57f85e80fab73bbd5c418137b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+      "mt_input": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+      "translation": "Die volgorde is een geologische verklaring, niet een nauwkeurige reconstructie van iedere pijler of iedere erosie-episode."
+    },
+    {
+      "source": "A tower shape alone cannot date a landform or identify an ancient building.",
+      "mt_input": "A tower shape alone cannot date a landform or identify an ancient building.",
+      "translation": "Een torenvorm alleen kan een landvorm niet dateren of een oud gebouw identificeren."
+    },
+    {
+      "source": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+      "mt_input": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+      "translation": "Bij Tsaparang staan authentieke architectuur en geërodeerd sediment dicht bij elkaar, dus het onderscheid is belangrijk."
+    },
+    {
+      "source": "Nature made the material and much of the relief.",
+      "mt_input": "Nature made the material and much of the relief.",
+      "translation": "De natuur maakte het materiaal en veel van het reliëf."
+    },
+    {
+      "source": "People adapted it.",
+      "mt_input": "People adapted it.",
+      "translation": "Mensen hebben het aangepast."
+    },
+    {
+      "source": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+      "mt_input": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+      "translation": "Maar een ander deel van die aanpassing was ontworpen om pas te worden gezien nadat je de duisternis bent binnengegaan."
+    }
+  ]
+}

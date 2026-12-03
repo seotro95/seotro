@@ -1,0 +1,45 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Stel je voor dat je pauzeert bij een ingang terwijl je ogen zich aanpassen. Eerst een grens, dan een figuur, dan de relatie tussen aangrenzende scènes. Je beweegt je hoofd in plaats van het schilderij. De ruimte stuurt de ontmoeting aan. Kunsthistorici vergelijken deze afbeeldingen met andere boeddhistische werken en met teksten om hun onderwerpen en verbanden te begrijpen. Een gezicht, een kledingstuk of de opstelling van een scène kan een aanwijzing worden voor relaties die zich voorbij deze specifieke klif uitstrekken.",
+  "source_sha256": "651e4eb29ac1b8bab50bd3e726a0536a75cf1f768feccbeb0838cefc30c47350",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ed9941d728e17387c8cde0817dda7cd9bd23d17301c872f783a5ca7abb5ee6aa",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine pausing at an entrance while your eyes adjust.",
+      "mt_input": "Imagine pausing at an entrance while your eyes adjust.",
+      "translation": "Stel je voor dat je pauzeert bij een ingang terwijl je ogen zich aanpassen."
+    },
+    {
+      "source": "A border emerges first, then a figure, then the relationship between neighboring scenes.",
+      "mt_input": "A border emerges first, then a figure, then the relationship between neighboring scenes.",
+      "translation": "Eerst een grens, dan een figuur, dan de relatie tussen aangrenzende scènes."
+    },
+    {
+      "source": "You move your head rather than the painting.",
+      "mt_input": "You move your head rather than the painting.",
+      "translation": "Je beweegt je hoofd in plaats van het schilderij."
+    },
+    {
+      "source": "The room directs the encounter.",
+      "mt_input": "The room directs the encounter.",
+      "translation": "De ruimte stuurt de ontmoeting aan."
+    },
+    {
+      "source": "Art historians compare these images with other Buddhist works and with texts to understand their subjects and connections.",
+      "mt_input": "Art historians compare these images with other Buddhist works and with texts to understand their subjects and connections.",
+      "translation": "Kunsthistorici vergelijken deze afbeeldingen met andere boeddhistische werken en met teksten om hun onderwerpen en verbanden te begrijpen."
+    },
+    {
+      "source": "A face, a garment, or the arrangement of a scene can become a clue to relationships extending beyond this particular cliff.",
+      "mt_input": "A face, a garment, or the arrangement of a scene can become a clue to relationships extending beyond this particular cliff.",
+      "translation": "Een gezicht, een kledingstuk of de opstelling van een scène kan een aanwijzing worden voor relaties die zich voorbij deze specifieke klif uitstrekken."
+    }
+  ]
+}

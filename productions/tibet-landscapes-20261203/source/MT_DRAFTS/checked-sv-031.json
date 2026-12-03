@@ -1,0 +1,60 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Bild närmar sig en av dessa platser innan förlusten. En entré hör till en sekvens av rörelser mellan utsidan och insidan. Människor tar in saker, bär ut saker och återvänder. En passage som förbinder kammare förändrar vad som kan göras utan att gå tillbaka på den exponerade ytan. Dessa är sätt att tänka genom tillgång, inte en enda återvunnet plan för alla Mustang grottor. Klippan kan bevara rummen tydligare än de bräckliga strukturer som en gång förband dem. En mörk öppning lockar ögat. Följ det tomma utrymmet strax utanför den också. Det som saknas kan en gång ha burit hela tillvägagångssättet.",
+  "source_sha256": "e2efdaa0261e6c324911f199c98234d7d411d9659f3bad1ece75adc360517ecc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4d158b693a573d84f440de78c0364577a355d1a19977903119dfdfb9cb82c20b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Picture approaching one of these places before that loss.",
+      "mt_input": "Picture approaching one of these places before that loss.",
+      "translation": "Bild närmar sig en av dessa platser innan förlusten."
+    },
+    {
+      "source": "An entrance belongs to a sequence of movements between outside and inside.",
+      "mt_input": "An entrance belongs to a sequence of movements between outside and inside.",
+      "translation": "En entré hör till en sekvens av rörelser mellan utsidan och insidan."
+    },
+    {
+      "source": "People bring things in, carry things out, and return.",
+      "mt_input": "People bring things in, carry things out, and return.",
+      "translation": "Människor tar in saker, bär ut saker och återvänder."
+    },
+    {
+      "source": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+      "mt_input": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+      "translation": "En passage som förbinder kammare förändrar vad som kan göras utan att gå tillbaka på den exponerade ytan."
+    },
+    {
+      "source": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+      "mt_input": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+      "translation": "Dessa är sätt att tänka genom tillgång, inte en enda återvunnet plan för alla Mustang grottor."
+    },
+    {
+      "source": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+      "mt_input": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+      "translation": "Klippan kan bevara rummen tydligare än de bräckliga strukturer som en gång förband dem."
+    },
+    {
+      "source": "A dark opening attracts your eye.",
+      "mt_input": "A dark opening attracts your eye.",
+      "translation": "En mörk öppning lockar ögat."
+    },
+    {
+      "source": "Follow the empty space just outside it as well.",
+      "mt_input": "Follow the empty space just outside it as well.",
+      "translation": "Följ det tomma utrymmet strax utanför den också."
+    },
+    {
+      "source": "What is absent may once have carried the entire approach.",
+      "mt_input": "What is absent may once have carried the entire approach.",
+      "translation": "Det som saknas kan en gång ha burit hela tillvägagångssättet."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "De berg Kailash verheft zich boven het westelijke Tibetaanse landschap met een scherp herkenbaar profiel. Voor Hindoeïstische, Boeddhistische, Jain, en Bon tradities, draagt het diepe religieuze betekenis. Bezoekers vragen zich vaak af wie als eerste de top heeft bereikt. Maar de meer onthullende beweging vindt er omheen plaats. Pelgrims volgen een circuit, meestal beschreven als ongeveer tweeënvijftig kilometer. De berg wordt het middelpunt van een route waarvan de betekenis niet wordt gemeten aan het bereiken van het hoogste punt.",
+  "source_sha256": "f307666c765b8e31abdbcd6668c85db1992f87008874df73f860bf0f8d44f2b0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d3b22c08f0a180fe18dfe869a98c5671bf3cedbbe5b6c9798b226d32cdc9e4b9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "mt_input": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "translation": "De berg Kailash verheft zich boven het westelijke Tibetaanse landschap met een scherp herkenbaar profiel."
+    },
+    {
+      "source": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "mt_input": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "translation": "Voor Hindoeïstische, Boeddhistische, Jain, en Bon tradities, draagt het diepe religieuze betekenis."
+    },
+    {
+      "source": "Visitors often ask who reached the summit first.",
+      "mt_input": "Visitors often ask who reached the summit first.",
+      "translation": "Bezoekers vragen zich vaak af wie als eerste de top heeft bereikt."
+    },
+    {
+      "source": "But the more revealing movement takes place around it.",
+      "mt_input": "But the more revealing movement takes place around it.",
+      "translation": "Maar de meer onthullende beweging vindt er omheen plaats."
+    },
+    {
+      "source": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "mt_input": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "translation": "Pelgrims volgen een circuit, meestal beschreven als ongeveer tweeënvijftig kilometer."
+    },
+    {
+      "source": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "mt_input": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "translation": "De berg wordt het middelpunt van een route waarvan de betekenis niet wordt gemeten aan het bereiken van het hoogste punt."
+    }
+  ]
+}

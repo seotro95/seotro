@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "खंडहरों के नीचे खड़े होने की कल्पना करें। इसकी दीवारों के निकट के भागों में कम गहराई के छिद्रों से पानी निकलता है। इसकी एक विशेषता यह है कि यह पूरी तरह से एक पहाड़ी क्षेत्र है। यहाँ रहने वाले किसी के लिए, यह छोटे निर्णयों की एक श्रृंखला थी। तुम पानी कहाँ ले जा रहे हो? भोजन कहाँ पहुँचता है? कौन सा रास्ता तुम्हें घर ले जाता है रोशनी जाने से पहले? इस शहर को यादगार बनाने वाली ऊँचाई भी हर सामान्य यात्रा को एक कार्य बनाती है। अपने हाथों को ऊपर की ओर उठाते हुए, अपने पैरों को आगे की ओर उठाते हुए, अपने हाथों को आगे की ओर उठाते हुए। इस प्रकार की दूरियाँ दूरदर्शी द्वारा मापी जाती हैं। चलना उन्हें पुनर्स्थापित करता है. नीचे नदी और ऊपर एक कमरे के बीच काम है कि एक एकल दृश्य क्षितिज आसानी से छिपा सकता है।",
+  "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing below the ruins.",
+      "mt_input": "Imagine standing below the ruins.",
+      "translation": "खंडहरों के नीचे खड़े होने की कल्पना करें।"
+    },
+    {
+      "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "translation": "इसकी दीवारों के निकट के भागों में कम गहराई के छिद्रों से पानी निकलता है।"
+    },
+    {
+      "source": "To a visitor, the whole hill becomes one extraordinary object.",
+      "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+      "translation": "इसकी एक विशेषता यह है कि यह पूरी तरह से एक पहाड़ी क्षेत्र है।"
+    },
+    {
+      "source": "To someone living here, it would have been a sequence of smaller decisions.",
+      "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+      "translation": "यहाँ रहने वाले किसी के लिए, यह छोटे निर्णयों की एक श्रृंखला थी।"
+    },
+    {
+      "source": "Where do you carry water?",
+      "mt_input": "Where do you carry water?",
+      "translation": "तुम पानी कहाँ ले जा रहे हो?"
+    },
+    {
+      "source": "Where does food arrive?",
+      "mt_input": "Where does food arrive?",
+      "translation": "भोजन कहाँ पहुँचता है?"
+    },
+    {
+      "source": "Which passage gets you home before the light goes?",
+      "mt_input": "Which passage gets you home before the light goes?",
+      "translation": "कौन सा रास्ता तुम्हें घर ले जाता है रोशनी जाने से पहले?"
+    },
+    {
+      "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "translation": "इस शहर को यादगार बनाने वाली ऊँचाई भी हर सामान्य यात्रा को एक कार्य बनाती है।"
+    },
+    {
+      "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "translation": "अपने हाथों को ऊपर की ओर उठाते हुए, अपने पैरों को आगे की ओर उठाते हुए, अपने हाथों को आगे की ओर उठाते हुए।"
+    },
+    {
+      "source": "A picture flattens those distances.",
+      "mt_input": "A picture flattens those distances.",
+      "translation": "इस प्रकार की दूरियाँ दूरदर्शी द्वारा मापी जाती हैं।"
+    },
+    {
+      "source": "Walking restores them.",
+      "mt_input": "Walking restores them.",
+      "translation": "चलना उन्हें पुनर्स्थापित करता है."
+    },
+    {
+      "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "translation": "नीचे नदी और ऊपर एक कमरे के बीच काम है कि एक एकल दृश्य क्षितिज आसानी से छिपा सकता है।"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "विभिन्न अध्ययनों और समय अवधियों ने मौसम, जलवायु, पिघलते पानी और जलविद्युत संचालन की भूमिकाओं का अलग-अलग मूल्यांकन किया है। इस कारण एक नीली झील एक छिपी हुई सुरंगों के नेटवर्क को साबित नहीं कर सकती है। इस तरह के एक नेटवर्क को अपने स्वयं के सबूत की आवश्यकता होगी। जैन धर्म के अनुयायियों के लिए भी इसका ऐतिहासिक महत्व है। लेकिन अब हम तिब्बत को छोड़कर पड़ोसी नेपाल जा रहे हैं, जहां एक और उजागर चट्टान एक समान रूप से भ्रमित पहली छाप रखती है: दरवाजे जो पहुंचना असंभव लगते हैं।",
+  "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "translation": "विभिन्न अध्ययनों और समय अवधियों ने मौसम, जलवायु, पिघलते पानी और जलविद्युत संचालन की भूमिकाओं का अलग-अलग मूल्यांकन किया है।"
+    },
+    {
+      "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "translation": "इस कारण एक नीली झील एक छिपी हुई सुरंगों के नेटवर्क को साबित नहीं कर सकती है।"
+    },
+    {
+      "source": "Such a network would need its own evidence.",
+      "mt_input": "Such a network would need its own evidence.",
+      "translation": "इस तरह के एक नेटवर्क को अपने स्वयं के सबूत की आवश्यकता होगी।"
+    },
+    {
+      "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "translation": "जैन धर्म के अनुयायियों के लिए भी इसका ऐतिहासिक महत्व है।"
+    },
+    {
+      "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "translation": "लेकिन अब हम तिब्बत को छोड़कर पड़ोसी नेपाल जा रहे हैं, जहां एक और उजागर चट्टान एक समान रूप से भ्रमित पहली छाप रखती है: दरवाजे जो पहुंचना असंभव लगते हैं।"
+    }
+  ]
+}

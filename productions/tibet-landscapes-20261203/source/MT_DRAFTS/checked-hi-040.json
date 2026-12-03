@@ -1,0 +1,40 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "सात परिदृश्यों ने हमें एक स्पष्ट जवाब दिया है: लोग आंदोलन, निर्माण, कला और विश्वास के माध्यम से मांग वाली जगहों को अनुकूलित करते रहे, जबकि प्राकृतिक प्रक्रियाएं उनके आसपास की भूमि को बदलती रहीं। महत्वपूर्ण विवरण अनसुलझे रहते हैं और संरक्षण यह निर्धारित करता है कि कौन से सुराग अभी भी जांचे जा सकते हैं। यह अगली खोज के लिए इंतजार करने के लायक बनाता है बिना हर चोटी के पीछे एक रहस्य का आविष्कार. यह शहर के मध्य भाग में स्थित है, जहाँ से सड़क मार्ग द्वारा आसानी से पहुँचा जा सकता है। क्या हुआ Tsaparang के अंतिम निवासियों के कमरे में?",
+  "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "translation": "सात परिदृश्यों ने हमें एक स्पष्ट जवाब दिया है: लोग आंदोलन, निर्माण, कला और विश्वास के माध्यम से मांग वाली जगहों को अनुकूलित करते रहे, जबकि प्राकृतिक प्रक्रियाएं उनके आसपास की भूमि को बदलती रहीं।"
+    },
+    {
+      "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "translation": "महत्वपूर्ण विवरण अनसुलझे रहते हैं और संरक्षण यह निर्धारित करता है कि कौन से सुराग अभी भी जांचे जा सकते हैं।"
+    },
+    {
+      "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "translation": "यह अगली खोज के लिए इंतजार करने के लायक बनाता है बिना हर चोटी के पीछे एक रहस्य का आविष्कार."
+    },
+    {
+      "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "translation": "यह शहर के मध्य भाग में स्थित है, जहाँ से सड़क मार्ग द्वारा आसानी से पहुँचा जा सकता है।"
+    },
+    {
+      "source": "What happened in the last inhabited rooms of Tsaparang?",
+      "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+      "translation": "क्या हुआ Tsaparang के अंतिम निवासियों के कमरे में?"
+    }
+  ]
+}

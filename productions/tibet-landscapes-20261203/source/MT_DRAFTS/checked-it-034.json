@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Alcune camere erano associate alla sepoltura. Altri conservano arte buddista o testimonianze di diverse attività. Tali usi appartengono a contesti e periodi particolari. Immaginate una camera vuota prima di qualsiasi moderna rimozione di materiale. La posizione di un oggetto, la superficie sottostante e la sua relazione con altri reperti possono essere importanti quanto l'oggetto stesso. Un bellissimo oggetto isolato invita una storia. Un gruppo registrato di reperti consente di testare insieme diverse parti di quella storia.",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "Alcune camere erano associate alla sepoltura."
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "Altri conservano arte buddista o testimonianze di diverse attività."
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "Tali usi appartengono a contesti e periodi particolari."
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "Immaginate una camera vuota prima di qualsiasi moderna rimozione di materiale."
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "La posizione di un oggetto, la superficie sottostante e la sua relazione con altri reperti possono essere importanti quanto l'oggetto stesso."
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "Un bellissimo oggetto isolato invita una storia."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "Un gruppo registrato di reperti consente di testare insieme diverse parti di quella storia."
+    }
+  ]
+}

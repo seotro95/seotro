@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Stel je voor dat je onder de ruïnes staat. Je ogen reizen van openingen laag in de helling naar muren in de buurt van de top. Voor een bezoeker wordt de hele heuvel één bijzonder object. Voor iemand die hier woont, zou het een reeks kleinere beslissingen zijn geweest. Waar draag je water naartoe? Waar komt het eten aan? Welke doorgang brengt je naar huis voordat het licht uitgaat? De hoogte die de stad onvergetelijk maakt, maakt ook elke gewone reis tot een taak. Stel je voor dat je een ingang bereikt met je handen bezig, en dan naar de volgende klim kijkt. Een foto maakt die afstanden plat. Wandelen herstelt ze. Tussen de rivier beneden en een kamer erboven ligt het werk dat een enkel zicht op de skyline gemakkelijk kan verbergen.",
+  "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing below the ruins.",
+      "mt_input": "Imagine standing below the ruins.",
+      "translation": "Stel je voor dat je onder de ruïnes staat."
+    },
+    {
+      "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "translation": "Je ogen reizen van openingen laag in de helling naar muren in de buurt van de top."
+    },
+    {
+      "source": "To a visitor, the whole hill becomes one extraordinary object.",
+      "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+      "translation": "Voor een bezoeker wordt de hele heuvel één bijzonder object."
+    },
+    {
+      "source": "To someone living here, it would have been a sequence of smaller decisions.",
+      "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+      "translation": "Voor iemand die hier woont, zou het een reeks kleinere beslissingen zijn geweest."
+    },
+    {
+      "source": "Where do you carry water?",
+      "mt_input": "Where do you carry water?",
+      "translation": "Waar draag je water naartoe?"
+    },
+    {
+      "source": "Where does food arrive?",
+      "mt_input": "Where does food arrive?",
+      "translation": "Waar komt het eten aan?"
+    },
+    {
+      "source": "Which passage gets you home before the light goes?",
+      "mt_input": "Which passage gets you home before the light goes?",
+      "translation": "Welke doorgang brengt je naar huis voordat het licht uitgaat?"
+    },
+    {
+      "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "translation": "De hoogte die de stad onvergetelijk maakt, maakt ook elke gewone reis tot een taak."
+    },
+    {
+      "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "translation": "Stel je voor dat je een ingang bereikt met je handen bezig, en dan naar de volgende klim kijkt."
+    },
+    {
+      "source": "A picture flattens those distances.",
+      "mt_input": "A picture flattens those distances.",
+      "translation": "Een foto maakt die afstanden plat."
+    },
+    {
+      "source": "Walking restores them.",
+      "mt_input": "Walking restores them.",
+      "translation": "Wandelen herstelt ze."
+    },
+    {
+      "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "translation": "Tussen de rivier beneden en een kamer erboven ligt het werk dat een enkel zicht op de skyline gemakkelijk kan verbergen."
+    }
+  ]
+}

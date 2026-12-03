@@ -1,0 +1,60 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Imagínese acercándose a uno de estos lugares antes de esa pérdida. Una entrada pertenece a una secuencia de movimientos entre el exterior y el interior. La gente trae cosas, lleva cosas y regresa. Un pasaje que conecta las cámaras cambia lo que se puede hacer sin volver a la cara expuesta. Estas son formas de pensar a través del acceso, no un solo plan recuperado para todas las cuevas Mustang. El acantilado puede preservar las habitaciones más claramente que las frágiles estructuras que una vez las conectaron. Una abertura oscura atrae tu atención. Sigue el espacio vacío justo fuera de él también. Lo que está ausente puede haber llevado una vez todo el enfoque.",
+  "source_sha256": "e2efdaa0261e6c324911f199c98234d7d411d9659f3bad1ece75adc360517ecc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4d158b693a573d84f440de78c0364577a355d1a19977903119dfdfb9cb82c20b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Picture approaching one of these places before that loss.",
+      "mt_input": "Picture approaching one of these places before that loss.",
+      "translation": "Imagínese acercándose a uno de estos lugares antes de esa pérdida."
+    },
+    {
+      "source": "An entrance belongs to a sequence of movements between outside and inside.",
+      "mt_input": "An entrance belongs to a sequence of movements between outside and inside.",
+      "translation": "Una entrada pertenece a una secuencia de movimientos entre el exterior y el interior."
+    },
+    {
+      "source": "People bring things in, carry things out, and return.",
+      "mt_input": "People bring things in, carry things out, and return.",
+      "translation": "La gente trae cosas, lleva cosas y regresa."
+    },
+    {
+      "source": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+      "mt_input": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+      "translation": "Un pasaje que conecta las cámaras cambia lo que se puede hacer sin volver a la cara expuesta."
+    },
+    {
+      "source": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+      "mt_input": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+      "translation": "Estas son formas de pensar a través del acceso, no un solo plan recuperado para todas las cuevas Mustang."
+    },
+    {
+      "source": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+      "mt_input": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+      "translation": "El acantilado puede preservar las habitaciones más claramente que las frágiles estructuras que una vez las conectaron."
+    },
+    {
+      "source": "A dark opening attracts your eye.",
+      "mt_input": "A dark opening attracts your eye.",
+      "translation": "Una abertura oscura atrae tu atención."
+    },
+    {
+      "source": "Follow the empty space just outside it as well.",
+      "mt_input": "Follow the empty space just outside it as well.",
+      "translation": "Sigue el espacio vacío justo fuera de él también."
+    },
+    {
+      "source": "What is absent may once have carried the entire approach.",
+      "mt_input": "What is absent may once have carried the entire approach.",
+      "translation": "Lo que está ausente puede haber llevado una vez todo el enfoque."
+    }
+  ]
+}

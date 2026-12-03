@@ -1,0 +1,45 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Une porte abandonnée ne peut pas nous dire la date du départ définitif. Une conquête n'explique pas non plus tous les changements ultérieurs sur le site. Nous devons séparer l'histoire du royaume des histoires de pièces particulières. Ces questions nécessitent des preuves différentes. Au lieu de vous demander pourquoi une civilisation entière a disparu sans laisser de trace, approchez-vous du bâtiment qui a survécu. Que faudrait-il pour que cette montagne fonctionne comme une ville?",
+  "source_sha256": "f183c1646cf0a41dc14e88ef8282aa1f169bf386f2e394ad489cc102430bbe60",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "daf926e1a5f2488bc7578b17165f41c6467981ea15fdd38cc9ce0b9dbe6d8007",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An abandoned doorway cannot tell us the date of the final departure.",
+      "mt_input": "An abandoned doorway cannot tell us the date of the final departure.",
+      "translation": "Une porte abandonnée ne peut pas nous dire la date du départ définitif."
+    },
+    {
+      "source": "Nor does a conquest explain every later change across the site.",
+      "mt_input": "Nor does a conquest explain every later change across the site.",
+      "translation": "Une conquête n'explique pas non plus tous les changements ultérieurs sur le site."
+    },
+    {
+      "source": "We have to separate the history of the kingdom from the histories of particular rooms.",
+      "mt_input": "We have to separate the history of the kingdom from the histories of particular rooms.",
+      "translation": "Nous devons séparer l'histoire du royaume des histoires de pièces particulières."
+    },
+    {
+      "source": "Those questions need different evidence.",
+      "mt_input": "Those questions need different evidence.",
+      "translation": "Ces questions nécessitent des preuves différentes."
+    },
+    {
+      "source": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+      "mt_input": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+      "translation": "Au lieu de vous demander pourquoi une civilisation entière a disparu sans laisser de trace, approchez-vous du bâtiment qui a survécu."
+    },
+    {
+      "source": "What would it take to make this mountain work as a city?",
+      "mt_input": "What would it take to make this mountain work as a city?",
+      "translation": "Que faudrait-il pour que cette montagne fonctionne comme une ville?"
+    }
+  ]
+}

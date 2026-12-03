@@ -1,0 +1,50 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "I Upper Mustang, åpninger punkterer høye klippesider over Kali Gandaki dalen. Denne delen av reisen er i Nepal, innenfor et bredere Himalaya-landskap av historiske forbindelser. Noen åpninger fører til menneskeskapte huler. Ser opp nedenfra, er det umiddelbare spørsmålet praktisk. Hvordan kom noen seg dit? En moderne klatrer som stiger ned på et tau gir et svar for i dag. Det viser oss ikke automatisk ruten som ble brukt for århundrer siden.",
+  "source_sha256": "36e0558b9976bd7ad73e3c90b32d7f7cfd6cfe4dc58e352801277a7d9d49e88e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f7994de697efec5a0cc967b93d020dc7387ef0dae79dc99855fb1ee4f3c25363",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+      "mt_input": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+      "translation": "I Upper Mustang, åpninger punkterer høye klippesider over Kali Gandaki dalen."
+    },
+    {
+      "source": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+      "mt_input": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+      "translation": "Denne delen av reisen er i Nepal, innenfor et bredere Himalaya-landskap av historiske forbindelser."
+    },
+    {
+      "source": "Some openings lead to human made cave spaces.",
+      "mt_input": "Some openings lead to human made cave spaces.",
+      "translation": "Noen åpninger fører til menneskeskapte huler."
+    },
+    {
+      "source": "Looking up from below, the immediate question is practical.",
+      "mt_input": "Looking up from below, the immediate question is practical.",
+      "translation": "Ser opp nedenfra, er det umiddelbare spørsmålet praktisk."
+    },
+    {
+      "source": "How did anyone get there?",
+      "mt_input": "How did anyone get there?",
+      "translation": "Hvordan kom noen seg dit?"
+    },
+    {
+      "source": "A modern climber descending on a rope provides one answer for today.",
+      "mt_input": "A modern climber descending on a rope provides one answer for today.",
+      "translation": "En moderne klatrer som stiger ned på et tau gir et svar for i dag."
+    },
+    {
+      "source": "It does not automatically show us the route used centuries ago.",
+      "mt_input": "It does not automatically show us the route used centuries ago.",
+      "translation": "Det viser oss ikke automatisk ruten som ble brukt for århundrer siden."
+    }
+  ]
+}

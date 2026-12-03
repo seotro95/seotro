@@ -1,0 +1,55 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Zwróć uwagę na krawędź, gdzie farba ustępuje miejsca uszkodzonemu tynkowi lub gołej powierzchni. Żywa przetrwała łatka nie oznacza, że cały obraz pozostał niezmieniony. Jaskinia nadal ma wejście, sufit i kontakt ze światem zewnętrznym. Wyobraź sobie światło poruszające się po łuszczącej się krawędzi bez dotykania jej przez kogokolwiek. Materiał, na którym znajduje się obraz, jest częścią historii. Zachowanie obrazu wymaga utrzymania tego materiału w miejscu, a nie tylko zapamiętania tego, co obraz kiedyś pokazał. Obserwuj granicę między pełną linią a brakującą łatką. Niewielka utrata może przerwać połączenie, które kiedyś sprawiło, że cała scena była czytelna.",
+  "source_sha256": "0f21ff9c0454c0b99fcd00696113a3fe754bb4d6a367b058e00e107a237612cf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "22b90f61d15808cfdb6a0180fe2178eb522db84984bab1580fb9becdcca56a05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "mt_input": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "translation": "Zwróć uwagę na krawędź, gdzie farba ustępuje miejsca uszkodzonemu tynkowi lub gołej powierzchni."
+    },
+    {
+      "source": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "mt_input": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "translation": "Żywa przetrwała łatka nie oznacza, że cały obraz pozostał niezmieniony."
+    },
+    {
+      "source": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "mt_input": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "translation": "Jaskinia nadal ma wejście, sufit i kontakt ze światem zewnętrznym."
+    },
+    {
+      "source": "Imagine light moving across a flaking edge without anyone touching it.",
+      "mt_input": "Imagine light moving across a flaking edge without anyone touching it.",
+      "translation": "Wyobraź sobie światło poruszające się po łuszczącej się krawędzi bez dotykania jej przez kogokolwiek."
+    },
+    {
+      "source": "The material carrying the picture is part of the story.",
+      "mt_input": "The material carrying the picture is part of the story.",
+      "translation": "Materiał, na którym znajduje się obraz, jest częścią historii."
+    },
+    {
+      "source": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "mt_input": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "translation": "Zachowanie obrazu wymaga utrzymania tego materiału w miejscu, a nie tylko zapamiętania tego, co obraz kiedyś pokazał."
+    },
+    {
+      "source": "Watch the boundary between a complete line and a missing patch.",
+      "mt_input": "Watch the boundary between a complete line and a missing patch.",
+      "translation": "Obserwuj granicę między pełną linią a brakującą łatką."
+    },
+    {
+      "source": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "mt_input": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "translation": "Niewielka utrata może przerwać połączenie, które kiedyś sprawiło, że cała scena była czytelna."
+    }
+  ]
+}

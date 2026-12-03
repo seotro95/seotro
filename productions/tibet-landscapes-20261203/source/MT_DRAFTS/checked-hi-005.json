@@ -1,0 +1,45 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "एक दीवार को देखो जहाँ धरती, पत्थर और एक द्वार मिलते हैं. एक शाही राजधानी को अक्सर इसकी उच्चतम संरचना के माध्यम से प्रस्तुत किया जाता है, लेकिन इसका अस्तित्व उन चीजों पर निर्भर करता है जो एक तस्वीर पर दुर्लभ रूप से हावी होते हैं। आपूर्ति लोगों तक पहुंचनी चाहिए। लोगों को एक दूसरे तक पहुँचना चाहिए। एक मंदिर को एक चित्रित इंटीरियर से अधिक की आवश्यकता होती है; किसी को इसके आसपास की इमारत का रखरखाव करना होता है। यहाँ, एक विश्वसनीय कहानी खाली कमरे की एक शानदार गिनती के बजाय स्थानों के बीच ट्रैफिक के साथ शुरू होती है।",
+  "source_sha256": "7f56711cfbce8f6e30bfc935f89c9b7fd3187a8f95d8a0121f50c434bf81691f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e69f418ec34e168ffa83bc385278c66716abea27e5e071ed6c53ab1948565184",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look at a wall where earth, stone, and an opening meet.",
+      "mt_input": "Look at a wall where earth, stone, and an opening meet.",
+      "translation": "एक दीवार को देखो जहाँ धरती, पत्थर और एक द्वार मिलते हैं."
+    },
+    {
+      "source": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "mt_input": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "translation": "एक शाही राजधानी को अक्सर इसकी उच्चतम संरचना के माध्यम से प्रस्तुत किया जाता है, लेकिन इसका अस्तित्व उन चीजों पर निर्भर करता है जो एक तस्वीर पर दुर्लभ रूप से हावी होते हैं।"
+    },
+    {
+      "source": "Supplies must reach people.",
+      "mt_input": "Supplies must reach people.",
+      "translation": "आपूर्ति लोगों तक पहुंचनी चाहिए।"
+    },
+    {
+      "source": "People must reach one another.",
+      "mt_input": "People must reach one another.",
+      "translation": "लोगों को एक दूसरे तक पहुँचना चाहिए।"
+    },
+    {
+      "source": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "mt_input": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "translation": "एक मंदिर को एक चित्रित इंटीरियर से अधिक की आवश्यकता होती है; किसी को इसके आसपास की इमारत का रखरखाव करना होता है।"
+    },
+    {
+      "source": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "mt_input": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "translation": "यहाँ, एक विश्वसनीय कहानी खाली कमरे की एक शानदार गिनती के बजाय स्थानों के बीच ट्रैफिक के साथ शुरू होती है।"
+    }
+  ]
+}

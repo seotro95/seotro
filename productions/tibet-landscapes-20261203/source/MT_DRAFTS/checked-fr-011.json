@@ -1,0 +1,60 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Une bande plus dure peut abriter un matériau plus doux en dessous. Le ruissellement se rassemble dans de petits canaux, les élargit et sépare les crêtes qui appartenaient autrefois à une surface plus continue. Imaginez la pluie descendre une pente nue. Le parcours du goutte-à-goutte suivant dépend en partie de la rainure laissée par le dernier. Répétez ce processus à travers les saisons changeantes et la surface acquiert des tours sans un constructeur de tour. La forme est spectaculaire. Le mécanisme fonctionne un petit retrait à la fois. Suivez un grain tombé vers le ravin ci-dessous. Le matériau a changé de position, laissant le reste du contour un peu différent.",
+  "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A harder band can shelter softer material below it.",
+      "mt_input": "A harder band can shelter softer material below it.",
+      "translation": "Une bande plus dure peut abriter un matériau plus doux en dessous."
+    },
+    {
+      "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+      "translation": "Le ruissellement se rassemble dans de petits canaux, les élargit et sépare les crêtes qui appartenaient autrefois à une surface plus continue."
+    },
+    {
+      "source": "Picture rain moving down a bare slope.",
+      "mt_input": "Picture rain moving down a bare slope.",
+      "translation": "Imaginez la pluie descendre une pente nue."
+    },
+    {
+      "source": "The route of the next trickle depends partly on the groove left by the last one.",
+      "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+      "translation": "Le parcours du goutte-à-goutte suivant dépend en partie de la rainure laissée par le dernier."
+    },
+    {
+      "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+      "translation": "Répétez ce processus à travers les saisons changeantes et la surface acquiert des tours sans un constructeur de tour."
+    },
+    {
+      "source": "The shape is dramatic.",
+      "mt_input": "The shape is dramatic.",
+      "translation": "La forme est spectaculaire."
+    },
+    {
+      "source": "The mechanism works one small removal at a time.",
+      "mt_input": "The mechanism works one small removal at a time.",
+      "translation": "Le mécanisme fonctionne un petit retrait à la fois."
+    },
+    {
+      "source": "Follow a fallen grain toward the gully below.",
+      "mt_input": "Follow a fallen grain toward the gully below.",
+      "translation": "Suivez un grain tombé vers le ravin ci-dessous."
+    },
+    {
+      "source": "The material has changed position, leaving the remaining outline a little different.",
+      "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+      "translation": "Le matériau a changé de position, laissant le reste du contour un peu différent."
+    }
+  ]
+}

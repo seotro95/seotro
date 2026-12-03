@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Tänk dig att gå längs basen av en ruinerad mur. Konturen berättar att något stod här. Placeringen kan tyda på hur det var relaterat till en väg, en sluttning eller en annan struktur. Men identiteten på dess invånare måste komma från en längre kedja av bevis. Ett prov måste tillhöra ett meningsfullt sammanhang. Ett föremål ska registreras där det hittades. Den starkaste ledtråden kan vara tillräckligt liten för att försvinna i en dramatisk flygbild. Titta nu bakåt längs väggen från motsatt riktning. Den slående konturen kvarstår, men dess förhållande till marken förändras. Det förhållandet är där en sekvens av byggande och användning kan börja växa fram.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Tänk dig att gå längs basen av en ruinerad mur."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "Konturen berättar att något stod här."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "Placeringen kan tyda på hur det var relaterat till en väg, en sluttning eller en annan struktur."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Men identiteten på dess invånare måste komma från en längre kedja av bevis."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "Ett prov måste tillhöra ett meningsfullt sammanhang."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Ett föremål ska registreras där det hittades."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "Den starkaste ledtråden kan vara tillräckligt liten för att försvinna i en dramatisk flygbild."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Titta nu bakåt längs väggen från motsatt riktning."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "Den slående konturen kvarstår, men dess förhållande till marken förändras."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "Det förhållandet är där en sekvens av byggande och användning kan börja växa fram."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Forbindelser med Zhangzhung og Bon historie gør ikke hver nærliggende hule til et kongeligt palads, eller giver alle rester samme alder. Hovedstadsspørgsmålet forbliver et identifikationsproblem, ikke et bevis på, at et helt folk manglede en historie. Lad de konkurrerende steder forblive synlige. Det næste landskab udgør endnu et identifikationsproblem, denne gang i klart dagslys. En sø ser turkis ud fra passet. Hvad kan denne farve egentlig fortælle os om vandet?",
+  "source_sha256": "ff156d2b615c55b7c936f8705de406080178a44982435b357281ffcd7b637d34",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0b0d21bb7cdf1ff32a732f593f7c12e80e6a3a828b513fb5b23305d396860695",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+      "mt_input": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+      "translation": "Forbindelser med Zhangzhung og Bon historie gør ikke hver nærliggende hule til et kongeligt palads, eller giver alle rester samme alder."
+    },
+    {
+      "source": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+      "mt_input": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+      "translation": "Hovedstadsspørgsmålet forbliver et identifikationsproblem, ikke et bevis på, at et helt folk manglede en historie."
+    },
+    {
+      "source": "Let the competing locations stay visible.",
+      "mt_input": "Let the competing locations stay visible.",
+      "translation": "Lad de konkurrerende steder forblive synlige."
+    },
+    {
+      "source": "The next landscape poses another identification problem, this time in bright daylight.",
+      "mt_input": "The next landscape poses another identification problem, this time in bright daylight.",
+      "translation": "Det næste landskab udgør endnu et identifikationsproblem, denne gang i klart dagslys."
+    },
+    {
+      "source": "A lake looks turquoise from the pass.",
+      "mt_input": "A lake looks turquoise from the pass.",
+      "translation": "En sø ser turkis ud fra passet."
+    },
+    {
+      "source": "What can that colour actually tell us about its water?",
+      "mt_input": "What can that colour actually tell us about its water?",
+      "translation": "Hvad kan denne farve egentlig fortælle os om vandet?"
+    }
+  ]
+}

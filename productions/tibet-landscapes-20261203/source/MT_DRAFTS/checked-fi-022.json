@@ -1,0 +1,35 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Tutkijat ovat harkinneet useampaa kuin yhtä ehdokasta ylä-Sutlejin alueella, mukaan lukien rauniot Khyunglungin kylän lähellä ja Khardongin alue kauempana yläjuoksulla. Varhaisimmat asiakirjat osoittavat läntisen Tiibetin valtakunnan merkityksen, mutta niistä ei löydy yksiselitteistä nykyaikaista sijaintia sen poliittiselle päämajalle. Kuvittele kaksi paikkaa maisemassa sen sijaan, että kuvaisit kaksi etikettiä valmiilla kartalla. Jokainen on tutkittava sen rakennusten, esiintymien, kronologian ja suhteen ympäröiviin reitteihin kautta.",
+  "source_sha256": "22b4c330d33854ca52aee0ed991acf3d4a86d4295bdb2a03ba99ee2977e13dea",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "36b4653e15797739b802adc4c53e453b4f8a9bd70b35db238f181a424fdd8ae8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+      "mt_input": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+      "translation": "Tutkijat ovat harkinneet useampaa kuin yhtä ehdokasta ylä-Sutlejin alueella, mukaan lukien rauniot Khyunglungin kylän lähellä ja Khardongin alue kauempana yläjuoksulla."
+    },
+    {
+      "source": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+      "mt_input": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+      "translation": "Varhaisimmat asiakirjat osoittavat läntisen Tiibetin valtakunnan merkityksen, mutta niistä ei löydy yksiselitteistä nykyaikaista sijaintia sen poliittiselle päämajalle."
+    },
+    {
+      "source": "Picture two places on a landscape rather than two labels on a finished map.",
+      "mt_input": "Picture two places on a landscape rather than two labels on a finished map.",
+      "translation": "Kuvittele kaksi paikkaa maisemassa sen sijaan, että kuvaisit kaksi etikettiä valmiilla kartalla."
+    },
+    {
+      "source": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+      "mt_input": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+      "translation": "Jokainen on tutkittava sen rakennusten, esiintymien, kronologian ja suhteen ympäröiviin reitteihin kautta."
+    }
+  ]
+}

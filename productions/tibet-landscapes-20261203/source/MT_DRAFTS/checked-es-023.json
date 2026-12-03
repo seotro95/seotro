@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Imagina caminar a lo largo de la base de un muro en ruinas. El contorno te dice que algo estaba aquí. La posición puede sugerir cómo se relacionaba con un camino, una pendiente u otra estructura. Pero la identidad de sus ocupantes tiene que venir de una cadena más larga de pruebas. Una muestra debe pertenecer a un contexto significativo. Un objeto debe ser registrado donde fue encontrado. La pista más fuerte puede ser lo suficientemente pequeña como para desaparecer en una toma aérea dramática. Ahora mira hacia atrás a lo largo de la pared desde la dirección opuesta. El sorprendente contorno permanece, pero su relación con el suelo cambia. Esa relación es donde una secuencia de construcción y uso puede comenzar a emerger.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Imagina caminar a lo largo de la base de un muro en ruinas."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "El contorno te dice que algo estaba aquí."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "La posición puede sugerir cómo se relacionaba con un camino, una pendiente u otra estructura."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Pero la identidad de sus ocupantes tiene que venir de una cadena más larga de pruebas."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "Una muestra debe pertenecer a un contexto significativo."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Un objeto debe ser registrado donde fue encontrado."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "La pista más fuerte puede ser lo suficientemente pequeña como para desaparecer en una toma aérea dramática."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Ahora mira hacia atrás a lo largo de la pared desde la dirección opuesta."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "El sorprendente contorno permanece, pero su relación con el suelo cambia."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "Esa relación es donde una secuencia de construcción y uso puede comenzar a emerger."
+    }
+  ]
+}

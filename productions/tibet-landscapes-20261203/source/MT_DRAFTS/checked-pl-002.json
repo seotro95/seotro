@@ -1,0 +1,50 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Tsaparang był politycznym i religijnym centrum Guge, królestwa w zachodnim Tybecie. Jego władza królewska zakończyła się około 1630 roku, po podboju przez sąsiednie Ladakh. Królestwo nie zniknęło po prostu w XV wieku. Ta data ma znaczenie. Przenosi historię z cywilizacji pochłoniętej przez niewyjaśnione wydarzenie do miejsca uwięzionego w konflikcie, zmieniającej się władzy i powolnej transformacji codziennego życia. Dynastia może upaść zanim opuści ją ostatni członek rodziny.",
+  "source_sha256": "a3bea8ab4e98b6d4d924c98c6ac92f38335c8323e3a18e931ac161da0d13f801",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "350c48b6bd30ab8b93b9e0ce27e57fa037fa4185596f5106be2614b1c3c09cf7",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "15",
+    "1630"
+  ],
+  "numeric_seen": [
+    "1630"
+  ],
+  "numeric_review_required": true,
+  "sentence_pairs": [
+    {
+      "source": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+      "mt_input": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+      "translation": "Tsaparang był politycznym i religijnym centrum Guge, królestwa w zachodnim Tybecie."
+    },
+    {
+      "source": "Its royal power ended around sixteen thirty, following conquest by neighboring Ladakh.",
+      "mt_input": "Its royal power ended around 1630, following conquest by neighboring Ladakh.",
+      "translation": "Jego władza królewska zakończyła się około 1630 roku, po podboju przez sąsiednie Ladakh."
+    },
+    {
+      "source": "The kingdom did not simply evaporate in the fifteenth century.",
+      "mt_input": "The kingdom did not simply evaporate in the 15th century.",
+      "translation": "Królestwo nie zniknęło po prostu w XV wieku."
+    },
+    {
+      "source": "That date matters.",
+      "mt_input": "That date matters.",
+      "translation": "Ta data ma znaczenie."
+    },
+    {
+      "source": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+      "mt_input": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+      "translation": "Przenosi historię z cywilizacji pochłoniętej przez niewyjaśnione wydarzenie do miejsca uwięzionego w konflikcie, zmieniającej się władzy i powolnej transformacji codziennego życia."
+    },
+    {
+      "source": "A dynasty can fall before the last household leaves.",
+      "mt_input": "A dynasty can fall before the last household leaves.",
+      "translation": "Dynastia może upaść zanim opuści ją ostatni członek rodziny."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Kaiłasz nie ma powszechnie uznanego udokumentowanego współczesnego wejścia na szczyt, a wspinaczka jest zabroniona z szacunku dla jego świętego statusu. To nie czyni z niej jedynej niezdobytej góry na świecie, ani jej zarysu dowodem na budowę. Tradycje religijne zasługują na to, by je opisywać jako tradycje, a nie przekształcać w pomiary geologiczne. Bardziej interesująca granica leży gdzie indziej: miejsce może być głęboko poznane poprzez pielgrzymkę, pozostając niepewnym w innej kwestii historycznej. Gdzie znajdowała się siedziba starego zachodniego królestwa?",
+  "source_sha256": "31edff584f8166a5caa6ee9e7ceaf7c618d8937e20fbc979b54d2f503ce017e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bd3b949dc48c4d62f1006d978dcd9f46228ad040cfdcf238588ee5bb397f0f0d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+      "mt_input": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+      "translation": "Kaiłasz nie ma powszechnie uznanego udokumentowanego współczesnego wejścia na szczyt, a wspinaczka jest zabroniona z szacunku dla jego świętego statusu."
+    },
+    {
+      "source": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+      "mt_input": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+      "translation": "To nie czyni z niej jedynej niezdobytej góry na świecie, ani jej zarysu dowodem na budowę."
+    },
+    {
+      "source": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+      "mt_input": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+      "translation": "Tradycje religijne zasługują na to, by je opisywać jako tradycje, a nie przekształcać w pomiary geologiczne."
+    },
+    {
+      "source": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+      "mt_input": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+      "translation": "Bardziej interesująca granica leży gdzie indziej: miejsce może być głęboko poznane poprzez pielgrzymkę, pozostając niepewnym w innej kwestii historycznej."
+    },
+    {
+      "source": "Where was the seat of an older western kingdom?",
+      "mt_input": "Where was the seat of an older western kingdom?",
+      "translation": "Gdzie znajdowała się siedziba starego zachodniego królestwa?"
+    }
+  ]
+}

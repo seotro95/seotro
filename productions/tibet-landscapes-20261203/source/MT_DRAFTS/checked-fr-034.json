@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Certaines chambres étaient associées à la sépulture. D'autres conservent de l'art bouddhiste ou des preuves de différentes activités. Ces utilisations appartiennent à des contextes et à des périodes particuliers. Imaginez une chambre vide avant tout enlèvement moderne de matériau. La position d'un objet, la surface sous-jacente et sa relation avec d'autres découvertes peuvent être aussi importantes que l'objet lui-même. Un bel objet isolé invite à une histoire. Un groupe de découvertes enregistrées permet de tester plusieurs parties de cette histoire ensemble.",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "Certaines chambres étaient associées à la sépulture."
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "D'autres conservent de l'art bouddhiste ou des preuves de différentes activités."
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "Ces utilisations appartiennent à des contextes et à des périodes particuliers."
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "Imaginez une chambre vide avant tout enlèvement moderne de matériau."
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "La position d'un objet, la surface sous-jacente et sa relation avec d'autres découvertes peuvent être aussi importantes que l'objet lui-même."
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "Un bel objet isolé invite à une histoire."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "Un groupe de découvertes enregistrées permet de tester plusieurs parties de cette histoire ensemble."
+    }
+  ]
+}

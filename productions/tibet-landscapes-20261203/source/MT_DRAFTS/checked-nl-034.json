@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Sommige kamers werden geassocieerd met begrafenis. Anderen bewaren boeddhistische kunst of bewijzen van verschillende activiteiten. Deze vormen van gebruik behoren tot bepaalde contexten en perioden. Stelt u zich een lege kamer voor voorafgaand aan elke moderne verwijdering van materiaal. De positie van een voorwerp, het oppervlak eronder en de relatie met andere vondsten kunnen net zo belangrijk zijn als het voorwerp zelf. Een mooi geïsoleerd item nodigt uit tot een verhaal. Een geregistreerde groep vondsten maakt het mogelijk om verschillende delen van dat verhaal samen te testen.",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "Sommige kamers werden geassocieerd met begrafenis."
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "Anderen bewaren boeddhistische kunst of bewijzen van verschillende activiteiten."
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "Deze vormen van gebruik behoren tot bepaalde contexten en perioden."
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "Stelt u zich een lege kamer voor voorafgaand aan elke moderne verwijdering van materiaal."
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "De positie van een voorwerp, het oppervlak eronder en de relatie met andere vondsten kunnen net zo belangrijk zijn als het voorwerp zelf."
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "Een mooi geïsoleerd item nodigt uit tot een verhaal."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "Een geregistreerde groep vondsten maakt het mogelijk om verschillende delen van dat verhaal samen te testen."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "कुछ कक्ष कब्रिस्तान के साथ जुड़े हुए थे। अन्य बौद्ध कला या विभिन्न गतिविधियों के सबूत को संरक्षित करते हैं। इनका उपयोग विशेष परिस्थितियों और समय में किया जाता है। किसी भी आधुनिक सामग्री को हटाने से पहले एक खाली कक्ष की कल्पना करें। एक वस्तु की स्थिति, इसके नीचे की सतह और अन्य वस्तुओं के साथ इसका संबंध वस्तु के रूप में ही महत्वपूर्ण हो सकता है। एक सुंदर एकल वस्तु एक कहानी आमंत्रित करता है. एक रिकॉर्ड की गई खोजों की एक समूह इस कहानी के कई हिस्सों को एक साथ परीक्षण करने की अनुमति देता है।",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "कुछ कक्ष कब्रिस्तान के साथ जुड़े हुए थे।"
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "अन्य बौद्ध कला या विभिन्न गतिविधियों के सबूत को संरक्षित करते हैं।"
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "इनका उपयोग विशेष परिस्थितियों और समय में किया जाता है।"
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "किसी भी आधुनिक सामग्री को हटाने से पहले एक खाली कक्ष की कल्पना करें।"
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "एक वस्तु की स्थिति, इसके नीचे की सतह और अन्य वस्तुओं के साथ इसका संबंध वस्तु के रूप में ही महत्वपूर्ण हो सकता है।"
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "एक सुंदर एकल वस्तु एक कहानी आमंत्रित करता है."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "एक रिकॉर्ड की गई खोजों की एक समूह इस कहानी के कई हिस्सों को एक साथ परीक्षण करने की अनुमति देता है।"
+    }
+  ]
+}

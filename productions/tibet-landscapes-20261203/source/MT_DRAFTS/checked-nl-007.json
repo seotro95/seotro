@@ -1,0 +1,60 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Stel je nu dezelfde heuvel voor tijdens een werkdag. Een smalle doorgang bepaalt hoe mensen bewegen. Een interieur biedt beschutting tegen de blootgestelde helling. Een hoger gebouw kijkt over een benadering. Dit zijn nuttige vragen om te stellen aan de architectuur, niet herstelde scènes met bewoners bij naam. Volg een enkele lading van de vallei naar een deuropening en de schijnbare onmogelijkheid breekt in beheersbare acties. De stad wordt een systeem van herhaalde reizen, de ene afhankelijk van de andere. Stop bij een bocht in het pad en kijk terug. Een klein stukje achter je is al verborgen door de helling.",
+  "source_sha256": "7cd931f4cde0d3937fed5de358babef51e29d37cacb7488a91793c04aaebfb80",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "57e222a4510f3eba54157d7f5d7591201fb9b7e73707751318adb075fe799895",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now picture the same hillside through a working day.",
+      "mt_input": "Now picture the same hillside through a working day.",
+      "translation": "Stel je nu dezelfde heuvel voor tijdens een werkdag."
+    },
+    {
+      "source": "A narrow passage controls how people move.",
+      "mt_input": "A narrow passage controls how people move.",
+      "translation": "Een smalle doorgang bepaalt hoe mensen bewegen."
+    },
+    {
+      "source": "An interior offers shelter from the exposed slope.",
+      "mt_input": "An interior offers shelter from the exposed slope.",
+      "translation": "Een interieur biedt beschutting tegen de blootgestelde helling."
+    },
+    {
+      "source": "A higher building looks across an approach.",
+      "mt_input": "A higher building looks across an approach.",
+      "translation": "Een hoger gebouw kijkt over een benadering."
+    },
+    {
+      "source": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "mt_input": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "translation": "Dit zijn nuttige vragen om te stellen aan de architectuur, niet herstelde scènes met bewoners bij naam."
+    },
+    {
+      "source": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "mt_input": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "translation": "Volg een enkele lading van de vallei naar een deuropening en de schijnbare onmogelijkheid breekt in beheersbare acties."
+    },
+    {
+      "source": "The city becomes a system of repeated journeys, each depending on the next.",
+      "mt_input": "The city becomes a system of repeated journeys, each depending on the next.",
+      "translation": "De stad wordt een systeem van herhaalde reizen, de ene afhankelijk van de andere."
+    },
+    {
+      "source": "Stop at a turn in the path and look back.",
+      "mt_input": "Stop at a turn in the path and look back.",
+      "translation": "Stop bij een bocht in het pad en kijk terug."
+    },
+    {
+      "source": "A short stretch behind you is already hidden by the slope.",
+      "mt_input": "A short stretch behind you is already hidden by the slope.",
+      "translation": "Een klein stukje achter je is al verborgen door de helling."
+    }
+  ]
+}

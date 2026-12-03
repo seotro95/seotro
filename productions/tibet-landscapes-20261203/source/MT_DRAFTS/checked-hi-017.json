@@ -1,0 +1,47 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "कैलाश पर्वत पश्चिमी तिब्बती परिदृश्य से ऊपर उठता है, जिसमें एक स्पष्ट रूप से पहचानने योग्य प्रोफ़ाइल है। हिंदू, बौद्ध, जैन और बोन परंपराओं के लिए, यह गहरा धार्मिक महत्व रखता है। कभी-कभी यह पूछा जाता है कि किसने सबसे पहले इसका आविष्कार किया था। इसके आसपास के क्षेत्रों में अधिक वर्षा होती है। तीर्थयात्री एक सर्किट का पालन करते हैं, जिसे आमतौर पर लगभग 52 किलोमीटर के रूप में वर्णित किया जाता है। यह पर्वत एक ऐसे मार्ग का केंद्र बन जाता है जिसका अर्थ सबसे ऊँचे बिंदु को प्राप्त करके मापा नहीं जाता है।",
+  "source_sha256": "f307666c765b8e31abdbcd6668c85db1992f87008874df73f860bf0f8d44f2b0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d3b22c08f0a180fe18dfe869a98c5671bf3cedbbe5b6c9798b226d32cdc9e4b9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [
+    "52"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "mt_input": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+      "translation": "कैलाश पर्वत पश्चिमी तिब्बती परिदृश्य से ऊपर उठता है, जिसमें एक स्पष्ट रूप से पहचानने योग्य प्रोफ़ाइल है।"
+    },
+    {
+      "source": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "mt_input": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+      "translation": "हिंदू, बौद्ध, जैन और बोन परंपराओं के लिए, यह गहरा धार्मिक महत्व रखता है।"
+    },
+    {
+      "source": "Visitors often ask who reached the summit first.",
+      "mt_input": "Visitors often ask who reached the summit first.",
+      "translation": "कभी-कभी यह पूछा जाता है कि किसने सबसे पहले इसका आविष्कार किया था।"
+    },
+    {
+      "source": "But the more revealing movement takes place around it.",
+      "mt_input": "But the more revealing movement takes place around it.",
+      "translation": "इसके आसपास के क्षेत्रों में अधिक वर्षा होती है।"
+    },
+    {
+      "source": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "mt_input": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+      "translation": "तीर्थयात्री एक सर्किट का पालन करते हैं, जिसे आमतौर पर लगभग 52 किलोमीटर के रूप में वर्णित किया जाता है।"
+    },
+    {
+      "source": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "mt_input": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+      "translation": "यह पर्वत एक ऐसे मार्ग का केंद्र बन जाता है जिसका अर्थ सबसे ऊँचे बिंदु को प्राप्त करके मापा नहीं जाता है।"
+    }
+  ]
+}

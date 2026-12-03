@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Voorbij Tsaparang, de Zanda badlands stijgen in bleke ruggen, kolommen, en steile gesneden gezichten. Vanuit één hoek lijkt een heuvelrug op een fort. Loop zijwaarts en het fort verandert in een vertakte kloof. Het effect is krachtig omdat onze ogen bekende contouren herkennen voordat ze het materiaal onderzoeken. Hier is een eerste test die u kunt uitvoeren zonder iets aan te raken. Volg een laag over het gezicht. Gaat het verder door meerdere schijnbaar afzonderlijke torens?",
+  "source_sha256": "51288e396594a2ad2d53daad1f90fbec6ef97af7a7b3418887d2685e3c21c748",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0aef0c1971b3b4c9973cc96322b01e4a00a86aa731a71da5a22091a4f824e7d5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "mt_input": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "translation": "Voorbij Tsaparang, de Zanda badlands stijgen in bleke ruggen, kolommen, en steile gesneden gezichten."
+    },
+    {
+      "source": "From one angle, a ridge resembles a fortress.",
+      "mt_input": "From one angle, a ridge resembles a fortress.",
+      "translation": "Vanuit één hoek lijkt een heuvelrug op een fort."
+    },
+    {
+      "source": "Walk sideways and the fortress turns into a branching gully.",
+      "mt_input": "Walk sideways and the fortress turns into a branching gully.",
+      "translation": "Loop zijwaarts en het fort verandert in een vertakte kloof."
+    },
+    {
+      "source": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "mt_input": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "translation": "Het effect is krachtig omdat onze ogen bekende contouren herkennen voordat ze het materiaal onderzoeken."
+    },
+    {
+      "source": "Here is a first test you can perform without touching anything.",
+      "mt_input": "Here is a first test you can perform without touching anything.",
+      "translation": "Hier is een eerste test die u kunt uitvoeren zonder iets aan te raken."
+    },
+    {
+      "source": "Follow a layer across the face.",
+      "mt_input": "Follow a layer across the face.",
+      "translation": "Volg een laag over het gezicht."
+    },
+    {
+      "source": "Does it continue through several apparently separate towers?",
+      "mt_input": "Does it continue through several apparently separate towers?",
+      "translation": "Gaat het verder door meerdere schijnbaar afzonderlijke torens?"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Diferentes estudos e períodos de tempo dão diferentes avaliações dos papéis do tempo, clima, água de fusão e operações hidrelétricas. É por isso que um lago azul não pode provar uma rede oculta de túneis de descarga. Tal rede precisaria de sua própria evidência. O significado cultural de Yamdrok também merece um lugar ao lado de sua história física. Mas agora deixamos o Tibete para o vizinho Nepal, onde outro penhasco exposto tem uma primeira impressão igualmente enganosa: portas que parecem impossíveis de alcançar.",
+  "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+      "translation": "Diferentes estudos e períodos de tempo dão diferentes avaliações dos papéis do tempo, clima, água de fusão e operações hidrelétricas."
+    },
+    {
+      "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+      "translation": "É por isso que um lago azul não pode provar uma rede oculta de túneis de descarga."
+    },
+    {
+      "source": "Such a network would need its own evidence.",
+      "mt_input": "Such a network would need its own evidence.",
+      "translation": "Tal rede precisaria de sua própria evidência."
+    },
+    {
+      "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+      "translation": "O significado cultural de Yamdrok também merece um lugar ao lado de sua história física."
+    },
+    {
+      "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+      "translation": "Mas agora deixamos o Tibete para o vizinho Nepal, onde outro penhasco exposto tem uma primeira impressão igualmente enganosa: portas que parecem impossíveis de alcançar."
+    }
+  ]
+}

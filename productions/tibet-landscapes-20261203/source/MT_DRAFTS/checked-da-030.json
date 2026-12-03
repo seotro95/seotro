@@ -1,0 +1,40 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Arkæologisk arbejde i Mustang har identificeret spor af tidligere adgangsarrangementer, herunder trægallerier, trapper og strukturer foran hulesystemer. Erosion og sammenstyrtning har ændret klippernes udseende. Forestil dig at sætte tilbage en tilgang, der ikke længere overlever: en afsats, en understøttet galleri, en forbindelse mellem nabo indgange. Døren forbliver i klippen, mens ruten forsvinder. Det, der ligner et rum, der er gjort utilgængeligt, kan i stedet være et rum, hvis omgivelser har ændret sig.",
+  "source_sha256": "08a3a905f0878518c7c54c561352a13c5df05dabddd9652247d1ee5ada3f8c90",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "504bcbbb6a2f32e7f66703488e0305ced6afc5e113b71b81654fe98bf46f7a21",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+      "mt_input": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+      "translation": "Arkæologisk arbejde i Mustang har identificeret spor af tidligere adgangsarrangementer, herunder trægallerier, trapper og strukturer foran hulesystemer."
+    },
+    {
+      "source": "Erosion and collapse have changed the faces of the cliffs.",
+      "mt_input": "Erosion and collapse have changed the faces of the cliffs.",
+      "translation": "Erosion og sammenstyrtning har ændret klippernes udseende."
+    },
+    {
+      "source": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+      "mt_input": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+      "translation": "Forestil dig at sætte tilbage en tilgang, der ikke længere overlever: en afsats, en understøttet galleri, en forbindelse mellem nabo indgange."
+    },
+    {
+      "source": "The doorway stays in the rock while the route disappears.",
+      "mt_input": "The doorway stays in the rock while the route disappears.",
+      "translation": "Døren forbliver i klippen, mens ruten forsvinder."
+    },
+    {
+      "source": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+      "mt_input": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+      "translation": "Det, der ligner et rum, der er gjort utilgængeligt, kan i stedet være et rum, hvis omgivelser har ændret sig."
+    }
+  ]
+}

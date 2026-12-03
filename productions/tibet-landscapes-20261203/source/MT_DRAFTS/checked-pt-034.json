@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Algumas câmaras estavam associadas ao enterro. Outros preservam arte budista ou evidências de diferentes atividades. Essas utilizações pertencem a contextos e períodos específicos. Imagine uma câmara vazia antes de qualquer remoção moderna de material. A posição de um objeto, a superfície abaixo dele e sua relação com outros achados podem ser tão importantes quanto o próprio objeto. Um belo item isolado convida a uma história. Um grupo gravado de achados permite que várias partes dessa história sejam testadas juntas.",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "Algumas câmaras estavam associadas ao enterro."
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "Outros preservam arte budista ou evidências de diferentes atividades."
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "Essas utilizações pertencem a contextos e períodos específicos."
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "Imagine uma câmara vazia antes de qualquer remoção moderna de material."
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "A posição de um objeto, a superfície abaixo dele e sua relação com outros achados podem ser tão importantes quanto o próprio objeto."
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "Um belo item isolado convida a uma história."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "Um grupo gravado de achados permite que várias partes dessa história sejam testadas juntas."
+    }
+  ]
+}

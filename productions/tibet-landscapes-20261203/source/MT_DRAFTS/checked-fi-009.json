@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Tsaparangin tuolla puolen Zanda Badlands kohoaa kalpeina harjanteina, pylväinä ja jyrkinä laaksoina. Yhdestä kulmasta harju muistuttaa linnoitusta. Kävele sivuttain ja linnoitus muuttuu haarautuvaksi rotkoksi. Vaikutus on voimakas, koska silmämme tunnistavat tutut ääriviivat jo ennen kuin ne tutkivat materiaalia. Tässä on ensimmäinen testi, jonka voit suorittaa koskematta mihinkään. Levitä kerros kasvoille. Jatkuuko se useiden näennäisesti erillisten tornien läpi?",
+  "source_sha256": "51288e396594a2ad2d53daad1f90fbec6ef97af7a7b3418887d2685e3c21c748",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0aef0c1971b3b4c9973cc96322b01e4a00a86aa731a71da5a22091a4f824e7d5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "mt_input": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "translation": "Tsaparangin tuolla puolen Zanda Badlands kohoaa kalpeina harjanteina, pylväinä ja jyrkinä laaksoina."
+    },
+    {
+      "source": "From one angle, a ridge resembles a fortress.",
+      "mt_input": "From one angle, a ridge resembles a fortress.",
+      "translation": "Yhdestä kulmasta harju muistuttaa linnoitusta."
+    },
+    {
+      "source": "Walk sideways and the fortress turns into a branching gully.",
+      "mt_input": "Walk sideways and the fortress turns into a branching gully.",
+      "translation": "Kävele sivuttain ja linnoitus muuttuu haarautuvaksi rotkoksi."
+    },
+    {
+      "source": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "mt_input": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "translation": "Vaikutus on voimakas, koska silmämme tunnistavat tutut ääriviivat jo ennen kuin ne tutkivat materiaalia."
+    },
+    {
+      "source": "Here is a first test you can perform without touching anything.",
+      "mt_input": "Here is a first test you can perform without touching anything.",
+      "translation": "Tässä on ensimmäinen testi, jonka voit suorittaa koskematta mihinkään."
+    },
+    {
+      "source": "Follow a layer across the face.",
+      "mt_input": "Follow a layer across the face.",
+      "translation": "Levitä kerros kasvoille."
+    },
+    {
+      "source": "Does it continue through several apparently separate towers?",
+      "mt_input": "Does it continue through several apparently separate towers?",
+      "translation": "Jatkuuko se useiden näennäisesti erillisten tornien läpi?"
+    }
+  ]
+}

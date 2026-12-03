@@ -1,0 +1,45 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Yamdrok se espalha entre encostas altas em braços ramificados e baías. De cima, um alcance parece turquesa brilhante, enquanto outro escurece sob a nuvem. A imagem em mudança é irresistível. Mas a cor é uma visão da superfície sob condições particulares, não uma análise completa da água. Imagine descer da passagem em direção à costa. O que parecia uma única forma luminosa torna-se uma linha de água, uma praia, um córrego entrando em uma baía e montanhas cercando uma bacia hidrográfica.",
+  "source_sha256": "0e5be8cbca3c954d61ab082c7bca4a6b153498a9223e73fa83de5505f90e9163",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f99fb61098fc6874fde9ba487ed4a26bc1bfa1b88c7a5733b88f6f43ed9440e5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Yamdrok spreads between high slopes in branching arms and bays.",
+      "mt_input": "Yamdrok spreads between high slopes in branching arms and bays.",
+      "translation": "Yamdrok se espalha entre encostas altas em braços ramificados e baías."
+    },
+    {
+      "source": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+      "mt_input": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+      "translation": "De cima, um alcance parece turquesa brilhante, enquanto outro escurece sob a nuvem."
+    },
+    {
+      "source": "The changing image is irresistible.",
+      "mt_input": "The changing image is irresistible.",
+      "translation": "A imagem em mudança é irresistível."
+    },
+    {
+      "source": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+      "mt_input": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+      "translation": "Mas a cor é uma visão da superfície sob condições particulares, não uma análise completa da água."
+    },
+    {
+      "source": "Imagine descending from the pass toward the shore.",
+      "mt_input": "Imagine descending from the pass toward the shore.",
+      "translation": "Imagine descer da passagem em direção à costa."
+    },
+    {
+      "source": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+      "mt_input": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+      "translation": "O que parecia uma única forma luminosa torna-se uma linha de água, uma praia, um córrego entrando em uma baía e montanhas cercando uma bacia hidrográfica."
+    }
+  ]
+}

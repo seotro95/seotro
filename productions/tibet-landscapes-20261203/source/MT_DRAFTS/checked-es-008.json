@@ -1,0 +1,40 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Los edificios sobrevivientes no nos dan un calendario completo de esos viajes, ni un recuento confiable de la población por sí mismos. Diferentes estructuras pueden pertenecer a diferentes fases, y la reparación puede preservar una forma antigua mientras cambia su uso. Los detalles que faltan pertenecen a la historia humana ordinaria. Pero hay una característica que se encuentra debajo de cada reconstrucción propuesta: la propia colina. Antes de que alguien pudiera convertirla en una capital, ¿qué hacía que este paisaje pareciera una ciudad en ruinas?",
+  "source_sha256": "a2ec5fb0f6c350cdedb2d13a45005b49cc124d3d943d2ba3fd534ef49c40db57",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5d90d132620ffa94690ea1d57080f4b0c845e2cd02acd55aedfa08e82595dcbd",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+      "mt_input": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+      "translation": "Los edificios sobrevivientes no nos dan un calendario completo de esos viajes, ni un recuento confiable de la población por sí mismos."
+    },
+    {
+      "source": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+      "mt_input": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+      "translation": "Diferentes estructuras pueden pertenecer a diferentes fases, y la reparación puede preservar una forma antigua mientras cambia su uso."
+    },
+    {
+      "source": "The missing details belong to ordinary human history.",
+      "mt_input": "The missing details belong to ordinary human history.",
+      "translation": "Los detalles que faltan pertenecen a la historia humana ordinaria."
+    },
+    {
+      "source": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+      "mt_input": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+      "translation": "Pero hay una característica que se encuentra debajo de cada reconstrucción propuesta: la propia colina."
+    },
+    {
+      "source": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+      "mt_input": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+      "translation": "Antes de que alguien pudiera convertirla en una capital, ¿qué hacía que este paisaje pareciera una ciudad en ruinas?"
+    }
+  ]
+}

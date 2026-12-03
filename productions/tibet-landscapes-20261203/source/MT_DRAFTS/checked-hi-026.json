@@ -1,0 +1,45 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "इसका अध्ययन एक बंद आंतरिक झील प्रणाली के रूप में किया जाता है। पानी वर्षा और बहाव के माध्यम से आ सकता है, जबकि वाष्पीकरण पानी को वायुमंडल में वापस ले जाता है। एक झील को पानी खोने के लिए बाहर बहने वाली एक स्पष्ट नदी की आवश्यकता नहीं होती है। एक सामान्य दिन की सतह की कल्पना करें: कोई भी विशाल ड्रेन नहीं खुलता है, फिर भी पूरे उजागर क्षेत्र में विनिमय जारी रहता है। समय के साथ, इनपुट, हानि और भंडारण के बीच संतुलन तटरेखा की स्थिति को बदल देता है। यह एक सक्रिय प्रणाली का हिस्सा है।",
+  "source_sha256": "5da9a77c0946380ed52c5ba9535f8bff533abdba6a05da9bc7ae1617fb3572bf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "94b11f7e95e0bab6b0481fa4d8a05151c244882d6897a656ac950a80ba18b024",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Yamdrok is studied as a closed inland lake system.",
+      "mt_input": "Yamdrok is studied as a closed inland lake system.",
+      "translation": "इसका अध्ययन एक बंद आंतरिक झील प्रणाली के रूप में किया जाता है।"
+    },
+    {
+      "source": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+      "mt_input": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+      "translation": "पानी वर्षा और बहाव के माध्यम से आ सकता है, जबकि वाष्पीकरण पानी को वायुमंडल में वापस ले जाता है।"
+    },
+    {
+      "source": "A lake does not need a visible river flowing out to lose water.",
+      "mt_input": "A lake does not need a visible river flowing out to lose water.",
+      "translation": "एक झील को पानी खोने के लिए बाहर बहने वाली एक स्पष्ट नदी की आवश्यकता नहीं होती है।"
+    },
+    {
+      "source": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+      "mt_input": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+      "translation": "एक सामान्य दिन की सतह की कल्पना करें: कोई भी विशाल ड्रेन नहीं खुलता है, फिर भी पूरे उजागर क्षेत्र में विनिमय जारी रहता है।"
+    },
+    {
+      "source": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+      "mt_input": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+      "translation": "समय के साथ, इनपुट, हानि और भंडारण के बीच संतुलन तटरेखा की स्थिति को बदल देता है।"
+    },
+    {
+      "source": "The quiet surface is part of an active system.",
+      "mt_input": "The quiet surface is part of an active system.",
+      "translation": "यह एक सक्रिय प्रणाली का हिस्सा है।"
+    }
+  ]
+}

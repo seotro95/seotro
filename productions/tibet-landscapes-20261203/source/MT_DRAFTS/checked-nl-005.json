@@ -1,0 +1,45 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Kijk naar een muur waar aarde, steen en een opening samenkomen. Een koninklijke hoofdstad wordt vaak geïntroduceerd via haar hoogste structuur, maar haar voortbestaan hangt af van zaken die zelden een foto domineren. Voorraden moeten de mensen bereiken. Mensen moeten elkaar bereiken. Een tempel heeft meer nodig dan een geschilderd interieur; iemand moet het gebouw eromheen onderhouden. Hier begint een overtuigend verhaal met het verkeer tussen plaatsen in plaats van een spectaculaire telling van lege kamers.",
+  "source_sha256": "7f56711cfbce8f6e30bfc935f89c9b7fd3187a8f95d8a0121f50c434bf81691f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e69f418ec34e168ffa83bc385278c66716abea27e5e071ed6c53ab1948565184",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look at a wall where earth, stone, and an opening meet.",
+      "mt_input": "Look at a wall where earth, stone, and an opening meet.",
+      "translation": "Kijk naar een muur waar aarde, steen en een opening samenkomen."
+    },
+    {
+      "source": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "mt_input": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "translation": "Een koninklijke hoofdstad wordt vaak geïntroduceerd via haar hoogste structuur, maar haar voortbestaan hangt af van zaken die zelden een foto domineren."
+    },
+    {
+      "source": "Supplies must reach people.",
+      "mt_input": "Supplies must reach people.",
+      "translation": "Voorraden moeten de mensen bereiken."
+    },
+    {
+      "source": "People must reach one another.",
+      "mt_input": "People must reach one another.",
+      "translation": "Mensen moeten elkaar bereiken."
+    },
+    {
+      "source": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "mt_input": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "translation": "Een tempel heeft meer nodig dan een geschilderd interieur; iemand moet het gebouw eromheen onderhouden."
+    },
+    {
+      "source": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "mt_input": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "translation": "Hier begint een overtuigend verhaal met het verkeer tussen plaatsen in plaats van een spectaculaire telling van lege kamers."
+    }
+  ]
+}

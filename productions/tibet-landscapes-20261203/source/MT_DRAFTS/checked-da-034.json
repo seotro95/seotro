@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Nogle kamre var forbundet med begravelse. Andre bevarer buddhistisk kunst eller beviser for forskellige aktiviteter. Disse anvendelser hører til bestemte sammenhænge og perioder. Forestil dig et tomt kammer før enhver moderne fjernelse af materiale. Et objekts placering, overfladen under det og dets forhold til andre fund kan have lige så stor betydning som selve objektet. En smuk isoleret genstand indbyder til en historie. En optaget gruppe af fund gør det muligt at afprøve flere dele af historien sammen.",
+  "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Some chambers were associated with burial.",
+      "mt_input": "Some chambers were associated with burial.",
+      "translation": "Nogle kamre var forbundet med begravelse."
+    },
+    {
+      "source": "Others preserve Buddhist art or evidence of different activities.",
+      "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+      "translation": "Andre bevarer buddhistisk kunst eller beviser for forskellige aktiviteter."
+    },
+    {
+      "source": "Those uses belong to particular contexts and periods.",
+      "mt_input": "Those uses belong to particular contexts and periods.",
+      "translation": "Disse anvendelser hører til bestemte sammenhænge og perioder."
+    },
+    {
+      "source": "Picture an empty chamber before any modern removal of material.",
+      "mt_input": "Picture an empty chamber before any modern removal of material.",
+      "translation": "Forestil dig et tomt kammer før enhver moderne fjernelse af materiale."
+    },
+    {
+      "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+      "translation": "Et objekts placering, overfladen under det og dets forhold til andre fund kan have lige så stor betydning som selve objektet."
+    },
+    {
+      "source": "A beautiful isolated item invites a story.",
+      "mt_input": "A beautiful isolated item invites a story.",
+      "translation": "En smuk isoleret genstand indbyder til en historie."
+    },
+    {
+      "source": "A recorded group of finds allows several parts of that story to be tested together.",
+      "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+      "translation": "En optaget gruppe af fund gør det muligt at afprøve flere dele af historien sammen."
+    }
+  ]
+}

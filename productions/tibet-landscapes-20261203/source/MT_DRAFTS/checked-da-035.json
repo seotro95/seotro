@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "På Samdzong har forskerne undersøgt metalgenstande fra begravelsessammenhænge, herunder en guldmaske, spejle og armbånd. Disse materialer forvandler en fjern klippe til et sted med kvalificeret arbejde og sociale valg. Forestil dig kontrasten mellem den tørre ydre skråning og et omhyggeligt forberedt objekt beregnet til en person inde. Vi behøver ikke at genskabe begravelsen for at anerkende indsatsen. Beviserne bringer menneskelige relationer ind i et landskab, der alt for let beskrives som tomt og utilgængeligt. Selv en lille bearbejdet overflade kan ændre skalaen af historien, fra bjerge til menneskehænder.",
+  "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "translation": "På Samdzong har forskerne undersøgt metalgenstande fra begravelsessammenhænge, herunder en guldmaske, spejle og armbånd."
+    },
+    {
+      "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "translation": "Disse materialer forvandler en fjern klippe til et sted med kvalificeret arbejde og sociale valg."
+    },
+    {
+      "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "translation": "Forestil dig kontrasten mellem den tørre ydre skråning og et omhyggeligt forberedt objekt beregnet til en person inde."
+    },
+    {
+      "source": "We do not need to recreate the burial to recognize the effort.",
+      "mt_input": "We do not need to recreate the burial to recognize the effort.",
+      "translation": "Vi behøver ikke at genskabe begravelsen for at anerkende indsatsen."
+    },
+    {
+      "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "translation": "Beviserne bringer menneskelige relationer ind i et landskab, der alt for let beskrives som tomt og utilgængeligt."
+    },
+    {
+      "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "translation": "Selv en lille bearbejdet overflade kan ændre skalaen af historien, fra bjerge til menneskehænder."
+    }
+  ]
+}

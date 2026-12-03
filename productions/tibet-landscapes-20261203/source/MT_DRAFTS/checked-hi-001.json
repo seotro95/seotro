@@ -1,0 +1,40 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "एक द्वार एक चट्टान में खोला जाता है। किसने इस पहाड़ के अंदर एक घर बनाया? तिब्बत और पड़ोसी नेपाल के सात परिदृश्यों में पत्थर, पानी और विश्वास ने ऐसी जगहों को आकार दिया है जो लगभग असंभव लगती हैं। यहाँ के लोग कैसे रहते थे और जब उनके मार्ग, शासक और छतें गायब हो जाती हैं तो क्या बचता है? हमारा पहला जवाब Tsaparang में इंतजार कर रहा है, जहां एक खाली शहर अपने इतिहास की आवश्यकता से कहीं अधिक रहस्यमय अंत हासिल कर लिया है।",
+  "source_sha256": "1574327ff516bb978d405235efe7c364a18bb1ebc69579e772889b41a7db63a4",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3950eaba8ab8f1cbff43e11f7f931b0590b3a221877a3c9dee63b0721ae4e408",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A doorway opens into a cliff.",
+      "mt_input": "A doorway opens into a cliff.",
+      "translation": "एक द्वार एक चट्टान में खोला जाता है।"
+    },
+    {
+      "source": "Who made a home inside this mountain?",
+      "mt_input": "Who made a home inside this mountain?",
+      "translation": "किसने इस पहाड़ के अंदर एक घर बनाया?"
+    },
+    {
+      "source": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+      "mt_input": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+      "translation": "तिब्बत और पड़ोसी नेपाल के सात परिदृश्यों में पत्थर, पानी और विश्वास ने ऐसी जगहों को आकार दिया है जो लगभग असंभव लगती हैं।"
+    },
+    {
+      "source": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+      "mt_input": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+      "translation": "यहाँ के लोग कैसे रहते थे और जब उनके मार्ग, शासक और छतें गायब हो जाती हैं तो क्या बचता है?"
+    },
+    {
+      "source": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+      "mt_input": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+      "translation": "हमारा पहला जवाब Tsaparang में इंतजार कर रहा है, जहां एक खाली शहर अपने इतिहास की आवश्यकता से कहीं अधिक रहस्यमय अंत हासिल कर लिया है।"
+    }
+  ]
+}

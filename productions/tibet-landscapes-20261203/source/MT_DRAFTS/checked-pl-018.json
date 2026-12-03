@@ -1,0 +1,45 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Wyobraź sobie, że przechodzisz przez ten obwód, a szczyt pojawia się, znika i pojawia się ponownie za fałdami terenu. Góra widziana z drogi to jeden widok. Góra napotkana podczas wymagającej podróży staje się sekwencją widoków i wysiłku fizycznego. Każda kolejka zmienia twoją pozycję wokół czegoś, co pozostaje centralne. Dla uczestników trasa należy do żywej praktyki religijnej. Poza tą praktyką, wciąż możemy zrozumieć, dlaczego zdjęcie ze szczytu straciłoby wiele z tego doświadczenia.",
+  "source_sha256": "5692b8ec03d15616679c9ad97815d17b60150f063a129abeabd6742d6b743666",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0d58b93b7962421151ed05b78b5a209998a4f22a947193ac0d126ccfb1ece9ee",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "mt_input": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "translation": "Wyobraź sobie, że przechodzisz przez ten obwód, a szczyt pojawia się, znika i pojawia się ponownie za fałdami terenu."
+    },
+    {
+      "source": "A mountain seen from a road is one view.",
+      "mt_input": "A mountain seen from a road is one view.",
+      "translation": "Góra widziana z drogi to jeden widok."
+    },
+    {
+      "source": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "mt_input": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "translation": "Góra napotkana podczas wymagającej podróży staje się sekwencją widoków i wysiłku fizycznego."
+    },
+    {
+      "source": "Each turn changes your position around something that remains central.",
+      "mt_input": "Each turn changes your position around something that remains central.",
+      "translation": "Każda kolejka zmienia twoją pozycję wokół czegoś, co pozostaje centralne."
+    },
+    {
+      "source": "For participants, the route belongs to living religious practice.",
+      "mt_input": "For participants, the route belongs to living religious practice.",
+      "translation": "Dla uczestników trasa należy do żywej praktyki religijnej."
+    },
+    {
+      "source": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "mt_input": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "translation": "Poza tą praktyką, wciąż możemy zrozumieć, dlaczego zdjęcie ze szczytu straciłoby wiele z tego doświadczenia."
+    }
+  ]
+}

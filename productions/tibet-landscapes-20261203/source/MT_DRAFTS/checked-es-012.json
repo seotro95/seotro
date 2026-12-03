@@ -1,0 +1,45 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Esa secuencia es una explicación geológica, no una reconstrucción precisa de cada pilar o de cada episodio de erosión. Una forma de torre por sí sola no puede datar un relieve o identificar un edificio antiguo. En Tsaparang, la arquitectura auténtica y los sedimentos erosionados se encuentran juntos, por lo que la distinción es importante. La naturaleza hizo el material y gran parte del relieve. La gente lo adaptó. Pero otra parte de esa adaptación fue diseñada para ser vista solo después de entrar en la oscuridad.",
+  "source_sha256": "5dfbfd2230353ce454d674f6f57c841f6c6edc962e70e0b67fce927b15bf8f75",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6bdc7aa27944972e0ce7ca4f0ed65e634f7f9cd57f85e80fab73bbd5c418137b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+      "mt_input": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+      "translation": "Esa secuencia es una explicación geológica, no una reconstrucción precisa de cada pilar o de cada episodio de erosión."
+    },
+    {
+      "source": "A tower shape alone cannot date a landform or identify an ancient building.",
+      "mt_input": "A tower shape alone cannot date a landform or identify an ancient building.",
+      "translation": "Una forma de torre por sí sola no puede datar un relieve o identificar un edificio antiguo."
+    },
+    {
+      "source": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+      "mt_input": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+      "translation": "En Tsaparang, la arquitectura auténtica y los sedimentos erosionados se encuentran juntos, por lo que la distinción es importante."
+    },
+    {
+      "source": "Nature made the material and much of the relief.",
+      "mt_input": "Nature made the material and much of the relief.",
+      "translation": "La naturaleza hizo el material y gran parte del relieve."
+    },
+    {
+      "source": "People adapted it.",
+      "mt_input": "People adapted it.",
+      "translation": "La gente lo adaptó."
+    },
+    {
+      "source": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+      "mt_input": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+      "translation": "Pero otra parte de esa adaptación fue diseñada para ser vista solo después de entrar en la oscuridad."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "अब एक ही पहाड़ी को एक कार्य दिवस के माध्यम से चित्रित करें। एक संकीर्ण मार्ग लोगों की गति को नियंत्रित करता है। इसकी एक शाखा द्वारका के समीप से निकलती है। एक ऊँची इमारत एक दृष्टिकोण के माध्यम से देखता है। इनमें से कुछ ऐसे भी हैं जिनका नाम नहीं लिया गया है और जिनके बारे में इतिहासकारों के बीच मतभेद हैं। एक द्वार से दूसरे द्वार की ओर एक एकल भार का अनुसरण करें और स्पष्ट असंभवता प्रबंधनीय कार्यों में टूट जाती है। शहर बार-बार यात्राओं की एक प्रणाली बन जाता है, प्रत्येक अगले पर निर्भर करता है। रास्ते में एक मोड़ पर रुक जाओ और वापस देखो. इसके पीछे एक छोटा सा द्वार है, जो द्वारपाल द्वारा बंद रखा जाता है।",
+  "source_sha256": "7cd931f4cde0d3937fed5de358babef51e29d37cacb7488a91793c04aaebfb80",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "57e222a4510f3eba54157d7f5d7591201fb9b7e73707751318adb075fe799895",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now picture the same hillside through a working day.",
+      "mt_input": "Now picture the same hillside through a working day.",
+      "translation": "अब एक ही पहाड़ी को एक कार्य दिवस के माध्यम से चित्रित करें।"
+    },
+    {
+      "source": "A narrow passage controls how people move.",
+      "mt_input": "A narrow passage controls how people move.",
+      "translation": "एक संकीर्ण मार्ग लोगों की गति को नियंत्रित करता है।"
+    },
+    {
+      "source": "An interior offers shelter from the exposed slope.",
+      "mt_input": "An interior offers shelter from the exposed slope.",
+      "translation": "इसकी एक शाखा द्वारका के समीप से निकलती है।"
+    },
+    {
+      "source": "A higher building looks across an approach.",
+      "mt_input": "A higher building looks across an approach.",
+      "translation": "एक ऊँची इमारत एक दृष्टिकोण के माध्यम से देखता है।"
+    },
+    {
+      "source": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "mt_input": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+      "translation": "इनमें से कुछ ऐसे भी हैं जिनका नाम नहीं लिया गया है और जिनके बारे में इतिहासकारों के बीच मतभेद हैं।"
+    },
+    {
+      "source": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "mt_input": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+      "translation": "एक द्वार से दूसरे द्वार की ओर एक एकल भार का अनुसरण करें और स्पष्ट असंभवता प्रबंधनीय कार्यों में टूट जाती है।"
+    },
+    {
+      "source": "The city becomes a system of repeated journeys, each depending on the next.",
+      "mt_input": "The city becomes a system of repeated journeys, each depending on the next.",
+      "translation": "शहर बार-बार यात्राओं की एक प्रणाली बन जाता है, प्रत्येक अगले पर निर्भर करता है।"
+    },
+    {
+      "source": "Stop at a turn in the path and look back.",
+      "mt_input": "Stop at a turn in the path and look back.",
+      "translation": "रास्ते में एक मोड़ पर रुक जाओ और वापस देखो."
+    },
+    {
+      "source": "A short stretch behind you is already hidden by the slope.",
+      "mt_input": "A short stretch behind you is already hidden by the slope.",
+      "translation": "इसके पीछे एक छोटा सा द्वार है, जो द्वारपाल द्वारा बंद रखा जाता है।"
+    }
+  ]
+}

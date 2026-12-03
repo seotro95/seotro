@@ -1,0 +1,1890 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "एक द्वार एक चट्टान में खोला जाता है। किसने इस पहाड़ के अंदर एक घर बनाया? तिब्बत और पड़ोसी नेपाल के सात परिदृश्यों में पत्थर, पानी और विश्वास ने ऐसी जगहों को आकार दिया है जो लगभग असंभव लगती हैं। यहाँ के लोग कैसे रहते थे और जब उनके मार्ग, शासक और छतें गायब हो जाती हैं तो क्या बचता है? हमारा पहला जवाब Tsaparang में इंतजार कर रहा है, जहां एक खाली शहर अपने इतिहास की आवश्यकता से कहीं अधिक रहस्यमय अंत हासिल कर लिया है।",
+    "source_sha256": "1574327ff516bb978d405235efe7c364a18bb1ebc69579e772889b41a7db63a4",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3950eaba8ab8f1cbff43e11f7f931b0590b3a221877a3c9dee63b0721ae4e408",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A doorway opens into a cliff.",
+        "mt_input": "A doorway opens into a cliff.",
+        "translation": "एक द्वार एक चट्टान में खोला जाता है।"
+      },
+      {
+        "source": "Who made a home inside this mountain?",
+        "mt_input": "Who made a home inside this mountain?",
+        "translation": "किसने इस पहाड़ के अंदर एक घर बनाया?"
+      },
+      {
+        "source": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+        "mt_input": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+        "translation": "तिब्बत और पड़ोसी नेपाल के सात परिदृश्यों में पत्थर, पानी और विश्वास ने ऐसी जगहों को आकार दिया है जो लगभग असंभव लगती हैं।"
+      },
+      {
+        "source": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+        "mt_input": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+        "translation": "यहाँ के लोग कैसे रहते थे और जब उनके मार्ग, शासक और छतें गायब हो जाती हैं तो क्या बचता है?"
+      },
+      {
+        "source": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+        "mt_input": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+        "translation": "हमारा पहला जवाब Tsaparang में इंतजार कर रहा है, जहां एक खाली शहर अपने इतिहास की आवश्यकता से कहीं अधिक रहस्यमय अंत हासिल कर लिया है।"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "इसका राजनीतिक और धार्मिक केंद्र तिब्बत के पश्चिमी भाग में स्थित गुगे राज्य था। इसकी शाही शक्ति 1630 के आसपास समाप्त हो गई, पड़ोसी लद्दाख द्वारा विजय के बाद। 15वीं सदी में राज्य केवल वाष्पित नहीं हुआ। कि तारीख मायने रखता है. यह कहानी एक ऐसी सभ्यता से चली जाती है जिसे एक अनसुलझी घटना ने निगल लिया है और यह संघर्ष, बदलती शक्तियों और दैनिक जीवन के धीरे-धीरे होने वाले परिवर्तन में फंस गई है। एक राजवंश अंतिम घर छोड़ने से पहले गिर सकता है.",
+    "source_sha256": "a3bea8ab4e98b6d4d924c98c6ac92f38335c8323e3a18e931ac161da0d13f801",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "350c48b6bd30ab8b93b9e0ce27e57fa037fa4185596f5106be2614b1c3c09cf7",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "15",
+      "1630"
+    ],
+    "numeric_seen": [
+      "15",
+      "1630"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+        "mt_input": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+        "translation": "इसका राजनीतिक और धार्मिक केंद्र तिब्बत के पश्चिमी भाग में स्थित गुगे राज्य था।"
+      },
+      {
+        "source": "Its royal power ended around sixteen thirty, following conquest by neighboring Ladakh.",
+        "mt_input": "Its royal power ended around 1630, following conquest by neighboring Ladakh.",
+        "translation": "इसकी शाही शक्ति 1630 के आसपास समाप्त हो गई, पड़ोसी लद्दाख द्वारा विजय के बाद।"
+      },
+      {
+        "source": "The kingdom did not simply evaporate in the fifteenth century.",
+        "mt_input": "The kingdom did not simply evaporate in the 15th century.",
+        "translation": "15वीं सदी में राज्य केवल वाष्पित नहीं हुआ।"
+      },
+      {
+        "source": "That date matters.",
+        "mt_input": "That date matters.",
+        "translation": "कि तारीख मायने रखता है."
+      },
+      {
+        "source": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+        "mt_input": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+        "translation": "यह कहानी एक ऐसी सभ्यता से चली जाती है जिसे एक अनसुलझी घटना ने निगल लिया है और यह संघर्ष, बदलती शक्तियों और दैनिक जीवन के धीरे-धीरे होने वाले परिवर्तन में फंस गई है।"
+      },
+      {
+        "source": "A dynasty can fall before the last household leaves.",
+        "mt_input": "A dynasty can fall before the last household leaves.",
+        "translation": "एक राजवंश अंतिम घर छोड़ने से पहले गिर सकता है."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "खंडहरों के नीचे खड़े होने की कल्पना करें। इसकी दीवारों के निकट के भागों में कम गहराई के छिद्रों से पानी निकलता है। इसकी एक विशेषता यह है कि यह पूरी तरह से एक पहाड़ी क्षेत्र है। यहाँ रहने वाले किसी के लिए, यह छोटे निर्णयों की एक श्रृंखला थी। तुम पानी कहाँ ले जा रहे हो? भोजन कहाँ पहुँचता है? कौन सा रास्ता तुम्हें घर ले जाता है रोशनी जाने से पहले? इस शहर को यादगार बनाने वाली ऊँचाई भी हर सामान्य यात्रा को एक कार्य बनाती है। अपने हाथों को ऊपर की ओर उठाते हुए, अपने पैरों को आगे की ओर उठाते हुए, अपने हाथों को आगे की ओर उठाते हुए। इस प्रकार की दूरियाँ दूरदर्शी द्वारा मापी जाती हैं। चलना उन्हें पुनर्स्थापित करता है. नीचे नदी और ऊपर एक कमरे के बीच काम है कि एक एकल दृश्य क्षितिज आसानी से छिपा सकता है।",
+    "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine standing below the ruins.",
+        "mt_input": "Imagine standing below the ruins.",
+        "translation": "खंडहरों के नीचे खड़े होने की कल्पना करें।"
+      },
+      {
+        "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+        "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+        "translation": "इसकी दीवारों के निकट के भागों में कम गहराई के छिद्रों से पानी निकलता है।"
+      },
+      {
+        "source": "To a visitor, the whole hill becomes one extraordinary object.",
+        "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+        "translation": "इसकी एक विशेषता यह है कि यह पूरी तरह से एक पहाड़ी क्षेत्र है।"
+      },
+      {
+        "source": "To someone living here, it would have been a sequence of smaller decisions.",
+        "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+        "translation": "यहाँ रहने वाले किसी के लिए, यह छोटे निर्णयों की एक श्रृंखला थी।"
+      },
+      {
+        "source": "Where do you carry water?",
+        "mt_input": "Where do you carry water?",
+        "translation": "तुम पानी कहाँ ले जा रहे हो?"
+      },
+      {
+        "source": "Where does food arrive?",
+        "mt_input": "Where does food arrive?",
+        "translation": "भोजन कहाँ पहुँचता है?"
+      },
+      {
+        "source": "Which passage gets you home before the light goes?",
+        "mt_input": "Which passage gets you home before the light goes?",
+        "translation": "कौन सा रास्ता तुम्हें घर ले जाता है रोशनी जाने से पहले?"
+      },
+      {
+        "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+        "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+        "translation": "इस शहर को यादगार बनाने वाली ऊँचाई भी हर सामान्य यात्रा को एक कार्य बनाती है।"
+      },
+      {
+        "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+        "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+        "translation": "अपने हाथों को ऊपर की ओर उठाते हुए, अपने पैरों को आगे की ओर उठाते हुए, अपने हाथों को आगे की ओर उठाते हुए।"
+      },
+      {
+        "source": "A picture flattens those distances.",
+        "mt_input": "A picture flattens those distances.",
+        "translation": "इस प्रकार की दूरियाँ दूरदर्शी द्वारा मापी जाती हैं।"
+      },
+      {
+        "source": "Walking restores them.",
+        "mt_input": "Walking restores them.",
+        "translation": "चलना उन्हें पुनर्स्थापित करता है."
+      },
+      {
+        "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+        "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+        "translation": "नीचे नदी और ऊपर एक कमरे के बीच काम है कि एक एकल दृश्य क्षितिज आसानी से छिपा सकता है।"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "एक छोड़ दिया दरवाजे हमें अंतिम प्रस्थान की तारीख नहीं बता सकता है. एक जीत भी साइट पर हर बाद के परिवर्तन की व्याख्या नहीं करती है। यह राज्य के विभिन्न भागों के इतिहास से जुड़ा हुआ है। इन सवालों के लिए अलग-अलग सबूत की जरूरत है. तो पूछने के बजाय एक पूरी सभ्यता एक निशान के बिना गायब क्यों, जीवित इमारत के करीब कदम. इस पहाड़ को एक शहर के रूप में काम करने के लिए क्या लेगा?",
+    "source_sha256": "f183c1646cf0a41dc14e88ef8282aa1f169bf386f2e394ad489cc102430bbe60",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "daf926e1a5f2488bc7578b17165f41c6467981ea15fdd38cc9ce0b9dbe6d8007",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "An abandoned doorway cannot tell us the date of the final departure.",
+        "mt_input": "An abandoned doorway cannot tell us the date of the final departure.",
+        "translation": "एक छोड़ दिया दरवाजे हमें अंतिम प्रस्थान की तारीख नहीं बता सकता है."
+      },
+      {
+        "source": "Nor does a conquest explain every later change across the site.",
+        "mt_input": "Nor does a conquest explain every later change across the site.",
+        "translation": "एक जीत भी साइट पर हर बाद के परिवर्तन की व्याख्या नहीं करती है।"
+      },
+      {
+        "source": "We have to separate the history of the kingdom from the histories of particular rooms.",
+        "mt_input": "We have to separate the history of the kingdom from the histories of particular rooms.",
+        "translation": "यह राज्य के विभिन्न भागों के इतिहास से जुड़ा हुआ है।"
+      },
+      {
+        "source": "Those questions need different evidence.",
+        "mt_input": "Those questions need different evidence.",
+        "translation": "इन सवालों के लिए अलग-अलग सबूत की जरूरत है."
+      },
+      {
+        "source": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+        "mt_input": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+        "translation": "तो पूछने के बजाय एक पूरी सभ्यता एक निशान के बिना गायब क्यों, जीवित इमारत के करीब कदम."
+      },
+      {
+        "source": "What would it take to make this mountain work as a city?",
+        "mt_input": "What would it take to make this mountain work as a city?",
+        "translation": "इस पहाड़ को एक शहर के रूप में काम करने के लिए क्या लेगा?"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "एक दीवार को देखो जहाँ धरती, पत्थर और एक द्वार मिलते हैं. एक शाही राजधानी को अक्सर इसकी उच्चतम संरचना के माध्यम से प्रस्तुत किया जाता है, लेकिन इसका अस्तित्व उन चीजों पर निर्भर करता है जो एक तस्वीर पर दुर्लभ रूप से हावी होते हैं। आपूर्ति लोगों तक पहुंचनी चाहिए। लोगों को एक दूसरे तक पहुँचना चाहिए। एक मंदिर को एक चित्रित इंटीरियर से अधिक की आवश्यकता होती है; किसी को इसके आसपास की इमारत का रखरखाव करना होता है। यहाँ, एक विश्वसनीय कहानी खाली कमरे की एक शानदार गिनती के बजाय स्थानों के बीच ट्रैफिक के साथ शुरू होती है।",
+    "source_sha256": "7f56711cfbce8f6e30bfc935f89c9b7fd3187a8f95d8a0121f50c434bf81691f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e69f418ec34e168ffa83bc385278c66716abea27e5e071ed6c53ab1948565184",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look at a wall where earth, stone, and an opening meet.",
+        "mt_input": "Look at a wall where earth, stone, and an opening meet.",
+        "translation": "एक दीवार को देखो जहाँ धरती, पत्थर और एक द्वार मिलते हैं."
+      },
+      {
+        "source": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+        "mt_input": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+        "translation": "एक शाही राजधानी को अक्सर इसकी उच्चतम संरचना के माध्यम से प्रस्तुत किया जाता है, लेकिन इसका अस्तित्व उन चीजों पर निर्भर करता है जो एक तस्वीर पर दुर्लभ रूप से हावी होते हैं।"
+      },
+      {
+        "source": "Supplies must reach people.",
+        "mt_input": "Supplies must reach people.",
+        "translation": "आपूर्ति लोगों तक पहुंचनी चाहिए।"
+      },
+      {
+        "source": "People must reach one another.",
+        "mt_input": "People must reach one another.",
+        "translation": "लोगों को एक दूसरे तक पहुँचना चाहिए।"
+      },
+      {
+        "source": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+        "mt_input": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+        "translation": "एक मंदिर को एक चित्रित इंटीरियर से अधिक की आवश्यकता होती है; किसी को इसके आसपास की इमारत का रखरखाव करना होता है।"
+      },
+      {
+        "source": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+        "mt_input": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+        "translation": "यहाँ, एक विश्वसनीय कहानी खाली कमरे की एक शानदार गिनती के बजाय स्थानों के बीच ट्रैफिक के साथ शुरू होती है।"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "गुगे ने एक क्षेत्र पर कब्जा कर लिया था जो व्यापक हिमालयन नेटवर्क से जुड़ा हुआ था। धार्मिक विचार, कलात्मक प्रथाएं और लोग पश्चिमी तिब्बत के माध्यम से चले गए, बजाय इसके आसपास एक अदृश्य दीवार पर रुकने के। इस मंदिर में स्थापित शिवलिंग का इतिहास बहुत पुराना है। एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ। इस यात्रा में चरणों, निर्णयों और स्थानीय ज्ञान की जरूरत पड़ी है। यह यात्रा का अंत नहीं है। वस्तुओं और समाचार अभी भी पहाड़ी पर अपना रास्ता ढूंढना है.",
+    "source_sha256": "e9e9e26b527977dc18ff92d763456270a58bf0daad8f5f7a5ec7fd890450c17a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "31fe289be1421084b6a8ddf4e47b5e4e8fdcf70f58c97116e88456288caa4f88",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Guge occupied a region connected to wider Himalayan networks.",
+        "mt_input": "Guge occupied a region connected to wider Himalayan networks.",
+        "translation": "गुगे ने एक क्षेत्र पर कब्जा कर लिया था जो व्यापक हिमालयन नेटवर्क से जुड़ा हुआ था।"
+      },
+      {
+        "source": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+        "mt_input": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+        "translation": "धार्मिक विचार, कलात्मक प्रथाएं और लोग पश्चिमी तिब्बत के माध्यम से चले गए, बजाय इसके आसपास एक अदृश्य दीवार पर रुकने के।"
+      },
+      {
+        "source": "The art preserved at Tsaparang belongs within that history of contact.",
+        "mt_input": "The art preserved at Tsaparang belongs within that history of contact.",
+        "translation": "इस मंदिर में स्थापित शिवलिंग का इतिहास बहुत पुराना है।"
+      },
+      {
+        "source": "Imagine a traveler approaching a settlement with a loaded animal.",
+        "mt_input": "Imagine a traveler approaching a settlement with a loaded animal.",
+        "translation": "एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ एक यात्रियों के साथ।"
+      },
+      {
+        "source": "The journey has required stages, decisions, and local knowledge.",
+        "mt_input": "The journey has required stages, decisions, and local knowledge.",
+        "translation": "इस यात्रा में चरणों, निर्णयों और स्थानीय ज्ञान की जरूरत पड़ी है।"
+      },
+      {
+        "source": "Arrival is not the end of the route.",
+        "mt_input": "Arrival is not the end of the route.",
+        "translation": "यह यात्रा का अंत नहीं है।"
+      },
+      {
+        "source": "Goods and news still have to find their way uphill.",
+        "mt_input": "Goods and news still have to find their way uphill.",
+        "translation": "वस्तुओं और समाचार अभी भी पहाड़ी पर अपना रास्ता ढूंढना है."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "अब एक ही पहाड़ी को एक कार्य दिवस के माध्यम से चित्रित करें। एक संकीर्ण मार्ग लोगों की गति को नियंत्रित करता है। इसकी एक शाखा द्वारका के समीप से निकलती है। एक ऊँची इमारत एक दृष्टिकोण के माध्यम से देखता है। इनमें से कुछ ऐसे भी हैं जिनका नाम नहीं लिया गया है और जिनके बारे में इतिहासकारों के बीच मतभेद हैं। एक द्वार से दूसरे द्वार की ओर एक एकल भार का अनुसरण करें और स्पष्ट असंभवता प्रबंधनीय कार्यों में टूट जाती है। शहर बार-बार यात्राओं की एक प्रणाली बन जाता है, प्रत्येक अगले पर निर्भर करता है। रास्ते में एक मोड़ पर रुक जाओ और वापस देखो. इसके पीछे एक छोटा सा द्वार है, जो द्वारपाल द्वारा बंद रखा जाता है।",
+    "source_sha256": "7cd931f4cde0d3937fed5de358babef51e29d37cacb7488a91793c04aaebfb80",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "57e222a4510f3eba54157d7f5d7591201fb9b7e73707751318adb075fe799895",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now picture the same hillside through a working day.",
+        "mt_input": "Now picture the same hillside through a working day.",
+        "translation": "अब एक ही पहाड़ी को एक कार्य दिवस के माध्यम से चित्रित करें।"
+      },
+      {
+        "source": "A narrow passage controls how people move.",
+        "mt_input": "A narrow passage controls how people move.",
+        "translation": "एक संकीर्ण मार्ग लोगों की गति को नियंत्रित करता है।"
+      },
+      {
+        "source": "An interior offers shelter from the exposed slope.",
+        "mt_input": "An interior offers shelter from the exposed slope.",
+        "translation": "इसकी एक शाखा द्वारका के समीप से निकलती है।"
+      },
+      {
+        "source": "A higher building looks across an approach.",
+        "mt_input": "A higher building looks across an approach.",
+        "translation": "एक ऊँची इमारत एक दृष्टिकोण के माध्यम से देखता है।"
+      },
+      {
+        "source": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+        "mt_input": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+        "translation": "इनमें से कुछ ऐसे भी हैं जिनका नाम नहीं लिया गया है और जिनके बारे में इतिहासकारों के बीच मतभेद हैं।"
+      },
+      {
+        "source": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+        "mt_input": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+        "translation": "एक द्वार से दूसरे द्वार की ओर एक एकल भार का अनुसरण करें और स्पष्ट असंभवता प्रबंधनीय कार्यों में टूट जाती है।"
+      },
+      {
+        "source": "The city becomes a system of repeated journeys, each depending on the next.",
+        "mt_input": "The city becomes a system of repeated journeys, each depending on the next.",
+        "translation": "शहर बार-बार यात्राओं की एक प्रणाली बन जाता है, प्रत्येक अगले पर निर्भर करता है।"
+      },
+      {
+        "source": "Stop at a turn in the path and look back.",
+        "mt_input": "Stop at a turn in the path and look back.",
+        "translation": "रास्ते में एक मोड़ पर रुक जाओ और वापस देखो."
+      },
+      {
+        "source": "A short stretch behind you is already hidden by the slope.",
+        "mt_input": "A short stretch behind you is already hidden by the slope.",
+        "translation": "इसके पीछे एक छोटा सा द्वार है, जो द्वारपाल द्वारा बंद रखा जाता है।"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "जीवित इमारतें हमें इन यात्राओं की पूरी समय सारणी नहीं देती हैं, या स्वयं एक विश्वसनीय जनसंख्या गणना। विभिन्न संरचनाएं विभिन्न चरणों से संबंधित हो सकती हैं, और मरम्मत एक पुराने आकार को बनाए रख सकती है जबकि इसके उपयोग को बदल सकती है। इसका इतिहास मानव जाति के इतिहास से जुड़ा हुआ है। लेकिन एक विशेषता हर प्रस्तावित पुनर्निर्माण के नीचे छिपी हुई है: पहाड़ खुद। इससे पहले कि कोई इसे एक राजधानी में बदल सकता था, क्या इस परिदृश्य को पहले से ही एक तबाह शहर की तरह दिखने के लिए किया?",
+    "source_sha256": "a2ec5fb0f6c350cdedb2d13a45005b49cc124d3d943d2ba3fd534ef49c40db57",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "5d90d132620ffa94690ea1d57080f4b0c845e2cd02acd55aedfa08e82595dcbd",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+        "mt_input": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+        "translation": "जीवित इमारतें हमें इन यात्राओं की पूरी समय सारणी नहीं देती हैं, या स्वयं एक विश्वसनीय जनसंख्या गणना।"
+      },
+      {
+        "source": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+        "mt_input": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+        "translation": "विभिन्न संरचनाएं विभिन्न चरणों से संबंधित हो सकती हैं, और मरम्मत एक पुराने आकार को बनाए रख सकती है जबकि इसके उपयोग को बदल सकती है।"
+      },
+      {
+        "source": "The missing details belong to ordinary human history.",
+        "mt_input": "The missing details belong to ordinary human history.",
+        "translation": "इसका इतिहास मानव जाति के इतिहास से जुड़ा हुआ है।"
+      },
+      {
+        "source": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+        "mt_input": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+        "translation": "लेकिन एक विशेषता हर प्रस्तावित पुनर्निर्माण के नीचे छिपी हुई है: पहाड़ खुद।"
+      },
+      {
+        "source": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+        "mt_input": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+        "translation": "इससे पहले कि कोई इसे एक राजधानी में बदल सकता था, क्या इस परिदृश्य को पहले से ही एक तबाह शहर की तरह दिखने के लिए किया?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "इसके अलावा, ज़ांडा बेडलैंड्स हल्के रेंज, स्तंभों और चट्टानी कट चेहरे में बढ़ते हैं। एक कोण से, एक ridge एक किले की तरह लगता है। इसकी पत्तियाँ हरी होती हैं और पत्तियां एक वृक्ष के रूप में विकसित होती हैं। यह प्रभाव शक्तिशाली है क्योंकि हमारी आँखें सामग्री की जांच करने से पहले परिचित रूपरेखाओं को पहचानती हैं। यहाँ एक पहला परीक्षण है जो आप कुछ भी छूने के बिना कर सकते हैं. चेहरे पर एक परत का अनुसरण करें. यह कई अलग-अलग स्थानों से जुड़ा हुआ है।",
+    "source_sha256": "51288e396594a2ad2d53daad1f90fbec6ef97af7a7b3418887d2685e3c21c748",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0aef0c1971b3b4c9973cc96322b01e4a00a86aa731a71da5a22091a4f824e7d5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+        "mt_input": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+        "translation": "इसके अलावा, ज़ांडा बेडलैंड्स हल्के रेंज, स्तंभों और चट्टानी कट चेहरे में बढ़ते हैं।"
+      },
+      {
+        "source": "From one angle, a ridge resembles a fortress.",
+        "mt_input": "From one angle, a ridge resembles a fortress.",
+        "translation": "एक कोण से, एक ridge एक किले की तरह लगता है।"
+      },
+      {
+        "source": "Walk sideways and the fortress turns into a branching gully.",
+        "mt_input": "Walk sideways and the fortress turns into a branching gully.",
+        "translation": "इसकी पत्तियाँ हरी होती हैं और पत्तियां एक वृक्ष के रूप में विकसित होती हैं।"
+      },
+      {
+        "source": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+        "mt_input": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+        "translation": "यह प्रभाव शक्तिशाली है क्योंकि हमारी आँखें सामग्री की जांच करने से पहले परिचित रूपरेखाओं को पहचानती हैं।"
+      },
+      {
+        "source": "Here is a first test you can perform without touching anything.",
+        "mt_input": "Here is a first test you can perform without touching anything.",
+        "translation": "यहाँ एक पहला परीक्षण है जो आप कुछ भी छूने के बिना कर सकते हैं."
+      },
+      {
+        "source": "Follow a layer across the face.",
+        "mt_input": "Follow a layer across the face.",
+        "translation": "चेहरे पर एक परत का अनुसरण करें."
+      },
+      {
+        "source": "Does it continue through several apparently separate towers?",
+        "mt_input": "Does it continue through several apparently separate towers?",
+        "translation": "यह कई अलग-अलग स्थानों से जुड़ा हुआ है।"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "भूवैज्ञानिक अध्ययन एक बेसिन का वर्णन करते हैं जो एक लंबे इतिहास में नदियों, झीलों और अन्य वातावरणों में जमा जमावों द्वारा भरा हुआ है। बाद में इन कोशिकाओं के विभाजन से कोशिकाओं की संख्या बढ़ जाती है। पानी ने अभिलेखागार बनाने में मदद की, और पानी ने इसे खोलने में मदद की। एक विस्तृत परिदृश्य की कल्पना करें जो रेत और अधिक सूक्ष्म सामग्री, परत के बाद परत प्राप्त करता है। यह एक लंबी नदी है, जिसके किनारे पर कई छोटे-छोटे द्वीप हैं और एक छोटी सी झील है। जो एक बार सागर में डूबा होता है, वह एक चट्टान का चेहरा बन जाता है।",
+    "source_sha256": "772234fc67e5c10c0358e2f436254ccca03f371b77f6bd3a3c23dd28df5bd430",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "42ab7e6fb952e2bcbe50c2001574b8f85feab90e9a917d66d918e39fe1e9d772",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+        "mt_input": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+        "translation": "भूवैज्ञानिक अध्ययन एक बेसिन का वर्णन करते हैं जो एक लंबे इतिहास में नदियों, झीलों और अन्य वातावरणों में जमा जमावों द्वारा भरा हुआ है।"
+      },
+      {
+        "source": "Later incision exposed thick sequences of those deposits.",
+        "mt_input": "Later incision exposed thick sequences of those deposits.",
+        "translation": "बाद में इन कोशिकाओं के विभाजन से कोशिकाओं की संख्या बढ़ जाती है।"
+      },
+      {
+        "source": "Water helped build the archive, and water helped cut it open.",
+        "mt_input": "Water helped build the archive, and water helped cut it open.",
+        "translation": "पानी ने अभिलेखागार बनाने में मदद की, और पानी ने इसे खोलने में मदद की।"
+      },
+      {
+        "source": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+        "mt_input": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+        "translation": "एक विस्तृत परिदृश्य की कल्पना करें जो रेत और अधिक सूक्ष्म सामग्री, परत के बाद परत प्राप्त करता है।"
+      },
+      {
+        "source": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+        "mt_input": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+        "translation": "यह एक लंबी नदी है, जिसके किनारे पर कई छोटे-छोटे द्वीप हैं और एक छोटी सी झील है।"
+      },
+      {
+        "source": "What once lay inside the basin becomes the face of a cliff.",
+        "mt_input": "What once lay inside the basin becomes the face of a cliff.",
+        "translation": "जो एक बार सागर में डूबा होता है, वह एक चट्टान का चेहरा बन जाता है।"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "एक कठोर बैंड इसके नीचे नरम सामग्री को सुरक्षित कर सकता है। यह छोटे-छोटे चैनलों में इकट्ठा होता है, उन्हें बड़ा करता है और उन चोटियों को अलग करता है जो एक बार एक अधिक निरंतर सतह से संबंधित थीं। बारिश के पानी को एक नल के जरिए बाहर निकाला जाता है। अगले ट्रेक का रास्ता आंशिक रूप से पिछले एक के द्वारा छोड़े गए ग्रूव पर निर्भर करता है। इस तरह के परिवर्तनों के कारण पृथ्वी की सतह पर वायुमंडलीय दबाव बढ़ता जाता है और वायुमंडलीय दबाव के बिना पृथ्वी की सतह स्थिर नहीं रह सकती। इसका आकार नाटकीय है। एक बार में एक छोटा सा कार्य करने के लिए यह तंत्र काम करता है। नीचे की ओर एक छोटी सी खाई है जिसके नीचे एक गुफा है। इसका आकार बदलता रहता है और इसकी बनावट भी थोड़ी अलग होती है।",
+    "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A harder band can shelter softer material below it.",
+        "mt_input": "A harder band can shelter softer material below it.",
+        "translation": "एक कठोर बैंड इसके नीचे नरम सामग्री को सुरक्षित कर सकता है।"
+      },
+      {
+        "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+        "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+        "translation": "यह छोटे-छोटे चैनलों में इकट्ठा होता है, उन्हें बड़ा करता है और उन चोटियों को अलग करता है जो एक बार एक अधिक निरंतर सतह से संबंधित थीं।"
+      },
+      {
+        "source": "Picture rain moving down a bare slope.",
+        "mt_input": "Picture rain moving down a bare slope.",
+        "translation": "बारिश के पानी को एक नल के जरिए बाहर निकाला जाता है।"
+      },
+      {
+        "source": "The route of the next trickle depends partly on the groove left by the last one.",
+        "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+        "translation": "अगले ट्रेक का रास्ता आंशिक रूप से पिछले एक के द्वारा छोड़े गए ग्रूव पर निर्भर करता है।"
+      },
+      {
+        "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+        "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+        "translation": "इस तरह के परिवर्तनों के कारण पृथ्वी की सतह पर वायुमंडलीय दबाव बढ़ता जाता है और वायुमंडलीय दबाव के बिना पृथ्वी की सतह स्थिर नहीं रह सकती।"
+      },
+      {
+        "source": "The shape is dramatic.",
+        "mt_input": "The shape is dramatic.",
+        "translation": "इसका आकार नाटकीय है।"
+      },
+      {
+        "source": "The mechanism works one small removal at a time.",
+        "mt_input": "The mechanism works one small removal at a time.",
+        "translation": "एक बार में एक छोटा सा कार्य करने के लिए यह तंत्र काम करता है।"
+      },
+      {
+        "source": "Follow a fallen grain toward the gully below.",
+        "mt_input": "Follow a fallen grain toward the gully below.",
+        "translation": "नीचे की ओर एक छोटी सी खाई है जिसके नीचे एक गुफा है।"
+      },
+      {
+        "source": "The material has changed position, leaving the remaining outline a little different.",
+        "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+        "translation": "इसका आकार बदलता रहता है और इसकी बनावट भी थोड़ी अलग होती है।"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "यह अनुक्रम एक भूवैज्ञानिक व्याख्या है, प्रत्येक स्तंभ या क्षरण के प्रत्येक प्रकरण का सटीक पुनर्निर्माण नहीं है। एक टॉवर आकार अकेले एक स्थलाकृति की तारीख या एक प्राचीन इमारत की पहचान नहीं कर सकता है। इस प्रकार की कोशिकाओं में कोशिका विभाजन और कोशिका विभाजन के बाद कोशिका विभाजन होता है, जिससे कोशिकाओं का विभाजन होता है। प्रकृति ने सामग्री और राहत का बहुत कुछ बनाया है। लोगों ने इसे स्वीकार किया। लेकिन उस अनुकूलन का एक और हिस्सा आप अंधेरे में प्रवेश करने के बाद ही देखा जा सकता है के लिए डिज़ाइन किया गया था.",
+    "source_sha256": "5dfbfd2230353ce454d674f6f57c841f6c6edc962e70e0b67fce927b15bf8f75",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "6bdc7aa27944972e0ce7ca4f0ed65e634f7f9cd57f85e80fab73bbd5c418137b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+        "mt_input": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+        "translation": "यह अनुक्रम एक भूवैज्ञानिक व्याख्या है, प्रत्येक स्तंभ या क्षरण के प्रत्येक प्रकरण का सटीक पुनर्निर्माण नहीं है।"
+      },
+      {
+        "source": "A tower shape alone cannot date a landform or identify an ancient building.",
+        "mt_input": "A tower shape alone cannot date a landform or identify an ancient building.",
+        "translation": "एक टॉवर आकार अकेले एक स्थलाकृति की तारीख या एक प्राचीन इमारत की पहचान नहीं कर सकता है।"
+      },
+      {
+        "source": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+        "mt_input": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+        "translation": "इस प्रकार की कोशिकाओं में कोशिका विभाजन और कोशिका विभाजन के बाद कोशिका विभाजन होता है, जिससे कोशिकाओं का विभाजन होता है।"
+      },
+      {
+        "source": "Nature made the material and much of the relief.",
+        "mt_input": "Nature made the material and much of the relief.",
+        "translation": "प्रकृति ने सामग्री और राहत का बहुत कुछ बनाया है।"
+      },
+      {
+        "source": "People adapted it.",
+        "mt_input": "People adapted it.",
+        "translation": "लोगों ने इसे स्वीकार किया।"
+      },
+      {
+        "source": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+        "mt_input": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+        "translation": "लेकिन उस अनुकूलन का एक और हिस्सा आप अंधेरे में प्रवेश करने के बाद ही देखा जा सकता है के लिए डिज़ाइन किया गया था."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "डुंगकर और पियांग में, गुफा स्थान एक बहुत अलग प्रकार के परिदृश्य को संरक्षित करते हैं: चित्रित रेखाओं से बनाया गया एक। बाहर, आंखें गुफाओं और खुली चट्टानों के माध्यम से चलती हैं। इसकी रचनाओं में नाटक, नाटकीय कथाएँ और धार्मिक कथाएँ सम्मिलित हैं। इसका मुख्य कारण परिवर्तन की खोज है। एक दूर की खाई मानवीय ध्यान के लिए एक कमरा बन जाती है। यह केवल एक खाली छेद नहीं है जिसने बाद में एक कहानी हासिल की है। चित्रकला की दृष्टि से यह एक अद्वितीय कार्य है।",
+    "source_sha256": "7318003e16e2fc07dc3cf8fb0c754453f3bb33bc5c6f900118a21cc780fd4993",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d180fdef514ed254e980dd180f7fafef6789118f5d3bd69b9952b0a00582c4f9",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+        "mt_input": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+        "translation": "डुंगकर और पियांग में, गुफा स्थान एक बहुत अलग प्रकार के परिदृश्य को संरक्षित करते हैं: चित्रित रेखाओं से बनाया गया एक।"
+      },
+      {
+        "source": "Outside, the eye moves across gullies and exposed slopes.",
+        "mt_input": "Outside, the eye moves across gullies and exposed slopes.",
+        "translation": "बाहर, आंखें गुफाओं और खुली चट्टानों के माध्यम से चलती हैं।"
+      },
+      {
+        "source": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+        "mt_input": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+        "translation": "इसकी रचनाओं में नाटक, नाटकीय कथाएँ और धार्मिक कथाएँ सम्मिलित हैं।"
+      },
+      {
+        "source": "The change in scale is the discovery.",
+        "mt_input": "The change in scale is the discovery.",
+        "translation": "इसका मुख्य कारण परिवर्तन की खोज है।"
+      },
+      {
+        "source": "A distant cavity becomes a room intended for human attention.",
+        "mt_input": "A distant cavity becomes a room intended for human attention.",
+        "translation": "एक दूर की खाई मानवीय ध्यान के लिए एक कमरा बन जाती है।"
+      },
+      {
+        "source": "This is not simply an empty hole that later acquired a story.",
+        "mt_input": "This is not simply an empty hole that later acquired a story.",
+        "translation": "यह केवल एक खाली छेद नहीं है जिसने बाद में एक कहानी हासिल की है।"
+      },
+      {
+        "source": "The painted surface is evidence of purposeful work.",
+        "mt_input": "The painted surface is evidence of purposeful work.",
+        "translation": "चित्रकला की दृष्टि से यह एक अद्वितीय कार्य है।"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "अपनी आँखों को समायोजित करते समय एक प्रवेश द्वार पर ठहरने की कल्पना करें. पहले एक सीमा उभरती है, फिर एक आकृति, फिर पड़ोसी दृश्यों के बीच संबंध। आप चित्र के बजाय अपने सिर को हिलाएं. इसका निर्देशन संजीव कुमार ने किया है। कला इतिहासकार इन छवियों की तुलना अन्य बौद्ध कार्यों और उनके विषयों और संबंधों को समझने के लिए पाठों के साथ करते हैं। एक चेहरा, एक कपड़ा या एक दृश्य की व्यवस्था इस विशेष चट्टान से परे संबंधों के लिए एक संकेत बन सकता है।",
+    "source_sha256": "651e4eb29ac1b8bab50bd3e726a0536a75cf1f768feccbeb0838cefc30c47350",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ed9941d728e17387c8cde0817dda7cd9bd23d17301c872f783a5ca7abb5ee6aa",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine pausing at an entrance while your eyes adjust.",
+        "mt_input": "Imagine pausing at an entrance while your eyes adjust.",
+        "translation": "अपनी आँखों को समायोजित करते समय एक प्रवेश द्वार पर ठहरने की कल्पना करें."
+      },
+      {
+        "source": "A border emerges first, then a figure, then the relationship between neighboring scenes.",
+        "mt_input": "A border emerges first, then a figure, then the relationship between neighboring scenes.",
+        "translation": "पहले एक सीमा उभरती है, फिर एक आकृति, फिर पड़ोसी दृश्यों के बीच संबंध।"
+      },
+      {
+        "source": "You move your head rather than the painting.",
+        "mt_input": "You move your head rather than the painting.",
+        "translation": "आप चित्र के बजाय अपने सिर को हिलाएं."
+      },
+      {
+        "source": "The room directs the encounter.",
+        "mt_input": "The room directs the encounter.",
+        "translation": "इसका निर्देशन संजीव कुमार ने किया है।"
+      },
+      {
+        "source": "Art historians compare these images with other Buddhist works and with texts to understand their subjects and connections.",
+        "mt_input": "Art historians compare these images with other Buddhist works and with texts to understand their subjects and connections.",
+        "translation": "कला इतिहासकार इन छवियों की तुलना अन्य बौद्ध कार्यों और उनके विषयों और संबंधों को समझने के लिए पाठों के साथ करते हैं।"
+      },
+      {
+        "source": "A face, a garment, or the arrangement of a scene can become a clue to relationships extending beyond this particular cliff.",
+        "mt_input": "A face, a garment, or the arrangement of a scene can become a clue to relationships extending beyond this particular cliff.",
+        "translation": "एक चेहरा, एक कपड़ा या एक दृश्य की व्यवस्था इस विशेष चट्टान से परे संबंधों के लिए एक संकेत बन सकता है।"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "इसका अर्थ यह है कि किसी रेखा को रेखांकित करने के लिये उस रेखा को रेखांकित बिंदु या बिंदु रेखा कहा जाता है। एक जीवंत जीवित पैच का मतलब यह नहीं है कि पूरी छवि अपरिवर्तित रही है। एक गुफा में अभी भी एक प्रवेश द्वार, एक छत और बाहरी दुनिया के साथ संपर्क होता है। इसकी एक विशेषता यह है कि इसकी सतह पर कोई प्रकाश नहीं पड़ता है। चित्र में दिखाई देने वाली सामग्री कहानी का एक हिस्सा है। एक छवि को संरक्षित करने के लिए उस सामग्री को उस स्थान पर रखने की आवश्यकता होती है, न कि केवल याद रखने के लिए कि एक बार तस्वीर ने क्या दिखाया था। एक पूर्ण पंक्ति और एक गुम पैच के बीच की सीमा को देखें. एक छोटा सा नुकसान भी उस कनेक्शन को तोड़ सकता है जो एक बार पूरे दृश्य को पढ़ने योग्य बना देता था।",
+    "source_sha256": "0f21ff9c0454c0b99fcd00696113a3fe754bb4d6a367b058e00e107a237612cf",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "22b90f61d15808cfdb6a0180fe2178eb522db84984bab1580fb9becdcca56a05",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+        "mt_input": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+        "translation": "इसका अर्थ यह है कि किसी रेखा को रेखांकित करने के लिये उस रेखा को रेखांकित बिंदु या बिंदु रेखा कहा जाता है।"
+      },
+      {
+        "source": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+        "mt_input": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+        "translation": "एक जीवंत जीवित पैच का मतलब यह नहीं है कि पूरी छवि अपरिवर्तित रही है।"
+      },
+      {
+        "source": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+        "mt_input": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+        "translation": "एक गुफा में अभी भी एक प्रवेश द्वार, एक छत और बाहरी दुनिया के साथ संपर्क होता है।"
+      },
+      {
+        "source": "Imagine light moving across a flaking edge without anyone touching it.",
+        "mt_input": "Imagine light moving across a flaking edge without anyone touching it.",
+        "translation": "इसकी एक विशेषता यह है कि इसकी सतह पर कोई प्रकाश नहीं पड़ता है।"
+      },
+      {
+        "source": "The material carrying the picture is part of the story.",
+        "mt_input": "The material carrying the picture is part of the story.",
+        "translation": "चित्र में दिखाई देने वाली सामग्री कहानी का एक हिस्सा है।"
+      },
+      {
+        "source": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+        "mt_input": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+        "translation": "एक छवि को संरक्षित करने के लिए उस सामग्री को उस स्थान पर रखने की आवश्यकता होती है, न कि केवल याद रखने के लिए कि एक बार तस्वीर ने क्या दिखाया था।"
+      },
+      {
+        "source": "Watch the boundary between a complete line and a missing patch.",
+        "mt_input": "Watch the boundary between a complete line and a missing patch.",
+        "translation": "एक पूर्ण पंक्ति और एक गुम पैच के बीच की सीमा को देखें."
+      },
+      {
+        "source": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+        "mt_input": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+        "translation": "एक छोटा सा नुकसान भी उस कनेक्शन को तोड़ सकता है जो एक बार पूरे दृश्य को पढ़ने योग्य बना देता था।"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "व्यक्तिगत चित्रों की तारीखों और संरक्षण के लिए विशिष्ट सबूत की आवश्यकता होती है; एक सुंदर शैली किसी विशेष राजकुमारी की पहचान नहीं करती है या यह साबित नहीं करती है कि प्रत्येक गुफा एक सदी से संबंधित है। ये बौद्ध स्मारक एक लंबे क्षेत्रीय इतिहास के भीतर हैं। उनकी रचनाओं में अद्भुत कल्पनाशीलता है, जो कभी न समाप्त होने वाली है। फिर भी, अगला पहाड़ लोगों को एक अलग तरह की छवि के माध्यम से आकर्षित करता है। इसका मुख्य आकर्षण यह है कि यह दूर से ही दिखाई देता है और इसकी यात्रा शीर्ष पर समाप्त नहीं होती है।",
+    "source_sha256": "2c91448222e193d233b930e86a2cf195e6e6e46c73648e5c42d8d44161872a5e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d65acab23b5b625a1c8f74810a04fb133a121286bac202baf6c4ebf9e50e2e8f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+        "mt_input": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+        "translation": "व्यक्तिगत चित्रों की तारीखों और संरक्षण के लिए विशिष्ट सबूत की आवश्यकता होती है; एक सुंदर शैली किसी विशेष राजकुमारी की पहचान नहीं करती है या यह साबित नहीं करती है कि प्रत्येक गुफा एक सदी से संबंधित है।"
+      },
+      {
+        "source": "These are Buddhist monuments within a longer regional history.",
+        "mt_input": "These are Buddhist monuments within a longer regional history.",
+        "translation": "ये बौद्ध स्मारक एक लंबे क्षेत्रीय इतिहास के भीतर हैं।"
+      },
+      {
+        "source": "Their survival is remarkable enough without paint that supposedly never fades.",
+        "mt_input": "Their survival is remarkable enough without paint that supposedly never fades.",
+        "translation": "उनकी रचनाओं में अद्भुत कल्पनाशीलता है, जो कभी न समाप्त होने वाली है।"
+      },
+      {
+        "source": "Yet the next mountain draws people through a different kind of image.",
+        "mt_input": "Yet the next mountain draws people through a different kind of image.",
+        "translation": "फिर भी, अगला पहाड़ लोगों को एक अलग तरह की छवि के माध्यम से आकर्षित करता है।"
+      },
+      {
+        "source": "There, the important shape is visible from far away, and the journey does not end at the top.",
+        "mt_input": "There, the important shape is visible from far away, and the journey does not end at the top.",
+        "translation": "इसका मुख्य आकर्षण यह है कि यह दूर से ही दिखाई देता है और इसकी यात्रा शीर्ष पर समाप्त नहीं होती है।"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "कैलाश पर्वत पश्चिमी तिब्बती परिदृश्य से ऊपर उठता है, जिसमें एक स्पष्ट रूप से पहचानने योग्य प्रोफ़ाइल है। हिंदू, बौद्ध, जैन और बोन परंपराओं के लिए, यह गहरा धार्मिक महत्व रखता है। कभी-कभी यह पूछा जाता है कि किसने सबसे पहले इसका आविष्कार किया था। इसके आसपास के क्षेत्रों में अधिक वर्षा होती है। तीर्थयात्री एक सर्किट का पालन करते हैं, जिसे आमतौर पर लगभग 52 किलोमीटर के रूप में वर्णित किया जाता है। यह पर्वत एक ऐसे मार्ग का केंद्र बन जाता है जिसका अर्थ सबसे ऊँचे बिंदु को प्राप्त करके मापा नहीं जाता है।",
+    "source_sha256": "f307666c765b8e31abdbcd6668c85db1992f87008874df73f860bf0f8d44f2b0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d3b22c08f0a180fe18dfe869a98c5671bf3cedbbe5b6c9798b226d32cdc9e4b9",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [
+      "52"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+        "mt_input": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+        "translation": "कैलाश पर्वत पश्चिमी तिब्बती परिदृश्य से ऊपर उठता है, जिसमें एक स्पष्ट रूप से पहचानने योग्य प्रोफ़ाइल है।"
+      },
+      {
+        "source": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+        "mt_input": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+        "translation": "हिंदू, बौद्ध, जैन और बोन परंपराओं के लिए, यह गहरा धार्मिक महत्व रखता है।"
+      },
+      {
+        "source": "Visitors often ask who reached the summit first.",
+        "mt_input": "Visitors often ask who reached the summit first.",
+        "translation": "कभी-कभी यह पूछा जाता है कि किसने सबसे पहले इसका आविष्कार किया था।"
+      },
+      {
+        "source": "But the more revealing movement takes place around it.",
+        "mt_input": "But the more revealing movement takes place around it.",
+        "translation": "इसके आसपास के क्षेत्रों में अधिक वर्षा होती है।"
+      },
+      {
+        "source": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+        "mt_input": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+        "translation": "तीर्थयात्री एक सर्किट का पालन करते हैं, जिसे आमतौर पर लगभग 52 किलोमीटर के रूप में वर्णित किया जाता है।"
+      },
+      {
+        "source": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+        "mt_input": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+        "translation": "यह पर्वत एक ऐसे मार्ग का केंद्र बन जाता है जिसका अर्थ सबसे ऊँचे बिंदु को प्राप्त करके मापा नहीं जाता है।"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "इस प्रकार की रेखाओं को रेखावर्ती रेखाएँ कहते हैं, जो एक बिंदु से दूसरे बिंदु तक चलती हैं और फिर वापस लौटती हैं। एक पहाड़ी से एक सड़क से देखा गया एक दृश्य है। एक कठिन यात्रा के दौरान एक पहाड़ से मिलना दृश्यों और शारीरिक प्रयासों की एक श्रृंखला बन जाता है। इसका प्रत्येक खंड अपने आसपास के क्षेत्र को बदलता रहता है। इनके अनुसार धर्म का अर्थ है जीवन का मार्ग। इसके अलावा, यह भी समझा जा सकता है कि क्यों एक शिखर सम्मेलन की तस्वीर अनुभव को बहुत कम कर देती है।",
+    "source_sha256": "5692b8ec03d15616679c9ad97815d17b60150f063a129abeabd6742d6b743666",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0d58b93b7962421151ed05b78b5a209998a4f22a947193ac0d126ccfb1ece9ee",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+        "mt_input": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+        "translation": "इस प्रकार की रेखाओं को रेखावर्ती रेखाएँ कहते हैं, जो एक बिंदु से दूसरे बिंदु तक चलती हैं और फिर वापस लौटती हैं।"
+      },
+      {
+        "source": "A mountain seen from a road is one view.",
+        "mt_input": "A mountain seen from a road is one view.",
+        "translation": "एक पहाड़ी से एक सड़क से देखा गया एक दृश्य है।"
+      },
+      {
+        "source": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+        "mt_input": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+        "translation": "एक कठिन यात्रा के दौरान एक पहाड़ से मिलना दृश्यों और शारीरिक प्रयासों की एक श्रृंखला बन जाता है।"
+      },
+      {
+        "source": "Each turn changes your position around something that remains central.",
+        "mt_input": "Each turn changes your position around something that remains central.",
+        "translation": "इसका प्रत्येक खंड अपने आसपास के क्षेत्र को बदलता रहता है।"
+      },
+      {
+        "source": "For participants, the route belongs to living religious practice.",
+        "mt_input": "For participants, the route belongs to living religious practice.",
+        "translation": "इनके अनुसार धर्म का अर्थ है जीवन का मार्ग।"
+      },
+      {
+        "source": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+        "mt_input": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+        "translation": "इसके अलावा, यह भी समझा जा सकता है कि क्यों एक शिखर सम्मेलन की तस्वीर अनुभव को बहुत कम कर देती है।"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "अब नक्शे को बड़ा करें. महान कैलाश और मनसारोवर क्षेत्र सिंधु, सुल्तानी, कर्णाली और यर्लंग त्सांगपो सहित प्रमुख एशियाई नदी प्रणालियों को खिलाने वाले शीर्ष जल के साथ जुड़ा हुआ है। ये अलग-अलग क्षेत्रों में पाए जाते हैं। चार बड़े नदी शिखर पर चार समान outlets से नहीं बहते हैं। एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में। पर्वत की धार्मिक भूगोल और क्षेत्र की भौतिक भूगोल एक ही मानचित्र बनने के बिना मिलते हैं।",
+    "source_sha256": "dc6e56e96f8bb719b0ce8d9eaef03f94c77c7bd7cee321f62f70ce1c17f98de2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "5f71995f327a51bf7c676a8abf8eb0adad78b9e690d3a1d2e9250bbe40bde2bc",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now widen the map.",
+        "mt_input": "Now widen the map.",
+        "translation": "अब नक्शे को बड़ा करें."
+      },
+      {
+        "source": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+        "mt_input": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+        "translation": "महान कैलाश और मनसारोवर क्षेत्र सिंधु, सुल्तानी, कर्णाली और यर्लंग त्सांगपो सहित प्रमुख एशियाई नदी प्रणालियों को खिलाने वाले शीर्ष जल के साथ जुड़ा हुआ है।"
+      },
+      {
+        "source": "These are separate drainage areas.",
+        "mt_input": "These are separate drainage areas.",
+        "translation": "ये अलग-अलग क्षेत्रों में पाए जाते हैं।"
+      },
+      {
+        "source": "Four great rivers do not pour from four identical outlets on the summit.",
+        "mt_input": "Four great rivers do not pour from four identical outlets on the summit.",
+        "translation": "चार बड़े नदी शिखर पर चार समान outlets से नहीं बहते हैं।"
+      },
+      {
+        "source": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+        "mt_input": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+        "translation": "एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में।"
+      },
+      {
+        "source": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+        "mt_input": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+        "translation": "पर्वत की धार्मिक भूगोल और क्षेत्र की भौतिक भूगोल एक ही मानचित्र बनने के बिना मिलते हैं।"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "कैलाश में कोई सामान्य रूप से मान्यता प्राप्त दस्तावेजीकृत आधुनिक शिखर चढ़ाई नहीं है, और इसके पवित्र स्थिति के सम्मान के लिए चढ़ाई पर प्रतिबंध है। यह दुनिया का एकमात्र ऐसा पर्वत नहीं है जिस पर चढ़ाई नहीं हुई है और न ही इसके निर्माण का कोई प्रमाण है। धार्मिक परंपराओं को परंपराओं के रूप में वर्णित किया जाना चाहिए, भूवैज्ञानिक मापों में नहीं बदलना चाहिए। अधिक दिलचस्प सीमा कहीं और है: एक स्थान तीर्थयात्रा के माध्यम से गहराई से जाना जा सकता है, जबकि एक अन्य ऐतिहासिक प्रश्न में अनिश्चित रहता है। एक पुराने पश्चिमी राज्य की सीट कहाँ थी?",
+    "source_sha256": "31edff584f8166a5caa6ee9e7ceaf7c618d8937e20fbc979b54d2f503ce017e5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bd3b949dc48c4d62f1006d978dcd9f46228ad040cfdcf238588ee5bb397f0f0d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+        "mt_input": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+        "translation": "कैलाश में कोई सामान्य रूप से मान्यता प्राप्त दस्तावेजीकृत आधुनिक शिखर चढ़ाई नहीं है, और इसके पवित्र स्थिति के सम्मान के लिए चढ़ाई पर प्रतिबंध है।"
+      },
+      {
+        "source": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+        "mt_input": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+        "translation": "यह दुनिया का एकमात्र ऐसा पर्वत नहीं है जिस पर चढ़ाई नहीं हुई है और न ही इसके निर्माण का कोई प्रमाण है।"
+      },
+      {
+        "source": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+        "mt_input": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+        "translation": "धार्मिक परंपराओं को परंपराओं के रूप में वर्णित किया जाना चाहिए, भूवैज्ञानिक मापों में नहीं बदलना चाहिए।"
+      },
+      {
+        "source": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+        "mt_input": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+        "translation": "अधिक दिलचस्प सीमा कहीं और है: एक स्थान तीर्थयात्रा के माध्यम से गहराई से जाना जा सकता है, जबकि एक अन्य ऐतिहासिक प्रश्न में अनिश्चित रहता है।"
+      },
+      {
+        "source": "Where was the seat of an older western kingdom?",
+        "mt_input": "Where was the seat of an older western kingdom?",
+        "translation": "एक पुराने पश्चिमी राज्य की सीट कहाँ थी?"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "इसका नाम पश्चिमी तिब्बत के प्रारंभिक इतिहास की ओर हमें ले जाता है और जिसे ज़ांज़ुंग के नाम से जाना जाता है। यहाँ, खंडहर, बाद की परंपराएं और प्रारंभिक लिखित संदर्भों को एक ही बातचीत में लाया जाना चाहिए। आकर्षक संस्करण सरल है: एक चट्टान की ओर इशारा करें, इसे एक खोई हुई राजधानी कहें और खाली कमरे को बाकी की व्याख्या करने दें। सबूत अधिक मांग यात्रा के लिए पूछता है. कौन-सा स्थान पुराना नाम वास्तव में पहचानता है?",
+    "source_sha256": "7cbbfff32e572821298e31810463b117d5aa6f96b0287f303af3b3887c7d0e5e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "00448d1c1cfb3bdaffeb6f6699165c12123af3e6e2a0eb1c9a14299557bba590",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+        "mt_input": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+        "translation": "इसका नाम पश्चिमी तिब्बत के प्रारंभिक इतिहास की ओर हमें ले जाता है और जिसे ज़ांज़ुंग के नाम से जाना जाता है।"
+      },
+      {
+        "source": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+        "mt_input": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+        "translation": "यहाँ, खंडहर, बाद की परंपराएं और प्रारंभिक लिखित संदर्भों को एक ही बातचीत में लाया जाना चाहिए।"
+      },
+      {
+        "source": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+        "mt_input": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+        "translation": "आकर्षक संस्करण सरल है: एक चट्टान की ओर इशारा करें, इसे एक खोई हुई राजधानी कहें और खाली कमरे को बाकी की व्याख्या करने दें।"
+      },
+      {
+        "source": "The evidence asks for a more demanding journey.",
+        "mt_input": "The evidence asks for a more demanding journey.",
+        "translation": "सबूत अधिक मांग यात्रा के लिए पूछता है."
+      },
+      {
+        "source": "Which site does the old name actually identify?",
+        "mt_input": "Which site does the old name actually identify?",
+        "translation": "कौन-सा स्थान पुराना नाम वास्तव में पहचानता है?"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "अनुसंधान ने ऊपरी सुल्तानगंज क्षेत्र में एक से अधिक उम्मीदवारों पर विचार किया है, जिसमें खींगलुंग गांव के पास खंडहर और खार्डोंग की साइट भी शामिल है। प्रारंभिक दस्तावेज़ पश्चिमी तिब्बती शक्ति के महत्व की स्थापना करते हैं, लेकिन अपने राजनीतिक सीट के लिए एक सरल आधुनिक स्थान पिन प्रदान नहीं करते हैं। एक पूर्ण नक्शे पर दो लेबलों की बजाय एक परिदृश्य पर दो स्थानों को चित्रित करें। प्रत्येक को अपनी इमारतों, जमाओं, कालक्रम और आसपास के मार्गों के संबंधों के माध्यम से जांचा जाना चाहिए।",
+    "source_sha256": "22b4c330d33854ca52aee0ed991acf3d4a86d4295bdb2a03ba99ee2977e13dea",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "36b4653e15797739b802adc4c53e453b4f8a9bd70b35db238f181a424fdd8ae8",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+        "mt_input": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+        "translation": "अनुसंधान ने ऊपरी सुल्तानगंज क्षेत्र में एक से अधिक उम्मीदवारों पर विचार किया है, जिसमें खींगलुंग गांव के पास खंडहर और खार्डोंग की साइट भी शामिल है।"
+      },
+      {
+        "source": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+        "mt_input": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+        "translation": "प्रारंभिक दस्तावेज़ पश्चिमी तिब्बती शक्ति के महत्व की स्थापना करते हैं, लेकिन अपने राजनीतिक सीट के लिए एक सरल आधुनिक स्थान पिन प्रदान नहीं करते हैं।"
+      },
+      {
+        "source": "Picture two places on a landscape rather than two labels on a finished map.",
+        "mt_input": "Picture two places on a landscape rather than two labels on a finished map.",
+        "translation": "एक पूर्ण नक्शे पर दो लेबलों की बजाय एक परिदृश्य पर दो स्थानों को चित्रित करें।"
+      },
+      {
+        "source": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+        "mt_input": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+        "translation": "प्रत्येक को अपनी इमारतों, जमाओं, कालक्रम और आसपास के मार्गों के संबंधों के माध्यम से जांचा जाना चाहिए।"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "इसकी दीवारों के आधार पर एक छोटा सा मंदिर बना हुआ है। इसका अर्थ यह है कि यहाँ पर कुछ भी हो सकता है। यह स्थिति सुझाव दे सकती है कि यह एक पथ, एक ढाल या किसी अन्य संरचना से कैसे संबंधित है। लेकिन इसकी पहचान सबूतों की एक लंबी श्रृंखला से आती है। एक उदाहरण एक अर्थपूर्ण संदर्भ से संबंधित होना चाहिए। एक वस्तु को रिकॉर्ड किया जाना चाहिए जहां यह पाया गया था। सबसे मजबूत संकेत एक नाटकीय हवाई शॉट में गायब होने के लिए काफी छोटा हो सकता है। अब दीवार के साथ विपरीत दिशा से वापस देखो. इसका अर्थ यह है कि द्रव्यमान के साथ ही गति भी बदलती रहती है। इस संबंध में निर्माण और उपयोग की एक श्रृंखला सामने आ सकती है।",
+    "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine walking along the base of a ruined wall.",
+        "mt_input": "Imagine walking along the base of a ruined wall.",
+        "translation": "इसकी दीवारों के आधार पर एक छोटा सा मंदिर बना हुआ है।"
+      },
+      {
+        "source": "The outline tells you that something stood here.",
+        "mt_input": "The outline tells you that something stood here.",
+        "translation": "इसका अर्थ यह है कि यहाँ पर कुछ भी हो सकता है।"
+      },
+      {
+        "source": "The position may suggest how it related to a path, a slope, or another structure.",
+        "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+        "translation": "यह स्थिति सुझाव दे सकती है कि यह एक पथ, एक ढाल या किसी अन्य संरचना से कैसे संबंधित है।"
+      },
+      {
+        "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+        "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+        "translation": "लेकिन इसकी पहचान सबूतों की एक लंबी श्रृंखला से आती है।"
+      },
+      {
+        "source": "A sample must belong to a meaningful context.",
+        "mt_input": "A sample must belong to a meaningful context.",
+        "translation": "एक उदाहरण एक अर्थपूर्ण संदर्भ से संबंधित होना चाहिए।"
+      },
+      {
+        "source": "An object must be recorded where it was found.",
+        "mt_input": "An object must be recorded where it was found.",
+        "translation": "एक वस्तु को रिकॉर्ड किया जाना चाहिए जहां यह पाया गया था।"
+      },
+      {
+        "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+        "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+        "translation": "सबसे मजबूत संकेत एक नाटकीय हवाई शॉट में गायब होने के लिए काफी छोटा हो सकता है।"
+      },
+      {
+        "source": "Now look back along the wall from the opposite direction.",
+        "mt_input": "Now look back along the wall from the opposite direction.",
+        "translation": "अब दीवार के साथ विपरीत दिशा से वापस देखो."
+      },
+      {
+        "source": "The striking outline remains, but its relationship to the ground changes.",
+        "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+        "translation": "इसका अर्थ यह है कि द्रव्यमान के साथ ही गति भी बदलती रहती है।"
+      },
+      {
+        "source": "That relationship is where a sequence of building and use can begin to emerge.",
+        "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+        "translation": "इस संबंध में निर्माण और उपयोग की एक श्रृंखला सामने आ सकती है।"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "जैन और बौद्ध धर्म के अनुयायियों के अनुसार, सभी ग्रहों की स्थिति एक समान नहीं होती है और सभी ग्रहों की स्थिति अलग-अलग होती है। इसका अर्थ यह नहीं है कि कोई भी व्यक्ति इतिहास का एक अभिन्न अंग है, न ही यह कि कोई व्यक्ति इतिहास का एक अभिन्न अंग है। इन स्थानों को देखने के लिए पर्यटक आते रहते हैं। अगले दृश्य में एक और पहचान की समस्या है, इस बार चमकती हुई दिन की रोशनी में। यह झील टर्की की खाड़ी से लगती है। उस रंग वास्तव में हमें अपने पानी के बारे में क्या बता सकता है?",
+    "source_sha256": "ff156d2b615c55b7c936f8705de406080178a44982435b357281ffcd7b637d34",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0b0d21bb7cdf1ff32a732f593f7c12e80e6a3a828b513fb5b23305d396860695",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+        "mt_input": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+        "translation": "जैन और बौद्ध धर्म के अनुयायियों के अनुसार, सभी ग्रहों की स्थिति एक समान नहीं होती है और सभी ग्रहों की स्थिति अलग-अलग होती है।"
+      },
+      {
+        "source": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+        "mt_input": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+        "translation": "इसका अर्थ यह नहीं है कि कोई भी व्यक्ति इतिहास का एक अभिन्न अंग है, न ही यह कि कोई व्यक्ति इतिहास का एक अभिन्न अंग है।"
+      },
+      {
+        "source": "Let the competing locations stay visible.",
+        "mt_input": "Let the competing locations stay visible.",
+        "translation": "इन स्थानों को देखने के लिए पर्यटक आते रहते हैं।"
+      },
+      {
+        "source": "The next landscape poses another identification problem, this time in bright daylight.",
+        "mt_input": "The next landscape poses another identification problem, this time in bright daylight.",
+        "translation": "अगले दृश्य में एक और पहचान की समस्या है, इस बार चमकती हुई दिन की रोशनी में।"
+      },
+      {
+        "source": "A lake looks turquoise from the pass.",
+        "mt_input": "A lake looks turquoise from the pass.",
+        "translation": "यह झील टर्की की खाड़ी से लगती है।"
+      },
+      {
+        "source": "What can that colour actually tell us about its water?",
+        "mt_input": "What can that colour actually tell us about its water?",
+        "translation": "उस रंग वास्तव में हमें अपने पानी के बारे में क्या बता सकता है?"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "इसकी जड़ें वृक्षों और झाड़ियों की जड़ों में पाई जाती हैं। ऊपर से, एक रेंज चमकदार टर्की दिखाई देती है, जबकि एक अन्य बादल के नीचे अंधेरा हो जाता है। बदलती छवि अप्रतिरोधी है। लेकिन रंग विशेष परिस्थितियों में सतह का एक दृश्य है, पानी का पूर्ण विश्लेषण नहीं है। यह घाटी से निकलकर समुद्र में जा मिलता है। जो एक एकल चमकदार आकार के रूप में दिखता था, वह एक जलरेखा, एक समुद्र तट, एक खाड़ी में प्रवेश करने वाली एक नदी और एक जलग्रहण क्षेत्र को घेरने वाले पहाड़ बन जाता है।",
+    "source_sha256": "0e5be8cbca3c954d61ab082c7bca4a6b153498a9223e73fa83de5505f90e9163",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f99fb61098fc6874fde9ba487ed4a26bc1bfa1b88c7a5733b88f6f43ed9440e5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Yamdrok spreads between high slopes in branching arms and bays.",
+        "mt_input": "Yamdrok spreads between high slopes in branching arms and bays.",
+        "translation": "इसकी जड़ें वृक्षों और झाड़ियों की जड़ों में पाई जाती हैं।"
+      },
+      {
+        "source": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+        "mt_input": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+        "translation": "ऊपर से, एक रेंज चमकदार टर्की दिखाई देती है, जबकि एक अन्य बादल के नीचे अंधेरा हो जाता है।"
+      },
+      {
+        "source": "The changing image is irresistible.",
+        "mt_input": "The changing image is irresistible.",
+        "translation": "बदलती छवि अप्रतिरोधी है।"
+      },
+      {
+        "source": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+        "mt_input": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+        "translation": "लेकिन रंग विशेष परिस्थितियों में सतह का एक दृश्य है, पानी का पूर्ण विश्लेषण नहीं है।"
+      },
+      {
+        "source": "Imagine descending from the pass toward the shore.",
+        "mt_input": "Imagine descending from the pass toward the shore.",
+        "translation": "यह घाटी से निकलकर समुद्र में जा मिलता है।"
+      },
+      {
+        "source": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+        "mt_input": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+        "translation": "जो एक एकल चमकदार आकार के रूप में दिखता था, वह एक जलरेखा, एक समुद्र तट, एक खाड़ी में प्रवेश करने वाली एक नदी और एक जलग्रहण क्षेत्र को घेरने वाले पहाड़ बन जाता है।"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "इसका अध्ययन एक बंद आंतरिक झील प्रणाली के रूप में किया जाता है। पानी वर्षा और बहाव के माध्यम से आ सकता है, जबकि वाष्पीकरण पानी को वायुमंडल में वापस ले जाता है। एक झील को पानी खोने के लिए बाहर बहने वाली एक स्पष्ट नदी की आवश्यकता नहीं होती है। एक सामान्य दिन की सतह की कल्पना करें: कोई भी विशाल ड्रेन नहीं खुलता है, फिर भी पूरे उजागर क्षेत्र में विनिमय जारी रहता है। समय के साथ, इनपुट, हानि और भंडारण के बीच संतुलन तटरेखा की स्थिति को बदल देता है। यह एक सक्रिय प्रणाली का हिस्सा है।",
+    "source_sha256": "5da9a77c0946380ed52c5ba9535f8bff533abdba6a05da9bc7ae1617fb3572bf",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "94b11f7e95e0bab6b0481fa4d8a05151c244882d6897a656ac950a80ba18b024",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Yamdrok is studied as a closed inland lake system.",
+        "mt_input": "Yamdrok is studied as a closed inland lake system.",
+        "translation": "इसका अध्ययन एक बंद आंतरिक झील प्रणाली के रूप में किया जाता है।"
+      },
+      {
+        "source": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+        "mt_input": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+        "translation": "पानी वर्षा और बहाव के माध्यम से आ सकता है, जबकि वाष्पीकरण पानी को वायुमंडल में वापस ले जाता है।"
+      },
+      {
+        "source": "A lake does not need a visible river flowing out to lose water.",
+        "mt_input": "A lake does not need a visible river flowing out to lose water.",
+        "translation": "एक झील को पानी खोने के लिए बाहर बहने वाली एक स्पष्ट नदी की आवश्यकता नहीं होती है।"
+      },
+      {
+        "source": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+        "mt_input": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+        "translation": "एक सामान्य दिन की सतह की कल्पना करें: कोई भी विशाल ड्रेन नहीं खुलता है, फिर भी पूरे उजागर क्षेत्र में विनिमय जारी रहता है।"
+      },
+      {
+        "source": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+        "mt_input": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+        "translation": "समय के साथ, इनपुट, हानि और भंडारण के बीच संतुलन तटरेखा की स्थिति को बदल देता है।"
+      },
+      {
+        "source": "The quiet surface is part of an active system.",
+        "mt_input": "The quiet surface is part of an active system.",
+        "translation": "यह एक सक्रिय प्रणाली का हिस्सा है।"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "अब पानी पीछे छोड़ता है क्या का पालन करें. विघटित सामग्री आसपास की चट्टानों और धाराओं से आती है; वाष्पीकरण और खनिज प्रक्रियाएं झील के रसायन को प्रभावित करती हैं। वैज्ञानिकों ने पानी के नमूने लिए हैं और इस बेसिन में झीलों की तुलना की है। उन्होंने क्षेत्र और स्तर में परिवर्तन की जांच करने के लिए अवलोकनों और उपग्रह रिकॉर्डों का भी उपयोग किया है। एक ही खाड़ी की तुलना कई सालों से अलग-अलग तस्वीरों से की जा रही है। एक तटरेखा शिफ्ट पूरे जलग्रहण क्षेत्र के बारे में एक सवाल बन जाता है, न केवल रंग जो पहली बार आपकी आंखों को पकड़ लिया।",
+    "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now follow what water leaves behind.",
+        "mt_input": "Now follow what water leaves behind.",
+        "translation": "अब पानी पीछे छोड़ता है क्या का पालन करें."
+      },
+      {
+        "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+        "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+        "translation": "विघटित सामग्री आसपास की चट्टानों और धाराओं से आती है; वाष्पीकरण और खनिज प्रक्रियाएं झील के रसायन को प्रभावित करती हैं।"
+      },
+      {
+        "source": "Researchers have sampled waters and compared lakes across this basin.",
+        "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+        "translation": "वैज्ञानिकों ने पानी के नमूने लिए हैं और इस बेसिन में झीलों की तुलना की है।"
+      },
+      {
+        "source": "They have also used observations and satellite records to investigate changing area and level.",
+        "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+        "translation": "उन्होंने क्षेत्र और स्तर में परिवर्तन की जांच करने के लिए अवलोकनों और उपग्रह रिकॉर्डों का भी उपयोग किया है।"
+      },
+      {
+        "source": "Imagine comparing the same bay in images taken years apart.",
+        "mt_input": "Imagine comparing the same bay in images taken years apart.",
+        "translation": "एक ही खाड़ी की तुलना कई सालों से अलग-अलग तस्वीरों से की जा रही है।"
+      },
+      {
+        "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+        "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+        "translation": "एक तटरेखा शिफ्ट पूरे जलग्रहण क्षेत्र के बारे में एक सवाल बन जाता है, न केवल रंग जो पहली बार आपकी आंखों को पकड़ लिया।"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "विभिन्न अध्ययनों और समय अवधियों ने मौसम, जलवायु, पिघलते पानी और जलविद्युत संचालन की भूमिकाओं का अलग-अलग मूल्यांकन किया है। इस कारण एक नीली झील एक छिपी हुई सुरंगों के नेटवर्क को साबित नहीं कर सकती है। इस तरह के एक नेटवर्क को अपने स्वयं के सबूत की आवश्यकता होगी। जैन धर्म के अनुयायियों के लिए भी इसका ऐतिहासिक महत्व है। लेकिन अब हम तिब्बत को छोड़कर पड़ोसी नेपाल जा रहे हैं, जहां एक और उजागर चट्टान एक समान रूप से भ्रमित पहली छाप रखती है: दरवाजे जो पहुंचना असंभव लगते हैं।",
+    "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+        "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+        "translation": "विभिन्न अध्ययनों और समय अवधियों ने मौसम, जलवायु, पिघलते पानी और जलविद्युत संचालन की भूमिकाओं का अलग-अलग मूल्यांकन किया है।"
+      },
+      {
+        "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+        "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+        "translation": "इस कारण एक नीली झील एक छिपी हुई सुरंगों के नेटवर्क को साबित नहीं कर सकती है।"
+      },
+      {
+        "source": "Such a network would need its own evidence.",
+        "mt_input": "Such a network would need its own evidence.",
+        "translation": "इस तरह के एक नेटवर्क को अपने स्वयं के सबूत की आवश्यकता होगी।"
+      },
+      {
+        "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+        "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+        "translation": "जैन धर्म के अनुयायियों के लिए भी इसका ऐतिहासिक महत्व है।"
+      },
+      {
+        "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+        "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+        "translation": "लेकिन अब हम तिब्बत को छोड़कर पड़ोसी नेपाल जा रहे हैं, जहां एक और उजागर चट्टान एक समान रूप से भ्रमित पहली छाप रखती है: दरवाजे जो पहुंचना असंभव लगते हैं।"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "ऊपरी मुस्तांग में, खुलने वाले दरवाजे कैली गंडकी घाटी के ऊपर ऊँचे चट्टान के चेहरे को छेदते हैं। इस यात्रा का यह हिस्सा नेपाल में है, ऐतिहासिक संबंधों के व्यापक हिमालयी परिदृश्य के भीतर। इनमें से कुछ मानव निर्मित गुफाओं में खोदकर बनाए गए हैं। नीचे से ऊपर की ओर देखने पर, तत्काल प्रश्न व्यावहारिक है। कोई वहाँ कैसे पहुंचा? एक आधुनिक पर्वतारोही जो रस्सियों पर उतरता है, आज के लिए एक उत्तर प्रदान करता है। यह हमें सदियों पहले इस्तेमाल किए गए मार्ग को स्वचालित रूप से नहीं दिखाता है।",
+    "source_sha256": "36e0558b9976bd7ad73e3c90b32d7f7cfd6cfe4dc58e352801277a7d9d49e88e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f7994de697efec5a0cc967b93d020dc7387ef0dae79dc99855fb1ee4f3c25363",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+        "mt_input": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+        "translation": "ऊपरी मुस्तांग में, खुलने वाले दरवाजे कैली गंडकी घाटी के ऊपर ऊँचे चट्टान के चेहरे को छेदते हैं।"
+      },
+      {
+        "source": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+        "mt_input": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+        "translation": "इस यात्रा का यह हिस्सा नेपाल में है, ऐतिहासिक संबंधों के व्यापक हिमालयी परिदृश्य के भीतर।"
+      },
+      {
+        "source": "Some openings lead to human made cave spaces.",
+        "mt_input": "Some openings lead to human made cave spaces.",
+        "translation": "इनमें से कुछ मानव निर्मित गुफाओं में खोदकर बनाए गए हैं।"
+      },
+      {
+        "source": "Looking up from below, the immediate question is practical.",
+        "mt_input": "Looking up from below, the immediate question is practical.",
+        "translation": "नीचे से ऊपर की ओर देखने पर, तत्काल प्रश्न व्यावहारिक है।"
+      },
+      {
+        "source": "How did anyone get there?",
+        "mt_input": "How did anyone get there?",
+        "translation": "कोई वहाँ कैसे पहुंचा?"
+      },
+      {
+        "source": "A modern climber descending on a rope provides one answer for today.",
+        "mt_input": "A modern climber descending on a rope provides one answer for today.",
+        "translation": "एक आधुनिक पर्वतारोही जो रस्सियों पर उतरता है, आज के लिए एक उत्तर प्रदान करता है।"
+      },
+      {
+        "source": "It does not automatically show us the route used centuries ago.",
+        "mt_input": "It does not automatically show us the route used centuries ago.",
+        "translation": "यह हमें सदियों पहले इस्तेमाल किए गए मार्ग को स्वचालित रूप से नहीं दिखाता है।"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "मुस्तांग में पुरातात्विक कार्य ने गुफा प्रणाली के सामने लकड़ी की दीर्घाओं, सीढ़ियों और संरचनाओं सहित पूर्व पहुंच व्यवस्थाओं के निशानों की पहचान की है। भूस्खलन और गिरावट ने चट्टानों के चेहरे को बदल दिया है। इसका अर्थ यह नहीं है कि यह एक स्थिर रेखा है, बल्कि यह एक रेखा है जो एक स्थिर बिंदु से गुजरती है और एक स्थिर बिंदु से गुजरती है। द्वार चट्टान में रहता है जबकि रास्ता गायब हो जाता है। जो एक कमरे की तरह दिखता है, वह वास्तव में एक कमरे जैसा है जिसके चारों ओर का वातावरण बदल गया है।",
+    "source_sha256": "08a3a905f0878518c7c54c561352a13c5df05dabddd9652247d1ee5ada3f8c90",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "504bcbbb6a2f32e7f66703488e0305ced6afc5e113b71b81654fe98bf46f7a21",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+        "mt_input": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+        "translation": "मुस्तांग में पुरातात्विक कार्य ने गुफा प्रणाली के सामने लकड़ी की दीर्घाओं, सीढ़ियों और संरचनाओं सहित पूर्व पहुंच व्यवस्थाओं के निशानों की पहचान की है।"
+      },
+      {
+        "source": "Erosion and collapse have changed the faces of the cliffs.",
+        "mt_input": "Erosion and collapse have changed the faces of the cliffs.",
+        "translation": "भूस्खलन और गिरावट ने चट्टानों के चेहरे को बदल दिया है।"
+      },
+      {
+        "source": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+        "mt_input": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+        "translation": "इसका अर्थ यह नहीं है कि यह एक स्थिर रेखा है, बल्कि यह एक रेखा है जो एक स्थिर बिंदु से गुजरती है और एक स्थिर बिंदु से गुजरती है।"
+      },
+      {
+        "source": "The doorway stays in the rock while the route disappears.",
+        "mt_input": "The doorway stays in the rock while the route disappears.",
+        "translation": "द्वार चट्टान में रहता है जबकि रास्ता गायब हो जाता है।"
+      },
+      {
+        "source": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+        "mt_input": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+        "translation": "जो एक कमरे की तरह दिखता है, वह वास्तव में एक कमरे जैसा है जिसके चारों ओर का वातावरण बदल गया है।"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "इस नुकसान से पहले इन जगहों में से एक के करीब तस्वीर. एक प्रवेश द्वार बाहर और अंदर के बीच आंदोलनों की एक श्रृंखला से संबंधित है। लोग चीजें लाते हैं, बाहर ले जाते हैं और वापस आते हैं। एक कक्ष से दूसरे कक्ष को जोड़ने वाला एक मार्ग बदलता है, जिसे बिना खुली चेहरे पर लौटे किए जा सकता है। ये सभी एक-दूसरे के पूरक हैं, एक-दूसरे के पूरक नहीं हैं, एक-दूसरे के पूरक नहीं हैं। यह चट्टान उन नाजुक संरचनाओं की तुलना में कमरे को अधिक स्पष्ट रूप से संरक्षित कर सकती है जो एक बार उन्हें जोड़ती थीं। एक अंधेरा खुलना आपकी आँखों को आकर्षित करता है. इसके अलावा बाहरी क्षेत्रों में भी इसकी खेती की जाती है। जो कुछ भी मौजूद है, उसने एक बार पूरे दृष्टिकोण को उठाया हो सकता है।",
+    "source_sha256": "e2efdaa0261e6c324911f199c98234d7d411d9659f3bad1ece75adc360517ecc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4d158b693a573d84f440de78c0364577a355d1a19977903119dfdfb9cb82c20b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Picture approaching one of these places before that loss.",
+        "mt_input": "Picture approaching one of these places before that loss.",
+        "translation": "इस नुकसान से पहले इन जगहों में से एक के करीब तस्वीर."
+      },
+      {
+        "source": "An entrance belongs to a sequence of movements between outside and inside.",
+        "mt_input": "An entrance belongs to a sequence of movements between outside and inside.",
+        "translation": "एक प्रवेश द्वार बाहर और अंदर के बीच आंदोलनों की एक श्रृंखला से संबंधित है।"
+      },
+      {
+        "source": "People bring things in, carry things out, and return.",
+        "mt_input": "People bring things in, carry things out, and return.",
+        "translation": "लोग चीजें लाते हैं, बाहर ले जाते हैं और वापस आते हैं।"
+      },
+      {
+        "source": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+        "mt_input": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+        "translation": "एक कक्ष से दूसरे कक्ष को जोड़ने वाला एक मार्ग बदलता है, जिसे बिना खुली चेहरे पर लौटे किए जा सकता है।"
+      },
+      {
+        "source": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+        "mt_input": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+        "translation": "ये सभी एक-दूसरे के पूरक हैं, एक-दूसरे के पूरक नहीं हैं, एक-दूसरे के पूरक नहीं हैं।"
+      },
+      {
+        "source": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+        "mt_input": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+        "translation": "यह चट्टान उन नाजुक संरचनाओं की तुलना में कमरे को अधिक स्पष्ट रूप से संरक्षित कर सकती है जो एक बार उन्हें जोड़ती थीं।"
+      },
+      {
+        "source": "A dark opening attracts your eye.",
+        "mt_input": "A dark opening attracts your eye.",
+        "translation": "एक अंधेरा खुलना आपकी आँखों को आकर्षित करता है."
+      },
+      {
+        "source": "Follow the empty space just outside it as well.",
+        "mt_input": "Follow the empty space just outside it as well.",
+        "translation": "इसके अलावा बाहरी क्षेत्रों में भी इसकी खेती की जाती है।"
+      },
+      {
+        "source": "What is absent may once have carried the entire approach.",
+        "mt_input": "What is absent may once have carried the entire approach.",
+        "translation": "जो कुछ भी मौजूद है, उसने एक बार पूरे दृष्टिकोण को उठाया हो सकता है।"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "सभी गुफा प्रणालियों को एक ही तिथि पर बनाया नहीं गया था या एक ही उद्देश्य के लिए इस्तेमाल नहीं किया गया था, और एक साइट से प्राप्त साक्ष्य को घाटी में हर खुलने के लिए अपरिवर्तित रूप से लागू नहीं किया जा सकता है। इसकी उपयोगी व्याख्या एक बदलती परिदृश्य है, जिसे साइट से साइट जांचा जाता है। एक खोई सीढ़ी केवल पहले प्रश्न का जवाब देती है। जब लोग एक कमरे में पहुंचे, तो उन्होंने वहां क्या किया? इसका अर्थ यह नहीं है कि नए आविष्कारों की तुलना में पुराने आविष्कारों की संख्या कम है।",
+    "source_sha256": "7ce3ea7b4d0ac0579faab4f878c8d47e0256a003170905fb75857b9dc21a1495",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b31ee53330ee37e0a018192af1d3bb2a71c5f3d1aec69fe7c66d3cc057953d0a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+        "mt_input": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+        "translation": "सभी गुफा प्रणालियों को एक ही तिथि पर बनाया नहीं गया था या एक ही उद्देश्य के लिए इस्तेमाल नहीं किया गया था, और एक साइट से प्राप्त साक्ष्य को घाटी में हर खुलने के लिए अपरिवर्तित रूप से लागू नहीं किया जा सकता है।"
+      },
+      {
+        "source": "The useful explanation is a changing landscape, examined site by site.",
+        "mt_input": "The useful explanation is a changing landscape, examined site by site.",
+        "translation": "इसकी उपयोगी व्याख्या एक बदलती परिदृश्य है, जिसे साइट से साइट जांचा जाता है।"
+      },
+      {
+        "source": "A lost staircase answers only the first question.",
+        "mt_input": "A lost staircase answers only the first question.",
+        "translation": "एक खोई सीढ़ी केवल पहले प्रश्न का जवाब देती है।"
+      },
+      {
+        "source": "Once people reached a chamber, what did they do there?",
+        "mt_input": "Once people reached a chamber, what did they do there?",
+        "translation": "जब लोग एक कमरे में पहुंचे, तो उन्होंने वहां क्या किया?"
+      },
+      {
+        "source": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+        "mt_input": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+        "translation": "इसका अर्थ यह नहीं है कि नए आविष्कारों की तुलना में पुराने आविष्कारों की संख्या कम है।"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "एक छोटा मोती उन स्थानों को जोड़ सकता है जो एक व्यापक पहाड़ी दृश्य को अलग रखने के लिए दिखाई देते हैं। मुस्तांग में किए गए शोध में क्षेत्रीय और लंबी दूरी के आदान-प्रदान से जुड़ी वस्तुओं और सामग्रियों को दर्ज किया गया है, साथ ही गुफाओं और दफन स्थानों के विभिन्न उपयोगों के सबूत भी हैं। यह क्षेत्र हिमालय के माध्यम से मार्गों से जुड़ा हुआ था। अपने मन में एक मार्ग की रूपरेखा रखने की कल्पना करें, फिर इसे एक गुफा के प्रवेश द्वार की ओर अनुसरण करें। यह वस्तु मानवीय निर्णयों के माध्यम से आई है, पहाड़ों की गति के माध्यम से नहीं।",
+    "source_sha256": "60d5296b687b9307f86573eb2a194f7ee89ddf500f24ee6ccc7641033f3a534b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "5e159916ff55e35320cd95b20427ae4b009f2f72dd7ed0d18cf87512292c69ac",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A small bead can connect places that a wide mountain view seems to keep apart.",
+        "mt_input": "A small bead can connect places that a wide mountain view seems to keep apart.",
+        "translation": "एक छोटा मोती उन स्थानों को जोड़ सकता है जो एक व्यापक पहाड़ी दृश्य को अलग रखने के लिए दिखाई देते हैं।"
+      },
+      {
+        "source": "Research in Mustang has recorded objects and materials associated with regional and longer distance exchange, alongside evidence of different uses of caves and burial spaces.",
+        "mt_input": "Research in Mustang has recorded objects and materials associated with regional and longer distance exchange, alongside evidence of different uses of caves and burial spaces.",
+        "translation": "मुस्तांग में किए गए शोध में क्षेत्रीय और लंबी दूरी के आदान-प्रदान से जुड़ी वस्तुओं और सामग्रियों को दर्ज किया गया है, साथ ही गुफाओं और दफन स्थानों के विभिन्न उपयोगों के सबूत भी हैं।"
+      },
+      {
+        "source": "The region was connected to routes through the Himalayas.",
+        "mt_input": "The region was connected to routes through the Himalayas.",
+        "translation": "यह क्षेत्र हिमालय के माध्यम से मार्गों से जुड़ा हुआ था।"
+      },
+      {
+        "source": "Imagine holding the outline of a route in your mind, then following it toward a cave entrance.",
+        "mt_input": "Imagine holding the outline of a route in your mind, then following it toward a cave entrance.",
+        "translation": "अपने मन में एक मार्ग की रूपरेखा रखने की कल्पना करें, फिर इसे एक गुफा के प्रवेश द्वार की ओर अनुसरण करें।"
+      },
+      {
+        "source": "The object arrived through human decisions, not through the movement of mountains.",
+        "mt_input": "The object arrived through human decisions, not through the movement of mountains.",
+        "translation": "यह वस्तु मानवीय निर्णयों के माध्यम से आई है, पहाड़ों की गति के माध्यम से नहीं।"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "कुछ कक्ष कब्रिस्तान के साथ जुड़े हुए थे। अन्य बौद्ध कला या विभिन्न गतिविधियों के सबूत को संरक्षित करते हैं। इनका उपयोग विशेष परिस्थितियों और समय में किया जाता है। किसी भी आधुनिक सामग्री को हटाने से पहले एक खाली कक्ष की कल्पना करें। एक वस्तु की स्थिति, इसके नीचे की सतह और अन्य वस्तुओं के साथ इसका संबंध वस्तु के रूप में ही महत्वपूर्ण हो सकता है। एक सुंदर एकल वस्तु एक कहानी आमंत्रित करता है. एक रिकॉर्ड की गई खोजों की एक समूह इस कहानी के कई हिस्सों को एक साथ परीक्षण करने की अनुमति देता है।",
+    "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Some chambers were associated with burial.",
+        "mt_input": "Some chambers were associated with burial.",
+        "translation": "कुछ कक्ष कब्रिस्तान के साथ जुड़े हुए थे।"
+      },
+      {
+        "source": "Others preserve Buddhist art or evidence of different activities.",
+        "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+        "translation": "अन्य बौद्ध कला या विभिन्न गतिविधियों के सबूत को संरक्षित करते हैं।"
+      },
+      {
+        "source": "Those uses belong to particular contexts and periods.",
+        "mt_input": "Those uses belong to particular contexts and periods.",
+        "translation": "इनका उपयोग विशेष परिस्थितियों और समय में किया जाता है।"
+      },
+      {
+        "source": "Picture an empty chamber before any modern removal of material.",
+        "mt_input": "Picture an empty chamber before any modern removal of material.",
+        "translation": "किसी भी आधुनिक सामग्री को हटाने से पहले एक खाली कक्ष की कल्पना करें।"
+      },
+      {
+        "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+        "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+        "translation": "एक वस्तु की स्थिति, इसके नीचे की सतह और अन्य वस्तुओं के साथ इसका संबंध वस्तु के रूप में ही महत्वपूर्ण हो सकता है।"
+      },
+      {
+        "source": "A beautiful isolated item invites a story.",
+        "mt_input": "A beautiful isolated item invites a story.",
+        "translation": "एक सुंदर एकल वस्तु एक कहानी आमंत्रित करता है."
+      },
+      {
+        "source": "A recorded group of finds allows several parts of that story to be tested together.",
+        "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+        "translation": "एक रिकॉर्ड की गई खोजों की एक समूह इस कहानी के कई हिस्सों को एक साथ परीक्षण करने की अनुमति देता है।"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "सैमजोंग में, अनुसंधान ने दफन संदर्भों से धातु वस्तुओं की जांच की है, जिसमें एक सोने का मास्क, दर्पण और कंगन शामिल हैं। इस प्रकार की रचनाएँ एक सामाजिक और राजनीतिक विचारधारा के रूप में उभरीं। इसका अर्थ यह है कि किसी वस्तु को एक निश्चित दिशा में घुमाया जाता है और उस वस्तु को एक निश्चित दूरी पर रखा जाता है। हमें इस प्रयास को पहचानने के लिए दफन को दोबारा बनाने की जरूरत नहीं है। मानवीय संबंधों के साक्ष्य एक ऐसे परिदृश्य में आते हैं जिसे बहुत आसानी से खाली और अप्राप्य के रूप में वर्णित किया जा सकता है। यहां तक कि एक छोटी सतह भी कहानी के पैमाने को बदल सकती है, पहाड़ों से लेकर मानव हाथों तक।",
+    "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+        "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+        "translation": "सैमजोंग में, अनुसंधान ने दफन संदर्भों से धातु वस्तुओं की जांच की है, जिसमें एक सोने का मास्क, दर्पण और कंगन शामिल हैं।"
+      },
+      {
+        "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+        "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+        "translation": "इस प्रकार की रचनाएँ एक सामाजिक और राजनीतिक विचारधारा के रूप में उभरीं।"
+      },
+      {
+        "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+        "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+        "translation": "इसका अर्थ यह है कि किसी वस्तु को एक निश्चित दिशा में घुमाया जाता है और उस वस्तु को एक निश्चित दूरी पर रखा जाता है।"
+      },
+      {
+        "source": "We do not need to recreate the burial to recognize the effort.",
+        "mt_input": "We do not need to recreate the burial to recognize the effort.",
+        "translation": "हमें इस प्रयास को पहचानने के लिए दफन को दोबारा बनाने की जरूरत नहीं है।"
+      },
+      {
+        "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+        "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+        "translation": "मानवीय संबंधों के साक्ष्य एक ऐसे परिदृश्य में आते हैं जिसे बहुत आसानी से खाली और अप्राप्य के रूप में वर्णित किया जा सकता है।"
+      },
+      {
+        "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+        "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+        "translation": "यहां तक कि एक छोटी सतह भी कहानी के पैमाने को बदल सकती है, पहाड़ों से लेकर मानव हाथों तक।"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "किसी वस्तु की उत्पत्ति, उसके विनिमय का मार्ग और उसके अंतिम मालिक की पहचान अलग-अलग प्रश्न हैं। एक भौतिक संबंध स्वयं यात्रियों की भाषा या विश्वासों की पहचान नहीं करता है। न ही किसी विशेष दफन साक्ष्य को हर हिमालयी समुदाय के बारे में एक दृश्य में बदल दिया जाना चाहिए। इन गुफाओं के कई इतिहास हैं। और यह हमें वापस हमारे पहले दरवाजे की ओर ले जाता है, एक अलग सवाल के साथ जिसने हमने पूछा था जब पूरी चट्टान असंभव लग रही थी।",
+    "source_sha256": "2669be37bacecda351365f8d127a815280ff02d02f9d310b5e971ec3ee88456d",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1943ed74ddae453cf2a1b8f2cb515a9829e1df333bc4afd76e886dd17ee491d3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+        "mt_input": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+        "translation": "किसी वस्तु की उत्पत्ति, उसके विनिमय का मार्ग और उसके अंतिम मालिक की पहचान अलग-अलग प्रश्न हैं।"
+      },
+      {
+        "source": "A material connection does not by itself identify a traveler's language or beliefs.",
+        "mt_input": "A material connection does not by itself identify a traveler's language or beliefs.",
+        "translation": "एक भौतिक संबंध स्वयं यात्रियों की भाषा या विश्वासों की पहचान नहीं करता है।"
+      },
+      {
+        "source": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+        "mt_input": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+        "translation": "न ही किसी विशेष दफन साक्ष्य को हर हिमालयी समुदाय के बारे में एक दृश्य में बदल दिया जाना चाहिए।"
+      },
+      {
+        "source": "The caves hold several histories.",
+        "mt_input": "The caves hold several histories.",
+        "translation": "इन गुफाओं के कई इतिहास हैं।"
+      },
+      {
+        "source": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+        "mt_input": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+        "translation": "और यह हमें वापस हमारे पहले दरवाजे की ओर ले जाता है, एक अलग सवाल के साथ जिसने हमने पूछा था जब पूरी चट्टान असंभव लग रही थी।"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "वापसी के लिए आभारी। द्वार अभी भी खाली है, लेकिन खालीपन पूरी कहानी बनना बंद कर दिया है। गुर्जर जाति का इतिहास बहुत पुराना है। इसकी इमारतें काम और उपयोग के विभिन्न चरणों को संरक्षित करती हैं। इस क्षेत्र के आसपास के बडे़-बडे़ क्षेत्रों में इनके अस्तित्व से बहुत पहले से ही बसे हुए हिस्से हैं। एक बार फिर से एक प्रवेश द्वार से घाटी से आगे बढ़ने की कल्पना करें। इस बार, आप संबंधों की तलाश कर रहे हैं: दीवार और ढाल, मार्ग और आंगन, जीवित सतह और लापता कनेक्शन के बीच. इसका अर्थ यह है कि परिवर्तन का अर्थ है नए विचारों का विकास। एक छोटा जीवित संपर्क पूरी दूर की छवि से अधिक मायने रख सकता है।",
+    "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to Tsaparang.",
+        "mt_input": "Return to Tsaparang.",
+        "translation": "वापसी के लिए आभारी।"
+      },
+      {
+        "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+        "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+        "translation": "द्वार अभी भी खाली है, लेकिन खालीपन पूरी कहानी बनना बंद कर दिया है।"
+      },
+      {
+        "source": "Guge's political fall belongs to history.",
+        "mt_input": "Guge's political fall belongs to history.",
+        "translation": "गुर्जर जाति का इतिहास बहुत पुराना है।"
+      },
+      {
+        "source": "Its buildings preserve different phases of work and use.",
+        "mt_input": "Its buildings preserve different phases of work and use.",
+        "translation": "इसकी इमारतें काम और उपयोग के विभिन्न चरणों को संरक्षित करती हैं।"
+      },
+      {
+        "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+        "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+        "translation": "इस क्षेत्र के आसपास के बडे़-बडे़ क्षेत्रों में इनके अस्तित्व से बहुत पहले से ही बसे हुए हिस्से हैं।"
+      },
+      {
+        "source": "Imagine moving from the valley toward one entrance again.",
+        "mt_input": "Imagine moving from the valley toward one entrance again.",
+        "translation": "एक बार फिर से एक प्रवेश द्वार से घाटी से आगे बढ़ने की कल्पना करें।"
+      },
+      {
+        "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+        "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+        "translation": "इस बार, आप संबंधों की तलाश कर रहे हैं: दीवार और ढाल, मार्ग और आंगन, जीवित सतह और लापता कनेक्शन के बीच."
+      },
+      {
+        "source": "The details change what the great outline means.",
+        "mt_input": "The details change what the great outline means.",
+        "translation": "इसका अर्थ यह है कि परिवर्तन का अर्थ है नए विचारों का विकास।"
+      },
+      {
+        "source": "A small surviving contact can matter more than the whole distant silhouette.",
+        "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+        "translation": "एक छोटा जीवित संपर्क पूरी दूर की छवि से अधिक मायने रख सकता है।"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "डुंगकर और पियांग में, एक चित्रित रेखा एक अन्य प्रकार के कनेक्शन को ले जाती है। कैलाश में, शिखर के स्वामित्व की तुलना में तीर्थयात्रियों के लिए एक पैदल सर्किट अधिक महत्वपूर्ण है। ऊपरी सुल्तानगंज क्षेत्र में, राजधानी की पहचान साइटों के खिलाफ परीक्षण करने के लिए एक सवाल बना हुआ है। यामड्रोक में, एक तटरेखा एक बदलते पानी के संतुलन को दर्ज करती है। इन संकेतों को एक दूसरे के पास देखो: एक दरवाज़ा, एक ब्रशस्ट्रोक, एक रास्ता, एक दीवार, एक जलरेखा। कोई भी एक ही तरह का रहस्य बनने की जरूरत नहीं है.",
+    "source_sha256": "50d332dd8c16a0edc91f37e1755d898bae04ee9004b7d693a955d07876cdc5f4",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d38802340ca2e38615a0575eba8027f516b5a45e17b514fca4724043a425b4e5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+        "mt_input": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+        "translation": "डुंगकर और पियांग में, एक चित्रित रेखा एक अन्य प्रकार के कनेक्शन को ले जाती है।"
+      },
+      {
+        "source": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+        "mt_input": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+        "translation": "कैलाश में, शिखर के स्वामित्व की तुलना में तीर्थयात्रियों के लिए एक पैदल सर्किट अधिक महत्वपूर्ण है।"
+      },
+      {
+        "source": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+        "mt_input": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+        "translation": "ऊपरी सुल्तानगंज क्षेत्र में, राजधानी की पहचान साइटों के खिलाफ परीक्षण करने के लिए एक सवाल बना हुआ है।"
+      },
+      {
+        "source": "At Yamdrok, a shoreline records a changing water balance.",
+        "mt_input": "At Yamdrok, a shoreline records a changing water balance.",
+        "translation": "यामड्रोक में, एक तटरेखा एक बदलते पानी के संतुलन को दर्ज करती है।"
+      },
+      {
+        "source": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+        "mt_input": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+        "translation": "इन संकेतों को एक दूसरे के पास देखो: एक दरवाज़ा, एक ब्रशस्ट्रोक, एक रास्ता, एक दीवार, एक जलरेखा।"
+      },
+      {
+        "source": "None needs to become the same kind of mystery.",
+        "mt_input": "None needs to become the same kind of mystery.",
+        "translation": "कोई भी एक ही तरह का रहस्य बनने की जरूरत नहीं है."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "मणिकर्णिका विशेष रूप से दर्शनीय है। इसकी स्थापना के बाद से ही इसका विकास होता आ रहा है। एक लैंडस्केप अलग-थलग दिखाई दे सकता है, जबकि इसके वस्तुओं का रिकॉर्ड आदान-प्रदान होता है। एक स्पष्ट अनुपस्थिति एक विशेष सामग्री की हानि, चट्टान के एक गिरे हुए हिस्से, या रिकॉर्ड का एक गुम हुआ हिस्सा हो सकता है। एक बार फिर से खुली जगहों को देखने की कल्पना करो। यह प्रश्न यह है कि क्या लोग वहां रह सकते थे और कैसे जीवित साक्ष्य उन लोगों के जीवन को पुनर्प्राप्त कर सकते हैं जो वास्तव में वहां रहते थे।",
+    "source_sha256": "d844c8f66305a37f6c5047b8f5a77c8e4b3184350fbc995d1766683d0c4b1906",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "31faf463f6fcc24d0b4cff2697a017fbf785941df272c6755ff8a672f97cfe1a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Mustang makes the lesson especially visible.",
+        "mt_input": "Mustang makes the lesson especially visible.",
+        "translation": "मणिकर्णिका विशेष रूप से दर्शनीय है।"
+      },
+      {
+        "source": "A room can survive after its approach is gone.",
+        "mt_input": "A room can survive after its approach is gone.",
+        "translation": "इसकी स्थापना के बाद से ही इसका विकास होता आ रहा है।"
+      },
+      {
+        "source": "A landscape can appear isolated while its objects record exchange.",
+        "mt_input": "A landscape can appear isolated while its objects record exchange.",
+        "translation": "एक लैंडस्केप अलग-थलग दिखाई दे सकता है, जबकि इसके वस्तुओं का रिकॉर्ड आदान-प्रदान होता है।"
+      },
+      {
+        "source": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+        "mt_input": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+        "translation": "एक स्पष्ट अनुपस्थिति एक विशेष सामग्री की हानि, चट्टान के एक गिरे हुए हिस्से, या रिकॉर्ड का एक गुम हुआ हिस्सा हो सकता है।"
+      },
+      {
+        "source": "Imagine looking up at the openings once more.",
+        "mt_input": "Imagine looking up at the openings once more.",
+        "translation": "एक बार फिर से खुली जगहों को देखने की कल्पना करो।"
+      },
+      {
+        "source": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+        "mt_input": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+        "translation": "यह प्रश्न यह है कि क्या लोग वहां रह सकते थे और कैसे जीवित साक्ष्य उन लोगों के जीवन को पुनर्प्राप्त कर सकते हैं जो वास्तव में वहां रहते थे।"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "सात परिदृश्यों ने हमें एक स्पष्ट जवाब दिया है: लोग आंदोलन, निर्माण, कला और विश्वास के माध्यम से मांग वाली जगहों को अनुकूलित करते रहे, जबकि प्राकृतिक प्रक्रियाएं उनके आसपास की भूमि को बदलती रहीं। महत्वपूर्ण विवरण अनसुलझे रहते हैं और संरक्षण यह निर्धारित करता है कि कौन से सुराग अभी भी जांचे जा सकते हैं। यह अगली खोज के लिए इंतजार करने के लायक बनाता है बिना हर चोटी के पीछे एक रहस्य का आविष्कार. यह शहर के मध्य भाग में स्थित है, जहाँ से सड़क मार्ग द्वारा आसानी से पहुँचा जा सकता है। क्या हुआ Tsaparang के अंतिम निवासियों के कमरे में?",
+    "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+        "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+        "translation": "सात परिदृश्यों ने हमें एक स्पष्ट जवाब दिया है: लोग आंदोलन, निर्माण, कला और विश्वास के माध्यम से मांग वाली जगहों को अनुकूलित करते रहे, जबकि प्राकृतिक प्रक्रियाएं उनके आसपास की भूमि को बदलती रहीं।"
+      },
+      {
+        "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+        "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+        "translation": "महत्वपूर्ण विवरण अनसुलझे रहते हैं और संरक्षण यह निर्धारित करता है कि कौन से सुराग अभी भी जांचे जा सकते हैं।"
+      },
+      {
+        "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+        "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+        "translation": "यह अगली खोज के लिए इंतजार करने के लायक बनाता है बिना हर चोटी के पीछे एक रहस्य का आविष्कार."
+      },
+      {
+        "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+        "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+        "translation": "यह शहर के मध्य भाग में स्थित है, जहाँ से सड़क मार्ग द्वारा आसानी से पहुँचा जा सकता है।"
+      },
+      {
+        "source": "What happened in the last inhabited rooms of Tsaparang?",
+        "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+        "translation": "क्या हुआ Tsaparang के अंतिम निवासियों के कमरे में?"
+      }
+    ]
+  }
+]

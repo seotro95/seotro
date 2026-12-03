@@ -1,0 +1,45 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "En forladt døråbning kan ikke fortælle os datoen for den endelige afgang. En erobring forklarer heller ikke enhver senere ændring på tværs af stedet. Vi er nødt til at adskille historien om riget fra historierne om bestemte rum. Disse spørgsmål kræver forskellige beviser. Så i stedet for at spørge, hvorfor en hel civilisation forsvandt sporløst, træde tættere på den overlevende bygning. Hvad skal der til for at få dette bjerg til at fungere som en by?",
+  "source_sha256": "f183c1646cf0a41dc14e88ef8282aa1f169bf386f2e394ad489cc102430bbe60",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "daf926e1a5f2488bc7578b17165f41c6467981ea15fdd38cc9ce0b9dbe6d8007",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An abandoned doorway cannot tell us the date of the final departure.",
+      "mt_input": "An abandoned doorway cannot tell us the date of the final departure.",
+      "translation": "En forladt døråbning kan ikke fortælle os datoen for den endelige afgang."
+    },
+    {
+      "source": "Nor does a conquest explain every later change across the site.",
+      "mt_input": "Nor does a conquest explain every later change across the site.",
+      "translation": "En erobring forklarer heller ikke enhver senere ændring på tværs af stedet."
+    },
+    {
+      "source": "We have to separate the history of the kingdom from the histories of particular rooms.",
+      "mt_input": "We have to separate the history of the kingdom from the histories of particular rooms.",
+      "translation": "Vi er nødt til at adskille historien om riget fra historierne om bestemte rum."
+    },
+    {
+      "source": "Those questions need different evidence.",
+      "mt_input": "Those questions need different evidence.",
+      "translation": "Disse spørgsmål kræver forskellige beviser."
+    },
+    {
+      "source": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+      "mt_input": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+      "translation": "Så i stedet for at spørge, hvorfor en hel civilisation forsvandt sporløst, træde tættere på den overlevende bygning."
+    },
+    {
+      "source": "What would it take to make this mountain work as a city?",
+      "mt_input": "What would it take to make this mountain work as a city?",
+      "translation": "Hvad skal der til for at få dette bjerg til at fungere som en by?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "V Samdzongu výzkumníci zkoumali kovové předměty z pohřebních kontextů, včetně zlaté masky, zrcadel a náramků. Tyto materiály proměňují vzdálený útes v místo kvalifikované práce a společenských rozhodnutí. Představte si kontrast mezi suchým vnějším svahem a pečlivě připraveným objektem určeným pro člověka uvnitř. Nemusíme znovu vytvářet pohřeb, abychom uznali úsilí, které bylo vynaloženo. Důkazy přinášejí lidské vztahy do krajiny, která je příliš snadno popisována jako prázdná a nepřístupná. Dokonce i malý opracovaný povrch může změnit měřítko příběhu, od hor po lidské ruce.",
+  "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "translation": "V Samdzongu výzkumníci zkoumali kovové předměty z pohřebních kontextů, včetně zlaté masky, zrcadel a náramků."
+    },
+    {
+      "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "translation": "Tyto materiály proměňují vzdálený útes v místo kvalifikované práce a společenských rozhodnutí."
+    },
+    {
+      "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "translation": "Představte si kontrast mezi suchým vnějším svahem a pečlivě připraveným objektem určeným pro člověka uvnitř."
+    },
+    {
+      "source": "We do not need to recreate the burial to recognize the effort.",
+      "mt_input": "We do not need to recreate the burial to recognize the effort.",
+      "translation": "Nemusíme znovu vytvářet pohřeb, abychom uznali úsilí, které bylo vynaloženo."
+    },
+    {
+      "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "translation": "Důkazy přinášejí lidské vztahy do krajiny, která je příliš snadno popisována jako prázdná a nepřístupná."
+    },
+    {
+      "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "translation": "Dokonce i malý opracovaný povrch může změnit měřítko příběhu, od hor po lidské ruce."
+    }
+  ]
+}

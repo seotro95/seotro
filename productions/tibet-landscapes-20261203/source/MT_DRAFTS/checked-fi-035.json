@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Samdzongissa tutkijat ovat tutkineet metalliesineitä hautauskonteksteista, mukaan lukien kultainen naamio, peilit ja rannekkeet. Nämä materiaalit tekevät kaukaisesta kalliosta paikan, jossa tehdään ammattitaitoista työtä ja tehdään sosiaalisia valintoja. Kuvittele kontrasti kuivan ulkorinteen ja huolellisesti valmistetun esineen välillä, joka on tarkoitettu sisäpuolella olevalle henkilölle. Meidän ei tarvitse luoda hautaa uudelleen tunnustaaksemme ponnistelun. Todisteet tuovat ihmissuhteet maisemaan, jota liian helposti kuvataan tyhjäksi ja saavuttamattomaksi. Jopa pieni työstetty pinta voi muuttaa tarinan mittakaavaa, vuorista ihmisten käsiin.",
+  "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "translation": "Samdzongissa tutkijat ovat tutkineet metalliesineitä hautauskonteksteista, mukaan lukien kultainen naamio, peilit ja rannekkeet."
+    },
+    {
+      "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "translation": "Nämä materiaalit tekevät kaukaisesta kalliosta paikan, jossa tehdään ammattitaitoista työtä ja tehdään sosiaalisia valintoja."
+    },
+    {
+      "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "translation": "Kuvittele kontrasti kuivan ulkorinteen ja huolellisesti valmistetun esineen välillä, joka on tarkoitettu sisäpuolella olevalle henkilölle."
+    },
+    {
+      "source": "We do not need to recreate the burial to recognize the effort.",
+      "mt_input": "We do not need to recreate the burial to recognize the effort.",
+      "translation": "Meidän ei tarvitse luoda hautaa uudelleen tunnustaaksemme ponnistelun."
+    },
+    {
+      "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "translation": "Todisteet tuovat ihmissuhteet maisemaan, jota liian helposti kuvataan tyhjäksi ja saavuttamattomaksi."
+    },
+    {
+      "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "translation": "Jopa pieni työstetty pinta voi muuttaa tarinan mittakaavaa, vuorista ihmisten käsiin."
+    }
+  ]
+}

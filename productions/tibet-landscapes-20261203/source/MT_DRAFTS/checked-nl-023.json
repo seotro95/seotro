@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Stel je voor dat je langs de voet van een verwoeste muur loopt. De omtrek vertelt je dat hier iets stond. De positie kan suggereren hoe het betrekking had op een pad, een helling of een andere structuur. Maar de identiteit van de bewoners moet uit een langere keten van bewijzen komen. Een sample moet tot een betekenisvolle context behoren. Een voorwerp moet worden geregistreerd waar het is gevonden. De sterkste aanwijzing kan klein genoeg zijn om te verdwijnen in een dramatische luchtopname. Kijk nu terug langs de muur vanuit de tegenovergestelde richting. De opvallende contour blijft behouden, maar de verhouding tot de grond verandert. Die relatie is waar een opeenvolging van bouwen en gebruiken kan beginnen te ontstaan.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Stel je voor dat je langs de voet van een verwoeste muur loopt."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "De omtrek vertelt je dat hier iets stond."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "De positie kan suggereren hoe het betrekking had op een pad, een helling of een andere structuur."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Maar de identiteit van de bewoners moet uit een langere keten van bewijzen komen."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "Een sample moet tot een betekenisvolle context behoren."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Een voorwerp moet worden geregistreerd waar het is gevonden."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "De sterkste aanwijzing kan klein genoeg zijn om te verdwijnen in een dramatische luchtopname."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Kijk nu terug langs de muur vanuit de tegenovergestelde richting."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "De opvallende contour blijft behouden, maar de verhouding tot de grond verandert."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "Die relatie is waar een opeenvolging van bouwen en gebruiken kan beginnen te ontstaan."
+    }
+  ]
+}

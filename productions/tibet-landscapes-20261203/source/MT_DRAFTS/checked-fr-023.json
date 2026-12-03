@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Imaginez marcher le long de la base d'un mur en ruine. Le contour vous dit que quelque chose se tenait ici. La position peut suggérer comment il se rapportait à un chemin, une pente ou une autre structure. Mais l'identité de ses occupants doit provenir d'une chaîne de preuves plus longue. Un échantillon doit appartenir à un contexte significatif. Un objet doit être enregistré là où il a été trouvé. L'indice le plus fort peut être assez petit pour disparaître dans une prise de vue aérienne spectaculaire. Maintenant, regardez en arrière le long du mur dans la direction opposée. Le contour frappant reste, mais sa relation avec le sol change. C’est à partir de cette relation qu’une séquence de construction et d’utilisation peut commencer à émerger.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Imaginez marcher le long de la base d'un mur en ruine."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "Le contour vous dit que quelque chose se tenait ici."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "La position peut suggérer comment il se rapportait à un chemin, une pente ou une autre structure."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Mais l'identité de ses occupants doit provenir d'une chaîne de preuves plus longue."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "Un échantillon doit appartenir à un contexte significatif."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Un objet doit être enregistré là où il a été trouvé."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "L'indice le plus fort peut être assez petit pour disparaître dans une prise de vue aérienne spectaculaire."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Maintenant, regardez en arrière le long du mur dans la direction opposée."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "Le contour frappant reste, mais sa relation avec le sol change."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "C’est à partir de cette relation qu’une séquence de construction et d’utilisation peut commencer à émerger."
+    }
+  ]
+}

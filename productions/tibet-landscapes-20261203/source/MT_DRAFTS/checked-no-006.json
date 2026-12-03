@@ -1,0 +1,50 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Guge okkuperte en region som var forbundet med større nettverk i Himalaya. Religiøse ideer, kunstneriske praksiser og mennesker beveget seg gjennom det vestlige Tibet i stedet for å stoppe ved en usynlig mur rundt det. Kunsten som er bevart på Tsaparang hører til i denne kontakthistorien. Tenk deg en reisende som nærmer seg en bosetning med et lastet dyr. Reisen har krevd etapper, beslutninger og lokalkunnskap. Ankomst er ikke slutten på ruten. Varer og nyheter må fortsatt finne veien oppover.",
+  "source_sha256": "e9e9e26b527977dc18ff92d763456270a58bf0daad8f5f7a5ec7fd890450c17a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31fe289be1421084b6a8ddf4e47b5e4e8fdcf70f58c97116e88456288caa4f88",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Guge occupied a region connected to wider Himalayan networks.",
+      "mt_input": "Guge occupied a region connected to wider Himalayan networks.",
+      "translation": "Guge okkuperte en region som var forbundet med større nettverk i Himalaya."
+    },
+    {
+      "source": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+      "mt_input": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+      "translation": "Religiøse ideer, kunstneriske praksiser og mennesker beveget seg gjennom det vestlige Tibet i stedet for å stoppe ved en usynlig mur rundt det."
+    },
+    {
+      "source": "The art preserved at Tsaparang belongs within that history of contact.",
+      "mt_input": "The art preserved at Tsaparang belongs within that history of contact.",
+      "translation": "Kunsten som er bevart på Tsaparang hører til i denne kontakthistorien."
+    },
+    {
+      "source": "Imagine a traveler approaching a settlement with a loaded animal.",
+      "mt_input": "Imagine a traveler approaching a settlement with a loaded animal.",
+      "translation": "Tenk deg en reisende som nærmer seg en bosetning med et lastet dyr."
+    },
+    {
+      "source": "The journey has required stages, decisions, and local knowledge.",
+      "mt_input": "The journey has required stages, decisions, and local knowledge.",
+      "translation": "Reisen har krevd etapper, beslutninger og lokalkunnskap."
+    },
+    {
+      "source": "Arrival is not the end of the route.",
+      "mt_input": "Arrival is not the end of the route.",
+      "translation": "Ankomst er ikke slutten på ruten."
+    },
+    {
+      "source": "Goods and news still have to find their way uphill.",
+      "mt_input": "Goods and news still have to find their way uphill.",
+      "translation": "Varer og nyheter må fortsatt finne veien oppover."
+    }
+  ]
+}

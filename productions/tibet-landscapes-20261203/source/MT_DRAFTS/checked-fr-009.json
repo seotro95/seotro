@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Au-delà de Tsaparang, les badlands de Zanda s'élèvent en crêtes pâles, en colonnes et en faces raides. Sous un angle, une crête ressemble à une forteresse. Marchez sur le côté et la forteresse se transforme en un ravin ramifié. L'effet est puissant parce que nos yeux reconnaissent les contours familiers avant d'examiner le matériau. Voici un premier test que vous pouvez effectuer sans rien toucher. Suivez une couche sur le visage. Est-ce qu’elle se poursuit à travers plusieurs tours apparemment séparées?",
+  "source_sha256": "51288e396594a2ad2d53daad1f90fbec6ef97af7a7b3418887d2685e3c21c748",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0aef0c1971b3b4c9973cc96322b01e4a00a86aa731a71da5a22091a4f824e7d5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "mt_input": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+      "translation": "Au-delà de Tsaparang, les badlands de Zanda s'élèvent en crêtes pâles, en colonnes et en faces raides."
+    },
+    {
+      "source": "From one angle, a ridge resembles a fortress.",
+      "mt_input": "From one angle, a ridge resembles a fortress.",
+      "translation": "Sous un angle, une crête ressemble à une forteresse."
+    },
+    {
+      "source": "Walk sideways and the fortress turns into a branching gully.",
+      "mt_input": "Walk sideways and the fortress turns into a branching gully.",
+      "translation": "Marchez sur le côté et la forteresse se transforme en un ravin ramifié."
+    },
+    {
+      "source": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "mt_input": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+      "translation": "L'effet est puissant parce que nos yeux reconnaissent les contours familiers avant d'examiner le matériau."
+    },
+    {
+      "source": "Here is a first test you can perform without touching anything.",
+      "mt_input": "Here is a first test you can perform without touching anything.",
+      "translation": "Voici un premier test que vous pouvez effectuer sans rien toucher."
+    },
+    {
+      "source": "Follow a layer across the face.",
+      "mt_input": "Follow a layer across the face.",
+      "translation": "Suivez une couche sur le visage."
+    },
+    {
+      "source": "Does it continue through several apparently separate towers?",
+      "mt_input": "Does it continue through several apparently separate towers?",
+      "translation": "Est-ce qu’elle se poursuit à travers plusieurs tours apparemment séparées?"
+    }
+  ]
+}

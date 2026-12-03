@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "इसकी दीवारों के आधार पर एक छोटा सा मंदिर बना हुआ है। इसका अर्थ यह है कि यहाँ पर कुछ भी हो सकता है। यह स्थिति सुझाव दे सकती है कि यह एक पथ, एक ढाल या किसी अन्य संरचना से कैसे संबंधित है। लेकिन इसकी पहचान सबूतों की एक लंबी श्रृंखला से आती है। एक उदाहरण एक अर्थपूर्ण संदर्भ से संबंधित होना चाहिए। एक वस्तु को रिकॉर्ड किया जाना चाहिए जहां यह पाया गया था। सबसे मजबूत संकेत एक नाटकीय हवाई शॉट में गायब होने के लिए काफी छोटा हो सकता है। अब दीवार के साथ विपरीत दिशा से वापस देखो. इसका अर्थ यह है कि द्रव्यमान के साथ ही गति भी बदलती रहती है। इस संबंध में निर्माण और उपयोग की एक श्रृंखला सामने आ सकती है।",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "इसकी दीवारों के आधार पर एक छोटा सा मंदिर बना हुआ है।"
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "इसका अर्थ यह है कि यहाँ पर कुछ भी हो सकता है।"
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "यह स्थिति सुझाव दे सकती है कि यह एक पथ, एक ढाल या किसी अन्य संरचना से कैसे संबंधित है।"
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "लेकिन इसकी पहचान सबूतों की एक लंबी श्रृंखला से आती है।"
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "एक उदाहरण एक अर्थपूर्ण संदर्भ से संबंधित होना चाहिए।"
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "एक वस्तु को रिकॉर्ड किया जाना चाहिए जहां यह पाया गया था।"
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "सबसे मजबूत संकेत एक नाटकीय हवाई शॉट में गायब होने के लिए काफी छोटा हो सकता है।"
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "अब दीवार के साथ विपरीत दिशा से वापस देखो."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "इसका अर्थ यह है कि द्रव्यमान के साथ ही गति भी बदलती रहती है।"
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "इस संबंध में निर्माण और उपयोग की एक श्रृंखला सामने आ सकती है।"
+    }
+  ]
+}

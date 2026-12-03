@@ -1,0 +1,45 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Mustang dělá lekci obzvláště viditelné. Místnost může přežít poté, co její přístup je pryč. Krajina může působit izolovaně, zatímco její objekty zaznamenávají výměnu. Zjevná nepřítomnost může být ztráta určitého materiálu, zřícená část útesu nebo chybějící část záznamu. Představte si, že se ještě jednou podíváte nahoru na otvory. Otázka se přesunula od toho, zda tam lidé mohli žít, k tomu, jak mohou přežívající důkazy obnovit životy, které skutečně žili.",
+  "source_sha256": "d844c8f66305a37f6c5047b8f5a77c8e4b3184350fbc995d1766683d0c4b1906",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31faf463f6fcc24d0b4cff2697a017fbf785941df272c6755ff8a672f97cfe1a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mustang makes the lesson especially visible.",
+      "mt_input": "Mustang makes the lesson especially visible.",
+      "translation": "Mustang dělá lekci obzvláště viditelné."
+    },
+    {
+      "source": "A room can survive after its approach is gone.",
+      "mt_input": "A room can survive after its approach is gone.",
+      "translation": "Místnost může přežít poté, co její přístup je pryč."
+    },
+    {
+      "source": "A landscape can appear isolated while its objects record exchange.",
+      "mt_input": "A landscape can appear isolated while its objects record exchange.",
+      "translation": "Krajina může působit izolovaně, zatímco její objekty zaznamenávají výměnu."
+    },
+    {
+      "source": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+      "mt_input": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+      "translation": "Zjevná nepřítomnost může být ztráta určitého materiálu, zřícená část útesu nebo chybějící část záznamu."
+    },
+    {
+      "source": "Imagine looking up at the openings once more.",
+      "mt_input": "Imagine looking up at the openings once more.",
+      "translation": "Představte si, že se ještě jednou podíváte nahoru na otvory."
+    },
+    {
+      "source": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+      "mt_input": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+      "translation": "Otázka se přesunula od toho, zda tam lidé mohli žít, k tomu, jak mohou přežívající důkazy obnovit životy, které skutečně žili."
+    }
+  ]
+}

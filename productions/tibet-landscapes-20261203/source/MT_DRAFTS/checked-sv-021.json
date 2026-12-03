@@ -1,0 +1,40 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Namnet Khyunglung leder oss mot västra Tibets tidiga historia och det rike som kallas Zhangzhung. Här måste ruiner, senare traditioner och tidiga skriftliga referenser föras in i samma samtal. Den attraktiva versionen är enkel: peka på en klippa, kalla den en förlorad huvudstad och låt de tomma rummen förklara resten. Bevisen kräver en mer krävande resa. Vilken plats identifierar det gamla namnet egentligen?",
+  "source_sha256": "7cbbfff32e572821298e31810463b117d5aa6f96b0287f303af3b3887c7d0e5e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "00448d1c1cfb3bdaffeb6f6699165c12123af3e6e2a0eb1c9a14299557bba590",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+      "mt_input": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+      "translation": "Namnet Khyunglung leder oss mot västra Tibets tidiga historia och det rike som kallas Zhangzhung."
+    },
+    {
+      "source": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+      "mt_input": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+      "translation": "Här måste ruiner, senare traditioner och tidiga skriftliga referenser föras in i samma samtal."
+    },
+    {
+      "source": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+      "mt_input": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+      "translation": "Den attraktiva versionen är enkel: peka på en klippa, kalla den en förlorad huvudstad och låt de tomma rummen förklara resten."
+    },
+    {
+      "source": "The evidence asks for a more demanding journey.",
+      "mt_input": "The evidence asks for a more demanding journey.",
+      "translation": "Bevisen kräver en mer krävande resa."
+    },
+    {
+      "source": "Which site does the old name actually identify?",
+      "mt_input": "Which site does the old name actually identify?",
+      "translation": "Vilken plats identifierar det gamla namnet egentligen?"
+    }
+  ]
+}

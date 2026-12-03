@@ -1,0 +1,40 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Yksittäisten maalausten ajankohdat ja suojelijat tarvitsevat erityisiä todisteita; kaunis tyyli ei tunnista tiettyä prinsessaa tai todista, että jokainen luola kuuluu yhdelle vuosisadalle. Nämä ovat buddhalaisia muistomerkkejä, jotka kuuluvat alueen pidempään historiaan. Niiden selviytyminen on riittävän merkittävää ilman maalia, jonka oletetaan koskaan haalistuvan. Seuraava vuori kuitenkin vetää ihmisiä puoleensa toisenlaisen kuvan kautta. Siellä tärkeä muoto näkyy jo kaukaa, eikä matka pääty huipulle, vaan se jatkuu ylöspäin.",
+  "source_sha256": "2c91448222e193d233b930e86a2cf195e6e6e46c73648e5c42d8d44161872a5e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d65acab23b5b625a1c8f74810a04fb133a121286bac202baf6c4ebf9e50e2e8f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+      "mt_input": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+      "translation": "Yksittäisten maalausten ajankohdat ja suojelijat tarvitsevat erityisiä todisteita; kaunis tyyli ei tunnista tiettyä prinsessaa tai todista, että jokainen luola kuuluu yhdelle vuosisadalle."
+    },
+    {
+      "source": "These are Buddhist monuments within a longer regional history.",
+      "mt_input": "These are Buddhist monuments within a longer regional history.",
+      "translation": "Nämä ovat buddhalaisia muistomerkkejä, jotka kuuluvat alueen pidempään historiaan."
+    },
+    {
+      "source": "Their survival is remarkable enough without paint that supposedly never fades.",
+      "mt_input": "Their survival is remarkable enough without paint that supposedly never fades.",
+      "translation": "Niiden selviytyminen on riittävän merkittävää ilman maalia, jonka oletetaan koskaan haalistuvan."
+    },
+    {
+      "source": "Yet the next mountain draws people through a different kind of image.",
+      "mt_input": "Yet the next mountain draws people through a different kind of image.",
+      "translation": "Seuraava vuori kuitenkin vetää ihmisiä puoleensa toisenlaisen kuvan kautta."
+    },
+    {
+      "source": "There, the important shape is visible from far away, and the journey does not end at the top.",
+      "mt_input": "There, the important shape is visible from far away, and the journey does not end at the top.",
+      "translation": "Siellä tärkeä muoto näkyy jo kaukaa, eikä matka pääty huipulle, vaan se jatkuu ylöspäin."
+    }
+  ]
+}

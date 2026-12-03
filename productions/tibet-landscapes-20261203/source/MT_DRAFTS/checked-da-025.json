@@ -1,0 +1,45 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Yamdrok spredes mellem høje skråninger i forgrenede arme og bugter. Set ovenfra ser det ene stykke klart turkis ud, mens det andet bliver mørkere under skyerne. Det skiftende billede er uimodståeligt. Men farven er et billede af overfladen under bestemte forhold, ikke en fuldstændig analyse af vandet. Forestil dig at komme ned fra passet mod kysten. Det, der så ud som en enkelt lysende form, bliver til en vandlinje, en strand, en bæk, der løber ind i en bugt, og bjerge, der omslutter et vandløb.",
+  "source_sha256": "0e5be8cbca3c954d61ab082c7bca4a6b153498a9223e73fa83de5505f90e9163",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "f99fb61098fc6874fde9ba487ed4a26bc1bfa1b88c7a5733b88f6f43ed9440e5",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Yamdrok spreads between high slopes in branching arms and bays.",
+      "mt_input": "Yamdrok spreads between high slopes in branching arms and bays.",
+      "translation": "Yamdrok spredes mellem høje skråninger i forgrenede arme og bugter."
+    },
+    {
+      "source": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+      "mt_input": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+      "translation": "Set ovenfra ser det ene stykke klart turkis ud, mens det andet bliver mørkere under skyerne."
+    },
+    {
+      "source": "The changing image is irresistible.",
+      "mt_input": "The changing image is irresistible.",
+      "translation": "Det skiftende billede er uimodståeligt."
+    },
+    {
+      "source": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+      "mt_input": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+      "translation": "Men farven er et billede af overfladen under bestemte forhold, ikke en fuldstændig analyse af vandet."
+    },
+    {
+      "source": "Imagine descending from the pass toward the shore.",
+      "mt_input": "Imagine descending from the pass toward the shore.",
+      "translation": "Forestil dig at komme ned fra passet mod kysten."
+    },
+    {
+      "source": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+      "mt_input": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+      "translation": "Det, der så ud som en enkelt lysende form, bliver til en vandlinje, en strand, en bæk, der løber ind i en bugt, og bjerge, der omslutter et vandløb."
+    }
+  ]
+}

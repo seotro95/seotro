@@ -1,0 +1,45 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Følg nu, hvad vandet efterlader. Opløst materiale kommer fra de omkringliggende klipper og vandløb; fordampning og mineralske processer påvirker søens kemi. Forskere har taget prøver af vandet og sammenlignet søer på tværs af dette bassin. De har også brugt observationer og satellitoptagelser til at undersøge ændringer i areal og niveau. Forestil dig at sammenligne den samme bugt i billeder taget med mange års mellemrum. Et kystlinjeskift bliver et spørgsmål om hele oplandet, ikke blot den farve, der først fangede dit øje.",
+  "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now follow what water leaves behind.",
+      "mt_input": "Now follow what water leaves behind.",
+      "translation": "Følg nu, hvad vandet efterlader."
+    },
+    {
+      "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "translation": "Opløst materiale kommer fra de omkringliggende klipper og vandløb; fordampning og mineralske processer påvirker søens kemi."
+    },
+    {
+      "source": "Researchers have sampled waters and compared lakes across this basin.",
+      "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+      "translation": "Forskere har taget prøver af vandet og sammenlignet søer på tværs af dette bassin."
+    },
+    {
+      "source": "They have also used observations and satellite records to investigate changing area and level.",
+      "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+      "translation": "De har også brugt observationer og satellitoptagelser til at undersøge ændringer i areal og niveau."
+    },
+    {
+      "source": "Imagine comparing the same bay in images taken years apart.",
+      "mt_input": "Imagine comparing the same bay in images taken years apart.",
+      "translation": "Forestil dig at sammenligne den samme bugt i billeder taget med mange års mellemrum."
+    },
+    {
+      "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "translation": "Et kystlinjeskift bliver et spørgsmål om hele oplandet, ikke blot den farve, der først fangede dit øje."
+    }
+  ]
+}

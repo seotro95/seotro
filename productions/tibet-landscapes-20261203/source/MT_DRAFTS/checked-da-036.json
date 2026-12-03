@@ -1,0 +1,40 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Et objekts oprindelse, dets udvekslingsrute og identiteten af dets endelige ejer er separate spørgsmål. En materiel forbindelse identificerer ikke i sig selv en rejsendes sprog eller overbevisninger. Heller ikke bør særlige begravelsesbeviser gøres til en scene om ethvert Himalaya-samfund. Huler har flere historier. Og det bringer os tilbage til vores første døråbning, med et andet spørgsmål end det, vi stillede, da hele klippen virkede umulig.",
+  "source_sha256": "2669be37bacecda351365f8d127a815280ff02d02f9d310b5e971ec3ee88456d",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1943ed74ddae453cf2a1b8f2cb515a9829e1df333bc4afd76e886dd17ee491d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+      "mt_input": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+      "translation": "Et objekts oprindelse, dets udvekslingsrute og identiteten af dets endelige ejer er separate spørgsmål."
+    },
+    {
+      "source": "A material connection does not by itself identify a traveler's language or beliefs.",
+      "mt_input": "A material connection does not by itself identify a traveler's language or beliefs.",
+      "translation": "En materiel forbindelse identificerer ikke i sig selv en rejsendes sprog eller overbevisninger."
+    },
+    {
+      "source": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+      "mt_input": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+      "translation": "Heller ikke bør særlige begravelsesbeviser gøres til en scene om ethvert Himalaya-samfund."
+    },
+    {
+      "source": "The caves hold several histories.",
+      "mt_input": "The caves hold several histories.",
+      "translation": "Huler har flere historier."
+    },
+    {
+      "source": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+      "mt_input": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+      "translation": "Og det bringer os tilbage til vores første døråbning, med et andet spørgsmål end det, vi stillede, da hele klippen virkede umulig."
+    }
+  ]
+}

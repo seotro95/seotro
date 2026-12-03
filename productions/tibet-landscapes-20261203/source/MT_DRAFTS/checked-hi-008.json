@@ -1,0 +1,40 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "जीवित इमारतें हमें इन यात्राओं की पूरी समय सारणी नहीं देती हैं, या स्वयं एक विश्वसनीय जनसंख्या गणना। विभिन्न संरचनाएं विभिन्न चरणों से संबंधित हो सकती हैं, और मरम्मत एक पुराने आकार को बनाए रख सकती है जबकि इसके उपयोग को बदल सकती है। इसका इतिहास मानव जाति के इतिहास से जुड़ा हुआ है। लेकिन एक विशेषता हर प्रस्तावित पुनर्निर्माण के नीचे छिपी हुई है: पहाड़ खुद। इससे पहले कि कोई इसे एक राजधानी में बदल सकता था, क्या इस परिदृश्य को पहले से ही एक तबाह शहर की तरह दिखने के लिए किया?",
+  "source_sha256": "a2ec5fb0f6c350cdedb2d13a45005b49cc124d3d943d2ba3fd534ef49c40db57",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5d90d132620ffa94690ea1d57080f4b0c845e2cd02acd55aedfa08e82595dcbd",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+      "mt_input": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+      "translation": "जीवित इमारतें हमें इन यात्राओं की पूरी समय सारणी नहीं देती हैं, या स्वयं एक विश्वसनीय जनसंख्या गणना।"
+    },
+    {
+      "source": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+      "mt_input": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+      "translation": "विभिन्न संरचनाएं विभिन्न चरणों से संबंधित हो सकती हैं, और मरम्मत एक पुराने आकार को बनाए रख सकती है जबकि इसके उपयोग को बदल सकती है।"
+    },
+    {
+      "source": "The missing details belong to ordinary human history.",
+      "mt_input": "The missing details belong to ordinary human history.",
+      "translation": "इसका इतिहास मानव जाति के इतिहास से जुड़ा हुआ है।"
+    },
+    {
+      "source": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+      "mt_input": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+      "translation": "लेकिन एक विशेषता हर प्रस्तावित पुनर्निर्माण के नीचे छिपी हुई है: पहाड़ खुद।"
+    },
+    {
+      "source": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+      "mt_input": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+      "translation": "इससे पहले कि कोई इसे एक राजधानी में बदल सकता था, क्या इस परिदृश्य को पहले से ही एक तबाह शहर की तरह दिखने के लिए किया?"
+    }
+  ]
+}

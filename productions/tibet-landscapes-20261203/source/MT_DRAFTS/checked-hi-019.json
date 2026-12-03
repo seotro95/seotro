@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "अब नक्शे को बड़ा करें. महान कैलाश और मनसारोवर क्षेत्र सिंधु, सुल्तानी, कर्णाली और यर्लंग त्सांगपो सहित प्रमुख एशियाई नदी प्रणालियों को खिलाने वाले शीर्ष जल के साथ जुड़ा हुआ है। ये अलग-अलग क्षेत्रों में पाए जाते हैं। चार बड़े नदी शिखर पर चार समान outlets से नहीं बहते हैं। एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में। पर्वत की धार्मिक भूगोल और क्षेत्र की भौतिक भूगोल एक ही मानचित्र बनने के बिना मिलते हैं।",
+  "source_sha256": "dc6e56e96f8bb719b0ce8d9eaef03f94c77c7bd7cee321f62f70ce1c17f98de2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5f71995f327a51bf7c676a8abf8eb0adad78b9e690d3a1d2e9250bbe40bde2bc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now widen the map.",
+      "mt_input": "Now widen the map.",
+      "translation": "अब नक्शे को बड़ा करें."
+    },
+    {
+      "source": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+      "mt_input": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+      "translation": "महान कैलाश और मनसारोवर क्षेत्र सिंधु, सुल्तानी, कर्णाली और यर्लंग त्सांगपो सहित प्रमुख एशियाई नदी प्रणालियों को खिलाने वाले शीर्ष जल के साथ जुड़ा हुआ है।"
+    },
+    {
+      "source": "These are separate drainage areas.",
+      "mt_input": "These are separate drainage areas.",
+      "translation": "ये अलग-अलग क्षेत्रों में पाए जाते हैं।"
+    },
+    {
+      "source": "Four great rivers do not pour from four identical outlets on the summit.",
+      "mt_input": "Four great rivers do not pour from four identical outlets on the summit.",
+      "translation": "चार बड़े नदी शिखर पर चार समान outlets से नहीं बहते हैं।"
+    },
+    {
+      "source": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+      "mt_input": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+      "translation": "एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे से क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में एक छोटे क्षेत्र में।"
+    },
+    {
+      "source": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+      "mt_input": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+      "translation": "पर्वत की धार्मिक भूगोल और क्षेत्र की भौतिक भूगोल एक ही मानचित्र बनने के बिना मिलते हैं।"
+    }
+  ]
+}

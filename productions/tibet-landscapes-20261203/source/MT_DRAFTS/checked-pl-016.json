@@ -1,0 +1,40 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Daty i patronat poszczególnych obrazów wymagają konkretnych dowodów; piękny styl nie identyfikuje konkretnej księżniczki ani nie dowodzi, że każda jaskinia należy do jednego wieku. Są to zabytki buddyjskie w ramach dłuższej regionalnej historii. Ich przetrwanie jest wystarczająco niezwykłe bez farby, która rzekomo nigdy nie blaknie. Jednak następna góra przyciąga ludzi poprzez inny rodzaj obrazu. Tam ważny kształt jest widoczny z daleka, a podróż nie kończy się na szczycie.",
+  "source_sha256": "2c91448222e193d233b930e86a2cf195e6e6e46c73648e5c42d8d44161872a5e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d65acab23b5b625a1c8f74810a04fb133a121286bac202baf6c4ebf9e50e2e8f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+      "mt_input": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+      "translation": "Daty i patronat poszczególnych obrazów wymagają konkretnych dowodów; piękny styl nie identyfikuje konkretnej księżniczki ani nie dowodzi, że każda jaskinia należy do jednego wieku."
+    },
+    {
+      "source": "These are Buddhist monuments within a longer regional history.",
+      "mt_input": "These are Buddhist monuments within a longer regional history.",
+      "translation": "Są to zabytki buddyjskie w ramach dłuższej regionalnej historii."
+    },
+    {
+      "source": "Their survival is remarkable enough without paint that supposedly never fades.",
+      "mt_input": "Their survival is remarkable enough without paint that supposedly never fades.",
+      "translation": "Ich przetrwanie jest wystarczająco niezwykłe bez farby, która rzekomo nigdy nie blaknie."
+    },
+    {
+      "source": "Yet the next mountain draws people through a different kind of image.",
+      "mt_input": "Yet the next mountain draws people through a different kind of image.",
+      "translation": "Jednak następna góra przyciąga ludzi poprzez inny rodzaj obrazu."
+    },
+    {
+      "source": "There, the important shape is visible from far away, and the journey does not end at the top.",
+      "mt_input": "There, the important shape is visible from far away, and the journey does not end at the top.",
+      "translation": "Tam ważny kształt jest widoczny z daleka, a podróż nie kończy się na szczycie."
+    }
+  ]
+}

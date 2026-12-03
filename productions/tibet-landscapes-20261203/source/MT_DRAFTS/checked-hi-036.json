@@ -1,0 +1,40 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "किसी वस्तु की उत्पत्ति, उसके विनिमय का मार्ग और उसके अंतिम मालिक की पहचान अलग-अलग प्रश्न हैं। एक भौतिक संबंध स्वयं यात्रियों की भाषा या विश्वासों की पहचान नहीं करता है। न ही किसी विशेष दफन साक्ष्य को हर हिमालयी समुदाय के बारे में एक दृश्य में बदल दिया जाना चाहिए। इन गुफाओं के कई इतिहास हैं। और यह हमें वापस हमारे पहले दरवाजे की ओर ले जाता है, एक अलग सवाल के साथ जिसने हमने पूछा था जब पूरी चट्टान असंभव लग रही थी।",
+  "source_sha256": "2669be37bacecda351365f8d127a815280ff02d02f9d310b5e971ec3ee88456d",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1943ed74ddae453cf2a1b8f2cb515a9829e1df333bc4afd76e886dd17ee491d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+      "mt_input": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+      "translation": "किसी वस्तु की उत्पत्ति, उसके विनिमय का मार्ग और उसके अंतिम मालिक की पहचान अलग-अलग प्रश्न हैं।"
+    },
+    {
+      "source": "A material connection does not by itself identify a traveler's language or beliefs.",
+      "mt_input": "A material connection does not by itself identify a traveler's language or beliefs.",
+      "translation": "एक भौतिक संबंध स्वयं यात्रियों की भाषा या विश्वासों की पहचान नहीं करता है।"
+    },
+    {
+      "source": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+      "mt_input": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+      "translation": "न ही किसी विशेष दफन साक्ष्य को हर हिमालयी समुदाय के बारे में एक दृश्य में बदल दिया जाना चाहिए।"
+    },
+    {
+      "source": "The caves hold several histories.",
+      "mt_input": "The caves hold several histories.",
+      "translation": "इन गुफाओं के कई इतिहास हैं।"
+    },
+    {
+      "source": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+      "mt_input": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+      "translation": "और यह हमें वापस हमारे पहले दरवाजे की ओर ले जाता है, एक अलग सवाल के साथ जिसने हमने पूछा था जब पूरी चट्टान असंभव लग रही थी।"
+    }
+  ]
+}

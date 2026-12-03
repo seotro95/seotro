@@ -1,0 +1,60 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Revenir à la page Tsaparang. La porte est toujours vide, mais le vide a cessé d’être toute l’histoire. La chute politique de Guge appartient à l'histoire. Ses bâtiments conservent différentes phases de travail et d'utilisation. Les badlands environnants préservent des couches déposées bien avant l'existence de ces salles. Imaginez vous déplacer de la vallée vers une entrée à nouveau. Cette fois, vous cherchez des relations: entre mur et pente, passage et cour, surface survivante et connexion manquante. Les détails changent ce que le grand contour signifie. Un petit contact survivant peut compter plus que toute la silhouette éloignée.",
+  "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to Tsaparang.",
+      "mt_input": "Return to Tsaparang.",
+      "translation": "Revenir à la page Tsaparang."
+    },
+    {
+      "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "translation": "La porte est toujours vide, mais le vide a cessé d’être toute l’histoire."
+    },
+    {
+      "source": "Guge's political fall belongs to history.",
+      "mt_input": "Guge's political fall belongs to history.",
+      "translation": "La chute politique de Guge appartient à l'histoire."
+    },
+    {
+      "source": "Its buildings preserve different phases of work and use.",
+      "mt_input": "Its buildings preserve different phases of work and use.",
+      "translation": "Ses bâtiments conservent différentes phases de travail et d'utilisation."
+    },
+    {
+      "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "translation": "Les badlands environnants préservent des couches déposées bien avant l'existence de ces salles."
+    },
+    {
+      "source": "Imagine moving from the valley toward one entrance again.",
+      "mt_input": "Imagine moving from the valley toward one entrance again.",
+      "translation": "Imaginez vous déplacer de la vallée vers une entrée à nouveau."
+    },
+    {
+      "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "translation": "Cette fois, vous cherchez des relations: entre mur et pente, passage et cour, surface survivante et connexion manquante."
+    },
+    {
+      "source": "The details change what the great outline means.",
+      "mt_input": "The details change what the great outline means.",
+      "translation": "Les détails changent ce que le grand contour signifie."
+    },
+    {
+      "source": "A small surviving contact can matter more than the whole distant silhouette.",
+      "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+      "translation": "Un petit contact survivant peut compter plus que toute la silhouette éloignée."
+    }
+  ]
+}

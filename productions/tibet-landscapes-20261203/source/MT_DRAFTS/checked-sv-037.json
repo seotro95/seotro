@@ -1,0 +1,60 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Tillbaka till Tsaparang. Dörren är fortfarande tom, men tomheten har upphört att vara hela historien. Guges politiska fall tillhör historien. Dess byggnader bevarar olika faser av arbete och användning. De omgivande badlands bevarar lager som avsatts långt innan dessa rum existerade. Föreställ dig att flytta från dalen mot en ingång igen. Den här gången letar du efter relationer: mellan vägg och sluttning, passage och innergård, överlevande yta och saknad koppling. Detaljerna förändrar vad den stora konturen betyder. En liten överlevande kontakt kan betyda mer än hela den avlägsna silhuetten.",
+  "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to Tsaparang.",
+      "mt_input": "Return to Tsaparang.",
+      "translation": "Tillbaka till Tsaparang."
+    },
+    {
+      "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "translation": "Dörren är fortfarande tom, men tomheten har upphört att vara hela historien."
+    },
+    {
+      "source": "Guge's political fall belongs to history.",
+      "mt_input": "Guge's political fall belongs to history.",
+      "translation": "Guges politiska fall tillhör historien."
+    },
+    {
+      "source": "Its buildings preserve different phases of work and use.",
+      "mt_input": "Its buildings preserve different phases of work and use.",
+      "translation": "Dess byggnader bevarar olika faser av arbete och användning."
+    },
+    {
+      "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "translation": "De omgivande badlands bevarar lager som avsatts långt innan dessa rum existerade."
+    },
+    {
+      "source": "Imagine moving from the valley toward one entrance again.",
+      "mt_input": "Imagine moving from the valley toward one entrance again.",
+      "translation": "Föreställ dig att flytta från dalen mot en ingång igen."
+    },
+    {
+      "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "translation": "Den här gången letar du efter relationer: mellan vägg och sluttning, passage och innergård, överlevande yta och saknad koppling."
+    },
+    {
+      "source": "The details change what the great outline means.",
+      "mt_input": "The details change what the great outline means.",
+      "translation": "Detaljerna förändrar vad den stora konturen betyder."
+    },
+    {
+      "source": "A small surviving contact can matter more than the whole distant silhouette.",
+      "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+      "translation": "En liten överlevande kontakt kan betyda mer än hela den avlägsna silhuetten."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "मणिकर्णिका विशेष रूप से दर्शनीय है। इसकी स्थापना के बाद से ही इसका विकास होता आ रहा है। एक लैंडस्केप अलग-थलग दिखाई दे सकता है, जबकि इसके वस्तुओं का रिकॉर्ड आदान-प्रदान होता है। एक स्पष्ट अनुपस्थिति एक विशेष सामग्री की हानि, चट्टान के एक गिरे हुए हिस्से, या रिकॉर्ड का एक गुम हुआ हिस्सा हो सकता है। एक बार फिर से खुली जगहों को देखने की कल्पना करो। यह प्रश्न यह है कि क्या लोग वहां रह सकते थे और कैसे जीवित साक्ष्य उन लोगों के जीवन को पुनर्प्राप्त कर सकते हैं जो वास्तव में वहां रहते थे।",
+  "source_sha256": "d844c8f66305a37f6c5047b8f5a77c8e4b3184350fbc995d1766683d0c4b1906",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31faf463f6fcc24d0b4cff2697a017fbf785941df272c6755ff8a672f97cfe1a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Mustang makes the lesson especially visible.",
+      "mt_input": "Mustang makes the lesson especially visible.",
+      "translation": "मणिकर्णिका विशेष रूप से दर्शनीय है।"
+    },
+    {
+      "source": "A room can survive after its approach is gone.",
+      "mt_input": "A room can survive after its approach is gone.",
+      "translation": "इसकी स्थापना के बाद से ही इसका विकास होता आ रहा है।"
+    },
+    {
+      "source": "A landscape can appear isolated while its objects record exchange.",
+      "mt_input": "A landscape can appear isolated while its objects record exchange.",
+      "translation": "एक लैंडस्केप अलग-थलग दिखाई दे सकता है, जबकि इसके वस्तुओं का रिकॉर्ड आदान-प्रदान होता है।"
+    },
+    {
+      "source": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+      "mt_input": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+      "translation": "एक स्पष्ट अनुपस्थिति एक विशेष सामग्री की हानि, चट्टान के एक गिरे हुए हिस्से, या रिकॉर्ड का एक गुम हुआ हिस्सा हो सकता है।"
+    },
+    {
+      "source": "Imagine looking up at the openings once more.",
+      "mt_input": "Imagine looking up at the openings once more.",
+      "translation": "एक बार फिर से खुली जगहों को देखने की कल्पना करो।"
+    },
+    {
+      "source": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+      "mt_input": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+      "translation": "यह प्रश्न यह है कि क्या लोग वहां रह सकते थे और कैसे जीवित साक्ष्य उन लोगों के जीवन को पुनर्प्राप्त कर सकते हैं जो वास्तव में वहां रहते थे।"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Forestil dig at stå under ruinerne. Dine øjne bevæger sig fra åbningerne lavt på skråningen mod væggene nær toppen. For en besøgende bliver hele bakken et enestående objekt. For en, der bor her, ville det have været en række mindre beslutninger. Hvor bærer du vand hen? Hvor ankommer maden? Hvilken passage får dig hjem, før lyset går ud? Den højde, der gør byen mindeværdig, gør også enhver almindelig rejse til en opgave. Forestil dig, at du når frem til en indgang med hænderne fulde, og derefter kigger mod den næste stigning. Et billede udjævner disse afstande. At gå genopretter dem. Mellem floden nedenfor og et rum ovenover ligger det værk, som et enkelt blik på skylinen nemt kan skjule.",
+  "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine standing below the ruins.",
+      "mt_input": "Imagine standing below the ruins.",
+      "translation": "Forestil dig at stå under ruinerne."
+    },
+    {
+      "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+      "translation": "Dine øjne bevæger sig fra åbningerne lavt på skråningen mod væggene nær toppen."
+    },
+    {
+      "source": "To a visitor, the whole hill becomes one extraordinary object.",
+      "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+      "translation": "For en besøgende bliver hele bakken et enestående objekt."
+    },
+    {
+      "source": "To someone living here, it would have been a sequence of smaller decisions.",
+      "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+      "translation": "For en, der bor her, ville det have været en række mindre beslutninger."
+    },
+    {
+      "source": "Where do you carry water?",
+      "mt_input": "Where do you carry water?",
+      "translation": "Hvor bærer du vand hen?"
+    },
+    {
+      "source": "Where does food arrive?",
+      "mt_input": "Where does food arrive?",
+      "translation": "Hvor ankommer maden?"
+    },
+    {
+      "source": "Which passage gets you home before the light goes?",
+      "mt_input": "Which passage gets you home before the light goes?",
+      "translation": "Hvilken passage får dig hjem, før lyset går ud?"
+    },
+    {
+      "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+      "translation": "Den højde, der gør byen mindeværdig, gør også enhver almindelig rejse til en opgave."
+    },
+    {
+      "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+      "translation": "Forestil dig, at du når frem til en indgang med hænderne fulde, og derefter kigger mod den næste stigning."
+    },
+    {
+      "source": "A picture flattens those distances.",
+      "mt_input": "A picture flattens those distances.",
+      "translation": "Et billede udjævner disse afstande."
+    },
+    {
+      "source": "Walking restores them.",
+      "mt_input": "Walking restores them.",
+      "translation": "At gå genopretter dem."
+    },
+    {
+      "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+      "translation": "Mellem floden nedenfor og et rum ovenover ligger det værk, som et enkelt blik på skylinen nemt kan skjule."
+    }
+  ]
+}

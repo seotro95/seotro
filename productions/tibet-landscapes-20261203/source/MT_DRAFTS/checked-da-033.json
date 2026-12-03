@@ -1,0 +1,40 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "En lille perle kan forbinde steder, som en bred bjergudsigt synes at holde adskilt. Forskning i Mustang har registreret genstande og materialer forbundet med regional og længere afstand udveksling, sammen med beviser for forskellige anvendelser af huler og begravelsespladser. Regionen var forbundet med ruter gennem Himalaya. Forestil dig at holde omridset af en rute i dit sind, og derefter følge den mod en huleindgang. Objektet ankom gennem menneskelige beslutninger, ikke gennem bevægelse af bjerge.",
+  "source_sha256": "60d5296b687b9307f86573eb2a194f7ee89ddf500f24ee6ccc7641033f3a534b",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5e159916ff55e35320cd95b20427ae4b009f2f72dd7ed0d18cf87512292c69ac",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A small bead can connect places that a wide mountain view seems to keep apart.",
+      "mt_input": "A small bead can connect places that a wide mountain view seems to keep apart.",
+      "translation": "En lille perle kan forbinde steder, som en bred bjergudsigt synes at holde adskilt."
+    },
+    {
+      "source": "Research in Mustang has recorded objects and materials associated with regional and longer distance exchange, alongside evidence of different uses of caves and burial spaces.",
+      "mt_input": "Research in Mustang has recorded objects and materials associated with regional and longer distance exchange, alongside evidence of different uses of caves and burial spaces.",
+      "translation": "Forskning i Mustang har registreret genstande og materialer forbundet med regional og længere afstand udveksling, sammen med beviser for forskellige anvendelser af huler og begravelsespladser."
+    },
+    {
+      "source": "The region was connected to routes through the Himalayas.",
+      "mt_input": "The region was connected to routes through the Himalayas.",
+      "translation": "Regionen var forbundet med ruter gennem Himalaya."
+    },
+    {
+      "source": "Imagine holding the outline of a route in your mind, then following it toward a cave entrance.",
+      "mt_input": "Imagine holding the outline of a route in your mind, then following it toward a cave entrance.",
+      "translation": "Forestil dig at holde omridset af en rute i dit sind, og derefter følge den mod en huleindgang."
+    },
+    {
+      "source": "The object arrived through human decisions, not through the movement of mountains.",
+      "mt_input": "The object arrived through human decisions, not through the movement of mountains.",
+      "translation": "Objektet ankom gennem menneskelige beslutninger, ikke gennem bevægelse af bjerge."
+    }
+  ]
+}

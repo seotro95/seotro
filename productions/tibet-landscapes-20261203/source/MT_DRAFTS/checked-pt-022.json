@@ -1,0 +1,35 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "A pesquisa considerou mais de um candidato na região superior do Sutlej, incluindo ruínas perto da aldeia de Khyunglung e o local de Khardong mais a montante. Os primeiros documentos estabelecem a importância de um poder tibetano ocidental, mas não fornecem uma localização moderna direta para sua sede política. Imagine dois lugares em uma paisagem em vez de dois rótulos em um mapa acabado. Cada um deve ser examinado através de seus edifícios, depósitos, cronologia e relação com as rotas circundantes.",
+  "source_sha256": "22b4c330d33854ca52aee0ed991acf3d4a86d4295bdb2a03ba99ee2977e13dea",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "36b4653e15797739b802adc4c53e453b4f8a9bd70b35db238f181a424fdd8ae8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+      "mt_input": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+      "translation": "A pesquisa considerou mais de um candidato na região superior do Sutlej, incluindo ruínas perto da aldeia de Khyunglung e o local de Khardong mais a montante."
+    },
+    {
+      "source": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+      "mt_input": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+      "translation": "Os primeiros documentos estabelecem a importância de um poder tibetano ocidental, mas não fornecem uma localização moderna direta para sua sede política."
+    },
+    {
+      "source": "Picture two places on a landscape rather than two labels on a finished map.",
+      "mt_input": "Picture two places on a landscape rather than two labels on a finished map.",
+      "translation": "Imagine dois lugares em uma paisagem em vez de dois rótulos em um mapa acabado."
+    },
+    {
+      "source": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+      "mt_input": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+      "translation": "Cada um deve ser examinado através de seus edifícios, depósitos, cronologia e relação com as rotas circundantes."
+    }
+  ]
+}

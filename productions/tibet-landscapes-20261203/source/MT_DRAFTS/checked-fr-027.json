@@ -1,0 +1,45 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Maintenant, suivez ce que l'eau laisse derrière. Les matières dissoutes arrivent des roches et des cours d'eau environnants; l'évaporation et les processus minéraux affectent la chimie du lac. Les chercheurs ont prélevé des échantillons d’eau et comparé les lacs de ce bassin. Ils ont également utilisé des observations et des enregistrements satellitaires pour étudier les changements de superficie et de niveau. Imaginez comparer la même baie dans des images prises à des années d'intervalle. Un déplacement du littoral devient une question de l’ensemble du bassin versant, pas seulement de la couleur qui a attiré votre attention.",
+  "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now follow what water leaves behind.",
+      "mt_input": "Now follow what water leaves behind.",
+      "translation": "Maintenant, suivez ce que l'eau laisse derrière."
+    },
+    {
+      "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "translation": "Les matières dissoutes arrivent des roches et des cours d'eau environnants; l'évaporation et les processus minéraux affectent la chimie du lac."
+    },
+    {
+      "source": "Researchers have sampled waters and compared lakes across this basin.",
+      "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+      "translation": "Les chercheurs ont prélevé des échantillons d’eau et comparé les lacs de ce bassin."
+    },
+    {
+      "source": "They have also used observations and satellite records to investigate changing area and level.",
+      "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+      "translation": "Ils ont également utilisé des observations et des enregistrements satellitaires pour étudier les changements de superficie et de niveau."
+    },
+    {
+      "source": "Imagine comparing the same bay in images taken years apart.",
+      "mt_input": "Imagine comparing the same bay in images taken years apart.",
+      "translation": "Imaginez comparer la même baie dans des images prises à des années d'intervalle."
+    },
+    {
+      "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "translation": "Un déplacement du littoral devient une question de l’ensemble du bassin versant, pas seulement de la couleur qui a attiré votre attention."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Wyobraź sobie, że idziesz wzdłuż podstawy zrujnowanego muru. Zarys mówi ci, że coś tu stało. Pozycja może sugerować, w jaki sposób odnosi się do ścieżki, zbocza lub innej struktury. Ale tożsamość jego mieszkańców musi pochodzić z dłuższego łańcucha dowodów. Próbka musi należeć do znaczącego kontekstu. Przedmiot musi być zarejestrowany w miejscu, w którym został znaleziony. Najsilniejsza wskazówka może być na tyle mała, by zniknąć w dramatycznym ujęciu z lotu ptaka. Teraz spójrz z powrotem wzdłuż ściany z przeciwnego kierunku. Uderzający kontur pozostaje, ale zmienia się jego stosunek do podłoża. Ten związek jest miejscem, w którym sekwencja budowy i użytkowania może zacząć się pojawiać.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Wyobraź sobie, że idziesz wzdłuż podstawy zrujnowanego muru."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "Zarys mówi ci, że coś tu stało."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "Pozycja może sugerować, w jaki sposób odnosi się do ścieżki, zbocza lub innej struktury."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Ale tożsamość jego mieszkańców musi pochodzić z dłuższego łańcucha dowodów."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "Próbka musi należeć do znaczącego kontekstu."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Przedmiot musi być zarejestrowany w miejscu, w którym został znaleziony."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "Najsilniejsza wskazówka może być na tyle mała, by zniknąć w dramatycznym ujęciu z lotu ptaka."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Teraz spójrz z powrotem wzdłuż ściany z przeciwnego kierunku."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "Uderzający kontur pozostaje, ale zmienia się jego stosunek do podłoża."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "Ten związek jest miejscem, w którym sekwencja budowy i użytkowania może zacząć się pojawiać."
+    }
+  ]
+}

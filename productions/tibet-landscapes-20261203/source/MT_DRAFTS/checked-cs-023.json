@@ -1,0 +1,65 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Představte si, že jdete po úpatí zbořené zdi. Obrys vám říká, že tady něco stálo. Poloha může naznačovat, jak se vztahovala k cestě, svahu nebo jiné struktuře. Ale totožnost jeho obyvatel musí pocházet z delšího řetězce důkazů. Vzorek musí patřit do smysluplného kontextu. Předmět musí být zaznamenán tam, kde byl nalezen. Nejsilnější stopa může být tak malá, že zmizí v dramatickém leteckém záběru. Nyní se podívejte zpět podél zdi z opačného směru. Výrazný obrys zůstává, ale mění se jeho vztah k terénu. Tento vztah je místem, kde se může začít objevovat posloupnost budování a využívání.",
+  "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along the base of a ruined wall.",
+      "mt_input": "Imagine walking along the base of a ruined wall.",
+      "translation": "Představte si, že jdete po úpatí zbořené zdi."
+    },
+    {
+      "source": "The outline tells you that something stood here.",
+      "mt_input": "The outline tells you that something stood here.",
+      "translation": "Obrys vám říká, že tady něco stálo."
+    },
+    {
+      "source": "The position may suggest how it related to a path, a slope, or another structure.",
+      "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+      "translation": "Poloha může naznačovat, jak se vztahovala k cestě, svahu nebo jiné struktuře."
+    },
+    {
+      "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+      "translation": "Ale totožnost jeho obyvatel musí pocházet z delšího řetězce důkazů."
+    },
+    {
+      "source": "A sample must belong to a meaningful context.",
+      "mt_input": "A sample must belong to a meaningful context.",
+      "translation": "Vzorek musí patřit do smysluplného kontextu."
+    },
+    {
+      "source": "An object must be recorded where it was found.",
+      "mt_input": "An object must be recorded where it was found.",
+      "translation": "Předmět musí být zaznamenán tam, kde byl nalezen."
+    },
+    {
+      "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+      "translation": "Nejsilnější stopa může být tak malá, že zmizí v dramatickém leteckém záběru."
+    },
+    {
+      "source": "Now look back along the wall from the opposite direction.",
+      "mt_input": "Now look back along the wall from the opposite direction.",
+      "translation": "Nyní se podívejte zpět podél zdi z opačného směru."
+    },
+    {
+      "source": "The striking outline remains, but its relationship to the ground changes.",
+      "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+      "translation": "Výrazný obrys zůstává, ale mění se jeho vztah k terénu."
+    },
+    {
+      "source": "That relationship is where a sequence of building and use can begin to emerge.",
+      "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+      "translation": "Tento vztah je místem, kde se může začít objevovat posloupnost budování a využívání."
+    }
+  ]
+}

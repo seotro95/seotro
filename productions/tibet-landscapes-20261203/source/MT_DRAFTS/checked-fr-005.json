@@ -1,0 +1,45 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Regardez un mur où la terre, la pierre et une ouverture se rencontrent. Une capitale royale est souvent présentée à travers sa plus haute structure, mais sa survie dépend de choses qui dominent rarement une photographie. Les approvisionnements doivent parvenir aux populations. Les gens doivent se rejoindre les uns les autres. Un temple a besoin de plus qu’un intérieur peint ; quelqu’un doit entretenir le bâtiment qui l’entoure. Ici, une histoire convaincante commence par le trafic entre les lieux plutôt que par un décompte spectaculaire de chambres vides.",
+  "source_sha256": "7f56711cfbce8f6e30bfc935f89c9b7fd3187a8f95d8a0121f50c434bf81691f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e69f418ec34e168ffa83bc385278c66716abea27e5e071ed6c53ab1948565184",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Look at a wall where earth, stone, and an opening meet.",
+      "mt_input": "Look at a wall where earth, stone, and an opening meet.",
+      "translation": "Regardez un mur où la terre, la pierre et une ouverture se rencontrent."
+    },
+    {
+      "source": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "mt_input": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+      "translation": "Une capitale royale est souvent présentée à travers sa plus haute structure, mais sa survie dépend de choses qui dominent rarement une photographie."
+    },
+    {
+      "source": "Supplies must reach people.",
+      "mt_input": "Supplies must reach people.",
+      "translation": "Les approvisionnements doivent parvenir aux populations."
+    },
+    {
+      "source": "People must reach one another.",
+      "mt_input": "People must reach one another.",
+      "translation": "Les gens doivent se rejoindre les uns les autres."
+    },
+    {
+      "source": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "mt_input": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+      "translation": "Un temple a besoin de plus qu’un intérieur peint ; quelqu’un doit entretenir le bâtiment qui l’entoure."
+    },
+    {
+      "source": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "mt_input": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+      "translation": "Ici, une histoire convaincante commence par le trafic entre les lieux plutôt que par un décompte spectaculaire de chambres vides."
+    }
+  ]
+}

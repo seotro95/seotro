@@ -1,0 +1,45 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Představte si, že jdete po tomto okruhu s vrcholem, který se objevuje, mizí a znovu se objevuje za záhyby terénu. Hora viděná ze silnice je jeden pohled. Hora, s níž se setkáváme na náročné cestě, se stává posloupností pohledů a tělesné námahy. Každý tah změní vaši pozici kolem něčeho, co zůstává ústřední. Pro účastníky patří cesta k živé náboženské praxi. Mimo tuto praxi můžeme stále pochopit, proč by fotografie ze summitu přišla o velkou část zážitku.",
+  "source_sha256": "5692b8ec03d15616679c9ad97815d17b60150f063a129abeabd6742d6b743666",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0d58b93b7962421151ed05b78b5a209998a4f22a947193ac0d126ccfb1ece9ee",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "mt_input": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "translation": "Představte si, že jdete po tomto okruhu s vrcholem, který se objevuje, mizí a znovu se objevuje za záhyby terénu."
+    },
+    {
+      "source": "A mountain seen from a road is one view.",
+      "mt_input": "A mountain seen from a road is one view.",
+      "translation": "Hora viděná ze silnice je jeden pohled."
+    },
+    {
+      "source": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "mt_input": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "translation": "Hora, s níž se setkáváme na náročné cestě, se stává posloupností pohledů a tělesné námahy."
+    },
+    {
+      "source": "Each turn changes your position around something that remains central.",
+      "mt_input": "Each turn changes your position around something that remains central.",
+      "translation": "Každý tah změní vaši pozici kolem něčeho, co zůstává ústřední."
+    },
+    {
+      "source": "For participants, the route belongs to living religious practice.",
+      "mt_input": "For participants, the route belongs to living religious practice.",
+      "translation": "Pro účastníky patří cesta k živé náboženské praxi."
+    },
+    {
+      "source": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "mt_input": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "translation": "Mimo tuto praxi můžeme stále pochopit, proč by fotografie ze summitu přišla o velkou část zážitku."
+    }
+  ]
+}

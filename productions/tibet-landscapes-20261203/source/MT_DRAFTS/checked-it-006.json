@@ -1,0 +1,50 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Guge occupava una regione collegata a più ampie reti himalayane. Le idee religiose, le pratiche artistiche e le persone si sono spostate attraverso il Tibet occidentale piuttosto che fermarsi a un muro invisibile intorno ad esso. L’arte conservata a Tsaparang appartiene a quella storia di contatto. Immaginate un viaggiatore che si avvicina ad un insediamento con un animale carico. Il viaggio ha richiesto tappe, decisioni e conoscenze locali. L’arrivo non è la fine del percorso. Le merci e le notizie devono ancora trovare la loro strada in salita.",
+  "source_sha256": "e9e9e26b527977dc18ff92d763456270a58bf0daad8f5f7a5ec7fd890450c17a",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31fe289be1421084b6a8ddf4e47b5e4e8fdcf70f58c97116e88456288caa4f88",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Guge occupied a region connected to wider Himalayan networks.",
+      "mt_input": "Guge occupied a region connected to wider Himalayan networks.",
+      "translation": "Guge occupava una regione collegata a più ampie reti himalayane."
+    },
+    {
+      "source": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+      "mt_input": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+      "translation": "Le idee religiose, le pratiche artistiche e le persone si sono spostate attraverso il Tibet occidentale piuttosto che fermarsi a un muro invisibile intorno ad esso."
+    },
+    {
+      "source": "The art preserved at Tsaparang belongs within that history of contact.",
+      "mt_input": "The art preserved at Tsaparang belongs within that history of contact.",
+      "translation": "L’arte conservata a Tsaparang appartiene a quella storia di contatto."
+    },
+    {
+      "source": "Imagine a traveler approaching a settlement with a loaded animal.",
+      "mt_input": "Imagine a traveler approaching a settlement with a loaded animal.",
+      "translation": "Immaginate un viaggiatore che si avvicina ad un insediamento con un animale carico."
+    },
+    {
+      "source": "The journey has required stages, decisions, and local knowledge.",
+      "mt_input": "The journey has required stages, decisions, and local knowledge.",
+      "translation": "Il viaggio ha richiesto tappe, decisioni e conoscenze locali."
+    },
+    {
+      "source": "Arrival is not the end of the route.",
+      "mt_input": "Arrival is not the end of the route.",
+      "translation": "L’arrivo non è la fine del percorso."
+    },
+    {
+      "source": "Goods and news still have to find their way uphill.",
+      "mt_input": "Goods and news still have to find their way uphill.",
+      "translation": "Le merci e le notizie devono ancora trovare la loro strada in salita."
+    }
+  ]
+}

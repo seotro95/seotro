@@ -1,0 +1,40 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Sju landskap har gett oss ett tydligt svar: människor anpassade sig till krävande platser genom rörelse, byggande, konst och tro, medan naturliga processer fortsatte att förändra marken runt dem. Viktiga detaljer förblir olösta, och bevarande avgör vilka ledtrådar som fortfarande kan undersökas. Det gör nästa upptäckt värd att vänta på utan att uppfinna en hemlighet bakom varje ås. Följ passagen tillbaka in i staden, där ljuset faller över en tom tröskel. Vad hände i de sista bebodda rummen i Tsaparang?",
+  "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "translation": "Sju landskap har gett oss ett tydligt svar: människor anpassade sig till krävande platser genom rörelse, byggande, konst och tro, medan naturliga processer fortsatte att förändra marken runt dem."
+    },
+    {
+      "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "translation": "Viktiga detaljer förblir olösta, och bevarande avgör vilka ledtrådar som fortfarande kan undersökas."
+    },
+    {
+      "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "translation": "Det gör nästa upptäckt värd att vänta på utan att uppfinna en hemlighet bakom varje ås."
+    },
+    {
+      "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "translation": "Följ passagen tillbaka in i staden, där ljuset faller över en tom tröskel."
+    },
+    {
+      "source": "What happened in the last inhabited rooms of Tsaparang?",
+      "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+      "translation": "Vad hände i de sista bebodda rummen i Tsaparang?"
+    }
+  ]
+}

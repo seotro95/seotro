@@ -1,0 +1,40 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Archäologische Arbeiten in Mustang haben Spuren früherer Zugangsmöglichkeiten identifiziert, darunter hölzerne Galerien, Treppen und Strukturen vor Höhlensystemen. Erosion und Einsturz haben die Gesichter der Klippen verändert. Stellen Sie sich vor, einen Zugang zurückzusetzen, der nicht mehr überlebt: eine Kante, eine gestützte Galerie, eine Verbindung zwischen benachbarten Eingängen. Die Tür bleibt im Felsen, während die Route verschwindet. Was wie ein unerreichbarer Raum aussieht, kann stattdessen ein Raum sein, dessen Umgebung sich verändert hat.",
+  "source_sha256": "08a3a905f0878518c7c54c561352a13c5df05dabddd9652247d1ee5ada3f8c90",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "504bcbbb6a2f32e7f66703488e0305ced6afc5e113b71b81654fe98bf46f7a21",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+      "mt_input": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+      "translation": "Archäologische Arbeiten in Mustang haben Spuren früherer Zugangsmöglichkeiten identifiziert, darunter hölzerne Galerien, Treppen und Strukturen vor Höhlensystemen."
+    },
+    {
+      "source": "Erosion and collapse have changed the faces of the cliffs.",
+      "mt_input": "Erosion and collapse have changed the faces of the cliffs.",
+      "translation": "Erosion und Einsturz haben die Gesichter der Klippen verändert."
+    },
+    {
+      "source": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+      "mt_input": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+      "translation": "Stellen Sie sich vor, einen Zugang zurückzusetzen, der nicht mehr überlebt: eine Kante, eine gestützte Galerie, eine Verbindung zwischen benachbarten Eingängen."
+    },
+    {
+      "source": "The doorway stays in the rock while the route disappears.",
+      "mt_input": "The doorway stays in the rock while the route disappears.",
+      "translation": "Die Tür bleibt im Felsen, während die Route verschwindet."
+    },
+    {
+      "source": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+      "mt_input": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+      "translation": "Was wie ein unerreichbarer Raum aussieht, kann stattdessen ein Raum sein, dessen Umgebung sich verändert hat."
+    }
+  ]
+}

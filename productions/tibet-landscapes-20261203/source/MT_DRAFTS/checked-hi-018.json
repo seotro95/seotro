@@ -1,0 +1,45 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "इस प्रकार की रेखाओं को रेखावर्ती रेखाएँ कहते हैं, जो एक बिंदु से दूसरे बिंदु तक चलती हैं और फिर वापस लौटती हैं। एक पहाड़ी से एक सड़क से देखा गया एक दृश्य है। एक कठिन यात्रा के दौरान एक पहाड़ से मिलना दृश्यों और शारीरिक प्रयासों की एक श्रृंखला बन जाता है। इसका प्रत्येक खंड अपने आसपास के क्षेत्र को बदलता रहता है। इनके अनुसार धर्म का अर्थ है जीवन का मार्ग। इसके अलावा, यह भी समझा जा सकता है कि क्यों एक शिखर सम्मेलन की तस्वीर अनुभव को बहुत कम कर देती है।",
+  "source_sha256": "5692b8ec03d15616679c9ad97815d17b60150f063a129abeabd6742d6b743666",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0d58b93b7962421151ed05b78b5a209998a4f22a947193ac0d126ccfb1ece9ee",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "mt_input": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+      "translation": "इस प्रकार की रेखाओं को रेखावर्ती रेखाएँ कहते हैं, जो एक बिंदु से दूसरे बिंदु तक चलती हैं और फिर वापस लौटती हैं।"
+    },
+    {
+      "source": "A mountain seen from a road is one view.",
+      "mt_input": "A mountain seen from a road is one view.",
+      "translation": "एक पहाड़ी से एक सड़क से देखा गया एक दृश्य है।"
+    },
+    {
+      "source": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "mt_input": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+      "translation": "एक कठिन यात्रा के दौरान एक पहाड़ से मिलना दृश्यों और शारीरिक प्रयासों की एक श्रृंखला बन जाता है।"
+    },
+    {
+      "source": "Each turn changes your position around something that remains central.",
+      "mt_input": "Each turn changes your position around something that remains central.",
+      "translation": "इसका प्रत्येक खंड अपने आसपास के क्षेत्र को बदलता रहता है।"
+    },
+    {
+      "source": "For participants, the route belongs to living religious practice.",
+      "mt_input": "For participants, the route belongs to living religious practice.",
+      "translation": "इनके अनुसार धर्म का अर्थ है जीवन का मार्ग।"
+    },
+    {
+      "source": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "mt_input": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+      "translation": "इसके अलावा, यह भी समझा जा सकता है कि क्यों एक शिखर सम्मेलन की तस्वीर अनुभव को बहुत कम कर देती है।"
+    }
+  ]
+}

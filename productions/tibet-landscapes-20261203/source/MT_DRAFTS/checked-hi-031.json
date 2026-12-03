@@ -1,0 +1,60 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "इस नुकसान से पहले इन जगहों में से एक के करीब तस्वीर. एक प्रवेश द्वार बाहर और अंदर के बीच आंदोलनों की एक श्रृंखला से संबंधित है। लोग चीजें लाते हैं, बाहर ले जाते हैं और वापस आते हैं। एक कक्ष से दूसरे कक्ष को जोड़ने वाला एक मार्ग बदलता है, जिसे बिना खुली चेहरे पर लौटे किए जा सकता है। ये सभी एक-दूसरे के पूरक हैं, एक-दूसरे के पूरक नहीं हैं, एक-दूसरे के पूरक नहीं हैं। यह चट्टान उन नाजुक संरचनाओं की तुलना में कमरे को अधिक स्पष्ट रूप से संरक्षित कर सकती है जो एक बार उन्हें जोड़ती थीं। एक अंधेरा खुलना आपकी आँखों को आकर्षित करता है. इसके अलावा बाहरी क्षेत्रों में भी इसकी खेती की जाती है। जो कुछ भी मौजूद है, उसने एक बार पूरे दृष्टिकोण को उठाया हो सकता है।",
+  "source_sha256": "e2efdaa0261e6c324911f199c98234d7d411d9659f3bad1ece75adc360517ecc",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4d158b693a573d84f440de78c0364577a355d1a19977903119dfdfb9cb82c20b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Picture approaching one of these places before that loss.",
+      "mt_input": "Picture approaching one of these places before that loss.",
+      "translation": "इस नुकसान से पहले इन जगहों में से एक के करीब तस्वीर."
+    },
+    {
+      "source": "An entrance belongs to a sequence of movements between outside and inside.",
+      "mt_input": "An entrance belongs to a sequence of movements between outside and inside.",
+      "translation": "एक प्रवेश द्वार बाहर और अंदर के बीच आंदोलनों की एक श्रृंखला से संबंधित है।"
+    },
+    {
+      "source": "People bring things in, carry things out, and return.",
+      "mt_input": "People bring things in, carry things out, and return.",
+      "translation": "लोग चीजें लाते हैं, बाहर ले जाते हैं और वापस आते हैं।"
+    },
+    {
+      "source": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+      "mt_input": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+      "translation": "एक कक्ष से दूसरे कक्ष को जोड़ने वाला एक मार्ग बदलता है, जिसे बिना खुली चेहरे पर लौटे किए जा सकता है।"
+    },
+    {
+      "source": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+      "mt_input": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+      "translation": "ये सभी एक-दूसरे के पूरक हैं, एक-दूसरे के पूरक नहीं हैं, एक-दूसरे के पूरक नहीं हैं।"
+    },
+    {
+      "source": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+      "mt_input": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+      "translation": "यह चट्टान उन नाजुक संरचनाओं की तुलना में कमरे को अधिक स्पष्ट रूप से संरक्षित कर सकती है जो एक बार उन्हें जोड़ती थीं।"
+    },
+    {
+      "source": "A dark opening attracts your eye.",
+      "mt_input": "A dark opening attracts your eye.",
+      "translation": "एक अंधेरा खुलना आपकी आँखों को आकर्षित करता है."
+    },
+    {
+      "source": "Follow the empty space just outside it as well.",
+      "mt_input": "Follow the empty space just outside it as well.",
+      "translation": "इसके अलावा बाहरी क्षेत्रों में भी इसकी खेती की जाती है।"
+    },
+    {
+      "source": "What is absent may once have carried the entire approach.",
+      "mt_input": "What is absent may once have carried the entire approach.",
+      "translation": "जो कुछ भी मौजूद है, उसने एक बार पूरे दृष्टिकोण को उठाया हो सकता है।"
+    }
+  ]
+}

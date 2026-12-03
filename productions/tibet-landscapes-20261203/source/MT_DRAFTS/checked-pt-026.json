@@ -1,0 +1,45 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Yamdrok é estudado como um sistema de lagos interiores fechados. A água pode chegar através da precipitação e escoamento, enquanto a evaporação transporta a água de volta para a atmosfera. Um lago não precisa de um rio visível fluindo para perder água. Imagine a superfície em um dia comum: nenhum enorme dreno se abre, mas a troca continua em toda a área exposta. Ao longo do tempo, o equilíbrio entre insumos, perdas e armazenamento altera a posição da linha de costa. A superfície silenciosa faz parte de um sistema ativo.",
+  "source_sha256": "5da9a77c0946380ed52c5ba9535f8bff533abdba6a05da9bc7ae1617fb3572bf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "94b11f7e95e0bab6b0481fa4d8a05151c244882d6897a656ac950a80ba18b024",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Yamdrok is studied as a closed inland lake system.",
+      "mt_input": "Yamdrok is studied as a closed inland lake system.",
+      "translation": "Yamdrok é estudado como um sistema de lagos interiores fechados."
+    },
+    {
+      "source": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+      "mt_input": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+      "translation": "A água pode chegar através da precipitação e escoamento, enquanto a evaporação transporta a água de volta para a atmosfera."
+    },
+    {
+      "source": "A lake does not need a visible river flowing out to lose water.",
+      "mt_input": "A lake does not need a visible river flowing out to lose water.",
+      "translation": "Um lago não precisa de um rio visível fluindo para perder água."
+    },
+    {
+      "source": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+      "mt_input": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+      "translation": "Imagine a superfície em um dia comum: nenhum enorme dreno se abre, mas a troca continua em toda a área exposta."
+    },
+    {
+      "source": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+      "mt_input": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+      "translation": "Ao longo do tempo, o equilíbrio entre insumos, perdas e armazenamento altera a posição da linha de costa."
+    },
+    {
+      "source": "The quiet surface is part of an active system.",
+      "mt_input": "The quiet surface is part of an active system.",
+      "translation": "A superfície silenciosa faz parte de um sistema ativo."
+    }
+  ]
+}

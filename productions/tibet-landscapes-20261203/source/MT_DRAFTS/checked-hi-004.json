@@ -1,0 +1,45 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "एक छोड़ दिया दरवाजे हमें अंतिम प्रस्थान की तारीख नहीं बता सकता है. एक जीत भी साइट पर हर बाद के परिवर्तन की व्याख्या नहीं करती है। यह राज्य के विभिन्न भागों के इतिहास से जुड़ा हुआ है। इन सवालों के लिए अलग-अलग सबूत की जरूरत है. तो पूछने के बजाय एक पूरी सभ्यता एक निशान के बिना गायब क्यों, जीवित इमारत के करीब कदम. इस पहाड़ को एक शहर के रूप में काम करने के लिए क्या लेगा?",
+  "source_sha256": "f183c1646cf0a41dc14e88ef8282aa1f169bf386f2e394ad489cc102430bbe60",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "daf926e1a5f2488bc7578b17165f41c6467981ea15fdd38cc9ce0b9dbe6d8007",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An abandoned doorway cannot tell us the date of the final departure.",
+      "mt_input": "An abandoned doorway cannot tell us the date of the final departure.",
+      "translation": "एक छोड़ दिया दरवाजे हमें अंतिम प्रस्थान की तारीख नहीं बता सकता है."
+    },
+    {
+      "source": "Nor does a conquest explain every later change across the site.",
+      "mt_input": "Nor does a conquest explain every later change across the site.",
+      "translation": "एक जीत भी साइट पर हर बाद के परिवर्तन की व्याख्या नहीं करती है।"
+    },
+    {
+      "source": "We have to separate the history of the kingdom from the histories of particular rooms.",
+      "mt_input": "We have to separate the history of the kingdom from the histories of particular rooms.",
+      "translation": "यह राज्य के विभिन्न भागों के इतिहास से जुड़ा हुआ है।"
+    },
+    {
+      "source": "Those questions need different evidence.",
+      "mt_input": "Those questions need different evidence.",
+      "translation": "इन सवालों के लिए अलग-अलग सबूत की जरूरत है."
+    },
+    {
+      "source": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+      "mt_input": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+      "translation": "तो पूछने के बजाय एक पूरी सभ्यता एक निशान के बिना गायब क्यों, जीवित इमारत के करीब कदम."
+    },
+    {
+      "source": "What would it take to make this mountain work as a city?",
+      "mt_input": "What would it take to make this mountain work as a city?",
+      "translation": "इस पहाड़ को एक शहर के रूप में काम करने के लिए क्या लेगा?"
+    }
+  ]
+}

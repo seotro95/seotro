@@ -1,0 +1,40 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Die Datierungen und Sponsoren einzelner Gemälde bedürfen spezifischer Beweise; ein schöner Stil identifiziert keine bestimmte Prinzessin oder beweist, dass jede Höhle zu einem Jahrhundert gehört. Dies sind buddhistische Denkmäler innerhalb einer längeren regionalen Geschichte. Ihr Überleben ist bemerkenswert genug ohne Farbe, die angeblich nie verblasst. Doch der nächste Berg zieht die Menschen durch ein anderes Bild. Dort ist die wichtige Form schon von weitem sichtbar, und die Reise endet nicht oben.",
+  "source_sha256": "2c91448222e193d233b930e86a2cf195e6e6e46c73648e5c42d8d44161872a5e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d65acab23b5b625a1c8f74810a04fb133a121286bac202baf6c4ebf9e50e2e8f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+      "mt_input": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+      "translation": "Die Datierungen und Sponsoren einzelner Gemälde bedürfen spezifischer Beweise; ein schöner Stil identifiziert keine bestimmte Prinzessin oder beweist, dass jede Höhle zu einem Jahrhundert gehört."
+    },
+    {
+      "source": "These are Buddhist monuments within a longer regional history.",
+      "mt_input": "These are Buddhist monuments within a longer regional history.",
+      "translation": "Dies sind buddhistische Denkmäler innerhalb einer längeren regionalen Geschichte."
+    },
+    {
+      "source": "Their survival is remarkable enough without paint that supposedly never fades.",
+      "mt_input": "Their survival is remarkable enough without paint that supposedly never fades.",
+      "translation": "Ihr Überleben ist bemerkenswert genug ohne Farbe, die angeblich nie verblasst."
+    },
+    {
+      "source": "Yet the next mountain draws people through a different kind of image.",
+      "mt_input": "Yet the next mountain draws people through a different kind of image.",
+      "translation": "Doch der nächste Berg zieht die Menschen durch ein anderes Bild."
+    },
+    {
+      "source": "There, the important shape is visible from far away, and the journey does not end at the top.",
+      "mt_input": "There, the important shape is visible from far away, and the journey does not end at the top.",
+      "translation": "Dort ist die wichtige Form schon von weitem sichtbar, und die Reise endet nicht oben."
+    }
+  ]
+}

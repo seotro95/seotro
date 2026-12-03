@@ -1,0 +1,40 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Overlevende bygninger gir oss ikke en komplett tidsplan for disse reisene, eller et pålitelig befolkningstall i seg selv. Ulike strukturer kan tilhøre forskjellige faser, og reparasjon kan bevare en gammel form mens du endrer bruken. De manglende detaljene tilhører vanlig menneskelig historie. Men en egenskap ligger under hver foreslått rekonstruksjon: selve bakken. Før noen kunne gjøre det om til en hovedstad, hva fikk dette landskapet til å se ut som en ruinert by allerede?",
+  "source_sha256": "a2ec5fb0f6c350cdedb2d13a45005b49cc124d3d943d2ba3fd534ef49c40db57",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5d90d132620ffa94690ea1d57080f4b0c845e2cd02acd55aedfa08e82595dcbd",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+      "mt_input": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+      "translation": "Overlevende bygninger gir oss ikke en komplett tidsplan for disse reisene, eller et pålitelig befolkningstall i seg selv."
+    },
+    {
+      "source": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+      "mt_input": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+      "translation": "Ulike strukturer kan tilhøre forskjellige faser, og reparasjon kan bevare en gammel form mens du endrer bruken."
+    },
+    {
+      "source": "The missing details belong to ordinary human history.",
+      "mt_input": "The missing details belong to ordinary human history.",
+      "translation": "De manglende detaljene tilhører vanlig menneskelig historie."
+    },
+    {
+      "source": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+      "mt_input": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+      "translation": "Men en egenskap ligger under hver foreslått rekonstruksjon: selve bakken."
+    },
+    {
+      "source": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+      "mt_input": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+      "translation": "Før noen kunne gjøre det om til en hovedstad, hva fikk dette landskapet til å se ut som en ruinert by allerede?"
+    }
+  ]
+}

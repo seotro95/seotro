@@ -1,0 +1,60 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Palaa sivulle Tsaparang. Oviaukko on edelleen tyhjä, mutta tyhjyys ei ole enää koko tarina. Gugen poliittinen kaatuminen kuuluu historiaan. Sen rakennuksissa on säilynyt työn ja käytön eri vaiheita. Niitä ympäröivillä autiomailla on säilynyt kerrostumia, jotka ovat muodostuneet kauan ennen kuin noita huoneita oli olemassa. Kuvittele, että siirryt taas laaksosta kohti yhtä sisäänkäyntiä. Tällä kertaa etsit suhteita: seinän ja rinteen, käytävän ja sisäpihan, säilyneen pinnan ja puuttuvan yhteyden välillä. Yksityiskohdat muuttavat sitä, mitä suuri ääriviiva tarkoittaa. Pieni selvinnyt kontakti voi merkitä enemmän kuin koko etäisyydellä oleva siluetti.",
+  "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to Tsaparang.",
+      "mt_input": "Return to Tsaparang.",
+      "translation": "Palaa sivulle Tsaparang."
+    },
+    {
+      "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+      "translation": "Oviaukko on edelleen tyhjä, mutta tyhjyys ei ole enää koko tarina."
+    },
+    {
+      "source": "Guge's political fall belongs to history.",
+      "mt_input": "Guge's political fall belongs to history.",
+      "translation": "Gugen poliittinen kaatuminen kuuluu historiaan."
+    },
+    {
+      "source": "Its buildings preserve different phases of work and use.",
+      "mt_input": "Its buildings preserve different phases of work and use.",
+      "translation": "Sen rakennuksissa on säilynyt työn ja käytön eri vaiheita."
+    },
+    {
+      "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+      "translation": "Niitä ympäröivillä autiomailla on säilynyt kerrostumia, jotka ovat muodostuneet kauan ennen kuin noita huoneita oli olemassa."
+    },
+    {
+      "source": "Imagine moving from the valley toward one entrance again.",
+      "mt_input": "Imagine moving from the valley toward one entrance again.",
+      "translation": "Kuvittele, että siirryt taas laaksosta kohti yhtä sisäänkäyntiä."
+    },
+    {
+      "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+      "translation": "Tällä kertaa etsit suhteita: seinän ja rinteen, käytävän ja sisäpihan, säilyneen pinnan ja puuttuvan yhteyden välillä."
+    },
+    {
+      "source": "The details change what the great outline means.",
+      "mt_input": "The details change what the great outline means.",
+      "translation": "Yksityiskohdat muuttavat sitä, mitä suuri ääriviiva tarkoittaa."
+    },
+    {
+      "source": "A small surviving contact can matter more than the whole distant silhouette.",
+      "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+      "translation": "Pieni selvinnyt kontakti voi merkitä enemmän kuin koko etäisyydellä oleva siluetti."
+    }
+  ]
+}

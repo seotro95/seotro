@@ -1,0 +1,45 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "भूवैज्ञानिक अध्ययन एक बेसिन का वर्णन करते हैं जो एक लंबे इतिहास में नदियों, झीलों और अन्य वातावरणों में जमा जमावों द्वारा भरा हुआ है। बाद में इन कोशिकाओं के विभाजन से कोशिकाओं की संख्या बढ़ जाती है। पानी ने अभिलेखागार बनाने में मदद की, और पानी ने इसे खोलने में मदद की। एक विस्तृत परिदृश्य की कल्पना करें जो रेत और अधिक सूक्ष्म सामग्री, परत के बाद परत प्राप्त करता है। यह एक लंबी नदी है, जिसके किनारे पर कई छोटे-छोटे द्वीप हैं और एक छोटी सी झील है। जो एक बार सागर में डूबा होता है, वह एक चट्टान का चेहरा बन जाता है।",
+  "source_sha256": "772234fc67e5c10c0358e2f436254ccca03f371b77f6bd3a3c23dd28df5bd430",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "42ab7e6fb952e2bcbe50c2001574b8f85feab90e9a917d66d918e39fe1e9d772",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+      "mt_input": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+      "translation": "भूवैज्ञानिक अध्ययन एक बेसिन का वर्णन करते हैं जो एक लंबे इतिहास में नदियों, झीलों और अन्य वातावरणों में जमा जमावों द्वारा भरा हुआ है।"
+    },
+    {
+      "source": "Later incision exposed thick sequences of those deposits.",
+      "mt_input": "Later incision exposed thick sequences of those deposits.",
+      "translation": "बाद में इन कोशिकाओं के विभाजन से कोशिकाओं की संख्या बढ़ जाती है।"
+    },
+    {
+      "source": "Water helped build the archive, and water helped cut it open.",
+      "mt_input": "Water helped build the archive, and water helped cut it open.",
+      "translation": "पानी ने अभिलेखागार बनाने में मदद की, और पानी ने इसे खोलने में मदद की।"
+    },
+    {
+      "source": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+      "mt_input": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+      "translation": "एक विस्तृत परिदृश्य की कल्पना करें जो रेत और अधिक सूक्ष्म सामग्री, परत के बाद परत प्राप्त करता है।"
+    },
+    {
+      "source": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+      "mt_input": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+      "translation": "यह एक लंबी नदी है, जिसके किनारे पर कई छोटे-छोटे द्वीप हैं और एक छोटी सी झील है।"
+    },
+    {
+      "source": "What once lay inside the basin becomes the face of a cliff.",
+      "mt_input": "What once lay inside the basin becomes the face of a cliff.",
+      "translation": "जो एक बार सागर में डूबा होता है, वह एक चट्टान का चेहरा बन जाता है।"
+    }
+  ]
+}

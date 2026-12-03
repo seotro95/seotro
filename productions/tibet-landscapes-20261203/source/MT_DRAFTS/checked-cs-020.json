@@ -1,0 +1,40 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Kailaš nemá žádný všeobecně uznávaný zdokumentovaný moderní výstup na vrchol a lezení je zakázáno z úcty k jeho posvátnému statusu. To z něj nedělá jedinou nevyzpytatelnou horu na světě, ani jeho obrysový důkaz o stavbě. Náboženské tradice si zaslouží být popisovány jako tradice, nikoli převáděny do geologických měření. Zajímavější hranice leží jinde: místo může být hluboce známé poutí, zatímco v jiné historické otázce zůstává nejisté. Kde bylo sídlo staršího západního království?",
+  "source_sha256": "31edff584f8166a5caa6ee9e7ceaf7c618d8937e20fbc979b54d2f503ce017e5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "bd3b949dc48c4d62f1006d978dcd9f46228ad040cfdcf238588ee5bb397f0f0d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+      "mt_input": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+      "translation": "Kailaš nemá žádný všeobecně uznávaný zdokumentovaný moderní výstup na vrchol a lezení je zakázáno z úcty k jeho posvátnému statusu."
+    },
+    {
+      "source": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+      "mt_input": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+      "translation": "To z něj nedělá jedinou nevyzpytatelnou horu na světě, ani jeho obrysový důkaz o stavbě."
+    },
+    {
+      "source": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+      "mt_input": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+      "translation": "Náboženské tradice si zaslouží být popisovány jako tradice, nikoli převáděny do geologických měření."
+    },
+    {
+      "source": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+      "mt_input": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+      "translation": "Zajímavější hranice leží jinde: místo může být hluboce známé poutí, zatímco v jiné historické otázce zůstává nejisté."
+    },
+    {
+      "source": "Where was the seat of an older western kingdom?",
+      "mt_input": "Where was the seat of an older western kingdom?",
+      "translation": "Kde bylo sídlo staršího západního království?"
+    }
+  ]
+}

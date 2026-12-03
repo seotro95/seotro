@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Bij Dungkar en Piyang behouden grotruimtes een heel ander soort landschap: een landschap gemaakt met geschilderde lijnen. Buiten beweegt het oog over ravijnen en blootgestelde hellingen. Binnenin ontmoet het gearrangeerde figuren, patronen en heilige scènes. De verandering in schaal is de ontdekking. Een verre holte wordt een ruimte die bedoeld is voor menselijke aandacht. Dit is niet zomaar een leeg gat dat later een verhaal kreeg. Het geschilderde oppervlak is het bewijs van doelgericht werk.",
+  "source_sha256": "7318003e16e2fc07dc3cf8fb0c754453f3bb33bc5c6f900118a21cc780fd4993",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d180fdef514ed254e980dd180f7fafef6789118f5d3bd69b9952b0a00582c4f9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+      "mt_input": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+      "translation": "Bij Dungkar en Piyang behouden grotruimtes een heel ander soort landschap: een landschap gemaakt met geschilderde lijnen."
+    },
+    {
+      "source": "Outside, the eye moves across gullies and exposed slopes.",
+      "mt_input": "Outside, the eye moves across gullies and exposed slopes.",
+      "translation": "Buiten beweegt het oog over ravijnen en blootgestelde hellingen."
+    },
+    {
+      "source": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+      "mt_input": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+      "translation": "Binnenin ontmoet het gearrangeerde figuren, patronen en heilige scènes."
+    },
+    {
+      "source": "The change in scale is the discovery.",
+      "mt_input": "The change in scale is the discovery.",
+      "translation": "De verandering in schaal is de ontdekking."
+    },
+    {
+      "source": "A distant cavity becomes a room intended for human attention.",
+      "mt_input": "A distant cavity becomes a room intended for human attention.",
+      "translation": "Een verre holte wordt een ruimte die bedoeld is voor menselijke aandacht."
+    },
+    {
+      "source": "This is not simply an empty hole that later acquired a story.",
+      "mt_input": "This is not simply an empty hole that later acquired a story.",
+      "translation": "Dit is niet zomaar een leeg gat dat later een verhaal kreeg."
+    },
+    {
+      "source": "The painted surface is evidence of purposeful work.",
+      "mt_input": "The painted surface is evidence of purposeful work.",
+      "translation": "Het geschilderde oppervlak is het bewijs van doelgericht werk."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En dörröppning öppnas in i en klippa. Vem gjorde ett hem inuti detta berg? Över sju landskap i Tibet och grannlandet Nepal har sten, vatten och tro format platser som ser nästan omöjliga ut. Hur levde människorna här, och vad överlever när deras vägar, linjaler och tak försvinner? Vårt första svar väntar på Tsaparang, där en tom stad har fått ett mycket mer mystiskt slut än dess historia kräver.",
+  "source_sha256": "1574327ff516bb978d405235efe7c364a18bb1ebc69579e772889b41a7db63a4",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3950eaba8ab8f1cbff43e11f7f931b0590b3a221877a3c9dee63b0721ae4e408",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A doorway opens into a cliff.",
+      "mt_input": "A doorway opens into a cliff.",
+      "translation": "En dörröppning öppnas in i en klippa."
+    },
+    {
+      "source": "Who made a home inside this mountain?",
+      "mt_input": "Who made a home inside this mountain?",
+      "translation": "Vem gjorde ett hem inuti detta berg?"
+    },
+    {
+      "source": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+      "mt_input": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+      "translation": "Över sju landskap i Tibet och grannlandet Nepal har sten, vatten och tro format platser som ser nästan omöjliga ut."
+    },
+    {
+      "source": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+      "mt_input": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+      "translation": "Hur levde människorna här, och vad överlever när deras vägar, linjaler och tak försvinner?"
+    },
+    {
+      "source": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+      "mt_input": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+      "translation": "Vårt första svar väntar på Tsaparang, där en tom stad har fått ett mycket mer mystiskt slut än dess historia kräver."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Nie wszystkie systemy jaskiń zostały zbudowane w tym samym czasie lub wykorzystywane w tym samym celu, a dowody dostępu z jednego miejsca nie mogą być stosowane bez zmian do każdego otworu w dolinie. Przydatnym wyjaśnieniem jest zmieniający się krajobraz, badany miejsce po miejscu. Zagubione schody odpowiadają tylko na pierwsze pytanie. Kiedy ludzie dotarli do komory, co tam robili? Przedmioty w środku ujawniają znacznie mniej jednolitą historię, niż sugerują powtarzające się ciemne otwory.",
+  "source_sha256": "7ce3ea7b4d0ac0579faab4f878c8d47e0256a003170905fb75857b9dc21a1495",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "b31ee53330ee37e0a018192af1d3bb2a71c5f3d1aec69fe7c66d3cc057953d0a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+      "mt_input": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+      "translation": "Nie wszystkie systemy jaskiń zostały zbudowane w tym samym czasie lub wykorzystywane w tym samym celu, a dowody dostępu z jednego miejsca nie mogą być stosowane bez zmian do każdego otworu w dolinie."
+    },
+    {
+      "source": "The useful explanation is a changing landscape, examined site by site.",
+      "mt_input": "The useful explanation is a changing landscape, examined site by site.",
+      "translation": "Przydatnym wyjaśnieniem jest zmieniający się krajobraz, badany miejsce po miejscu."
+    },
+    {
+      "source": "A lost staircase answers only the first question.",
+      "mt_input": "A lost staircase answers only the first question.",
+      "translation": "Zagubione schody odpowiadają tylko na pierwsze pytanie."
+    },
+    {
+      "source": "Once people reached a chamber, what did they do there?",
+      "mt_input": "Once people reached a chamber, what did they do there?",
+      "translation": "Kiedy ludzie dotarli do komory, co tam robili?"
+    },
+    {
+      "source": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+      "mt_input": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+      "translation": "Przedmioty w środku ujawniają znacznie mniej jednolitą historię, niż sugerują powtarzające się ciemne otwory."
+    }
+  ]
+}

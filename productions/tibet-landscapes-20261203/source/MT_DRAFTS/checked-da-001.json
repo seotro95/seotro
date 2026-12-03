@@ -1,0 +1,40 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "En døråbning åbner ind i en klippe. Hvem har skabt et hjem inde i dette bjerg? På tværs af syv landskaber i Tibet og nabolandet Nepal har sten, vand og tro formet steder, der ser næsten umulige ud. Hvordan levede folk her, og hvad overlever, når deres veje, linealer og tage forsvinder? Vores første svar venter på Tsaparang, hvor en tom by har fået en langt mere mystisk afslutning, end dens historie kræver.",
+  "source_sha256": "1574327ff516bb978d405235efe7c364a18bb1ebc69579e772889b41a7db63a4",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3950eaba8ab8f1cbff43e11f7f931b0590b3a221877a3c9dee63b0721ae4e408",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A doorway opens into a cliff.",
+      "mt_input": "A doorway opens into a cliff.",
+      "translation": "En døråbning åbner ind i en klippe."
+    },
+    {
+      "source": "Who made a home inside this mountain?",
+      "mt_input": "Who made a home inside this mountain?",
+      "translation": "Hvem har skabt et hjem inde i dette bjerg?"
+    },
+    {
+      "source": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+      "mt_input": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+      "translation": "På tværs af syv landskaber i Tibet og nabolandet Nepal har sten, vand og tro formet steder, der ser næsten umulige ud."
+    },
+    {
+      "source": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+      "mt_input": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+      "translation": "Hvordan levede folk her, og hvad overlever, når deres veje, linealer og tage forsvinder?"
+    },
+    {
+      "source": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+      "mt_input": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+      "translation": "Vores første svar venter på Tsaparang, hvor en tom by har fået en langt mere mystisk afslutning, end dens historie kræver."
+    }
+  ]
+}

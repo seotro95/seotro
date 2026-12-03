@@ -1,0 +1,55 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Legg merke til kanten der malingen viker for skadet gips eller bar overflate. En levende overlevende lapp betyr ikke at hele bildet har forblitt uendret. En hule har fortsatt en inngang, et tak og kontakt med verden utenfor. Forestill deg at lys beveger seg over en flakende kant uten at noen berører den. Materialet som bærer bildet er en del av historien. Å bevare et bilde krever å holde materialet på plass, ikke bare å huske hva bildet en gang viste. Se på grensen mellom en komplett linje og en manglende lapp. Et lite tap kan avbryte forbindelsen som en gang gjorde hele scenen lesbar.",
+  "source_sha256": "0f21ff9c0454c0b99fcd00696113a3fe754bb4d6a367b058e00e107a237612cf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "22b90f61d15808cfdb6a0180fe2178eb522db84984bab1580fb9becdcca56a05",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "mt_input": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+      "translation": "Legg merke til kanten der malingen viker for skadet gips eller bar overflate."
+    },
+    {
+      "source": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "mt_input": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+      "translation": "En levende overlevende lapp betyr ikke at hele bildet har forblitt uendret."
+    },
+    {
+      "source": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "mt_input": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+      "translation": "En hule har fortsatt en inngang, et tak og kontakt med verden utenfor."
+    },
+    {
+      "source": "Imagine light moving across a flaking edge without anyone touching it.",
+      "mt_input": "Imagine light moving across a flaking edge without anyone touching it.",
+      "translation": "Forestill deg at lys beveger seg over en flakende kant uten at noen berører den."
+    },
+    {
+      "source": "The material carrying the picture is part of the story.",
+      "mt_input": "The material carrying the picture is part of the story.",
+      "translation": "Materialet som bærer bildet er en del av historien."
+    },
+    {
+      "source": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "mt_input": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+      "translation": "Å bevare et bilde krever å holde materialet på plass, ikke bare å huske hva bildet en gang viste."
+    },
+    {
+      "source": "Watch the boundary between a complete line and a missing patch.",
+      "mt_input": "Watch the boundary between a complete line and a missing patch.",
+      "translation": "Se på grensen mellom en komplett linje og en manglende lapp."
+    },
+    {
+      "source": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "mt_input": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+      "translation": "Et lite tap kan avbryte forbindelsen som en gang gjorde hele scenen lesbar."
+    }
+  ]
+}

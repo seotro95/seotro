@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "W Samdzong badano metalowe przedmioty z kontekstów pogrzebowych, w tym złotą maskę, lustra i bransoletki. Materiały te zamieniają odległy klif w miejsce wykwalifikowanej pracy i wyborów społecznych. Wyobraź sobie kontrast pomiędzy suchym zewnętrznym stokiem a starannie przygotowanym obiektem przeznaczonym dla osoby w środku. Nie musimy odtwarzać pogrzebu, aby uznać ten wysiłek. Dowody wnoszą relacje międzyludzkie do krajobrazu zbyt łatwo opisywanego jako pusty i niedostępny. Nawet niewielka powierzchnia robocza może zmienić skalę historii, od gór po ludzkie ręce.",
+  "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+      "translation": "W Samdzong badano metalowe przedmioty z kontekstów pogrzebowych, w tym złotą maskę, lustra i bransoletki."
+    },
+    {
+      "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+      "translation": "Materiały te zamieniają odległy klif w miejsce wykwalifikowanej pracy i wyborów społecznych."
+    },
+    {
+      "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+      "translation": "Wyobraź sobie kontrast pomiędzy suchym zewnętrznym stokiem a starannie przygotowanym obiektem przeznaczonym dla osoby w środku."
+    },
+    {
+      "source": "We do not need to recreate the burial to recognize the effort.",
+      "mt_input": "We do not need to recreate the burial to recognize the effort.",
+      "translation": "Nie musimy odtwarzać pogrzebu, aby uznać ten wysiłek."
+    },
+    {
+      "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+      "translation": "Dowody wnoszą relacje międzyludzkie do krajobrazu zbyt łatwo opisywanego jako pusty i niedostępny."
+    },
+    {
+      "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+      "translation": "Nawet niewielka powierzchnia robocza może zmienić skalę historii, od gór po ludzkie ręce."
+    }
+  ]
+}

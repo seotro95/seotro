@@ -1,0 +1,40 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Siete paisajes nos han dado una respuesta clara: las personas se adaptaron a los lugares exigentes a través del movimiento, la construcción, el arte y las creencias, mientras que los procesos naturales siguieron cambiando el suelo a su alrededor. Detalles importantes permanecen sin resolver, y la preservación determina qué pistas todavía se pueden examinar. Eso hace que el próximo descubrimiento valga la pena esperarlo sin inventar un secreto detrás de cada cresta. Sigue el pasaje de vuelta a la ciudad, donde la luz cae sobre un umbral vacío. ¿Qué pasó en las últimas habitaciones habitadas de Tsaparang?",
+  "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+      "translation": "Siete paisajes nos han dado una respuesta clara: las personas se adaptaron a los lugares exigentes a través del movimiento, la construcción, el arte y las creencias, mientras que los procesos naturales siguieron cambiando el suelo a su alrededor."
+    },
+    {
+      "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+      "translation": "Detalles importantes permanecen sin resolver, y la preservación determina qué pistas todavía se pueden examinar."
+    },
+    {
+      "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+      "translation": "Eso hace que el próximo descubrimiento valga la pena esperarlo sin inventar un secreto detrás de cada cresta."
+    },
+    {
+      "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+      "translation": "Sigue el pasaje de vuelta a la ciudad, donde la luz cae sobre un umbral vacío."
+    },
+    {
+      "source": "What happened in the last inhabited rooms of Tsaparang?",
+      "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+      "translation": "¿Qué pasó en las últimas habitaciones habitadas de Tsaparang?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Folgen Sie nun, was das Wasser hinterlässt. Gelöstes Material kommt aus den umliegenden Gesteinen und Bächen, Verdunstung und mineralische Prozesse beeinflussen die Chemie des Sees. Forscher haben Wasserproben genommen und Seen in diesem Becken verglichen. Sie haben auch Beobachtungen und Satellitenaufzeichnungen verwendet, um sich verändernde Flächen und Ebenen zu untersuchen. Stellen Sie sich vor, Sie vergleichen die gleiche Bucht in Bildern, die im Abstand von Jahren aufgenommen wurden. Eine Uferverlagerung wird zu einer Frage über das gesamte Einzugsgebiet, nicht nur über die Farbe, die zuerst ins Auge fiel.",
+  "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now follow what water leaves behind.",
+      "mt_input": "Now follow what water leaves behind.",
+      "translation": "Folgen Sie nun, was das Wasser hinterlässt."
+    },
+    {
+      "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+      "translation": "Gelöstes Material kommt aus den umliegenden Gesteinen und Bächen, Verdunstung und mineralische Prozesse beeinflussen die Chemie des Sees."
+    },
+    {
+      "source": "Researchers have sampled waters and compared lakes across this basin.",
+      "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+      "translation": "Forscher haben Wasserproben genommen und Seen in diesem Becken verglichen."
+    },
+    {
+      "source": "They have also used observations and satellite records to investigate changing area and level.",
+      "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+      "translation": "Sie haben auch Beobachtungen und Satellitenaufzeichnungen verwendet, um sich verändernde Flächen und Ebenen zu untersuchen."
+    },
+    {
+      "source": "Imagine comparing the same bay in images taken years apart.",
+      "mt_input": "Imagine comparing the same bay in images taken years apart.",
+      "translation": "Stellen Sie sich vor, Sie vergleichen die gleiche Bucht in Bildern, die im Abstand von Jahren aufgenommen wurden."
+    },
+    {
+      "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+      "translation": "Eine Uferverlagerung wird zu einer Frage über das gesamte Einzugsgebiet, nicht nur über die Farbe, die zuerst ins Auge fiel."
+    }
+  ]
+}

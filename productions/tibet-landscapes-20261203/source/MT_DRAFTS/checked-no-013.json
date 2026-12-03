@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Hos Dungkar og Piyang bevarer grotterommene et helt annet slags landskap: et som er laget med malte linjer. Utenfor beveger øyet seg over sluker og eksponerte skråninger. På innsiden møter den arrangerte figurer, mønstre og hellige scener. Endringen i skala er oppdagelsen. Et fjernt hulrom blir et rom beregnet for menneskelig oppmerksomhet. Dette er ikke bare et tomt hull som senere fikk en historie. Den malte overflaten er et bevis på målrettet arbeid.",
+  "source_sha256": "7318003e16e2fc07dc3cf8fb0c754453f3bb33bc5c6f900118a21cc780fd4993",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d180fdef514ed254e980dd180f7fafef6789118f5d3bd69b9952b0a00582c4f9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+      "mt_input": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+      "translation": "Hos Dungkar og Piyang bevarer grotterommene et helt annet slags landskap: et som er laget med malte linjer."
+    },
+    {
+      "source": "Outside, the eye moves across gullies and exposed slopes.",
+      "mt_input": "Outside, the eye moves across gullies and exposed slopes.",
+      "translation": "Utenfor beveger øyet seg over sluker og eksponerte skråninger."
+    },
+    {
+      "source": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+      "mt_input": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+      "translation": "På innsiden møter den arrangerte figurer, mønstre og hellige scener."
+    },
+    {
+      "source": "The change in scale is the discovery.",
+      "mt_input": "The change in scale is the discovery.",
+      "translation": "Endringen i skala er oppdagelsen."
+    },
+    {
+      "source": "A distant cavity becomes a room intended for human attention.",
+      "mt_input": "A distant cavity becomes a room intended for human attention.",
+      "translation": "Et fjernt hulrom blir et rom beregnet for menneskelig oppmerksomhet."
+    },
+    {
+      "source": "This is not simply an empty hole that later acquired a story.",
+      "mt_input": "This is not simply an empty hole that later acquired a story.",
+      "translation": "Dette er ikke bare et tomt hull som senere fikk en historie."
+    },
+    {
+      "source": "The painted surface is evidence of purposeful work.",
+      "mt_input": "The painted surface is evidence of purposeful work.",
+      "translation": "Den malte overflaten er et bevis på målrettet arbeid."
+    }
+  ]
+}

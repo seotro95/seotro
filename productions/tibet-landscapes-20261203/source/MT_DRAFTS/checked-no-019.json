@@ -1,0 +1,45 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Forstørr nå kartet. Den større Kailash- og Manasarovar-regionen er assosiert med kilder som forsyner store asiatiske elvesystemer, inkludert Indus, Sutlej, Karnali og Yarlung Tsangpo. Dette er separate dreneringsområder. Fire store elver renner ikke fra fire identiske utløp på toppen. Tenk deg små bekker som begynner på forskjellige sider av et bredt høylandsområde, og deretter samler vann langt utenfor det. Fjellets religiøse geografi og regionens fysiske geografi møtes uten å bli det samme kartet.",
+  "source_sha256": "dc6e56e96f8bb719b0ce8d9eaef03f94c77c7bd7cee321f62f70ce1c17f98de2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "5f71995f327a51bf7c676a8abf8eb0adad78b9e690d3a1d2e9250bbe40bde2bc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now widen the map.",
+      "mt_input": "Now widen the map.",
+      "translation": "Forstørr nå kartet."
+    },
+    {
+      "source": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+      "mt_input": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+      "translation": "Den større Kailash- og Manasarovar-regionen er assosiert med kilder som forsyner store asiatiske elvesystemer, inkludert Indus, Sutlej, Karnali og Yarlung Tsangpo."
+    },
+    {
+      "source": "These are separate drainage areas.",
+      "mt_input": "These are separate drainage areas.",
+      "translation": "Dette er separate dreneringsområder."
+    },
+    {
+      "source": "Four great rivers do not pour from four identical outlets on the summit.",
+      "mt_input": "Four great rivers do not pour from four identical outlets on the summit.",
+      "translation": "Fire store elver renner ikke fra fire identiske utløp på toppen."
+    },
+    {
+      "source": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+      "mt_input": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+      "translation": "Tenk deg små bekker som begynner på forskjellige sider av et bredt høylandsområde, og deretter samler vann langt utenfor det."
+    },
+    {
+      "source": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+      "mt_input": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+      "translation": "Fjellets religiøse geografi og regionens fysiske geografi møtes uten å bli det samme kartet."
+    }
+  ]
+}

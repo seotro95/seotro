@@ -1,0 +1,45 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Gli studi geologici descrivono un bacino riempito nel corso di una lunga storia da sedimenti depositati in fiumi, laghi e altri ambienti. L'incisione successiva ha esposto le sequenze spesse di quei depositi. L'acqua ha aiutato a costruire l'archivio, e l'acqua ha aiutato ad aprirlo. Immaginate un vasto paesaggio che riceve sabbia e materiale più fine, strato dopo strato. Andate avanti attraverso un lungo intervallo di condizioni mutevoli, e un fiume taglia verso il basso. Quello che una volta giaceva all’interno del bacino diventa la faccia di una scogliera.",
+  "source_sha256": "772234fc67e5c10c0358e2f436254ccca03f371b77f6bd3a3c23dd28df5bd430",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "42ab7e6fb952e2bcbe50c2001574b8f85feab90e9a917d66d918e39fe1e9d772",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+      "mt_input": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+      "translation": "Gli studi geologici descrivono un bacino riempito nel corso di una lunga storia da sedimenti depositati in fiumi, laghi e altri ambienti."
+    },
+    {
+      "source": "Later incision exposed thick sequences of those deposits.",
+      "mt_input": "Later incision exposed thick sequences of those deposits.",
+      "translation": "L'incisione successiva ha esposto le sequenze spesse di quei depositi."
+    },
+    {
+      "source": "Water helped build the archive, and water helped cut it open.",
+      "mt_input": "Water helped build the archive, and water helped cut it open.",
+      "translation": "L'acqua ha aiutato a costruire l'archivio, e l'acqua ha aiutato ad aprirlo."
+    },
+    {
+      "source": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+      "mt_input": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+      "translation": "Immaginate un vasto paesaggio che riceve sabbia e materiale più fine, strato dopo strato."
+    },
+    {
+      "source": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+      "mt_input": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+      "translation": "Andate avanti attraverso un lungo intervallo di condizioni mutevoli, e un fiume taglia verso il basso."
+    },
+    {
+      "source": "What once lay inside the basin becomes the face of a cliff.",
+      "mt_input": "What once lay inside the basin becomes the face of a cliff.",
+      "translation": "Quello che una volta giaceva all’interno del bacino diventa la faccia di una scogliera."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Tsaparang var et politisk og religiøst centrum for Guge, et kongerige i det vestlige Tibet. Dets kongelige magt ophørte omkring 1630, efter erobring af nabolandet Ladakh. Kongeriget forsvandt ikke bare i det 15. århundrede. Denne dato er vigtig. Det flytter historien fra en civilisation opslugt af en uforklarlig begivenhed til et sted fanget i konflikt, skiftende myndighed og den langsomme transformation af dagligdagen. Et dynasti kan falde, før den sidste husstand forlader.",
+  "source_sha256": "a3bea8ab4e98b6d4d924c98c6ac92f38335c8323e3a18e931ac161da0d13f801",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "350c48b6bd30ab8b93b9e0ce27e57fa037fa4185596f5106be2614b1c3c09cf7",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "15",
+    "1630"
+  ],
+  "numeric_seen": [
+    "15",
+    "1630"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+      "mt_input": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+      "translation": "Tsaparang var et politisk og religiøst centrum for Guge, et kongerige i det vestlige Tibet."
+    },
+    {
+      "source": "Its royal power ended around sixteen thirty, following conquest by neighboring Ladakh.",
+      "mt_input": "Its royal power ended around 1630, following conquest by neighboring Ladakh.",
+      "translation": "Dets kongelige magt ophørte omkring 1630, efter erobring af nabolandet Ladakh."
+    },
+    {
+      "source": "The kingdom did not simply evaporate in the fifteenth century.",
+      "mt_input": "The kingdom did not simply evaporate in the 15th century.",
+      "translation": "Kongeriget forsvandt ikke bare i det 15. århundrede."
+    },
+    {
+      "source": "That date matters.",
+      "mt_input": "That date matters.",
+      "translation": "Denne dato er vigtig."
+    },
+    {
+      "source": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+      "mt_input": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+      "translation": "Det flytter historien fra en civilisation opslugt af en uforklarlig begivenhed til et sted fanget i konflikt, skiftende myndighed og den langsomme transformation af dagligdagen."
+    },
+    {
+      "source": "A dynasty can fall before the last household leaves.",
+      "mt_input": "A dynasty can fall before the last household leaves.",
+      "translation": "Et dynasti kan falde, før den sidste husstand forlader."
+    }
+  ]
+}
