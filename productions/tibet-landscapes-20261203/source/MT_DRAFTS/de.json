@@ -1,0 +1,1888 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Eine Tür öffnet sich in eine Klippe. Wer hat sich in diesem Berg ein Zuhause gemacht? In sieben Landschaften in Tibet und dem benachbarten Nepal haben Stein, Wasser und Glaube Orte geformt, die fast unmöglich erscheinen. Wie haben die Menschen hier gelebt, und was bleibt, wenn ihre Wege, Lineale und Dächer verschwinden? Unsere erste Antwort wartet in Tsaparang, wo eine leere Stadt ein weitaus mysteriöseres Ende genommen hat, als es ihre Geschichte erfordert.",
+    "source_sha256": "1574327ff516bb978d405235efe7c364a18bb1ebc69579e772889b41a7db63a4",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3950eaba8ab8f1cbff43e11f7f931b0590b3a221877a3c9dee63b0721ae4e408",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A doorway opens into a cliff.",
+        "mt_input": "A doorway opens into a cliff.",
+        "translation": "Eine Tür öffnet sich in eine Klippe."
+      },
+      {
+        "source": "Who made a home inside this mountain?",
+        "mt_input": "Who made a home inside this mountain?",
+        "translation": "Wer hat sich in diesem Berg ein Zuhause gemacht?"
+      },
+      {
+        "source": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+        "mt_input": "Across seven landscapes in Tibet and neighboring Nepal, stone, water, and faith have shaped places that look almost impossible.",
+        "translation": "In sieben Landschaften in Tibet und dem benachbarten Nepal haben Stein, Wasser und Glaube Orte geformt, die fast unmöglich erscheinen."
+      },
+      {
+        "source": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+        "mt_input": "How did people live here, and what survives when their routes, rulers, and roofs disappear?",
+        "translation": "Wie haben die Menschen hier gelebt, und was bleibt, wenn ihre Wege, Lineale und Dächer verschwinden?"
+      },
+      {
+        "source": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+        "mt_input": "Our first answer waits at Tsaparang, where an empty city has acquired a much more mysterious ending than its history requires.",
+        "translation": "Unsere erste Antwort wartet in Tsaparang, wo eine leere Stadt ein weitaus mysteriöseres Ende genommen hat, als es ihre Geschichte erfordert."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Tsaparang war ein politisches und religiöses Zentrum von Guge, einem Königreich im Westen Tibets. Seine königliche Macht endete um 1630 nach der Eroberung durch das benachbarte Ladakh. Das Königreich ist im 15. Jahrhundert nicht einfach verschwunden. Dieses Datum ist wichtig. Es bewegt die Geschichte von einer Zivilisation, die von einem unerklärlichen Ereignis verschlungen wird, zu einem Ort, der von Konflikten, wechselnden Autoritäten und der langsamen Transformation des täglichen Lebens gefangen ist. Eine Dynastie kann fallen, bevor der letzte Haushalt verlässt.",
+    "source_sha256": "a3bea8ab4e98b6d4d924c98c6ac92f38335c8323e3a18e931ac161da0d13f801",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "350c48b6bd30ab8b93b9e0ce27e57fa037fa4185596f5106be2614b1c3c09cf7",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "15",
+      "1630"
+    ],
+    "numeric_seen": [
+      "15",
+      "1630"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+        "mt_input": "Tsaparang was a political and religious center of Guge, a kingdom in western Tibet.",
+        "translation": "Tsaparang war ein politisches und religiöses Zentrum von Guge, einem Königreich im Westen Tibets."
+      },
+      {
+        "source": "Its royal power ended around sixteen thirty, following conquest by neighboring Ladakh.",
+        "mt_input": "Its royal power ended around 1630, following conquest by neighboring Ladakh.",
+        "translation": "Seine königliche Macht endete um 1630 nach der Eroberung durch das benachbarte Ladakh."
+      },
+      {
+        "source": "The kingdom did not simply evaporate in the fifteenth century.",
+        "mt_input": "The kingdom did not simply evaporate in the 15th century.",
+        "translation": "Das Königreich ist im 15. Jahrhundert nicht einfach verschwunden."
+      },
+      {
+        "source": "That date matters.",
+        "mt_input": "That date matters.",
+        "translation": "Dieses Datum ist wichtig."
+      },
+      {
+        "source": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+        "mt_input": "It moves the story from a civilization swallowed by an unexplained event to a place caught in conflict, changing authority, and the slow transformation of daily life.",
+        "translation": "Es bewegt die Geschichte von einer Zivilisation, die von einem unerklärlichen Ereignis verschlungen wird, zu einem Ort, der von Konflikten, wechselnden Autoritäten und der langsamen Transformation des täglichen Lebens gefangen ist."
+      },
+      {
+        "source": "A dynasty can fall before the last household leaves.",
+        "mt_input": "A dynasty can fall before the last household leaves.",
+        "translation": "Eine Dynastie kann fallen, bevor der letzte Haushalt verlässt."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Stellen Sie sich vor, Sie stehen unter den Ruinen. Ihr Blick wandert von Öffnungen tief im Hang zu Wänden in der Nähe des Gipfels. Für einen Besucher wird der ganze Hügel zu einem außergewöhnlichen Objekt. Für jemanden, der hier lebt, wäre es eine Folge kleinerer Entscheidungen gewesen. Wohin tragen Sie Wasser? Wo kommt das Essen an? Welche Passage bringt Sie nach Hause, bevor das Licht geht? Die Höhe, die die Stadt unvergesslich macht, macht auch jede gewöhnliche Fahrt zur Aufgabe. Stellen Sie sich vor, Sie erreichen einen Eingang mit besetzten Händen und schauen dann auf den nächsten Anstieg zu. Ein Bild glättet diese Distanzen. Gehen stellt sie wieder her. Zwischen dem Fluss unten und einem Raum darüber liegt die Arbeit, die ein einziger Blick auf die Skyline leicht verbergen kann.",
+    "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine standing below the ruins.",
+        "mt_input": "Imagine standing below the ruins.",
+        "translation": "Stellen Sie sich vor, Sie stehen unter den Ruinen."
+      },
+      {
+        "source": "Your eyes travel from openings low in the slope toward walls near the summit.",
+        "mt_input": "Your eyes travel from openings low in the slope toward walls near the summit.",
+        "translation": "Ihr Blick wandert von Öffnungen tief im Hang zu Wänden in der Nähe des Gipfels."
+      },
+      {
+        "source": "To a visitor, the whole hill becomes one extraordinary object.",
+        "mt_input": "To a visitor, the whole hill becomes one extraordinary object.",
+        "translation": "Für einen Besucher wird der ganze Hügel zu einem außergewöhnlichen Objekt."
+      },
+      {
+        "source": "To someone living here, it would have been a sequence of smaller decisions.",
+        "mt_input": "To someone living here, it would have been a sequence of smaller decisions.",
+        "translation": "Für jemanden, der hier lebt, wäre es eine Folge kleinerer Entscheidungen gewesen."
+      },
+      {
+        "source": "Where do you carry water?",
+        "mt_input": "Where do you carry water?",
+        "translation": "Wohin tragen Sie Wasser?"
+      },
+      {
+        "source": "Where does food arrive?",
+        "mt_input": "Where does food arrive?",
+        "translation": "Wo kommt das Essen an?"
+      },
+      {
+        "source": "Which passage gets you home before the light goes?",
+        "mt_input": "Which passage gets you home before the light goes?",
+        "translation": "Welche Passage bringt Sie nach Hause, bevor das Licht geht?"
+      },
+      {
+        "source": "The height that makes the city memorable also makes every ordinary journey a task.",
+        "mt_input": "The height that makes the city memorable also makes every ordinary journey a task.",
+        "translation": "Die Höhe, die die Stadt unvergesslich macht, macht auch jede gewöhnliche Fahrt zur Aufgabe."
+      },
+      {
+        "source": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+        "mt_input": "Imagine reaching one entrance with your hands occupied, then looking toward the next climb.",
+        "translation": "Stellen Sie sich vor, Sie erreichen einen Eingang mit besetzten Händen und schauen dann auf den nächsten Anstieg zu."
+      },
+      {
+        "source": "A picture flattens those distances.",
+        "mt_input": "A picture flattens those distances.",
+        "translation": "Ein Bild glättet diese Distanzen."
+      },
+      {
+        "source": "Walking restores them.",
+        "mt_input": "Walking restores them.",
+        "translation": "Gehen stellt sie wieder her."
+      },
+      {
+        "source": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+        "mt_input": "Between the river below and a room above lies the work that a single view of the skyline can easily hide.",
+        "translation": "Zwischen dem Fluss unten und einem Raum darüber liegt die Arbeit, die ein einziger Blick auf die Skyline leicht verbergen kann."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Eine verlassene Türöffnung kann uns das Datum der endgültigen Abreise nicht verraten. Ebenso wenig erklärt eine Eroberung jede spätere Veränderung über den Standort hinweg. Wir müssen die Geschichte des Königreichs von den Geschichten der einzelnen Räume trennen. Diese Fragen erfordern unterschiedliche Beweise. Anstatt also zu fragen, warum eine ganze Zivilisation spurlos verschwunden ist, treten Sie dem überlebenden Gebäude näher. Was wäre nötig, um diesen Berg als Stadt funktionieren zu lassen?",
+    "source_sha256": "f183c1646cf0a41dc14e88ef8282aa1f169bf386f2e394ad489cc102430bbe60",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "daf926e1a5f2488bc7578b17165f41c6467981ea15fdd38cc9ce0b9dbe6d8007",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "An abandoned doorway cannot tell us the date of the final departure.",
+        "mt_input": "An abandoned doorway cannot tell us the date of the final departure.",
+        "translation": "Eine verlassene Türöffnung kann uns das Datum der endgültigen Abreise nicht verraten."
+      },
+      {
+        "source": "Nor does a conquest explain every later change across the site.",
+        "mt_input": "Nor does a conquest explain every later change across the site.",
+        "translation": "Ebenso wenig erklärt eine Eroberung jede spätere Veränderung über den Standort hinweg."
+      },
+      {
+        "source": "We have to separate the history of the kingdom from the histories of particular rooms.",
+        "mt_input": "We have to separate the history of the kingdom from the histories of particular rooms.",
+        "translation": "Wir müssen die Geschichte des Königreichs von den Geschichten der einzelnen Räume trennen."
+      },
+      {
+        "source": "Those questions need different evidence.",
+        "mt_input": "Those questions need different evidence.",
+        "translation": "Diese Fragen erfordern unterschiedliche Beweise."
+      },
+      {
+        "source": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+        "mt_input": "So instead of asking why an entire civilization vanished without a trace, step closer to the surviving building.",
+        "translation": "Anstatt also zu fragen, warum eine ganze Zivilisation spurlos verschwunden ist, treten Sie dem überlebenden Gebäude näher."
+      },
+      {
+        "source": "What would it take to make this mountain work as a city?",
+        "mt_input": "What would it take to make this mountain work as a city?",
+        "translation": "Was wäre nötig, um diesen Berg als Stadt funktionieren zu lassen?"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "Schauen Sie sich eine Wand an, wo Erde, Stein und eine Öffnung aufeinandertreffen. Eine königliche Hauptstadt wird oft durch ihre höchste Struktur vorgestellt, aber ihr Überleben hängt von Dingen ab, die selten ein Foto dominieren. Die Versorgung muss die Menschen erreichen. Die Menschen müssen einander erreichen. Ein Tempel braucht mehr als ein bemaltes Inneres; jemand muss das Gebäude um ihn herum instand halten. Hier beginnt eine überzeugende Geschichte mit dem Verkehr zwischen den Orten und nicht mit einer spektakulären Zählung leerer Kammern.",
+    "source_sha256": "7f56711cfbce8f6e30bfc935f89c9b7fd3187a8f95d8a0121f50c434bf81691f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e69f418ec34e168ffa83bc385278c66716abea27e5e071ed6c53ab1948565184",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Look at a wall where earth, stone, and an opening meet.",
+        "mt_input": "Look at a wall where earth, stone, and an opening meet.",
+        "translation": "Schauen Sie sich eine Wand an, wo Erde, Stein und eine Öffnung aufeinandertreffen."
+      },
+      {
+        "source": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+        "mt_input": "A royal capital is often introduced through its highest structure, but its survival depends on things that rarely dominate a photograph.",
+        "translation": "Eine königliche Hauptstadt wird oft durch ihre höchste Struktur vorgestellt, aber ihr Überleben hängt von Dingen ab, die selten ein Foto dominieren."
+      },
+      {
+        "source": "Supplies must reach people.",
+        "mt_input": "Supplies must reach people.",
+        "translation": "Die Versorgung muss die Menschen erreichen."
+      },
+      {
+        "source": "People must reach one another.",
+        "mt_input": "People must reach one another.",
+        "translation": "Die Menschen müssen einander erreichen."
+      },
+      {
+        "source": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+        "mt_input": "A temple needs more than a painted interior; someone has to maintain the building around it.",
+        "translation": "Ein Tempel braucht mehr als ein bemaltes Inneres; jemand muss das Gebäude um ihn herum instand halten."
+      },
+      {
+        "source": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+        "mt_input": "Here, a convincing story begins with the traffic between places rather than a spectacular count of empty chambers.",
+        "translation": "Hier beginnt eine überzeugende Geschichte mit dem Verkehr zwischen den Orten und nicht mit einer spektakulären Zählung leerer Kammern."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Guge besetzte eine Region, die mit größeren Himalaya-Netzwerken verbunden war. Religiöse Ideen, künstlerische Praktiken und Menschen bewegten sich durch West-Tibet, anstatt an einer unsichtbaren Mauer um es herum Halt zu machen. Die in Tsaparang aufbewahrte Kunst gehört zu dieser Kontaktgeschichte. Stellen Sie sich einen Reisenden vor, der sich einer Siedlung mit einem beladenen Tier nähert. Die Reise hat Etappen, Entscheidungen und lokales Wissen erfordert. Die Ankunft ist nicht das Ende der Strecke. Waren und Nachrichten müssen noch den Weg bergauf finden.",
+    "source_sha256": "e9e9e26b527977dc18ff92d763456270a58bf0daad8f5f7a5ec7fd890450c17a",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "31fe289be1421084b6a8ddf4e47b5e4e8fdcf70f58c97116e88456288caa4f88",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Guge occupied a region connected to wider Himalayan networks.",
+        "mt_input": "Guge occupied a region connected to wider Himalayan networks.",
+        "translation": "Guge besetzte eine Region, die mit größeren Himalaya-Netzwerken verbunden war."
+      },
+      {
+        "source": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+        "mt_input": "Religious ideas, artistic practices, and people moved through western Tibet rather than stopping at an invisible wall around it.",
+        "translation": "Religiöse Ideen, künstlerische Praktiken und Menschen bewegten sich durch West-Tibet, anstatt an einer unsichtbaren Mauer um es herum Halt zu machen."
+      },
+      {
+        "source": "The art preserved at Tsaparang belongs within that history of contact.",
+        "mt_input": "The art preserved at Tsaparang belongs within that history of contact.",
+        "translation": "Die in Tsaparang aufbewahrte Kunst gehört zu dieser Kontaktgeschichte."
+      },
+      {
+        "source": "Imagine a traveler approaching a settlement with a loaded animal.",
+        "mt_input": "Imagine a traveler approaching a settlement with a loaded animal.",
+        "translation": "Stellen Sie sich einen Reisenden vor, der sich einer Siedlung mit einem beladenen Tier nähert."
+      },
+      {
+        "source": "The journey has required stages, decisions, and local knowledge.",
+        "mt_input": "The journey has required stages, decisions, and local knowledge.",
+        "translation": "Die Reise hat Etappen, Entscheidungen und lokales Wissen erfordert."
+      },
+      {
+        "source": "Arrival is not the end of the route.",
+        "mt_input": "Arrival is not the end of the route.",
+        "translation": "Die Ankunft ist nicht das Ende der Strecke."
+      },
+      {
+        "source": "Goods and news still have to find their way uphill.",
+        "mt_input": "Goods and news still have to find their way uphill.",
+        "translation": "Waren und Nachrichten müssen noch den Weg bergauf finden."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Stellen Sie sich nun den gleichen Hang während eines Arbeitstages vor. Ein schmaler Gang steuert, wie sich die Menschen bewegen. Ein Innenraum bietet Schutz vor dem exponierten Hang. Ein höheres Gebäude schaut über einen Zugang. Das sind nützliche Fragen, die man der Architektur stellen kann, nicht wiedergewonnenen Szenen mit namentlich genannten Bewohnern. Folge einer einzelnen Last aus dem Tal in Richtung einer Türöffnung und die scheinbare Unmöglichkeit bricht in überschaubare Aktionen aus. Die Stadt wird zu einem System wiederholter Reisen, von denen jede von der nächsten abhängt. Halten Sie an einer Kurve des Weges an und schauen Sie zurück. Eine kurze Strecke hinter Ihnen ist bereits durch den Hang versteckt.",
+    "source_sha256": "7cd931f4cde0d3937fed5de358babef51e29d37cacb7488a91793c04aaebfb80",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "57e222a4510f3eba54157d7f5d7591201fb9b7e73707751318adb075fe799895",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now picture the same hillside through a working day.",
+        "mt_input": "Now picture the same hillside through a working day.",
+        "translation": "Stellen Sie sich nun den gleichen Hang während eines Arbeitstages vor."
+      },
+      {
+        "source": "A narrow passage controls how people move.",
+        "mt_input": "A narrow passage controls how people move.",
+        "translation": "Ein schmaler Gang steuert, wie sich die Menschen bewegen."
+      },
+      {
+        "source": "An interior offers shelter from the exposed slope.",
+        "mt_input": "An interior offers shelter from the exposed slope.",
+        "translation": "Ein Innenraum bietet Schutz vor dem exponierten Hang."
+      },
+      {
+        "source": "A higher building looks across an approach.",
+        "mt_input": "A higher building looks across an approach.",
+        "translation": "Ein höheres Gebäude schaut über einen Zugang."
+      },
+      {
+        "source": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+        "mt_input": "These are useful questions to ask of the architecture, not recovered scenes involving named residents.",
+        "translation": "Das sind nützliche Fragen, die man der Architektur stellen kann, nicht wiedergewonnenen Szenen mit namentlich genannten Bewohnern."
+      },
+      {
+        "source": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+        "mt_input": "Follow a single load from the valley toward a doorway and the apparent impossibility breaks into manageable actions.",
+        "translation": "Folge einer einzelnen Last aus dem Tal in Richtung einer Türöffnung und die scheinbare Unmöglichkeit bricht in überschaubare Aktionen aus."
+      },
+      {
+        "source": "The city becomes a system of repeated journeys, each depending on the next.",
+        "mt_input": "The city becomes a system of repeated journeys, each depending on the next.",
+        "translation": "Die Stadt wird zu einem System wiederholter Reisen, von denen jede von der nächsten abhängt."
+      },
+      {
+        "source": "Stop at a turn in the path and look back.",
+        "mt_input": "Stop at a turn in the path and look back.",
+        "translation": "Halten Sie an einer Kurve des Weges an und schauen Sie zurück."
+      },
+      {
+        "source": "A short stretch behind you is already hidden by the slope.",
+        "mt_input": "A short stretch behind you is already hidden by the slope.",
+        "translation": "Eine kurze Strecke hinter Ihnen ist bereits durch den Hang versteckt."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Überlebende Gebäude geben uns keinen vollständigen Zeitplan dieser Reisen oder eine zuverlässige Bevölkerungszahl. Verschiedene Strukturen können zu verschiedenen Phasen gehören, und die Reparatur kann eine alte Form beibehalten und gleichzeitig ihre Verwendung ändern. Die fehlenden Details gehören zur gewöhnlichen menschlichen Geschichte. Aber ein Merkmal liegt hinter jeder vorgeschlagenen Rekonstruktion: der Hügel selbst. Bevor irgendjemand es in eine Hauptstadt verwandeln konnte, was ließ diese Landschaft schon wie eine zerstörte Stadt aussehen?",
+    "source_sha256": "a2ec5fb0f6c350cdedb2d13a45005b49cc124d3d943d2ba3fd534ef49c40db57",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "5d90d132620ffa94690ea1d57080f4b0c845e2cd02acd55aedfa08e82595dcbd",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+        "mt_input": "Surviving buildings do not give us a complete timetable of those journeys, or a reliable population count by themselves.",
+        "translation": "Überlebende Gebäude geben uns keinen vollständigen Zeitplan dieser Reisen oder eine zuverlässige Bevölkerungszahl."
+      },
+      {
+        "source": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+        "mt_input": "Different structures can belong to different phases, and repair can preserve an old shape while changing its use.",
+        "translation": "Verschiedene Strukturen können zu verschiedenen Phasen gehören, und die Reparatur kann eine alte Form beibehalten und gleichzeitig ihre Verwendung ändern."
+      },
+      {
+        "source": "The missing details belong to ordinary human history.",
+        "mt_input": "The missing details belong to ordinary human history.",
+        "translation": "Die fehlenden Details gehören zur gewöhnlichen menschlichen Geschichte."
+      },
+      {
+        "source": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+        "mt_input": "But one feature lies underneath every proposed reconstruction: the hill itself.",
+        "translation": "Aber ein Merkmal liegt hinter jeder vorgeschlagenen Rekonstruktion: der Hügel selbst."
+      },
+      {
+        "source": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+        "mt_input": "Before anyone could turn it into a capital, what made this landscape look like a ruined city already?",
+        "translation": "Bevor irgendjemand es in eine Hauptstadt verwandeln konnte, was ließ diese Landschaft schon wie eine zerstörte Stadt aussehen?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Jenseits von Tsaparang erheben sich die Zanda-Badlands in blassen Bergrücken, Säulen und steilen Felswänden. Von einem Winkel aus ähnelt ein Grat einer Festung. Gehen Sie seitlich und die Festung verwandelt sich in eine verzweigte Schlucht. Der Effekt ist stark, weil unsere Augen vertraute Umrisse erkennen, bevor sie das Material untersuchen. Hier ist ein erster Test, den Sie durchführen können, ohne etwas zu berühren. Folgen Sie einer Schicht über das Gesicht. Läuft sie durch mehrere scheinbar getrennte Türme?",
+    "source_sha256": "51288e396594a2ad2d53daad1f90fbec6ef97af7a7b3418887d2685e3c21c748",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0aef0c1971b3b4c9973cc96322b01e4a00a86aa731a71da5a22091a4f824e7d5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+        "mt_input": "Beyond Tsaparang, the Zanda badlands rise in pale ridges, columns, and steep cut faces.",
+        "translation": "Jenseits von Tsaparang erheben sich die Zanda-Badlands in blassen Bergrücken, Säulen und steilen Felswänden."
+      },
+      {
+        "source": "From one angle, a ridge resembles a fortress.",
+        "mt_input": "From one angle, a ridge resembles a fortress.",
+        "translation": "Von einem Winkel aus ähnelt ein Grat einer Festung."
+      },
+      {
+        "source": "Walk sideways and the fortress turns into a branching gully.",
+        "mt_input": "Walk sideways and the fortress turns into a branching gully.",
+        "translation": "Gehen Sie seitlich und die Festung verwandelt sich in eine verzweigte Schlucht."
+      },
+      {
+        "source": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+        "mt_input": "The effect is powerful because our eyes recognize familiar outlines before they examine the material.",
+        "translation": "Der Effekt ist stark, weil unsere Augen vertraute Umrisse erkennen, bevor sie das Material untersuchen."
+      },
+      {
+        "source": "Here is a first test you can perform without touching anything.",
+        "mt_input": "Here is a first test you can perform without touching anything.",
+        "translation": "Hier ist ein erster Test, den Sie durchführen können, ohne etwas zu berühren."
+      },
+      {
+        "source": "Follow a layer across the face.",
+        "mt_input": "Follow a layer across the face.",
+        "translation": "Folgen Sie einer Schicht über das Gesicht."
+      },
+      {
+        "source": "Does it continue through several apparently separate towers?",
+        "mt_input": "Does it continue through several apparently separate towers?",
+        "translation": "Läuft sie durch mehrere scheinbar getrennte Türme?"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Geologische Studien beschreiben ein Becken, das über eine lange Geschichte hinweg von Sedimenten gefüllt wurde, die in Flüssen, Seen und anderen Umgebungen abgelagert wurden. Spätere Einschnitte zeigten dicke Sequenzen dieser Ablagerungen. Wasser half, das Archiv zu bauen, und Wasser half, es aufzuschneiden. Stellen Sie sich eine weite Landschaft vor, die Schicht für Schicht Sand und feineres Material aufnimmt. Bewegen Sie sich vorwärts durch ein langes Intervall wechselnder Bedingungen, und ein Fluss schneidet nach unten. Was einst im Becken lag, wird zum Gesicht einer Klippe.",
+    "source_sha256": "772234fc67e5c10c0358e2f436254ccca03f371b77f6bd3a3c23dd28df5bd430",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "42ab7e6fb952e2bcbe50c2001574b8f85feab90e9a917d66d918e39fe1e9d772",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+        "mt_input": "Geological studies describe a basin filled over a long history by sediments deposited in rivers, lakes, and other environments.",
+        "translation": "Geologische Studien beschreiben ein Becken, das über eine lange Geschichte hinweg von Sedimenten gefüllt wurde, die in Flüssen, Seen und anderen Umgebungen abgelagert wurden."
+      },
+      {
+        "source": "Later incision exposed thick sequences of those deposits.",
+        "mt_input": "Later incision exposed thick sequences of those deposits.",
+        "translation": "Spätere Einschnitte zeigten dicke Sequenzen dieser Ablagerungen."
+      },
+      {
+        "source": "Water helped build the archive, and water helped cut it open.",
+        "mt_input": "Water helped build the archive, and water helped cut it open.",
+        "translation": "Wasser half, das Archiv zu bauen, und Wasser half, es aufzuschneiden."
+      },
+      {
+        "source": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+        "mt_input": "Imagine a broad landscape receiving sand and finer material, layer after layer.",
+        "translation": "Stellen Sie sich eine weite Landschaft vor, die Schicht für Schicht Sand und feineres Material aufnimmt."
+      },
+      {
+        "source": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+        "mt_input": "Move forward through a long interval of changing conditions, and a river cuts downward.",
+        "translation": "Bewegen Sie sich vorwärts durch ein langes Intervall wechselnder Bedingungen, und ein Fluss schneidet nach unten."
+      },
+      {
+        "source": "What once lay inside the basin becomes the face of a cliff.",
+        "mt_input": "What once lay inside the basin becomes the face of a cliff.",
+        "translation": "Was einst im Becken lag, wird zum Gesicht einer Klippe."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Ein härteres Band kann weicheres Material darunter schützen. Der Abfluss sammelt sich in kleinen Kanälen, vergrößert sie und trennt Riffe, die einst zu einer zusammenhängenden Oberfläche gehörten. Stellen Sie sich Regen vor, der sich einen kahlen Hang hinunter bewegt. Die Route des nächsten Tropfens hängt teilweise von der Rille ab, die der letzte hinterlässt. Wiederholen Sie diesen Prozess durch wechselnde Jahreszeiten und die Oberfläche erwirbt Türme ohne einen Turmbauer. Die Form ist dramatisch. Der Mechanismus arbeitet eine kleine Entfernung auf einmal. Folgt einem gefallenen Korn in Richtung der Rinne unten. Das Material hat die Position geändert, so dass die restliche Kontur etwas anders aussieht.",
+    "source_sha256": "efc57a7adf6703fd74290c2544b9e70f583d09fdb0598821e1b2e4edec75d911",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3e3cbaf7684d8d6a16efbc0fde1dbbfbceb84d649319f55ef1091e432514271d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A harder band can shelter softer material below it.",
+        "mt_input": "A harder band can shelter softer material below it.",
+        "translation": "Ein härteres Band kann weicheres Material darunter schützen."
+      },
+      {
+        "source": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+        "mt_input": "Runoff gathers in small channels, enlarges them, and separates ridges that once belonged to a more continuous surface.",
+        "translation": "Der Abfluss sammelt sich in kleinen Kanälen, vergrößert sie und trennt Riffe, die einst zu einer zusammenhängenden Oberfläche gehörten."
+      },
+      {
+        "source": "Picture rain moving down a bare slope.",
+        "mt_input": "Picture rain moving down a bare slope.",
+        "translation": "Stellen Sie sich Regen vor, der sich einen kahlen Hang hinunter bewegt."
+      },
+      {
+        "source": "The route of the next trickle depends partly on the groove left by the last one.",
+        "mt_input": "The route of the next trickle depends partly on the groove left by the last one.",
+        "translation": "Die Route des nächsten Tropfens hängt teilweise von der Rille ab, die der letzte hinterlässt."
+      },
+      {
+        "source": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+        "mt_input": "Repeat that process through changing seasons and the surface acquires towers without a tower builder.",
+        "translation": "Wiederholen Sie diesen Prozess durch wechselnde Jahreszeiten und die Oberfläche erwirbt Türme ohne einen Turmbauer."
+      },
+      {
+        "source": "The shape is dramatic.",
+        "mt_input": "The shape is dramatic.",
+        "translation": "Die Form ist dramatisch."
+      },
+      {
+        "source": "The mechanism works one small removal at a time.",
+        "mt_input": "The mechanism works one small removal at a time.",
+        "translation": "Der Mechanismus arbeitet eine kleine Entfernung auf einmal."
+      },
+      {
+        "source": "Follow a fallen grain toward the gully below.",
+        "mt_input": "Follow a fallen grain toward the gully below.",
+        "translation": "Folgt einem gefallenen Korn in Richtung der Rinne unten."
+      },
+      {
+        "source": "The material has changed position, leaving the remaining outline a little different.",
+        "mt_input": "The material has changed position, leaving the remaining outline a little different.",
+        "translation": "Das Material hat die Position geändert, so dass die restliche Kontur etwas anders aussieht."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Diese Sequenz ist eine geologische Erklärung, keine präzise Rekonstruktion jeder Säule oder jeder Erosionsepisode. Eine Turmform allein kann keine Landschaftsform datieren oder ein altes Gebäude identifizieren. In Tsaparang stehen echte Architektur und erodierte Sedimente eng nebeneinander, daher ist die Unterscheidung wichtig. Die Natur machte das Material und einen Großteil des Reliefs. Die Leute haben es angepasst. Aber ein anderer Teil dieser Anpassung wurde entworfen, um erst zu sehen, nachdem Sie die Dunkelheit betreten haben.",
+    "source_sha256": "5dfbfd2230353ce454d674f6f57c841f6c6edc962e70e0b67fce927b15bf8f75",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "6bdc7aa27944972e0ce7ca4f0ed65e634f7f9cd57f85e80fab73bbd5c418137b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+        "mt_input": "That sequence is a geological explanation, not a precise reconstruction of every pillar or every episode of erosion.",
+        "translation": "Diese Sequenz ist eine geologische Erklärung, keine präzise Rekonstruktion jeder Säule oder jeder Erosionsepisode."
+      },
+      {
+        "source": "A tower shape alone cannot date a landform or identify an ancient building.",
+        "mt_input": "A tower shape alone cannot date a landform or identify an ancient building.",
+        "translation": "Eine Turmform allein kann keine Landschaftsform datieren oder ein altes Gebäude identifizieren."
+      },
+      {
+        "source": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+        "mt_input": "At Tsaparang, genuine architecture and eroded sediment stand close together, so the distinction matters.",
+        "translation": "In Tsaparang stehen echte Architektur und erodierte Sedimente eng nebeneinander, daher ist die Unterscheidung wichtig."
+      },
+      {
+        "source": "Nature made the material and much of the relief.",
+        "mt_input": "Nature made the material and much of the relief.",
+        "translation": "Die Natur machte das Material und einen Großteil des Reliefs."
+      },
+      {
+        "source": "People adapted it.",
+        "mt_input": "People adapted it.",
+        "translation": "Die Leute haben es angepasst."
+      },
+      {
+        "source": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+        "mt_input": "But another part of that adaptation was designed to be seen only after you entered the darkness.",
+        "translation": "Aber ein anderer Teil dieser Anpassung wurde entworfen, um erst zu sehen, nachdem Sie die Dunkelheit betreten haben."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "In Dungkar und Piyang bewahren die Höhlenräume eine ganz andere Art von Landschaft: eine mit bemalten Linien. Draußen bewegt sich das Auge über Schluchten und exponierte Hänge. Im Inneren trifft es auf arrangierte Figuren, Muster und heilige Szenen. Der Maßstabswechsel ist die Entdeckung. Ein entfernter Hohlraum wird zu einem Raum, der für die menschliche Aufmerksamkeit bestimmt ist. Dies ist nicht einfach ein leeres Loch, das später eine Geschichte erhielt. Die lackierte Oberfläche ist ein Beweis für zielgerichtete Arbeit.",
+    "source_sha256": "7318003e16e2fc07dc3cf8fb0c754453f3bb33bc5c6f900118a21cc780fd4993",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d180fdef514ed254e980dd180f7fafef6789118f5d3bd69b9952b0a00582c4f9",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+        "mt_input": "At Dungkar and Piyang, cave spaces preserve a very different kind of landscape: one made with painted lines.",
+        "translation": "In Dungkar und Piyang bewahren die Höhlenräume eine ganz andere Art von Landschaft: eine mit bemalten Linien."
+      },
+      {
+        "source": "Outside, the eye moves across gullies and exposed slopes.",
+        "mt_input": "Outside, the eye moves across gullies and exposed slopes.",
+        "translation": "Draußen bewegt sich das Auge über Schluchten und exponierte Hänge."
+      },
+      {
+        "source": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+        "mt_input": "Inside, it meets arranged figures, patterns, and sacred scenes.",
+        "translation": "Im Inneren trifft es auf arrangierte Figuren, Muster und heilige Szenen."
+      },
+      {
+        "source": "The change in scale is the discovery.",
+        "mt_input": "The change in scale is the discovery.",
+        "translation": "Der Maßstabswechsel ist die Entdeckung."
+      },
+      {
+        "source": "A distant cavity becomes a room intended for human attention.",
+        "mt_input": "A distant cavity becomes a room intended for human attention.",
+        "translation": "Ein entfernter Hohlraum wird zu einem Raum, der für die menschliche Aufmerksamkeit bestimmt ist."
+      },
+      {
+        "source": "This is not simply an empty hole that later acquired a story.",
+        "mt_input": "This is not simply an empty hole that later acquired a story.",
+        "translation": "Dies ist nicht einfach ein leeres Loch, das später eine Geschichte erhielt."
+      },
+      {
+        "source": "The painted surface is evidence of purposeful work.",
+        "mt_input": "The painted surface is evidence of purposeful work.",
+        "translation": "Die lackierte Oberfläche ist ein Beweis für zielgerichtete Arbeit."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Stellen Sie sich vor, Sie halten an einem Eingang an, während sich Ihre Augen anpassen. Zuerst entsteht eine Grenze, dann eine Figur, dann die Beziehung zwischen benachbarten Szenen. Du bewegst deinen Kopf und nicht das Gemälde. Der Raum lenkt die Begegnung. Kunsthistoriker vergleichen diese Bilder mit anderen buddhistischen Werken und mit Texten, um ihre Themen und Zusammenhänge zu verstehen. Ein Gesicht, ein Kleidungsstück oder die Anordnung einer Szene kann zu einem Hinweis auf Beziehungen werden, die sich über diese bestimmte Klippe hinaus erstrecken.",
+    "source_sha256": "651e4eb29ac1b8bab50bd3e726a0536a75cf1f768feccbeb0838cefc30c47350",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ed9941d728e17387c8cde0817dda7cd9bd23d17301c872f783a5ca7abb5ee6aa",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine pausing at an entrance while your eyes adjust.",
+        "mt_input": "Imagine pausing at an entrance while your eyes adjust.",
+        "translation": "Stellen Sie sich vor, Sie halten an einem Eingang an, während sich Ihre Augen anpassen."
+      },
+      {
+        "source": "A border emerges first, then a figure, then the relationship between neighboring scenes.",
+        "mt_input": "A border emerges first, then a figure, then the relationship between neighboring scenes.",
+        "translation": "Zuerst entsteht eine Grenze, dann eine Figur, dann die Beziehung zwischen benachbarten Szenen."
+      },
+      {
+        "source": "You move your head rather than the painting.",
+        "mt_input": "You move your head rather than the painting.",
+        "translation": "Du bewegst deinen Kopf und nicht das Gemälde."
+      },
+      {
+        "source": "The room directs the encounter.",
+        "mt_input": "The room directs the encounter.",
+        "translation": "Der Raum lenkt die Begegnung."
+      },
+      {
+        "source": "Art historians compare these images with other Buddhist works and with texts to understand their subjects and connections.",
+        "mt_input": "Art historians compare these images with other Buddhist works and with texts to understand their subjects and connections.",
+        "translation": "Kunsthistoriker vergleichen diese Bilder mit anderen buddhistischen Werken und mit Texten, um ihre Themen und Zusammenhänge zu verstehen."
+      },
+      {
+        "source": "A face, a garment, or the arrangement of a scene can become a clue to relationships extending beyond this particular cliff.",
+        "mt_input": "A face, a garment, or the arrangement of a scene can become a clue to relationships extending beyond this particular cliff.",
+        "translation": "Ein Gesicht, ein Kleidungsstück oder die Anordnung einer Szene kann zu einem Hinweis auf Beziehungen werden, die sich über diese bestimmte Klippe hinaus erstrecken."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Beachte die Kante, an der die Farbe dem beschädigten Putz oder der kahlen Oberfläche weichen muss. Ein lebhafter überlebender Fleck bedeutet nicht, dass das gesamte Bild unverändert geblieben ist. Eine Höhle hat immer noch einen Eingang, eine Decke und Kontakt mit der Außenwelt. Stellen Sie sich vor, dass sich Licht über eine abplatzende Kante bewegt, ohne dass jemand sie berührt. Das Material, das das Bild trägt, ist Teil der Geschichte. Die Erhaltung eines Bildes erfordert, dass das Material an Ort und Stelle bleibt und nicht nur daran erinnert wird, was das Bild einst zeigte. Achte auf die Grenze zwischen einer vollständigen Linie und einem fehlenden Fleck. Ein winziger Verlust kann die Verbindung unterbrechen, die einst die ganze Szene lesbar machte.",
+    "source_sha256": "0f21ff9c0454c0b99fcd00696113a3fe754bb4d6a367b058e00e107a237612cf",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "22b90f61d15808cfdb6a0180fe2178eb522db84984bab1580fb9becdcca56a05",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+        "mt_input": "Notice the edge where paint gives way to damaged plaster or bare surface.",
+        "translation": "Beachte die Kante, an der die Farbe dem beschädigten Putz oder der kahlen Oberfläche weichen muss."
+      },
+      {
+        "source": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+        "mt_input": "A vivid surviving patch does not mean the whole image has remained unchanged.",
+        "translation": "Ein lebhafter überlebender Fleck bedeutet nicht, dass das gesamte Bild unverändert geblieben ist."
+      },
+      {
+        "source": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+        "mt_input": "A cave still has an entrance, a ceiling, and contact with the world outside.",
+        "translation": "Eine Höhle hat immer noch einen Eingang, eine Decke und Kontakt mit der Außenwelt."
+      },
+      {
+        "source": "Imagine light moving across a flaking edge without anyone touching it.",
+        "mt_input": "Imagine light moving across a flaking edge without anyone touching it.",
+        "translation": "Stellen Sie sich vor, dass sich Licht über eine abplatzende Kante bewegt, ohne dass jemand sie berührt."
+      },
+      {
+        "source": "The material carrying the picture is part of the story.",
+        "mt_input": "The material carrying the picture is part of the story.",
+        "translation": "Das Material, das das Bild trägt, ist Teil der Geschichte."
+      },
+      {
+        "source": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+        "mt_input": "Preserving an image requires keeping that material in place, not merely remembering what the picture once showed.",
+        "translation": "Die Erhaltung eines Bildes erfordert, dass das Material an Ort und Stelle bleibt und nicht nur daran erinnert wird, was das Bild einst zeigte."
+      },
+      {
+        "source": "Watch the boundary between a complete line and a missing patch.",
+        "mt_input": "Watch the boundary between a complete line and a missing patch.",
+        "translation": "Achte auf die Grenze zwischen einer vollständigen Linie und einem fehlenden Fleck."
+      },
+      {
+        "source": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+        "mt_input": "A tiny loss can interrupt the connection that once made the whole scene readable.",
+        "translation": "Ein winziger Verlust kann die Verbindung unterbrechen, die einst die ganze Szene lesbar machte."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Die Datierungen und Sponsoren einzelner Gemälde bedürfen spezifischer Beweise; ein schöner Stil identifiziert keine bestimmte Prinzessin oder beweist, dass jede Höhle zu einem Jahrhundert gehört. Dies sind buddhistische Denkmäler innerhalb einer längeren regionalen Geschichte. Ihr Überleben ist bemerkenswert genug ohne Farbe, die angeblich nie verblasst. Doch der nächste Berg zieht die Menschen durch ein anderes Bild. Dort ist die wichtige Form schon von weitem sichtbar, und die Reise endet nicht oben.",
+    "source_sha256": "2c91448222e193d233b930e86a2cf195e6e6e46c73648e5c42d8d44161872a5e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d65acab23b5b625a1c8f74810a04fb133a121286bac202baf6c4ebf9e50e2e8f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+        "mt_input": "The dates and patronage of individual paintings need specific evidence; a beautiful style does not identify a particular princess or prove that every cave belongs to one century.",
+        "translation": "Die Datierungen und Sponsoren einzelner Gemälde bedürfen spezifischer Beweise; ein schöner Stil identifiziert keine bestimmte Prinzessin oder beweist, dass jede Höhle zu einem Jahrhundert gehört."
+      },
+      {
+        "source": "These are Buddhist monuments within a longer regional history.",
+        "mt_input": "These are Buddhist monuments within a longer regional history.",
+        "translation": "Dies sind buddhistische Denkmäler innerhalb einer längeren regionalen Geschichte."
+      },
+      {
+        "source": "Their survival is remarkable enough without paint that supposedly never fades.",
+        "mt_input": "Their survival is remarkable enough without paint that supposedly never fades.",
+        "translation": "Ihr Überleben ist bemerkenswert genug ohne Farbe, die angeblich nie verblasst."
+      },
+      {
+        "source": "Yet the next mountain draws people through a different kind of image.",
+        "mt_input": "Yet the next mountain draws people through a different kind of image.",
+        "translation": "Doch der nächste Berg zieht die Menschen durch ein anderes Bild."
+      },
+      {
+        "source": "There, the important shape is visible from far away, and the journey does not end at the top.",
+        "mt_input": "There, the important shape is visible from far away, and the journey does not end at the top.",
+        "translation": "Dort ist die wichtige Form schon von weitem sichtbar, und die Reise endet nicht oben."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "Der Berg Kailash erhebt sich über der westlichen tibetischen Landschaft mit einem scharf erkennbaren Profil. Für hinduistische, buddhistische, jainistische und bonistische Traditionen hat es eine tiefe religiöse Bedeutung. Besucher fragen oft, wer zuerst den Gipfel erreicht hat. Aber die aufschlussreichere Bewegung findet um sie herum statt. Die Pilger folgen einem Kreislauf, der allgemein als etwa zweiundfünfzig Kilometer beschrieben wird. Der Berg wird zum Mittelpunkt einer Route, deren Bedeutung nicht daran gemessen wird, ob man den höchsten Punkt erreicht.",
+    "source_sha256": "f307666c765b8e31abdbcd6668c85db1992f87008874df73f860bf0f8d44f2b0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d3b22c08f0a180fe18dfe869a98c5671bf3cedbbe5b6c9798b226d32cdc9e4b9",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+        "mt_input": "Mount Kailash rises above the western Tibetan landscape with a sharply recognizable profile.",
+        "translation": "Der Berg Kailash erhebt sich über der westlichen tibetischen Landschaft mit einem scharf erkennbaren Profil."
+      },
+      {
+        "source": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+        "mt_input": "For Hindu, Buddhist, Jain, and Bon traditions, it carries profound religious significance.",
+        "translation": "Für hinduistische, buddhistische, jainistische und bonistische Traditionen hat es eine tiefe religiöse Bedeutung."
+      },
+      {
+        "source": "Visitors often ask who reached the summit first.",
+        "mt_input": "Visitors often ask who reached the summit first.",
+        "translation": "Besucher fragen oft, wer zuerst den Gipfel erreicht hat."
+      },
+      {
+        "source": "But the more revealing movement takes place around it.",
+        "mt_input": "But the more revealing movement takes place around it.",
+        "translation": "Aber die aufschlussreichere Bewegung findet um sie herum statt."
+      },
+      {
+        "source": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+        "mt_input": "Pilgrims follow a circuit, commonly described as about fifty two kilometers.",
+        "translation": "Die Pilger folgen einem Kreislauf, der allgemein als etwa zweiundfünfzig Kilometer beschrieben wird."
+      },
+      {
+        "source": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+        "mt_input": "The mountain becomes the center of a route whose meaning is not measured by gaining the highest point.",
+        "translation": "Der Berg wird zum Mittelpunkt einer Route, deren Bedeutung nicht daran gemessen wird, ob man den höchsten Punkt erreicht."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Stellen Sie sich vor, Sie gehen diese Runde mit dem Gipfel, der erscheint, verschwindet und wieder hinter den Falten des Geländes erscheint. Ein Berg von einer Straße aus gesehen ist eine Ansicht. Ein Berg, dem man auf einer anspruchsvollen Reise begegnet, wird zu einer Abfolge von Blicken und körperlicher Anstrengung. Jede Runde ändert deine Position um etwas, das zentral bleibt. Für die Teilnehmer gehört die Route zur lebendigen religiösen Praxis. Außerhalb dieser Praxis können wir immer noch verstehen, warum ein Gipfelfoto viel von der Erfahrung verpassen würde.",
+    "source_sha256": "5692b8ec03d15616679c9ad97815d17b60150f063a129abeabd6742d6b743666",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0d58b93b7962421151ed05b78b5a209998a4f22a947193ac0d126ccfb1ece9ee",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+        "mt_input": "Imagine walking that circuit with the peak appearing, disappearing, and appearing again behind folds of terrain.",
+        "translation": "Stellen Sie sich vor, Sie gehen diese Runde mit dem Gipfel, der erscheint, verschwindet und wieder hinter den Falten des Geländes erscheint."
+      },
+      {
+        "source": "A mountain seen from a road is one view.",
+        "mt_input": "A mountain seen from a road is one view.",
+        "translation": "Ein Berg von einer Straße aus gesehen ist eine Ansicht."
+      },
+      {
+        "source": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+        "mt_input": "A mountain encountered over a demanding journey becomes a sequence of views and bodily effort.",
+        "translation": "Ein Berg, dem man auf einer anspruchsvollen Reise begegnet, wird zu einer Abfolge von Blicken und körperlicher Anstrengung."
+      },
+      {
+        "source": "Each turn changes your position around something that remains central.",
+        "mt_input": "Each turn changes your position around something that remains central.",
+        "translation": "Jede Runde ändert deine Position um etwas, das zentral bleibt."
+      },
+      {
+        "source": "For participants, the route belongs to living religious practice.",
+        "mt_input": "For participants, the route belongs to living religious practice.",
+        "translation": "Für die Teilnehmer gehört die Route zur lebendigen religiösen Praxis."
+      },
+      {
+        "source": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+        "mt_input": "From outside that practice, we can still understand why a summit photograph would miss much of the experience.",
+        "translation": "Außerhalb dieser Praxis können wir immer noch verstehen, warum ein Gipfelfoto viel von der Erfahrung verpassen würde."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Vergrößern Sie nun die Karte. Die größere Kailash- und Manasarovar-Region ist mit Quellwassern verbunden, die große asiatische Flusssysteme wie den Indus, den Sutlej, den Karnali und den Yarlung Tsangpo speisen. Dies sind getrennte Entwässerungsgebiete. Vier große Flüsse fließen nicht aus vier identischen Ausläufern auf dem Gipfel. Stellen Sie sich kleine Bäche vor, die auf verschiedenen Seiten einer weiten Hochlandregion beginnen und dann weit darüber hinaus Wasser sammeln. Die religiöse Geographie des Berges und die physische Geographie der Region treffen aufeinander, ohne zur selben Karte zu werden.",
+    "source_sha256": "dc6e56e96f8bb719b0ce8d9eaef03f94c77c7bd7cee321f62f70ce1c17f98de2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "5f71995f327a51bf7c676a8abf8eb0adad78b9e690d3a1d2e9250bbe40bde2bc",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now widen the map.",
+        "mt_input": "Now widen the map.",
+        "translation": "Vergrößern Sie nun die Karte."
+      },
+      {
+        "source": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+        "mt_input": "The greater Kailash and Manasarovar region is associated with headwaters feeding major Asian river systems, including the Indus, Sutlej, Karnali, and Yarlung Tsangpo.",
+        "translation": "Die größere Kailash- und Manasarovar-Region ist mit Quellwassern verbunden, die große asiatische Flusssysteme wie den Indus, den Sutlej, den Karnali und den Yarlung Tsangpo speisen."
+      },
+      {
+        "source": "These are separate drainage areas.",
+        "mt_input": "These are separate drainage areas.",
+        "translation": "Dies sind getrennte Entwässerungsgebiete."
+      },
+      {
+        "source": "Four great rivers do not pour from four identical outlets on the summit.",
+        "mt_input": "Four great rivers do not pour from four identical outlets on the summit.",
+        "translation": "Vier große Flüsse fließen nicht aus vier identischen Ausläufern auf dem Gipfel."
+      },
+      {
+        "source": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+        "mt_input": "Imagine small streams beginning on different sides of a broad highland region, then gathering water far beyond it.",
+        "translation": "Stellen Sie sich kleine Bäche vor, die auf verschiedenen Seiten einer weiten Hochlandregion beginnen und dann weit darüber hinaus Wasser sammeln."
+      },
+      {
+        "source": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+        "mt_input": "The mountain's religious geography and the region's physical geography meet without becoming the same map.",
+        "translation": "Die religiöse Geographie des Berges und die physische Geographie der Region treffen aufeinander, ohne zur selben Karte zu werden."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Der Kailash hat keine allgemein anerkannte, dokumentierte moderne Gipfelbesteigung, und das Besteigen ist aus Respekt vor seinem heiligen Status verboten. Das macht ihn nicht zum einzigen unbestiegenen Berg der Welt, noch zu seinem Umrissnachweis der Konstruktion. Religiöse Traditionen verdienen es, als Traditionen beschrieben zu werden, nicht in geologische Messungen umgewandelt. Die interessantere Grenze liegt woanders: Ein Ort kann durch die Wallfahrt tief bekannt sein, während er in einer anderen historischen Frage ungewiss bleibt. Wo war der Sitz eines älteren westlichen Königreichs?",
+    "source_sha256": "31edff584f8166a5caa6ee9e7ceaf7c618d8937e20fbc979b54d2f503ce017e5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "bd3b949dc48c4d62f1006d978dcd9f46228ad040cfdcf238588ee5bb397f0f0d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+        "mt_input": "Kailash has no generally recognized documented modern summit ascent, and climbing is prohibited out of respect for its sacred status.",
+        "translation": "Der Kailash hat keine allgemein anerkannte, dokumentierte moderne Gipfelbesteigung, und das Besteigen ist aus Respekt vor seinem heiligen Status verboten."
+      },
+      {
+        "source": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+        "mt_input": "That does not make it the world's only unclimbed mountain, or its outline proof of construction.",
+        "translation": "Das macht ihn nicht zum einzigen unbestiegenen Berg der Welt, noch zu seinem Umrissnachweis der Konstruktion."
+      },
+      {
+        "source": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+        "mt_input": "Religious traditions deserve to be described as traditions, not converted into geological measurements.",
+        "translation": "Religiöse Traditionen verdienen es, als Traditionen beschrieben zu werden, nicht in geologische Messungen umgewandelt."
+      },
+      {
+        "source": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+        "mt_input": "The more interesting boundary lies elsewhere: a place can be deeply known through pilgrimage while remaining uncertain in another historical question.",
+        "translation": "Die interessantere Grenze liegt woanders: Ein Ort kann durch die Wallfahrt tief bekannt sein, während er in einer anderen historischen Frage ungewiss bleibt."
+      },
+      {
+        "source": "Where was the seat of an older western kingdom?",
+        "mt_input": "Where was the seat of an older western kingdom?",
+        "translation": "Wo war der Sitz eines älteren westlichen Königreichs?"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Der Name Khyunglung führt uns in die frühe Geschichte des westlichen Tibets und des Königreichs Zhangzhung. Hier müssen Ruinen, spätere Überlieferungen und frühe schriftliche Referenzen in ein und dieselbe Konversation gebracht werden. Die attraktive Version ist einfach: Zeigen Sie auf eine Klippe, nennen Sie sie eine verlorene Hauptstadt und lassen Sie die leeren Räume den Rest erklären. Die Beweise fordern eine anspruchsvollere Reise. Welchen Standort identifiziert der alte Name eigentlich?",
+    "source_sha256": "7cbbfff32e572821298e31810463b117d5aa6f96b0287f303af3b3887c7d0e5e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "00448d1c1cfb3bdaffeb6f6699165c12123af3e6e2a0eb1c9a14299557bba590",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+        "mt_input": "The name Khyunglung leads us toward the early history of western Tibet and the kingdom known as Zhangzhung.",
+        "translation": "Der Name Khyunglung führt uns in die frühe Geschichte des westlichen Tibets und des Königreichs Zhangzhung."
+      },
+      {
+        "source": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+        "mt_input": "Here, ruins, later traditions, and early written references have to be brought into the same conversation.",
+        "translation": "Hier müssen Ruinen, spätere Überlieferungen und frühe schriftliche Referenzen in ein und dieselbe Konversation gebracht werden."
+      },
+      {
+        "source": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+        "mt_input": "The attractive version is simple: point to one cliff, call it a lost capital, and let the empty rooms explain the rest.",
+        "translation": "Die attraktive Version ist einfach: Zeigen Sie auf eine Klippe, nennen Sie sie eine verlorene Hauptstadt und lassen Sie die leeren Räume den Rest erklären."
+      },
+      {
+        "source": "The evidence asks for a more demanding journey.",
+        "mt_input": "The evidence asks for a more demanding journey.",
+        "translation": "Die Beweise fordern eine anspruchsvollere Reise."
+      },
+      {
+        "source": "Which site does the old name actually identify?",
+        "mt_input": "Which site does the old name actually identify?",
+        "translation": "Welchen Standort identifiziert der alte Name eigentlich?"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Forscher haben mehr als einen Kandidaten in der oberen Sutlej-Region in Betracht gezogen, darunter Ruinen in der Nähe des Dorfes Khyunglung und die Stätte von Khardong weiter flussaufwärts. Frühe Dokumente belegen die Bedeutung einer westlichen tibetischen Macht, liefern aber keinen einfachen modernen Ortsnadel für ihren politischen Sitz. Stellen Sie sich zwei Orte auf einer Landschaft vor, anstatt zwei Beschriftungen auf einer fertigen Karte. Jeder muss durch seine Gebäude, Ablagerungen, Chronologie und Beziehung zu den umliegenden Routen untersucht werden.",
+    "source_sha256": "22b4c330d33854ca52aee0ed991acf3d4a86d4295bdb2a03ba99ee2977e13dea",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "36b4653e15797739b802adc4c53e453b4f8a9bd70b35db238f181a424fdd8ae8",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+        "mt_input": "Research has considered more than one candidate in the upper Sutlej region, including ruins near Khyunglung village and the site of Khardong farther upriver.",
+        "translation": "Forscher haben mehr als einen Kandidaten in der oberen Sutlej-Region in Betracht gezogen, darunter Ruinen in der Nähe des Dorfes Khyunglung und die Stätte von Khardong weiter flussaufwärts."
+      },
+      {
+        "source": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+        "mt_input": "Early documents establish the importance of a western Tibetan power, but do not supply a straightforward modern location pin for its political seat.",
+        "translation": "Frühe Dokumente belegen die Bedeutung einer westlichen tibetischen Macht, liefern aber keinen einfachen modernen Ortsnadel für ihren politischen Sitz."
+      },
+      {
+        "source": "Picture two places on a landscape rather than two labels on a finished map.",
+        "mt_input": "Picture two places on a landscape rather than two labels on a finished map.",
+        "translation": "Stellen Sie sich zwei Orte auf einer Landschaft vor, anstatt zwei Beschriftungen auf einer fertigen Karte."
+      },
+      {
+        "source": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+        "mt_input": "Each must be examined through its buildings, deposits, chronology, and relationship to the surrounding routes.",
+        "translation": "Jeder muss durch seine Gebäude, Ablagerungen, Chronologie und Beziehung zu den umliegenden Routen untersucht werden."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Stellen Sie sich vor, Sie gehen am Fuße einer zerstörten Mauer entlang. Die Umrisse zeigen, dass hier etwas stand. Die Position kann darauf hindeuten, wie es sich auf einen Pfad, einen Hang oder eine andere Struktur bezieht. Aber die Identität seiner Bewohner muss aus einer längeren Beweiskette stammen. Ein Sample muss zu einem aussagekräftigen Kontext gehören. Ein Gegenstand muss dort erfasst werden, wo er gefunden wurde. Der stärkste Hinweis kann klein genug sein, um in einer dramatischen Luftaufnahme zu verschwinden. Schaut nun von der entgegengesetzten Seite entlang der Wand zurück. Die markante Kontur bleibt, aber ihr Verhältnis zum Boden verändert sich. In dieser Beziehung kann eine Abfolge von Bau und Nutzung entstehen.",
+    "source_sha256": "fab6a537bcbc750e944e9861009bf44cec4a4dccfdb5b79b037b9a7343347edc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "67b12b247f03cfac86a65ade6abe475cf9cdcc28278f5fb129eba029f48b455a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine walking along the base of a ruined wall.",
+        "mt_input": "Imagine walking along the base of a ruined wall.",
+        "translation": "Stellen Sie sich vor, Sie gehen am Fuße einer zerstörten Mauer entlang."
+      },
+      {
+        "source": "The outline tells you that something stood here.",
+        "mt_input": "The outline tells you that something stood here.",
+        "translation": "Die Umrisse zeigen, dass hier etwas stand."
+      },
+      {
+        "source": "The position may suggest how it related to a path, a slope, or another structure.",
+        "mt_input": "The position may suggest how it related to a path, a slope, or another structure.",
+        "translation": "Die Position kann darauf hindeuten, wie es sich auf einen Pfad, einen Hang oder eine andere Struktur bezieht."
+      },
+      {
+        "source": "But the identity of its occupants has to come from a longer chain of evidence.",
+        "mt_input": "But the identity of its occupants has to come from a longer chain of evidence.",
+        "translation": "Aber die Identität seiner Bewohner muss aus einer längeren Beweiskette stammen."
+      },
+      {
+        "source": "A sample must belong to a meaningful context.",
+        "mt_input": "A sample must belong to a meaningful context.",
+        "translation": "Ein Sample muss zu einem aussagekräftigen Kontext gehören."
+      },
+      {
+        "source": "An object must be recorded where it was found.",
+        "mt_input": "An object must be recorded where it was found.",
+        "translation": "Ein Gegenstand muss dort erfasst werden, wo er gefunden wurde."
+      },
+      {
+        "source": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+        "mt_input": "The strongest clue may be small enough to disappear in a dramatic aerial shot.",
+        "translation": "Der stärkste Hinweis kann klein genug sein, um in einer dramatischen Luftaufnahme zu verschwinden."
+      },
+      {
+        "source": "Now look back along the wall from the opposite direction.",
+        "mt_input": "Now look back along the wall from the opposite direction.",
+        "translation": "Schaut nun von der entgegengesetzten Seite entlang der Wand zurück."
+      },
+      {
+        "source": "The striking outline remains, but its relationship to the ground changes.",
+        "mt_input": "The striking outline remains, but its relationship to the ground changes.",
+        "translation": "Die markante Kontur bleibt, aber ihr Verhältnis zum Boden verändert sich."
+      },
+      {
+        "source": "That relationship is where a sequence of building and use can begin to emerge.",
+        "mt_input": "That relationship is where a sequence of building and use can begin to emerge.",
+        "translation": "In dieser Beziehung kann eine Abfolge von Bau und Nutzung entstehen."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Assoziationen mit der Zhangzhung- und Bon-Geschichte verwandeln nicht jede nahegelegene Höhle in einen königlichen Palast oder geben allen Überresten das gleiche Alter. Die Hauptstadtfrage bleibt ein Problem der Identifizierung, kein Beweis dafür, dass ein ganzes Volk keine Geschichte hatte. Lassen Sie die konkurrierenden Standorte sichtbar bleiben. Die nächste Landschaft stellt ein weiteres Identifizierungsproblem dar, diesmal bei hellem Tageslicht. Vom Pass aus sieht ein See türkis aus. Was kann uns diese Farbe eigentlich über sein Wasser sagen?",
+    "source_sha256": "ff156d2b615c55b7c936f8705de406080178a44982435b357281ffcd7b637d34",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0b0d21bb7cdf1ff32a732f593f7c12e80e6a3a828b513fb5b23305d396860695",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+        "mt_input": "Associations with Zhangzhung and Bon history do not turn every nearby cave into a royal palace, or give all remains the same age.",
+        "translation": "Assoziationen mit der Zhangzhung- und Bon-Geschichte verwandeln nicht jede nahegelegene Höhle in einen königlichen Palast oder geben allen Überresten das gleiche Alter."
+      },
+      {
+        "source": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+        "mt_input": "The capital question remains a problem of identification, not evidence that an entire people lacked a history.",
+        "translation": "Die Hauptstadtfrage bleibt ein Problem der Identifizierung, kein Beweis dafür, dass ein ganzes Volk keine Geschichte hatte."
+      },
+      {
+        "source": "Let the competing locations stay visible.",
+        "mt_input": "Let the competing locations stay visible.",
+        "translation": "Lassen Sie die konkurrierenden Standorte sichtbar bleiben."
+      },
+      {
+        "source": "The next landscape poses another identification problem, this time in bright daylight.",
+        "mt_input": "The next landscape poses another identification problem, this time in bright daylight.",
+        "translation": "Die nächste Landschaft stellt ein weiteres Identifizierungsproblem dar, diesmal bei hellem Tageslicht."
+      },
+      {
+        "source": "A lake looks turquoise from the pass.",
+        "mt_input": "A lake looks turquoise from the pass.",
+        "translation": "Vom Pass aus sieht ein See türkis aus."
+      },
+      {
+        "source": "What can that colour actually tell us about its water?",
+        "mt_input": "What can that colour actually tell us about its water?",
+        "translation": "Was kann uns diese Farbe eigentlich über sein Wasser sagen?"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Yamdrok breitet sich zwischen hohen Hängen in verzweigten Armen und Buchten aus. Von oben erscheint ein Streifen helltürkis, während sich ein anderer unter Wolken verdunkelt. Das sich verändernde Bild ist unwiderstehlich. Aber Farbe ist eine Ansicht der Oberfläche unter bestimmten Bedingungen, keine vollständige Analyse des Wassers. Stellen Sie sich vor, Sie steigen vom Pass in Richtung Ufer ab. Was wie eine einzige leuchtende Form aussah, wird zu einer Wasserlinie, einem Strand, einem Bach, der in eine Bucht mündet, und Bergen, die ein Einzugsgebiet umschließen.",
+    "source_sha256": "0e5be8cbca3c954d61ab082c7bca4a6b153498a9223e73fa83de5505f90e9163",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f99fb61098fc6874fde9ba487ed4a26bc1bfa1b88c7a5733b88f6f43ed9440e5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Yamdrok spreads between high slopes in branching arms and bays.",
+        "mt_input": "Yamdrok spreads between high slopes in branching arms and bays.",
+        "translation": "Yamdrok breitet sich zwischen hohen Hängen in verzweigten Armen und Buchten aus."
+      },
+      {
+        "source": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+        "mt_input": "From above, one reach appears bright turquoise while another darkens beneath cloud.",
+        "translation": "Von oben erscheint ein Streifen helltürkis, während sich ein anderer unter Wolken verdunkelt."
+      },
+      {
+        "source": "The changing image is irresistible.",
+        "mt_input": "The changing image is irresistible.",
+        "translation": "Das sich verändernde Bild ist unwiderstehlich."
+      },
+      {
+        "source": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+        "mt_input": "But colour is a view of the surface under particular conditions, not a complete analysis of the water.",
+        "translation": "Aber Farbe ist eine Ansicht der Oberfläche unter bestimmten Bedingungen, keine vollständige Analyse des Wassers."
+      },
+      {
+        "source": "Imagine descending from the pass toward the shore.",
+        "mt_input": "Imagine descending from the pass toward the shore.",
+        "translation": "Stellen Sie sich vor, Sie steigen vom Pass in Richtung Ufer ab."
+      },
+      {
+        "source": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+        "mt_input": "What looked like a single luminous shape becomes a waterline, a beach, a stream entering a bay, and mountains enclosing a catchment.",
+        "translation": "Was wie eine einzige leuchtende Form aussah, wird zu einer Wasserlinie, einem Strand, einem Bach, der in eine Bucht mündet, und Bergen, die ein Einzugsgebiet umschließen."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Yamdrok wird als geschlossenes Binnenseesystem untersucht. Wasser kann durch Niederschlag und Abfluss ankommen, während Verdunstung Wasser zurück in die Atmosphäre trägt. Ein See braucht keinen sichtbaren Fluss, der herausfließt, um Wasser zu verlieren. Stellen Sie sich die Oberfläche an einem gewöhnlichen Tag vor: Es öffnet sich kein riesiger Abfluss, doch der Austausch setzt sich über die gesamte exponierte Fläche fort. Im Laufe der Zeit verändert das Gleichgewicht zwischen Inputs, Verlusten und Speichern die Position der Küstenlinie. Die ruhige Oberfläche ist Teil eines aktiven Systems.",
+    "source_sha256": "5da9a77c0946380ed52c5ba9535f8bff533abdba6a05da9bc7ae1617fb3572bf",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "94b11f7e95e0bab6b0481fa4d8a05151c244882d6897a656ac950a80ba18b024",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Yamdrok is studied as a closed inland lake system.",
+        "mt_input": "Yamdrok is studied as a closed inland lake system.",
+        "translation": "Yamdrok wird als geschlossenes Binnenseesystem untersucht."
+      },
+      {
+        "source": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+        "mt_input": "Water can arrive through precipitation and runoff, while evaporation carries water back into the atmosphere.",
+        "translation": "Wasser kann durch Niederschlag und Abfluss ankommen, während Verdunstung Wasser zurück in die Atmosphäre trägt."
+      },
+      {
+        "source": "A lake does not need a visible river flowing out to lose water.",
+        "mt_input": "A lake does not need a visible river flowing out to lose water.",
+        "translation": "Ein See braucht keinen sichtbaren Fluss, der herausfließt, um Wasser zu verlieren."
+      },
+      {
+        "source": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+        "mt_input": "Picture the surface on an ordinary day: no enormous drain opens, yet exchange continues across the entire exposed area.",
+        "translation": "Stellen Sie sich die Oberfläche an einem gewöhnlichen Tag vor: Es öffnet sich kein riesiger Abfluss, doch der Austausch setzt sich über die gesamte exponierte Fläche fort."
+      },
+      {
+        "source": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+        "mt_input": "Over time, the balance between inputs, losses, and storage changes the position of the shoreline.",
+        "translation": "Im Laufe der Zeit verändert das Gleichgewicht zwischen Inputs, Verlusten und Speichern die Position der Küstenlinie."
+      },
+      {
+        "source": "The quiet surface is part of an active system.",
+        "mt_input": "The quiet surface is part of an active system.",
+        "translation": "Die ruhige Oberfläche ist Teil eines aktiven Systems."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Folgen Sie nun, was das Wasser hinterlässt. Gelöstes Material kommt aus den umliegenden Gesteinen und Bächen, Verdunstung und mineralische Prozesse beeinflussen die Chemie des Sees. Forscher haben Wasserproben genommen und Seen in diesem Becken verglichen. Sie haben auch Beobachtungen und Satellitenaufzeichnungen verwendet, um sich verändernde Flächen und Ebenen zu untersuchen. Stellen Sie sich vor, Sie vergleichen die gleiche Bucht in Bildern, die im Abstand von Jahren aufgenommen wurden. Eine Uferverlagerung wird zu einer Frage über das gesamte Einzugsgebiet, nicht nur über die Farbe, die zuerst ins Auge fiel.",
+    "source_sha256": "059089cf70023c0b032b23014074429d9b46677b2b49de587a31f704c4041b4f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "197ba665331cd11ece5476d6c087f90389839f50bea747bc329ae518afebac13",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now follow what water leaves behind.",
+        "mt_input": "Now follow what water leaves behind.",
+        "translation": "Folgen Sie nun, was das Wasser hinterlässt."
+      },
+      {
+        "source": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+        "mt_input": "Dissolved material arrives from the surrounding rocks and streams; evaporation and mineral processes affect the lake's chemistry.",
+        "translation": "Gelöstes Material kommt aus den umliegenden Gesteinen und Bächen, Verdunstung und mineralische Prozesse beeinflussen die Chemie des Sees."
+      },
+      {
+        "source": "Researchers have sampled waters and compared lakes across this basin.",
+        "mt_input": "Researchers have sampled waters and compared lakes across this basin.",
+        "translation": "Forscher haben Wasserproben genommen und Seen in diesem Becken verglichen."
+      },
+      {
+        "source": "They have also used observations and satellite records to investigate changing area and level.",
+        "mt_input": "They have also used observations and satellite records to investigate changing area and level.",
+        "translation": "Sie haben auch Beobachtungen und Satellitenaufzeichnungen verwendet, um sich verändernde Flächen und Ebenen zu untersuchen."
+      },
+      {
+        "source": "Imagine comparing the same bay in images taken years apart.",
+        "mt_input": "Imagine comparing the same bay in images taken years apart.",
+        "translation": "Stellen Sie sich vor, Sie vergleichen die gleiche Bucht in Bildern, die im Abstand von Jahren aufgenommen wurden."
+      },
+      {
+        "source": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+        "mt_input": "A shoreline shift becomes a question about the whole catchment, not merely the colour that first caught your eye.",
+        "translation": "Eine Uferverlagerung wird zu einer Frage über das gesamte Einzugsgebiet, nicht nur über die Farbe, die zuerst ins Auge fiel."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Unterschiedliche Studien und Zeiträume geben unterschiedliche Einschätzungen der Rolle von Wetter, Klima, Schmelzwasser und Wasserkraftbetrieb. Deshalb kann ein blauer See kein verstecktes Netz von Spültunneln beweisen. Ein solches Netzwerk würde eigene Beweise benötigen. Yamdroks kulturelle Bedeutung verdient auch einen Platz neben seiner physischen Geschichte. Aber jetzt verlassen wir Tibet für das benachbarte Nepal, wo eine weitere freiliegende Klippe einen ebenso irreführenden ersten Eindruck hinterlässt: Türen, die unerreichbar zu sein scheinen.",
+    "source_sha256": "f83b69c9bc5b024c3e8b09553ee0b72ecc301dde6c1185179e8478661d588436",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c358e8d1a5ced4a10094a3060c9e77d7d70c163c43f636752a4f22059563e7a5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+        "mt_input": "Different studies and time periods give different assessments of the roles of weather, climate, meltwater, and hydropower operations.",
+        "translation": "Unterschiedliche Studien und Zeiträume geben unterschiedliche Einschätzungen der Rolle von Wetter, Klima, Schmelzwasser und Wasserkraftbetrieb."
+      },
+      {
+        "source": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+        "mt_input": "That is why a blue lake cannot prove a hidden network of flushing tunnels.",
+        "translation": "Deshalb kann ein blauer See kein verstecktes Netz von Spültunneln beweisen."
+      },
+      {
+        "source": "Such a network would need its own evidence.",
+        "mt_input": "Such a network would need its own evidence.",
+        "translation": "Ein solches Netzwerk würde eigene Beweise benötigen."
+      },
+      {
+        "source": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+        "mt_input": "Yamdrok's cultural significance also deserves a place beside its physical history.",
+        "translation": "Yamdroks kulturelle Bedeutung verdient auch einen Platz neben seiner physischen Geschichte."
+      },
+      {
+        "source": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+        "mt_input": "But now we leave Tibet for neighboring Nepal, where another exposed cliff holds an equally misleading first impression: doors that seem impossible to reach.",
+        "translation": "Aber jetzt verlassen wir Tibet für das benachbarte Nepal, wo eine weitere freiliegende Klippe einen ebenso irreführenden ersten Eindruck hinterlässt: Türen, die unerreichbar zu sein scheinen."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "In Upper Mustang durchbohren Öffnungen hohe Klippenwände über dem Kali Gandaki-Tal. Dieser Teil der Reise findet in Nepal statt, in einer weiteren Himalaya-Landschaft mit historischen Verbindungen. Einige Öffnungen führen zu von Menschenhand geschaffenen Höhlenräumen. Wenn man von unten nach oben schaut, ist die unmittelbare Frage praktisch. Wie ist irgendjemand dorthin gekommen? Ein moderner Kletterer, der an einem Seil absteigt, liefert eine Antwort für heute. Es zeigt uns nicht automatisch die Route, die vor Jahrhunderten verwendet wurde.",
+    "source_sha256": "36e0558b9976bd7ad73e3c90b32d7f7cfd6cfe4dc58e352801277a7d9d49e88e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "f7994de697efec5a0cc967b93d020dc7387ef0dae79dc99855fb1ee4f3c25363",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+        "mt_input": "In Upper Mustang, openings puncture high cliff faces above the Kali Gandaki valley.",
+        "translation": "In Upper Mustang durchbohren Öffnungen hohe Klippenwände über dem Kali Gandaki-Tal."
+      },
+      {
+        "source": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+        "mt_input": "This part of the journey is in Nepal, within a wider Himalayan landscape of historical connections.",
+        "translation": "Dieser Teil der Reise findet in Nepal statt, in einer weiteren Himalaya-Landschaft mit historischen Verbindungen."
+      },
+      {
+        "source": "Some openings lead to human made cave spaces.",
+        "mt_input": "Some openings lead to human made cave spaces.",
+        "translation": "Einige Öffnungen führen zu von Menschenhand geschaffenen Höhlenräumen."
+      },
+      {
+        "source": "Looking up from below, the immediate question is practical.",
+        "mt_input": "Looking up from below, the immediate question is practical.",
+        "translation": "Wenn man von unten nach oben schaut, ist die unmittelbare Frage praktisch."
+      },
+      {
+        "source": "How did anyone get there?",
+        "mt_input": "How did anyone get there?",
+        "translation": "Wie ist irgendjemand dorthin gekommen?"
+      },
+      {
+        "source": "A modern climber descending on a rope provides one answer for today.",
+        "mt_input": "A modern climber descending on a rope provides one answer for today.",
+        "translation": "Ein moderner Kletterer, der an einem Seil absteigt, liefert eine Antwort für heute."
+      },
+      {
+        "source": "It does not automatically show us the route used centuries ago.",
+        "mt_input": "It does not automatically show us the route used centuries ago.",
+        "translation": "Es zeigt uns nicht automatisch die Route, die vor Jahrhunderten verwendet wurde."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Archäologische Arbeiten in Mustang haben Spuren früherer Zugangsmöglichkeiten identifiziert, darunter hölzerne Galerien, Treppen und Strukturen vor Höhlensystemen. Erosion und Einsturz haben die Gesichter der Klippen verändert. Stellen Sie sich vor, einen Zugang zurückzusetzen, der nicht mehr überlebt: eine Kante, eine gestützte Galerie, eine Verbindung zwischen benachbarten Eingängen. Die Tür bleibt im Felsen, während die Route verschwindet. Was wie ein unerreichbarer Raum aussieht, kann stattdessen ein Raum sein, dessen Umgebung sich verändert hat.",
+    "source_sha256": "08a3a905f0878518c7c54c561352a13c5df05dabddd9652247d1ee5ada3f8c90",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "504bcbbb6a2f32e7f66703488e0305ced6afc5e113b71b81654fe98bf46f7a21",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+        "mt_input": "Archaeological work in Mustang has identified traces of former access arrangements, including wooden galleries, stairs, and structures in front of cave systems.",
+        "translation": "Archäologische Arbeiten in Mustang haben Spuren früherer Zugangsmöglichkeiten identifiziert, darunter hölzerne Galerien, Treppen und Strukturen vor Höhlensystemen."
+      },
+      {
+        "source": "Erosion and collapse have changed the faces of the cliffs.",
+        "mt_input": "Erosion and collapse have changed the faces of the cliffs.",
+        "translation": "Erosion und Einsturz haben die Gesichter der Klippen verändert."
+      },
+      {
+        "source": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+        "mt_input": "Imagine putting back an approach that no longer survives: a ledge, a supported gallery, a connection between neighboring entrances.",
+        "translation": "Stellen Sie sich vor, einen Zugang zurückzusetzen, der nicht mehr überlebt: eine Kante, eine gestützte Galerie, eine Verbindung zwischen benachbarten Eingängen."
+      },
+      {
+        "source": "The doorway stays in the rock while the route disappears.",
+        "mt_input": "The doorway stays in the rock while the route disappears.",
+        "translation": "Die Tür bleibt im Felsen, während die Route verschwindet."
+      },
+      {
+        "source": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+        "mt_input": "What looks like a room made unreachable can instead be a room whose surroundings have changed.",
+        "translation": "Was wie ein unerreichbarer Raum aussieht, kann stattdessen ein Raum sein, dessen Umgebung sich verändert hat."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Bild nähert sich einem dieser Orte vor diesem Verlust. Ein Eingang gehört zu einer Bewegungsabfolge zwischen Außen und Innen. Die Leute bringen Dinge herein, tragen Dinge hinaus und kehren zurück. Ein Durchgang, der die Kammern verbindet, verändert, was getan werden kann, ohne auf die freigelegte Fläche zurückzugehen. Dies sind Wege, durch den Zugang zu denken, nicht ein einziger gefundener Plan für alle Mustang-Höhlen. Die Klippe mag die Räume deutlicher erhalten haben als die zerbrechlichen Strukturen, die sie einst miteinander verbanden. Eine dunkle Öffnung zieht das Auge auf sich. Folgen Sie dem leeren Raum außerhalb auch. Was fehlt, mag einst den gesamten Ansatz getragen haben.",
+    "source_sha256": "e2efdaa0261e6c324911f199c98234d7d411d9659f3bad1ece75adc360517ecc",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4d158b693a573d84f440de78c0364577a355d1a19977903119dfdfb9cb82c20b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Picture approaching one of these places before that loss.",
+        "mt_input": "Picture approaching one of these places before that loss.",
+        "translation": "Bild nähert sich einem dieser Orte vor diesem Verlust."
+      },
+      {
+        "source": "An entrance belongs to a sequence of movements between outside and inside.",
+        "mt_input": "An entrance belongs to a sequence of movements between outside and inside.",
+        "translation": "Ein Eingang gehört zu einer Bewegungsabfolge zwischen Außen und Innen."
+      },
+      {
+        "source": "People bring things in, carry things out, and return.",
+        "mt_input": "People bring things in, carry things out, and return.",
+        "translation": "Die Leute bringen Dinge herein, tragen Dinge hinaus und kehren zurück."
+      },
+      {
+        "source": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+        "mt_input": "A passage connecting chambers changes what can be done without going back onto the exposed face.",
+        "translation": "Ein Durchgang, der die Kammern verbindet, verändert, was getan werden kann, ohne auf die freigelegte Fläche zurückzugehen."
+      },
+      {
+        "source": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+        "mt_input": "These are ways to think through access, not a single recovered plan for all Mustang caves.",
+        "translation": "Dies sind Wege, durch den Zugang zu denken, nicht ein einziger gefundener Plan für alle Mustang-Höhlen."
+      },
+      {
+        "source": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+        "mt_input": "The cliff may preserve the rooms more clearly than the fragile structures that once connected them.",
+        "translation": "Die Klippe mag die Räume deutlicher erhalten haben als die zerbrechlichen Strukturen, die sie einst miteinander verbanden."
+      },
+      {
+        "source": "A dark opening attracts your eye.",
+        "mt_input": "A dark opening attracts your eye.",
+        "translation": "Eine dunkle Öffnung zieht das Auge auf sich."
+      },
+      {
+        "source": "Follow the empty space just outside it as well.",
+        "mt_input": "Follow the empty space just outside it as well.",
+        "translation": "Folgen Sie dem leeren Raum außerhalb auch."
+      },
+      {
+        "source": "What is absent may once have carried the entire approach.",
+        "mt_input": "What is absent may once have carried the entire approach.",
+        "translation": "Was fehlt, mag einst den gesamten Ansatz getragen haben."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Die Höhlensysteme wurden nicht alle zu einem bestimmten Zeitpunkt errichtet oder für einen bestimmten Zweck genutzt, und Zugangsnachweise von einer Stelle können nicht unverändert auf jede Öffnung im Tal angewendet werden. Die nützliche Erklärung ist eine sich verändernde Landschaft, die Standort für Standort untersucht wird. Eine verlorene Treppe beantwortet nur die erste Frage. Sobald die Leute eine Kammer erreichten, was taten sie dort? Die Gegenstände im Inneren offenbaren eine Geschichte, die viel weniger einheitlich ist, als die wiederholten dunklen Öffnungen vermuten lassen.",
+    "source_sha256": "7ce3ea7b4d0ac0579faab4f878c8d47e0256a003170905fb75857b9dc21a1495",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "b31ee53330ee37e0a018192af1d3bb2a71c5f3d1aec69fe7c66d3cc057953d0a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+        "mt_input": "The cave systems were not all built at one date or used for one purpose, and access evidence from one site cannot be applied unchanged to every opening in the valley.",
+        "translation": "Die Höhlensysteme wurden nicht alle zu einem bestimmten Zeitpunkt errichtet oder für einen bestimmten Zweck genutzt, und Zugangsnachweise von einer Stelle können nicht unverändert auf jede Öffnung im Tal angewendet werden."
+      },
+      {
+        "source": "The useful explanation is a changing landscape, examined site by site.",
+        "mt_input": "The useful explanation is a changing landscape, examined site by site.",
+        "translation": "Die nützliche Erklärung ist eine sich verändernde Landschaft, die Standort für Standort untersucht wird."
+      },
+      {
+        "source": "A lost staircase answers only the first question.",
+        "mt_input": "A lost staircase answers only the first question.",
+        "translation": "Eine verlorene Treppe beantwortet nur die erste Frage."
+      },
+      {
+        "source": "Once people reached a chamber, what did they do there?",
+        "mt_input": "Once people reached a chamber, what did they do there?",
+        "translation": "Sobald die Leute eine Kammer erreichten, was taten sie dort?"
+      },
+      {
+        "source": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+        "mt_input": "The objects inside reveal a history much less uniform than the repeated dark openings suggest.",
+        "translation": "Die Gegenstände im Inneren offenbaren eine Geschichte, die viel weniger einheitlich ist, als die wiederholten dunklen Öffnungen vermuten lassen."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "Eine kleine Perle kann Orte verbinden, die ein weiter Bergblick auseinander zu halten scheint. Die Forschung in Mustang hat Objekte und Materialien aufgezeichnet, die mit dem regionalen und längerfristigen Austausch verbunden sind, neben Beweisen für unterschiedliche Nutzungen von Höhlen und Grabräumen. Die Region war an Routen durch den Himalaya angeschlossen. Stellen Sie sich vor, Sie halten die Umrisse einer Route in Ihrem Kopf und folgen ihr dann zu einem Höhleneingang. Das Objekt kam durch menschliche Entscheidungen, nicht durch die Bewegung von Bergen.",
+    "source_sha256": "60d5296b687b9307f86573eb2a194f7ee89ddf500f24ee6ccc7641033f3a534b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "5e159916ff55e35320cd95b20427ae4b009f2f72dd7ed0d18cf87512292c69ac",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A small bead can connect places that a wide mountain view seems to keep apart.",
+        "mt_input": "A small bead can connect places that a wide mountain view seems to keep apart.",
+        "translation": "Eine kleine Perle kann Orte verbinden, die ein weiter Bergblick auseinander zu halten scheint."
+      },
+      {
+        "source": "Research in Mustang has recorded objects and materials associated with regional and longer distance exchange, alongside evidence of different uses of caves and burial spaces.",
+        "mt_input": "Research in Mustang has recorded objects and materials associated with regional and longer distance exchange, alongside evidence of different uses of caves and burial spaces.",
+        "translation": "Die Forschung in Mustang hat Objekte und Materialien aufgezeichnet, die mit dem regionalen und längerfristigen Austausch verbunden sind, neben Beweisen für unterschiedliche Nutzungen von Höhlen und Grabräumen."
+      },
+      {
+        "source": "The region was connected to routes through the Himalayas.",
+        "mt_input": "The region was connected to routes through the Himalayas.",
+        "translation": "Die Region war an Routen durch den Himalaya angeschlossen."
+      },
+      {
+        "source": "Imagine holding the outline of a route in your mind, then following it toward a cave entrance.",
+        "mt_input": "Imagine holding the outline of a route in your mind, then following it toward a cave entrance.",
+        "translation": "Stellen Sie sich vor, Sie halten die Umrisse einer Route in Ihrem Kopf und folgen ihr dann zu einem Höhleneingang."
+      },
+      {
+        "source": "The object arrived through human decisions, not through the movement of mountains.",
+        "mt_input": "The object arrived through human decisions, not through the movement of mountains.",
+        "translation": "Das Objekt kam durch menschliche Entscheidungen, nicht durch die Bewegung von Bergen."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Einige Kammern waren mit der Bestattung verbunden. Andere bewahren buddhistische Kunst oder Zeugnisse verschiedener Aktivitäten. Diese Verwendungen gehören zu bestimmten Kontexten und Zeiträumen. Stellen Sie sich eine leere Kammer vor jedem modernen Materialabbau vor. Die Position eines Objekts, die Oberfläche darunter und sein Verhältnis zu anderen Funden können genauso wichtig sein wie das Objekt selbst. Ein schönes isoliertes Objekt lädt zu einer Geschichte ein. Eine aufgezeichnete Gruppe von Funden ermöglicht es, mehrere Teile dieser Geschichte zusammen zu testen.",
+    "source_sha256": "120d7dd31fc4c195fb34c6cc6a47f716bf6b5c72fac406f59fce7e43965c00d5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "79fbde5608df9604765da8aab850b2dd86e8e6d48a0baa61359655a749cae18c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Some chambers were associated with burial.",
+        "mt_input": "Some chambers were associated with burial.",
+        "translation": "Einige Kammern waren mit der Bestattung verbunden."
+      },
+      {
+        "source": "Others preserve Buddhist art or evidence of different activities.",
+        "mt_input": "Others preserve Buddhist art or evidence of different activities.",
+        "translation": "Andere bewahren buddhistische Kunst oder Zeugnisse verschiedener Aktivitäten."
+      },
+      {
+        "source": "Those uses belong to particular contexts and periods.",
+        "mt_input": "Those uses belong to particular contexts and periods.",
+        "translation": "Diese Verwendungen gehören zu bestimmten Kontexten und Zeiträumen."
+      },
+      {
+        "source": "Picture an empty chamber before any modern removal of material.",
+        "mt_input": "Picture an empty chamber before any modern removal of material.",
+        "translation": "Stellen Sie sich eine leere Kammer vor jedem modernen Materialabbau vor."
+      },
+      {
+        "source": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+        "mt_input": "The position of an object, the surface below it, and its relationship to other finds can matter as much as the object itself.",
+        "translation": "Die Position eines Objekts, die Oberfläche darunter und sein Verhältnis zu anderen Funden können genauso wichtig sein wie das Objekt selbst."
+      },
+      {
+        "source": "A beautiful isolated item invites a story.",
+        "mt_input": "A beautiful isolated item invites a story.",
+        "translation": "Ein schönes isoliertes Objekt lädt zu einer Geschichte ein."
+      },
+      {
+        "source": "A recorded group of finds allows several parts of that story to be tested together.",
+        "mt_input": "A recorded group of finds allows several parts of that story to be tested together.",
+        "translation": "Eine aufgezeichnete Gruppe von Funden ermöglicht es, mehrere Teile dieser Geschichte zusammen zu testen."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "In Samdzong wurden Metallobjekte aus Grabbeigaben untersucht, darunter eine goldene Maske, Spiegel und Armbänder. Diese Materialien verwandeln eine entfernte Klippe in einen Ort der qualifizierten Arbeit und sozialen Entscheidungen. Stellen Sie sich den Kontrast zwischen dem trockenen Außenhang und einem sorgfältig vorbereiteten Objekt vor, das für eine Person im Inneren bestimmt ist. Wir brauchen das Begräbnis nicht nachzustellen, um die Anstrengung zu erkennen. Die Evidenz bringt menschliche Beziehungen in eine Landschaft, die allzu leicht als leer und unzugänglich beschrieben wird. Schon eine kleine bearbeitete Fläche kann den Maßstab der Geschichte verändern, von Bergen bis hin zu menschlichen Händen.",
+    "source_sha256": "e44145ea05bc9670009423f8d5c2dde1f07364ca25efc54f079741c6a0bc5633",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a2095f6d8e5e93dbad79927991fa67c9482f70b1a4cd0ea47f4e72ba70ab3341",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+        "mt_input": "At Samdzong, research has examined metal objects from burial contexts, including a gold mask, mirrors, and bracelets.",
+        "translation": "In Samdzong wurden Metallobjekte aus Grabbeigaben untersucht, darunter eine goldene Maske, Spiegel und Armbänder."
+      },
+      {
+        "source": "These materials turn a distant cliff into a place of skilled work and social choices.",
+        "mt_input": "These materials turn a distant cliff into a place of skilled work and social choices.",
+        "translation": "Diese Materialien verwandeln eine entfernte Klippe in einen Ort der qualifizierten Arbeit und sozialen Entscheidungen."
+      },
+      {
+        "source": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+        "mt_input": "Imagine the contrast between the dry outer slope and a carefully prepared object intended for a person within.",
+        "translation": "Stellen Sie sich den Kontrast zwischen dem trockenen Außenhang und einem sorgfältig vorbereiteten Objekt vor, das für eine Person im Inneren bestimmt ist."
+      },
+      {
+        "source": "We do not need to recreate the burial to recognize the effort.",
+        "mt_input": "We do not need to recreate the burial to recognize the effort.",
+        "translation": "Wir brauchen das Begräbnis nicht nachzustellen, um die Anstrengung zu erkennen."
+      },
+      {
+        "source": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+        "mt_input": "The evidence brings human relationships into a landscape too easily described as empty and inaccessible.",
+        "translation": "Die Evidenz bringt menschliche Beziehungen in eine Landschaft, die allzu leicht als leer und unzugänglich beschrieben wird."
+      },
+      {
+        "source": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+        "mt_input": "Even a small worked surface can change the scale of the story, from mountains to human hands.",
+        "translation": "Schon eine kleine bearbeitete Fläche kann den Maßstab der Geschichte verändern, von Bergen bis hin zu menschlichen Händen."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Die Herkunft eines Gegenstandes, sein Austauschweg und die Identität seines Endbesitzers sind getrennte Fragen. Eine materielle Verbindung identifiziert nicht an sich die Sprache oder den Glauben eines Reisenden. Ebenso wenig sollten bestimmte Grabbeigaben zu einer Szene über jede Himalaya-Gemeinschaft gemacht werden. Die Höhlen haben mehrere Geschichten. Und das bringt uns zurück zu unserem ersten Eingang, mit einer anderen Frage als der, die wir gestellt haben, als die ganze Klippe unmöglich schien.",
+    "source_sha256": "2669be37bacecda351365f8d127a815280ff02d02f9d310b5e971ec3ee88456d",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1943ed74ddae453cf2a1b8f2cb515a9829e1df333bc4afd76e886dd17ee491d3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+        "mt_input": "An object's origin, its route of exchange, and the identity of its final owner are separate questions.",
+        "translation": "Die Herkunft eines Gegenstandes, sein Austauschweg und die Identität seines Endbesitzers sind getrennte Fragen."
+      },
+      {
+        "source": "A material connection does not by itself identify a traveler's language or beliefs.",
+        "mt_input": "A material connection does not by itself identify a traveler's language or beliefs.",
+        "translation": "Eine materielle Verbindung identifiziert nicht an sich die Sprache oder den Glauben eines Reisenden."
+      },
+      {
+        "source": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+        "mt_input": "Nor should particular burial evidence be turned into a scene about every Himalayan community.",
+        "translation": "Ebenso wenig sollten bestimmte Grabbeigaben zu einer Szene über jede Himalaya-Gemeinschaft gemacht werden."
+      },
+      {
+        "source": "The caves hold several histories.",
+        "mt_input": "The caves hold several histories.",
+        "translation": "Die Höhlen haben mehrere Geschichten."
+      },
+      {
+        "source": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+        "mt_input": "And that brings us back toward our first doorway, with a different question from the one we asked when the whole cliff seemed impossible.",
+        "translation": "Und das bringt uns zurück zu unserem ersten Eingang, mit einer anderen Frage als der, die wir gestellt haben, als die ganze Klippe unmöglich schien."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Zurück zur Seite Tsaparang. Die Tür ist immer noch leer, aber die Leere ist nicht mehr die ganze Geschichte. Guges politischer Fall gehört der Vergangenheit an. Seine Gebäude bewahren verschiedene Phasen der Arbeit und Nutzung. Die umliegenden Badlands bewahren Schichten, die lange vor der Existenz dieser Räume abgelagert wurden. Stellen Sie sich vor, Sie bewegen sich wieder vom Tal zu einem Eingang. Dieses Mal suchst du nach Beziehungen: zwischen Wand und Hang, Durchgang und Hof, überlebender Oberfläche und fehlender Verbindung. Die Details verändern, was der große Umriss bedeutet. Ein kleiner überlebender Kontakt kann mehr zählen als die ganze entfernte Silhouette.",
+    "source_sha256": "169d69a0a02ff446746cf58fe0e343f9a76b524f65787d799ac2bbb9510a54e5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "6d776291b8d7f57f911d436841d1312c35449574d12e39ea31fe8edfc6f7c5d3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to Tsaparang.",
+        "mt_input": "Return to Tsaparang.",
+        "translation": "Zurück zur Seite Tsaparang."
+      },
+      {
+        "source": "The doorway is still empty, but emptiness has stopped being the whole story.",
+        "mt_input": "The doorway is still empty, but emptiness has stopped being the whole story.",
+        "translation": "Die Tür ist immer noch leer, aber die Leere ist nicht mehr die ganze Geschichte."
+      },
+      {
+        "source": "Guge's political fall belongs to history.",
+        "mt_input": "Guge's political fall belongs to history.",
+        "translation": "Guges politischer Fall gehört der Vergangenheit an."
+      },
+      {
+        "source": "Its buildings preserve different phases of work and use.",
+        "mt_input": "Its buildings preserve different phases of work and use.",
+        "translation": "Seine Gebäude bewahren verschiedene Phasen der Arbeit und Nutzung."
+      },
+      {
+        "source": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+        "mt_input": "The surrounding badlands preserve layers deposited long before those rooms existed.",
+        "translation": "Die umliegenden Badlands bewahren Schichten, die lange vor der Existenz dieser Räume abgelagert wurden."
+      },
+      {
+        "source": "Imagine moving from the valley toward one entrance again.",
+        "mt_input": "Imagine moving from the valley toward one entrance again.",
+        "translation": "Stellen Sie sich vor, Sie bewegen sich wieder vom Tal zu einem Eingang."
+      },
+      {
+        "source": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+        "mt_input": "This time, you are looking for relationships: between wall and slope, passage and courtyard, surviving surface and missing connection.",
+        "translation": "Dieses Mal suchst du nach Beziehungen: zwischen Wand und Hang, Durchgang und Hof, überlebender Oberfläche und fehlender Verbindung."
+      },
+      {
+        "source": "The details change what the great outline means.",
+        "mt_input": "The details change what the great outline means.",
+        "translation": "Die Details verändern, was der große Umriss bedeutet."
+      },
+      {
+        "source": "A small surviving contact can matter more than the whole distant silhouette.",
+        "mt_input": "A small surviving contact can matter more than the whole distant silhouette.",
+        "translation": "Ein kleiner überlebender Kontakt kann mehr zählen als die ganze entfernte Silhouette."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Bei Dungkar und Piyang trägt eine gemalte Linie eine andere Art von Verbindung. Am Kailash ist den Pilgern ein Rundgang wichtiger als der Besitz des Gipfels. In der oberen Sutlej-Region bleibt die Identität einer Hauptstadt eine Frage, die gegen Standorte getestet werden muss. Bei Yamdrok zeichnet eine Küstenlinie einen sich ändernden Wasserhaushalt auf. Stellen Sie sich diese Hinweise nebeneinander vor: eine Türöffnung, einen Pinselstrich, einen Pfad, eine Mauer, eine Wasserlinie. Keiner von ihnen muss die gleiche Art von Geheimnis werden.",
+    "source_sha256": "50d332dd8c16a0edc91f37e1755d898bae04ee9004b7d693a955d07876cdc5f4",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d38802340ca2e38615a0575eba8027f516b5a45e17b514fca4724043a425b4e5",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+        "mt_input": "At Dungkar and Piyang, a painted line carries another kind of connection.",
+        "translation": "Bei Dungkar und Piyang trägt eine gemalte Linie eine andere Art von Verbindung."
+      },
+      {
+        "source": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+        "mt_input": "At Kailash, a walking circuit matters more to pilgrims than possession of the summit.",
+        "translation": "Am Kailash ist den Pilgern ein Rundgang wichtiger als der Besitz des Gipfels."
+      },
+      {
+        "source": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+        "mt_input": "In the upper Sutlej region, the identity of a capital remains a question to test against sites.",
+        "translation": "In der oberen Sutlej-Region bleibt die Identität einer Hauptstadt eine Frage, die gegen Standorte getestet werden muss."
+      },
+      {
+        "source": "At Yamdrok, a shoreline records a changing water balance.",
+        "mt_input": "At Yamdrok, a shoreline records a changing water balance.",
+        "translation": "Bei Yamdrok zeichnet eine Küstenlinie einen sich ändernden Wasserhaushalt auf."
+      },
+      {
+        "source": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+        "mt_input": "Picture these clues beside one another: a doorway, a brushstroke, a path, a wall, a waterline.",
+        "translation": "Stellen Sie sich diese Hinweise nebeneinander vor: eine Türöffnung, einen Pinselstrich, einen Pfad, eine Mauer, eine Wasserlinie."
+      },
+      {
+        "source": "None needs to become the same kind of mystery.",
+        "mt_input": "None needs to become the same kind of mystery.",
+        "translation": "Keiner von ihnen muss die gleiche Art von Geheimnis werden."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "Mustang macht die Lektion besonders sichtbar. Ein Raum kann überleben, nachdem sein Ansatz verschwunden ist. Eine Landschaft kann isoliert erscheinen, während ihre Objekte Austausch aufzeichnen. Eine scheinbare Abwesenheit kann der Verlust eines bestimmten Materials, ein eingestürzter Abschnitt der Klippe oder ein fehlender Teil der Aufzeichnung sein. Stellen Sie sich vor, Sie schauen noch einmal auf die Öffnungen. Die Frage hat sich von der Frage verlagert, ob Menschen dort gelebt haben könnten, auf die Frage, wie die überlebenden Beweise das Leben wiederherstellen können, das sie tatsächlich gelebt haben.",
+    "source_sha256": "d844c8f66305a37f6c5047b8f5a77c8e4b3184350fbc995d1766683d0c4b1906",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "31faf463f6fcc24d0b4cff2697a017fbf785941df272c6755ff8a672f97cfe1a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Mustang makes the lesson especially visible.",
+        "mt_input": "Mustang makes the lesson especially visible.",
+        "translation": "Mustang macht die Lektion besonders sichtbar."
+      },
+      {
+        "source": "A room can survive after its approach is gone.",
+        "mt_input": "A room can survive after its approach is gone.",
+        "translation": "Ein Raum kann überleben, nachdem sein Ansatz verschwunden ist."
+      },
+      {
+        "source": "A landscape can appear isolated while its objects record exchange.",
+        "mt_input": "A landscape can appear isolated while its objects record exchange.",
+        "translation": "Eine Landschaft kann isoliert erscheinen, während ihre Objekte Austausch aufzeichnen."
+      },
+      {
+        "source": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+        "mt_input": "An apparent absence may be the loss of a particular material, a collapsed section of cliff, or a missing part of the record.",
+        "translation": "Eine scheinbare Abwesenheit kann der Verlust eines bestimmten Materials, ein eingestürzter Abschnitt der Klippe oder ein fehlender Teil der Aufzeichnung sein."
+      },
+      {
+        "source": "Imagine looking up at the openings once more.",
+        "mt_input": "Imagine looking up at the openings once more.",
+        "translation": "Stellen Sie sich vor, Sie schauen noch einmal auf die Öffnungen."
+      },
+      {
+        "source": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+        "mt_input": "The question has shifted from whether people could have lived there to how the surviving evidence can recover the lives they actually lived.",
+        "translation": "Die Frage hat sich von der Frage verlagert, ob Menschen dort gelebt haben könnten, auf die Frage, wie die überlebenden Beweise das Leben wiederherstellen können, das sie tatsächlich gelebt haben."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Sieben Landschaften haben uns eine klare Antwort gegeben: Menschen haben sich anspruchsvollen Orten durch Bewegung, Bauen, Kunst und Glauben angepasst, während natürliche Prozesse den Boden um sie herum veränderten. Wichtige Details bleiben ungelöst, und die Konservierung bestimmt, welche Hinweise noch untersucht werden können. Das macht es wert, auf die nächste Entdeckung zu warten, ohne hinter jedem Grat ein Geheimnis zu erfinden. Folgt dem Gang zurück in die Stadt, wo das Licht über eine leere Schwelle fällt. Was geschah in den letzten bewohnten Räumen von Tsaparang?",
+    "source_sha256": "8e38cfbefe9721946f61c46aa0e5131920499bd7e56b3fb16ebd8d4f162823a1",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ea42e7ef5478d00aa0b076dd6233b8302494b707fca239ffbf6d6ec423aa22cc",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+        "mt_input": "Seven landscapes have given us a clear answer: people adapted demanding places through movement, building, art, and belief, while natural processes kept changing the ground around them.",
+        "translation": "Sieben Landschaften haben uns eine klare Antwort gegeben: Menschen haben sich anspruchsvollen Orten durch Bewegung, Bauen, Kunst und Glauben angepasst, während natürliche Prozesse den Boden um sie herum veränderten."
+      },
+      {
+        "source": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+        "mt_input": "Important details remain unresolved, and preservation determines which clues can still be examined.",
+        "translation": "Wichtige Details bleiben ungelöst, und die Konservierung bestimmt, welche Hinweise noch untersucht werden können."
+      },
+      {
+        "source": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+        "mt_input": "That makes the next discovery worth waiting for without inventing a secret behind every ridge.",
+        "translation": "Das macht es wert, auf die nächste Entdeckung zu warten, ohne hinter jedem Grat ein Geheimnis zu erfinden."
+      },
+      {
+        "source": "Follow the passage back into the city, where the light falls across an empty threshold.",
+        "mt_input": "Follow the passage back into the city, where the light falls across an empty threshold.",
+        "translation": "Folgt dem Gang zurück in die Stadt, wo das Licht über eine leere Schwelle fällt."
+      },
+      {
+        "source": "What happened in the last inhabited rooms of Tsaparang?",
+        "mt_input": "What happened in the last inhabited rooms of Tsaparang?",
+        "translation": "Was geschah in den letzten bewohnten Räumen von Tsaparang?"
+      }
+    ]
+  }
+]
