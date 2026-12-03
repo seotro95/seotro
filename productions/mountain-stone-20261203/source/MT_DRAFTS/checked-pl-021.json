@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Wróć do szwu od otworu. Zdjęcia związane z Górną Szorią na południowej Syberii pokazują skały podzielone na duże, przypominające bloki formy. Odległy widok może sprawić, że aranżacja będzie przemyślana. Przesuń trochę punkt widzenia i może pojawić się inna relacja. Zdjęcie daje powierzchnię, kąt i skalę, które muszą być sprawdzone. Nie ujawnia ono automatycznie procesu, który je wytworzył. Pierwszy użyteczny obiekt tutaj nie jest wyimaginowanym narzędziem. Jest to pęknięcie wykraczające poza krawędź pozornego bloku.",
+  "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the seam from the opening.",
+      "mt_input": "Return to the seam from the opening.",
+      "translation": "Wróć do szwu od otworu."
+    },
+    {
+      "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "translation": "Zdjęcia związane z Górną Szorią na południowej Syberii pokazują skały podzielone na duże, przypominające bloki formy."
+    },
+    {
+      "source": "A distant view can make the arrangement feel deliberate.",
+      "mt_input": "A distant view can make the arrangement feel deliberate.",
+      "translation": "Odległy widok może sprawić, że aranżacja będzie przemyślana."
+    },
+    {
+      "source": "Move the viewpoint a little and a different relationship may emerge.",
+      "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+      "translation": "Przesuń trochę punkt widzenia i może pojawić się inna relacja."
+    },
+    {
+      "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "translation": "Zdjęcie daje powierzchnię, kąt i skalę, które muszą być sprawdzone."
+    },
+    {
+      "source": "It does not automatically reveal the process that produced them.",
+      "mt_input": "It does not automatically reveal the process that produced them.",
+      "translation": "Nie ujawnia ono automatycznie procesu, który je wytworzył."
+    },
+    {
+      "source": "The first useful object here is not an imaginary tool.",
+      "mt_input": "The first useful object here is not an imaginary tool.",
+      "translation": "Pierwszy użyteczny obiekt tutaj nie jest wyimaginowanym narzędziem."
+    },
+    {
+      "source": "It is the crack running beyond the edge of the apparent block.",
+      "mt_input": "It is the crack running beyond the edge of the apparent block.",
+      "translation": "Jest to pęknięcie wykraczające poza krawędź pozornego bloku."
+    }
+  ]
+}

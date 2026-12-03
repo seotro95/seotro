@@ -1,0 +1,45 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Den nøyaktige transportsekvensen er ikke fullstendig gjenfunnet, men den monumentale plattformen hører hjemme i Baalbeks antikke arkitektoniske historie, inkludert dens romerske helligdom. Påstander om at moderne maskiner ikke kan løfte sammenlignbare vekter er feil: Spesialistkraner har nominell kapasitet over dem under bestemte forhold. Det løser ikke den gamle operasjonen. Det fjerner en villedende sammenligning. Vi kan nå gå tilbake til åpningssømmen med ni forskjellige bevisproblemer i tankene. Hvilke spørsmål gjenstår når vi slutter å gjøre hver manglende detalj til en manglende sivilisasjon?",
+  "source_sha256": "cdd7f6e62a420a135b70164ea2ab773c16fa21e33275ac6e87452063ba046983",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "translation": "Den nøyaktige transportsekvensen er ikke fullstendig gjenfunnet, men den monumentale plattformen hører hjemme i Baalbeks antikke arkitektoniske historie, inkludert dens romerske helligdom."
+    },
+    {
+      "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "translation": "Påstander om at moderne maskiner ikke kan løfte sammenlignbare vekter er feil: Spesialistkraner har nominell kapasitet over dem under bestemte forhold."
+    },
+    {
+      "source": "That does not solve the ancient operation.",
+      "mt_input": "That does not solve the ancient operation.",
+      "translation": "Det løser ikke den gamle operasjonen."
+    },
+    {
+      "source": "It removes a misleading comparison.",
+      "mt_input": "It removes a misleading comparison.",
+      "translation": "Det fjerner en villedende sammenligning."
+    },
+    {
+      "source": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "mt_input": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "translation": "Vi kan nå gå tilbake til åpningssømmen med ni forskjellige bevisproblemer i tankene."
+    },
+    {
+      "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "translation": "Hvilke spørsmål gjenstår når vi slutter å gjøre hver manglende detalj til en manglende sivilisasjon?"
+    }
+  ]
+}

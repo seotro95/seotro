@@ -1,0 +1,50 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Nå endrer du kameraet fra en dramatisk lav vinkel til en skrå visning langs fremspringet. Fortsetter de synlige leddene gjennom berget bak ansiktet? Er brikkene faktisk løsnet og plassert, eller er de fremdeles deler av en brutt masse? Se utover det peneste hjørnet. Et konstruksjonsargument trenger kontekst, for eksempel overbevisende plassering, arbeidede overflater, tilknyttet yrke eller annet bevis som passer til en aktivitetssekvens. Jo større den foreslåtte byggeoperasjonen er, desto flere spørsmål bør omgivelsene stille. Et ekstraordinært fotografi er begynnelsen på denne etterforskningen.",
+  "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "translation": "Nå endrer du kameraet fra en dramatisk lav vinkel til en skrå visning langs fremspringet."
+    },
+    {
+      "source": "Do the apparent joints continue through the rock behind the face?",
+      "mt_input": "Do the apparent joints continue through the rock behind the face?",
+      "translation": "Fortsetter de synlige leddene gjennom berget bak ansiktet?"
+    },
+    {
+      "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "translation": "Er brikkene faktisk løsnet og plassert, eller er de fremdeles deler av en brutt masse?"
+    },
+    {
+      "source": "Look beyond the neatest corner.",
+      "mt_input": "Look beyond the neatest corner.",
+      "translation": "Se utover det peneste hjørnet."
+    },
+    {
+      "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "translation": "Et konstruksjonsargument trenger kontekst, for eksempel overbevisende plassering, arbeidede overflater, tilknyttet yrke eller annet bevis som passer til en aktivitetssekvens."
+    },
+    {
+      "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "translation": "Jo større den foreslåtte byggeoperasjonen er, desto flere spørsmål bør omgivelsene stille."
+    },
+    {
+      "source": "An extraordinary photograph is the beginning of that investigation.",
+      "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+      "translation": "Et ekstraordinært fotografi er begynnelsen på denne etterforskningen."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Palaa aukosta saumaan. Etelä-Siperiassa sijaitsevaan Gornaya Shoriaan liittyvät kuvat osoittavat, että kivi on jakautunut suuriksi lohkomaisiksi muodoiksi. Kaukainen näkymä voi saada järjestelyn tuntumaan harkitulta. Siirrä näkökulmaa hieman ja erilainen suhde saattaa syntyä. Valokuva antaa pinta-alan, kulman ja mittakaavan, jotka on tarkistettava. Se ei automaattisesti paljasta prosessia, joka tuotti ne. Ensimmäinen hyödyllinen esine tässä ei ole kuvitteellinen työkalu. Se on halkeama, joka kulkee näennäisen lohkon reunan yli.",
+  "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the seam from the opening.",
+      "mt_input": "Return to the seam from the opening.",
+      "translation": "Palaa aukosta saumaan."
+    },
+    {
+      "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "translation": "Etelä-Siperiassa sijaitsevaan Gornaya Shoriaan liittyvät kuvat osoittavat, että kivi on jakautunut suuriksi lohkomaisiksi muodoiksi."
+    },
+    {
+      "source": "A distant view can make the arrangement feel deliberate.",
+      "mt_input": "A distant view can make the arrangement feel deliberate.",
+      "translation": "Kaukainen näkymä voi saada järjestelyn tuntumaan harkitulta."
+    },
+    {
+      "source": "Move the viewpoint a little and a different relationship may emerge.",
+      "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+      "translation": "Siirrä näkökulmaa hieman ja erilainen suhde saattaa syntyä."
+    },
+    {
+      "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "translation": "Valokuva antaa pinta-alan, kulman ja mittakaavan, jotka on tarkistettava."
+    },
+    {
+      "source": "It does not automatically reveal the process that produced them.",
+      "mt_input": "It does not automatically reveal the process that produced them.",
+      "translation": "Se ei automaattisesti paljasta prosessia, joka tuotti ne."
+    },
+    {
+      "source": "The first useful object here is not an imaginary tool.",
+      "mt_input": "The first useful object here is not an imaginary tool.",
+      "translation": "Ensimmäinen hyödyllinen esine tässä ei ole kuvitteellinen työkalu."
+    },
+    {
+      "source": "It is the crack running beyond the edge of the apparent block.",
+      "mt_input": "It is the crack running beyond the edge of the apparent block.",
+      "translation": "Se on halkeama, joka kulkee näennäisen lohkon reunan yli."
+    }
+  ]
+}

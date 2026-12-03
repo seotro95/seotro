@@ -1,0 +1,52 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Kailassa on veistetty pylväs, joka kohoaa samasta kalliomassoista kuin sitä ympäröivä arkkitehtuuri. Tämä on Luola Kuusitoista Ellorassa, joka liittyy Rashtrakuta-hallitsijaan Krishna Ensimmäiseen 700-luvulla. Inhimillinen ja historiallinen tausta ei ole tyhjä. Hämmästyttävä piirre on menetelmä. Kaivaminen rinteestä loi arkkitehtuuria ottamalla pois materiaalia. Kävele avoimelle sisäpihalle ja katso kohti jäljellä olevaa kiveä temppelin ympärillä. Tila, jossa olet, on osa teosta, ei pelkästään tausta sen takana.",
+  "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [
+    "700"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "translation": "Kailassa on veistetty pylväs, joka kohoaa samasta kalliomassoista kuin sitä ympäröivä arkkitehtuuri."
+    },
+    {
+      "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+      "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+      "translation": "Tämä on Luola Kuusitoista Ellorassa, joka liittyy Rashtrakuta-hallitsijaan Krishna Ensimmäiseen 700-luvulla."
+    },
+    {
+      "source": "The human and historical setting is not blank.",
+      "mt_input": "The human and historical setting is not blank.",
+      "translation": "Inhimillinen ja historiallinen tausta ei ole tyhjä."
+    },
+    {
+      "source": "The astonishing feature is the method.",
+      "mt_input": "The astonishing feature is the method.",
+      "translation": "Hämmästyttävä piirre on menetelmä."
+    },
+    {
+      "source": "Excavation from the hillside created architecture by taking material away.",
+      "mt_input": "Excavation from the hillside created architecture by taking material away.",
+      "translation": "Kaivaminen rinteestä loi arkkitehtuuria ottamalla pois materiaalia."
+    },
+    {
+      "source": "Walk into the open court and look towards the remaining rock around the temple.",
+      "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+      "translation": "Kävele avoimelle sisäpihalle ja katso kohti jäljellä olevaa kiveä temppelin ympärillä."
+    },
+    {
+      "source": "The space you occupy is part of the work, not merely the background behind it.",
+      "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+      "translation": "Tila, jossa olet, on osa teosta, ei pelkästään tausta sen takana."
+    }
+  ]
+}

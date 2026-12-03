@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "No Grande Zimbábue, um muro se curva até que sua extremidade mais distante escorregue da vista. Blocos de granito descansam sobre blocos de granito sem uma junta de argamassa mantendo-os juntos. Estas foram as obras de comunidades africanas associadas com os ancestrais dos Shona. A principal história medieval da cidade pertence aos séculos anteriores ao domínio colonial europeu. Sua enorme escala já encorajou forasteiros a inventar construtores estrangeiros. A arqueologia derrubou essas histórias. O propósito não resolvido de uma característica nunca deve ser confundido com uma identidade não resolvida para a civilização que a construiu.",
+  "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "mt_input": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "translation": "No Grande Zimbábue, um muro se curva até que sua extremidade mais distante escorregue da vista."
+    },
+    {
+      "source": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "mt_input": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "translation": "Blocos de granito descansam sobre blocos de granito sem uma junta de argamassa mantendo-os juntos."
+    },
+    {
+      "source": "These were the works of African communities associated with the ancestors of the Shona.",
+      "mt_input": "These were the works of African communities associated with the ancestors of the Shona.",
+      "translation": "Estas foram as obras de comunidades africanas associadas com os ancestrais dos Shona."
+    },
+    {
+      "source": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "mt_input": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "translation": "A principal história medieval da cidade pertence aos séculos anteriores ao domínio colonial europeu."
+    },
+    {
+      "source": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "mt_input": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "translation": "Sua enorme escala já encorajou forasteiros a inventar construtores estrangeiros."
+    },
+    {
+      "source": "Archaeology overturned those stories.",
+      "mt_input": "Archaeology overturned those stories.",
+      "translation": "A arqueologia derrubou essas histórias."
+    },
+    {
+      "source": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "mt_input": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "translation": "O propósito não resolvido de uma característica nunca deve ser confundido com uma identidade não resolvida para a civilização que a construiu."
+    }
+  ]
+}

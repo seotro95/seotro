@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Det material som granskats för den här filmen visar inte på någon gigantisk byggd mur vid Gornaya Shoria. Det är inte ett påstående om att ha kartlagt hela regionen. Det är en gräns för vad dessa bilder stöder. Ett blocks uppskattade vikt kan inte avgöra om någon flyttade det i första hand. På Sardinien är den första frågan mycket enklare. Stenarna sattes verkligen ihop till torn. Nästa problem gömmer sig ovanför besökarens huvud: hur kan en stenkammare stängas utan en konventionell båge?",
+  "source_sha256": "cf4d8630a1ec9daf62133346c15d9e923e567e56da4013d980200f2a6c746db8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "59381cac94fcab6ae439e21104f105cb3bc751f866a5f1a6b3ccabe46a102c99",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+      "mt_input": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+      "translation": "Det material som granskats för den här filmen visar inte på någon gigantisk byggd mur vid Gornaya Shoria."
+    },
+    {
+      "source": "That is not a claim to have surveyed the whole region.",
+      "mt_input": "That is not a claim to have surveyed the whole region.",
+      "translation": "Det är inte ett påstående om att ha kartlagt hela regionen."
+    },
+    {
+      "source": "It is a limit on what these images support.",
+      "mt_input": "It is a limit on what these images support.",
+      "translation": "Det är en gräns för vad dessa bilder stöder."
+    },
+    {
+      "source": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+      "mt_input": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+      "translation": "Ett blocks uppskattade vikt kan inte avgöra om någon flyttade det i första hand."
+    },
+    {
+      "source": "In Sardinia, that first question is much easier.",
+      "mt_input": "In Sardinia, that first question is much easier.",
+      "translation": "På Sardinien är den första frågan mycket enklare."
+    },
+    {
+      "source": "The stones really were assembled into towers.",
+      "mt_input": "The stones really were assembled into towers.",
+      "translation": "Stenarna sattes verkligen ihop till torn."
+    },
+    {
+      "source": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+      "mt_input": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+      "translation": "Nästa problem gömmer sig ovanför besökarens huvud: hur kan en stenkammare stängas utan en konventionell båge?"
+    }
+  ]
+}

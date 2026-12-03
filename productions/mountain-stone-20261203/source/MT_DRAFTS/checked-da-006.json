@@ -1,0 +1,55 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Forestil dig, at du bevæger dig ved siden af væggen med ganghastighed. Dens kurser behøver ikke at være identiske for at arbejde sammen. Vægten bevæger sig ned gennem stenene, mens væggens tykkelse og indadgående skråning hjælper med at holde vægten understøttet. En gipsvæg er ikke en stak, der på en eller anden måde ignorerer tyngdekraften. Dens arrangement afhænger af tyngdekraften. Den omgivende granit kunne splittes i brugbare stykker, som bygherrer derefter udvalgte og monterede. Kig på den ene kontaktperson og derefter på den næste. Resultatet vokser gennem gentagne valg, foretaget på tværs af et meget større stykke arkitektur.",
+  "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine moving beside the wall at walking speed.",
+      "mt_input": "Imagine moving beside the wall at walking speed.",
+      "translation": "Forestil dig, at du bevæger dig ved siden af væggen med ganghastighed."
+    },
+    {
+      "source": "Its courses do not have to be identical to work together.",
+      "mt_input": "Its courses do not have to be identical to work together.",
+      "translation": "Dens kurser behøver ikke at være identiske for at arbejde sammen."
+    },
+    {
+      "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "translation": "Vægten bevæger sig ned gennem stenene, mens væggens tykkelse og indadgående skråning hjælper med at holde vægten understøttet."
+    },
+    {
+      "source": "A dry wall is not a stack that somehow ignores gravity.",
+      "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+      "translation": "En gipsvæg er ikke en stak, der på en eller anden måde ignorerer tyngdekraften."
+    },
+    {
+      "source": "Its arrangement depends on gravity.",
+      "mt_input": "Its arrangement depends on gravity.",
+      "translation": "Dens arrangement afhænger af tyngdekraften."
+    },
+    {
+      "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "translation": "Den omgivende granit kunne splittes i brugbare stykker, som bygherrer derefter udvalgte og monterede."
+    },
+    {
+      "source": "Look at one contact, then the next.",
+      "mt_input": "Look at one contact, then the next.",
+      "translation": "Kig på den ene kontaktperson og derefter på den næste."
+    },
+    {
+      "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "translation": "Resultatet vokser gennem gentagne valg, foretaget på tværs af et meget større stykke arkitektur."
+    }
+  ]
+}

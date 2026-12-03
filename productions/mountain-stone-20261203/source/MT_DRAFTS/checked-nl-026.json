@@ -1,0 +1,55 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Su Nuraxi bij Barumini maakt de grotere setting zichtbaar. Een centrale toren werd aangevuld met hulptorens, muren en een omringende nederzetting. Het behoort tot Sardinië's Bronstijd Nuragic beschaving. De ruïnes zijn geen bewijs van een volk zonder culturele identiteit. Loop langs een toren ingang naar de overblijfselen van naburige kamers. Het plan stelt beslissingen voor over toegang, verzameling en bescherming. Een toren alleen al kan er uitzien als een puzzel met één ontbrekend antwoord. Een toren onder andere gebouwen wordt onderdeel van een veranderende gemeenschap.",
+  "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "mt_input": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "translation": "Su Nuraxi bij Barumini maakt de grotere setting zichtbaar."
+    },
+    {
+      "source": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "mt_input": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "translation": "Een centrale toren werd aangevuld met hulptorens, muren en een omringende nederzetting."
+    },
+    {
+      "source": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "mt_input": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "translation": "Het behoort tot Sardinië's Bronstijd Nuragic beschaving."
+    },
+    {
+      "source": "The ruins are not evidence of a people without a cultural identity.",
+      "mt_input": "The ruins are not evidence of a people without a cultural identity.",
+      "translation": "De ruïnes zijn geen bewijs van een volk zonder culturele identiteit."
+    },
+    {
+      "source": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "mt_input": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "translation": "Loop langs een toren ingang naar de overblijfselen van naburige kamers."
+    },
+    {
+      "source": "The plan suggests decisions about access, gathering, and protection.",
+      "mt_input": "The plan suggests decisions about access, gathering, and protection.",
+      "translation": "Het plan stelt beslissingen voor over toegang, verzameling en bescherming."
+    },
+    {
+      "source": "A tower alone can look like a puzzle with one missing answer.",
+      "mt_input": "A tower alone can look like a puzzle with one missing answer.",
+      "translation": "Een toren alleen al kan er uitzien als een puzzel met één ontbrekend antwoord."
+    },
+    {
+      "source": "A tower among other buildings becomes part of a changing community.",
+      "mt_input": "A tower among other buildings becomes part of a changing community.",
+      "translation": "Een toren onder andere gebouwen wordt onderdeel van een veranderende gemeenschap."
+    }
+  ]
+}

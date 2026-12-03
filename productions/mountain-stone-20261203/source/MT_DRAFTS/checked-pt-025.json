@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Entre em um nuraghe na Sardenha e olhe para cima. A câmara se estreita à medida que seus cursos de pedra se aproximam do topo. Em uma abóbada em corbeau, os cursos sucessivos projetam-se para dentro, reduzindo a abertura acima deles. Isso difere de um verdadeiro arco feito com unidades em forma de cunha em torno de uma curva. A espessa alvenaria circundante ajuda a suportar o arranjo. Imagine colocar uma pedra com segurança e, em seguida, considerar o quão longe o próximo curso pode chegar. A câmara visível é apenas parte da estrutura. Grande parte da pedra que faz o suporte está fora do espaço em que você pode ficar.",
+  "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Enter a nuraghe in Sardinia and look upward.",
+      "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+      "translation": "Entre em um nuraghe na Sardenha e olhe para cima."
+    },
+    {
+      "source": "The chamber narrows as its stone courses approach the top.",
+      "mt_input": "The chamber narrows as its stone courses approach the top.",
+      "translation": "A câmara se estreita à medida que seus cursos de pedra se aproximam do topo."
+    },
+    {
+      "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "translation": "Em uma abóbada em corbeau, os cursos sucessivos projetam-se para dentro, reduzindo a abertura acima deles."
+    },
+    {
+      "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "translation": "Isso difere de um verdadeiro arco feito com unidades em forma de cunha em torno de uma curva."
+    },
+    {
+      "source": "The thick surrounding masonry helps support the arrangement.",
+      "mt_input": "The thick surrounding masonry helps support the arrangement.",
+      "translation": "A espessa alvenaria circundante ajuda a suportar o arranjo."
+    },
+    {
+      "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "translation": "Imagine colocar uma pedra com segurança e, em seguida, considerar o quão longe o próximo curso pode chegar."
+    },
+    {
+      "source": "The visible chamber is only part of the structure.",
+      "mt_input": "The visible chamber is only part of the structure.",
+      "translation": "A câmara visível é apenas parte da estrutura."
+    },
+    {
+      "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "translation": "Grande parte da pedra que faz o suporte está fora do espaço em que você pode ficar."
+    }
+  ]
+}

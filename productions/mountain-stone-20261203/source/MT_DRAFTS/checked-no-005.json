@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Ved Great Zimbabwe svinger en mur bort til den fjerne enden glir ut av syne. Granittblokker hviler på granittblokker uten en mørtelskjøt som holder dem sammen. Disse var verker av afrikanske samfunn assosiert med forfedrene til shonaene. Byens viktigste middelalderhistorie tilhører århundrene før det europeiske kolonistyret. Den enorme skalaen oppmuntret en gang utenforstående til å oppfinne utenlandske byggherrer. Arkeologien har snudd opp ned på disse historiene. Det uoppklarte formålet med en bygning må aldri forveksles med en uoppklart identitet for sivilisasjonen som bygde den.",
+  "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "mt_input": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "translation": "Ved Great Zimbabwe svinger en mur bort til den fjerne enden glir ut av syne."
+    },
+    {
+      "source": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "mt_input": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "translation": "Granittblokker hviler på granittblokker uten en mørtelskjøt som holder dem sammen."
+    },
+    {
+      "source": "These were the works of African communities associated with the ancestors of the Shona.",
+      "mt_input": "These were the works of African communities associated with the ancestors of the Shona.",
+      "translation": "Disse var verker av afrikanske samfunn assosiert med forfedrene til shonaene."
+    },
+    {
+      "source": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "mt_input": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "translation": "Byens viktigste middelalderhistorie tilhører århundrene før det europeiske kolonistyret."
+    },
+    {
+      "source": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "mt_input": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "translation": "Den enorme skalaen oppmuntret en gang utenforstående til å oppfinne utenlandske byggherrer."
+    },
+    {
+      "source": "Archaeology overturned those stories.",
+      "mt_input": "Archaeology overturned those stories.",
+      "translation": "Arkeologien har snudd opp ned på disse historiene."
+    },
+    {
+      "source": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "mt_input": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "translation": "Det uoppklarte formålet med en bygning må aldri forveksles med en uoppklart identitet for sivilisasjonen som bygde den."
+    }
+  ]
+}

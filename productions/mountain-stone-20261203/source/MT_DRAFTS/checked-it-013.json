@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "A Kailasa, una colonna scolpita sorge dalla stessa massa rocciosa dell’architettura che la circonda. Questa è la Grotta Sedici a Ellora, associata al sovrano Rashtrakuta Krishna il Primo nell'VIII secolo. Il contesto umano e storico non è vuoto. La caratteristica sorprendente è il metodo. Lo scavo dal fianco della collina ha creato l'architettura togliendo materiale. Camminate nel cortile aperto e guardate verso la roccia rimasta intorno al tempio. Lo spazio che occupi è parte dell’opera, non solo lo sfondo dietro di essa.",
+  "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "translation": "A Kailasa, una colonna scolpita sorge dalla stessa massa rocciosa dell’architettura che la circonda."
+    },
+    {
+      "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+      "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+      "translation": "Questa è la Grotta Sedici a Ellora, associata al sovrano Rashtrakuta Krishna il Primo nell'VIII secolo."
+    },
+    {
+      "source": "The human and historical setting is not blank.",
+      "mt_input": "The human and historical setting is not blank.",
+      "translation": "Il contesto umano e storico non è vuoto."
+    },
+    {
+      "source": "The astonishing feature is the method.",
+      "mt_input": "The astonishing feature is the method.",
+      "translation": "La caratteristica sorprendente è il metodo."
+    },
+    {
+      "source": "Excavation from the hillside created architecture by taking material away.",
+      "mt_input": "Excavation from the hillside created architecture by taking material away.",
+      "translation": "Lo scavo dal fianco della collina ha creato l'architettura togliendo materiale."
+    },
+    {
+      "source": "Walk into the open court and look towards the remaining rock around the temple.",
+      "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+      "translation": "Camminate nel cortile aperto e guardate verso la roccia rimasta intorno al tempio."
+    },
+    {
+      "source": "The space you occupy is part of the work, not merely the background behind it.",
+      "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+      "translation": "Lo spazio che occupi è parte dell’opera, non solo lo sfondo dietro di essa."
+    }
+  ]
+}

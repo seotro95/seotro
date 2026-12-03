@@ -1,0 +1,58 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Ved Baalbek er tre enorme blokker kjent som Trilithon innlemmet i den monumentale tempelplattformen. Vekten er vanligvis anslått til rundt 800 tonn hver. Nærliggende steinbrudd blokker er enda større. En utgravning i 2014 avdekket en estimert på rundt 1650 tonn. Legg merke til forskjellen. Steinbruddsgiganten har ikke gjort samme reise som de installerte blokkene. En stein som er delvis frigjort fra sin bunn og en stein som er plassert i en vegg, registrerer forskjellige stadier av arbeidet.",
+  "source_sha256": "d3ccf701944b4593f59b2f522a554368df451cd4e1234823150fa48391781b5d",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "028da2cb603aac1741992dde0e97f3fa8c7f1d2745d8998819f40157d4ec6ef5",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1650",
+    "2014",
+    "800"
+  ],
+  "numeric_seen": [
+    "1650",
+    "2014",
+    "800"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+      "mt_input": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+      "translation": "Ved Baalbek er tre enorme blokker kjent som Trilithon innlemmet i den monumentale tempelplattformen."
+    },
+    {
+      "source": "Their weights are commonly estimated around eight hundred tonnes each.",
+      "mt_input": "Their weights are commonly estimated around 800 tonnes each.",
+      "translation": "Vekten er vanligvis anslått til rundt 800 tonn hver."
+    },
+    {
+      "source": "Nearby quarry blocks are even larger.",
+      "mt_input": "Nearby quarry blocks are even larger.",
+      "translation": "Nærliggende steinbrudd blokker er enda større."
+    },
+    {
+      "source": "An excavation in two thousand fourteen exposed one estimated at roughly one thousand six hundred and fifty tonnes.",
+      "mt_input": "An excavation in 2014 exposed one estimated at roughly 1650 tonnes.",
+      "translation": "En utgravning i 2014 avdekket en estimert på rundt 1650 tonn."
+    },
+    {
+      "source": "Notice the distinction.",
+      "mt_input": "Notice the distinction.",
+      "translation": "Legg merke til forskjellen."
+    },
+    {
+      "source": "The quarry giant did not make the same journey as the installed blocks.",
+      "mt_input": "The quarry giant did not make the same journey as the installed blocks.",
+      "translation": "Steinbruddsgiganten har ikke gjort samme reise som de installerte blokkene."
+    },
+    {
+      "source": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+      "mt_input": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+      "translation": "En stein som er delvis frigjort fra sin bunn og en stein som er plassert i en vegg, registrerer forskjellige stadier av arbeidet."
+    }
+  ]
+}

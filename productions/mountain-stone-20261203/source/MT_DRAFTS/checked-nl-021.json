@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Keer terug naar de naad van de opening. Foto's van Gornaya Shoria in Zuid-Siberië tonen rotsen die zijn verdeeld in grote, blokachtige vormen. Een verre blik kan de opstelling bewust laten aanvoelen. Verplaats het gezichtspunt een beetje en er kan een andere relatie ontstaan. Een foto geeft een oppervlak, een hoek en een schaal die gecontroleerd moet worden. Het onthult niet automatisch het proces dat ze heeft geproduceerd. Het eerste nuttige object is hier geen denkbeeldig gereedschap. Het is de barst die voorbij de rand van het schijnbare blok loopt.",
+  "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the seam from the opening.",
+      "mt_input": "Return to the seam from the opening.",
+      "translation": "Keer terug naar de naad van de opening."
+    },
+    {
+      "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "translation": "Foto's van Gornaya Shoria in Zuid-Siberië tonen rotsen die zijn verdeeld in grote, blokachtige vormen."
+    },
+    {
+      "source": "A distant view can make the arrangement feel deliberate.",
+      "mt_input": "A distant view can make the arrangement feel deliberate.",
+      "translation": "Een verre blik kan de opstelling bewust laten aanvoelen."
+    },
+    {
+      "source": "Move the viewpoint a little and a different relationship may emerge.",
+      "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+      "translation": "Verplaats het gezichtspunt een beetje en er kan een andere relatie ontstaan."
+    },
+    {
+      "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "translation": "Een foto geeft een oppervlak, een hoek en een schaal die gecontroleerd moet worden."
+    },
+    {
+      "source": "It does not automatically reveal the process that produced them.",
+      "mt_input": "It does not automatically reveal the process that produced them.",
+      "translation": "Het onthult niet automatisch het proces dat ze heeft geproduceerd."
+    },
+    {
+      "source": "The first useful object here is not an imaginary tool.",
+      "mt_input": "The first useful object here is not an imaginary tool.",
+      "translation": "Het eerste nuttige object is hier geen denkbeeldig gereedschap."
+    },
+    {
+      "source": "It is the crack running beyond the edge of the apparent block.",
+      "mt_input": "It is the crack running beyond the edge of the apparent block.",
+      "translation": "Het is de barst die voorbij de rand van het schijnbare blok loopt."
+    }
+  ]
+}

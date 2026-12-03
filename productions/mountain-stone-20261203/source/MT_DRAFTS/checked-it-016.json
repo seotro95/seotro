@@ -1,0 +1,45 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Un programma di lavoro esatto e un elenco completo dei singoli artigiani non sono sopravvissuti per noi da riprodurre. Questo è diverso dall'avere nessuna attribuzione storica o nessuna tecnica comprensibile. Le affermazioni che ogni superficie era impeccabile, che le impalcature erano inutili ovunque, o che un errore deve distruggere l'intero progetto vanno oltre l'evidenza. Il tempio rimane notevole senza queste aggiunte. Ora segui l'idea di scavo attraverso l'Etiopia. Cosa cambia quando una chiesa è raggiunta scendendo sotto il terreno circostante?",
+  "source_sha256": "84fe09f8eb26271c12a25bb7546577207ac5ffc5281e767b48ae8eb9a5b3a6d2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "be64d3c567e4fb51f0e68e177f9fa3f275254808717cc3bb10ed6a795779fd6b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+      "mt_input": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+      "translation": "Un programma di lavoro esatto e un elenco completo dei singoli artigiani non sono sopravvissuti per noi da riprodurre."
+    },
+    {
+      "source": "That is different from having no historical attribution or no understandable technique.",
+      "mt_input": "That is different from having no historical attribution or no understandable technique.",
+      "translation": "Questo è diverso dall'avere nessuna attribuzione storica o nessuna tecnica comprensibile."
+    },
+    {
+      "source": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+      "mt_input": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+      "translation": "Le affermazioni che ogni superficie era impeccabile, che le impalcature erano inutili ovunque, o che un errore deve distruggere l'intero progetto vanno oltre l'evidenza."
+    },
+    {
+      "source": "The temple remains remarkable without those additions.",
+      "mt_input": "The temple remains remarkable without those additions.",
+      "translation": "Il tempio rimane notevole senza queste aggiunte."
+    },
+    {
+      "source": "Now follow the idea of excavation across to Ethiopia.",
+      "mt_input": "Now follow the idea of excavation across to Ethiopia.",
+      "translation": "Ora segui l'idea di scavo attraverso l'Etiopia."
+    },
+    {
+      "source": "What changes when a church is reached by descending below the surrounding ground?",
+      "mt_input": "What changes when a church is reached by descending below the surrounding ground?",
+      "translation": "Cosa cambia quando una chiesa è raggiunta scendendo sotto il terreno circostante?"
+    }
+  ]
+}

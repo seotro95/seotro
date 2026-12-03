@@ -1,0 +1,55 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "Une route étroite nous amène vers la tour conique à l'intérieur de la Grande Enclosure. La forme est frappante : une maçonnerie solide s’élève sans une pièce ordinaire à l’intérieur. Ici, un mystère plus précis subsiste. Quel travail social ou symbolique accomplissait cette forme? Une tour peut annoncer l'autorité sans agir comme un belvédère. Les murs peuvent organiser les accès, afficher les ressources, façonner les rencontres et protéger une entrée. Imaginez quelqu'un qui passe entre de hautes surfaces de pierre, avec l'espace suivant caché devant lui. L’architecture peut faire de la puissance quelque chose qu’une personne ressent en marchant.",
+  "source_sha256": "af38e0fdda92bdeead6856e08d77849717ae03b068e77a7b518a506074d62787",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "eea5f99e1f2c9f96b5e1649f4272639cdfc12e5dd4444309bb2fd71a339d48c0",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+      "mt_input": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+      "translation": "Une route étroite nous amène vers la tour conique à l'intérieur de la Grande Enclosure."
+    },
+    {
+      "source": "The form is striking: solid masonry rising without an ordinary room inside.",
+      "mt_input": "The form is striking: solid masonry rising without an ordinary room inside.",
+      "translation": "La forme est frappante : une maçonnerie solide s’élève sans une pièce ordinaire à l’intérieur."
+    },
+    {
+      "source": "Here a more precise mystery survives.",
+      "mt_input": "Here a more precise mystery survives.",
+      "translation": "Ici, un mystère plus précis subsiste."
+    },
+    {
+      "source": "What social or symbolic work did that shape perform?",
+      "mt_input": "What social or symbolic work did that shape perform?",
+      "translation": "Quel travail social ou symbolique accomplissait cette forme?"
+    },
+    {
+      "source": "A tower can announce authority without acting as a lookout.",
+      "mt_input": "A tower can announce authority without acting as a lookout.",
+      "translation": "Une tour peut annoncer l'autorité sans agir comme un belvédère."
+    },
+    {
+      "source": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+      "mt_input": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+      "translation": "Les murs peuvent organiser les accès, afficher les ressources, façonner les rencontres et protéger une entrée."
+    },
+    {
+      "source": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+      "mt_input": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+      "translation": "Imaginez quelqu'un qui passe entre de hautes surfaces de pierre, avec l'espace suivant caché devant lui."
+    },
+    {
+      "source": "Architecture can make power something a person feels while walking.",
+      "mt_input": "Architecture can make power something a person feels while walking.",
+      "translation": "L’architecture peut faire de la puissance quelque chose qu’une personne ressent en marchant."
+    }
+  ]
+}

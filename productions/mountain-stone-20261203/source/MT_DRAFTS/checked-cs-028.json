@@ -1,0 +1,45 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Přesné funkce jednotlivých místností nejsou stanoveny, ale to neznamená, že celá třída budov zůstává bez vysvětlení. Architektura, související nálezy a sídelní struktury umožňují konkrétnější otázky. Ani přesvědčivé vysvětlení jedné komory by nemělo být automaticky aplikováno na každou věž na ostrově. V New Hampshire přináší další kamenný komplex problém datování zpět. Temný fragment má dávný věk. Jak ukážeme, že patří ke zdi vedle něj?",
+  "source_sha256": "e5ad4cc85167c1aa42ca522686ec5306c66b03eab2d827d28c815b7cc61cb618",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8dd39836cb626d464422846983c96e84481881f58efa346b07353acebf63087b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+      "mt_input": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+      "translation": "Přesné funkce jednotlivých místností nejsou stanoveny, ale to neznamená, že celá třída budov zůstává bez vysvětlení."
+    },
+    {
+      "source": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+      "mt_input": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+      "translation": "Architektura, související nálezy a sídelní struktury umožňují konkrétnější otázky."
+    },
+    {
+      "source": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+      "mt_input": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+      "translation": "Ani přesvědčivé vysvětlení jedné komory by nemělo být automaticky aplikováno na každou věž na ostrově."
+    },
+    {
+      "source": "In New Hampshire, another stone complex brings the date problem back.",
+      "mt_input": "In New Hampshire, another stone complex brings the date problem back.",
+      "translation": "V New Hampshire přináší další kamenný komplex problém datování zpět."
+    },
+    {
+      "source": "A dark fragment has an ancient age.",
+      "mt_input": "A dark fragment has an ancient age.",
+      "translation": "Temný fragment má dávný věk."
+    },
+    {
+      "source": "How do we show that it belongs to the wall beside it?",
+      "mt_input": "How do we show that it belongs to the wall beside it?",
+      "translation": "Jak ukážeme, že patří ke zdi vedle něj?"
+    }
+  ]
+}

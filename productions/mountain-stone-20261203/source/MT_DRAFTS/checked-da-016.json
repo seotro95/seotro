@@ -1,0 +1,45 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "En nøjagtig arbejdsplan og en fuldstændig liste over de enkelte håndværkere er ikke bevaret til gengivelse. Det er forskelligt fra ikke at have nogen historisk tilskrivning eller ingen forståelig teknik. Påstande om, at enhver overflade var fejlfri, at stilladser var unødvendige overalt, eller at en fejl må ødelægge hele projektet går ud over beviserne. Templet forbliver bemærkelsesværdigt uden disse tilføjelser. Følg nu idéen om udgravning over til Etiopien. Hvad ændrer sig, når en kirke nås ved at stige ned under den omgivende jord?",
+  "source_sha256": "84fe09f8eb26271c12a25bb7546577207ac5ffc5281e767b48ae8eb9a5b3a6d2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "be64d3c567e4fb51f0e68e177f9fa3f275254808717cc3bb10ed6a795779fd6b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+      "mt_input": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+      "translation": "En nøjagtig arbejdsplan og en fuldstændig liste over de enkelte håndværkere er ikke bevaret til gengivelse."
+    },
+    {
+      "source": "That is different from having no historical attribution or no understandable technique.",
+      "mt_input": "That is different from having no historical attribution or no understandable technique.",
+      "translation": "Det er forskelligt fra ikke at have nogen historisk tilskrivning eller ingen forståelig teknik."
+    },
+    {
+      "source": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+      "mt_input": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+      "translation": "Påstande om, at enhver overflade var fejlfri, at stilladser var unødvendige overalt, eller at en fejl må ødelægge hele projektet går ud over beviserne."
+    },
+    {
+      "source": "The temple remains remarkable without those additions.",
+      "mt_input": "The temple remains remarkable without those additions.",
+      "translation": "Templet forbliver bemærkelsesværdigt uden disse tilføjelser."
+    },
+    {
+      "source": "Now follow the idea of excavation across to Ethiopia.",
+      "mt_input": "Now follow the idea of excavation across to Ethiopia.",
+      "translation": "Følg nu idéen om udgravning over til Etiopien."
+    },
+    {
+      "source": "What changes when a church is reached by descending below the surrounding ground?",
+      "mt_input": "What changes when a church is reached by descending below the surrounding ground?",
+      "translation": "Hvad ændrer sig, når en kirke nås ved at stige ned under den omgivende jord?"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Kailasa et Lalibela montrent pourquoi l’espace vide mérite autant d’attention que la roche survivante. Ce qui était enlevé ouvrait une cour, un passage, une pièce. Le matériau restant devait supporter du poids et servir à quelque chose. Chez les nuraghi, la maçonnerie de soutien entoure la chambre et monte au-dessus d’elle. Imaginez la caméra se déplaçant d’un contour large vers un seul contact entre les pierres. Le regard plus attentif ne diminue pas la réalisation. Il restitue les décisions cachées par le spectacle lointain. La compétence devient visible à travers les relations, répétées sur une tâche plus grande.",
+  "source_sha256": "77531807c7c9baf5a309ef97169638f58b455e6238c5d230fc8198d5961cac11",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "177f88a69c0447617b8c72f77b0234f60a8ead0f763ca5fa2ca151e704794fa8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+      "mt_input": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+      "translation": "Kailasa et Lalibela montrent pourquoi l’espace vide mérite autant d’attention que la roche survivante."
+    },
+    {
+      "source": "What was removed opened a court, a passage, or a room.",
+      "mt_input": "What was removed opened a court, a passage, or a room.",
+      "translation": "Ce qui était enlevé ouvrait une cour, un passage, une pièce."
+    },
+    {
+      "source": "The remaining material had to carry weight and serve a purpose.",
+      "mt_input": "The remaining material had to carry weight and serve a purpose.",
+      "translation": "Le matériau restant devait supporter du poids et servir à quelque chose."
+    },
+    {
+      "source": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+      "mt_input": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+      "translation": "Chez les nuraghi, la maçonnerie de soutien entoure la chambre et monte au-dessus d’elle."
+    },
+    {
+      "source": "Picture the camera moving from a broad outline towards a single contact between stones.",
+      "mt_input": "Picture the camera moving from a broad outline towards a single contact between stones.",
+      "translation": "Imaginez la caméra se déplaçant d’un contour large vers un seul contact entre les pierres."
+    },
+    {
+      "source": "The closer view does not reduce the achievement.",
+      "mt_input": "The closer view does not reduce the achievement.",
+      "translation": "Le regard plus attentif ne diminue pas la réalisation."
+    },
+    {
+      "source": "It restores the decisions hidden by the distant spectacle.",
+      "mt_input": "It restores the decisions hidden by the distant spectacle.",
+      "translation": "Il restitue les décisions cachées par le spectacle lointain."
+    },
+    {
+      "source": "Skill becomes visible through relationships, repeated across a larger task.",
+      "mt_input": "Skill becomes visible through relationships, repeated across a larger task.",
+      "translation": "La compétence devient visible à travers les relations, répétées sur une tâche plus grande."
+    }
+  ]
+}

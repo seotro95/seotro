@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Het omringende Ellora-complex bevat boeddhistische, hindoeïstische en jaïnistische monumenten. Kailasa behoort tot dat bredere landschap van rotsgebeelde ervaring, in plaats van in isolatie te verschijnen zonder voorgangers of buren. Stelt u zich een werknemer voor die een oppervlak onderzoekt voor de volgende snede. Textuur en bestaande breuken beïnvloeden waar kracht kan worden toegepast. De Archaeological Survey of India beschrijft bouwers die de gewrichtspatronen van de rots gebruikten tijdens opgravingen. Materiële kennis hoort in het verhaal. Gereedschappen zijn slechts één onderdeel; sequencing, arbeid, toegang en inspectie maken de grotere operatie mogelijk.",
+  "source_sha256": "9b22ac9329fe77af2dedbbbb7df5fec4577cd738c04a02222248d71d9a05fbf2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d2d5509d2197edd0cefe864d3dbdb69adee808817657b4de79e0666b8b1f7c1d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+      "mt_input": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+      "translation": "Het omringende Ellora-complex bevat boeddhistische, hindoeïstische en jaïnistische monumenten."
+    },
+    {
+      "source": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+      "mt_input": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+      "translation": "Kailasa behoort tot dat bredere landschap van rotsgebeelde ervaring, in plaats van in isolatie te verschijnen zonder voorgangers of buren."
+    },
+    {
+      "source": "Picture a worker examining a surface before the next cut.",
+      "mt_input": "Picture a worker examining a surface before the next cut.",
+      "translation": "Stelt u zich een werknemer voor die een oppervlak onderzoekt voor de volgende snede."
+    },
+    {
+      "source": "Texture and existing fractures affect where effort can be applied.",
+      "mt_input": "Texture and existing fractures affect where effort can be applied.",
+      "translation": "Textuur en bestaande breuken beïnvloeden waar kracht kan worden toegepast."
+    },
+    {
+      "source": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+      "mt_input": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+      "translation": "De Archaeological Survey of India beschrijft bouwers die de gewrichtspatronen van de rots gebruikten tijdens opgravingen."
+    },
+    {
+      "source": "Material knowledge belongs inside the story.",
+      "mt_input": "Material knowledge belongs inside the story.",
+      "translation": "Materiële kennis hoort in het verhaal."
+    },
+    {
+      "source": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+      "mt_input": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+      "translation": "Gereedschappen zijn slechts één onderdeel; sequencing, arbeid, toegang en inspectie maken de grotere operatie mogelijk."
+    }
+  ]
+}

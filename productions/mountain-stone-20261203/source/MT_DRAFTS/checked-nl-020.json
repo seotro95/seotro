@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "De groep werd niet noodzakelijkerwijs als één uniforme operatie voltooid, en de gedetailleerde volgorde ervan blijft een onderzoeksvraag. Tradities van wonderbaarlijke hulp behoren tot de geschiedenis van het geloof, niet een vervanging voor het bewijs van de bouw. Het religieuze doel is reëel, zelfs wanneer de volledige chronologie niet duidelijk is. Onze volgende bestemming is een scherpere test. Op foto’s uit Siberië lijken enorme blokken een muur te vormen. Voordat we vragen wie het gebouwd heeft, moeten we iets fundamenteler vaststellen: is het metselwerk?",
+  "source_sha256": "915a86c8ea719ba67191e6f952cb0ae25a6153aaf98bc656ae63f897a85009b7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c110c263bde2d5816230628e0b56c1274fd5e995cc633bccf54b11461906e6be",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+      "mt_input": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+      "translation": "De groep werd niet noodzakelijkerwijs als één uniforme operatie voltooid, en de gedetailleerde volgorde ervan blijft een onderzoeksvraag."
+    },
+    {
+      "source": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+      "mt_input": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+      "translation": "Tradities van wonderbaarlijke hulp behoren tot de geschiedenis van het geloof, niet een vervanging voor het bewijs van de bouw."
+    },
+    {
+      "source": "The religious purpose is real even where the full chronology is unsettled.",
+      "mt_input": "The religious purpose is real even where the full chronology is unsettled.",
+      "translation": "Het religieuze doel is reëel, zelfs wanneer de volledige chronologie niet duidelijk is."
+    },
+    {
+      "source": "Our next destination is a sharper test.",
+      "mt_input": "Our next destination is a sharper test.",
+      "translation": "Onze volgende bestemming is een scherpere test."
+    },
+    {
+      "source": "In pictures from Siberia, huge blocks seem to form a wall.",
+      "mt_input": "In pictures from Siberia, huge blocks seem to form a wall.",
+      "translation": "Op foto’s uit Siberië lijken enorme blokken een muur te vormen."
+    },
+    {
+      "source": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+      "mt_input": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+      "translation": "Voordat we vragen wie het gebouwd heeft, moeten we iets fundamenteler vaststellen: is het metselwerk?"
+    }
+  ]
+}

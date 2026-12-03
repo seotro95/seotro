@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Wejdź do nuraghe na Sardynii i spójrz w górę. Komora zwęża się, gdy jej kamienne ścieżki zbliżają się do szczytu. W sklepieniu wspornikowym kolejne kursy wystają do wewnątrz, zmniejszając otwór nad nimi. Różni się to od prawdziwego łuku wykonanego z jednostek w kształcie klina wokół krzywej. Gruby otaczający mur pomaga wspierać aranżację. Wyobraź sobie bezpieczne ułożenie jednego kamienia, a następnie zastanów się, jak daleko może sięgać następny kurs. Widoczna komora jest tylko częścią konstrukcji. Większość kamienia, który pełni funkcję podparcia, znajduje się poza przestrzenią, w której możesz stać.",
+  "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Enter a nuraghe in Sardinia and look upward.",
+      "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+      "translation": "Wejdź do nuraghe na Sardynii i spójrz w górę."
+    },
+    {
+      "source": "The chamber narrows as its stone courses approach the top.",
+      "mt_input": "The chamber narrows as its stone courses approach the top.",
+      "translation": "Komora zwęża się, gdy jej kamienne ścieżki zbliżają się do szczytu."
+    },
+    {
+      "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "translation": "W sklepieniu wspornikowym kolejne kursy wystają do wewnątrz, zmniejszając otwór nad nimi."
+    },
+    {
+      "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "translation": "Różni się to od prawdziwego łuku wykonanego z jednostek w kształcie klina wokół krzywej."
+    },
+    {
+      "source": "The thick surrounding masonry helps support the arrangement.",
+      "mt_input": "The thick surrounding masonry helps support the arrangement.",
+      "translation": "Gruby otaczający mur pomaga wspierać aranżację."
+    },
+    {
+      "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "translation": "Wyobraź sobie bezpieczne ułożenie jednego kamienia, a następnie zastanów się, jak daleko może sięgać następny kurs."
+    },
+    {
+      "source": "The visible chamber is only part of the structure.",
+      "mt_input": "The visible chamber is only part of the structure.",
+      "translation": "Widoczna komora jest tylko częścią konstrukcji."
+    },
+    {
+      "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "translation": "Większość kamienia, który pełni funkcję podparcia, znajduje się poza przestrzenią, w której możesz stać."
+    }
+  ]
+}

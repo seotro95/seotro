@@ -1,0 +1,55 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Su Nuraxi en Barumini hace visible el entorno más amplio. Una torre central estaba unida por torres subsidiarias, muros y un asentamiento circundante. Pertenece a la civilización nurágica de la Edad del Bronce de Cerdeña. Las ruinas no son evidencia de un pueblo sin identidad cultural. Camine más allá de una entrada de la torre hacia los restos de las habitaciones vecinas. El plan sugiere decisiones sobre el acceso, la recolección y la protección. Una torre sola puede parecer un rompecabezas con una respuesta faltante. Una torre entre otros edificios se convierte en parte de una comunidad cambiante.",
+  "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "mt_input": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "translation": "Su Nuraxi en Barumini hace visible el entorno más amplio."
+    },
+    {
+      "source": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "mt_input": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "translation": "Una torre central estaba unida por torres subsidiarias, muros y un asentamiento circundante."
+    },
+    {
+      "source": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "mt_input": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "translation": "Pertenece a la civilización nurágica de la Edad del Bronce de Cerdeña."
+    },
+    {
+      "source": "The ruins are not evidence of a people without a cultural identity.",
+      "mt_input": "The ruins are not evidence of a people without a cultural identity.",
+      "translation": "Las ruinas no son evidencia de un pueblo sin identidad cultural."
+    },
+    {
+      "source": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "mt_input": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "translation": "Camine más allá de una entrada de la torre hacia los restos de las habitaciones vecinas."
+    },
+    {
+      "source": "The plan suggests decisions about access, gathering, and protection.",
+      "mt_input": "The plan suggests decisions about access, gathering, and protection.",
+      "translation": "El plan sugiere decisiones sobre el acceso, la recolección y la protección."
+    },
+    {
+      "source": "A tower alone can look like a puzzle with one missing answer.",
+      "mt_input": "A tower alone can look like a puzzle with one missing answer.",
+      "translation": "Una torre sola puede parecer un rompecabezas con una respuesta faltante."
+    },
+    {
+      "source": "A tower among other buildings becomes part of a changing community.",
+      "mt_input": "A tower among other buildings becomes part of a changing community.",
+      "translation": "Una torre entre otros edificios se convierte en parte de una comunidad cambiante."
+    }
+  ]
+}

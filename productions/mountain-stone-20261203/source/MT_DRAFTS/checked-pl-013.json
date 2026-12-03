@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "W Kailasie rzeźbiona kolumna wznosi się z tej samej masy skalnej, co otaczająca ją architektura. Jest to Jaskinia Szesnaście w Ellorze, związana z władcą Rashtrakuta Kryszną Pierwszym w VIII wieku. Ludzkie i historyczne otoczenie nie jest puste. Zaskakującą cechą jest metoda. Wykopaliska ze zbocza wzgórza tworzyły architekturę poprzez zabieranie materiału. Wejdź na otwarty dziedziniec i spójrz w kierunku pozostałej skały wokół świątyni. Przestrzeń, którą zajmujesz, jest częścią dzieła, a nie tylko tłem za nim.",
+  "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "translation": "W Kailasie rzeźbiona kolumna wznosi się z tej samej masy skalnej, co otaczająca ją architektura."
+    },
+    {
+      "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+      "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+      "translation": "Jest to Jaskinia Szesnaście w Ellorze, związana z władcą Rashtrakuta Kryszną Pierwszym w VIII wieku."
+    },
+    {
+      "source": "The human and historical setting is not blank.",
+      "mt_input": "The human and historical setting is not blank.",
+      "translation": "Ludzkie i historyczne otoczenie nie jest puste."
+    },
+    {
+      "source": "The astonishing feature is the method.",
+      "mt_input": "The astonishing feature is the method.",
+      "translation": "Zaskakującą cechą jest metoda."
+    },
+    {
+      "source": "Excavation from the hillside created architecture by taking material away.",
+      "mt_input": "Excavation from the hillside created architecture by taking material away.",
+      "translation": "Wykopaliska ze zbocza wzgórza tworzyły architekturę poprzez zabieranie materiału."
+    },
+    {
+      "source": "Walk into the open court and look towards the remaining rock around the temple.",
+      "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+      "translation": "Wejdź na otwarty dziedziniec i spójrz w kierunku pozostałej skały wokół świątyni."
+    },
+    {
+      "source": "The space you occupy is part of the work, not merely the background behind it.",
+      "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+      "translation": "Przestrzeń, którą zajmujesz, jest częścią dzieła, a nie tylko tłem za nim."
+    }
+  ]
+}

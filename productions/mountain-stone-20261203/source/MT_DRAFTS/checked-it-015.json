@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Il complesso circostante di Ellora contiene monumenti buddisti, indù e giainisti. Kailasa appartiene a quel paesaggio più ampio di esperienza scavata nella roccia, piuttosto che apparire in isolamento senza predecessori o vicini. Immaginate un operaio che esamina una superficie prima del taglio successivo. La struttura e le fratture esistenti influenzano dove può essere applicato lo sforzo. L'Archaeological Survey of India descrive i costruttori che utilizzano i modelli di giunzione della roccia durante lo scavo. La conoscenza materiale appartiene all’interno della storia. Gli strumenti sono solo una parte; la sequenza, la manodopera, l'accesso e l'ispezione rendono possibile l'operazione più grande.",
+  "source_sha256": "9b22ac9329fe77af2dedbbbb7df5fec4577cd738c04a02222248d71d9a05fbf2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d2d5509d2197edd0cefe864d3dbdb69adee808817657b4de79e0666b8b1f7c1d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+      "mt_input": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+      "translation": "Il complesso circostante di Ellora contiene monumenti buddisti, indù e giainisti."
+    },
+    {
+      "source": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+      "mt_input": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+      "translation": "Kailasa appartiene a quel paesaggio più ampio di esperienza scavata nella roccia, piuttosto che apparire in isolamento senza predecessori o vicini."
+    },
+    {
+      "source": "Picture a worker examining a surface before the next cut.",
+      "mt_input": "Picture a worker examining a surface before the next cut.",
+      "translation": "Immaginate un operaio che esamina una superficie prima del taglio successivo."
+    },
+    {
+      "source": "Texture and existing fractures affect where effort can be applied.",
+      "mt_input": "Texture and existing fractures affect where effort can be applied.",
+      "translation": "La struttura e le fratture esistenti influenzano dove può essere applicato lo sforzo."
+    },
+    {
+      "source": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+      "mt_input": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+      "translation": "L'Archaeological Survey of India descrive i costruttori che utilizzano i modelli di giunzione della roccia durante lo scavo."
+    },
+    {
+      "source": "Material knowledge belongs inside the story.",
+      "mt_input": "Material knowledge belongs inside the story.",
+      "translation": "La conoscenza materiale appartiene all’interno della storia."
+    },
+    {
+      "source": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+      "mt_input": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+      "translation": "Gli strumenti sono solo una parte; la sequenza, la manodopera, l'accesso e l'ispezione rendono possibile l'operazione più grande."
+    }
+  ]
+}

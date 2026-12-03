@@ -1,0 +1,45 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "En påstått soljustering trenger sin egen kjede av resonnement. Plasser øyet på et foreslått synspunkt og følg linjen mot horisonten. Spør deretter om de relevante steinene forblir i sine tidligere posisjoner, om den opprinnelige horisonten er forstått, og om andre bevis støtter tilsiktet observasjon. En visuelt tilfredsstillende soloppgang er en observasjon, ikke en komplett byggehistorie. Forestill deg det samme stedet på en annen årstid og fra et annet ståsted. Å teste forslaget betyr å registrere alternativene, ikke bare velge det mest overbevisende bildet.",
+  "source_sha256": "e620ccff6b1ac5478aea9c2559934af4c25189462d955b4fd7adc3ad7ad61a50",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4ba8a7b2ca472ba9fc0fd69d60d834213f80f6618676f25cc7870e3296fba18d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A claimed solar alignment needs its own chain of reasoning.",
+      "mt_input": "A claimed solar alignment needs its own chain of reasoning.",
+      "translation": "En påstått soljustering trenger sin egen kjede av resonnement."
+    },
+    {
+      "source": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "mt_input": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "translation": "Plasser øyet på et foreslått synspunkt og følg linjen mot horisonten."
+    },
+    {
+      "source": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "mt_input": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "translation": "Spør deretter om de relevante steinene forblir i sine tidligere posisjoner, om den opprinnelige horisonten er forstått, og om andre bevis støtter tilsiktet observasjon."
+    },
+    {
+      "source": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "mt_input": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "translation": "En visuelt tilfredsstillende soloppgang er en observasjon, ikke en komplett byggehistorie."
+    },
+    {
+      "source": "Picture the same place at a different season and from a different standing point.",
+      "mt_input": "Picture the same place at a different season and from a different standing point.",
+      "translation": "Forestill deg det samme stedet på en annen årstid og fra et annet ståsted."
+    },
+    {
+      "source": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "mt_input": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "translation": "Å teste forslaget betyr å registrere alternativene, ikke bare velge det mest overbevisende bildet."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Kuvittele, että tutkit pientä palaa puuhiiltä, joka on tallennettu kivimuodon lähelle. Radiohiilitulos koskee kyseisen näytteen orgaanista ainetta. Jotta voimme yhdistää sen rakentamiseen, meidän on tiedettävä, miten se tuli tähän asemaan. Oliko se sinetöity rakennustapahtumalla? Kuuluiko se aikaisempaan tulipaloon? Voisiko myöhempi häiriö olla siirtänyt sitä? Kysymykset yhdistävät päivämäärän toimintaan. Tämä on sama ongelma, joka teki syvän maaperän iän riittämättömäksi Gunung Padangissa. Vanha toiminta mäellä ei anna tietoa jokaisen rakennuksen iästä.",
+  "source_sha256": "dc5e74a767a68158525909734e299e3aed9c6f66647a8ec7c71e1407e0013fec",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7e39af860eb037cf7bad2edd7dc7d2531263d78b7d0dc8bafb824b51382b2bdb",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+      "mt_input": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+      "translation": "Kuvittele, että tutkit pientä palaa puuhiiltä, joka on tallennettu kivimuodon lähelle."
+    },
+    {
+      "source": "A radiocarbon result concerns the organic material in that sample.",
+      "mt_input": "A radiocarbon result concerns the organic material in that sample.",
+      "translation": "Radiohiilitulos koskee kyseisen näytteen orgaanista ainetta."
+    },
+    {
+      "source": "To link it to construction, we need to know how it entered that position.",
+      "mt_input": "To link it to construction, we need to know how it entered that position.",
+      "translation": "Jotta voimme yhdistää sen rakentamiseen, meidän on tiedettävä, miten se tuli tähän asemaan."
+    },
+    {
+      "source": "Was it sealed by the building event?",
+      "mt_input": "Was it sealed by the building event?",
+      "translation": "Oliko se sinetöity rakennustapahtumalla?"
+    },
+    {
+      "source": "Did it belong to an earlier fire?",
+      "mt_input": "Did it belong to an earlier fire?",
+      "translation": "Kuuluiko se aikaisempaan tulipaloon?"
+    },
+    {
+      "source": "Could later disturbance have moved it?",
+      "mt_input": "Could later disturbance have moved it?",
+      "translation": "Voisiko myöhempi häiriö olla siirtänyt sitä?"
+    },
+    {
+      "source": "The questions connect the date to an action.",
+      "mt_input": "The questions connect the date to an action.",
+      "translation": "Kysymykset yhdistävät päivämäärän toimintaan."
+    },
+    {
+      "source": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+      "mt_input": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+      "translation": "Tämä on sama ongelma, joka teki syvän maaperän iän riittämättömäksi Gunung Padangissa."
+    },
+    {
+      "source": "Old activity on a hill does not date every structure on it.",
+      "mt_input": "Old activity on a hill does not date every structure on it.",
+      "translation": "Vanha toiminta mäellä ei anna tietoa jokaisen rakennuksen iästä."
+    }
+  ]
+}

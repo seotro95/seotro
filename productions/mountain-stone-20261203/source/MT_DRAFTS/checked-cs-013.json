@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "V Kailase stojí vyřezávaný sloup ze stejného skalního masivu jako architektura kolem něj. Toto je jeskyně šestnáct v Ellora, spojená s Rashtrakuta vládce Krišna první v 8. století. Lidské a historické prostředí není prázdné. Úžasnou vlastností je metoda. Výkop ze svahu vytvořil architekturu odebráním materiálu. Projděte do otevřeného dvora a podívejte se směrem ke zbývající skále kolem chrámu. Prostor, který zabíráte, je součástí díla, ne jen pozadím za ním.",
+  "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "translation": "V Kailase stojí vyřezávaný sloup ze stejného skalního masivu jako architektura kolem něj."
+    },
+    {
+      "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+      "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+      "translation": "Toto je jeskyně šestnáct v Ellora, spojená s Rashtrakuta vládce Krišna první v 8. století."
+    },
+    {
+      "source": "The human and historical setting is not blank.",
+      "mt_input": "The human and historical setting is not blank.",
+      "translation": "Lidské a historické prostředí není prázdné."
+    },
+    {
+      "source": "The astonishing feature is the method.",
+      "mt_input": "The astonishing feature is the method.",
+      "translation": "Úžasnou vlastností je metoda."
+    },
+    {
+      "source": "Excavation from the hillside created architecture by taking material away.",
+      "mt_input": "Excavation from the hillside created architecture by taking material away.",
+      "translation": "Výkop ze svahu vytvořil architekturu odebráním materiálu."
+    },
+    {
+      "source": "Walk into the open court and look towards the remaining rock around the temple.",
+      "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+      "translation": "Projděte do otevřeného dvora a podívejte se směrem ke zbývající skále kolem chrámu."
+    },
+    {
+      "source": "The space you occupy is part of the work, not merely the background behind it.",
+      "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+      "translation": "Prostor, který zabíráte, je součástí díla, ne jen pozadím za ním."
+    }
+  ]
+}

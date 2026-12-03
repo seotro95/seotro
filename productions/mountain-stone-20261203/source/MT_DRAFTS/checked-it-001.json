@@ -1,0 +1,45 @@
+{
+  "id": 1,
+  "section": 1,
+  "paragraph": 1,
+  "text": "Una cucitura dritta taglia attraverso una parete di montagna. Qualcuno ha costruito questo, o la roccia si è rotta in quel modo? In nove luoghi, la pietra diventa una terrazza, una torre, una chiesa, e talvolta solo la suggestione di un muro. La vera domanda è più acuta di chi avrebbe potuto farlo. Quali indizi rivelano il lavoro umano e quali sembrano solo convincenti? La nostra prima risposta ci aspetta sotto una collina verde a Giava, dove l'età di un campione è diventata una storia molto più grande.",
+  "source_sha256": "62f3fe33dd0bf981a1590b6bd57514e55bc6170fe57a8d0f65e8274d07edfb9b",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d57705d3415916bf8a0a26018fcf53ee31d9ac29181b0b23594180b5c7c94f2b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A straight seam cuts across a mountain face.",
+      "mt_input": "A straight seam cuts across a mountain face.",
+      "translation": "Una cucitura dritta taglia attraverso una parete di montagna."
+    },
+    {
+      "source": "Did someone build this, or did the rock break that way?",
+      "mt_input": "Did someone build this, or did the rock break that way?",
+      "translation": "Qualcuno ha costruito questo, o la roccia si è rotta in quel modo?"
+    },
+    {
+      "source": "Across nine places, stone becomes a terrace, a tower, a church, and sometimes only the suggestion of a wall.",
+      "mt_input": "Across nine places, stone becomes a terrace, a tower, a church, and sometimes only the suggestion of a wall.",
+      "translation": "In nove luoghi, la pietra diventa una terrazza, una torre, una chiesa, e talvolta solo la suggestione di un muro."
+    },
+    {
+      "source": "The real question is sharper than who could possibly have done it.",
+      "mt_input": "The real question is sharper than who could possibly have done it.",
+      "translation": "La vera domanda è più acuta di chi avrebbe potuto farlo."
+    },
+    {
+      "source": "Which clues reveal human work, and which merely look convincing?",
+      "mt_input": "Which clues reveal human work, and which merely look convincing?",
+      "translation": "Quali indizi rivelano il lavoro umano e quali sembrano solo convincenti?"
+    },
+    {
+      "source": "Our first answer waits beneath a green hill in Java, where the age of a sample became a much bigger story.",
+      "mt_input": "Our first answer waits beneath a green hill in Java, where the age of a sample became a much bigger story.",
+      "translation": "La nostra prima risposta ci aspetta sotto una collina verde a Giava, dove l'età di un campione è diventata una storia molto più grande."
+    }
+  ]
+}

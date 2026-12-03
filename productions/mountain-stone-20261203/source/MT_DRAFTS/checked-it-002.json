@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Gunung Padang ha terrazze di pietra su una collina vulcanica. Ma l'affermazione che l'intera collina nascondeva una piramide straordinariamente antica ha incontrato un problema specifico. Nel 2024, la rivista ha ritirato il documento dietro questa affermazione. I campioni cruciali del suolo non erano stati collegati in modo sicuro alle caratteristiche che dimostrano la costruzione. Una data per il materiale organico non diventa automaticamente una data per un edificio. Immaginate di trovare vecchio carbone sotto la porta di casa. Potrebbe essere più vecchio della casa. L'anello mancante è più importante del numero impressionante.",
+  "source_sha256": "3ea4afb860c353d3261bf7f034494597014fa00bfeec941db3f015d5fb4005d7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "63705dafbec6ac7c22812d976baa33038237090a8548515db19daa4348bf3a03",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "2024"
+  ],
+  "numeric_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Gunung Padang has stone terraces on a volcanic hill.",
+      "mt_input": "Gunung Padang has stone terraces on a volcanic hill.",
+      "translation": "Gunung Padang ha terrazze di pietra su una collina vulcanica."
+    },
+    {
+      "source": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+      "mt_input": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+      "translation": "Ma l'affermazione che l'intera collina nascondeva una piramide straordinariamente antica ha incontrato un problema specifico."
+    },
+    {
+      "source": "In twenty twenty-four, the journal retracted the paper behind that claim.",
+      "mt_input": "In 2024, the journal retracted the paper behind that claim.",
+      "translation": "Nel 2024, la rivista ha ritirato il documento dietro questa affermazione."
+    },
+    {
+      "source": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+      "mt_input": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+      "translation": "I campioni cruciali del suolo non erano stati collegati in modo sicuro alle caratteristiche che dimostrano la costruzione."
+    },
+    {
+      "source": "A date for organic material does not automatically become a date for a building.",
+      "mt_input": "A date for organic material does not automatically become a date for a building.",
+      "translation": "Una data per il materiale organico non diventa automaticamente una data per un edificio."
+    },
+    {
+      "source": "Imagine finding old charcoal beneath your doorstep.",
+      "mt_input": "Imagine finding old charcoal beneath your doorstep.",
+      "translation": "Immaginate di trovare vecchio carbone sotto la porta di casa."
+    },
+    {
+      "source": "It might be older than the house.",
+      "mt_input": "It might be older than the house.",
+      "translation": "Potrebbe essere più vecchio della casa."
+    },
+    {
+      "source": "The missing link matters more than the impressive number.",
+      "mt_input": "The missing link matters more than the impressive number.",
+      "translation": "L'anello mancante è più importante del numero impressionante."
+    }
+  ]
+}

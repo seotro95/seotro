@@ -1,0 +1,45 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Le attività precise di ogni stanza non sono stabilite, ma questo non lascia l'intera classe di edifici senza spiegazione. L'architettura, i reperti associati e i modelli di insediamento consentono domande più specifiche. Anche una spiegazione convincente per una camera non dovrebbe essere applicata automaticamente a tutte le torri dell'isola. Nel New Hampshire, un altro complesso di pietre riporta il problema della data. Un frammento oscuro ha un'età antica. Come mostriamo che appartiene al muro accanto ad esso?",
+  "source_sha256": "e5ad4cc85167c1aa42ca522686ec5306c66b03eab2d827d28c815b7cc61cb618",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8dd39836cb626d464422846983c96e84481881f58efa346b07353acebf63087b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+      "mt_input": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+      "translation": "Le attività precise di ogni stanza non sono stabilite, ma questo non lascia l'intera classe di edifici senza spiegazione."
+    },
+    {
+      "source": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+      "mt_input": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+      "translation": "L'architettura, i reperti associati e i modelli di insediamento consentono domande più specifiche."
+    },
+    {
+      "source": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+      "mt_input": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+      "translation": "Anche una spiegazione convincente per una camera non dovrebbe essere applicata automaticamente a tutte le torri dell'isola."
+    },
+    {
+      "source": "In New Hampshire, another stone complex brings the date problem back.",
+      "mt_input": "In New Hampshire, another stone complex brings the date problem back.",
+      "translation": "Nel New Hampshire, un altro complesso di pietre riporta il problema della data."
+    },
+    {
+      "source": "A dark fragment has an ancient age.",
+      "mt_input": "A dark fragment has an ancient age.",
+      "translation": "Un frammento oscuro ha un'età antica."
+    },
+    {
+      "source": "How do we show that it belongs to the wall beside it?",
+      "mt_input": "How do we show that it belongs to the wall beside it?",
+      "translation": "Come mostriamo che appartiene al muro accanto ad esso?"
+    }
+  ]
+}

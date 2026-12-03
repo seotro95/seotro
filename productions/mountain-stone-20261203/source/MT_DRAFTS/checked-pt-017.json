@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "Em Lalibela, o telhado em forma de cruz de Biete Ghiorgis aparece abaixo do solo ao seu redor. Mova-se em direção à borda e a forma se abre em uma igreja dentro de um pátio profundo cortado em rocha. O famoso grupo contém onze igrejas, ligadas à história cristã medieval da Etiópia e à tradição do rei Lalibela. Seus caminhos e significados sagrados também os conectam com a ideia de uma Nova Jerusalém. Esta é uma paisagem religiosa viva. Sua história inclui as pessoas que continuam se aproximando das igrejas, não apenas o momento da escavação.",
+  "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "mt_input": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "translation": "Em Lalibela, o telhado em forma de cruz de Biete Ghiorgis aparece abaixo do solo ao seu redor."
+    },
+    {
+      "source": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "mt_input": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "translation": "Mova-se em direção à borda e a forma se abre em uma igreja dentro de um pátio profundo cortado em rocha."
+    },
+    {
+      "source": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "mt_input": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "translation": "O famoso grupo contém onze igrejas, ligadas à história cristã medieval da Etiópia e à tradição do rei Lalibela."
+    },
+    {
+      "source": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "mt_input": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "translation": "Seus caminhos e significados sagrados também os conectam com a ideia de uma Nova Jerusalém."
+    },
+    {
+      "source": "This is a living religious landscape.",
+      "mt_input": "This is a living religious landscape.",
+      "translation": "Esta é uma paisagem religiosa viva."
+    },
+    {
+      "source": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "mt_input": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "translation": "Sua história inclui as pessoas que continuam se aproximando das igrejas, não apenas o momento da escavação."
+    }
+  ]
+}

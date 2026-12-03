@@ -1,0 +1,54 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Katskhi-pelaren reser sig cirka 40 meter över marken i västra Georgien. Den naturliga pelaren bär resterna av en liten religiös inrättning på sin topp. Dess storlek är nästan intim jämfört med en stad, men ändå har varje användbart föremål en extra resa innan det kan anlända. Sten, timmer, mat och vatten måste övervinna samma höjd. Föreställ dig att du står på botten med en behållare i händerna. Att titta upp är lätt. Att leverera det du bär är det verkliga ingenjörsproblemet.",
+  "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "40"
+  ],
+  "numeric_seen": [
+    "40"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Katskhi Pillar rises around forty metres above the ground in western Georgia.",
+      "mt_input": "Katskhi Pillar rises around 40 metres above the ground in western Georgia.",
+      "translation": "Katskhi-pelaren reser sig cirka 40 meter över marken i västra Georgien."
+    },
+    {
+      "source": "The natural column carries the remains of a small religious establishment on its summit.",
+      "mt_input": "The natural column carries the remains of a small religious establishment on its summit.",
+      "translation": "Den naturliga pelaren bär resterna av en liten religiös inrättning på sin topp."
+    },
+    {
+      "source": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "mt_input": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "translation": "Dess storlek är nästan intim jämfört med en stad, men ändå har varje användbart föremål en extra resa innan det kan anlända."
+    },
+    {
+      "source": "Stone, timber, food, and water must overcome the same height.",
+      "mt_input": "Stone, timber, food, and water must overcome the same height.",
+      "translation": "Sten, timmer, mat och vatten måste övervinna samma höjd."
+    },
+    {
+      "source": "Imagine standing at the bottom with a container in your hands.",
+      "mt_input": "Imagine standing at the bottom with a container in your hands.",
+      "translation": "Föreställ dig att du står på botten med en behållare i händerna."
+    },
+    {
+      "source": "Looking up is easy.",
+      "mt_input": "Looking up is easy.",
+      "translation": "Att titta upp är lätt."
+    },
+    {
+      "source": "Delivering what you carry is the real engineering problem.",
+      "mt_input": "Delivering what you carry is the real engineering problem.",
+      "translation": "Att leverera det du bär är det verkliga ingenjörsproblemet."
+    }
+  ]
+}

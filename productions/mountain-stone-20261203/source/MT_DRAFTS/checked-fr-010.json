@@ -1,0 +1,59 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Une expédition moderne a atteint le sommet en 1944. Il s’agissait d’une enquête moderne documentée, et non de la première arrivée humaine à un endroit déjà bâti. Les vestiges du sommet appartiennent à l'histoire chrétienne de la Géorgie et aux traditions de retraite religieuse. La colonne de pierre est naturelle; l'occupation au-dessus d'elle est humaine. De la forêt, ces deux histoires peuvent sembler un monument impossible. Déplacez-vous plus près et ils se séparent. Le rocher fournit un emplacement difficile. Les gens décident d’y vivre et doivent organiser un moyen de continuer à y vivre.",
+  "source_sha256": "85712cd7c085d132491b9e16c2a3abeb80d0ff5177d0b9625401f47a501aff57",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3b773929ecffe4f0da8440fed4cc3b266276d7731142bd5ca117f886bfd60758",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1944"
+  ],
+  "numeric_seen": [
+    "1944"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A modern survey expedition reached the summit in nineteen forty-four.",
+      "mt_input": "A modern survey expedition reached the summit in 1944.",
+      "translation": "Une expédition moderne a atteint le sommet en 1944."
+    },
+    {
+      "source": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+      "mt_input": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+      "translation": "Il s’agissait d’une enquête moderne documentée, et non de la première arrivée humaine à un endroit déjà bâti."
+    },
+    {
+      "source": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+      "mt_input": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+      "translation": "Les vestiges du sommet appartiennent à l'histoire chrétienne de la Géorgie et aux traditions de retraite religieuse."
+    },
+    {
+      "source": "The stone column is natural; the occupation above it is human.",
+      "mt_input": "The stone column is natural; the occupation above it is human.",
+      "translation": "La colonne de pierre est naturelle; l'occupation au-dessus d'elle est humaine."
+    },
+    {
+      "source": "From the forest, those two histories can appear to be one impossible monument.",
+      "mt_input": "From the forest, those two histories can appear to be one impossible monument.",
+      "translation": "De la forêt, ces deux histoires peuvent sembler un monument impossible."
+    },
+    {
+      "source": "Move closer and they separate.",
+      "mt_input": "Move closer and they separate.",
+      "translation": "Déplacez-vous plus près et ils se séparent."
+    },
+    {
+      "source": "The rock provides a difficult location.",
+      "mt_input": "The rock provides a difficult location.",
+      "translation": "Le rocher fournit un emplacement difficile."
+    },
+    {
+      "source": "People decide to live there and must organize a way to keep living there.",
+      "mt_input": "People decide to live there and must organize a way to keep living there.",
+      "translation": "Les gens décident d’y vivre et doivent organiser un moyen de continuer à y vivre."
+    }
+  ]
+}

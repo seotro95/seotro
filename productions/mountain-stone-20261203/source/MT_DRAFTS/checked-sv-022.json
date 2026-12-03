@@ -1,0 +1,50 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Granit kan utveckla fogar som delar den i regelbundna massor. Förväxling och erosion kan förstora dessa uppdelningar och exponera de återstående blocken. Tänk dig en medvetet förenklad utomhusmodell: en obruten bergmassa utvecklar korsande sprickor, sedan tas löst material bort mellan dem. Det som återstår börjar likna banor av gigantisk sten. Ingen murare har gått in i modellen. Detta visar en naturlig mekanism, inte en fullständig geologisk undersökning av varje egenskap i Sibirien. Det talar om för oss vad ett konstruktionsanspråk skulle behöva skilja sig från.",
+  "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Granite can develop joints that divide it into regular-looking masses.",
+      "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+      "translation": "Granit kan utveckla fogar som delar den i regelbundna massor."
+    },
+    {
+      "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "translation": "Förväxling och erosion kan förstora dessa uppdelningar och exponera de återstående blocken."
+    },
+    {
+      "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "translation": "Tänk dig en medvetet förenklad utomhusmodell: en obruten bergmassa utvecklar korsande sprickor, sedan tas löst material bort mellan dem."
+    },
+    {
+      "source": "What remains begins to resemble courses of giant stone.",
+      "mt_input": "What remains begins to resemble courses of giant stone.",
+      "translation": "Det som återstår börjar likna banor av gigantisk sten."
+    },
+    {
+      "source": "No mason has entered the model.",
+      "mt_input": "No mason has entered the model.",
+      "translation": "Ingen murare har gått in i modellen."
+    },
+    {
+      "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "translation": "Detta visar en naturlig mekanism, inte en fullständig geologisk undersökning av varje egenskap i Sibirien."
+    },
+    {
+      "source": "It tells us what a construction claim would have to distinguish itself from.",
+      "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+      "translation": "Det talar om för oss vad ett konstruktionsanspråk skulle behöva skilja sig från."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Imagine uma sequência ilustrativa começando no topo de uma massa sólida. O espaço de trabalho se abre em torno da estrutura pretendida. Mais rocha sai, enquanto o material selecionado permanece para se tornar paredes, colunas e superfícies esculpidas. Os trabalhadores devem manter o controle do que eles estão salvando tão cuidadosamente quanto o que eles estão removendo. Um pedaço cortado não pode ser colocado de volta como uma rocha intacta. Isso torna o planejamento e o controle importantes. Não torna impossível o trabalho humano qualificado. O espaço negativo é um registro de decisões tanto quanto o próprio templo.",
+  "source_sha256": "0f85e7c83f0264aacc1b044a262edef9736ca121bf0da9a2c3ea8414cef5c703",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e5270db0e11f06dd38a320aad483cad061751b777e143a8d88a3d7653745087c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+      "mt_input": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+      "translation": "Imagine uma sequência ilustrativa começando no topo de uma massa sólida."
+    },
+    {
+      "source": "Working space opens around the intended structure.",
+      "mt_input": "Working space opens around the intended structure.",
+      "translation": "O espaço de trabalho se abre em torno da estrutura pretendida."
+    },
+    {
+      "source": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+      "mt_input": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+      "translation": "Mais rocha sai, enquanto o material selecionado permanece para se tornar paredes, colunas e superfícies esculpidas."
+    },
+    {
+      "source": "The workers must keep track of what they are saving as carefully as what they are removing.",
+      "mt_input": "The workers must keep track of what they are saving as carefully as what they are removing.",
+      "translation": "Os trabalhadores devem manter o controle do que eles estão salvando tão cuidadosamente quanto o que eles estão removendo."
+    },
+    {
+      "source": "A piece cut away cannot be put back as unbroken rock.",
+      "mt_input": "A piece cut away cannot be put back as unbroken rock.",
+      "translation": "Um pedaço cortado não pode ser colocado de volta como uma rocha intacta."
+    },
+    {
+      "source": "That makes planning and control important.",
+      "mt_input": "That makes planning and control important.",
+      "translation": "Isso torna o planejamento e o controle importantes."
+    },
+    {
+      "source": "It does not make skilled human work impossible.",
+      "mt_input": "It does not make skilled human work impossible.",
+      "translation": "Não torna impossível o trabalho humano qualificado."
+    },
+    {
+      "source": "The negative space is a record of decisions as much as the temple itself.",
+      "mt_input": "The negative space is a record of decisions as much as the temple itself.",
+      "translation": "O espaço negativo é um registro de decisões tanto quanto o próprio templo."
+    }
+  ]
+}

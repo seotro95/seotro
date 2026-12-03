@@ -1,0 +1,50 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Yksittäisten työntekijöiden nimet ovat usein kadonneet, ja jotkut rakennusjaksot ovat jääneet kesken. Tämä on vastauksen raja, eikä se ole syy lopettaa tutkimukset. Seuraa louhosmerkkejä, maan alle jääneitä pintoja, tasonvaihdoksia ja reittejä hyödyllisten kohteiden välillä. Jokainen niistä voi tuoda ihmisen tai toiminnan takaisin näkyviin. Avausaukkomme pyytää vihdoin todisteita legendan sijaan. Kivet voivat kertoa meille enemmän, kun kysymme täsmällistä kysymystä. Mikä jäljellä oleva jälki paljastaa Baalbekin keskeneräisen kuljetustarinan seuraavan vaiheen?",
+  "source_sha256": "b3140a9ef228dcec64d7a6874a3d683ab83f14645726bbca8918142e217a4909",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0e28515cbc33ed66f8d559c7472c9b44d4ba74c045be028798b991208316fbca",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+      "mt_input": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+      "translation": "Yksittäisten työntekijöiden nimet ovat usein kadonneet, ja jotkut rakennusjaksot ovat jääneet kesken."
+    },
+    {
+      "source": "That is the boundary of the answer, not a reason to stop investigating.",
+      "mt_input": "That is the boundary of the answer, not a reason to stop investigating.",
+      "translation": "Tämä on vastauksen raja, eikä se ole syy lopettaa tutkimukset."
+    },
+    {
+      "source": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+      "mt_input": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+      "translation": "Seuraa louhosmerkkejä, maan alle jääneitä pintoja, tasonvaihdoksia ja reittejä hyödyllisten kohteiden välillä."
+    },
+    {
+      "source": "Each can bring a person or an operation back into view.",
+      "mt_input": "Each can bring a person or an operation back into view.",
+      "translation": "Jokainen niistä voi tuoda ihmisen tai toiminnan takaisin näkyviin."
+    },
+    {
+      "source": "Our opening seam finally asks for evidence instead of a legend.",
+      "mt_input": "Our opening seam finally asks for evidence instead of a legend.",
+      "translation": "Avausaukkomme pyytää vihdoin todisteita legendan sijaan."
+    },
+    {
+      "source": "The stones can tell us more when we ask a precise question.",
+      "mt_input": "The stones can tell us more when we ask a precise question.",
+      "translation": "Kivet voivat kertoa meille enemmän, kun kysymme täsmällistä kysymystä."
+    },
+    {
+      "source": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+      "mt_input": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+      "translation": "Mikä jäljellä oleva jälki paljastaa Baalbekin keskeneräisen kuljetustarinan seuraavan vaiheen?"
+    }
+  ]
+}

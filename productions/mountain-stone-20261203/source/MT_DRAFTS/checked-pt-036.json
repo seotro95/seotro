@@ -1,0 +1,45 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "A sequência exata do transporte não está totalmente recuperada, mas a plataforma monumental pertence à antiga história arquitetônica de Baalbek, incluindo seu santuário romano. As alegações de que as máquinas modernas não podem levantar pesos comparáveis estão erradas: guindastes especializados têm capacidades nominais acima delas sob condições específicas. Isso não resolve a operação antiga. Remove uma comparação enganosa. Podemos agora voltar à costura de abertura com nove problemas de evidência diferentes em mente. Que perguntas permanecem uma vez que nós paramos de transformar cada detalhe perdido em uma civilização perdida?",
+  "source_sha256": "cdd7f6e62a420a135b70164ea2ab773c16fa21e33275ac6e87452063ba046983",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "translation": "A sequência exata do transporte não está totalmente recuperada, mas a plataforma monumental pertence à antiga história arquitetônica de Baalbek, incluindo seu santuário romano."
+    },
+    {
+      "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "translation": "As alegações de que as máquinas modernas não podem levantar pesos comparáveis estão erradas: guindastes especializados têm capacidades nominais acima delas sob condições específicas."
+    },
+    {
+      "source": "That does not solve the ancient operation.",
+      "mt_input": "That does not solve the ancient operation.",
+      "translation": "Isso não resolve a operação antiga."
+    },
+    {
+      "source": "It removes a misleading comparison.",
+      "mt_input": "It removes a misleading comparison.",
+      "translation": "Remove uma comparação enganosa."
+    },
+    {
+      "source": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "mt_input": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "translation": "Podemos agora voltar à costura de abertura com nove problemas de evidência diferentes em mente."
+    },
+    {
+      "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "translation": "Que perguntas permanecem uma vez que nós paramos de transformar cada detalhe perdido em uma civilização perdida?"
+    }
+  ]
+}

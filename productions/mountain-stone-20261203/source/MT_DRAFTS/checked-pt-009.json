@@ -1,0 +1,54 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "O Pilar de Katskhi sobe cerca de 40 metros acima do solo no oeste da Geórgia. A coluna natural carrega os restos de um pequeno estabelecimento religioso em seu cume. Sua escala é quase íntima em comparação com uma cidade, mas cada objeto útil tem uma viagem extra antes de chegar. Pedra, madeira, comida e água devem superar a mesma altura. Imagine-se em pé no fundo com um recipiente em suas mãos. Olhar para cima é fácil. Entregar o que você carrega é o verdadeiro problema de engenharia.",
+  "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "40"
+  ],
+  "numeric_seen": [
+    "40"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Katskhi Pillar rises around forty metres above the ground in western Georgia.",
+      "mt_input": "Katskhi Pillar rises around 40 metres above the ground in western Georgia.",
+      "translation": "O Pilar de Katskhi sobe cerca de 40 metros acima do solo no oeste da Geórgia."
+    },
+    {
+      "source": "The natural column carries the remains of a small religious establishment on its summit.",
+      "mt_input": "The natural column carries the remains of a small religious establishment on its summit.",
+      "translation": "A coluna natural carrega os restos de um pequeno estabelecimento religioso em seu cume."
+    },
+    {
+      "source": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "mt_input": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "translation": "Sua escala é quase íntima em comparação com uma cidade, mas cada objeto útil tem uma viagem extra antes de chegar."
+    },
+    {
+      "source": "Stone, timber, food, and water must overcome the same height.",
+      "mt_input": "Stone, timber, food, and water must overcome the same height.",
+      "translation": "Pedra, madeira, comida e água devem superar a mesma altura."
+    },
+    {
+      "source": "Imagine standing at the bottom with a container in your hands.",
+      "mt_input": "Imagine standing at the bottom with a container in your hands.",
+      "translation": "Imagine-se em pé no fundo com um recipiente em suas mãos."
+    },
+    {
+      "source": "Looking up is easy.",
+      "mt_input": "Looking up is easy.",
+      "translation": "Olhar para cima é fácil."
+    },
+    {
+      "source": "Delivering what you carry is the real engineering problem.",
+      "mt_input": "Delivering what you carry is the real engineering problem.",
+      "translation": "Entregar o que você carrega é o verdadeiro problema de engenharia."
+    }
+  ]
+}

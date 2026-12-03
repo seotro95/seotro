@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Immaginate di seguire un passaggio verso una porta. La roccia rimane accanto a te mentre il cielo diventa una striscia più stretta sopra di te. I costruttori hanno organizzato lo spazio vuoto intorno allo spazio solido: approcci, cortili, ingressi e stanze. Alcune chiese sono forme indipendenti scavate nella roccia; altre rimangono in parte collegate alla massa circostante. Chiamare ogni esempio un blocco isolato identico nasconderebbe le differenze. Lascia che la fotocamera segua invece un percorso. Un percorso discendente trasforma un enorme scavo in una sequenza che il corpo può comprendere, un cambio di livello alla volta.",
+  "source_sha256": "ab28f231117de1ad3b8e3585b1425e5298d41bc55e1ba6fccf7b81227ada1a31",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8d92a4a0545a6c04d06fcf86bad1de9be4b699024fa0ce9305da0c98b93c23ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine following a passage down towards a doorway.",
+      "mt_input": "Imagine following a passage down towards a doorway.",
+      "translation": "Immaginate di seguire un passaggio verso una porta."
+    },
+    {
+      "source": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+      "mt_input": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+      "translation": "La roccia rimane accanto a te mentre il cielo diventa una striscia più stretta sopra di te."
+    },
+    {
+      "source": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+      "mt_input": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+      "translation": "I costruttori hanno organizzato lo spazio vuoto intorno allo spazio solido: approcci, cortili, ingressi e stanze."
+    },
+    {
+      "source": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+      "mt_input": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+      "translation": "Alcune chiese sono forme indipendenti scavate nella roccia; altre rimangono in parte collegate alla massa circostante."
+    },
+    {
+      "source": "Calling every example an identical isolated block would hide the differences.",
+      "mt_input": "Calling every example an identical isolated block would hide the differences.",
+      "translation": "Chiamare ogni esempio un blocco isolato identico nasconderebbe le differenze."
+    },
+    {
+      "source": "Let the camera follow one route instead.",
+      "mt_input": "Let the camera follow one route instead.",
+      "translation": "Lascia che la fotocamera segua invece un percorso."
+    },
+    {
+      "source": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+      "mt_input": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+      "translation": "Un percorso discendente trasforma un enorme scavo in una sequenza che il corpo può comprendere, un cambio di livello alla volta."
+    }
+  ]
+}

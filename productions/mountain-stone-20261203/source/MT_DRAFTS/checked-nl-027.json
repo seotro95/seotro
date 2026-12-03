@@ -1,0 +1,50 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "In heel Sardinië komen duizenden nuraghi voor in verschillende opstellingen. Die verscheidenheid is belangrijker dan iedereen hetzelfde label toe te kennen. Een constructie kan dienen als verdediging, autoriteit, verblijfplaats of gemeenschapsleven op manieren die ook in de loop van de tijd veranderen. Stel je voor dat je terugkeert naar dezelfde ingang nadat een muur in de buurt is toegevoegd. De stenen deuropening is niet verplaatst, maar het benaderen ervan is nu een andere ervaring. Bij Su Nuraxi maakt het bewijs van verandering en latere bezetting tijd deel uit van het plan. Eén overgebleven weergave kan meerdere gebruiksfasen bevatten.",
+  "source_sha256": "f4f66ad2d998e53bf1c3f46a5b4748ccbb2166fcf029c6a77d413fde48cc8eb7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9a8990c5decfc0e9746c9133ce876a1b2b4f171d95034e4050ce1b973615a801",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+      "mt_input": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+      "translation": "In heel Sardinië komen duizenden nuraghi voor in verschillende opstellingen."
+    },
+    {
+      "source": "That variety matters more than assigning every one the same label.",
+      "mt_input": "That variety matters more than assigning every one the same label.",
+      "translation": "Die verscheidenheid is belangrijker dan iedereen hetzelfde label toe te kennen."
+    },
+    {
+      "source": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+      "mt_input": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+      "translation": "Een constructie kan dienen als verdediging, autoriteit, verblijfplaats of gemeenschapsleven op manieren die ook in de loop van de tijd veranderen."
+    },
+    {
+      "source": "Imagine returning to the same entrance after a wall has been added nearby.",
+      "mt_input": "Imagine returning to the same entrance after a wall has been added nearby.",
+      "translation": "Stel je voor dat je terugkeert naar dezelfde ingang nadat een muur in de buurt is toegevoegd."
+    },
+    {
+      "source": "The stone doorway has not moved, but approaching it is now a different experience.",
+      "mt_input": "The stone doorway has not moved, but approaching it is now a different experience.",
+      "translation": "De stenen deuropening is niet verplaatst, maar het benaderen ervan is nu een andere ervaring."
+    },
+    {
+      "source": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+      "mt_input": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+      "translation": "Bij Su Nuraxi maakt het bewijs van verandering en latere bezetting tijd deel uit van het plan."
+    },
+    {
+      "source": "One surviving view can contain several phases of use.",
+      "mt_input": "One surviving view can contain several phases of use.",
+      "translation": "Eén overgebleven weergave kan meerdere gebruiksfasen bevatten."
+    }
+  ]
+}

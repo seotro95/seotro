@@ -1,0 +1,55 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Kuvittele liikkuvasi seinän vieressä kävelynopeudella. Sen kurssien ei tarvitse olla identtisiä toimiakseen yhdessä. Paino kulkee alaspäin kivien läpi, kun taas seinän paksuus ja sisäänpäin suuntautuva kaltevuus auttavat pitämään painon tukevana. Kipsilevy ei ole pino, joka jotenkin jättää huomiotta painovoiman. Sen järjestely riippuu painovoimasta. Ympäröivä graniitti saattoi jakautua hyödyllisiksi paloiksi, jotka rakentajat sitten valitsivat ja sovittivat. Katso ensin yhtä yhteystietoa ja sitten seuraavaa. Saavutus kasvaa toistuvien valintojen kautta, jotka tehdään paljon suuremman arkkitehtuurin osalta.",
+  "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine moving beside the wall at walking speed.",
+      "mt_input": "Imagine moving beside the wall at walking speed.",
+      "translation": "Kuvittele liikkuvasi seinän vieressä kävelynopeudella."
+    },
+    {
+      "source": "Its courses do not have to be identical to work together.",
+      "mt_input": "Its courses do not have to be identical to work together.",
+      "translation": "Sen kurssien ei tarvitse olla identtisiä toimiakseen yhdessä."
+    },
+    {
+      "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "translation": "Paino kulkee alaspäin kivien läpi, kun taas seinän paksuus ja sisäänpäin suuntautuva kaltevuus auttavat pitämään painon tukevana."
+    },
+    {
+      "source": "A dry wall is not a stack that somehow ignores gravity.",
+      "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+      "translation": "Kipsilevy ei ole pino, joka jotenkin jättää huomiotta painovoiman."
+    },
+    {
+      "source": "Its arrangement depends on gravity.",
+      "mt_input": "Its arrangement depends on gravity.",
+      "translation": "Sen järjestely riippuu painovoimasta."
+    },
+    {
+      "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "translation": "Ympäröivä graniitti saattoi jakautua hyödyllisiksi paloiksi, jotka rakentajat sitten valitsivat ja sovittivat."
+    },
+    {
+      "source": "Look at one contact, then the next.",
+      "mt_input": "Look at one contact, then the next.",
+      "translation": "Katso ensin yhtä yhteystietoa ja sitten seuraavaa."
+    },
+    {
+      "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "translation": "Saavutus kasvaa toistuvien valintojen kautta, jotka tehdään paljon suuremman arkkitehtuurin osalta."
+    }
+  ]
+}

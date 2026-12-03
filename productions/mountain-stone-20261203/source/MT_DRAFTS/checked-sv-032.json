@@ -1,0 +1,50 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "De konsulterade källorna rättfärdigar inte att hela komplexet presenteras som en säkert etablerad förhistorisk utomeuropeisk bosättning, inte heller raderar de ursprungsbefolkningens historia från landskapet. Olika objekt och strukturer kräver sitt eget sammanhang. Vi bör inte ersätta en oprövad berättelse med en annan som är helt säker. I Baalbek i Libanon är själva stenen mindre tvetydig. Några jätteblock finns i tempelplattformen. Andra stannar kvar i stenbrottet. Dessa två platser håller nyckeln till en mycket bättre fråga om att flytta vikt.",
+  "source_sha256": "fc92e46b899c6e063249067416f4e571533e8eae1f7d619b2ceff311fe4fbe0e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8cdfb0065c9ae54cf7f809fe22e30eb1c1939723641fb76e9d9ac6a40da981e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+      "mt_input": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+      "translation": "De konsulterade källorna rättfärdigar inte att hela komplexet presenteras som en säkert etablerad förhistorisk utomeuropeisk bosättning, inte heller raderar de ursprungsbefolkningens historia från landskapet."
+    },
+    {
+      "source": "Different objects and structures require their own context.",
+      "mt_input": "Different objects and structures require their own context.",
+      "translation": "Olika objekt och strukturer kräver sitt eget sammanhang."
+    },
+    {
+      "source": "We should not replace one untested story with another total certainty.",
+      "mt_input": "We should not replace one untested story with another total certainty.",
+      "translation": "Vi bör inte ersätta en oprövad berättelse med en annan som är helt säker."
+    },
+    {
+      "source": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+      "mt_input": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+      "translation": "I Baalbek i Libanon är själva stenen mindre tvetydig."
+    },
+    {
+      "source": "Some giant blocks are in the temple platform.",
+      "mt_input": "Some giant blocks are in the temple platform.",
+      "translation": "Några jätteblock finns i tempelplattformen."
+    },
+    {
+      "source": "Others remain in the quarry.",
+      "mt_input": "Others remain in the quarry.",
+      "translation": "Andra stannar kvar i stenbrottet."
+    },
+    {
+      "source": "Those two locations hold the key to a much better question about moving weight.",
+      "mt_input": "Those two locations hold the key to a much better question about moving weight.",
+      "translation": "Dessa två platser håller nyckeln till en mycket bättre fråga om att flytta vikt."
+    }
+  ]
+}

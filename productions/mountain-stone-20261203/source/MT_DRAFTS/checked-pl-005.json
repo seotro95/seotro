@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "W Wielkim Zimbabwe ściana zakrzywia się, aż jej odległy koniec wymyka się z pola widzenia. Bloki granitowe spoczywają na blokach granitowych bez połączenia zaprawy trzymającej je razem. Były to dzieła afrykańskich społeczności związanych z przodkami Szonów. Główna średniowieczna historia miasta należy do wieków poprzedzających europejskie rządy kolonialne. Jego ogromna skala niegdyś zachęcała obcokrajowców do wymyślania zagranicznych budowniczych. Archeologia obaliła te historie. Nierozwiązany cel jednej cechy nigdy nie powinien być mylony z nierozwiązaną tożsamością cywilizacji, która ją zbudowała.",
+  "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "mt_input": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "translation": "W Wielkim Zimbabwe ściana zakrzywia się, aż jej odległy koniec wymyka się z pola widzenia."
+    },
+    {
+      "source": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "mt_input": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "translation": "Bloki granitowe spoczywają na blokach granitowych bez połączenia zaprawy trzymającej je razem."
+    },
+    {
+      "source": "These were the works of African communities associated with the ancestors of the Shona.",
+      "mt_input": "These were the works of African communities associated with the ancestors of the Shona.",
+      "translation": "Były to dzieła afrykańskich społeczności związanych z przodkami Szonów."
+    },
+    {
+      "source": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "mt_input": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "translation": "Główna średniowieczna historia miasta należy do wieków poprzedzających europejskie rządy kolonialne."
+    },
+    {
+      "source": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "mt_input": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "translation": "Jego ogromna skala niegdyś zachęcała obcokrajowców do wymyślania zagranicznych budowniczych."
+    },
+    {
+      "source": "Archaeology overturned those stories.",
+      "mt_input": "Archaeology overturned those stories.",
+      "translation": "Archeologia obaliła te historie."
+    },
+    {
+      "source": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "mt_input": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "translation": "Nierozwiązany cel jednej cechy nigdy nie powinien być mylony z nierozwiązaną tożsamością cywilizacji, która ją zbudowała."
+    }
+  ]
+}

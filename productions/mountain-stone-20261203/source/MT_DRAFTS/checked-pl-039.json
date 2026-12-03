@@ -1,0 +1,50 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "W Gornaya Shoria naturalne łączenie jest procesem, który musi zostać uwzględniony w roszczeniach murarskich. W Mystery Hill twierdzenia dotyczące datowania i wyrównania zależą od kontekstu. W Baalbek zainstalowane bloki i niedokończone kamienie kamieniołomów należą do różnych etapów. Połącz te lekcje razem, a główna odpowiedź stanie się jaśniejsza. Nie ma jednej klasy niemożliwego pomnika wymagającego jednego zagubionego wyjaśnienia. Istnieją dzieła ludzkie, formy naturalne, niekompletne zapisy i roszczenia o bardzo różnej jakości. Najbardziej użyteczną odpowiedzią na spektakularny obraz jest test, który może rozróżnić między jego możliwymi przyczynami.",
+  "source_sha256": "730dde52509b3c3a48ad8b30fcb41b26b39ce776fcf45d75e54d7327c74d39d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "369d6945e4a8b6e74bf731287c678245487c360410ac80e079627bdb53450d42",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+      "mt_input": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+      "translation": "W Gornaya Shoria naturalne łączenie jest procesem, który musi zostać uwzględniony w roszczeniach murarskich."
+    },
+    {
+      "source": "At Mystery Hill, dating and alignment claims depend on context.",
+      "mt_input": "At Mystery Hill, dating and alignment claims depend on context.",
+      "translation": "W Mystery Hill twierdzenia dotyczące datowania i wyrównania zależą od kontekstu."
+    },
+    {
+      "source": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+      "mt_input": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+      "translation": "W Baalbek zainstalowane bloki i niedokończone kamienie kamieniołomów należą do różnych etapów."
+    },
+    {
+      "source": "Put those lessons together and the central answer becomes clearer.",
+      "mt_input": "Put those lessons together and the central answer becomes clearer.",
+      "translation": "Połącz te lekcje razem, a główna odpowiedź stanie się jaśniejsza."
+    },
+    {
+      "source": "There is no single class of impossible monument requiring one lost explanation.",
+      "mt_input": "There is no single class of impossible monument requiring one lost explanation.",
+      "translation": "Nie ma jednej klasy niemożliwego pomnika wymagającego jednego zagubionego wyjaśnienia."
+    },
+    {
+      "source": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+      "mt_input": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+      "translation": "Istnieją dzieła ludzkie, formy naturalne, niekompletne zapisy i roszczenia o bardzo różnej jakości."
+    },
+    {
+      "source": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+      "mt_input": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+      "translation": "Najbardziej użyteczną odpowiedzią na spektakularny obraz jest test, który może rozróżnić między jego możliwymi przyczynami."
+    }
+  ]
+}

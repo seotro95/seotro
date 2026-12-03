@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Gunung Padang possède des terrasses en pierre sur une colline volcanique. Mais l'affirmation que toute la colline cachait une pyramide extraordinairement ancienne a rencontré un problème spécifique. En 2024, la revue a retiré l'article derrière cette affirmation. Les échantillons de sol essentiels n'avaient pas été liés de façon fiable aux caractéristiques démontrant la construction. Une date pour un matériau organique ne devient pas automatiquement une date pour un bâtiment. Imaginez trouver du vieux charbon de bois sous votre porte. Il pourrait être plus vieux que la maison. Le chaînon manquant est plus important que le nombre impressionnant.",
+  "source_sha256": "3ea4afb860c353d3261bf7f034494597014fa00bfeec941db3f015d5fb4005d7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "63705dafbec6ac7c22812d976baa33038237090a8548515db19daa4348bf3a03",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "2024"
+  ],
+  "numeric_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Gunung Padang has stone terraces on a volcanic hill.",
+      "mt_input": "Gunung Padang has stone terraces on a volcanic hill.",
+      "translation": "Gunung Padang possède des terrasses en pierre sur une colline volcanique."
+    },
+    {
+      "source": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+      "mt_input": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+      "translation": "Mais l'affirmation que toute la colline cachait une pyramide extraordinairement ancienne a rencontré un problème spécifique."
+    },
+    {
+      "source": "In twenty twenty-four, the journal retracted the paper behind that claim.",
+      "mt_input": "In 2024, the journal retracted the paper behind that claim.",
+      "translation": "En 2024, la revue a retiré l'article derrière cette affirmation."
+    },
+    {
+      "source": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+      "mt_input": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+      "translation": "Les échantillons de sol essentiels n'avaient pas été liés de façon fiable aux caractéristiques démontrant la construction."
+    },
+    {
+      "source": "A date for organic material does not automatically become a date for a building.",
+      "mt_input": "A date for organic material does not automatically become a date for a building.",
+      "translation": "Une date pour un matériau organique ne devient pas automatiquement une date pour un bâtiment."
+    },
+    {
+      "source": "Imagine finding old charcoal beneath your doorstep.",
+      "mt_input": "Imagine finding old charcoal beneath your doorstep.",
+      "translation": "Imaginez trouver du vieux charbon de bois sous votre porte."
+    },
+    {
+      "source": "It might be older than the house.",
+      "mt_input": "It might be older than the house.",
+      "translation": "Il pourrait être plus vieux que la maison."
+    },
+    {
+      "source": "The missing link matters more than the impressive number.",
+      "mt_input": "The missing link matters more than the impressive number.",
+      "translation": "Le chaînon manquant est plus important que le nombre impressionnant."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "section": 1,
+  "paragraph": 2,
+  "text": "Gunung Padang heeft stenen terrassen op een vulkanische heuvel. Maar de bewering dat de hele heuvel een buitengewoon oude piramide verborg, stuitte op een specifiek probleem. In 2024 trok het tijdschrift het artikel achter die bewering in. De cruciale bodemmonsters waren niet veilig gekoppeld aan kenmerken die de constructie aantonen. Een datum voor organisch materiaal wordt niet automatisch een datum voor een gebouw. Stel je voor dat je oude houtskool onder je deur vindt. Het kan ouder zijn dan het huis. De ontbrekende schakel is belangrijker dan het indrukwekkende aantal.",
+  "source_sha256": "3ea4afb860c353d3261bf7f034494597014fa00bfeec941db3f015d5fb4005d7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "63705dafbec6ac7c22812d976baa33038237090a8548515db19daa4348bf3a03",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "2024"
+  ],
+  "numeric_seen": [
+    "2024"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Gunung Padang has stone terraces on a volcanic hill.",
+      "mt_input": "Gunung Padang has stone terraces on a volcanic hill.",
+      "translation": "Gunung Padang heeft stenen terrassen op een vulkanische heuvel."
+    },
+    {
+      "source": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+      "mt_input": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+      "translation": "Maar de bewering dat de hele heuvel een buitengewoon oude piramide verborg, stuitte op een specifiek probleem."
+    },
+    {
+      "source": "In twenty twenty-four, the journal retracted the paper behind that claim.",
+      "mt_input": "In 2024, the journal retracted the paper behind that claim.",
+      "translation": "In 2024 trok het tijdschrift het artikel achter die bewering in."
+    },
+    {
+      "source": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+      "mt_input": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+      "translation": "De cruciale bodemmonsters waren niet veilig gekoppeld aan kenmerken die de constructie aantonen."
+    },
+    {
+      "source": "A date for organic material does not automatically become a date for a building.",
+      "mt_input": "A date for organic material does not automatically become a date for a building.",
+      "translation": "Een datum voor organisch materiaal wordt niet automatisch een datum voor een gebouw."
+    },
+    {
+      "source": "Imagine finding old charcoal beneath your doorstep.",
+      "mt_input": "Imagine finding old charcoal beneath your doorstep.",
+      "translation": "Stel je voor dat je oude houtskool onder je deur vindt."
+    },
+    {
+      "source": "It might be older than the house.",
+      "mt_input": "It might be older than the house.",
+      "translation": "Het kan ouder zijn dan het huis."
+    },
+    {
+      "source": "The missing link matters more than the impressive number.",
+      "mt_input": "The missing link matters more than the impressive number.",
+      "translation": "De ontbrekende schakel is belangrijker dan het indrukwekkende aantal."
+    }
+  ]
+}

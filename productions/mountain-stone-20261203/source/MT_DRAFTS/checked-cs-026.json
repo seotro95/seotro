@@ -1,0 +1,55 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Su Nuraxi v Barumini zviditelňuje širší prostředí. Centrální věž byla spojena s vedlejšími věžemi, hradbami a okolní osadou. Patří k sardinské nuragické civilizaci doby bronzové. Zříceniny nejsou důkazem o lidu bez kulturní identity. Projděte kolem vchodu do věže směrem ke zbytkům sousedních místností. Plán navrhuje rozhodnutí o přístupu, shromažďování a ochraně. Samotná věž může vypadat jako hádanka s jednou chybějící odpovědí. Věž mezi ostatními budovami se stává součástí měnící se komunity.",
+  "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "mt_input": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "translation": "Su Nuraxi v Barumini zviditelňuje širší prostředí."
+    },
+    {
+      "source": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "mt_input": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "translation": "Centrální věž byla spojena s vedlejšími věžemi, hradbami a okolní osadou."
+    },
+    {
+      "source": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "mt_input": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "translation": "Patří k sardinské nuragické civilizaci doby bronzové."
+    },
+    {
+      "source": "The ruins are not evidence of a people without a cultural identity.",
+      "mt_input": "The ruins are not evidence of a people without a cultural identity.",
+      "translation": "Zříceniny nejsou důkazem o lidu bez kulturní identity."
+    },
+    {
+      "source": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "mt_input": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "translation": "Projděte kolem vchodu do věže směrem ke zbytkům sousedních místností."
+    },
+    {
+      "source": "The plan suggests decisions about access, gathering, and protection.",
+      "mt_input": "The plan suggests decisions about access, gathering, and protection.",
+      "translation": "Plán navrhuje rozhodnutí o přístupu, shromažďování a ochraně."
+    },
+    {
+      "source": "A tower alone can look like a puzzle with one missing answer.",
+      "mt_input": "A tower alone can look like a puzzle with one missing answer.",
+      "translation": "Samotná věž může vypadat jako hádanka s jednou chybějící odpovědí."
+    },
+    {
+      "source": "A tower among other buildings becomes part of a changing community.",
+      "mt_input": "A tower among other buildings becomes part of a changing community.",
+      "translation": "Věž mezi ostatními budovami se stává součástí měnící se komunity."
+    }
+  ]
+}

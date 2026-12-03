@@ -1,0 +1,50 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "À Gornaya Shoria, l’assemblage naturel est un processus qu’une revendication de maçonnerie doit traiter. À Mystery Hill, les affirmations de datation et d'alignement dépendent du contexte. À Baalbek, les blocs installés et les pierres de carrière non achevées appartiennent à différentes étapes. Mettez ces leçons ensemble et la réponse centrale devient plus claire. Il n'y a pas une seule classe de monument impossible nécessitant une explication perdue. Il y a des œuvres humaines, des formes naturelles, des enregistrements incomplets et des revendications de qualité très différente. La réponse la plus utile à une image spectaculaire est un test qui peut distinguer entre ses causes possibles.",
+  "source_sha256": "730dde52509b3c3a48ad8b30fcb41b26b39ce776fcf45d75e54d7327c74d39d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "369d6945e4a8b6e74bf731287c678245487c360410ac80e079627bdb53450d42",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+      "mt_input": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+      "translation": "À Gornaya Shoria, l’assemblage naturel est un processus qu’une revendication de maçonnerie doit traiter."
+    },
+    {
+      "source": "At Mystery Hill, dating and alignment claims depend on context.",
+      "mt_input": "At Mystery Hill, dating and alignment claims depend on context.",
+      "translation": "À Mystery Hill, les affirmations de datation et d'alignement dépendent du contexte."
+    },
+    {
+      "source": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+      "mt_input": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+      "translation": "À Baalbek, les blocs installés et les pierres de carrière non achevées appartiennent à différentes étapes."
+    },
+    {
+      "source": "Put those lessons together and the central answer becomes clearer.",
+      "mt_input": "Put those lessons together and the central answer becomes clearer.",
+      "translation": "Mettez ces leçons ensemble et la réponse centrale devient plus claire."
+    },
+    {
+      "source": "There is no single class of impossible monument requiring one lost explanation.",
+      "mt_input": "There is no single class of impossible monument requiring one lost explanation.",
+      "translation": "Il n'y a pas une seule classe de monument impossible nécessitant une explication perdue."
+    },
+    {
+      "source": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+      "mt_input": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+      "translation": "Il y a des œuvres humaines, des formes naturelles, des enregistrements incomplets et des revendications de qualité très différente."
+    },
+    {
+      "source": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+      "mt_input": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+      "translation": "La réponse la plus utile à une image spectaculaire est un test qui peut distinguer entre ses causes possibles."
+    }
+  ]
+}

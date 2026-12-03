@@ -1,0 +1,45 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Een geclaimde zonne-alignment heeft zijn eigen keten van redenering nodig. Plaats je oog op een voorgesteld uitkijkpunt en volg de lijn naar de horizon. Vraag vervolgens of de relevante stenen in hun vroegere posities blijven, of de oorspronkelijke horizon wordt begrepen, en of ander bewijs opzettelijke observatie ondersteunt. Een visueel bevredigende zonsopgang is één waarneming, geen volledige bouwgeschiedenis. Stel je dezelfde plek voor in een ander seizoen en vanuit een ander standpunt. Het testen van het voorstel betekent het vastleggen van de alternatieven, niet alleen het kiezen van de meest overtuigende foto.",
+  "source_sha256": "e620ccff6b1ac5478aea9c2559934af4c25189462d955b4fd7adc3ad7ad61a50",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4ba8a7b2ca472ba9fc0fd69d60d834213f80f6618676f25cc7870e3296fba18d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A claimed solar alignment needs its own chain of reasoning.",
+      "mt_input": "A claimed solar alignment needs its own chain of reasoning.",
+      "translation": "Een geclaimde zonne-alignment heeft zijn eigen keten van redenering nodig."
+    },
+    {
+      "source": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "mt_input": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "translation": "Plaats je oog op een voorgesteld uitkijkpunt en volg de lijn naar de horizon."
+    },
+    {
+      "source": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "mt_input": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "translation": "Vraag vervolgens of de relevante stenen in hun vroegere posities blijven, of de oorspronkelijke horizon wordt begrepen, en of ander bewijs opzettelijke observatie ondersteunt."
+    },
+    {
+      "source": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "mt_input": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "translation": "Een visueel bevredigende zonsopgang is één waarneming, geen volledige bouwgeschiedenis."
+    },
+    {
+      "source": "Picture the same place at a different season and from a different standing point.",
+      "mt_input": "Picture the same place at a different season and from a different standing point.",
+      "translation": "Stel je dezelfde plek voor in een ander seizoen en vanuit een ander standpunt."
+    },
+    {
+      "source": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "mt_input": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "translation": "Het testen van het voorstel betekent het vastleggen van de alternatieven, niet alleen het kiezen van de meest overtuigende foto."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Představte si, že se pohybujete podél zdi rychlostí chůze. Jeho kurzy nemusí být stejné, aby spolupracovaly. Váha se pohybuje dolů skrz kameny, zatímco tloušťka zdi a sklon dovnitř pomáhají udržet tuto váhu. Sádrokarton není hromada, která nějakým způsobem ignoruje gravitaci. Jeho uspořádání závisí na gravitaci. Okolní žula se mohla rozdělit na užitečné kusy, které pak stavitelé vybrali a namontovali. Podívejte se na jeden kontakt, pak na další. Úspěch roste prostřednictvím opakovaných rozhodnutí, učiněných napříč mnohem větším kusem architektury.",
+  "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine moving beside the wall at walking speed.",
+      "mt_input": "Imagine moving beside the wall at walking speed.",
+      "translation": "Představte si, že se pohybujete podél zdi rychlostí chůze."
+    },
+    {
+      "source": "Its courses do not have to be identical to work together.",
+      "mt_input": "Its courses do not have to be identical to work together.",
+      "translation": "Jeho kurzy nemusí být stejné, aby spolupracovaly."
+    },
+    {
+      "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "translation": "Váha se pohybuje dolů skrz kameny, zatímco tloušťka zdi a sklon dovnitř pomáhají udržet tuto váhu."
+    },
+    {
+      "source": "A dry wall is not a stack that somehow ignores gravity.",
+      "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+      "translation": "Sádrokarton není hromada, která nějakým způsobem ignoruje gravitaci."
+    },
+    {
+      "source": "Its arrangement depends on gravity.",
+      "mt_input": "Its arrangement depends on gravity.",
+      "translation": "Jeho uspořádání závisí na gravitaci."
+    },
+    {
+      "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "translation": "Okolní žula se mohla rozdělit na užitečné kusy, které pak stavitelé vybrali a namontovali."
+    },
+    {
+      "source": "Look at one contact, then the next.",
+      "mt_input": "Look at one contact, then the next.",
+      "translation": "Podívejte se na jeden kontakt, pak na další."
+    },
+    {
+      "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "translation": "Úspěch roste prostřednictvím opakovaných rozhodnutí, učiněných napříč mnohem větším kusem architektury."
+    }
+  ]
+}

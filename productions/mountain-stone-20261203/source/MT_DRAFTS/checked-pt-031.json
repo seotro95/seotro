@@ -1,0 +1,45 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Um alinhamento solar reivindicado precisa de sua própria cadeia de raciocínio. Coloque o olho em um ponto de vista proposto e siga a linha em direção ao horizonte. Em seguida, pergunte se as pedras relevantes permanecem em suas posições anteriores, se o horizonte original é compreendido e se outras evidências suportam a observação intencional. Um nascer do sol visualmente satisfatório é uma observação, não uma história de construção completa. Imagine o mesmo lugar em uma estação diferente e de um ponto de vista diferente. Testar a proposta significa registrar as alternativas, não apenas escolher a fotografia mais persuasiva.",
+  "source_sha256": "e620ccff6b1ac5478aea9c2559934af4c25189462d955b4fd7adc3ad7ad61a50",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4ba8a7b2ca472ba9fc0fd69d60d834213f80f6618676f25cc7870e3296fba18d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A claimed solar alignment needs its own chain of reasoning.",
+      "mt_input": "A claimed solar alignment needs its own chain of reasoning.",
+      "translation": "Um alinhamento solar reivindicado precisa de sua própria cadeia de raciocínio."
+    },
+    {
+      "source": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "mt_input": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "translation": "Coloque o olho em um ponto de vista proposto e siga a linha em direção ao horizonte."
+    },
+    {
+      "source": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "mt_input": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "translation": "Em seguida, pergunte se as pedras relevantes permanecem em suas posições anteriores, se o horizonte original é compreendido e se outras evidências suportam a observação intencional."
+    },
+    {
+      "source": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "mt_input": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "translation": "Um nascer do sol visualmente satisfatório é uma observação, não uma história de construção completa."
+    },
+    {
+      "source": "Picture the same place at a different season and from a different standing point.",
+      "mt_input": "Picture the same place at a different season and from a different standing point.",
+      "translation": "Imagine o mesmo lugar em uma estação diferente e de um ponto de vista diferente."
+    },
+    {
+      "source": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "mt_input": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "translation": "Testar a proposta significa registrar as alternativas, não apenas escolher a fotografia mais persuasiva."
+    }
+  ]
+}

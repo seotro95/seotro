@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Kuvittele, että seuraat käytävää alas kohti ovea. Rock pysyy vieressäsi, kun taivas muuttuu kapeammaksi kaistaleeksi pään yläpuolella. Rakentajat organisoivat tyhjää tilaa kiinteän tilan ympärille: lähestymistapoja, pihoja, sisäänkäyntejä ja huoneita. Jotkut kirkot ovat vapaasti seisovia kallioon hakattuja muotoja, toiset ovat osittain yhteydessä ympäröivään massaan. Jokaisen esimerkin kutsuminen identtiseksi eristetyksi lohkoksi piilottaisi erot. Anna sen sijaan kameran seurata yhtä reittiä. Laskeutuva polku muuttaa valtavan kaivauksen sarjaksi, jonka keho voi ymmärtää, yksi tason muutos kerrallaan.",
+  "source_sha256": "ab28f231117de1ad3b8e3585b1425e5298d41bc55e1ba6fccf7b81227ada1a31",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8d92a4a0545a6c04d06fcf86bad1de9be4b699024fa0ce9305da0c98b93c23ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine following a passage down towards a doorway.",
+      "mt_input": "Imagine following a passage down towards a doorway.",
+      "translation": "Kuvittele, että seuraat käytävää alas kohti ovea."
+    },
+    {
+      "source": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+      "mt_input": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+      "translation": "Rock pysyy vieressäsi, kun taivas muuttuu kapeammaksi kaistaleeksi pään yläpuolella."
+    },
+    {
+      "source": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+      "mt_input": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+      "translation": "Rakentajat organisoivat tyhjää tilaa kiinteän tilan ympärille: lähestymistapoja, pihoja, sisäänkäyntejä ja huoneita."
+    },
+    {
+      "source": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+      "mt_input": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+      "translation": "Jotkut kirkot ovat vapaasti seisovia kallioon hakattuja muotoja, toiset ovat osittain yhteydessä ympäröivään massaan."
+    },
+    {
+      "source": "Calling every example an identical isolated block would hide the differences.",
+      "mt_input": "Calling every example an identical isolated block would hide the differences.",
+      "translation": "Jokaisen esimerkin kutsuminen identtiseksi eristetyksi lohkoksi piilottaisi erot."
+    },
+    {
+      "source": "Let the camera follow one route instead.",
+      "mt_input": "Let the camera follow one route instead.",
+      "translation": "Anna sen sijaan kameran seurata yhtä reittiä."
+    },
+    {
+      "source": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+      "mt_input": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+      "translation": "Laskeutuva polku muuttaa valtavan kaivauksen sarjaksi, jonka keho voi ymmärtää, yksi tason muutos kerrallaan."
+    }
+  ]
+}

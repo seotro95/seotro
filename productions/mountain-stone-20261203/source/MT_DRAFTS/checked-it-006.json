@@ -1,0 +1,55 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Immagina di muoverti accanto al muro alla velocità di una camminata. I suoi corsi non devono essere identici per lavorare insieme. Il peso viaggia giù attraverso le pietre, mentre lo spessore della parete e l'inclinazione verso l'interno aiutano a mantenere quel peso supportato. Un muro a secco non è una pila che in qualche modo ignora la gravità. La sua disposizione dipende dalla gravità. Il granito circostante poteva dividersi in pezzi utili che i costruttori poi selezionavano e montavano. Guarda un contatto, poi il prossimo. Il risultato cresce attraverso scelte ripetute, fatte su un pezzo di architettura molto più grande.",
+  "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine moving beside the wall at walking speed.",
+      "mt_input": "Imagine moving beside the wall at walking speed.",
+      "translation": "Immagina di muoverti accanto al muro alla velocità di una camminata."
+    },
+    {
+      "source": "Its courses do not have to be identical to work together.",
+      "mt_input": "Its courses do not have to be identical to work together.",
+      "translation": "I suoi corsi non devono essere identici per lavorare insieme."
+    },
+    {
+      "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "translation": "Il peso viaggia giù attraverso le pietre, mentre lo spessore della parete e l'inclinazione verso l'interno aiutano a mantenere quel peso supportato."
+    },
+    {
+      "source": "A dry wall is not a stack that somehow ignores gravity.",
+      "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+      "translation": "Un muro a secco non è una pila che in qualche modo ignora la gravità."
+    },
+    {
+      "source": "Its arrangement depends on gravity.",
+      "mt_input": "Its arrangement depends on gravity.",
+      "translation": "La sua disposizione dipende dalla gravità."
+    },
+    {
+      "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "translation": "Il granito circostante poteva dividersi in pezzi utili che i costruttori poi selezionavano e montavano."
+    },
+    {
+      "source": "Look at one contact, then the next.",
+      "mt_input": "Look at one contact, then the next.",
+      "translation": "Guarda un contatto, poi il prossimo."
+    },
+    {
+      "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "translation": "Il risultato cresce attraverso scelte ripetute, fatte su un pezzo di architettura molto più grande."
+    }
+  ]
+}

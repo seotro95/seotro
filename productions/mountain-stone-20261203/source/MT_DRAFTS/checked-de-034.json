@@ -1,0 +1,55 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Stellen Sie sich vor, Sie gehen entlang eines unvollendeten Steinbruchschnitts. Material verbindet den beabsichtigten Block immer noch mit seiner Umgebung. Vor dem Transport müssen die Arbeiter es trennen, Arbeitsraum bereitstellen und sich darauf vorbereiten, dass sein Gewicht woanders getragen wird. Schiebt nun den Aussichtspunkt in Richtung der Tempelplattform. Zwischen diesen Orten liegt eine Operation, die Bodenverhältnisse, Richtung, Kraft und Kontrolle beinhaltet. Zu sagen, dass es schwer war, beschreibt das Problem; es erklärt nicht die Methode. Die Aussage, dass es unmöglich war, beschreibt unsere Reaktion. Keine der beiden Aussagen gibt die Reihenfolge an, die die Steine verlangen.",
+  "source_sha256": "84d96ddfb672e86757621749892d41b0d92cc7b9551debc44496bdfac4c70999",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4053d88bd631102e2af373656874ca412f822d9fcee37af98a2d93a3bdbf8eaf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along an unfinished quarry cut.",
+      "mt_input": "Imagine walking along an unfinished quarry cut.",
+      "translation": "Stellen Sie sich vor, Sie gehen entlang eines unvollendeten Steinbruchschnitts."
+    },
+    {
+      "source": "Material still connects the intended block to its surroundings.",
+      "mt_input": "Material still connects the intended block to its surroundings.",
+      "translation": "Material verbindet den beabsichtigten Block immer noch mit seiner Umgebung."
+    },
+    {
+      "source": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+      "mt_input": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+      "translation": "Vor dem Transport müssen die Arbeiter es trennen, Arbeitsraum bereitstellen und sich darauf vorbereiten, dass sein Gewicht woanders getragen wird."
+    },
+    {
+      "source": "Now move the viewpoint towards the temple platform.",
+      "mt_input": "Now move the viewpoint towards the temple platform.",
+      "translation": "Schiebt nun den Aussichtspunkt in Richtung der Tempelplattform."
+    },
+    {
+      "source": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+      "mt_input": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+      "translation": "Zwischen diesen Orten liegt eine Operation, die Bodenverhältnisse, Richtung, Kraft und Kontrolle beinhaltet."
+    },
+    {
+      "source": "Saying that it was heavy describes the problem; it does not explain the method.",
+      "mt_input": "Saying that it was heavy describes the problem; it does not explain the method.",
+      "translation": "Zu sagen, dass es schwer war, beschreibt das Problem; es erklärt nicht die Methode."
+    },
+    {
+      "source": "Saying that it was impossible describes our reaction.",
+      "mt_input": "Saying that it was impossible describes our reaction.",
+      "translation": "Die Aussage, dass es unmöglich war, beschreibt unsere Reaktion."
+    },
+    {
+      "source": "Neither statement gives the sequence that the stones demand.",
+      "mt_input": "Neither statement gives the sequence that the stones demand.",
+      "translation": "Keine der beiden Aussagen gibt die Reihenfolge an, die die Steine verlangen."
+    }
+  ]
+}

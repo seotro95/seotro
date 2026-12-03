@@ -1,0 +1,50 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "In tutta la Sardegna, migliaia di nuraghi si verificano in diverse disposizioni. Questa varietà è più importante che assegnare a tutti la stessa etichetta. Una struttura può servire la difesa, l'autorità, la residenza o la vita comunitaria in modi che cambiano anche nel tempo. Immagina di tornare allo stesso ingresso dopo che un muro è stato aggiunto nelle vicinanze. La porta in pietra non si è mossa, ma avvicinarsi ad essa è ora un’esperienza diversa. A Su Nuraxi, le prove di alterazione e successiva occupazione rendono il tempo parte del piano. Una vista sopravvissuta può contenere diverse fasi di utilizzo.",
+  "source_sha256": "f4f66ad2d998e53bf1c3f46a5b4748ccbb2166fcf029c6a77d413fde48cc8eb7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9a8990c5decfc0e9746c9133ce876a1b2b4f171d95034e4050ce1b973615a801",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+      "mt_input": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+      "translation": "In tutta la Sardegna, migliaia di nuraghi si verificano in diverse disposizioni."
+    },
+    {
+      "source": "That variety matters more than assigning every one the same label.",
+      "mt_input": "That variety matters more than assigning every one the same label.",
+      "translation": "Questa varietà è più importante che assegnare a tutti la stessa etichetta."
+    },
+    {
+      "source": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+      "mt_input": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+      "translation": "Una struttura può servire la difesa, l'autorità, la residenza o la vita comunitaria in modi che cambiano anche nel tempo."
+    },
+    {
+      "source": "Imagine returning to the same entrance after a wall has been added nearby.",
+      "mt_input": "Imagine returning to the same entrance after a wall has been added nearby.",
+      "translation": "Immagina di tornare allo stesso ingresso dopo che un muro è stato aggiunto nelle vicinanze."
+    },
+    {
+      "source": "The stone doorway has not moved, but approaching it is now a different experience.",
+      "mt_input": "The stone doorway has not moved, but approaching it is now a different experience.",
+      "translation": "La porta in pietra non si è mossa, ma avvicinarsi ad essa è ora un’esperienza diversa."
+    },
+    {
+      "source": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+      "mt_input": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+      "translation": "A Su Nuraxi, le prove di alterazione e successiva occupazione rendono il tempo parte del piano."
+    },
+    {
+      "source": "One surviving view can contain several phases of use.",
+      "mt_input": "One surviving view can contain several phases of use.",
+      "translation": "Una vista sopravvissuta può contenere diverse fasi di utilizzo."
+    }
+  ]
+}

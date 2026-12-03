@@ -1,0 +1,50 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Kiipeä nyt kohti näkyviä terasseja. Tummat kivipylväät sijaitsevat järjestelyissä, jotka tekevät huipusta ihmisen paikan tulivuorimaisemassa. Luonto tarjoaa materiaalia, ihmiset voivat valita ja järjestää sen uudelleen. Nämä ovat erillisiä tapahtumia. Kuvittele kuva, jossa irtonaisista kappaleista tulee tasainen kävelypinta, jonka reunalla on tukikiviä. Poista sitten ihmiset kuvasta ja kysy, mitä todisteita heidän toiminnastaan pitäisi jättää. Hyödyllinen haku on suhteita: sijoitettu kiviä, häiriintynyt maa, liittyvät kohteet, ja sekvenssejä, jotka sopivat yhteen.",
+  "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now climb towards the visible terraces.",
+      "mt_input": "Now climb towards the visible terraces.",
+      "translation": "Kiipeä nyt kohti näkyviä terasseja."
+    },
+    {
+      "source": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "mt_input": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "translation": "Tummat kivipylväät sijaitsevat järjestelyissä, jotka tekevät huipusta ihmisen paikan tulivuorimaisemassa."
+    },
+    {
+      "source": "Nature supplies material; people can select and rearrange it.",
+      "mt_input": "Nature supplies material; people can select and rearrange it.",
+      "translation": "Luonto tarjoaa materiaalia, ihmiset voivat valita ja järjestää sen uudelleen."
+    },
+    {
+      "source": "Those are separate events.",
+      "mt_input": "Those are separate events.",
+      "translation": "Nämä ovat erillisiä tapahtumia."
+    },
+    {
+      "source": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "mt_input": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "translation": "Kuvittele kuva, jossa irtonaisista kappaleista tulee tasainen kävelypinta, jonka reunalla on tukikiviä."
+    },
+    {
+      "source": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "mt_input": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "translation": "Poista sitten ihmiset kuvasta ja kysy, mitä todisteita heidän toiminnastaan pitäisi jättää."
+    },
+    {
+      "source": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "mt_input": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "translation": "Hyödyllinen haku on suhteita: sijoitettu kiviä, häiriintynyt maa, liittyvät kohteet, ja sekvenssejä, jotka sopivat yhteen."
+    }
+  ]
+}

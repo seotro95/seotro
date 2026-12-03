@@ -1,0 +1,50 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Žula může vytvářet spoje, které ji rozdělují na pravidelně vypadající hmoty. Zvětrávání a eroze mohou tyto rozdíly zvětšit a odhalit zbývající bloky. Představte si záměrně zjednodušený venkovní model: nerozbitná hornina vytváří protínající se trhliny, poté je mezi nimi odstraněn volný materiál. To, co zůstává, začíná připomínat kurzy obřího kamene. Do modelu nevstoupil žádný zedník. To ukazuje na přírodní mechanismus, nikoli na dokončený geologický průzkum každého útvaru na Sibiři. Říká nám, od čeho by se měl stavební nárok odlišovat.",
+  "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Granite can develop joints that divide it into regular-looking masses.",
+      "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+      "translation": "Žula může vytvářet spoje, které ji rozdělují na pravidelně vypadající hmoty."
+    },
+    {
+      "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "translation": "Zvětrávání a eroze mohou tyto rozdíly zvětšit a odhalit zbývající bloky."
+    },
+    {
+      "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "translation": "Představte si záměrně zjednodušený venkovní model: nerozbitná hornina vytváří protínající se trhliny, poté je mezi nimi odstraněn volný materiál."
+    },
+    {
+      "source": "What remains begins to resemble courses of giant stone.",
+      "mt_input": "What remains begins to resemble courses of giant stone.",
+      "translation": "To, co zůstává, začíná připomínat kurzy obřího kamene."
+    },
+    {
+      "source": "No mason has entered the model.",
+      "mt_input": "No mason has entered the model.",
+      "translation": "Do modelu nevstoupil žádný zedník."
+    },
+    {
+      "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "translation": "To ukazuje na přírodní mechanismus, nikoli na dokončený geologický průzkum každého útvaru na Sibiři."
+    },
+    {
+      "source": "It tells us what a construction claim would have to distinguish itself from.",
+      "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+      "translation": "Říká nám, od čeho by se měl stavební nárok odlišovat."
+    }
+  ]
+}

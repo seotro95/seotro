@@ -1,0 +1,50 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Nu klatrer du mod de synlige terrasser. Mørke stensøjler ligger i arrangementer, der gør toppen til et menneskeligt sted i et vulkansk landskab. Naturen leverer materiale; mennesker kan vælge og omarrangere det. Det er separate begivenheder. Forestil dig en illustration, hvor løse stykker bliver en jævn gangflade, med støttende sten på kanten. Fjern derefter folk fra billedet og spørg, hvilke beviser deres aktivitet skal efterlade. Den nyttige søgning er efter relationer: placerede sten, forstyrret jord, tilknyttede objekter og sekvenser, der passer sammen.",
+  "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now climb towards the visible terraces.",
+      "mt_input": "Now climb towards the visible terraces.",
+      "translation": "Nu klatrer du mod de synlige terrasser."
+    },
+    {
+      "source": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "mt_input": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "translation": "Mørke stensøjler ligger i arrangementer, der gør toppen til et menneskeligt sted i et vulkansk landskab."
+    },
+    {
+      "source": "Nature supplies material; people can select and rearrange it.",
+      "mt_input": "Nature supplies material; people can select and rearrange it.",
+      "translation": "Naturen leverer materiale; mennesker kan vælge og omarrangere det."
+    },
+    {
+      "source": "Those are separate events.",
+      "mt_input": "Those are separate events.",
+      "translation": "Det er separate begivenheder."
+    },
+    {
+      "source": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "mt_input": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "translation": "Forestil dig en illustration, hvor løse stykker bliver en jævn gangflade, med støttende sten på kanten."
+    },
+    {
+      "source": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "mt_input": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "translation": "Fjern derefter folk fra billedet og spørg, hvilke beviser deres aktivitet skal efterlade."
+    },
+    {
+      "source": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "mt_input": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "translation": "Den nyttige søgning er efter relationer: placerede sten, forstyrret jord, tilknyttede objekter og sekvenser, der passer sammen."
+    }
+  ]
+}

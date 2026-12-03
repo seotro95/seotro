@@ -1,0 +1,50 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Graniitti voi kehittyä liitokset, jotka jakavat sen säännöllisen näköisiä massoja. Ilmastonmuutos ja eroosio voivat laajentaa näitä jakoja ja paljastaa jäljellä olevat lohkot. Kuvittele tarkoituksellisesti yksinkertaistettu ulkoilmamalli: rikkoutumaton kivimassa muodostaa risteäviä halkeamia, minkä jälkeen irtonainen materiaali poistetaan niiden välistä. Se, mikä jää jäljelle, alkaa muistuttaa jättimäisiä kivikursseja. Yksikään muurari ei ole tullut malliin. Tämä osoittaa luonnollisen mekanismin, ei täydellistä geologista tutkimusta kaikista Siperian ominaisuuksista. Se kertoo meille, mistä rakennusväitteen pitäisi erottaa itsensä toisistaan.",
+  "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Granite can develop joints that divide it into regular-looking masses.",
+      "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+      "translation": "Graniitti voi kehittyä liitokset, jotka jakavat sen säännöllisen näköisiä massoja."
+    },
+    {
+      "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "translation": "Ilmastonmuutos ja eroosio voivat laajentaa näitä jakoja ja paljastaa jäljellä olevat lohkot."
+    },
+    {
+      "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "translation": "Kuvittele tarkoituksellisesti yksinkertaistettu ulkoilmamalli: rikkoutumaton kivimassa muodostaa risteäviä halkeamia, minkä jälkeen irtonainen materiaali poistetaan niiden välistä."
+    },
+    {
+      "source": "What remains begins to resemble courses of giant stone.",
+      "mt_input": "What remains begins to resemble courses of giant stone.",
+      "translation": "Se, mikä jää jäljelle, alkaa muistuttaa jättimäisiä kivikursseja."
+    },
+    {
+      "source": "No mason has entered the model.",
+      "mt_input": "No mason has entered the model.",
+      "translation": "Yksikään muurari ei ole tullut malliin."
+    },
+    {
+      "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "translation": "Tämä osoittaa luonnollisen mekanismin, ei täydellistä geologista tutkimusta kaikista Siperian ominaisuuksista."
+    },
+    {
+      "source": "It tells us what a construction claim would have to distinguish itself from.",
+      "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+      "translation": "Se kertoo meille, mistä rakennusväitteen pitäisi erottaa itsensä toisistaan."
+    }
+  ]
+}

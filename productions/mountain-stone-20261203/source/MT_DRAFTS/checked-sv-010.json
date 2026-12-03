@@ -1,0 +1,59 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "En modern kartläggningsexpedition nådde toppen 1944. Det var en dokumenterad modern undersökning, inte den första mänskliga ankomsten till en plats som redan bär byggnader. Bergets kvarlevor hör till Georgiens kristna historia och traditioner av religiös reträtt. Stenpelaren är naturlig, sysselsättningen ovanför den är mänsklig. Från skogen kan dessa två historier framstå som ett enda omöjligt monument. Flytta närmare och de separerar. Klippan ger en svår plats. Människor bestämmer sig för att bo där och måste organisera ett sätt att fortsätta leva där.",
+  "source_sha256": "85712cd7c085d132491b9e16c2a3abeb80d0ff5177d0b9625401f47a501aff57",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3b773929ecffe4f0da8440fed4cc3b266276d7731142bd5ca117f886bfd60758",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1944"
+  ],
+  "numeric_seen": [
+    "1944"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A modern survey expedition reached the summit in nineteen forty-four.",
+      "mt_input": "A modern survey expedition reached the summit in 1944.",
+      "translation": "En modern kartläggningsexpedition nådde toppen 1944."
+    },
+    {
+      "source": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+      "mt_input": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+      "translation": "Det var en dokumenterad modern undersökning, inte den första mänskliga ankomsten till en plats som redan bär byggnader."
+    },
+    {
+      "source": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+      "mt_input": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+      "translation": "Bergets kvarlevor hör till Georgiens kristna historia och traditioner av religiös reträtt."
+    },
+    {
+      "source": "The stone column is natural; the occupation above it is human.",
+      "mt_input": "The stone column is natural; the occupation above it is human.",
+      "translation": "Stenpelaren är naturlig, sysselsättningen ovanför den är mänsklig."
+    },
+    {
+      "source": "From the forest, those two histories can appear to be one impossible monument.",
+      "mt_input": "From the forest, those two histories can appear to be one impossible monument.",
+      "translation": "Från skogen kan dessa två historier framstå som ett enda omöjligt monument."
+    },
+    {
+      "source": "Move closer and they separate.",
+      "mt_input": "Move closer and they separate.",
+      "translation": "Flytta närmare och de separerar."
+    },
+    {
+      "source": "The rock provides a difficult location.",
+      "mt_input": "The rock provides a difficult location.",
+      "translation": "Klippan ger en svår plats."
+    },
+    {
+      "source": "People decide to live there and must organize a way to keep living there.",
+      "mt_input": "People decide to live there and must organize a way to keep living there.",
+      "translation": "Människor bestämmer sig för att bo där och måste organisera ett sätt att fortsätta leva där."
+    }
+  ]
+}

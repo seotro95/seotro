@@ -1,0 +1,55 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Vurder en mulig forsyningsoperasjon som en illustrasjon, ikke en gjenvunnet scene. En sikret container heves mens arbeidere kontrollerer den fra beskyttede posisjoner. Beholderen må unngå å treffe steinen. Noen må motta den uten å gå utover en sikker kant. Tau, tilkobling, last og kommunikasjon blir deler av ett system. Å redusere størrelsen på hver levering kan gjøre en vanskelig høyde mer håndterlig, selv om gjentatte reiser øker arbeidet. Et beskjedent rom over skogen innebærer derfor aktivitet under den. Ensomhet på toppen krever fortsatt forbindelser.",
+  "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "mt_input": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "translation": "Vurder en mulig forsyningsoperasjon som en illustrasjon, ikke en gjenvunnet scene."
+    },
+    {
+      "source": "A secured container rises while workers control it from protected positions.",
+      "mt_input": "A secured container rises while workers control it from protected positions.",
+      "translation": "En sikret container heves mens arbeidere kontrollerer den fra beskyttede posisjoner."
+    },
+    {
+      "source": "The container must avoid striking the rock.",
+      "mt_input": "The container must avoid striking the rock.",
+      "translation": "Beholderen må unngå å treffe steinen."
+    },
+    {
+      "source": "Someone must receive it without stepping beyond a safe edge.",
+      "mt_input": "Someone must receive it without stepping beyond a safe edge.",
+      "translation": "Noen må motta den uten å gå utover en sikker kant."
+    },
+    {
+      "source": "Rope, attachment, load, and communication become parts of one system.",
+      "mt_input": "Rope, attachment, load, and communication become parts of one system.",
+      "translation": "Tau, tilkobling, last og kommunikasjon blir deler av ett system."
+    },
+    {
+      "source": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "mt_input": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "translation": "Å redusere størrelsen på hver levering kan gjøre en vanskelig høyde mer håndterlig, selv om gjentatte reiser øker arbeidet."
+    },
+    {
+      "source": "A modest room above the forest therefore implies activity below it.",
+      "mt_input": "A modest room above the forest therefore implies activity below it.",
+      "translation": "Et beskjedent rom over skogen innebærer derfor aktivitet under den."
+    },
+    {
+      "source": "Solitude at the top still requires connections.",
+      "mt_input": "Solitude at the top still requires connections.",
+      "translation": "Ensomhet på toppen krever fortsatt forbindelser."
+    }
+  ]
+}

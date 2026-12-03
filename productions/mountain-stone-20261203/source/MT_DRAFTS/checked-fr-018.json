@@ -1,0 +1,50 @@
+{
+  "id": 18,
+  "section": 5,
+  "paragraph": 2,
+  "text": "Imaginez que vous suivez un passage vers une porte. La roche reste à côté de vous tandis que le ciel devient une bande plus étroite au-dessus de vous. Les constructeurs ont organisé l'espace vide autour de l'espace solide: approches, cours, entrées et salles. Certaines églises sont des formes autoportantes taillées dans la roche, d'autres restent en partie reliées à la masse environnante. Appeler chaque exemple un bloc isolé identique cacherait les différences. Laissez l'appareil photo suivre un seul itinéraire. Un chemin descendant transforme une énorme excavation en une séquence que le corps peut comprendre, un changement de niveau à la fois.",
+  "source_sha256": "ab28f231117de1ad3b8e3585b1425e5298d41bc55e1ba6fccf7b81227ada1a31",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8d92a4a0545a6c04d06fcf86bad1de9be4b699024fa0ce9305da0c98b93c23ae",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine following a passage down towards a doorway.",
+      "mt_input": "Imagine following a passage down towards a doorway.",
+      "translation": "Imaginez que vous suivez un passage vers une porte."
+    },
+    {
+      "source": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+      "mt_input": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+      "translation": "La roche reste à côté de vous tandis que le ciel devient une bande plus étroite au-dessus de vous."
+    },
+    {
+      "source": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+      "mt_input": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+      "translation": "Les constructeurs ont organisé l'espace vide autour de l'espace solide: approches, cours, entrées et salles."
+    },
+    {
+      "source": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+      "mt_input": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+      "translation": "Certaines églises sont des formes autoportantes taillées dans la roche, d'autres restent en partie reliées à la masse environnante."
+    },
+    {
+      "source": "Calling every example an identical isolated block would hide the differences.",
+      "mt_input": "Calling every example an identical isolated block would hide the differences.",
+      "translation": "Appeler chaque exemple un bloc isolé identique cacherait les différences."
+    },
+    {
+      "source": "Let the camera follow one route instead.",
+      "mt_input": "Let the camera follow one route instead.",
+      "translation": "Laissez l'appareil photo suivre un seul itinéraire."
+    },
+    {
+      "source": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+      "mt_input": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+      "translation": "Un chemin descendant transforme une énorme excavation en une séquence que le corps peut comprendre, un changement de niveau à la fois."
+    }
+  ]
+}

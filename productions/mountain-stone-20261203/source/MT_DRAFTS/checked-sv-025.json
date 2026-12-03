@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Gå in i en nuraghe på Sardinien och titta uppåt. Kammaren smalnar av när dess stenbanor närmar sig toppen. I ett korsvalv skjuter på varandra följande våningar inåt, vilket minskar öppningen ovanför dem. Detta skiljer sig från en sann båge gjord med kilformade enheter runt en kurva. Det tjocka omgivande murverket bidrar till att stödja arrangemanget. Tänk dig att lägga en sten säkert, sedan överväga hur långt nästa kurs kan nå. Den synliga kammaren är bara en del av strukturen. Mycket av stenen som stödjer är utanför det utrymme du kan stå i.",
+  "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Enter a nuraghe in Sardinia and look upward.",
+      "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+      "translation": "Gå in i en nuraghe på Sardinien och titta uppåt."
+    },
+    {
+      "source": "The chamber narrows as its stone courses approach the top.",
+      "mt_input": "The chamber narrows as its stone courses approach the top.",
+      "translation": "Kammaren smalnar av när dess stenbanor närmar sig toppen."
+    },
+    {
+      "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "translation": "I ett korsvalv skjuter på varandra följande våningar inåt, vilket minskar öppningen ovanför dem."
+    },
+    {
+      "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "translation": "Detta skiljer sig från en sann båge gjord med kilformade enheter runt en kurva."
+    },
+    {
+      "source": "The thick surrounding masonry helps support the arrangement.",
+      "mt_input": "The thick surrounding masonry helps support the arrangement.",
+      "translation": "Det tjocka omgivande murverket bidrar till att stödja arrangemanget."
+    },
+    {
+      "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "translation": "Tänk dig att lägga en sten säkert, sedan överväga hur långt nästa kurs kan nå."
+    },
+    {
+      "source": "The visible chamber is only part of the structure.",
+      "mt_input": "The visible chamber is only part of the structure.",
+      "translation": "Den synliga kammaren är bara en del av strukturen."
+    },
+    {
+      "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "translation": "Mycket av stenen som stödjer är utanför det utrymme du kan stå i."
+    }
+  ]
+}

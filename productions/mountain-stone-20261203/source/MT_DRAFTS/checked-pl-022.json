@@ -1,0 +1,50 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Granit może rozwijać połączenia, które dzielą go na regularnie wyglądające masy. Powietrze i erozja mogą powiększyć te podziały i odsłonić pozostałe bloki. Wyobraź sobie celowo uproszczony model zewnętrzny: nieprzerwana masa skalna rozwija przecinająca się pęknięcia, a następnie luźny materiał jest usuwany między nimi. To, co pozostaje, zaczyna przypominać ścieżki gigantycznego kamienia. Żaden murarz nie wszedł do modelu. To pokazuje naturalny mechanizm, a nie zakończone badania geologiczne każdej cechy na Syberii. Mówi nam, od czego roszczenie budowlane powinno się odróżniać.",
+  "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Granite can develop joints that divide it into regular-looking masses.",
+      "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+      "translation": "Granit może rozwijać połączenia, które dzielą go na regularnie wyglądające masy."
+    },
+    {
+      "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "translation": "Powietrze i erozja mogą powiększyć te podziały i odsłonić pozostałe bloki."
+    },
+    {
+      "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "translation": "Wyobraź sobie celowo uproszczony model zewnętrzny: nieprzerwana masa skalna rozwija przecinająca się pęknięcia, a następnie luźny materiał jest usuwany między nimi."
+    },
+    {
+      "source": "What remains begins to resemble courses of giant stone.",
+      "mt_input": "What remains begins to resemble courses of giant stone.",
+      "translation": "To, co pozostaje, zaczyna przypominać ścieżki gigantycznego kamienia."
+    },
+    {
+      "source": "No mason has entered the model.",
+      "mt_input": "No mason has entered the model.",
+      "translation": "Żaden murarz nie wszedł do modelu."
+    },
+    {
+      "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "translation": "To pokazuje naturalny mechanizm, a nie zakończone badania geologiczne każdej cechy na Syberii."
+    },
+    {
+      "source": "It tells us what a construction claim would have to distinguish itself from.",
+      "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+      "translation": "Mówi nam, od czego roszczenie budowlane powinno się odróżniać."
+    }
+  ]
+}

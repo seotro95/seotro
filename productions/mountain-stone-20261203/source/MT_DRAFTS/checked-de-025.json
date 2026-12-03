@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Betreten Sie eine Nuraghe auf Sardinien und schauen Sie nach oben. Die Kammer verengt sich, wenn sich ihre Steinläufe der Spitze nähern. In einem Kragbalkengewölbe ragen die aufeinanderfolgenden Geschosse nach innen vor und verringern die Öffnung darüber. Dies unterscheidet sich von einem echten Bogen, der aus keilförmigen Einheiten um eine Kurve herum besteht. Das dicke umgebende Mauerwerk unterstützt die Anordnung. Stellen Sie sich vor, einen Stein sicher zu legen und dann darüber nachzudenken, wie weit der nächste Kurs reichen kann. Die sichtbare Kammer ist nur ein Teil der Struktur. Ein Großteil des Stützsteins befindet sich außerhalb des Raums, in dem du stehen kannst.",
+  "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Enter a nuraghe in Sardinia and look upward.",
+      "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+      "translation": "Betreten Sie eine Nuraghe auf Sardinien und schauen Sie nach oben."
+    },
+    {
+      "source": "The chamber narrows as its stone courses approach the top.",
+      "mt_input": "The chamber narrows as its stone courses approach the top.",
+      "translation": "Die Kammer verengt sich, wenn sich ihre Steinläufe der Spitze nähern."
+    },
+    {
+      "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "translation": "In einem Kragbalkengewölbe ragen die aufeinanderfolgenden Geschosse nach innen vor und verringern die Öffnung darüber."
+    },
+    {
+      "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "translation": "Dies unterscheidet sich von einem echten Bogen, der aus keilförmigen Einheiten um eine Kurve herum besteht."
+    },
+    {
+      "source": "The thick surrounding masonry helps support the arrangement.",
+      "mt_input": "The thick surrounding masonry helps support the arrangement.",
+      "translation": "Das dicke umgebende Mauerwerk unterstützt die Anordnung."
+    },
+    {
+      "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "translation": "Stellen Sie sich vor, einen Stein sicher zu legen und dann darüber nachzudenken, wie weit der nächste Kurs reichen kann."
+    },
+    {
+      "source": "The visible chamber is only part of the structure.",
+      "mt_input": "The visible chamber is only part of the structure.",
+      "translation": "Die sichtbare Kammer ist nur ein Teil der Struktur."
+    },
+    {
+      "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "translation": "Ein Großteil des Stützsteins befindet sich außerhalb des Raums, in dem du stehen kannst."
+    }
+  ]
+}

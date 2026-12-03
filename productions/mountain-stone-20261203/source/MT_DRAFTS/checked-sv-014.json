@@ -1,0 +1,55 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Föreställ dig en illustrerande sekvens som börjar på toppen av en fast massa. Arbetsytan öppnas runt den avsedda strukturen. Mer sten kommer ut, medan utvalt material stannar kvar för att bli väggar, pelare och skulpterade ytor. Arbetarna måste hålla reda på vad de sparar lika noggrant som vad de tar bort. En bit bortklippt kan inte sättas tillbaka som obruten klippa. Därför är planering och kontroll viktigt. Det gör inte kvalificerat mänskligt arbete omöjligt. Det negativa utrymmet är en uppteckning av beslut lika mycket som själva templet.",
+  "source_sha256": "0f85e7c83f0264aacc1b044a262edef9736ca121bf0da9a2c3ea8414cef5c703",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e5270db0e11f06dd38a320aad483cad061751b777e143a8d88a3d7653745087c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+      "mt_input": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+      "translation": "Föreställ dig en illustrerande sekvens som börjar på toppen av en fast massa."
+    },
+    {
+      "source": "Working space opens around the intended structure.",
+      "mt_input": "Working space opens around the intended structure.",
+      "translation": "Arbetsytan öppnas runt den avsedda strukturen."
+    },
+    {
+      "source": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+      "mt_input": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+      "translation": "Mer sten kommer ut, medan utvalt material stannar kvar för att bli väggar, pelare och skulpterade ytor."
+    },
+    {
+      "source": "The workers must keep track of what they are saving as carefully as what they are removing.",
+      "mt_input": "The workers must keep track of what they are saving as carefully as what they are removing.",
+      "translation": "Arbetarna måste hålla reda på vad de sparar lika noggrant som vad de tar bort."
+    },
+    {
+      "source": "A piece cut away cannot be put back as unbroken rock.",
+      "mt_input": "A piece cut away cannot be put back as unbroken rock.",
+      "translation": "En bit bortklippt kan inte sättas tillbaka som obruten klippa."
+    },
+    {
+      "source": "That makes planning and control important.",
+      "mt_input": "That makes planning and control important.",
+      "translation": "Därför är planering och kontroll viktigt."
+    },
+    {
+      "source": "It does not make skilled human work impossible.",
+      "mt_input": "It does not make skilled human work impossible.",
+      "translation": "Det gör inte kvalificerat mänskligt arbete omöjligt."
+    },
+    {
+      "source": "The negative space is a record of decisions as much as the temple itself.",
+      "mt_input": "The negative space is a record of decisions as much as the temple itself.",
+      "translation": "Det negativa utrymmet är en uppteckning av beslut lika mycket som själva templet."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Gruppen ble ikke nødvendigvis fullført som en enhetlig operasjon, og dens detaljerte rekkefølge forblir et forskningsspørsmål. Tradisjoner om mirakuløs hjelp tilhører troens historie, ikke en erstatning for bevis på konstruksjon. Den religiøse hensikten er reell selv der den fulle kronologien er usikker. Vår neste destinasjon er en skarpere test. På bilder fra Sibir ser det ut til at store blokker danner en vegg. Før vi spør hvem som bygde den, må vi etablere noe mer grunnleggende: er det murverk i det hele tatt?",
+  "source_sha256": "915a86c8ea719ba67191e6f952cb0ae25a6153aaf98bc656ae63f897a85009b7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c110c263bde2d5816230628e0b56c1274fd5e995cc633bccf54b11461906e6be",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+      "mt_input": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+      "translation": "Gruppen ble ikke nødvendigvis fullført som en enhetlig operasjon, og dens detaljerte rekkefølge forblir et forskningsspørsmål."
+    },
+    {
+      "source": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+      "mt_input": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+      "translation": "Tradisjoner om mirakuløs hjelp tilhører troens historie, ikke en erstatning for bevis på konstruksjon."
+    },
+    {
+      "source": "The religious purpose is real even where the full chronology is unsettled.",
+      "mt_input": "The religious purpose is real even where the full chronology is unsettled.",
+      "translation": "Den religiøse hensikten er reell selv der den fulle kronologien er usikker."
+    },
+    {
+      "source": "Our next destination is a sharper test.",
+      "mt_input": "Our next destination is a sharper test.",
+      "translation": "Vår neste destinasjon er en skarpere test."
+    },
+    {
+      "source": "In pictures from Siberia, huge blocks seem to form a wall.",
+      "mt_input": "In pictures from Siberia, huge blocks seem to form a wall.",
+      "translation": "På bilder fra Sibir ser det ut til at store blokker danner en vegg."
+    },
+    {
+      "source": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+      "mt_input": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+      "translation": "Før vi spør hvem som bygde den, må vi etablere noe mer grunnleggende: er det murverk i det hele tatt?"
+    }
+  ]
+}

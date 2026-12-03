@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Retournez à la couture à partir de l'ouverture. Les images associées à Gornaya Shoria dans le sud de la Sibérie montrent la roche divisée en grandes formes de blocs. Une vue éloignée peut rendre l'arrangement délibéré. Déplacez un peu le point de vue et une relation différente peut émerger. Une photographie donne une surface, un angle et une échelle qui doivent être vérifiés. Elle ne révèle pas automatiquement le processus qui les a produites. Le premier objet utile ici n’est pas un outil imaginaire. C'est la fissure qui s'étend au-delà du bord du bloc apparent.",
+  "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the seam from the opening.",
+      "mt_input": "Return to the seam from the opening.",
+      "translation": "Retournez à la couture à partir de l'ouverture."
+    },
+    {
+      "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "translation": "Les images associées à Gornaya Shoria dans le sud de la Sibérie montrent la roche divisée en grandes formes de blocs."
+    },
+    {
+      "source": "A distant view can make the arrangement feel deliberate.",
+      "mt_input": "A distant view can make the arrangement feel deliberate.",
+      "translation": "Une vue éloignée peut rendre l'arrangement délibéré."
+    },
+    {
+      "source": "Move the viewpoint a little and a different relationship may emerge.",
+      "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+      "translation": "Déplacez un peu le point de vue et une relation différente peut émerger."
+    },
+    {
+      "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "translation": "Une photographie donne une surface, un angle et une échelle qui doivent être vérifiés."
+    },
+    {
+      "source": "It does not automatically reveal the process that produced them.",
+      "mt_input": "It does not automatically reveal the process that produced them.",
+      "translation": "Elle ne révèle pas automatiquement le processus qui les a produites."
+    },
+    {
+      "source": "The first useful object here is not an imaginary tool.",
+      "mt_input": "The first useful object here is not an imaginary tool.",
+      "translation": "Le premier objet utile ici n’est pas un outil imaginaire."
+    },
+    {
+      "source": "It is the crack running beyond the edge of the apparent block.",
+      "mt_input": "It is the crack running beyond the edge of the apparent block.",
+      "translation": "C'est la fissure qui s'étend au-delà du bord du bloc apparent."
+    }
+  ]
+}

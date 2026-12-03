@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Tätä elokuvaa varten tarkasteltu materiaali ei osoita, että Gornaya Shoriaan olisi rakennettu jättimäinen muuri. Tämä ei tarkoita sitä, että olisimme tutkineet koko aluetta. Se on raja sille, mitä nämä kuvat tukevat. Lohkon arvioitu paino ei voi päättää, onko joku siirtänyt sitä alun perin. Sardiniassa ensimmäinen kysymys on paljon helpompi. Kivet todellakin koottiin torneiksi. Seuraava ongelma piilee kävijän pään yläpuolella: miten kivikammio voi sulkeutua ilman tavanomaista kaaria?",
+  "source_sha256": "cf4d8630a1ec9daf62133346c15d9e923e567e56da4013d980200f2a6c746db8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "59381cac94fcab6ae439e21104f105cb3bc751f866a5f1a6b3ccabe46a102c99",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+      "mt_input": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+      "translation": "Tätä elokuvaa varten tarkasteltu materiaali ei osoita, että Gornaya Shoriaan olisi rakennettu jättimäinen muuri."
+    },
+    {
+      "source": "That is not a claim to have surveyed the whole region.",
+      "mt_input": "That is not a claim to have surveyed the whole region.",
+      "translation": "Tämä ei tarkoita sitä, että olisimme tutkineet koko aluetta."
+    },
+    {
+      "source": "It is a limit on what these images support.",
+      "mt_input": "It is a limit on what these images support.",
+      "translation": "Se on raja sille, mitä nämä kuvat tukevat."
+    },
+    {
+      "source": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+      "mt_input": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+      "translation": "Lohkon arvioitu paino ei voi päättää, onko joku siirtänyt sitä alun perin."
+    },
+    {
+      "source": "In Sardinia, that first question is much easier.",
+      "mt_input": "In Sardinia, that first question is much easier.",
+      "translation": "Sardiniassa ensimmäinen kysymys on paljon helpompi."
+    },
+    {
+      "source": "The stones really were assembled into towers.",
+      "mt_input": "The stones really were assembled into towers.",
+      "translation": "Kivet todellakin koottiin torneiksi."
+    },
+    {
+      "source": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+      "mt_input": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+      "translation": "Seuraava ongelma piilee kävijän pään yläpuolella: miten kivikammio voi sulkeutua ilman tavanomaista kaaria?"
+    }
+  ]
+}

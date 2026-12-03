@@ -1,0 +1,50 @@
+{
+  "id": 19,
+  "section": 5,
+  "paragraph": 3,
+  "text": "Vann introduserer en annen skuespiller. I en åpen utgravning har regnet et sted å samle seg med mindre drenering gir en vei bort. Se litt vann reise gjennom en illustrativ kanal ved siden av en stein-cut domstol. Spørsmålet er ikke bare hvordan en kirke ble avdekket fra fjellet, men hvordan dens omgivelser forblir brukbare etterpå. Bygging skaper forpliktelser som varer lenger enn klippingen. Vedlikehold og tilbedelse fortsetter etter den første fødselen. En besøkende ser en spektakulær form; de som er ansvarlige for stedet må også legge merke til overflater, adkomstveier og hvor vannet går.",
+  "source_sha256": "bd641f1e579a37984c8e2cf22e390cd7bca17847335f15c3b46093e01d2c7ece",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "929a159550862b770c4ef413b74dc4e433d4ab9d2b47bb7c895a9574cb7ff7e8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Water introduces another actor.",
+      "mt_input": "Water introduces another actor.",
+      "translation": "Vann introduserer en annen skuespiller."
+    },
+    {
+      "source": "In an open excavation, rain has somewhere to collect unless drainage provides a route away.",
+      "mt_input": "In an open excavation, rain has somewhere to collect unless drainage provides a route away.",
+      "translation": "I en åpen utgravning har regnet et sted å samle seg med mindre drenering gir en vei bort."
+    },
+    {
+      "source": "Watch a little water travel through an illustrative channel beside a rock-cut court.",
+      "mt_input": "Watch a little water travel through an illustrative channel beside a rock-cut court.",
+      "translation": "Se litt vann reise gjennom en illustrativ kanal ved siden av en stein-cut domstol."
+    },
+    {
+      "source": "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
+      "mt_input": "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
+      "translation": "Spørsmålet er ikke bare hvordan en kirke ble avdekket fra fjellet, men hvordan dens omgivelser forblir brukbare etterpå."
+    },
+    {
+      "source": "Building creates obligations that outlast the cutting.",
+      "mt_input": "Building creates obligations that outlast the cutting.",
+      "translation": "Bygging skaper forpliktelser som varer lenger enn klippingen."
+    },
+    {
+      "source": "Maintenance and worship continue after the initial labour.",
+      "mt_input": "Maintenance and worship continue after the initial labour.",
+      "translation": "Vedlikehold og tilbedelse fortsetter etter den første fødselen."
+    },
+    {
+      "source": "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going.",
+      "mt_input": "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going.",
+      "translation": "En besøkende ser en spektakulær form; de som er ansvarlige for stedet må også legge merke til overflater, adkomstveier og hvor vannet går."
+    }
+  ]
+}

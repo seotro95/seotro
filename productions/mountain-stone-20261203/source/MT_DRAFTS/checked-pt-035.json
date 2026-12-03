@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Possíveis ilustrações de transporte podem explorar uma rota preparada, puxamento controlado, suporte e posicionamento incremental. Devem permanecer propostas, a menos que estejam ligadas a provas da operação real. Imagine um movimento curto seguido de inspeção, ao invés de uma elevação espetacular ao ar livre. O palco pequeno é mais fácil de questionar: onde a força atua, o que suporta a carga e o que impede o movimento indesejado? Uma linha em um diagrama não puxa uma pedra. Pessoas, equipamentos, preparação do terreno e coordenação teriam que fazer o sistema proposto funcionar em conjunto.",
+  "source_sha256": "770d8a2766eb70181f3b6682968f6c269a20e7c986586fd3a164338ce0c58b92",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "72262ce69a7a59187a62e2ebbf06238049ce6f471be79435c0fc93d7c00b90cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+      "mt_input": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+      "translation": "Possíveis ilustrações de transporte podem explorar uma rota preparada, puxamento controlado, suporte e posicionamento incremental."
+    },
+    {
+      "source": "They must remain proposals unless tied to evidence of the actual operation.",
+      "mt_input": "They must remain proposals unless tied to evidence of the actual operation.",
+      "translation": "Devem permanecer propostas, a menos que estejam ligadas a provas da operação real."
+    },
+    {
+      "source": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+      "mt_input": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+      "translation": "Imagine um movimento curto seguido de inspeção, ao invés de uma elevação espetacular ao ar livre."
+    },
+    {
+      "source": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+      "mt_input": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+      "translation": "O palco pequeno é mais fácil de questionar: onde a força atua, o que suporta a carga e o que impede o movimento indesejado?"
+    },
+    {
+      "source": "A line on a diagram does not pull a stone.",
+      "mt_input": "A line on a diagram does not pull a stone.",
+      "translation": "Uma linha em um diagrama não puxa uma pedra."
+    },
+    {
+      "source": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+      "mt_input": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+      "translation": "Pessoas, equipamentos, preparação do terreno e coordenação teriam que fazer o sistema proposto funcionar em conjunto."
+    }
+  ]
+}

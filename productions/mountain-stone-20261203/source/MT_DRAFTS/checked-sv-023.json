@@ -1,0 +1,50 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Ändra nu kameran från en dramatisk låg vinkel till en sned vy längs utsprånget. Fortsätter de synliga lederna genom berget bakom ansiktet? Är bitarna faktiskt lossnade och placerade, eller fortfarande delar av en bruten massa? Titta bortom det snyggaste hörnet. Ett konstruktionsargument behöver sammanhang, till exempel övertygande placering, arbetade ytor, associerad sysselsättning eller andra bevis som passar en aktivitetssekvens. Ju större den föreslagna byggverksamheten är, desto fler frågor bör omgivningen väcka. Ett extraordinärt fotografi är början på den utredningen.",
+  "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "translation": "Ändra nu kameran från en dramatisk låg vinkel till en sned vy längs utsprånget."
+    },
+    {
+      "source": "Do the apparent joints continue through the rock behind the face?",
+      "mt_input": "Do the apparent joints continue through the rock behind the face?",
+      "translation": "Fortsätter de synliga lederna genom berget bakom ansiktet?"
+    },
+    {
+      "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "translation": "Är bitarna faktiskt lossnade och placerade, eller fortfarande delar av en bruten massa?"
+    },
+    {
+      "source": "Look beyond the neatest corner.",
+      "mt_input": "Look beyond the neatest corner.",
+      "translation": "Titta bortom det snyggaste hörnet."
+    },
+    {
+      "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "translation": "Ett konstruktionsargument behöver sammanhang, till exempel övertygande placering, arbetade ytor, associerad sysselsättning eller andra bevis som passar en aktivitetssekvens."
+    },
+    {
+      "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "translation": "Ju större den föreslagna byggverksamheten är, desto fler frågor bör omgivningen väcka."
+    },
+    {
+      "source": "An extraordinary photograph is the beginning of that investigation.",
+      "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+      "translation": "Ett extraordinärt fotografi är början på den utredningen."
+    }
+  ]
+}

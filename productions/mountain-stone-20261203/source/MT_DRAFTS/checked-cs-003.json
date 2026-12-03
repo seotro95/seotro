@@ -1,0 +1,50 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Nyní stoupáme směrem k viditelným terasám. Tmavé kamenné sloupy leží v uspořádání, které dělá z vrcholu lidské místo v sopečné krajině. Příroda dodává materiál, člověk ho může vybírat a přeuspořádávat. To jsou samostatné události. Představte si ilustraci, ve které se volné kusy stanou rovným chodníkem s podpůrnými kameny na jeho okraji. Pak odstraňte lidi z obrázku a zeptejte se, jaké důkazy o jejich činnosti by měly zanechat. Užitečné hledání je pro vztahy: umístěné kameny, narušený terén, přidružené objekty a sekvence, které se hodí dohromady.",
+  "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now climb towards the visible terraces.",
+      "mt_input": "Now climb towards the visible terraces.",
+      "translation": "Nyní stoupáme směrem k viditelným terasám."
+    },
+    {
+      "source": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "mt_input": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "translation": "Tmavé kamenné sloupy leží v uspořádání, které dělá z vrcholu lidské místo v sopečné krajině."
+    },
+    {
+      "source": "Nature supplies material; people can select and rearrange it.",
+      "mt_input": "Nature supplies material; people can select and rearrange it.",
+      "translation": "Příroda dodává materiál, člověk ho může vybírat a přeuspořádávat."
+    },
+    {
+      "source": "Those are separate events.",
+      "mt_input": "Those are separate events.",
+      "translation": "To jsou samostatné události."
+    },
+    {
+      "source": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "mt_input": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "translation": "Představte si ilustraci, ve které se volné kusy stanou rovným chodníkem s podpůrnými kameny na jeho okraji."
+    },
+    {
+      "source": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "mt_input": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "translation": "Pak odstraňte lidi z obrázku a zeptejte se, jaké důkazy o jejich činnosti by měly zanechat."
+    },
+    {
+      "source": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "mt_input": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "translation": "Užitečné hledání je pro vztahy: umístěné kameny, narušený terén, přidružené objekty a sekvence, které se hodí dohromady."
+    }
+  ]
+}

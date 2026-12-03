@@ -1,0 +1,50 @@
+{
+  "id": 4,
+  "section": 1,
+  "paragraph": 4,
+  "text": "Vetäytyminen ei pyyhi pois terasseja tai ratkaise mäen käytön jokaista vaihetta. Se poistaa tuen yhdelle näyttävälle tulkinnalle syvistä päivämääristä. Tämä on ensimmäinen sääntömme: päivätä se tapahtuma, jota yrität selittää. Voimme säilyttää näkymän, kiipeilyn ja uteliaisuuden samalla kun muutamme johtopäätöstä. Seuraava paikka kääntää ongelman ympäri. Siellä muuraus on erottamaton, ja rakentajien kulttuuri-identiteetti on vakiintunut. Miksi sitten kokonainen afrikkalainen kaupunki kuvattiin kerran jonkun toisen saavutukseksi?",
+  "source_sha256": "2ecb6a6e56fc4ba2184b250b228e62d2b426489a2a6f074c38927050592e1519",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c37a15dc35eb54024a0f98852db69973f25512a2761389e16292ed2b087c127a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The retraction does not erase the terraces or settle every phase of the hill's use.",
+      "mt_input": "The retraction does not erase the terraces or settle every phase of the hill's use.",
+      "translation": "Vetäytyminen ei pyyhi pois terasseja tai ratkaise mäen käytön jokaista vaihetta."
+    },
+    {
+      "source": "It removes support for one spectacular interpretation of deep dates.",
+      "mt_input": "It removes support for one spectacular interpretation of deep dates.",
+      "translation": "Se poistaa tuen yhdelle näyttävälle tulkinnalle syvistä päivämääristä."
+    },
+    {
+      "source": "That is our first rule: date the event you are trying to explain.",
+      "mt_input": "That is our first rule: date the event you are trying to explain.",
+      "translation": "Tämä on ensimmäinen sääntömme: päivätä se tapahtuma, jota yrität selittää."
+    },
+    {
+      "source": "We can keep the view, the climb, and the curiosity while changing the conclusion.",
+      "mt_input": "We can keep the view, the climb, and the curiosity while changing the conclusion.",
+      "translation": "Voimme säilyttää näkymän, kiipeilyn ja uteliaisuuden samalla kun muutamme johtopäätöstä."
+    },
+    {
+      "source": "The next place turns the problem around.",
+      "mt_input": "The next place turns the problem around.",
+      "translation": "Seuraava paikka kääntää ongelman ympäri."
+    },
+    {
+      "source": "There the masonry is unmistakable, and the builders' cultural identity is established.",
+      "mt_input": "There the masonry is unmistakable, and the builders' cultural identity is established.",
+      "translation": "Siellä muuraus on erottamaton, ja rakentajien kulttuuri-identiteetti on vakiintunut."
+    },
+    {
+      "source": "Why, then, was a whole African city once described as somebody else's achievement?",
+      "mt_input": "Why, then, was a whole African city once described as somebody else's achievement?",
+      "translation": "Miksi sitten kokonainen afrikkalainen kaupunki kuvattiin kerran jonkun toisen saavutukseksi?"
+    }
+  ]
+}

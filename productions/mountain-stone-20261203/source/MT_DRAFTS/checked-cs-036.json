@@ -1,0 +1,45 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Přesná posloupnost přepravy není zcela obnovena, ale monumentální plošina patří do antické architektonické historie Baalbeku, včetně jeho římské svatyně. Tvrzení, že moderní stroje nemohou zvedat srovnatelné hmotnosti, jsou mylná: speciální jeřáby mají za určitých podmínek vyšší jmenovité nosnosti. To však starou operaci nevyřeší. Odstraňuje zavádějící srovnání. Nyní se můžeme vrátit k úvodnímu švu s devíti různými důkazovými problémy v mysli. Jaké otázky zůstanou, až přestaneme proměňovat každý chybějící detail v chybějící civilizaci?",
+  "source_sha256": "cdd7f6e62a420a135b70164ea2ab773c16fa21e33275ac6e87452063ba046983",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "translation": "Přesná posloupnost přepravy není zcela obnovena, ale monumentální plošina patří do antické architektonické historie Baalbeku, včetně jeho římské svatyně."
+    },
+    {
+      "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "translation": "Tvrzení, že moderní stroje nemohou zvedat srovnatelné hmotnosti, jsou mylná: speciální jeřáby mají za určitých podmínek vyšší jmenovité nosnosti."
+    },
+    {
+      "source": "That does not solve the ancient operation.",
+      "mt_input": "That does not solve the ancient operation.",
+      "translation": "To však starou operaci nevyřeší."
+    },
+    {
+      "source": "It removes a misleading comparison.",
+      "mt_input": "It removes a misleading comparison.",
+      "translation": "Odstraňuje zavádějící srovnání."
+    },
+    {
+      "source": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "mt_input": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "translation": "Nyní se můžeme vrátit k úvodnímu švu s devíti různými důkazovými problémy v mysli."
+    },
+    {
+      "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "translation": "Jaké otázky zůstanou, až přestaneme proměňovat každý chybějící detail v chybějící civilizaci?"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Teraz zmień kamerę z dramatycznego niskiego kąta na ukośny widok wzdłuż występu. Czy widoczne połączenia są kontynuowane przez skałę za twarzą? Czy kawałki rzeczywiście odłączyły się i ułożyły, czy wciąż są częściami pękniętej masy? Spójrz poza najczystszy róg. Argument konstrukcyjny potrzebuje kontekstu, takiego jak przekonujące umieszczenie, powierzchnie robocze, związane z nimi zajęcie lub inne dowody, które pasują do sekwencji działań. Im większa jest proponowana operacja budowlana, tym więcej pytań powinno budzić jej otoczenie. Początkiem tego śledztwa jest niezwykła fotografia.",
+  "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "translation": "Teraz zmień kamerę z dramatycznego niskiego kąta na ukośny widok wzdłuż występu."
+    },
+    {
+      "source": "Do the apparent joints continue through the rock behind the face?",
+      "mt_input": "Do the apparent joints continue through the rock behind the face?",
+      "translation": "Czy widoczne połączenia są kontynuowane przez skałę za twarzą?"
+    },
+    {
+      "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "translation": "Czy kawałki rzeczywiście odłączyły się i ułożyły, czy wciąż są częściami pękniętej masy?"
+    },
+    {
+      "source": "Look beyond the neatest corner.",
+      "mt_input": "Look beyond the neatest corner.",
+      "translation": "Spójrz poza najczystszy róg."
+    },
+    {
+      "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "translation": "Argument konstrukcyjny potrzebuje kontekstu, takiego jak przekonujące umieszczenie, powierzchnie robocze, związane z nimi zajęcie lub inne dowody, które pasują do sekwencji działań."
+    },
+    {
+      "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "translation": "Im większa jest proponowana operacja budowlana, tym więcej pytań powinno budzić jej otoczenie."
+    },
+    {
+      "source": "An extraordinary photograph is the beginning of that investigation.",
+      "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+      "translation": "Początkiem tego śledztwa jest niezwykła fotografia."
+    }
+  ]
+}

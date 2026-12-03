@@ -1,0 +1,55 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Harkitse mahdollista toimitusoperaatiota havainnollistavana, ei palautettuna kohtauksena. Turvallinen kontti nousee, kun työntekijät ohjaavat sitä suojatuista paikoista. Säiliön on vältettävä osumasta kiveen. Jonkun on otettava se vastaan astumatta turvallisen reunan yli. Köysi, kiinnitys, kuorma ja viestintä ovat osa yhtä järjestelmää. Kunkin toimituksen koon pienentäminen voi tehdä vaikeasta korkeudesta helpommin hallittavissa olevan, vaikka toistuvat kuljetukset lisäävät työtä. Vaatimaton huone metsän yläpuolella merkitsee siis toimintaa sen alapuolella. Yksinäisyys huipulla vaatii silti yhteyksiä.",
+  "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "mt_input": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "translation": "Harkitse mahdollista toimitusoperaatiota havainnollistavana, ei palautettuna kohtauksena."
+    },
+    {
+      "source": "A secured container rises while workers control it from protected positions.",
+      "mt_input": "A secured container rises while workers control it from protected positions.",
+      "translation": "Turvallinen kontti nousee, kun työntekijät ohjaavat sitä suojatuista paikoista."
+    },
+    {
+      "source": "The container must avoid striking the rock.",
+      "mt_input": "The container must avoid striking the rock.",
+      "translation": "Säiliön on vältettävä osumasta kiveen."
+    },
+    {
+      "source": "Someone must receive it without stepping beyond a safe edge.",
+      "mt_input": "Someone must receive it without stepping beyond a safe edge.",
+      "translation": "Jonkun on otettava se vastaan astumatta turvallisen reunan yli."
+    },
+    {
+      "source": "Rope, attachment, load, and communication become parts of one system.",
+      "mt_input": "Rope, attachment, load, and communication become parts of one system.",
+      "translation": "Köysi, kiinnitys, kuorma ja viestintä ovat osa yhtä järjestelmää."
+    },
+    {
+      "source": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "mt_input": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "translation": "Kunkin toimituksen koon pienentäminen voi tehdä vaikeasta korkeudesta helpommin hallittavissa olevan, vaikka toistuvat kuljetukset lisäävät työtä."
+    },
+    {
+      "source": "A modest room above the forest therefore implies activity below it.",
+      "mt_input": "A modest room above the forest therefore implies activity below it.",
+      "translation": "Vaatimaton huone metsän yläpuolella merkitsee siis toimintaa sen alapuolella."
+    },
+    {
+      "source": "Solitude at the top still requires connections.",
+      "mt_input": "Solitude at the top still requires connections.",
+      "translation": "Yksinäisyys huipulla vaatii silti yhteyksiä."
+    }
+  ]
+}

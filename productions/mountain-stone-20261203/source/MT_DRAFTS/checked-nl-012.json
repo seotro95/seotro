@@ -1,0 +1,50 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "De overgebleven gebouwen geven ons geen volledige handleiding voor elke vroege beklimming. De huidige ladder mag ook niet onveranderd in het verleden worden geprojecteerd. De brede instelling van religieuze bezetting is veel duidelijker dan de precieze volgorde van leveringen. Houd dat onderscheid terwijl je naar de kleine top kijkt. Bij Ellora in India kregen de volgende bouwers te maken met een ander soort probleem. In plaats van steen naar een kamer te dragen, lieten ze een kamer in de steen achter. Wat moet er verwijderd worden voordat het gebouw kan verschijnen?",
+  "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "mt_input": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "translation": "De overgebleven gebouwen geven ons geen volledige handleiding voor elke vroege beklimming."
+    },
+    {
+      "source": "Nor should today's ladder be projected unchanged into the past.",
+      "mt_input": "Nor should today's ladder be projected unchanged into the past.",
+      "translation": "De huidige ladder mag ook niet onveranderd in het verleden worden geprojecteerd."
+    },
+    {
+      "source": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "mt_input": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "translation": "De brede instelling van religieuze bezetting is veel duidelijker dan de precieze volgorde van leveringen."
+    },
+    {
+      "source": "Keep that distinction while looking at the tiny summit.",
+      "mt_input": "Keep that distinction while looking at the tiny summit.",
+      "translation": "Houd dat onderscheid terwijl je naar de kleine top kijkt."
+    },
+    {
+      "source": "At Ellora in India, the next builders faced another kind of problem.",
+      "mt_input": "At Ellora in India, the next builders faced another kind of problem.",
+      "translation": "Bij Ellora in India kregen de volgende bouwers te maken met een ander soort probleem."
+    },
+    {
+      "source": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "mt_input": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "translation": "In plaats van steen naar een kamer te dragen, lieten ze een kamer in de steen achter."
+    },
+    {
+      "source": "What must be removed before the building can appear?",
+      "mt_input": "What must be removed before the building can appear?",
+      "translation": "Wat moet er verwijderd worden voordat het gebouw kan verschijnen?"
+    }
+  ]
+}

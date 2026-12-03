@@ -1,0 +1,55 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Kailasa og Lalibela viser hvorfor tomrom fortjener like mye oppmerksomhet som overlevende stein. Det som ble fjernet åpnet en gård, en passasje eller et rom. Det gjenværende materialet måtte bære vekt og tjene et formål. Ved nuragene omgir det støttende murverket kammeret og stiger opp over det. Forestill deg at kameraet beveger seg fra en bred kontur mot en enkelt kontakt mellom steiner. Det nærmere synet reduserer ikke prestasjonen. Det gjenoppretter beslutningene som er skjult av det fjerne skuespillet. Ferdighet blir synlig gjennom relasjoner, gjentatt på tvers av en større oppgave.",
+  "source_sha256": "77531807c7c9baf5a309ef97169638f58b455e6238c5d230fc8198d5961cac11",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "177f88a69c0447617b8c72f77b0234f60a8ead0f763ca5fa2ca151e704794fa8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+      "mt_input": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+      "translation": "Kailasa og Lalibela viser hvorfor tomrom fortjener like mye oppmerksomhet som overlevende stein."
+    },
+    {
+      "source": "What was removed opened a court, a passage, or a room.",
+      "mt_input": "What was removed opened a court, a passage, or a room.",
+      "translation": "Det som ble fjernet åpnet en gård, en passasje eller et rom."
+    },
+    {
+      "source": "The remaining material had to carry weight and serve a purpose.",
+      "mt_input": "The remaining material had to carry weight and serve a purpose.",
+      "translation": "Det gjenværende materialet måtte bære vekt og tjene et formål."
+    },
+    {
+      "source": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+      "mt_input": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+      "translation": "Ved nuragene omgir det støttende murverket kammeret og stiger opp over det."
+    },
+    {
+      "source": "Picture the camera moving from a broad outline towards a single contact between stones.",
+      "mt_input": "Picture the camera moving from a broad outline towards a single contact between stones.",
+      "translation": "Forestill deg at kameraet beveger seg fra en bred kontur mot en enkelt kontakt mellom steiner."
+    },
+    {
+      "source": "The closer view does not reduce the achievement.",
+      "mt_input": "The closer view does not reduce the achievement.",
+      "translation": "Det nærmere synet reduserer ikke prestasjonen."
+    },
+    {
+      "source": "It restores the decisions hidden by the distant spectacle.",
+      "mt_input": "It restores the decisions hidden by the distant spectacle.",
+      "translation": "Det gjenoppretter beslutningene som er skjult av det fjerne skuespillet."
+    },
+    {
+      "source": "Skill becomes visible through relationships, repeated across a larger task.",
+      "mt_input": "Skill becomes visible through relationships, repeated across a larger task.",
+      "translation": "Ferdighet blir synlig gjennom relasjoner, gjentatt på tvers av en større oppgave."
+    }
+  ]
+}

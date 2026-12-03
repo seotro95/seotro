@@ -1,0 +1,55 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Stellen Sie sich vor, Sie bewegen sich mit Gehgeschwindigkeit neben der Wand. Seine Kurse müssen nicht identisch sein, um zusammenzuarbeiten. Das Gewicht wandert durch die Steine, während die Dicke der Wand und die nach innen gerichtete Neigung dazu beitragen, dieses Gewicht zu stützen. Eine Trockenmauer ist kein Stapel, der irgendwie die Schwerkraft ignoriert. Seine Anordnung hängt von der Schwerkraft ab. Der umliegende Granit konnte in nützliche Stücke gespalten werden, die die Bauherren dann auswählten und montierten. Schauen Sie sich einen Kontakt an, dann den nächsten. Die Leistung wächst durch wiederholte Entscheidungen, die über ein viel größeres Stück Architektur getroffen werden.",
+  "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine moving beside the wall at walking speed.",
+      "mt_input": "Imagine moving beside the wall at walking speed.",
+      "translation": "Stellen Sie sich vor, Sie bewegen sich mit Gehgeschwindigkeit neben der Wand."
+    },
+    {
+      "source": "Its courses do not have to be identical to work together.",
+      "mt_input": "Its courses do not have to be identical to work together.",
+      "translation": "Seine Kurse müssen nicht identisch sein, um zusammenzuarbeiten."
+    },
+    {
+      "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "translation": "Das Gewicht wandert durch die Steine, während die Dicke der Wand und die nach innen gerichtete Neigung dazu beitragen, dieses Gewicht zu stützen."
+    },
+    {
+      "source": "A dry wall is not a stack that somehow ignores gravity.",
+      "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+      "translation": "Eine Trockenmauer ist kein Stapel, der irgendwie die Schwerkraft ignoriert."
+    },
+    {
+      "source": "Its arrangement depends on gravity.",
+      "mt_input": "Its arrangement depends on gravity.",
+      "translation": "Seine Anordnung hängt von der Schwerkraft ab."
+    },
+    {
+      "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "translation": "Der umliegende Granit konnte in nützliche Stücke gespalten werden, die die Bauherren dann auswählten und montierten."
+    },
+    {
+      "source": "Look at one contact, then the next.",
+      "mt_input": "Look at one contact, then the next.",
+      "translation": "Schauen Sie sich einen Kontakt an, dann den nächsten."
+    },
+    {
+      "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "translation": "Die Leistung wächst durch wiederholte Entscheidungen, die über ein viel größeres Stück Architektur getroffen werden."
+    }
+  ]
+}

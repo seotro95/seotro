@@ -1,0 +1,55 @@
+{
+  "id": 7,
+  "section": 2,
+  "paragraph": 3,
+  "text": "En smal rute fører os mod det koniske tårn inde i den store indhegning. Formen er slående: massivt murværk, der rejser sig uden et almindeligt rum indeni. Her overlever et mere præcist mysterium. Hvilket socialt eller symbolsk arbejde udførte den form? Et tårn kan annoncere autoritet uden at fungere som en udkigspost. Vægge kan organisere adgang, vise ressourcer og forme møder samt beskytte en indgang. Forestil dig en person, der passerer mellem høje stenflader, med det næste rum skjult forude. Arkitektur kan gøre magt til noget, man føler, når man går.",
+  "source_sha256": "af38e0fdda92bdeead6856e08d77849717ae03b068e77a7b518a506074d62787",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "eea5f99e1f2c9f96b5e1649f4272639cdfc12e5dd4444309bb2fd71a339d48c0",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+      "mt_input": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+      "translation": "En smal rute fører os mod det koniske tårn inde i den store indhegning."
+    },
+    {
+      "source": "The form is striking: solid masonry rising without an ordinary room inside.",
+      "mt_input": "The form is striking: solid masonry rising without an ordinary room inside.",
+      "translation": "Formen er slående: massivt murværk, der rejser sig uden et almindeligt rum indeni."
+    },
+    {
+      "source": "Here a more precise mystery survives.",
+      "mt_input": "Here a more precise mystery survives.",
+      "translation": "Her overlever et mere præcist mysterium."
+    },
+    {
+      "source": "What social or symbolic work did that shape perform?",
+      "mt_input": "What social or symbolic work did that shape perform?",
+      "translation": "Hvilket socialt eller symbolsk arbejde udførte den form?"
+    },
+    {
+      "source": "A tower can announce authority without acting as a lookout.",
+      "mt_input": "A tower can announce authority without acting as a lookout.",
+      "translation": "Et tårn kan annoncere autoritet uden at fungere som en udkigspost."
+    },
+    {
+      "source": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+      "mt_input": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+      "translation": "Vægge kan organisere adgang, vise ressourcer og forme møder samt beskytte en indgang."
+    },
+    {
+      "source": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+      "mt_input": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+      "translation": "Forestil dig en person, der passerer mellem høje stenflader, med det næste rum skjult forude."
+    },
+    {
+      "source": "Architecture can make power something a person feels while walking.",
+      "mt_input": "Architecture can make power something a person feels while walking.",
+      "translation": "Arkitektur kan gøre magt til noget, man føler, når man går."
+    }
+  ]
+}

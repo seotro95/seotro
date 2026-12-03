@@ -1,0 +1,54 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Il pilastro di Katskhi sorge a circa 40 metri dal suolo nella Georgia occidentale. La colonna naturale porta i resti di un piccolo stabilimento religioso sulla sua sommità. La sua scala è quasi intima rispetto a una città, eppure ogni oggetto utile ha un viaggio in più prima di poter arrivare. Pietra, legno, cibo e acqua devono superare la stessa altezza. Immagina di stare in piedi in fondo con un contenitore tra le mani. Guardare in alto è facile. Consegnare ciò che si trasporta è il vero problema di ingegneria.",
+  "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "40"
+  ],
+  "numeric_seen": [
+    "40"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Katskhi Pillar rises around forty metres above the ground in western Georgia.",
+      "mt_input": "Katskhi Pillar rises around 40 metres above the ground in western Georgia.",
+      "translation": "Il pilastro di Katskhi sorge a circa 40 metri dal suolo nella Georgia occidentale."
+    },
+    {
+      "source": "The natural column carries the remains of a small religious establishment on its summit.",
+      "mt_input": "The natural column carries the remains of a small religious establishment on its summit.",
+      "translation": "La colonna naturale porta i resti di un piccolo stabilimento religioso sulla sua sommità."
+    },
+    {
+      "source": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "mt_input": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "translation": "La sua scala è quasi intima rispetto a una città, eppure ogni oggetto utile ha un viaggio in più prima di poter arrivare."
+    },
+    {
+      "source": "Stone, timber, food, and water must overcome the same height.",
+      "mt_input": "Stone, timber, food, and water must overcome the same height.",
+      "translation": "Pietra, legno, cibo e acqua devono superare la stessa altezza."
+    },
+    {
+      "source": "Imagine standing at the bottom with a container in your hands.",
+      "mt_input": "Imagine standing at the bottom with a container in your hands.",
+      "translation": "Immagina di stare in piedi in fondo con un contenitore tra le mani."
+    },
+    {
+      "source": "Looking up is easy.",
+      "mt_input": "Looking up is easy.",
+      "translation": "Guardare in alto è facile."
+    },
+    {
+      "source": "Delivering what you carry is the real engineering problem.",
+      "mt_input": "Delivering what you carry is the real engineering problem.",
+      "translation": "Consegnare ciò che si trasporta è il vero problema di ingegneria."
+    }
+  ]
+}

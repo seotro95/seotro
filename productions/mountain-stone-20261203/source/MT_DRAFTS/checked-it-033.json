@@ -1,0 +1,58 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "A Baalbek, tre enormi blocchi conosciuti come il Trilithon sono incorporati nella piattaforma monumentale del tempio. I loro pesi sono comunemente stimati intorno alle 800 tonnellate ciascuno. I blocchi delle cave vicine sono ancora più grandi. Uno scavo nel 2014 ne ha rivelato uno stimato in circa 1650 tonnellate. Notate la distinzione. Il gigante della cava non ha fatto lo stesso viaggio dei blocchi installati. Una pietra parzialmente liberata dal suo letto e una pietra posta in un muro registrano diverse fasi di lavoro.",
+  "source_sha256": "d3ccf701944b4593f59b2f522a554368df451cd4e1234823150fa48391781b5d",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "028da2cb603aac1741992dde0e97f3fa8c7f1d2745d8998819f40157d4ec6ef5",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1650",
+    "2014",
+    "800"
+  ],
+  "numeric_seen": [
+    "1650",
+    "2014",
+    "800"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+      "mt_input": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+      "translation": "A Baalbek, tre enormi blocchi conosciuti come il Trilithon sono incorporati nella piattaforma monumentale del tempio."
+    },
+    {
+      "source": "Their weights are commonly estimated around eight hundred tonnes each.",
+      "mt_input": "Their weights are commonly estimated around 800 tonnes each.",
+      "translation": "I loro pesi sono comunemente stimati intorno alle 800 tonnellate ciascuno."
+    },
+    {
+      "source": "Nearby quarry blocks are even larger.",
+      "mt_input": "Nearby quarry blocks are even larger.",
+      "translation": "I blocchi delle cave vicine sono ancora più grandi."
+    },
+    {
+      "source": "An excavation in two thousand fourteen exposed one estimated at roughly one thousand six hundred and fifty tonnes.",
+      "mt_input": "An excavation in 2014 exposed one estimated at roughly 1650 tonnes.",
+      "translation": "Uno scavo nel 2014 ne ha rivelato uno stimato in circa 1650 tonnellate."
+    },
+    {
+      "source": "Notice the distinction.",
+      "mt_input": "Notice the distinction.",
+      "translation": "Notate la distinzione."
+    },
+    {
+      "source": "The quarry giant did not make the same journey as the installed blocks.",
+      "mt_input": "The quarry giant did not make the same journey as the installed blocks.",
+      "translation": "Il gigante della cava non ha fatto lo stesso viaggio dei blocchi installati."
+    },
+    {
+      "source": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+      "mt_input": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+      "translation": "Una pietra parzialmente liberata dal suo letto e una pietra posta in un muro registrano diverse fasi di lavoro."
+    }
+  ]
+}

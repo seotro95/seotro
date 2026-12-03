@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "En Kailasa, una columna tallada se levanta de la misma masa de roca que la arquitectura que la rodea. Esta es la Cueva Dieciséis en Ellora, asociada con el gobernante Rashtrakuta Krishna el Primero en el siglo VIII. El escenario humano e histórico no está en blanco. La característica sorprendente es el método. La excavación de la ladera creó arquitectura al quitar material. Entra en el patio abierto y mira hacia la roca que queda alrededor del templo. El espacio que ocupas es parte de la obra, no solo el fondo detrás de ella.",
+  "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "translation": "En Kailasa, una columna tallada se levanta de la misma masa de roca que la arquitectura que la rodea."
+    },
+    {
+      "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+      "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+      "translation": "Esta es la Cueva Dieciséis en Ellora, asociada con el gobernante Rashtrakuta Krishna el Primero en el siglo VIII."
+    },
+    {
+      "source": "The human and historical setting is not blank.",
+      "mt_input": "The human and historical setting is not blank.",
+      "translation": "El escenario humano e histórico no está en blanco."
+    },
+    {
+      "source": "The astonishing feature is the method.",
+      "mt_input": "The astonishing feature is the method.",
+      "translation": "La característica sorprendente es el método."
+    },
+    {
+      "source": "Excavation from the hillside created architecture by taking material away.",
+      "mt_input": "Excavation from the hillside created architecture by taking material away.",
+      "translation": "La excavación de la ladera creó arquitectura al quitar material."
+    },
+    {
+      "source": "Walk into the open court and look towards the remaining rock around the temple.",
+      "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+      "translation": "Entra en el patio abierto y mira hacia la roca que queda alrededor del templo."
+    },
+    {
+      "source": "The space you occupy is part of the work, not merely the background behind it.",
+      "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+      "translation": "El espacio que ocupas es parte de la obra, no solo el fondo detrás de ella."
+    }
+  ]
+}

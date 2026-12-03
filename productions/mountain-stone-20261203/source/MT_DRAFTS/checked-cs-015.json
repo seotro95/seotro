@@ -1,0 +1,50 @@
+{
+  "id": 15,
+  "section": 4,
+  "paragraph": 3,
+  "text": "Okolní Ellora komplex obsahuje buddhistické, hinduistické a Jain památky. Kailasa patří do této širší krajiny zkušeností vytesané do skály, spíše než aby se objevovala izolovaně bez předchůdců nebo sousedů. Představte si pracovníka, který zkoumá povrch před dalším řezem. Textura a existující zlomeniny ovlivňují, kde lze vyvinout sílu. Archeologický průzkum Indie popisuje stavitele, kteří během výkopu používali vzory spár ve skále. Materiální znalosti patří do příběhu. Nástroje jsou pouze jednou částí; sekvenování, práce, přístup a kontrola umožňují větší operaci.",
+  "source_sha256": "9b22ac9329fe77af2dedbbbb7df5fec4577cd738c04a02222248d71d9a05fbf2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d2d5509d2197edd0cefe864d3dbdb69adee808817657b4de79e0666b8b1f7c1d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+      "mt_input": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+      "translation": "Okolní Ellora komplex obsahuje buddhistické, hinduistické a Jain památky."
+    },
+    {
+      "source": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+      "mt_input": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+      "translation": "Kailasa patří do této širší krajiny zkušeností vytesané do skály, spíše než aby se objevovala izolovaně bez předchůdců nebo sousedů."
+    },
+    {
+      "source": "Picture a worker examining a surface before the next cut.",
+      "mt_input": "Picture a worker examining a surface before the next cut.",
+      "translation": "Představte si pracovníka, který zkoumá povrch před dalším řezem."
+    },
+    {
+      "source": "Texture and existing fractures affect where effort can be applied.",
+      "mt_input": "Texture and existing fractures affect where effort can be applied.",
+      "translation": "Textura a existující zlomeniny ovlivňují, kde lze vyvinout sílu."
+    },
+    {
+      "source": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+      "mt_input": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+      "translation": "Archeologický průzkum Indie popisuje stavitele, kteří během výkopu používali vzory spár ve skále."
+    },
+    {
+      "source": "Material knowledge belongs inside the story.",
+      "mt_input": "Material knowledge belongs inside the story.",
+      "translation": "Materiální znalosti patří do příběhu."
+    },
+    {
+      "source": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+      "mt_input": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+      "translation": "Nástroje jsou pouze jednou částí; sekvenování, práce, přístup a kontrola umožňují větší operaci."
+    }
+  ]
+}

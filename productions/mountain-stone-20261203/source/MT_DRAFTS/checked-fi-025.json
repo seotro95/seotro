@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Astu nurageen Sardiniassa ja katso ylöspäin. Kammio kapenee, kun sen kivikerrokset lähestyvät huippua. Vaakaholvissa peräkkäiset kerrokset työntyvät sisäänpäin, mikä pienentää niiden yläpuolella olevaa aukkoa. Tämä eroaa todellisesta kaaresta, joka on tehty kiilan muotoisista yksiköistä kaaren ympärillä. Paksu ympäröivä muuraus auttaa tukemaan järjestelyä. Kuvittele, että laitat yhden kiven turvallisesti ja harkitset sitten, kuinka pitkälle seuraava kurssi voi ulottua. Näkyvä kammio on vain osa rakennetta. Suuri osa kivestä, joka tukee, on sen tilan ulkopuolella, jossa voit seistä.",
+  "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Enter a nuraghe in Sardinia and look upward.",
+      "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+      "translation": "Astu nurageen Sardiniassa ja katso ylöspäin."
+    },
+    {
+      "source": "The chamber narrows as its stone courses approach the top.",
+      "mt_input": "The chamber narrows as its stone courses approach the top.",
+      "translation": "Kammio kapenee, kun sen kivikerrokset lähestyvät huippua."
+    },
+    {
+      "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "translation": "Vaakaholvissa peräkkäiset kerrokset työntyvät sisäänpäin, mikä pienentää niiden yläpuolella olevaa aukkoa."
+    },
+    {
+      "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "translation": "Tämä eroaa todellisesta kaaresta, joka on tehty kiilan muotoisista yksiköistä kaaren ympärillä."
+    },
+    {
+      "source": "The thick surrounding masonry helps support the arrangement.",
+      "mt_input": "The thick surrounding masonry helps support the arrangement.",
+      "translation": "Paksu ympäröivä muuraus auttaa tukemaan järjestelyä."
+    },
+    {
+      "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "translation": "Kuvittele, että laitat yhden kiven turvallisesti ja harkitset sitten, kuinka pitkälle seuraava kurssi voi ulottua."
+    },
+    {
+      "source": "The visible chamber is only part of the structure.",
+      "mt_input": "The visible chamber is only part of the structure.",
+      "translation": "Näkyvä kammio on vain osa rakennetta."
+    },
+    {
+      "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "translation": "Suuri osa kivestä, joka tukee, on sen tilan ulkopuolella, jossa voit seistä."
+    }
+  ]
+}

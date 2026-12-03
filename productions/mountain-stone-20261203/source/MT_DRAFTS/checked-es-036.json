@@ -1,0 +1,45 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "La secuencia exacta del transporte no está totalmente recuperada, pero la plataforma monumental pertenece a la antigua historia arquitectónica de Baalbek, incluyendo su santuario romano. Las afirmaciones de que la maquinaria moderna no puede levantar pesos comparables son erróneas: las grúas especializadas tienen capacidades nominales superiores a ellas bajo condiciones específicas. Eso no resuelve la operación antigua. Elimina una comparación engañosa. Ahora podemos volver a la costura de apertura con nueve problemas de evidencia diferentes en mente. ¿Qué preguntas quedan una vez que dejamos de convertir cada detalle que falta en una civilización que falta?",
+  "source_sha256": "cdd7f6e62a420a135b70164ea2ab773c16fa21e33275ac6e87452063ba046983",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "translation": "La secuencia exacta del transporte no está totalmente recuperada, pero la plataforma monumental pertenece a la antigua historia arquitectónica de Baalbek, incluyendo su santuario romano."
+    },
+    {
+      "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "translation": "Las afirmaciones de que la maquinaria moderna no puede levantar pesos comparables son erróneas: las grúas especializadas tienen capacidades nominales superiores a ellas bajo condiciones específicas."
+    },
+    {
+      "source": "That does not solve the ancient operation.",
+      "mt_input": "That does not solve the ancient operation.",
+      "translation": "Eso no resuelve la operación antigua."
+    },
+    {
+      "source": "It removes a misleading comparison.",
+      "mt_input": "It removes a misleading comparison.",
+      "translation": "Elimina una comparación engañosa."
+    },
+    {
+      "source": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "mt_input": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "translation": "Ahora podemos volver a la costura de apertura con nueve problemas de evidencia diferentes en mente."
+    },
+    {
+      "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "translation": "¿Qué preguntas quedan una vez que dejamos de convertir cada detalle que falta en una civilización que falta?"
+    }
+  ]
+}

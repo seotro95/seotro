@@ -1,0 +1,45 @@
+{
+  "id": 20,
+  "section": 5,
+  "paragraph": 4,
+  "text": "Ryhmä ei välttämättä valmistunut yhtenä yhtenäisenä operaationa, ja sen yksityiskohtainen järjestys on edelleen tutkimuskysymys. Ihmeellisen avun perinteet kuuluvat uskon historiaan, eivätkä ne korvaa todisteita rakentamisesta. Uskonnollinen tarkoitus on todellinen silloinkin, kun koko kronologia on epäselvä. Seuraava kohteemme on terävämpi testi. Siperiasta otettuissa kuvissa valtavat lohkot näyttävät muodostavan seinän. Ennen kuin kysymme, kuka sen rakensi, meidän on selvitettävä jotakin perustavampaa: onko se muurausta ollenkaan?",
+  "source_sha256": "915a86c8ea719ba67191e6f952cb0ae25a6153aaf98bc656ae63f897a85009b7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "c110c263bde2d5816230628e0b56c1274fd5e995cc633bccf54b11461906e6be",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+      "mt_input": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+      "translation": "Ryhmä ei välttämättä valmistunut yhtenä yhtenäisenä operaationa, ja sen yksityiskohtainen järjestys on edelleen tutkimuskysymys."
+    },
+    {
+      "source": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+      "mt_input": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+      "translation": "Ihmeellisen avun perinteet kuuluvat uskon historiaan, eivätkä ne korvaa todisteita rakentamisesta."
+    },
+    {
+      "source": "The religious purpose is real even where the full chronology is unsettled.",
+      "mt_input": "The religious purpose is real even where the full chronology is unsettled.",
+      "translation": "Uskonnollinen tarkoitus on todellinen silloinkin, kun koko kronologia on epäselvä."
+    },
+    {
+      "source": "Our next destination is a sharper test.",
+      "mt_input": "Our next destination is a sharper test.",
+      "translation": "Seuraava kohteemme on terävämpi testi."
+    },
+    {
+      "source": "In pictures from Siberia, huge blocks seem to form a wall.",
+      "mt_input": "In pictures from Siberia, huge blocks seem to form a wall.",
+      "translation": "Siperiasta otettuissa kuvissa valtavat lohkot näyttävät muodostavan seinän."
+    },
+    {
+      "source": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+      "mt_input": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+      "translation": "Ennen kuin kysymme, kuka sen rakensi, meidän on selvitettävä jotakin perustavampaa: onko se muurausta ollenkaan?"
+    }
+  ]
+}

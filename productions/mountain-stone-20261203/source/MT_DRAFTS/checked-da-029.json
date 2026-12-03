@@ -1,0 +1,45 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "På Mystery Hill i Salem, New Hampshire, sidder lave kamre og stenmure i et skovklædt landskab. Attraktionen kaldes nu Amerikas Stonehenge. Dette navn forbinder det ikke historisk med monumentet i Storbritannien. Bakken har beviser og beretninger om forskellige former for aktivitet, herunder indfødt tilstedeværelse og senere landbrug. Dens operatører argumenterer for meget tidlig konstruktion. Opgaven er at undersøge de understøttende relationer, frem for at lade stedets navn eller et stemningsfuldt stenarrangement give et svar på forhånd.",
+  "source_sha256": "3a207418c86635b61d2fd565a49dd87b4cd605a902a65806ca7259c56e0d2025",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8605f46b39260b4fbcac765660a4c6de4c9457943942f837ba98bc264e8b48c3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+      "mt_input": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+      "translation": "På Mystery Hill i Salem, New Hampshire, sidder lave kamre og stenmure i et skovklædt landskab."
+    },
+    {
+      "source": "The attraction is now called America's Stonehenge.",
+      "mt_input": "The attraction is now called America's Stonehenge.",
+      "translation": "Attraktionen kaldes nu Amerikas Stonehenge."
+    },
+    {
+      "source": "That name does not connect it historically to the monument in Britain.",
+      "mt_input": "That name does not connect it historically to the monument in Britain.",
+      "translation": "Dette navn forbinder det ikke historisk med monumentet i Storbritannien."
+    },
+    {
+      "source": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+      "mt_input": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+      "translation": "Bakken har beviser og beretninger om forskellige former for aktivitet, herunder indfødt tilstedeværelse og senere landbrug."
+    },
+    {
+      "source": "Its operators argue for very early construction.",
+      "mt_input": "Its operators argue for very early construction.",
+      "translation": "Dens operatører argumenterer for meget tidlig konstruktion."
+    },
+    {
+      "source": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+      "mt_input": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+      "translation": "Opgaven er at undersøge de understøttende relationer, frem for at lade stedets navn eller et stemningsfuldt stenarrangement give et svar på forhånd."
+    }
+  ]
+}

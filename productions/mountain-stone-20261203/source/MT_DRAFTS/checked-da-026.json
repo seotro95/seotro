@@ -1,0 +1,55 @@
+{
+  "id": 26,
+  "section": 7,
+  "paragraph": 2,
+  "text": "Su Nuraxi på Barumini gør den større ramme synlig. Et centralt tårn var forbundet med underordnede tårne, mure og en omgivende bosættelse. Det tilhører Sardiniens bronzealder Nuragic civilisation. Ruinerne vidner ikke om et folk uden en kulturel identitet. Gå forbi en tårn indgang mod resterne af tilstødende rum. Planen foreslår beslutninger om adgang, indsamling og beskyttelse. Et tårn alene kan se ud som et puslespil med et manglende svar. Et tårn blandt andre bygninger bliver en del af et samfund i forandring.",
+  "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "mt_input": "Su Nuraxi at Barumini makes the larger setting visible.",
+      "translation": "Su Nuraxi på Barumini gør den større ramme synlig."
+    },
+    {
+      "source": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "mt_input": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+      "translation": "Et centralt tårn var forbundet med underordnede tårne, mure og en omgivende bosættelse."
+    },
+    {
+      "source": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "mt_input": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+      "translation": "Det tilhører Sardiniens bronzealder Nuragic civilisation."
+    },
+    {
+      "source": "The ruins are not evidence of a people without a cultural identity.",
+      "mt_input": "The ruins are not evidence of a people without a cultural identity.",
+      "translation": "Ruinerne vidner ikke om et folk uden en kulturel identitet."
+    },
+    {
+      "source": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "mt_input": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+      "translation": "Gå forbi en tårn indgang mod resterne af tilstødende rum."
+    },
+    {
+      "source": "The plan suggests decisions about access, gathering, and protection.",
+      "mt_input": "The plan suggests decisions about access, gathering, and protection.",
+      "translation": "Planen foreslår beslutninger om adgang, indsamling og beskyttelse."
+    },
+    {
+      "source": "A tower alone can look like a puzzle with one missing answer.",
+      "mt_input": "A tower alone can look like a puzzle with one missing answer.",
+      "translation": "Et tårn alene kan se ud som et puslespil med et manglende svar."
+    },
+    {
+      "source": "A tower among other buildings becomes part of a changing community.",
+      "mt_input": "A tower among other buildings becomes part of a changing community.",
+      "translation": "Et tårn blandt andre bygninger bliver en del af et samfund i forandring."
+    }
+  ]
+}

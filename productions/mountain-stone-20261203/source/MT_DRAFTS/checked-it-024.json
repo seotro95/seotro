@@ -1,0 +1,50 @@
+{
+  "id": 24,
+  "section": 6,
+  "paragraph": 4,
+  "text": "Il materiale esaminato per questo film non stabilisce un gigantesco muro costruito a Gornaya Shoria. Questa non è una pretesa di aver esaminato l'intera regione. È un limite a ciò che queste immagini supportano. Il peso stimato di un blocco non può decidere se qualcuno lo ha spostato in primo luogo. In Sardegna, quella prima domanda è molto più facile. Le pietre erano davvero assemblate in torri. Il problema successivo si nasconde sopra la testa del visitatore: come può una camera di pietra chiudersi senza un arco convenzionale?",
+  "source_sha256": "cf4d8630a1ec9daf62133346c15d9e923e567e56da4013d980200f2a6c746db8",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "59381cac94fcab6ae439e21104f105cb3bc751f866a5f1a6b3ccabe46a102c99",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+      "mt_input": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+      "translation": "Il materiale esaminato per questo film non stabilisce un gigantesco muro costruito a Gornaya Shoria."
+    },
+    {
+      "source": "That is not a claim to have surveyed the whole region.",
+      "mt_input": "That is not a claim to have surveyed the whole region.",
+      "translation": "Questa non è una pretesa di aver esaminato l'intera regione."
+    },
+    {
+      "source": "It is a limit on what these images support.",
+      "mt_input": "It is a limit on what these images support.",
+      "translation": "È un limite a ciò che queste immagini supportano."
+    },
+    {
+      "source": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+      "mt_input": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+      "translation": "Il peso stimato di un blocco non può decidere se qualcuno lo ha spostato in primo luogo."
+    },
+    {
+      "source": "In Sardinia, that first question is much easier.",
+      "mt_input": "In Sardinia, that first question is much easier.",
+      "translation": "In Sardegna, quella prima domanda è molto più facile."
+    },
+    {
+      "source": "The stones really were assembled into towers.",
+      "mt_input": "The stones really were assembled into towers.",
+      "translation": "Le pietre erano davvero assemblate in torri."
+    },
+    {
+      "source": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+      "mt_input": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+      "translation": "Il problema successivo si nasconde sopra la testa del visitatore: come può una camera di pietra chiudersi senza un arco convenzionale?"
+    }
+  ]
+}

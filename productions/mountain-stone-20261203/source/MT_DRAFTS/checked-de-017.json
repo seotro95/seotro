@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "In Lalibela erscheint das kreuzförmige Dach von Biete Ghiorgis unter dem Boden um Sie herum. Bewegen Sie sich zum Rand und die Form öffnet sich in eine Kirche in einem tiefen Fels gehauenen Hof. Die berühmte Gruppe umfasst elf Kirchen, die mit der mittelalterlichen christlichen Geschichte Äthiopiens und der Tradition von König Lalibela verbunden sind. Ihre Wege und heiligen Bedeutungen verbinden sie auch mit der Idee eines Neuen Jerusalems. Dies ist eine lebendige religiöse Landschaft. Ihre Geschichte umfasst die Menschen, die sich weiterhin den Kirchen nähern, nicht nur den Moment der Ausgrabung.",
+  "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "mt_input": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "translation": "In Lalibela erscheint das kreuzförmige Dach von Biete Ghiorgis unter dem Boden um Sie herum."
+    },
+    {
+      "source": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "mt_input": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "translation": "Bewegen Sie sich zum Rand und die Form öffnet sich in eine Kirche in einem tiefen Fels gehauenen Hof."
+    },
+    {
+      "source": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "mt_input": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "translation": "Die berühmte Gruppe umfasst elf Kirchen, die mit der mittelalterlichen christlichen Geschichte Äthiopiens und der Tradition von König Lalibela verbunden sind."
+    },
+    {
+      "source": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "mt_input": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "translation": "Ihre Wege und heiligen Bedeutungen verbinden sie auch mit der Idee eines Neuen Jerusalems."
+    },
+    {
+      "source": "This is a living religious landscape.",
+      "mt_input": "This is a living religious landscape.",
+      "translation": "Dies ist eine lebendige religiöse Landschaft."
+    },
+    {
+      "source": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "mt_input": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "translation": "Ihre Geschichte umfasst die Menschen, die sich weiterhin den Kirchen nähern, nicht nur den Moment der Ausgrabung."
+    }
+  ]
+}

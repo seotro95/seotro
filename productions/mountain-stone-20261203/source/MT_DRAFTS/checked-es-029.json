@@ -1,0 +1,45 @@
+{
+  "id": 29,
+  "section": 8,
+  "paragraph": 1,
+  "text": "En Mystery Hill en Salem, New Hampshire, cámaras bajas y paredes de piedra se sientan dentro de un paisaje boscoso. La atracción ahora se llama el Stonehenge de América. Ese nombre no lo conecta históricamente con el monumento en Gran Bretaña. El cerro tiene evidencia y cuentas de diferentes tipos de actividad, incluyendo la presencia indígena y la agricultura posterior. Sus operadores abogan por una construcción muy temprana. La tarea es examinar las relaciones de apoyo, en lugar de dejar que el nombre del sitio o un evocador arreglo de piedras proporcione una respuesta por adelantado.",
+  "source_sha256": "3a207418c86635b61d2fd565a49dd87b4cd605a902a65806ca7259c56e0d2025",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8605f46b39260b4fbcac765660a4c6de4c9457943942f837ba98bc264e8b48c3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+      "mt_input": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+      "translation": "En Mystery Hill en Salem, New Hampshire, cámaras bajas y paredes de piedra se sientan dentro de un paisaje boscoso."
+    },
+    {
+      "source": "The attraction is now called America's Stonehenge.",
+      "mt_input": "The attraction is now called America's Stonehenge.",
+      "translation": "La atracción ahora se llama el Stonehenge de América."
+    },
+    {
+      "source": "That name does not connect it historically to the monument in Britain.",
+      "mt_input": "That name does not connect it historically to the monument in Britain.",
+      "translation": "Ese nombre no lo conecta históricamente con el monumento en Gran Bretaña."
+    },
+    {
+      "source": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+      "mt_input": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+      "translation": "El cerro tiene evidencia y cuentas de diferentes tipos de actividad, incluyendo la presencia indígena y la agricultura posterior."
+    },
+    {
+      "source": "Its operators argue for very early construction.",
+      "mt_input": "Its operators argue for very early construction.",
+      "translation": "Sus operadores abogan por una construcción muy temprana."
+    },
+    {
+      "source": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+      "mt_input": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+      "translation": "La tarea es examinar las relaciones de apoyo, en lugar de dejar que el nombre del sitio o un evocador arreglo de piedras proporcione una respuesta por adelantado."
+    }
+  ]
+}

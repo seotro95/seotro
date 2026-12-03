@@ -1,0 +1,45 @@
+{
+  "id": 8,
+  "section": 2,
+  "paragraph": 4,
+  "text": "Wir sollten nicht jeder Mauer eine Verteidigungsfunktion zuweisen oder so tun, als sei die Bedeutung des konischen Turms endgültig geklärt. Aber auch diese Unsicherheit lässt die abgelehnte Geschichte unbekannter ausländischer Gründer nicht wieder aufleben. Trennen Sie die bekannten Bauherren von den Fragen zu bestimmten Räumen. Am nächsten Ort ist das Problem weder eine verschwundene Zivilisation noch eine riesige Mauer. Es ist eine kleine Last, eine freiliegende Kante und ein sehr langer Fall. Wie erreicht gewöhnliches Baumaterial die Spitze einer Kalksteinsäule?",
+  "source_sha256": "d3cef4de8628cd87dfa968c1a8f9969e41eeb873e539f43caf2e678f134d9bea",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4cbec6bc31bfa464538806b81e971130945629c70779888958e04ad57f356be9",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "We should not assign every wall one defensive function, or pretend that the conical tower's meaning is finally settled.",
+      "mt_input": "We should not assign every wall one defensive function, or pretend that the conical tower's meaning is finally settled.",
+      "translation": "Wir sollten nicht jeder Mauer eine Verteidigungsfunktion zuweisen oder so tun, als sei die Bedeutung des konischen Turms endgültig geklärt."
+    },
+    {
+      "source": "But neither uncertainty revives the rejected story of unknown foreign founders.",
+      "mt_input": "But neither uncertainty revives the rejected story of unknown foreign founders.",
+      "translation": "Aber auch diese Unsicherheit lässt die abgelehnte Geschichte unbekannter ausländischer Gründer nicht wieder aufleben."
+    },
+    {
+      "source": "Separate the known builders from the questions about particular spaces.",
+      "mt_input": "Separate the known builders from the questions about particular spaces.",
+      "translation": "Trennen Sie die bekannten Bauherren von den Fragen zu bestimmten Räumen."
+    },
+    {
+      "source": "At the next site, the problem is neither a vanished civilization nor an enormous wall.",
+      "mt_input": "At the next site, the problem is neither a vanished civilization nor an enormous wall.",
+      "translation": "Am nächsten Ort ist das Problem weder eine verschwundene Zivilisation noch eine riesige Mauer."
+    },
+    {
+      "source": "It is a small load, an exposed edge, and a very long drop.",
+      "mt_input": "It is a small load, an exposed edge, and a very long drop.",
+      "translation": "Es ist eine kleine Last, eine freiliegende Kante und ein sehr langer Fall."
+    },
+    {
+      "source": "How does ordinary building material reach the top of a limestone pillar?",
+      "mt_input": "How does ordinary building material reach the top of a limestone pillar?",
+      "translation": "Wie erreicht gewöhnliches Baumaterial die Spitze einer Kalksteinsäule?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "V Lalibele se pod zemí kolem vás objevuje křížová střecha Biete Ghiorgis. Posuňte se směrem k okraji a forma se otevře do kostela uvnitř hlubokého skalnatého dvora. Slavná skupina obsahuje jedenáct kostelů, spojených se středověkými křesťanskými dějinami Etiopie a tradicí krále Lalibeli. Jejich cesty a posvátné významy je také spojují s myšlenkou Nového Jeruzaléma. Jedná se o živoucí náboženskou krajinu. Jeho příběh zahrnuje lidi, kteří se k kostelům stále přibližují, nejen okamžik výkopu.",
+  "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "mt_input": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "translation": "V Lalibele se pod zemí kolem vás objevuje křížová střecha Biete Ghiorgis."
+    },
+    {
+      "source": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "mt_input": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "translation": "Posuňte se směrem k okraji a forma se otevře do kostela uvnitř hlubokého skalnatého dvora."
+    },
+    {
+      "source": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "mt_input": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "translation": "Slavná skupina obsahuje jedenáct kostelů, spojených se středověkými křesťanskými dějinami Etiopie a tradicí krále Lalibeli."
+    },
+    {
+      "source": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "mt_input": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "translation": "Jejich cesty a posvátné významy je také spojují s myšlenkou Nového Jeruzaléma."
+    },
+    {
+      "source": "This is a living religious landscape.",
+      "mt_input": "This is a living religious landscape.",
+      "translation": "Jedná se o živoucí náboženskou krajinu."
+    },
+    {
+      "source": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "mt_input": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "translation": "Jeho příběh zahrnuje lidi, kteří se k kostelům stále přibližují, nejen okamžik výkopu."
+    }
+  ]
+}

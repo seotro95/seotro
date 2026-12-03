@@ -1,0 +1,45 @@
+{
+  "id": 31,
+  "section": 8,
+  "paragraph": 3,
+  "text": "Eine behauptete Sonnenausrichtung braucht ihre eigene Kette der Begründung. Setzen Sie Ihr Auge auf einen vorgeschlagenen Aussichtspunkt und folgen Sie der Linie in Richtung Horizont. Dann fragen Sie, ob die relevanten Steine in ihren früheren Positionen bleiben, ob der ursprüngliche Horizont verstanden wird und ob andere Beweise die absichtliche Beobachtung unterstützen. Ein optisch zufriedenstellender Sonnenaufgang ist eine Beobachtung, keine vollständige Baugeschichte. Stellen Sie sich denselben Ort zu einer anderen Jahreszeit und aus einem anderen Blickwinkel vor. Den Vorschlag zu testen bedeutet, die Alternativen aufzuzeichnen, nicht nur das überzeugendste Foto auszuwählen.",
+  "source_sha256": "e620ccff6b1ac5478aea9c2559934af4c25189462d955b4fd7adc3ad7ad61a50",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4ba8a7b2ca472ba9fc0fd69d60d834213f80f6618676f25cc7870e3296fba18d",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A claimed solar alignment needs its own chain of reasoning.",
+      "mt_input": "A claimed solar alignment needs its own chain of reasoning.",
+      "translation": "Eine behauptete Sonnenausrichtung braucht ihre eigene Kette der Begründung."
+    },
+    {
+      "source": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "mt_input": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+      "translation": "Setzen Sie Ihr Auge auf einen vorgeschlagenen Aussichtspunkt und folgen Sie der Linie in Richtung Horizont."
+    },
+    {
+      "source": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "mt_input": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+      "translation": "Dann fragen Sie, ob die relevanten Steine in ihren früheren Positionen bleiben, ob der ursprüngliche Horizont verstanden wird und ob andere Beweise die absichtliche Beobachtung unterstützen."
+    },
+    {
+      "source": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "mt_input": "A visually satisfying sunrise is one observation, not a complete construction history.",
+      "translation": "Ein optisch zufriedenstellender Sonnenaufgang ist eine Beobachtung, keine vollständige Baugeschichte."
+    },
+    {
+      "source": "Picture the same place at a different season and from a different standing point.",
+      "mt_input": "Picture the same place at a different season and from a different standing point.",
+      "translation": "Stellen Sie sich denselben Ort zu einer anderen Jahreszeit und aus einem anderen Blickwinkel vor."
+    },
+    {
+      "source": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "mt_input": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+      "translation": "Den Vorschlag zu testen bedeutet, die Alternativen aufzuzeichnen, nicht nur das überzeugendste Foto auszuwählen."
+    }
+  ]
+}

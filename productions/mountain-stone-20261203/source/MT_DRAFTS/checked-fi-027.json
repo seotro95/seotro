@@ -1,0 +1,50 @@
+{
+  "id": 27,
+  "section": 7,
+  "paragraph": 3,
+  "text": "Eri puolilla Sardiniaa on tuhansia nurakkeja erilaisissa järjestelyissä. Tämä monimuotoisuus on tärkeämpää kuin se, että kaikille annetaan sama leima. Rakenne voi palvella puolustusta, auktoriteettia, asumista tai yhteisöllisyyttä tavoilla, jotka myös muuttuvat ajan myötä. Kuvittele, että palaat samaan sisäänkäyntiin sen jälkeen, kun lähelle on lisätty seinä. Kiviovi ei ole siirtynyt, mutta sen lähestyminen on nyt erilainen kokemus. Su Nuraxissa todisteet muutoksista ja myöhemmästä asumisesta tekevät ajasta osan suunnitelmaa. Yksi säilynyt näkymä voi sisältää useita käyttövaiheita.",
+  "source_sha256": "f4f66ad2d998e53bf1c3f46a5b4748ccbb2166fcf029c6a77d413fde48cc8eb7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9a8990c5decfc0e9746c9133ce876a1b2b4f171d95034e4050ce1b973615a801",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+      "mt_input": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+      "translation": "Eri puolilla Sardiniaa on tuhansia nurakkeja erilaisissa järjestelyissä."
+    },
+    {
+      "source": "That variety matters more than assigning every one the same label.",
+      "mt_input": "That variety matters more than assigning every one the same label.",
+      "translation": "Tämä monimuotoisuus on tärkeämpää kuin se, että kaikille annetaan sama leima."
+    },
+    {
+      "source": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+      "mt_input": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+      "translation": "Rakenne voi palvella puolustusta, auktoriteettia, asumista tai yhteisöllisyyttä tavoilla, jotka myös muuttuvat ajan myötä."
+    },
+    {
+      "source": "Imagine returning to the same entrance after a wall has been added nearby.",
+      "mt_input": "Imagine returning to the same entrance after a wall has been added nearby.",
+      "translation": "Kuvittele, että palaat samaan sisäänkäyntiin sen jälkeen, kun lähelle on lisätty seinä."
+    },
+    {
+      "source": "The stone doorway has not moved, but approaching it is now a different experience.",
+      "mt_input": "The stone doorway has not moved, but approaching it is now a different experience.",
+      "translation": "Kiviovi ei ole siirtynyt, mutta sen lähestyminen on nyt erilainen kokemus."
+    },
+    {
+      "source": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+      "mt_input": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+      "translation": "Su Nuraxissa todisteet muutoksista ja myöhemmästä asumisesta tekevät ajasta osan suunnitelmaa."
+    },
+    {
+      "source": "One surviving view can contain several phases of use.",
+      "mt_input": "One surviving view can contain several phases of use.",
+      "translation": "Yksi säilynyt näkymä voi sisältää useita käyttövaiheita."
+    }
+  ]
+}

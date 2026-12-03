@@ -1,0 +1,58 @@
+{
+  "id": 33,
+  "section": 9,
+  "paragraph": 1,
+  "text": "Baalbekissa kolme valtavaa lohkoa, jotka tunnetaan nimellä Trilithon, on liitetty monumentaaliseen temppelialustaan. Niiden paino on yleisesti arvioitu olevan noin 800 tonnia kukin. Läheiset louhoslohkot ovat vielä suurempia. Vuonna 2014 tehdyssä kaivauksessa paljastui noin 1650 tonnin painoinen. Huomaa ero. Louhintajättiläinen ei kuitenkaan tehnyt samaa matkaa kuin asennettu lohko. Kivi, joka on osittain vapautunut pohjastaan, ja kivi, joka on sijoitettu seinään, kuvaavat työn eri vaiheita.",
+  "source_sha256": "d3ccf701944b4593f59b2f522a554368df451cd4e1234823150fa48391781b5d",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "028da2cb603aac1741992dde0e97f3fa8c7f1d2745d8998819f40157d4ec6ef5",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1650",
+    "2014",
+    "800"
+  ],
+  "numeric_seen": [
+    "1650",
+    "2014",
+    "800"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+      "mt_input": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+      "translation": "Baalbekissa kolme valtavaa lohkoa, jotka tunnetaan nimellä Trilithon, on liitetty monumentaaliseen temppelialustaan."
+    },
+    {
+      "source": "Their weights are commonly estimated around eight hundred tonnes each.",
+      "mt_input": "Their weights are commonly estimated around 800 tonnes each.",
+      "translation": "Niiden paino on yleisesti arvioitu olevan noin 800 tonnia kukin."
+    },
+    {
+      "source": "Nearby quarry blocks are even larger.",
+      "mt_input": "Nearby quarry blocks are even larger.",
+      "translation": "Läheiset louhoslohkot ovat vielä suurempia."
+    },
+    {
+      "source": "An excavation in two thousand fourteen exposed one estimated at roughly one thousand six hundred and fifty tonnes.",
+      "mt_input": "An excavation in 2014 exposed one estimated at roughly 1650 tonnes.",
+      "translation": "Vuonna 2014 tehdyssä kaivauksessa paljastui noin 1650 tonnin painoinen."
+    },
+    {
+      "source": "Notice the distinction.",
+      "mt_input": "Notice the distinction.",
+      "translation": "Huomaa ero."
+    },
+    {
+      "source": "The quarry giant did not make the same journey as the installed blocks.",
+      "mt_input": "The quarry giant did not make the same journey as the installed blocks.",
+      "translation": "Louhintajättiläinen ei kuitenkaan tehnyt samaa matkaa kuin asennettu lohko."
+    },
+    {
+      "source": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+      "mt_input": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+      "translation": "Kivi, joka on osittain vapautunut pohjastaan, ja kivi, joka on sijoitettu seinään, kuvaavat työn eri vaiheita."
+    }
+  ]
+}

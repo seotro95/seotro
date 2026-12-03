@@ -1,0 +1,2042 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "paragraph": 1,
+    "text": "Prosty szew przecina górską ścianę. Czy ktoś to zbudował, czy skała pękła w ten sposób? W dziewięciu miejscach kamień staje się tarasem, wieżą, kościołem, a czasem tylko sugestią muru. Prawdziwe pytanie jest ostrzejsze niż to, kto mógł to zrobić. Które wskazówki ujawniają ludzką pracę, a które tylko wyglądają przekonująco? Nasza pierwsza odpowiedź czeka pod zielonym wzgórzem na Jawie, gdzie wiek próbki stał się znacznie większą historią.",
+    "source_sha256": "62f3fe33dd0bf981a1590b6bd57514e55bc6170fe57a8d0f65e8274d07edfb9b",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d57705d3415916bf8a0a26018fcf53ee31d9ac29181b0b23594180b5c7c94f2b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A straight seam cuts across a mountain face.",
+        "mt_input": "A straight seam cuts across a mountain face.",
+        "translation": "Prosty szew przecina górską ścianę."
+      },
+      {
+        "source": "Did someone build this, or did the rock break that way?",
+        "mt_input": "Did someone build this, or did the rock break that way?",
+        "translation": "Czy ktoś to zbudował, czy skała pękła w ten sposób?"
+      },
+      {
+        "source": "Across nine places, stone becomes a terrace, a tower, a church, and sometimes only the suggestion of a wall.",
+        "mt_input": "Across nine places, stone becomes a terrace, a tower, a church, and sometimes only the suggestion of a wall.",
+        "translation": "W dziewięciu miejscach kamień staje się tarasem, wieżą, kościołem, a czasem tylko sugestią muru."
+      },
+      {
+        "source": "The real question is sharper than who could possibly have done it.",
+        "mt_input": "The real question is sharper than who could possibly have done it.",
+        "translation": "Prawdziwe pytanie jest ostrzejsze niż to, kto mógł to zrobić."
+      },
+      {
+        "source": "Which clues reveal human work, and which merely look convincing?",
+        "mt_input": "Which clues reveal human work, and which merely look convincing?",
+        "translation": "Które wskazówki ujawniają ludzką pracę, a które tylko wyglądają przekonująco?"
+      },
+      {
+        "source": "Our first answer waits beneath a green hill in Java, where the age of a sample became a much bigger story.",
+        "mt_input": "Our first answer waits beneath a green hill in Java, where the age of a sample became a much bigger story.",
+        "translation": "Nasza pierwsza odpowiedź czeka pod zielonym wzgórzem na Jawie, gdzie wiek próbki stał się znacznie większą historią."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "paragraph": 2,
+    "text": "Gunung Padang ma kamienne tarasy na wulkanicznym wzgórzu. Ale twierdzenie, że całe wzgórze ukrywa niezwykle starożytną piramidę, natknęło się na specyficzny problem. W 2024 roku czasopismo wycofało artykuł, w którym przedstawiono to twierdzenie. Kluczowe próbki gleby nie zostały bezpiecznie powiązane z cechami demonstrującymi budowę. Data dla materiału organicznego nie staje się automatycznie datą dla budynku. Wyobraź sobie znalezienie starego węgla pod twoim progiem. To może być starsze niż dom. Brakujące ogniwo ma większe znaczenie niż imponująca liczba.",
+    "source_sha256": "3ea4afb860c353d3261bf7f034494597014fa00bfeec941db3f015d5fb4005d7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "63705dafbec6ac7c22812d976baa33038237090a8548515db19daa4348bf3a03",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "2024"
+    ],
+    "numeric_seen": [
+      "2024"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Gunung Padang has stone terraces on a volcanic hill.",
+        "mt_input": "Gunung Padang has stone terraces on a volcanic hill.",
+        "translation": "Gunung Padang ma kamienne tarasy na wulkanicznym wzgórzu."
+      },
+      {
+        "source": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+        "mt_input": "But the claim that the entire hill concealed an extraordinarily ancient pyramid ran into a specific problem.",
+        "translation": "Ale twierdzenie, że całe wzgórze ukrywa niezwykle starożytną piramidę, natknęło się na specyficzny problem."
+      },
+      {
+        "source": "In twenty twenty-four, the journal retracted the paper behind that claim.",
+        "mt_input": "In 2024, the journal retracted the paper behind that claim.",
+        "translation": "W 2024 roku czasopismo wycofało artykuł, w którym przedstawiono to twierdzenie."
+      },
+      {
+        "source": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+        "mt_input": "The crucial soil samples had not been securely linked to features demonstrating construction.",
+        "translation": "Kluczowe próbki gleby nie zostały bezpiecznie powiązane z cechami demonstrującymi budowę."
+      },
+      {
+        "source": "A date for organic material does not automatically become a date for a building.",
+        "mt_input": "A date for organic material does not automatically become a date for a building.",
+        "translation": "Data dla materiału organicznego nie staje się automatycznie datą dla budynku."
+      },
+      {
+        "source": "Imagine finding old charcoal beneath your doorstep.",
+        "mt_input": "Imagine finding old charcoal beneath your doorstep.",
+        "translation": "Wyobraź sobie znalezienie starego węgla pod twoim progiem."
+      },
+      {
+        "source": "It might be older than the house.",
+        "mt_input": "It might be older than the house.",
+        "translation": "To może być starsze niż dom."
+      },
+      {
+        "source": "The missing link matters more than the impressive number.",
+        "mt_input": "The missing link matters more than the impressive number.",
+        "translation": "Brakujące ogniwo ma większe znaczenie niż imponująca liczba."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "paragraph": 3,
+    "text": "Teraz wspiąć się w kierunku widocznych tarasów. Ciemne kamienne kolumny leżą w układach, które sprawiają, że szczyt jest ludzkim miejscem w wulkanicznym krajobrazie. Natura dostarcza materiał; ludzie mogą go wybierać i przestawiać. Są to odrębne wydarzenia. Wyobraź sobie ilustrację, w której luźne kawałki stają się płaską powierzchnią do chodzenia, z kamieniami wspierającymi na jej krawędzi. Następnie usuń ludzi z obrazu i zapytaj, jakie dowody ich aktywności powinny pozostawić. Przydatne wyszukiwanie jest dla relacji: umieszczone kamienie, zakłócony grunt, powiązane obiekty i sekwencje, które pasują do siebie.",
+    "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now climb towards the visible terraces.",
+        "mt_input": "Now climb towards the visible terraces.",
+        "translation": "Teraz wspiąć się w kierunku widocznych tarasów."
+      },
+      {
+        "source": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+        "mt_input": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+        "translation": "Ciemne kamienne kolumny leżą w układach, które sprawiają, że szczyt jest ludzkim miejscem w wulkanicznym krajobrazie."
+      },
+      {
+        "source": "Nature supplies material; people can select and rearrange it.",
+        "mt_input": "Nature supplies material; people can select and rearrange it.",
+        "translation": "Natura dostarcza materiał; ludzie mogą go wybierać i przestawiać."
+      },
+      {
+        "source": "Those are separate events.",
+        "mt_input": "Those are separate events.",
+        "translation": "Są to odrębne wydarzenia."
+      },
+      {
+        "source": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+        "mt_input": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+        "translation": "Wyobraź sobie ilustrację, w której luźne kawałki stają się płaską powierzchnią do chodzenia, z kamieniami wspierającymi na jej krawędzi."
+      },
+      {
+        "source": "Then remove the people from the image and ask what evidence their activity should leave.",
+        "mt_input": "Then remove the people from the image and ask what evidence their activity should leave.",
+        "translation": "Następnie usuń ludzi z obrazu i zapytaj, jakie dowody ich aktywności powinny pozostawić."
+      },
+      {
+        "source": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+        "mt_input": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+        "translation": "Przydatne wyszukiwanie jest dla relacji: umieszczone kamienie, zakłócony grunt, powiązane obiekty i sekwencje, które pasują do siebie."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "paragraph": 4,
+    "text": "Cofnięcie nie usuwa tarasów ani nie rozstrzyga każdej fazy użytkowania wzgórza. Usuwa wsparcie dla jednej spektakularnej interpretacji głębokich dat. To jest nasza pierwsza zasada: datuj wydarzenie, które próbujesz wyjaśnić. Możemy zachować widok, wspinaczkę i ciekawość przy jednoczesnej zmianie wniosku. Następne miejsce odwraca problem. Tam mur jest niepowtarzalny, a tożsamość kulturowa budowniczych jest ustalona. Dlaczego więc całe afrykańskie miasto zostało kiedyś opisane jako osiągnięcie kogoś innego?",
+    "source_sha256": "2ecb6a6e56fc4ba2184b250b228e62d2b426489a2a6f074c38927050592e1519",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c37a15dc35eb54024a0f98852db69973f25512a2761389e16292ed2b087c127a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The retraction does not erase the terraces or settle every phase of the hill's use.",
+        "mt_input": "The retraction does not erase the terraces or settle every phase of the hill's use.",
+        "translation": "Cofnięcie nie usuwa tarasów ani nie rozstrzyga każdej fazy użytkowania wzgórza."
+      },
+      {
+        "source": "It removes support for one spectacular interpretation of deep dates.",
+        "mt_input": "It removes support for one spectacular interpretation of deep dates.",
+        "translation": "Usuwa wsparcie dla jednej spektakularnej interpretacji głębokich dat."
+      },
+      {
+        "source": "That is our first rule: date the event you are trying to explain.",
+        "mt_input": "That is our first rule: date the event you are trying to explain.",
+        "translation": "To jest nasza pierwsza zasada: datuj wydarzenie, które próbujesz wyjaśnić."
+      },
+      {
+        "source": "We can keep the view, the climb, and the curiosity while changing the conclusion.",
+        "mt_input": "We can keep the view, the climb, and the curiosity while changing the conclusion.",
+        "translation": "Możemy zachować widok, wspinaczkę i ciekawość przy jednoczesnej zmianie wniosku."
+      },
+      {
+        "source": "The next place turns the problem around.",
+        "mt_input": "The next place turns the problem around.",
+        "translation": "Następne miejsce odwraca problem."
+      },
+      {
+        "source": "There the masonry is unmistakable, and the builders' cultural identity is established.",
+        "mt_input": "There the masonry is unmistakable, and the builders' cultural identity is established.",
+        "translation": "Tam mur jest niepowtarzalny, a tożsamość kulturowa budowniczych jest ustalona."
+      },
+      {
+        "source": "Why, then, was a whole African city once described as somebody else's achievement?",
+        "mt_input": "Why, then, was a whole African city once described as somebody else's achievement?",
+        "translation": "Dlaczego więc całe afrykańskie miasto zostało kiedyś opisane jako osiągnięcie kogoś innego?"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "section": 2,
+    "paragraph": 1,
+    "text": "W Wielkim Zimbabwe ściana zakrzywia się, aż jej odległy koniec wymyka się z pola widzenia. Bloki granitowe spoczywają na blokach granitowych bez połączenia zaprawy trzymającej je razem. Były to dzieła afrykańskich społeczności związanych z przodkami Szonów. Główna średniowieczna historia miasta należy do wieków poprzedzających europejskie rządy kolonialne. Jego ogromna skala niegdyś zachęcała obcokrajowców do wymyślania zagranicznych budowniczych. Archeologia obaliła te historie. Nierozwiązany cel jednej cechy nigdy nie powinien być mylony z nierozwiązaną tożsamością cywilizacji, która ją zbudowała.",
+    "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+        "mt_input": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+        "translation": "W Wielkim Zimbabwe ściana zakrzywia się, aż jej odległy koniec wymyka się z pola widzenia."
+      },
+      {
+        "source": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+        "mt_input": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+        "translation": "Bloki granitowe spoczywają na blokach granitowych bez połączenia zaprawy trzymającej je razem."
+      },
+      {
+        "source": "These were the works of African communities associated with the ancestors of the Shona.",
+        "mt_input": "These were the works of African communities associated with the ancestors of the Shona.",
+        "translation": "Były to dzieła afrykańskich społeczności związanych z przodkami Szonów."
+      },
+      {
+        "source": "The city's main medieval history belongs to the centuries before European colonial rule.",
+        "mt_input": "The city's main medieval history belongs to the centuries before European colonial rule.",
+        "translation": "Główna średniowieczna historia miasta należy do wieków poprzedzających europejskie rządy kolonialne."
+      },
+      {
+        "source": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+        "mt_input": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+        "translation": "Jego ogromna skala niegdyś zachęcała obcokrajowców do wymyślania zagranicznych budowniczych."
+      },
+      {
+        "source": "Archaeology overturned those stories.",
+        "mt_input": "Archaeology overturned those stories.",
+        "translation": "Archeologia obaliła te historie."
+      },
+      {
+        "source": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+        "mt_input": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+        "translation": "Nierozwiązany cel jednej cechy nigdy nie powinien być mylony z nierozwiązaną tożsamością cywilizacji, która ją zbudowała."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "section": 2,
+    "paragraph": 2,
+    "text": "Wyobraź sobie poruszanie się obok ściany z prędkością chodzenia. Jego kursy nie muszą być identyczne, aby pracować razem. Ciężar przemieszcza się w dół przez kamienie, podczas gdy grubość ściany i pochylenie do wewnątrz pomagają utrzymać ten ciężar. Sucha ściana nie jest stosem, który w jakiś sposób ignoruje grawitację. Jego układ zależy od grawitacji. Okoliczny granit mógł podzielić się na użyteczne kawałki, które budowniczowie następnie wybierali i montowali. Spójrz na jeden kontakt, a następnie na następny. Osiągnięcie rośnie poprzez powtarzające się wybory, dokonywane na znacznie większym kawałku architektury.",
+    "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine moving beside the wall at walking speed.",
+        "mt_input": "Imagine moving beside the wall at walking speed.",
+        "translation": "Wyobraź sobie poruszanie się obok ściany z prędkością chodzenia."
+      },
+      {
+        "source": "Its courses do not have to be identical to work together.",
+        "mt_input": "Its courses do not have to be identical to work together.",
+        "translation": "Jego kursy nie muszą być identyczne, aby pracować razem."
+      },
+      {
+        "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+        "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+        "translation": "Ciężar przemieszcza się w dół przez kamienie, podczas gdy grubość ściany i pochylenie do wewnątrz pomagają utrzymać ten ciężar."
+      },
+      {
+        "source": "A dry wall is not a stack that somehow ignores gravity.",
+        "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+        "translation": "Sucha ściana nie jest stosem, który w jakiś sposób ignoruje grawitację."
+      },
+      {
+        "source": "Its arrangement depends on gravity.",
+        "mt_input": "Its arrangement depends on gravity.",
+        "translation": "Jego układ zależy od grawitacji."
+      },
+      {
+        "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+        "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+        "translation": "Okoliczny granit mógł podzielić się na użyteczne kawałki, które budowniczowie następnie wybierali i montowali."
+      },
+      {
+        "source": "Look at one contact, then the next.",
+        "mt_input": "Look at one contact, then the next.",
+        "translation": "Spójrz na jeden kontakt, a następnie na następny."
+      },
+      {
+        "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+        "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+        "translation": "Osiągnięcie rośnie poprzez powtarzające się wybory, dokonywane na znacznie większym kawałku architektury."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "section": 2,
+    "paragraph": 3,
+    "text": "Wąska trasa prowadzi nas w kierunku stożkowej wieży wewnątrz Wielkiego Ogrodzenia. Forma jest uderzająca: solidny mur wznoszący się bez zwykłego pomieszczenia wewnątrz. Tutaj przetrwała bardziej precyzyjna tajemnica. Jaką społeczną lub symboliczną pracę wykonywał ten kształt? Wieża może ogłaszać władzę, nie działając jako strażnica. Ściany mogą organizować dostęp, wyświetlać zasoby i kształtować spotkania, a także chronić wejście. Wyobraź sobie kogoś przechodzącego między wysokimi kamiennymi powierzchniami, z następną przestrzenią ukrytą przed sobą. Architektura może uczynić moc czymś, co człowiek odczuwa podczas chodzenia.",
+    "source_sha256": "af38e0fdda92bdeead6856e08d77849717ae03b068e77a7b518a506074d62787",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "eea5f99e1f2c9f96b5e1649f4272639cdfc12e5dd4444309bb2fd71a339d48c0",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+        "mt_input": "A narrow route brings us towards the conical tower inside the Great Enclosure.",
+        "translation": "Wąska trasa prowadzi nas w kierunku stożkowej wieży wewnątrz Wielkiego Ogrodzenia."
+      },
+      {
+        "source": "The form is striking: solid masonry rising without an ordinary room inside.",
+        "mt_input": "The form is striking: solid masonry rising without an ordinary room inside.",
+        "translation": "Forma jest uderzająca: solidny mur wznoszący się bez zwykłego pomieszczenia wewnątrz."
+      },
+      {
+        "source": "Here a more precise mystery survives.",
+        "mt_input": "Here a more precise mystery survives.",
+        "translation": "Tutaj przetrwała bardziej precyzyjna tajemnica."
+      },
+      {
+        "source": "What social or symbolic work did that shape perform?",
+        "mt_input": "What social or symbolic work did that shape perform?",
+        "translation": "Jaką społeczną lub symboliczną pracę wykonywał ten kształt?"
+      },
+      {
+        "source": "A tower can announce authority without acting as a lookout.",
+        "mt_input": "A tower can announce authority without acting as a lookout.",
+        "translation": "Wieża może ogłaszać władzę, nie działając jako strażnica."
+      },
+      {
+        "source": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+        "mt_input": "Walls can organize access, display resources, and shape encounters as well as protect an entrance.",
+        "translation": "Ściany mogą organizować dostęp, wyświetlać zasoby i kształtować spotkania, a także chronić wejście."
+      },
+      {
+        "source": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+        "mt_input": "Picture someone passing between high stone surfaces, with the next space hidden ahead.",
+        "translation": "Wyobraź sobie kogoś przechodzącego między wysokimi kamiennymi powierzchniami, z następną przestrzenią ukrytą przed sobą."
+      },
+      {
+        "source": "Architecture can make power something a person feels while walking.",
+        "mt_input": "Architecture can make power something a person feels while walking.",
+        "translation": "Architektura może uczynić moc czymś, co człowiek odczuwa podczas chodzenia."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "section": 2,
+    "paragraph": 4,
+    "text": "Nie powinniśmy przypisywać każdej ścianie jednej funkcji obronnej, ani udawać, że znaczenie stożkowej wieży jest ostatecznie ustalone. Ale żadna z tych niepewności nie ożywia odrzuconej historii nieznanych zagranicznych założycieli. Oddziel znanych budowniczych od pytań o poszczególne przestrzenie. W następnym miejscu problemem nie jest ani znikająca cywilizacja, ani ogromny mur. Jest to małe obciążenie, odsłonięta krawędź i bardzo długi spadek. W jaki sposób zwykły materiał budowlany dociera na szczyt wapiennego filaru?",
+    "source_sha256": "d3cef4de8628cd87dfa968c1a8f9969e41eeb873e539f43caf2e678f134d9bea",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4cbec6bc31bfa464538806b81e971130945629c70779888958e04ad57f356be9",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "We should not assign every wall one defensive function, or pretend that the conical tower's meaning is finally settled.",
+        "mt_input": "We should not assign every wall one defensive function, or pretend that the conical tower's meaning is finally settled.",
+        "translation": "Nie powinniśmy przypisywać każdej ścianie jednej funkcji obronnej, ani udawać, że znaczenie stożkowej wieży jest ostatecznie ustalone."
+      },
+      {
+        "source": "But neither uncertainty revives the rejected story of unknown foreign founders.",
+        "mt_input": "But neither uncertainty revives the rejected story of unknown foreign founders.",
+        "translation": "Ale żadna z tych niepewności nie ożywia odrzuconej historii nieznanych zagranicznych założycieli."
+      },
+      {
+        "source": "Separate the known builders from the questions about particular spaces.",
+        "mt_input": "Separate the known builders from the questions about particular spaces.",
+        "translation": "Oddziel znanych budowniczych od pytań o poszczególne przestrzenie."
+      },
+      {
+        "source": "At the next site, the problem is neither a vanished civilization nor an enormous wall.",
+        "mt_input": "At the next site, the problem is neither a vanished civilization nor an enormous wall.",
+        "translation": "W następnym miejscu problemem nie jest ani znikająca cywilizacja, ani ogromny mur."
+      },
+      {
+        "source": "It is a small load, an exposed edge, and a very long drop.",
+        "mt_input": "It is a small load, an exposed edge, and a very long drop.",
+        "translation": "Jest to małe obciążenie, odsłonięta krawędź i bardzo długi spadek."
+      },
+      {
+        "source": "How does ordinary building material reach the top of a limestone pillar?",
+        "mt_input": "How does ordinary building material reach the top of a limestone pillar?",
+        "translation": "W jaki sposób zwykły materiał budowlany dociera na szczyt wapiennego filaru?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "section": 3,
+    "paragraph": 1,
+    "text": "Słup Katskhi wznosi się około 40 metrów nad ziemią w zachodniej Gruzji. Naturalna kolumna niesie na swoim szczycie pozostałości po niewielkiej instytucji religijnej. Jego skala jest niemal intymna w porównaniu z miastem, ale każdy użyteczny obiekt ma dodatkową podróż, zanim może dotrzeć. Kamień, drewno, żywność i woda muszą pokonać tę samą wysokość. Wyobraź sobie, że stoisz na dnie z pojemnikiem w rękach. Szukanie jest łatwe. Prawdziwym problemem inżynieryjnym jest dostarczanie tego, co się przewozi.",
+    "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "40"
+    ],
+    "numeric_seen": [
+      "40"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Katskhi Pillar rises around forty metres above the ground in western Georgia.",
+        "mt_input": "Katskhi Pillar rises around 40 metres above the ground in western Georgia.",
+        "translation": "Słup Katskhi wznosi się około 40 metrów nad ziemią w zachodniej Gruzji."
+      },
+      {
+        "source": "The natural column carries the remains of a small religious establishment on its summit.",
+        "mt_input": "The natural column carries the remains of a small religious establishment on its summit.",
+        "translation": "Naturalna kolumna niesie na swoim szczycie pozostałości po niewielkiej instytucji religijnej."
+      },
+      {
+        "source": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+        "mt_input": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+        "translation": "Jego skala jest niemal intymna w porównaniu z miastem, ale każdy użyteczny obiekt ma dodatkową podróż, zanim może dotrzeć."
+      },
+      {
+        "source": "Stone, timber, food, and water must overcome the same height.",
+        "mt_input": "Stone, timber, food, and water must overcome the same height.",
+        "translation": "Kamień, drewno, żywność i woda muszą pokonać tę samą wysokość."
+      },
+      {
+        "source": "Imagine standing at the bottom with a container in your hands.",
+        "mt_input": "Imagine standing at the bottom with a container in your hands.",
+        "translation": "Wyobraź sobie, że stoisz na dnie z pojemnikiem w rękach."
+      },
+      {
+        "source": "Looking up is easy.",
+        "mt_input": "Looking up is easy.",
+        "translation": "Szukanie jest łatwe."
+      },
+      {
+        "source": "Delivering what you carry is the real engineering problem.",
+        "mt_input": "Delivering what you carry is the real engineering problem.",
+        "translation": "Prawdziwym problemem inżynieryjnym jest dostarczanie tego, co się przewozi."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "section": 3,
+    "paragraph": 2,
+    "text": "Nowoczesna ekspedycja badawcza dotarła na szczyt w 1944 roku. Było to udokumentowane współczesne badanie, a nie pierwsze przybycie człowieka do miejsca, w którym istniały już budynki. Pozostałości szczytu należą do historii chrześcijańskiej Gruzji i tradycji religijnych odosobnień. Kamienna kolumna jest naturalna, zajęcie nad nią jest ludzkie. Z lasu te dwie historie mogą wydawać się jednym niemożliwym pomnikiem. Zbliż się i rozdzielą się. Skała zapewnia trudne położenie. Ludzie decydują się tam mieszkać i muszą zorganizować sposób na dalsze życie.",
+    "source_sha256": "85712cd7c085d132491b9e16c2a3abeb80d0ff5177d0b9625401f47a501aff57",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "3b773929ecffe4f0da8440fed4cc3b266276d7731142bd5ca117f886bfd60758",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1944"
+    ],
+    "numeric_seen": [
+      "1944"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A modern survey expedition reached the summit in nineteen forty-four.",
+        "mt_input": "A modern survey expedition reached the summit in 1944.",
+        "translation": "Nowoczesna ekspedycja badawcza dotarła na szczyt w 1944 roku."
+      },
+      {
+        "source": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+        "mt_input": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+        "translation": "Było to udokumentowane współczesne badanie, a nie pierwsze przybycie człowieka do miejsca, w którym istniały już budynki."
+      },
+      {
+        "source": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+        "mt_input": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+        "translation": "Pozostałości szczytu należą do historii chrześcijańskiej Gruzji i tradycji religijnych odosobnień."
+      },
+      {
+        "source": "The stone column is natural; the occupation above it is human.",
+        "mt_input": "The stone column is natural; the occupation above it is human.",
+        "translation": "Kamienna kolumna jest naturalna, zajęcie nad nią jest ludzkie."
+      },
+      {
+        "source": "From the forest, those two histories can appear to be one impossible monument.",
+        "mt_input": "From the forest, those two histories can appear to be one impossible monument.",
+        "translation": "Z lasu te dwie historie mogą wydawać się jednym niemożliwym pomnikiem."
+      },
+      {
+        "source": "Move closer and they separate.",
+        "mt_input": "Move closer and they separate.",
+        "translation": "Zbliż się i rozdzielą się."
+      },
+      {
+        "source": "The rock provides a difficult location.",
+        "mt_input": "The rock provides a difficult location.",
+        "translation": "Skała zapewnia trudne położenie."
+      },
+      {
+        "source": "People decide to live there and must organize a way to keep living there.",
+        "mt_input": "People decide to live there and must organize a way to keep living there.",
+        "translation": "Ludzie decydują się tam mieszkać i muszą zorganizować sposób na dalsze życie."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "section": 3,
+    "paragraph": 3,
+    "text": "Rozważ możliwą operację dostaw jako ilustrację, a nie odzyskaną scenę. Zabezpieczony kontener unosi się, podczas gdy pracownicy kontrolują go z chronionych pozycji. Pojemnik musi unikać uderzenia w skałę. Ktoś musi go odebrać, nie wychodząc poza bezpieczną krawędź. Lina, mocowanie, ładunek i komunikacja stają się częścią jednego systemu. Zmniejszenie wielkości każdej dostawy może ułatwić zarządzanie trudną wysokością, chociaż powtarzające się podróże zwiększają pracę. Skromny pokój nad lasem implikuje zatem aktywność pod nim. Samotność na szczycie wciąż wymaga połączeń.",
+    "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Consider a possible supply operation as an illustration, not a recovered scene.",
+        "mt_input": "Consider a possible supply operation as an illustration, not a recovered scene.",
+        "translation": "Rozważ możliwą operację dostaw jako ilustrację, a nie odzyskaną scenę."
+      },
+      {
+        "source": "A secured container rises while workers control it from protected positions.",
+        "mt_input": "A secured container rises while workers control it from protected positions.",
+        "translation": "Zabezpieczony kontener unosi się, podczas gdy pracownicy kontrolują go z chronionych pozycji."
+      },
+      {
+        "source": "The container must avoid striking the rock.",
+        "mt_input": "The container must avoid striking the rock.",
+        "translation": "Pojemnik musi unikać uderzenia w skałę."
+      },
+      {
+        "source": "Someone must receive it without stepping beyond a safe edge.",
+        "mt_input": "Someone must receive it without stepping beyond a safe edge.",
+        "translation": "Ktoś musi go odebrać, nie wychodząc poza bezpieczną krawędź."
+      },
+      {
+        "source": "Rope, attachment, load, and communication become parts of one system.",
+        "mt_input": "Rope, attachment, load, and communication become parts of one system.",
+        "translation": "Lina, mocowanie, ładunek i komunikacja stają się częścią jednego systemu."
+      },
+      {
+        "source": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+        "mt_input": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+        "translation": "Zmniejszenie wielkości każdej dostawy może ułatwić zarządzanie trudną wysokością, chociaż powtarzające się podróże zwiększają pracę."
+      },
+      {
+        "source": "A modest room above the forest therefore implies activity below it.",
+        "mt_input": "A modest room above the forest therefore implies activity below it.",
+        "translation": "Skromny pokój nad lasem implikuje zatem aktywność pod nim."
+      },
+      {
+        "source": "Solitude at the top still requires connections.",
+        "mt_input": "Solitude at the top still requires connections.",
+        "translation": "Samotność na szczycie wciąż wymaga połączeń."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "section": 3,
+    "paragraph": 4,
+    "text": "Ocalałe budynki nie dają nam kompletnej instrukcji obsługi dla każdego wczesnego wejścia. Dzisiejsza drabina nie powinna być również rzutowana niezmiennie w przeszłość. Szerokie ustawienie religijnego zajęcia jest znacznie jaśniejsze niż dokładna sekwencja dostaw. Zachowaj to rozróżnienie, patrząc na maleńki szczyt. W Ellora w Indiach kolejni budowniczowie stanęli przed innym rodzajem problemu. Zamiast nosić kamień do pokoju, zostawili pokój wewnątrz kamienia. Co musi zostać usunięte, zanim budynek będzie mógł się pojawić?",
+    "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+        "mt_input": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+        "translation": "Ocalałe budynki nie dają nam kompletnej instrukcji obsługi dla każdego wczesnego wejścia."
+      },
+      {
+        "source": "Nor should today's ladder be projected unchanged into the past.",
+        "mt_input": "Nor should today's ladder be projected unchanged into the past.",
+        "translation": "Dzisiejsza drabina nie powinna być również rzutowana niezmiennie w przeszłość."
+      },
+      {
+        "source": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+        "mt_input": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+        "translation": "Szerokie ustawienie religijnego zajęcia jest znacznie jaśniejsze niż dokładna sekwencja dostaw."
+      },
+      {
+        "source": "Keep that distinction while looking at the tiny summit.",
+        "mt_input": "Keep that distinction while looking at the tiny summit.",
+        "translation": "Zachowaj to rozróżnienie, patrząc na maleńki szczyt."
+      },
+      {
+        "source": "At Ellora in India, the next builders faced another kind of problem.",
+        "mt_input": "At Ellora in India, the next builders faced another kind of problem.",
+        "translation": "W Ellora w Indiach kolejni budowniczowie stanęli przed innym rodzajem problemu."
+      },
+      {
+        "source": "Instead of carrying stone up to a room, they left a room inside the stone.",
+        "mt_input": "Instead of carrying stone up to a room, they left a room inside the stone.",
+        "translation": "Zamiast nosić kamień do pokoju, zostawili pokój wewnątrz kamienia."
+      },
+      {
+        "source": "What must be removed before the building can appear?",
+        "mt_input": "What must be removed before the building can appear?",
+        "translation": "Co musi zostać usunięte, zanim budynek będzie mógł się pojawić?"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "section": 4,
+    "paragraph": 1,
+    "text": "W Kailasie rzeźbiona kolumna wznosi się z tej samej masy skalnej, co otaczająca ją architektura. Jest to Jaskinia Szesnaście w Ellorze, związana z władcą Rashtrakuta Kryszną Pierwszym w VIII wieku. Ludzkie i historyczne otoczenie nie jest puste. Zaskakującą cechą jest metoda. Wykopaliska ze zbocza wzgórza tworzyły architekturę poprzez zabieranie materiału. Wejdź na otwarty dziedziniec i spójrz w kierunku pozostałej skały wokół świątyni. Przestrzeń, którą zajmujesz, jest częścią dzieła, a nie tylko tłem za nim.",
+    "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+        "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+        "translation": "W Kailasie rzeźbiona kolumna wznosi się z tej samej masy skalnej, co otaczająca ją architektura."
+      },
+      {
+        "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+        "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+        "translation": "Jest to Jaskinia Szesnaście w Ellorze, związana z władcą Rashtrakuta Kryszną Pierwszym w VIII wieku."
+      },
+      {
+        "source": "The human and historical setting is not blank.",
+        "mt_input": "The human and historical setting is not blank.",
+        "translation": "Ludzkie i historyczne otoczenie nie jest puste."
+      },
+      {
+        "source": "The astonishing feature is the method.",
+        "mt_input": "The astonishing feature is the method.",
+        "translation": "Zaskakującą cechą jest metoda."
+      },
+      {
+        "source": "Excavation from the hillside created architecture by taking material away.",
+        "mt_input": "Excavation from the hillside created architecture by taking material away.",
+        "translation": "Wykopaliska ze zbocza wzgórza tworzyły architekturę poprzez zabieranie materiału."
+      },
+      {
+        "source": "Walk into the open court and look towards the remaining rock around the temple.",
+        "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+        "translation": "Wejdź na otwarty dziedziniec i spójrz w kierunku pozostałej skały wokół świątyni."
+      },
+      {
+        "source": "The space you occupy is part of the work, not merely the background behind it.",
+        "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+        "translation": "Przestrzeń, którą zajmujesz, jest częścią dzieła, a nie tylko tłem za nim."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "section": 4,
+    "paragraph": 2,
+    "text": "Wyobraźmy sobie ilustracyjną sekwencję rozpoczynającą się na szczycie masy stałej. Przestrzeń robocza otwiera się wokół zamierzonej struktury. Wydobywa się więcej skał, podczas gdy wybrany materiał pozostaje, aby stać się ścianami, kolumnami i rzeźbionymi powierzchniami. Pracownicy muszą śledzić to, co oszczędzają, tak dokładnie, jak to, co usuwają. Kawałek odcięty nie może być odłożony z powrotem jako nierozbity kamień. Dlatego tak ważne jest planowanie i kontrola. Nie uniemożliwia to wykwalifikowanej pracy ludzkiej. Negatywna przestrzeń jest zapisem decyzji tak samo jak sama świątynia.",
+    "source_sha256": "0f85e7c83f0264aacc1b044a262edef9736ca121bf0da9a2c3ea8414cef5c703",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e5270db0e11f06dd38a320aad483cad061751b777e143a8d88a3d7653745087c",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+        "mt_input": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+        "translation": "Wyobraźmy sobie ilustracyjną sekwencję rozpoczynającą się na szczycie masy stałej."
+      },
+      {
+        "source": "Working space opens around the intended structure.",
+        "mt_input": "Working space opens around the intended structure.",
+        "translation": "Przestrzeń robocza otwiera się wokół zamierzonej struktury."
+      },
+      {
+        "source": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+        "mt_input": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+        "translation": "Wydobywa się więcej skał, podczas gdy wybrany materiał pozostaje, aby stać się ścianami, kolumnami i rzeźbionymi powierzchniami."
+      },
+      {
+        "source": "The workers must keep track of what they are saving as carefully as what they are removing.",
+        "mt_input": "The workers must keep track of what they are saving as carefully as what they are removing.",
+        "translation": "Pracownicy muszą śledzić to, co oszczędzają, tak dokładnie, jak to, co usuwają."
+      },
+      {
+        "source": "A piece cut away cannot be put back as unbroken rock.",
+        "mt_input": "A piece cut away cannot be put back as unbroken rock.",
+        "translation": "Kawałek odcięty nie może być odłożony z powrotem jako nierozbity kamień."
+      },
+      {
+        "source": "That makes planning and control important.",
+        "mt_input": "That makes planning and control important.",
+        "translation": "Dlatego tak ważne jest planowanie i kontrola."
+      },
+      {
+        "source": "It does not make skilled human work impossible.",
+        "mt_input": "It does not make skilled human work impossible.",
+        "translation": "Nie uniemożliwia to wykwalifikowanej pracy ludzkiej."
+      },
+      {
+        "source": "The negative space is a record of decisions as much as the temple itself.",
+        "mt_input": "The negative space is a record of decisions as much as the temple itself.",
+        "translation": "Negatywna przestrzeń jest zapisem decyzji tak samo jak sama świątynia."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "section": 4,
+    "paragraph": 3,
+    "text": "Okoliczny kompleks Ellora zawiera buddyjskie, hinduskie i dżinowskie pomniki. Kailasa należy do tego szerszego krajobrazu doświadczeń wykutych w skale, a nie pojawia się w izolacji bez poprzedników lub sąsiadów. Wyobraź sobie pracownika badającego powierzchnię przed następnym cięciem. Tekstura i istniejące pęknięcia wpływają na to, gdzie można zastosować siłę. The Archaeological Survey of India opisuje budowniczych wykorzystujących wzory połączeń skał podczas wykopalisk. Wiedza materialna należy do opowieści. Narzędzia są tylko jedną częścią; sekwencjonowanie, praca, dostęp i inspekcja umożliwiają większą operację.",
+    "source_sha256": "9b22ac9329fe77af2dedbbbb7df5fec4577cd738c04a02222248d71d9a05fbf2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d2d5509d2197edd0cefe864d3dbdb69adee808817657b4de79e0666b8b1f7c1d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+        "mt_input": "The surrounding Ellora complex contains Buddhist, Hindu, and Jain monuments.",
+        "translation": "Okoliczny kompleks Ellora zawiera buddyjskie, hinduskie i dżinowskie pomniki."
+      },
+      {
+        "source": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+        "mt_input": "Kailasa belongs to that wider landscape of rock-cut experience, rather than appearing in isolation without predecessors or neighbours.",
+        "translation": "Kailasa należy do tego szerszego krajobrazu doświadczeń wykutych w skale, a nie pojawia się w izolacji bez poprzedników lub sąsiadów."
+      },
+      {
+        "source": "Picture a worker examining a surface before the next cut.",
+        "mt_input": "Picture a worker examining a surface before the next cut.",
+        "translation": "Wyobraź sobie pracownika badającego powierzchnię przed następnym cięciem."
+      },
+      {
+        "source": "Texture and existing fractures affect where effort can be applied.",
+        "mt_input": "Texture and existing fractures affect where effort can be applied.",
+        "translation": "Tekstura i istniejące pęknięcia wpływają na to, gdzie można zastosować siłę."
+      },
+      {
+        "source": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+        "mt_input": "The Archaeological Survey of India describes builders using the rock's joint patterns during excavation.",
+        "translation": "The Archaeological Survey of India opisuje budowniczych wykorzystujących wzory połączeń skał podczas wykopalisk."
+      },
+      {
+        "source": "Material knowledge belongs inside the story.",
+        "mt_input": "Material knowledge belongs inside the story.",
+        "translation": "Wiedza materialna należy do opowieści."
+      },
+      {
+        "source": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+        "mt_input": "Tools are only one part; sequencing, labour, access, and inspection make the larger operation possible.",
+        "translation": "Narzędzia są tylko jedną częścią; sekwencjonowanie, praca, dostęp i inspekcja umożliwiają większą operację."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "section": 4,
+    "paragraph": 4,
+    "text": "Dokładny harmonogram prac i pełna lista poszczególnych rzemieślników nie przetrwały do naszych czasów. Różni się to od braku historycznej atrybucji lub zrozumiałej techniki. Twierdzenia, że każda powierzchnia była bezbłędna, że rusztowanie było wszędzie niepotrzebne lub że jeden błąd musi zniszczyć cały projekt, wykraczają poza dowody. Świątynia pozostaje niezwykła bez tych dodatków. Teraz podążaj za ideą wykopalisk w Etiopii. Co się zmienia, gdy do kościoła dochodzi się zejściem pod otaczający grunt?",
+    "source_sha256": "84fe09f8eb26271c12a25bb7546577207ac5ffc5281e767b48ae8eb9a5b3a6d2",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "be64d3c567e4fb51f0e68e177f9fa3f275254808717cc3bb10ed6a795779fd6b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+        "mt_input": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+        "translation": "Dokładny harmonogram prac i pełna lista poszczególnych rzemieślników nie przetrwały do naszych czasów."
+      },
+      {
+        "source": "That is different from having no historical attribution or no understandable technique.",
+        "mt_input": "That is different from having no historical attribution or no understandable technique.",
+        "translation": "Różni się to od braku historycznej atrybucji lub zrozumiałej techniki."
+      },
+      {
+        "source": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+        "mt_input": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+        "translation": "Twierdzenia, że każda powierzchnia była bezbłędna, że rusztowanie było wszędzie niepotrzebne lub że jeden błąd musi zniszczyć cały projekt, wykraczają poza dowody."
+      },
+      {
+        "source": "The temple remains remarkable without those additions.",
+        "mt_input": "The temple remains remarkable without those additions.",
+        "translation": "Świątynia pozostaje niezwykła bez tych dodatków."
+      },
+      {
+        "source": "Now follow the idea of excavation across to Ethiopia.",
+        "mt_input": "Now follow the idea of excavation across to Ethiopia.",
+        "translation": "Teraz podążaj za ideą wykopalisk w Etiopii."
+      },
+      {
+        "source": "What changes when a church is reached by descending below the surrounding ground?",
+        "mt_input": "What changes when a church is reached by descending below the surrounding ground?",
+        "translation": "Co się zmienia, gdy do kościoła dochodzi się zejściem pod otaczający grunt?"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "section": 5,
+    "paragraph": 1,
+    "text": "W Lalibeli krzyżowy dach Biete Ghiorgis pojawia się pod ziemią wokół ciebie. Przesuń się w kierunku krawędzi, a forma otwiera się w kościół w głębokim skalnym dziedzińcu. Słynny zespół składa się z jedenastu kościołów, związanych ze średniowieczną historią chrześcijańską Etiopii i tradycją króla Lalibeli. Ich ścieżki i święte znaczenia łączą je również z ideą Nowej Jerozolimy. Jest to żywy krajobraz religijny. Jego historia obejmuje ludzi, którzy nadal zbliżają się do kościołów, nie tylko moment wykopalisk.",
+    "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+        "mt_input": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+        "translation": "W Lalibeli krzyżowy dach Biete Ghiorgis pojawia się pod ziemią wokół ciebie."
+      },
+      {
+        "source": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+        "mt_input": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+        "translation": "Przesuń się w kierunku krawędzi, a forma otwiera się w kościół w głębokim skalnym dziedzińcu."
+      },
+      {
+        "source": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+        "mt_input": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+        "translation": "Słynny zespół składa się z jedenastu kościołów, związanych ze średniowieczną historią chrześcijańską Etiopii i tradycją króla Lalibeli."
+      },
+      {
+        "source": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+        "mt_input": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+        "translation": "Ich ścieżki i święte znaczenia łączą je również z ideą Nowej Jerozolimy."
+      },
+      {
+        "source": "This is a living religious landscape.",
+        "mt_input": "This is a living religious landscape.",
+        "translation": "Jest to żywy krajobraz religijny."
+      },
+      {
+        "source": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+        "mt_input": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+        "translation": "Jego historia obejmuje ludzi, którzy nadal zbliżają się do kościołów, nie tylko moment wykopalisk."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "section": 5,
+    "paragraph": 2,
+    "text": "Wyobraź sobie podążanie za przejściem w dół w kierunku drzwi. Skała pozostaje obok ciebie, podczas gdy niebo staje się węższym paskiem nad głową. Budowniczowie zorganizowali pustą przestrzeń wokół solidnej przestrzeni: podejścia, dziedzińce, wejścia i pokoje. Niektóre kościoły są wolnostojącymi formami wykutymi w skale, inne pozostają częściowo połączone z otaczającą masą. Nazywanie każdego przykładu identycznym izolowanym blokiem ukryłoby różnice. Zamiast tego pozwól aparatowi podążać jedną trasą. Zstępująca ścieżka zamienia ogromne wykopy w sekwencję, którą ciało może zrozumieć, jedną zmianę poziomu na raz.",
+    "source_sha256": "ab28f231117de1ad3b8e3585b1425e5298d41bc55e1ba6fccf7b81227ada1a31",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8d92a4a0545a6c04d06fcf86bad1de9be4b699024fa0ce9305da0c98b93c23ae",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine following a passage down towards a doorway.",
+        "mt_input": "Imagine following a passage down towards a doorway.",
+        "translation": "Wyobraź sobie podążanie za przejściem w dół w kierunku drzwi."
+      },
+      {
+        "source": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+        "mt_input": "Rock stays beside you while the sky becomes a narrower strip overhead.",
+        "translation": "Skała pozostaje obok ciebie, podczas gdy niebo staje się węższym paskiem nad głową."
+      },
+      {
+        "source": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+        "mt_input": "The builders organized empty space around solid space: approaches, courts, entrances, and rooms.",
+        "translation": "Budowniczowie zorganizowali pustą przestrzeń wokół solidnej przestrzeni: podejścia, dziedzińce, wejścia i pokoje."
+      },
+      {
+        "source": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+        "mt_input": "Some churches are freestanding rock-cut forms; others remain partly connected to the surrounding mass.",
+        "translation": "Niektóre kościoły są wolnostojącymi formami wykutymi w skale, inne pozostają częściowo połączone z otaczającą masą."
+      },
+      {
+        "source": "Calling every example an identical isolated block would hide the differences.",
+        "mt_input": "Calling every example an identical isolated block would hide the differences.",
+        "translation": "Nazywanie każdego przykładu identycznym izolowanym blokiem ukryłoby różnice."
+      },
+      {
+        "source": "Let the camera follow one route instead.",
+        "mt_input": "Let the camera follow one route instead.",
+        "translation": "Zamiast tego pozwól aparatowi podążać jedną trasą."
+      },
+      {
+        "source": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+        "mt_input": "A descending path turns an enormous excavation into a sequence that the body can understand, one change of level at a time.",
+        "translation": "Zstępująca ścieżka zamienia ogromne wykopy w sekwencję, którą ciało może zrozumieć, jedną zmianę poziomu na raz."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "section": 5,
+    "paragraph": 3,
+    "text": "Woda wprowadza innego aktora. W otwartym wykopie deszcz musi gdzieś się zbierać, chyba że drenaż zapewnia drogę. Obserwuj trochę wody podróży przez ilustracyjny kanał obok wyciętego w skale sądu. Pytanie brzmi nie tylko, w jaki sposób kościół został odsłonięty ze skały, ale jak jego otoczenie pozostaje po tym użyteczne. Budowa tworzy zobowiązania, które przetrwają cięcie. Utrzymanie i uwielbienie trwają po początkowym porodzie. Odwiedzający widzi spektakularny kształt; osoby odpowiedzialne za miejsce muszą również zwrócić uwagę na powierzchnie, drogi dojazdowe i to, dokąd zmierza woda.",
+    "source_sha256": "bd641f1e579a37984c8e2cf22e390cd7bca17847335f15c3b46093e01d2c7ece",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "929a159550862b770c4ef413b74dc4e433d4ab9d2b47bb7c895a9574cb7ff7e8",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Water introduces another actor.",
+        "mt_input": "Water introduces another actor.",
+        "translation": "Woda wprowadza innego aktora."
+      },
+      {
+        "source": "In an open excavation, rain has somewhere to collect unless drainage provides a route away.",
+        "mt_input": "In an open excavation, rain has somewhere to collect unless drainage provides a route away.",
+        "translation": "W otwartym wykopie deszcz musi gdzieś się zbierać, chyba że drenaż zapewnia drogę."
+      },
+      {
+        "source": "Watch a little water travel through an illustrative channel beside a rock-cut court.",
+        "mt_input": "Watch a little water travel through an illustrative channel beside a rock-cut court.",
+        "translation": "Obserwuj trochę wody podróży przez ilustracyjny kanał obok wyciętego w skale sądu."
+      },
+      {
+        "source": "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
+        "mt_input": "The question is not only how a church was exposed from the rock, but how its surroundings remain usable afterwards.",
+        "translation": "Pytanie brzmi nie tylko, w jaki sposób kościół został odsłonięty ze skały, ale jak jego otoczenie pozostaje po tym użyteczne."
+      },
+      {
+        "source": "Building creates obligations that outlast the cutting.",
+        "mt_input": "Building creates obligations that outlast the cutting.",
+        "translation": "Budowa tworzy zobowiązania, które przetrwają cięcie."
+      },
+      {
+        "source": "Maintenance and worship continue after the initial labour.",
+        "mt_input": "Maintenance and worship continue after the initial labour.",
+        "translation": "Utrzymanie i uwielbienie trwają po początkowym porodzie."
+      },
+      {
+        "source": "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going.",
+        "mt_input": "A visitor sees a spectacular shape; the people responsible for the place must also notice surfaces, access routes, and where water is going.",
+        "translation": "Odwiedzający widzi spektakularny kształt; osoby odpowiedzialne za miejsce muszą również zwrócić uwagę na powierzchnie, drogi dojazdowe i to, dokąd zmierza woda."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "section": 5,
+    "paragraph": 4,
+    "text": "Grupa niekoniecznie została ukończona jako jedna jednolita operacja, a jej szczegółowa sekwencja pozostaje kwestią badawczą. Tradycje cudownej pomocy należą do historii wiary, a nie substytutem dowodów budowy. Religijny cel jest rzeczywisty, nawet tam, gdzie pełna chronologia jest niepewna. Naszym następnym celem jest ostrzejszy test. Na zdjęciach z Syberii ogromne bloki wydają się tworzyć mur. Zanim zapytamy, kto go zbudował, musimy ustalić coś bardziej podstawowego: czy to w ogóle mur?",
+    "source_sha256": "915a86c8ea719ba67191e6f952cb0ae25a6153aaf98bc656ae63f897a85009b7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "c110c263bde2d5816230628e0b56c1274fd5e995cc633bccf54b11461906e6be",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+        "mt_input": "The group was not necessarily completed as one uniform operation, and its detailed sequence remains a research question.",
+        "translation": "Grupa niekoniecznie została ukończona jako jedna jednolita operacja, a jej szczegółowa sekwencja pozostaje kwestią badawczą."
+      },
+      {
+        "source": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+        "mt_input": "Traditions of miraculous help belong to the history of belief, not a substitute for evidence of construction.",
+        "translation": "Tradycje cudownej pomocy należą do historii wiary, a nie substytutem dowodów budowy."
+      },
+      {
+        "source": "The religious purpose is real even where the full chronology is unsettled.",
+        "mt_input": "The religious purpose is real even where the full chronology is unsettled.",
+        "translation": "Religijny cel jest rzeczywisty, nawet tam, gdzie pełna chronologia jest niepewna."
+      },
+      {
+        "source": "Our next destination is a sharper test.",
+        "mt_input": "Our next destination is a sharper test.",
+        "translation": "Naszym następnym celem jest ostrzejszy test."
+      },
+      {
+        "source": "In pictures from Siberia, huge blocks seem to form a wall.",
+        "mt_input": "In pictures from Siberia, huge blocks seem to form a wall.",
+        "translation": "Na zdjęciach z Syberii ogromne bloki wydają się tworzyć mur."
+      },
+      {
+        "source": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+        "mt_input": "Before asking who built it, we need to establish something more basic: is it masonry at all?",
+        "translation": "Zanim zapytamy, kto go zbudował, musimy ustalić coś bardziej podstawowego: czy to w ogóle mur?"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "section": 6,
+    "paragraph": 1,
+    "text": "Wróć do szwu od otworu. Zdjęcia związane z Górną Szorią na południowej Syberii pokazują skały podzielone na duże, przypominające bloki formy. Odległy widok może sprawić, że aranżacja będzie przemyślana. Przesuń trochę punkt widzenia i może pojawić się inna relacja. Zdjęcie daje powierzchnię, kąt i skalę, które muszą być sprawdzone. Nie ujawnia ono automatycznie procesu, który je wytworzył. Pierwszy użyteczny obiekt tutaj nie jest wyimaginowanym narzędziem. Jest to pęknięcie wykraczające poza krawędź pozornego bloku.",
+    "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the seam from the opening.",
+        "mt_input": "Return to the seam from the opening.",
+        "translation": "Wróć do szwu od otworu."
+      },
+      {
+        "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+        "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+        "translation": "Zdjęcia związane z Górną Szorią na południowej Syberii pokazują skały podzielone na duże, przypominające bloki formy."
+      },
+      {
+        "source": "A distant view can make the arrangement feel deliberate.",
+        "mt_input": "A distant view can make the arrangement feel deliberate.",
+        "translation": "Odległy widok może sprawić, że aranżacja będzie przemyślana."
+      },
+      {
+        "source": "Move the viewpoint a little and a different relationship may emerge.",
+        "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+        "translation": "Przesuń trochę punkt widzenia i może pojawić się inna relacja."
+      },
+      {
+        "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+        "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+        "translation": "Zdjęcie daje powierzchnię, kąt i skalę, które muszą być sprawdzone."
+      },
+      {
+        "source": "It does not automatically reveal the process that produced them.",
+        "mt_input": "It does not automatically reveal the process that produced them.",
+        "translation": "Nie ujawnia ono automatycznie procesu, który je wytworzył."
+      },
+      {
+        "source": "The first useful object here is not an imaginary tool.",
+        "mt_input": "The first useful object here is not an imaginary tool.",
+        "translation": "Pierwszy użyteczny obiekt tutaj nie jest wyimaginowanym narzędziem."
+      },
+      {
+        "source": "It is the crack running beyond the edge of the apparent block.",
+        "mt_input": "It is the crack running beyond the edge of the apparent block.",
+        "translation": "Jest to pęknięcie wykraczające poza krawędź pozornego bloku."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "section": 6,
+    "paragraph": 2,
+    "text": "Granit może rozwijać połączenia, które dzielą go na regularnie wyglądające masy. Powietrze i erozja mogą powiększyć te podziały i odsłonić pozostałe bloki. Wyobraź sobie celowo uproszczony model zewnętrzny: nieprzerwana masa skalna rozwija przecinająca się pęknięcia, a następnie luźny materiał jest usuwany między nimi. To, co pozostaje, zaczyna przypominać ścieżki gigantycznego kamienia. Żaden murarz nie wszedł do modelu. To pokazuje naturalny mechanizm, a nie zakończone badania geologiczne każdej cechy na Syberii. Mówi nam, od czego roszczenie budowlane powinno się odróżniać.",
+    "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Granite can develop joints that divide it into regular-looking masses.",
+        "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+        "translation": "Granit może rozwijać połączenia, które dzielą go na regularnie wyglądające masy."
+      },
+      {
+        "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+        "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+        "translation": "Powietrze i erozja mogą powiększyć te podziały i odsłonić pozostałe bloki."
+      },
+      {
+        "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+        "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+        "translation": "Wyobraź sobie celowo uproszczony model zewnętrzny: nieprzerwana masa skalna rozwija przecinająca się pęknięcia, a następnie luźny materiał jest usuwany między nimi."
+      },
+      {
+        "source": "What remains begins to resemble courses of giant stone.",
+        "mt_input": "What remains begins to resemble courses of giant stone.",
+        "translation": "To, co pozostaje, zaczyna przypominać ścieżki gigantycznego kamienia."
+      },
+      {
+        "source": "No mason has entered the model.",
+        "mt_input": "No mason has entered the model.",
+        "translation": "Żaden murarz nie wszedł do modelu."
+      },
+      {
+        "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+        "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+        "translation": "To pokazuje naturalny mechanizm, a nie zakończone badania geologiczne każdej cechy na Syberii."
+      },
+      {
+        "source": "It tells us what a construction claim would have to distinguish itself from.",
+        "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+        "translation": "Mówi nam, od czego roszczenie budowlane powinno się odróżniać."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "section": 6,
+    "paragraph": 3,
+    "text": "Teraz zmień kamerę z dramatycznego niskiego kąta na ukośny widok wzdłuż występu. Czy widoczne połączenia są kontynuowane przez skałę za twarzą? Czy kawałki rzeczywiście odłączyły się i ułożyły, czy wciąż są częściami pękniętej masy? Spójrz poza najczystszy róg. Argument konstrukcyjny potrzebuje kontekstu, takiego jak przekonujące umieszczenie, powierzchnie robocze, związane z nimi zajęcie lub inne dowody, które pasują do sekwencji działań. Im większa jest proponowana operacja budowlana, tym więcej pytań powinno budzić jej otoczenie. Początkiem tego śledztwa jest niezwykła fotografia.",
+    "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+        "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+        "translation": "Teraz zmień kamerę z dramatycznego niskiego kąta na ukośny widok wzdłuż występu."
+      },
+      {
+        "source": "Do the apparent joints continue through the rock behind the face?",
+        "mt_input": "Do the apparent joints continue through the rock behind the face?",
+        "translation": "Czy widoczne połączenia są kontynuowane przez skałę za twarzą?"
+      },
+      {
+        "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+        "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+        "translation": "Czy kawałki rzeczywiście odłączyły się i ułożyły, czy wciąż są częściami pękniętej masy?"
+      },
+      {
+        "source": "Look beyond the neatest corner.",
+        "mt_input": "Look beyond the neatest corner.",
+        "translation": "Spójrz poza najczystszy róg."
+      },
+      {
+        "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+        "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+        "translation": "Argument konstrukcyjny potrzebuje kontekstu, takiego jak przekonujące umieszczenie, powierzchnie robocze, związane z nimi zajęcie lub inne dowody, które pasują do sekwencji działań."
+      },
+      {
+        "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+        "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+        "translation": "Im większa jest proponowana operacja budowlana, tym więcej pytań powinno budzić jej otoczenie."
+      },
+      {
+        "source": "An extraordinary photograph is the beginning of that investigation.",
+        "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+        "translation": "Początkiem tego śledztwa jest niezwykła fotografia."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "section": 6,
+    "paragraph": 4,
+    "text": "Materiał przejrzany dla tego filmu nie ustanawia gigantycznego zbudowanego muru w Górnej Szorii. To nie jest twierdzenie, że zbadaliśmy cały region. Jest to limit tego, co te obrazy obsługują. Szacowana waga bloku nie może zdecydować, czy ktoś go przeniósł w pierwszej kolejności. Na Sardynii to pierwsze pytanie jest o wiele łatwiejsze. Kamienie naprawdę były złożone w wieże. Następny problem kryje się nad głową odwiedzającego: jak zamknąć kamienną komorę bez konwencjonalnego łuku?",
+    "source_sha256": "cf4d8630a1ec9daf62133346c15d9e923e567e56da4013d980200f2a6c746db8",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "59381cac94fcab6ae439e21104f105cb3bc751f866a5f1a6b3ccabe46a102c99",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+        "mt_input": "The material reviewed for this film does not establish a giant constructed wall at Gornaya Shoria.",
+        "translation": "Materiał przejrzany dla tego filmu nie ustanawia gigantycznego zbudowanego muru w Górnej Szorii."
+      },
+      {
+        "source": "That is not a claim to have surveyed the whole region.",
+        "mt_input": "That is not a claim to have surveyed the whole region.",
+        "translation": "To nie jest twierdzenie, że zbadaliśmy cały region."
+      },
+      {
+        "source": "It is a limit on what these images support.",
+        "mt_input": "It is a limit on what these images support.",
+        "translation": "Jest to limit tego, co te obrazy obsługują."
+      },
+      {
+        "source": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+        "mt_input": "A block's estimated weight cannot decide whether anybody moved it in the first place.",
+        "translation": "Szacowana waga bloku nie może zdecydować, czy ktoś go przeniósł w pierwszej kolejności."
+      },
+      {
+        "source": "In Sardinia, that first question is much easier.",
+        "mt_input": "In Sardinia, that first question is much easier.",
+        "translation": "Na Sardynii to pierwsze pytanie jest o wiele łatwiejsze."
+      },
+      {
+        "source": "The stones really were assembled into towers.",
+        "mt_input": "The stones really were assembled into towers.",
+        "translation": "Kamienie naprawdę były złożone w wieże."
+      },
+      {
+        "source": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+        "mt_input": "The next problem hides above the visitor's head: how can a stone chamber close without a conventional arch?",
+        "translation": "Następny problem kryje się nad głową odwiedzającego: jak zamknąć kamienną komorę bez konwencjonalnego łuku?"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "section": 7,
+    "paragraph": 1,
+    "text": "Wejdź do nuraghe na Sardynii i spójrz w górę. Komora zwęża się, gdy jej kamienne ścieżki zbliżają się do szczytu. W sklepieniu wspornikowym kolejne kursy wystają do wewnątrz, zmniejszając otwór nad nimi. Różni się to od prawdziwego łuku wykonanego z jednostek w kształcie klina wokół krzywej. Gruby otaczający mur pomaga wspierać aranżację. Wyobraź sobie bezpieczne ułożenie jednego kamienia, a następnie zastanów się, jak daleko może sięgać następny kurs. Widoczna komora jest tylko częścią konstrukcji. Większość kamienia, który pełni funkcję podparcia, znajduje się poza przestrzenią, w której możesz stać.",
+    "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Enter a nuraghe in Sardinia and look upward.",
+        "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+        "translation": "Wejdź do nuraghe na Sardynii i spójrz w górę."
+      },
+      {
+        "source": "The chamber narrows as its stone courses approach the top.",
+        "mt_input": "The chamber narrows as its stone courses approach the top.",
+        "translation": "Komora zwęża się, gdy jej kamienne ścieżki zbliżają się do szczytu."
+      },
+      {
+        "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+        "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+        "translation": "W sklepieniu wspornikowym kolejne kursy wystają do wewnątrz, zmniejszając otwór nad nimi."
+      },
+      {
+        "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+        "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+        "translation": "Różni się to od prawdziwego łuku wykonanego z jednostek w kształcie klina wokół krzywej."
+      },
+      {
+        "source": "The thick surrounding masonry helps support the arrangement.",
+        "mt_input": "The thick surrounding masonry helps support the arrangement.",
+        "translation": "Gruby otaczający mur pomaga wspierać aranżację."
+      },
+      {
+        "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+        "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+        "translation": "Wyobraź sobie bezpieczne ułożenie jednego kamienia, a następnie zastanów się, jak daleko może sięgać następny kurs."
+      },
+      {
+        "source": "The visible chamber is only part of the structure.",
+        "mt_input": "The visible chamber is only part of the structure.",
+        "translation": "Widoczna komora jest tylko częścią konstrukcji."
+      },
+      {
+        "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+        "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+        "translation": "Większość kamienia, który pełni funkcję podparcia, znajduje się poza przestrzenią, w której możesz stać."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "section": 7,
+    "paragraph": 2,
+    "text": "Su Nuraxi w Barumini sprawia, że większe otoczenie jest widoczne. Centralna wieża była połączona z pomocniczymi wieżami, murami i otaczającą osadą. Należy do sardyńskiej cywilizacji Nuragic z epoki brązu. Ruiny nie są świadectwem istnienia ludu bez tożsamości kulturowej. Przejdź obok wejścia do wieży w kierunku pozostałości sąsiednich pokoi. Plan sugeruje decyzje dotyczące dostępu, gromadzenia i ochrony. Sama wieża może wyglądać jak układanka z jedną brakującą odpowiedzią. Wieża wśród innych budynków staje się częścią zmieniającej się społeczności.",
+    "source_sha256": "a2397fe0d9a29ff275bef4c1b21faf6c468ebc9b764b0d24c96645bf601d0f44",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "31252ad99e812c2fe730d4b0a1bdf8e6a74d10cb523feefcafab665c00a5f56e",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Su Nuraxi at Barumini makes the larger setting visible.",
+        "mt_input": "Su Nuraxi at Barumini makes the larger setting visible.",
+        "translation": "Su Nuraxi w Barumini sprawia, że większe otoczenie jest widoczne."
+      },
+      {
+        "source": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+        "mt_input": "A central tower was joined by subsidiary towers, walls, and a surrounding settlement.",
+        "translation": "Centralna wieża była połączona z pomocniczymi wieżami, murami i otaczającą osadą."
+      },
+      {
+        "source": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+        "mt_input": "It belongs to Sardinia's Bronze Age Nuragic civilization.",
+        "translation": "Należy do sardyńskiej cywilizacji Nuragic z epoki brązu."
+      },
+      {
+        "source": "The ruins are not evidence of a people without a cultural identity.",
+        "mt_input": "The ruins are not evidence of a people without a cultural identity.",
+        "translation": "Ruiny nie są świadectwem istnienia ludu bez tożsamości kulturowej."
+      },
+      {
+        "source": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+        "mt_input": "Walk past a tower entrance towards the remains of neighbouring rooms.",
+        "translation": "Przejdź obok wejścia do wieży w kierunku pozostałości sąsiednich pokoi."
+      },
+      {
+        "source": "The plan suggests decisions about access, gathering, and protection.",
+        "mt_input": "The plan suggests decisions about access, gathering, and protection.",
+        "translation": "Plan sugeruje decyzje dotyczące dostępu, gromadzenia i ochrony."
+      },
+      {
+        "source": "A tower alone can look like a puzzle with one missing answer.",
+        "mt_input": "A tower alone can look like a puzzle with one missing answer.",
+        "translation": "Sama wieża może wyglądać jak układanka z jedną brakującą odpowiedzią."
+      },
+      {
+        "source": "A tower among other buildings becomes part of a changing community.",
+        "mt_input": "A tower among other buildings becomes part of a changing community.",
+        "translation": "Wieża wśród innych budynków staje się częścią zmieniającej się społeczności."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "section": 7,
+    "paragraph": 3,
+    "text": "Na całej Sardynii występują tysiące nuraghi w różnych aranżacjach. Ta różnorodność jest ważniejsza niż przypisywanie każdemu tej samej etykiety. Struktura może służyć obronie, autorytetowi, rezydencji lub życiu społecznemu w sposób, który również zmienia się w czasie. Wyobraź sobie powrót do tego samego wejścia po dodaniu ściany w pobliżu. Kamienne drzwi nie przesunęły się, ale podejście do nich jest teraz innym doświadczeniem. W Su Nuraxi dowody zmian i późniejszej okupacji sprawiają, że czas jest częścią planu. Jeden przetrwały widok może zawierać kilka faz użytkowania.",
+    "source_sha256": "f4f66ad2d998e53bf1c3f46a5b4748ccbb2166fcf029c6a77d413fde48cc8eb7",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "9a8990c5decfc0e9746c9133ce876a1b2b4f171d95034e4050ce1b973615a801",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+        "mt_input": "Across Sardinia, thousands of nuraghi occur in different arrangements.",
+        "translation": "Na całej Sardynii występują tysiące nuraghi w różnych aranżacjach."
+      },
+      {
+        "source": "That variety matters more than assigning every one the same label.",
+        "mt_input": "That variety matters more than assigning every one the same label.",
+        "translation": "Ta różnorodność jest ważniejsza niż przypisywanie każdemu tej samej etykiety."
+      },
+      {
+        "source": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+        "mt_input": "A structure may serve defence, authority, residence, or communal life in ways that also change over time.",
+        "translation": "Struktura może służyć obronie, autorytetowi, rezydencji lub życiu społecznemu w sposób, który również zmienia się w czasie."
+      },
+      {
+        "source": "Imagine returning to the same entrance after a wall has been added nearby.",
+        "mt_input": "Imagine returning to the same entrance after a wall has been added nearby.",
+        "translation": "Wyobraź sobie powrót do tego samego wejścia po dodaniu ściany w pobliżu."
+      },
+      {
+        "source": "The stone doorway has not moved, but approaching it is now a different experience.",
+        "mt_input": "The stone doorway has not moved, but approaching it is now a different experience.",
+        "translation": "Kamienne drzwi nie przesunęły się, ale podejście do nich jest teraz innym doświadczeniem."
+      },
+      {
+        "source": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+        "mt_input": "At Su Nuraxi, evidence of alteration and later occupation makes time part of the plan.",
+        "translation": "W Su Nuraxi dowody zmian i późniejszej okupacji sprawiają, że czas jest częścią planu."
+      },
+      {
+        "source": "One surviving view can contain several phases of use.",
+        "mt_input": "One surviving view can contain several phases of use.",
+        "translation": "Jeden przetrwały widok może zawierać kilka faz użytkowania."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "section": 7,
+    "paragraph": 4,
+    "text": "Dokładne funkcje każdego pomieszczenia nie są ustalone, ale to nie pozostawia całej klasy budynków bez wyjaśnienia. Architektura, związane z nią znaleziska i wzorce osadnictwa pozwalają na bardziej szczegółowe pytania. Nawet przekonujące wyjaśnienie dla jednej komory nie powinno być automatycznie stosowane do każdej wieży na wyspie. W New Hampshire inny kamienny kompleks przywraca problem datowania. Ciemny fragment ma starożytny wiek. Jak pokazać, że należy on do ściany obok niego?",
+    "source_sha256": "e5ad4cc85167c1aa42ca522686ec5306c66b03eab2d827d28c815b7cc61cb618",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8dd39836cb626d464422846983c96e84481881f58efa346b07353acebf63087b",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+        "mt_input": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+        "translation": "Dokładne funkcje każdego pomieszczenia nie są ustalone, ale to nie pozostawia całej klasy budynków bez wyjaśnienia."
+      },
+      {
+        "source": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+        "mt_input": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+        "translation": "Architektura, związane z nią znaleziska i wzorce osadnictwa pozwalają na bardziej szczegółowe pytania."
+      },
+      {
+        "source": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+        "mt_input": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+        "translation": "Nawet przekonujące wyjaśnienie dla jednej komory nie powinno być automatycznie stosowane do każdej wieży na wyspie."
+      },
+      {
+        "source": "In New Hampshire, another stone complex brings the date problem back.",
+        "mt_input": "In New Hampshire, another stone complex brings the date problem back.",
+        "translation": "W New Hampshire inny kamienny kompleks przywraca problem datowania."
+      },
+      {
+        "source": "A dark fragment has an ancient age.",
+        "mt_input": "A dark fragment has an ancient age.",
+        "translation": "Ciemny fragment ma starożytny wiek."
+      },
+      {
+        "source": "How do we show that it belongs to the wall beside it?",
+        "mt_input": "How do we show that it belongs to the wall beside it?",
+        "translation": "Jak pokazać, że należy on do ściany obok niego?"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "section": 8,
+    "paragraph": 1,
+    "text": "W Mystery Hill w Salem, New Hampshire, niskie komnaty i kamienne ściany siedzą w zalesionym krajobrazie. Atrakcja nazywa się teraz America's Stonehenge. Ta nazwa nie łączy go historycznie z pomnikiem w Wielkiej Brytanii. Na wzgórzu znajdują się dowody i relacje różnych rodzajów działalności, w tym obecności rdzennych mieszkańców i późniejszego rolnictwa. Jego operatorzy opowiadają się za bardzo wczesną budową. Zadaniem jest zbadanie relacji wspierających, a nie pozwolenie, aby nazwa miejsca lub sugestywny układ kamieni dostarczyły odpowiedzi z góry.",
+    "source_sha256": "3a207418c86635b61d2fd565a49dd87b4cd605a902a65806ca7259c56e0d2025",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8605f46b39260b4fbcac765660a4c6de4c9457943942f837ba98bc264e8b48c3",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+        "mt_input": "At Mystery Hill in Salem, New Hampshire, low chambers and stone walls sit within a wooded landscape.",
+        "translation": "W Mystery Hill w Salem, New Hampshire, niskie komnaty i kamienne ściany siedzą w zalesionym krajobrazie."
+      },
+      {
+        "source": "The attraction is now called America's Stonehenge.",
+        "mt_input": "The attraction is now called America's Stonehenge.",
+        "translation": "Atrakcja nazywa się teraz America's Stonehenge."
+      },
+      {
+        "source": "That name does not connect it historically to the monument in Britain.",
+        "mt_input": "That name does not connect it historically to the monument in Britain.",
+        "translation": "Ta nazwa nie łączy go historycznie z pomnikiem w Wielkiej Brytanii."
+      },
+      {
+        "source": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+        "mt_input": "The hill has evidence and accounts of different kinds of activity, including Indigenous presence and later farming.",
+        "translation": "Na wzgórzu znajdują się dowody i relacje różnych rodzajów działalności, w tym obecności rdzennych mieszkańców i późniejszego rolnictwa."
+      },
+      {
+        "source": "Its operators argue for very early construction.",
+        "mt_input": "Its operators argue for very early construction.",
+        "translation": "Jego operatorzy opowiadają się za bardzo wczesną budową."
+      },
+      {
+        "source": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+        "mt_input": "The task is to examine the supporting relationships, rather than letting the site's name or an evocative stone arrangement supply an answer in advance.",
+        "translation": "Zadaniem jest zbadanie relacji wspierających, a nie pozwolenie, aby nazwa miejsca lub sugestywny układ kamieni dostarczyły odpowiedzi z góry."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "section": 8,
+    "paragraph": 2,
+    "text": "Wyobraź sobie badanie małego kawałka węgla drzewnego zarejestrowanego w pobliżu kamienia. Wynik datowania radiowęglowego dotyczy materiału organicznego w tej próbce. Aby powiązać go z budownictwem, musimy wiedzieć, w jaki sposób wszedł na tę pozycję. Czy zostało ono zapieczętowane przez wydarzenie budowlane? Czy należał do poprzedniego ognia? Czy późniejsze zaburzenia mogły go przenieść? Pytania łączą datę z działaniem. Jest to ten sam problem, który sprawił, że głęboki wiek gleby był niewystarczający w Gunung Padang. Stara aktywność na wzgórzu nie datuje każdej budowli na nim.",
+    "source_sha256": "dc5e74a767a68158525909734e299e3aed9c6f66647a8ec7c71e1407e0013fec",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "7e39af860eb037cf7bad2edd7dc7d2531263d78b7d0dc8bafb824b51382b2bdb",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+        "mt_input": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+        "translation": "Wyobraź sobie badanie małego kawałka węgla drzewnego zarejestrowanego w pobliżu kamienia."
+      },
+      {
+        "source": "A radiocarbon result concerns the organic material in that sample.",
+        "mt_input": "A radiocarbon result concerns the organic material in that sample.",
+        "translation": "Wynik datowania radiowęglowego dotyczy materiału organicznego w tej próbce."
+      },
+      {
+        "source": "To link it to construction, we need to know how it entered that position.",
+        "mt_input": "To link it to construction, we need to know how it entered that position.",
+        "translation": "Aby powiązać go z budownictwem, musimy wiedzieć, w jaki sposób wszedł na tę pozycję."
+      },
+      {
+        "source": "Was it sealed by the building event?",
+        "mt_input": "Was it sealed by the building event?",
+        "translation": "Czy zostało ono zapieczętowane przez wydarzenie budowlane?"
+      },
+      {
+        "source": "Did it belong to an earlier fire?",
+        "mt_input": "Did it belong to an earlier fire?",
+        "translation": "Czy należał do poprzedniego ognia?"
+      },
+      {
+        "source": "Could later disturbance have moved it?",
+        "mt_input": "Could later disturbance have moved it?",
+        "translation": "Czy późniejsze zaburzenia mogły go przenieść?"
+      },
+      {
+        "source": "The questions connect the date to an action.",
+        "mt_input": "The questions connect the date to an action.",
+        "translation": "Pytania łączą datę z działaniem."
+      },
+      {
+        "source": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+        "mt_input": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+        "translation": "Jest to ten sam problem, który sprawił, że głęboki wiek gleby był niewystarczający w Gunung Padang."
+      },
+      {
+        "source": "Old activity on a hill does not date every structure on it.",
+        "mt_input": "Old activity on a hill does not date every structure on it.",
+        "translation": "Stara aktywność na wzgórzu nie datuje każdej budowli na nim."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "section": 8,
+    "paragraph": 3,
+    "text": "Twierdzenie o wyrównaniu słonecznym wymaga własnego łańcucha rozumowania. Umieść oko w proponowanym punkcie widokowym i podążaj za linią w kierunku horyzontu. Następnie zapytaj, czy odpowiednie kamienie pozostają w swoich poprzednich pozycjach, czy oryginalny horyzont jest zrozumiany i czy inne dowody wspierają zamierzoną obserwację. Wizualnie satysfakcjonujący wschód słońca to jedna obserwacja, a nie pełna historia budowy. Wyobraź sobie to samo miejsce o innej porze roku i z innego punktu widzenia. Testowanie propozycji oznacza rejestrowanie alternatyw, a nie tylko wybieranie najbardziej przekonującego zdjęcia.",
+    "source_sha256": "e620ccff6b1ac5478aea9c2559934af4c25189462d955b4fd7adc3ad7ad61a50",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4ba8a7b2ca472ba9fc0fd69d60d834213f80f6618676f25cc7870e3296fba18d",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "A claimed solar alignment needs its own chain of reasoning.",
+        "mt_input": "A claimed solar alignment needs its own chain of reasoning.",
+        "translation": "Twierdzenie o wyrównaniu słonecznym wymaga własnego łańcucha rozumowania."
+      },
+      {
+        "source": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+        "mt_input": "Place your eye at a proposed viewing point and follow the line towards the horizon.",
+        "translation": "Umieść oko w proponowanym punkcie widokowym i podążaj za linią w kierunku horyzontu."
+      },
+      {
+        "source": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+        "mt_input": "Then ask whether the relevant stones remain in their earlier positions, whether the original horizon is understood, and whether other evidence supports intentional observation.",
+        "translation": "Następnie zapytaj, czy odpowiednie kamienie pozostają w swoich poprzednich pozycjach, czy oryginalny horyzont jest zrozumiany i czy inne dowody wspierają zamierzoną obserwację."
+      },
+      {
+        "source": "A visually satisfying sunrise is one observation, not a complete construction history.",
+        "mt_input": "A visually satisfying sunrise is one observation, not a complete construction history.",
+        "translation": "Wizualnie satysfakcjonujący wschód słońca to jedna obserwacja, a nie pełna historia budowy."
+      },
+      {
+        "source": "Picture the same place at a different season and from a different standing point.",
+        "mt_input": "Picture the same place at a different season and from a different standing point.",
+        "translation": "Wyobraź sobie to samo miejsce o innej porze roku i z innego punktu widzenia."
+      },
+      {
+        "source": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+        "mt_input": "Testing the proposal means recording the alternatives, not only choosing the most persuasive photograph.",
+        "translation": "Testowanie propozycji oznacza rejestrowanie alternatyw, a nie tylko wybieranie najbardziej przekonującego zdjęcia."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "section": 8,
+    "paragraph": 4,
+    "text": "Zapoznane źródła nie uzasadniają przedstawienia całego kompleksu jako bezpiecznie ustanowionej prehistorycznej osady zamorskiej, ani nie wymazują z krajobrazu historii rdzennej. Różne obiekty i struktury wymagają własnego kontekstu. Nie powinniśmy zastępować jednej niesprawdzonej historii inną całkowitą pewnością. W Baalbek w Libanie sam kamień jest mniej niejednoznaczny. Niektóre gigantyczne bloki są w platformie świątyni. Inni pozostają w kamieniołomach. Te dwie lokalizacje mają klucz do znacznie lepszego pytania o przenoszenie wagi.",
+    "source_sha256": "fc92e46b899c6e063249067416f4e571533e8eae1f7d619b2ceff311fe4fbe0e",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "8cdfb0065c9ae54cf7f809fe22e30eb1c1939723641fb76e9d9ac6a40da981e7",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+        "mt_input": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+        "translation": "Zapoznane źródła nie uzasadniają przedstawienia całego kompleksu jako bezpiecznie ustanowionej prehistorycznej osady zamorskiej, ani nie wymazują z krajobrazu historii rdzennej."
+      },
+      {
+        "source": "Different objects and structures require their own context.",
+        "mt_input": "Different objects and structures require their own context.",
+        "translation": "Różne obiekty i struktury wymagają własnego kontekstu."
+      },
+      {
+        "source": "We should not replace one untested story with another total certainty.",
+        "mt_input": "We should not replace one untested story with another total certainty.",
+        "translation": "Nie powinniśmy zastępować jednej niesprawdzonej historii inną całkowitą pewnością."
+      },
+      {
+        "source": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+        "mt_input": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+        "translation": "W Baalbek w Libanie sam kamień jest mniej niejednoznaczny."
+      },
+      {
+        "source": "Some giant blocks are in the temple platform.",
+        "mt_input": "Some giant blocks are in the temple platform.",
+        "translation": "Niektóre gigantyczne bloki są w platformie świątyni."
+      },
+      {
+        "source": "Others remain in the quarry.",
+        "mt_input": "Others remain in the quarry.",
+        "translation": "Inni pozostają w kamieniołomach."
+      },
+      {
+        "source": "Those two locations hold the key to a much better question about moving weight.",
+        "mt_input": "Those two locations hold the key to a much better question about moving weight.",
+        "translation": "Te dwie lokalizacje mają klucz do znacznie lepszego pytania o przenoszenie wagi."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "section": 9,
+    "paragraph": 1,
+    "text": "W Baalbek, trzy ogromne bloki znane jako Trilithon są włączone do monumentalnej platformy świątyni. Ich masy są powszechnie szacowane na około 800 ton każdy. Pobliskie bloki kamieniołomów są jeszcze większe. Wykopaliska przeprowadzone w 2014 roku odsłoniły jeden z nich o masie szacowanej na około 1650 ton. Zwróć uwagę na różnicę. Gigant kamieniołomu nie odbył tej samej podróży co zainstalowane bloki. Kamień częściowo uwolniony ze swojego łoża i kamień umieszczony w ścianie rejestrują różne etapy pracy.",
+    "source_sha256": "d3ccf701944b4593f59b2f522a554368df451cd4e1234823150fa48391781b5d",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "028da2cb603aac1741992dde0e97f3fa8c7f1d2745d8998819f40157d4ec6ef5",
+    "editorial_reviewed": false,
+    "numeric_expected": [
+      "1650",
+      "2014",
+      "800"
+    ],
+    "numeric_seen": [
+      "1650",
+      "2014",
+      "800"
+    ],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+        "mt_input": "At Baalbek, three enormous blocks known as the Trilithon are incorporated into the monumental temple platform.",
+        "translation": "W Baalbek, trzy ogromne bloki znane jako Trilithon są włączone do monumentalnej platformy świątyni."
+      },
+      {
+        "source": "Their weights are commonly estimated around eight hundred tonnes each.",
+        "mt_input": "Their weights are commonly estimated around 800 tonnes each.",
+        "translation": "Ich masy są powszechnie szacowane na około 800 ton każdy."
+      },
+      {
+        "source": "Nearby quarry blocks are even larger.",
+        "mt_input": "Nearby quarry blocks are even larger.",
+        "translation": "Pobliskie bloki kamieniołomów są jeszcze większe."
+      },
+      {
+        "source": "An excavation in two thousand fourteen exposed one estimated at roughly one thousand six hundred and fifty tonnes.",
+        "mt_input": "An excavation in 2014 exposed one estimated at roughly 1650 tonnes.",
+        "translation": "Wykopaliska przeprowadzone w 2014 roku odsłoniły jeden z nich o masie szacowanej na około 1650 ton."
+      },
+      {
+        "source": "Notice the distinction.",
+        "mt_input": "Notice the distinction.",
+        "translation": "Zwróć uwagę na różnicę."
+      },
+      {
+        "source": "The quarry giant did not make the same journey as the installed blocks.",
+        "mt_input": "The quarry giant did not make the same journey as the installed blocks.",
+        "translation": "Gigant kamieniołomu nie odbył tej samej podróży co zainstalowane bloki."
+      },
+      {
+        "source": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+        "mt_input": "A stone partly freed from its bed and a stone placed in a wall record different stages of work.",
+        "translation": "Kamień częściowo uwolniony ze swojego łoża i kamień umieszczony w ścianie rejestrują różne etapy pracy."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "section": 9,
+    "paragraph": 2,
+    "text": "Wyobraź sobie, że idziesz wzdłuż niedokończonego cięcia kamieniołomu. Materiał nadal łączy zamierzony blok z jego otoczeniem. Przed transportem pracownicy muszą go oddzielić, zapewnić przestrzeń roboczą i przygotować się do podtrzymania jego ciężaru gdzie indziej. Teraz przesuń punkt widzenia w stronę platformy świątyni. Pomiędzy tymi miejscami leży operacja obejmująca warunki naziemne, kierunek, siłę i kontrolę. Stwierdzenie, że był ciężki, opisuje problem; nie wyjaśnia metody. Stwierdzenie, że było to niemożliwe, opisuje naszą reakcję. Żadne ze stwierdzeń nie podaje kolejności, jakiej wymagają kamienie.",
+    "source_sha256": "84d96ddfb672e86757621749892d41b0d92cc7b9551debc44496bdfac4c70999",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "4053d88bd631102e2af373656874ca412f822d9fcee37af98a2d93a3bdbf8eaf",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Imagine walking along an unfinished quarry cut.",
+        "mt_input": "Imagine walking along an unfinished quarry cut.",
+        "translation": "Wyobraź sobie, że idziesz wzdłuż niedokończonego cięcia kamieniołomu."
+      },
+      {
+        "source": "Material still connects the intended block to its surroundings.",
+        "mt_input": "Material still connects the intended block to its surroundings.",
+        "translation": "Materiał nadal łączy zamierzony blok z jego otoczeniem."
+      },
+      {
+        "source": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+        "mt_input": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+        "translation": "Przed transportem pracownicy muszą go oddzielić, zapewnić przestrzeń roboczą i przygotować się do podtrzymania jego ciężaru gdzie indziej."
+      },
+      {
+        "source": "Now move the viewpoint towards the temple platform.",
+        "mt_input": "Now move the viewpoint towards the temple platform.",
+        "translation": "Teraz przesuń punkt widzenia w stronę platformy świątyni."
+      },
+      {
+        "source": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+        "mt_input": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+        "translation": "Pomiędzy tymi miejscami leży operacja obejmująca warunki naziemne, kierunek, siłę i kontrolę."
+      },
+      {
+        "source": "Saying that it was heavy describes the problem; it does not explain the method.",
+        "mt_input": "Saying that it was heavy describes the problem; it does not explain the method.",
+        "translation": "Stwierdzenie, że był ciężki, opisuje problem; nie wyjaśnia metody."
+      },
+      {
+        "source": "Saying that it was impossible describes our reaction.",
+        "mt_input": "Saying that it was impossible describes our reaction.",
+        "translation": "Stwierdzenie, że było to niemożliwe, opisuje naszą reakcję."
+      },
+      {
+        "source": "Neither statement gives the sequence that the stones demand.",
+        "mt_input": "Neither statement gives the sequence that the stones demand.",
+        "translation": "Żadne ze stwierdzeń nie podaje kolejności, jakiej wymagają kamienie."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "section": 9,
+    "paragraph": 3,
+    "text": "Możliwe ilustracje transportowe mogą obejmować przygotowaną trasę, kontrolowane ciągnięcie, wsparcie i przyrostowe pozycjonowanie. Muszą one pozostać propozycjami, chyba że są powiązane z dowodami na faktyczną operację. Wyobraź sobie krótki ruch, po którym następuje inspekcja, zamiast jednego spektakularnego podniesienia na otwartym powietrzu. Mała scena jest łatwiejsza do zapytania: gdzie działa siła, co przenosi obciążenie i co zapobiega niepożądanemu ruchowi? Linia na schemacie nie ciągnie kamienia. Ludzie, sprzęt, przygotowanie terenu i koordynacja musiałyby sprawić, że proponowany system będzie działał razem.",
+    "source_sha256": "770d8a2766eb70181f3b6682968f6c269a20e7c986586fd3a164338ce0c58b92",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "72262ce69a7a59187a62e2ebbf06238049ce6f471be79435c0fc93d7c00b90cc",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+        "mt_input": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+        "translation": "Możliwe ilustracje transportowe mogą obejmować przygotowaną trasę, kontrolowane ciągnięcie, wsparcie i przyrostowe pozycjonowanie."
+      },
+      {
+        "source": "They must remain proposals unless tied to evidence of the actual operation.",
+        "mt_input": "They must remain proposals unless tied to evidence of the actual operation.",
+        "translation": "Muszą one pozostać propozycjami, chyba że są powiązane z dowodami na faktyczną operację."
+      },
+      {
+        "source": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+        "mt_input": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+        "translation": "Wyobraź sobie krótki ruch, po którym następuje inspekcja, zamiast jednego spektakularnego podniesienia na otwartym powietrzu."
+      },
+      {
+        "source": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+        "mt_input": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+        "translation": "Mała scena jest łatwiejsza do zapytania: gdzie działa siła, co przenosi obciążenie i co zapobiega niepożądanemu ruchowi?"
+      },
+      {
+        "source": "A line on a diagram does not pull a stone.",
+        "mt_input": "A line on a diagram does not pull a stone.",
+        "translation": "Linia na schemacie nie ciągnie kamienia."
+      },
+      {
+        "source": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+        "mt_input": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+        "translation": "Ludzie, sprzęt, przygotowanie terenu i koordynacja musiałyby sprawić, że proponowany system będzie działał razem."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "section": 9,
+    "paragraph": 4,
+    "text": "Dokładna sekwencja transportu nie została w pełni odzyskana, ale monumentalna platforma należy do starożytnej historii architektonicznej Baalbeku, w tym jego rzymskiego sanktuarium. Twierdzenia, że nowoczesne maszyny nie są w stanie podnieść porównywalnych ciężarów, są błędne: specjalistyczne dźwigi mają w określonych warunkach większe nośności znamionowe. To nie rozwiązuje starożytnej operacji. Usuwa wprowadzające w błąd porównanie. Możemy teraz wrócić do otwarcia szew z dziewięciu różnych problemów dowodowych w umyśle. Jakie pytania pozostają, gdy przestaniemy zamieniać każdy brakujący szczegół w brakującą cywilizację?",
+    "source_sha256": "cdd7f6e62a420a135b70164ea2ab773c16fa21e33275ac6e87452063ba046983",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+        "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+        "translation": "Dokładna sekwencja transportu nie została w pełni odzyskana, ale monumentalna platforma należy do starożytnej historii architektonicznej Baalbeku, w tym jego rzymskiego sanktuarium."
+      },
+      {
+        "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+        "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+        "translation": "Twierdzenia, że nowoczesne maszyny nie są w stanie podnieść porównywalnych ciężarów, są błędne: specjalistyczne dźwigi mają w określonych warunkach większe nośności znamionowe."
+      },
+      {
+        "source": "That does not solve the ancient operation.",
+        "mt_input": "That does not solve the ancient operation.",
+        "translation": "To nie rozwiązuje starożytnej operacji."
+      },
+      {
+        "source": "It removes a misleading comparison.",
+        "mt_input": "It removes a misleading comparison.",
+        "translation": "Usuwa wprowadzające w błąd porównanie."
+      },
+      {
+        "source": "We can now return to the opening seam with nine different evidence problems in mind.",
+        "mt_input": "We can now return to the opening seam with nine different evidence problems in mind.",
+        "translation": "Możemy teraz wrócić do otwarcia szew z dziewięciu różnych problemów dowodowych w umyśle."
+      },
+      {
+        "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+        "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+        "translation": "Jakie pytania pozostają, gdy przestaniemy zamieniać każdy brakujący szczegół w brakującą cywilizację?"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "section": 10,
+    "paragraph": 1,
+    "text": "Powrót na ścianę góry. Prosty szew nie zmienił się, ale nasze pytania tak. W Gunung Padang oddzieliliśmy wiek materiału od zdarzenia budowlanego. W Wielkim Zimbabwe oddzieliliśmy tożsamość budowniczych od znaczenia jednej wieży. W Katskhi zamieszkały szczyt ujawniał problem z zaopatrzeniem. To nie są wymienne tajemnice. Wyobraź sobie umieszczenie jednej wskazówki z każdego miejsca obok drugiej: warstwy gleby, kamienia, pojemnika czekającego pod klifem. Każdy z nich wymaga innego połączenia, zanim można zaufać jego historii.",
+    "source_sha256": "8252a7ce2e088f62b6029c5687d2af5dc5f0fdbf2cecd55d6cdb6e0bfabe65b0",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "e691a74f4bcf518157dec7ebfddffac1c7853b358b52563a752b6788353fbdbf",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Return to the mountain face.",
+        "mt_input": "Return to the mountain face.",
+        "translation": "Powrót na ścianę góry."
+      },
+      {
+        "source": "The straight seam has not changed, but our questions have.",
+        "mt_input": "The straight seam has not changed, but our questions have.",
+        "translation": "Prosty szew nie zmienił się, ale nasze pytania tak."
+      },
+      {
+        "source": "At Gunung Padang, we separated a material's age from a building event.",
+        "mt_input": "At Gunung Padang, we separated a material's age from a building event.",
+        "translation": "W Gunung Padang oddzieliliśmy wiek materiału od zdarzenia budowlanego."
+      },
+      {
+        "source": "At Great Zimbabwe, we separated the identity of the builders from the meaning of one tower.",
+        "mt_input": "At Great Zimbabwe, we separated the identity of the builders from the meaning of one tower.",
+        "translation": "W Wielkim Zimbabwe oddzieliliśmy tożsamość budowniczych od znaczenia jednej wieży."
+      },
+      {
+        "source": "At Katskhi, an inhabited summit revealed a supply problem.",
+        "mt_input": "At Katskhi, an inhabited summit revealed a supply problem.",
+        "translation": "W Katskhi zamieszkały szczyt ujawniał problem z zaopatrzeniem."
+      },
+      {
+        "source": "These are not interchangeable mysteries.",
+        "mt_input": "These are not interchangeable mysteries.",
+        "translation": "To nie są wymienne tajemnice."
+      },
+      {
+        "source": "Imagine setting one clue from each place beside another: a soil layer, a fitted stone, a container waiting below a cliff.",
+        "mt_input": "Imagine setting one clue from each place beside another: a soil layer, a fitted stone, a container waiting below a cliff.",
+        "translation": "Wyobraź sobie umieszczenie jednej wskazówki z każdego miejsca obok drugiej: warstwy gleby, kamienia, pojemnika czekającego pod klifem."
+      },
+      {
+        "source": "Each asks for a different connection before its story can be trusted.",
+        "mt_input": "Each asks for a different connection before its story can be trusted.",
+        "translation": "Każdy z nich wymaga innego połączenia, zanim można zaufać jego historii."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "section": 10,
+    "paragraph": 2,
+    "text": "Kailasa i Lalibela pokazują, dlaczego pusta przestrzeń zasługuje na taką samą uwagę jak przetrwała skała. To, co zostało usunięte, otworzyło dziedziniec, przejście lub pokój. Pozostały materiał musiał przenosić ciężar i służyć jakiemuś celowi. W przypadku nuraghi, mur wsporczy otacza komorę i wznosi się nad nią. Wyobraź sobie, że kamera przesuwa się z szerokiego zarysu w kierunku pojedynczego kontaktu między kamieniami. Bliższe spojrzenie nie zmniejsza osiągnięcia. Przywraca decyzje ukryte za odległym widowiskiem. Umiejętność staje się widoczna poprzez relacje, powtarzane w większym zadaniu.",
+    "source_sha256": "77531807c7c9baf5a309ef97169638f58b455e6238c5d230fc8198d5961cac11",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "177f88a69c0447617b8c72f77b0234f60a8ead0f763ca5fa2ca151e704794fa8",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+        "mt_input": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+        "translation": "Kailasa i Lalibela pokazują, dlaczego pusta przestrzeń zasługuje na taką samą uwagę jak przetrwała skała."
+      },
+      {
+        "source": "What was removed opened a court, a passage, or a room.",
+        "mt_input": "What was removed opened a court, a passage, or a room.",
+        "translation": "To, co zostało usunięte, otworzyło dziedziniec, przejście lub pokój."
+      },
+      {
+        "source": "The remaining material had to carry weight and serve a purpose.",
+        "mt_input": "The remaining material had to carry weight and serve a purpose.",
+        "translation": "Pozostały materiał musiał przenosić ciężar i służyć jakiemuś celowi."
+      },
+      {
+        "source": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+        "mt_input": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+        "translation": "W przypadku nuraghi, mur wsporczy otacza komorę i wznosi się nad nią."
+      },
+      {
+        "source": "Picture the camera moving from a broad outline towards a single contact between stones.",
+        "mt_input": "Picture the camera moving from a broad outline towards a single contact between stones.",
+        "translation": "Wyobraź sobie, że kamera przesuwa się z szerokiego zarysu w kierunku pojedynczego kontaktu między kamieniami."
+      },
+      {
+        "source": "The closer view does not reduce the achievement.",
+        "mt_input": "The closer view does not reduce the achievement.",
+        "translation": "Bliższe spojrzenie nie zmniejsza osiągnięcia."
+      },
+      {
+        "source": "It restores the decisions hidden by the distant spectacle.",
+        "mt_input": "It restores the decisions hidden by the distant spectacle.",
+        "translation": "Przywraca decyzje ukryte za odległym widowiskiem."
+      },
+      {
+        "source": "Skill becomes visible through relationships, repeated across a larger task.",
+        "mt_input": "Skill becomes visible through relationships, repeated across a larger task.",
+        "translation": "Umiejętność staje się widoczna poprzez relacje, powtarzane w większym zadaniu."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "section": 10,
+    "paragraph": 3,
+    "text": "W Gornaya Shoria naturalne łączenie jest procesem, który musi zostać uwzględniony w roszczeniach murarskich. W Mystery Hill twierdzenia dotyczące datowania i wyrównania zależą od kontekstu. W Baalbek zainstalowane bloki i niedokończone kamienie kamieniołomów należą do różnych etapów. Połącz te lekcje razem, a główna odpowiedź stanie się jaśniejsza. Nie ma jednej klasy niemożliwego pomnika wymagającego jednego zagubionego wyjaśnienia. Istnieją dzieła ludzkie, formy naturalne, niekompletne zapisy i roszczenia o bardzo różnej jakości. Najbardziej użyteczną odpowiedzią na spektakularny obraz jest test, który może rozróżnić między jego możliwymi przyczynami.",
+    "source_sha256": "730dde52509b3c3a48ad8b30fcb41b26b39ce776fcf45d75e54d7327c74d39d5",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "369d6945e4a8b6e74bf731287c678245487c360410ac80e079627bdb53450d42",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+        "mt_input": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+        "translation": "W Gornaya Shoria naturalne łączenie jest procesem, który musi zostać uwzględniony w roszczeniach murarskich."
+      },
+      {
+        "source": "At Mystery Hill, dating and alignment claims depend on context.",
+        "mt_input": "At Mystery Hill, dating and alignment claims depend on context.",
+        "translation": "W Mystery Hill twierdzenia dotyczące datowania i wyrównania zależą od kontekstu."
+      },
+      {
+        "source": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+        "mt_input": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+        "translation": "W Baalbek zainstalowane bloki i niedokończone kamienie kamieniołomów należą do różnych etapów."
+      },
+      {
+        "source": "Put those lessons together and the central answer becomes clearer.",
+        "mt_input": "Put those lessons together and the central answer becomes clearer.",
+        "translation": "Połącz te lekcje razem, a główna odpowiedź stanie się jaśniejsza."
+      },
+      {
+        "source": "There is no single class of impossible monument requiring one lost explanation.",
+        "mt_input": "There is no single class of impossible monument requiring one lost explanation.",
+        "translation": "Nie ma jednej klasy niemożliwego pomnika wymagającego jednego zagubionego wyjaśnienia."
+      },
+      {
+        "source": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+        "mt_input": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+        "translation": "Istnieją dzieła ludzkie, formy naturalne, niekompletne zapisy i roszczenia o bardzo różnej jakości."
+      },
+      {
+        "source": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+        "mt_input": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+        "translation": "Najbardziej użyteczną odpowiedzią na spektakularny obraz jest test, który może rozróżnić między jego możliwymi przyczynami."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "section": 10,
+    "paragraph": 4,
+    "text": "Nazwiska poszczególnych pracowników są często zagubione, a niektóre sekwencje budowlane pozostają niekompletne. To jest granica odpowiedzi, a nie powód do zaprzestania dochodzenia. Podążaj za znakami kamieniołomu, zakopanymi powierzchniami, zmianą poziomu i trasami między użytecznymi miejscami. Każdy z nich może przywrócić do życia osobę lub operację. Nasz szew otwierający wreszcie prosi o dowód zamiast legendy. Kamienie mogą nam powiedzieć więcej, gdy zadamy precyzyjne pytanie. Który z zachowanych śladów ujawni kolejny krok w niedokończonej historii transportu w Baalbek?",
+    "source_sha256": "b3140a9ef228dcec64d7a6874a3d683ab83f14645726bbca8918142e217a4909",
+    "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+    "mt_input_signature": "0e28515cbc33ed66f8d559c7472c9b44d4ba74c045be028798b991208316fbca",
+    "editorial_reviewed": false,
+    "numeric_expected": [],
+    "numeric_seen": [],
+    "numeric_review_required": false,
+    "sentence_pairs": [
+      {
+        "source": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+        "mt_input": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+        "translation": "Nazwiska poszczególnych pracowników są często zagubione, a niektóre sekwencje budowlane pozostają niekompletne."
+      },
+      {
+        "source": "That is the boundary of the answer, not a reason to stop investigating.",
+        "mt_input": "That is the boundary of the answer, not a reason to stop investigating.",
+        "translation": "To jest granica odpowiedzi, a nie powód do zaprzestania dochodzenia."
+      },
+      {
+        "source": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+        "mt_input": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+        "translation": "Podążaj za znakami kamieniołomu, zakopanymi powierzchniami, zmianą poziomu i trasami między użytecznymi miejscami."
+      },
+      {
+        "source": "Each can bring a person or an operation back into view.",
+        "mt_input": "Each can bring a person or an operation back into view.",
+        "translation": "Każdy z nich może przywrócić do życia osobę lub operację."
+      },
+      {
+        "source": "Our opening seam finally asks for evidence instead of a legend.",
+        "mt_input": "Our opening seam finally asks for evidence instead of a legend.",
+        "translation": "Nasz szew otwierający wreszcie prosi o dowód zamiast legendy."
+      },
+      {
+        "source": "The stones can tell us more when we ask a precise question.",
+        "mt_input": "The stones can tell us more when we ask a precise question.",
+        "translation": "Kamienie mogą nam powiedzieć więcej, gdy zadamy precyzyjne pytanie."
+      },
+      {
+        "source": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+        "mt_input": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+        "translation": "Który z zachowanych śladów ujawni kolejny krok w niedokończonej historii transportu w Baalbek?"
+      }
+    ]
+  }
+]

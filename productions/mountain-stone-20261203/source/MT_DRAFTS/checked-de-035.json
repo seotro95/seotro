@@ -1,0 +1,45 @@
+{
+  "id": 35,
+  "section": 9,
+  "paragraph": 3,
+  "text": "Mögliche Transportillustrationen können eine vorbereitete Route, kontrolliertes Ziehen, Unterstützung und inkrementelle Positionierung erkunden. Sie müssen Vorschläge bleiben, es sei denn, sie sind an den Nachweis der tatsächlichen Operation gebunden. Stellen Sie sich eine kurze Bewegung vor, gefolgt von einer Inspektion, anstatt eines spektakulären Aufstiegs über die offene Luft. Die kleine Bühne ist leichter zu hinterfragen: Wo wirkt die Kraft, was trägt die Last und was verhindert unerwünschte Bewegungen? Eine Linie auf einem Diagramm zieht keinen Stein. Menschen, Ausrüstung, Bodenvorbereitung und Koordination müssten alle zusammenarbeiten, damit das vorgeschlagene System funktioniert.",
+  "source_sha256": "770d8a2766eb70181f3b6682968f6c269a20e7c986586fd3a164338ce0c58b92",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "72262ce69a7a59187a62e2ebbf06238049ce6f471be79435c0fc93d7c00b90cc",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+      "mt_input": "Possible transport illustrations can explore a prepared route, controlled pulling, support, and incremental positioning.",
+      "translation": "Mögliche Transportillustrationen können eine vorbereitete Route, kontrolliertes Ziehen, Unterstützung und inkrementelle Positionierung erkunden."
+    },
+    {
+      "source": "They must remain proposals unless tied to evidence of the actual operation.",
+      "mt_input": "They must remain proposals unless tied to evidence of the actual operation.",
+      "translation": "Sie müssen Vorschläge bleiben, es sei denn, sie sind an den Nachweis der tatsächlichen Operation gebunden."
+    },
+    {
+      "source": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+      "mt_input": "Picture a short movement followed by inspection, rather than one spectacular lift across open air.",
+      "translation": "Stellen Sie sich eine kurze Bewegung vor, gefolgt von einer Inspektion, anstatt eines spektakulären Aufstiegs über die offene Luft."
+    },
+    {
+      "source": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+      "mt_input": "The small stage is easier to question: where does the force act, what bears the load, and what prevents unwanted motion?",
+      "translation": "Die kleine Bühne ist leichter zu hinterfragen: Wo wirkt die Kraft, was trägt die Last und was verhindert unerwünschte Bewegungen?"
+    },
+    {
+      "source": "A line on a diagram does not pull a stone.",
+      "mt_input": "A line on a diagram does not pull a stone.",
+      "translation": "Eine Linie auf einem Diagramm zieht keinen Stein."
+    },
+    {
+      "source": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+      "mt_input": "People, equipment, ground preparation, and coordination would all have to make the proposed system work together.",
+      "translation": "Menschen, Ausrüstung, Bodenvorbereitung und Koordination müssten alle zusammenarbeiten, damit das vorgeschlagene System funktioniert."
+    }
+  ]
+}

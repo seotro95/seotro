@@ -1,0 +1,50 @@
+{
+  "id": 5,
+  "section": 2,
+  "paragraph": 1,
+  "text": "Ve Velkém Zimbabwe se zeď odkláněla, až se její vzdálený konec vytratil z dohledu. Žulové bloky spočívají na žulových blocích bez maltového spoje, který by je držel pohromadě. Jednalo se o díla afrických komunit spojených s předky Šonů. Hlavní středověká historie města patří do staletí před evropskou koloniální nadvládou. Jeho obrovský rozsah kdysi povzbuzoval cizince, aby vymýšleli zahraniční stavitele. Archeologie tyto příběhy vyvrátila. Nevyřešený účel jednoho prvku nesmí být nikdy zaměňován s nevyřešenou identitou civilizace, která jej postavila.",
+  "source_sha256": "b3bc9963a0947a470315c601c0ac0744e07ad732526534dafbfc743e229cc457",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "64ffb8965b663ce50c5d07d642773ca9173a39ca8dad18a58b2760849d11af77",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "mt_input": "At Great Zimbabwe, a wall curves away until its far end slips from view.",
+      "translation": "Ve Velkém Zimbabwe se zeď odkláněla, až se její vzdálený konec vytratil z dohledu."
+    },
+    {
+      "source": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "mt_input": "Granite blocks rest on granite blocks without a mortar joint holding them together.",
+      "translation": "Žulové bloky spočívají na žulových blocích bez maltového spoje, který by je držel pohromadě."
+    },
+    {
+      "source": "These were the works of African communities associated with the ancestors of the Shona.",
+      "mt_input": "These were the works of African communities associated with the ancestors of the Shona.",
+      "translation": "Jednalo se o díla afrických komunit spojených s předky Šonů."
+    },
+    {
+      "source": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "mt_input": "The city's main medieval history belongs to the centuries before European colonial rule.",
+      "translation": "Hlavní středověká historie města patří do staletí před evropskou koloniální nadvládou."
+    },
+    {
+      "source": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "mt_input": "Its enormous scale once encouraged outsiders to invent foreign builders.",
+      "translation": "Jeho obrovský rozsah kdysi povzbuzoval cizince, aby vymýšleli zahraniční stavitele."
+    },
+    {
+      "source": "Archaeology overturned those stories.",
+      "mt_input": "Archaeology overturned those stories.",
+      "translation": "Archeologie tyto příběhy vyvrátila."
+    },
+    {
+      "source": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "mt_input": "The unresolved purpose of one feature must never be confused with an unresolved identity for the civilization that built it.",
+      "translation": "Nevyřešený účel jednoho prvku nesmí být nikdy zaměňován s nevyřešenou identitou civilizace, která jej postavila."
+    }
+  ]
+}

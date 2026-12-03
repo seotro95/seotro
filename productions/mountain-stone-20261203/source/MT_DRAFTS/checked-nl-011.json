@@ -1,0 +1,55 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Beschouw een mogelijke bevoorradingsoperatie als een illustratie, niet een herstelde scène. Een beveiligde container stijgt terwijl werknemers deze vanuit beschermde posities besturen. De container moet voorkomen dat de rots wordt geraakt. Iemand moet het ontvangen zonder voorbij een veilige rand te stappen. Touw, bevestiging, lading en communicatie worden onderdelen van één systeem. Het verkleinen van de grootte van elke levering kan een moeilijke hoogte beter beheersbaar maken, hoewel herhaalde ritten het werk verhogen. Een bescheiden ruimte boven het bos impliceert dus activiteit eronder. Eenzaamheid aan de top vereist nog steeds verbindingen.",
+  "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "mt_input": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "translation": "Beschouw een mogelijke bevoorradingsoperatie als een illustratie, niet een herstelde scène."
+    },
+    {
+      "source": "A secured container rises while workers control it from protected positions.",
+      "mt_input": "A secured container rises while workers control it from protected positions.",
+      "translation": "Een beveiligde container stijgt terwijl werknemers deze vanuit beschermde posities besturen."
+    },
+    {
+      "source": "The container must avoid striking the rock.",
+      "mt_input": "The container must avoid striking the rock.",
+      "translation": "De container moet voorkomen dat de rots wordt geraakt."
+    },
+    {
+      "source": "Someone must receive it without stepping beyond a safe edge.",
+      "mt_input": "Someone must receive it without stepping beyond a safe edge.",
+      "translation": "Iemand moet het ontvangen zonder voorbij een veilige rand te stappen."
+    },
+    {
+      "source": "Rope, attachment, load, and communication become parts of one system.",
+      "mt_input": "Rope, attachment, load, and communication become parts of one system.",
+      "translation": "Touw, bevestiging, lading en communicatie worden onderdelen van één systeem."
+    },
+    {
+      "source": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "mt_input": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "translation": "Het verkleinen van de grootte van elke levering kan een moeilijke hoogte beter beheersbaar maken, hoewel herhaalde ritten het werk verhogen."
+    },
+    {
+      "source": "A modest room above the forest therefore implies activity below it.",
+      "mt_input": "A modest room above the forest therefore implies activity below it.",
+      "translation": "Een bescheiden ruimte boven het bos impliceert dus activiteit eronder."
+    },
+    {
+      "source": "Solitude at the top still requires connections.",
+      "mt_input": "Solitude at the top still requires connections.",
+      "translation": "Eenzaamheid aan de top vereist nog steeds verbindingen."
+    }
+  ]
+}

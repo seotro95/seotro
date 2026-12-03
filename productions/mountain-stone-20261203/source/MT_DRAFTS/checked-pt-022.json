@@ -1,0 +1,50 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "O granito pode desenvolver juntas que o dividem em massas de aparência regular. A intemperismo e a erosão podem ampliar essas divisões e expor os blocos restantes. Imagine um modelo ao ar livre deliberadamente simplificado: uma massa de rocha ininterrupta desenvolve rachaduras que se cruzam, então o material solto é removido entre elas. O que resta começa a se assemelhar a cursos de pedra gigante. Nenhum pedreiro entrou no modelo. Isso demonstra um mecanismo natural, não um levantamento geológico completo de todas as características da Sibéria. Ela nos diz do que uma alegação de construção teria que se distinguir.",
+  "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Granite can develop joints that divide it into regular-looking masses.",
+      "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+      "translation": "O granito pode desenvolver juntas que o dividem em massas de aparência regular."
+    },
+    {
+      "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "translation": "A intemperismo e a erosão podem ampliar essas divisões e expor os blocos restantes."
+    },
+    {
+      "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "translation": "Imagine um modelo ao ar livre deliberadamente simplificado: uma massa de rocha ininterrupta desenvolve rachaduras que se cruzam, então o material solto é removido entre elas."
+    },
+    {
+      "source": "What remains begins to resemble courses of giant stone.",
+      "mt_input": "What remains begins to resemble courses of giant stone.",
+      "translation": "O que resta começa a se assemelhar a cursos de pedra gigante."
+    },
+    {
+      "source": "No mason has entered the model.",
+      "mt_input": "No mason has entered the model.",
+      "translation": "Nenhum pedreiro entrou no modelo."
+    },
+    {
+      "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "translation": "Isso demonstra um mecanismo natural, não um levantamento geológico completo de todas as características da Sibéria."
+    },
+    {
+      "source": "It tells us what a construction claim would have to distinguish itself from.",
+      "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+      "translation": "Ela nos diz do que uma alegação de construção teria que se distinguir."
+    }
+  ]
+}

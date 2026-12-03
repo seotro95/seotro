@@ -1,0 +1,50 @@
+{
+  "id": 13,
+  "section": 4,
+  "paragraph": 1,
+  "text": "Ved Kailasa reiser en utskåret søyle seg fra den samme fjellmassen som arkitekturen rundt den. Dette er grotte seksten ved Ellora, assosiert med Rashtrakuta hersker Krishna den første i det 8. århundre. Den menneskelige og historiske innstillingen er ikke blank. Den forbløffende funksjonen er metoden. Utgravninger fra åsen skapte arkitektur ved å ta bort materiale. Gå inn i den åpne gårdsplassen og se mot den gjenværende steinen rundt tempelet. Plassen du opptar er en del av verket, ikke bare bakgrunnen bak det.",
+  "source_sha256": "02352df45be7041ee8c5d444d41ef62a3b0e3ce6a958285430bc6e44053456cd",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9126659670768f20a37b587bd2716da91cd20c84b2dc590f089bbaad096332cf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "mt_input": "At Kailasa, a carved column rises from the same rock mass as the architecture around it.",
+      "translation": "Ved Kailasa reiser en utskåret søyle seg fra den samme fjellmassen som arkitekturen rundt den."
+    },
+    {
+      "source": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the eighth century.",
+      "mt_input": "This is Cave Sixteen at Ellora, associated with the Rashtrakuta ruler Krishna the First in the 8th century.",
+      "translation": "Dette er grotte seksten ved Ellora, assosiert med Rashtrakuta hersker Krishna den første i det 8. århundre."
+    },
+    {
+      "source": "The human and historical setting is not blank.",
+      "mt_input": "The human and historical setting is not blank.",
+      "translation": "Den menneskelige og historiske innstillingen er ikke blank."
+    },
+    {
+      "source": "The astonishing feature is the method.",
+      "mt_input": "The astonishing feature is the method.",
+      "translation": "Den forbløffende funksjonen er metoden."
+    },
+    {
+      "source": "Excavation from the hillside created architecture by taking material away.",
+      "mt_input": "Excavation from the hillside created architecture by taking material away.",
+      "translation": "Utgravninger fra åsen skapte arkitektur ved å ta bort materiale."
+    },
+    {
+      "source": "Walk into the open court and look towards the remaining rock around the temple.",
+      "mt_input": "Walk into the open court and look towards the remaining rock around the temple.",
+      "translation": "Gå inn i den åpne gårdsplassen og se mot den gjenværende steinen rundt tempelet."
+    },
+    {
+      "source": "The space you occupy is part of the work, not merely the background behind it.",
+      "mt_input": "The space you occupy is part of the work, not merely the background behind it.",
+      "translation": "Plassen du opptar er en del av verket, ikke bare bakgrunnen bak det."
+    }
+  ]
+}

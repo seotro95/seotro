@@ -1,0 +1,50 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "De bevarade byggnaderna ger oss inte en fullständig bruksanvisning för varje tidig bestigning. Inte heller bör dagens stege projiceras oförändrad in i det förflutna. Den breda inställningen av religiös ockupation är mycket tydligare än den exakta sekvensen av leveranser. Håll den distinktionen medan du tittar på den lilla toppen. Vid Ellora i Indien ställdes nästa byggare inför en annan typ av problem. Istället för att bära sten upp till ett rum, lämnade de ett rum inuti stenen. Vad måste tas bort innan byggnaden kan visas?",
+  "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "mt_input": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "translation": "De bevarade byggnaderna ger oss inte en fullständig bruksanvisning för varje tidig bestigning."
+    },
+    {
+      "source": "Nor should today's ladder be projected unchanged into the past.",
+      "mt_input": "Nor should today's ladder be projected unchanged into the past.",
+      "translation": "Inte heller bör dagens stege projiceras oförändrad in i det förflutna."
+    },
+    {
+      "source": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "mt_input": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "translation": "Den breda inställningen av religiös ockupation är mycket tydligare än den exakta sekvensen av leveranser."
+    },
+    {
+      "source": "Keep that distinction while looking at the tiny summit.",
+      "mt_input": "Keep that distinction while looking at the tiny summit.",
+      "translation": "Håll den distinktionen medan du tittar på den lilla toppen."
+    },
+    {
+      "source": "At Ellora in India, the next builders faced another kind of problem.",
+      "mt_input": "At Ellora in India, the next builders faced another kind of problem.",
+      "translation": "Vid Ellora i Indien ställdes nästa byggare inför en annan typ av problem."
+    },
+    {
+      "source": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "mt_input": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "translation": "Istället för att bära sten upp till ett rum, lämnade de ett rum inuti stenen."
+    },
+    {
+      "source": "What must be removed before the building can appear?",
+      "mt_input": "What must be removed before the building can appear?",
+      "translation": "Vad måste tas bort innan byggnaden kan visas?"
+    }
+  ]
+}

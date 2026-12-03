@@ -1,0 +1,50 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Verander nu de camera van een dramatische lage hoek naar een schuine weergave langs de rots. Gaat de zichtbare verbinding door de rots achter het gezicht? Zijn de stukken daadwerkelijk losgemaakt en geplaatst, of nog onderdelen van een gebroken massa? Kijk verder dan de mooiste hoek. Een constructieargument heeft context nodig, zoals overtuigende plaatsing, bewerkte oppervlakken, bijbehorende bezetting of ander bewijs dat past bij een activiteitenreeks. Hoe groter de voorgestelde bouwactiviteit, hoe meer vragen de omgeving zou moeten oproepen. Een buitengewone foto is het begin van dat onderzoek.",
+  "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "translation": "Verander nu de camera van een dramatische lage hoek naar een schuine weergave langs de rots."
+    },
+    {
+      "source": "Do the apparent joints continue through the rock behind the face?",
+      "mt_input": "Do the apparent joints continue through the rock behind the face?",
+      "translation": "Gaat de zichtbare verbinding door de rots achter het gezicht?"
+    },
+    {
+      "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "translation": "Zijn de stukken daadwerkelijk losgemaakt en geplaatst, of nog onderdelen van een gebroken massa?"
+    },
+    {
+      "source": "Look beyond the neatest corner.",
+      "mt_input": "Look beyond the neatest corner.",
+      "translation": "Kijk verder dan de mooiste hoek."
+    },
+    {
+      "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "translation": "Een constructieargument heeft context nodig, zoals overtuigende plaatsing, bewerkte oppervlakken, bijbehorende bezetting of ander bewijs dat past bij een activiteitenreeks."
+    },
+    {
+      "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "translation": "Hoe groter de voorgestelde bouwactiviteit, hoe meer vragen de omgeving zou moeten oproepen."
+    },
+    {
+      "source": "An extraordinary photograph is the beginning of that investigation.",
+      "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+      "translation": "Een buitengewone foto is het begin van dat onderzoek."
+    }
+  ]
+}

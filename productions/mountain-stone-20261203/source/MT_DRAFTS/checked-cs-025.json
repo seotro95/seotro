@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "section": 7,
+  "paragraph": 1,
+  "text": "Vstupte do nuraghe na Sardinii a podívejte se vzhůru. Komora se zužuje, jak se její kamenné dráhy blíží k vrcholu. V konzolové klenbě se po sobě jdoucí řady vyčnívají dovnitř, čímž se zmenšuje otvor nad nimi. To se liší od skutečného oblouku vyrobeného z klínovitých jednotek kolem křivky. Silné okolní zdivo pomáhá podpořit uspořádání. Představte si, že bezpečně položíte jeden kámen a pak zvažujete, jak daleko může dosáhnout další kurz. Viditelná komora je pouze částí konstrukce. Většina kamene, který podporuje, je mimo prostor, ve kterém můžete stát.",
+  "source_sha256": "70f40991577b111b8d1da6b19e81b0eaf35a0a46700c26d179f0878cfe3f6612",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1ceda6a2215a1524f81854a3e634927c2a6f4dbae9c49c7fe21c1cd671a467d3",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Enter a nuraghe in Sardinia and look upward.",
+      "mt_input": "Enter a nuraghe in Sardinia and look upward.",
+      "translation": "Vstupte do nuraghe na Sardinii a podívejte se vzhůru."
+    },
+    {
+      "source": "The chamber narrows as its stone courses approach the top.",
+      "mt_input": "The chamber narrows as its stone courses approach the top.",
+      "translation": "Komora se zužuje, jak se její kamenné dráhy blíží k vrcholu."
+    },
+    {
+      "source": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "mt_input": "In a corbelled vault, successive courses project inward, reducing the opening above them.",
+      "translation": "V konzolové klenbě se po sobě jdoucí řady vyčnívají dovnitř, čímž se zmenšuje otvor nad nimi."
+    },
+    {
+      "source": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "mt_input": "This differs from a true arch made with wedge-shaped units around a curve.",
+      "translation": "To se liší od skutečného oblouku vyrobeného z klínovitých jednotek kolem křivky."
+    },
+    {
+      "source": "The thick surrounding masonry helps support the arrangement.",
+      "mt_input": "The thick surrounding masonry helps support the arrangement.",
+      "translation": "Silné okolní zdivo pomáhá podpořit uspořádání."
+    },
+    {
+      "source": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "mt_input": "Imagine laying one stone securely, then considering how far the next course can reach.",
+      "translation": "Představte si, že bezpečně položíte jeden kámen a pak zvažujete, jak daleko může dosáhnout další kurz."
+    },
+    {
+      "source": "The visible chamber is only part of the structure.",
+      "mt_input": "The visible chamber is only part of the structure.",
+      "translation": "Viditelná komora je pouze částí konstrukce."
+    },
+    {
+      "source": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "mt_input": "Much of the stone doing the supporting is outside the space you can stand in.",
+      "translation": "Většina kamene, který podporuje, je mimo prostor, ve kterém můžete stát."
+    }
+  ]
+}

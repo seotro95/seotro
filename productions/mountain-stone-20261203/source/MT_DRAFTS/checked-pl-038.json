@@ -1,0 +1,55 @@
+{
+  "id": 38,
+  "section": 10,
+  "paragraph": 2,
+  "text": "Kailasa i Lalibela pokazują, dlaczego pusta przestrzeń zasługuje na taką samą uwagę jak przetrwała skała. To, co zostało usunięte, otworzyło dziedziniec, przejście lub pokój. Pozostały materiał musiał przenosić ciężar i służyć jakiemuś celowi. W przypadku nuraghi, mur wsporczy otacza komorę i wznosi się nad nią. Wyobraź sobie, że kamera przesuwa się z szerokiego zarysu w kierunku pojedynczego kontaktu między kamieniami. Bliższe spojrzenie nie zmniejsza osiągnięcia. Przywraca decyzje ukryte za odległym widowiskiem. Umiejętność staje się widoczna poprzez relacje, powtarzane w większym zadaniu.",
+  "source_sha256": "77531807c7c9baf5a309ef97169638f58b455e6238c5d230fc8198d5961cac11",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "177f88a69c0447617b8c72f77b0234f60a8ead0f763ca5fa2ca151e704794fa8",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+      "mt_input": "Kailasa and Lalibela show why empty space deserves as much attention as surviving rock.",
+      "translation": "Kailasa i Lalibela pokazują, dlaczego pusta przestrzeń zasługuje na taką samą uwagę jak przetrwała skała."
+    },
+    {
+      "source": "What was removed opened a court, a passage, or a room.",
+      "mt_input": "What was removed opened a court, a passage, or a room.",
+      "translation": "To, co zostało usunięte, otworzyło dziedziniec, przejście lub pokój."
+    },
+    {
+      "source": "The remaining material had to carry weight and serve a purpose.",
+      "mt_input": "The remaining material had to carry weight and serve a purpose.",
+      "translation": "Pozostały materiał musiał przenosić ciężar i służyć jakiemuś celowi."
+    },
+    {
+      "source": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+      "mt_input": "At the nuraghi, the supporting masonry surrounds the chamber and climbs above it.",
+      "translation": "W przypadku nuraghi, mur wsporczy otacza komorę i wznosi się nad nią."
+    },
+    {
+      "source": "Picture the camera moving from a broad outline towards a single contact between stones.",
+      "mt_input": "Picture the camera moving from a broad outline towards a single contact between stones.",
+      "translation": "Wyobraź sobie, że kamera przesuwa się z szerokiego zarysu w kierunku pojedynczego kontaktu między kamieniami."
+    },
+    {
+      "source": "The closer view does not reduce the achievement.",
+      "mt_input": "The closer view does not reduce the achievement.",
+      "translation": "Bliższe spojrzenie nie zmniejsza osiągnięcia."
+    },
+    {
+      "source": "It restores the decisions hidden by the distant spectacle.",
+      "mt_input": "It restores the decisions hidden by the distant spectacle.",
+      "translation": "Przywraca decyzje ukryte za odległym widowiskiem."
+    },
+    {
+      "source": "Skill becomes visible through relationships, repeated across a larger task.",
+      "mt_input": "Skill becomes visible through relationships, repeated across a larger task.",
+      "translation": "Umiejętność staje się widoczna poprzez relacje, powtarzane w większym zadaniu."
+    }
+  ]
+}

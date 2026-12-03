@@ -1,0 +1,50 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Ocalałe budynki nie dają nam kompletnej instrukcji obsługi dla każdego wczesnego wejścia. Dzisiejsza drabina nie powinna być również rzutowana niezmiennie w przeszłość. Szerokie ustawienie religijnego zajęcia jest znacznie jaśniejsze niż dokładna sekwencja dostaw. Zachowaj to rozróżnienie, patrząc na maleńki szczyt. W Ellora w Indiach kolejni budowniczowie stanęli przed innym rodzajem problemu. Zamiast nosić kamień do pokoju, zostawili pokój wewnątrz kamienia. Co musi zostać usunięte, zanim budynek będzie mógł się pojawić?",
+  "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "mt_input": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "translation": "Ocalałe budynki nie dają nam kompletnej instrukcji obsługi dla każdego wczesnego wejścia."
+    },
+    {
+      "source": "Nor should today's ladder be projected unchanged into the past.",
+      "mt_input": "Nor should today's ladder be projected unchanged into the past.",
+      "translation": "Dzisiejsza drabina nie powinna być również rzutowana niezmiennie w przeszłość."
+    },
+    {
+      "source": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "mt_input": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "translation": "Szerokie ustawienie religijnego zajęcia jest znacznie jaśniejsze niż dokładna sekwencja dostaw."
+    },
+    {
+      "source": "Keep that distinction while looking at the tiny summit.",
+      "mt_input": "Keep that distinction while looking at the tiny summit.",
+      "translation": "Zachowaj to rozróżnienie, patrząc na maleńki szczyt."
+    },
+    {
+      "source": "At Ellora in India, the next builders faced another kind of problem.",
+      "mt_input": "At Ellora in India, the next builders faced another kind of problem.",
+      "translation": "W Ellora w Indiach kolejni budowniczowie stanęli przed innym rodzajem problemu."
+    },
+    {
+      "source": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "mt_input": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "translation": "Zamiast nosić kamień do pokoju, zostawili pokój wewnątrz kamienia."
+    },
+    {
+      "source": "What must be removed before the building can appear?",
+      "mt_input": "What must be removed before the building can appear?",
+      "translation": "Co musi zostać usunięte, zanim budynek będzie mógł się pojawić?"
+    }
+  ]
+}

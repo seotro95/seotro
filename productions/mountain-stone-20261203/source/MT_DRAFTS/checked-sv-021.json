@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Återgå till sömmen från öppningen. Bilder från Gornaya Shoria i södra Sibirien visar berg som är uppdelade i stora, blockliknande former. En avlägsen vy kan göra att arrangemanget känns avsiktligt. Flytta synvinkeln lite och ett annat förhållande kan uppstå. Ett fotografi ger en yta, en vinkel och en skala som måste kontrolleras. Det avslöjar inte automatiskt den process som producerade dem. Det första användbara objektet här är inte ett imaginärt verktyg. Det är sprickan som löper bortom kanten av det uppenbara blocket.",
+  "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the seam from the opening.",
+      "mt_input": "Return to the seam from the opening.",
+      "translation": "Återgå till sömmen från öppningen."
+    },
+    {
+      "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "translation": "Bilder från Gornaya Shoria i södra Sibirien visar berg som är uppdelade i stora, blockliknande former."
+    },
+    {
+      "source": "A distant view can make the arrangement feel deliberate.",
+      "mt_input": "A distant view can make the arrangement feel deliberate.",
+      "translation": "En avlägsen vy kan göra att arrangemanget känns avsiktligt."
+    },
+    {
+      "source": "Move the viewpoint a little and a different relationship may emerge.",
+      "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+      "translation": "Flytta synvinkeln lite och ett annat förhållande kan uppstå."
+    },
+    {
+      "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "translation": "Ett fotografi ger en yta, en vinkel och en skala som måste kontrolleras."
+    },
+    {
+      "source": "It does not automatically reveal the process that produced them.",
+      "mt_input": "It does not automatically reveal the process that produced them.",
+      "translation": "Det avslöjar inte automatiskt den process som producerade dem."
+    },
+    {
+      "source": "The first useful object here is not an imaginary tool.",
+      "mt_input": "The first useful object here is not an imaginary tool.",
+      "translation": "Det första användbara objektet här är inte ett imaginärt verktyg."
+    },
+    {
+      "source": "It is the crack running beyond the edge of the apparent block.",
+      "mt_input": "It is the crack running beyond the edge of the apparent block.",
+      "translation": "Det är sprickan som löper bortom kanten av det uppenbara blocket."
+    }
+  ]
+}

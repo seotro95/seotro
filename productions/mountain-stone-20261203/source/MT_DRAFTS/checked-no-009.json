@@ -1,0 +1,54 @@
+{
+  "id": 9,
+  "section": 3,
+  "paragraph": 1,
+  "text": "Katskhi-søylen reiser seg rundt 40 meter over bakken i det vestlige Georgia. Den naturlige søylen bærer restene av en liten religiøs institusjon på toppen. Skalaen er nesten intim sammenlignet med en by, men hver nyttig gjenstand har en ekstra reise før den kan ankomme. Stein, tømmer, mat og vann må overvinne samme høyde. Tenk deg at du står på bunnen med en beholder i hendene. Det er enkelt å slå opp. Å levere det du bærer er det virkelige ingeniørproblemet.",
+  "source_sha256": "3aad89c78c4af7e05e05faae04f1d103e2ddaad1121daa348dc79285e72acf42",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "88ebc50aaf4167cb57be9b2154bb225aeff94920b27c7385feeefa418ffc9982",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "40"
+  ],
+  "numeric_seen": [
+    "40"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Katskhi Pillar rises around forty metres above the ground in western Georgia.",
+      "mt_input": "Katskhi Pillar rises around 40 metres above the ground in western Georgia.",
+      "translation": "Katskhi-søylen reiser seg rundt 40 meter over bakken i det vestlige Georgia."
+    },
+    {
+      "source": "The natural column carries the remains of a small religious establishment on its summit.",
+      "mt_input": "The natural column carries the remains of a small religious establishment on its summit.",
+      "translation": "Den naturlige søylen bærer restene av en liten religiøs institusjon på toppen."
+    },
+    {
+      "source": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "mt_input": "Its scale is almost intimate compared with a city, yet every useful object has an extra journey before it can arrive.",
+      "translation": "Skalaen er nesten intim sammenlignet med en by, men hver nyttig gjenstand har en ekstra reise før den kan ankomme."
+    },
+    {
+      "source": "Stone, timber, food, and water must overcome the same height.",
+      "mt_input": "Stone, timber, food, and water must overcome the same height.",
+      "translation": "Stein, tømmer, mat og vann må overvinne samme høyde."
+    },
+    {
+      "source": "Imagine standing at the bottom with a container in your hands.",
+      "mt_input": "Imagine standing at the bottom with a container in your hands.",
+      "translation": "Tenk deg at du står på bunnen med en beholder i hendene."
+    },
+    {
+      "source": "Looking up is easy.",
+      "mt_input": "Looking up is easy.",
+      "translation": "Det er enkelt å slå opp."
+    },
+    {
+      "source": "Delivering what you carry is the real engineering problem.",
+      "mt_input": "Delivering what you carry is the real engineering problem.",
+      "translation": "Å levere det du bærer er det virkelige ingeniørproblemet."
+    }
+  ]
+}

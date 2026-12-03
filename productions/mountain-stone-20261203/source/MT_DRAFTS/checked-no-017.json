@@ -1,0 +1,45 @@
+{
+  "id": 17,
+  "section": 5,
+  "paragraph": 1,
+  "text": "I Lalibela dukker det korsformede taket til Biete Ghiorgis opp under bakken rundt deg. Beveg deg mot kanten og formen åpner seg inn i en kirke i en dyp steinhugget gårdsplass. Den berømte gruppen inneholder elleve kirker, knyttet til Etiopias middelalderske kristne historie og tradisjonen om kong Lalibela. Deres veier og hellige betydninger forbinder dem også med ideen om et nytt Jerusalem. Dette er et levende religiøst landskap. Dens historie inkluderer menneskene som fortsetter å nærme kirkene, ikke bare øyeblikket av utgravning.",
+  "source_sha256": "85c765e9497db88f9b848e11e7425b739c7d5c5567e92dc3264bc64e5e969f83",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "cf61d48657cdfe78077e15a8274141cb2553f9550428e5d85ab4072e722f667f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "mt_input": "At Lalibela, the cross-shaped roof of Biete Ghiorgis appears below the ground around you.",
+      "translation": "I Lalibela dukker det korsformede taket til Biete Ghiorgis opp under bakken rundt deg."
+    },
+    {
+      "source": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "mt_input": "Move towards the edge and the form opens into a church within a deep rock-cut court.",
+      "translation": "Beveg deg mot kanten og formen åpner seg inn i en kirke i en dyp steinhugget gårdsplass."
+    },
+    {
+      "source": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "mt_input": "The famous group contains eleven churches, tied to Ethiopia's medieval Christian history and the tradition of King Lalibela.",
+      "translation": "Den berømte gruppen inneholder elleve kirker, knyttet til Etiopias middelalderske kristne historie og tradisjonen om kong Lalibela."
+    },
+    {
+      "source": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "mt_input": "Their paths and sacred meanings also connect them with the idea of a New Jerusalem.",
+      "translation": "Deres veier og hellige betydninger forbinder dem også med ideen om et nytt Jerusalem."
+    },
+    {
+      "source": "This is a living religious landscape.",
+      "mt_input": "This is a living religious landscape.",
+      "translation": "Dette er et levende religiøst landskap."
+    },
+    {
+      "source": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "mt_input": "Its story includes the people who continue to approach the churches, not only the moment of excavation.",
+      "translation": "Dens historie inkluderer menneskene som fortsetter å nærme kirkene, ikke bare øyeblikket av utgravning."
+    }
+  ]
+}

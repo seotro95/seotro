@@ -1,0 +1,55 @@
+{
+  "id": 6,
+  "section": 2,
+  "paragraph": 2,
+  "text": "Wyobraź sobie poruszanie się obok ściany z prędkością chodzenia. Jego kursy nie muszą być identyczne, aby pracować razem. Ciężar przemieszcza się w dół przez kamienie, podczas gdy grubość ściany i pochylenie do wewnątrz pomagają utrzymać ten ciężar. Sucha ściana nie jest stosem, który w jakiś sposób ignoruje grawitację. Jego układ zależy od grawitacji. Okoliczny granit mógł podzielić się na użyteczne kawałki, które budowniczowie następnie wybierali i montowali. Spójrz na jeden kontakt, a następnie na następny. Osiągnięcie rośnie poprzez powtarzające się wybory, dokonywane na znacznie większym kawałku architektury.",
+  "source_sha256": "d9d9dfc0349e92952ce2174ca8d2dcd3a21010e08b651badcf40e4e6964564a7",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7c4e2e3922b9f180c63c0fa204d5c5d79ffbc9aa89e6fb834268cd50315b1b4a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine moving beside the wall at walking speed.",
+      "mt_input": "Imagine moving beside the wall at walking speed.",
+      "translation": "Wyobraź sobie poruszanie się obok ściany z prędkością chodzenia."
+    },
+    {
+      "source": "Its courses do not have to be identical to work together.",
+      "mt_input": "Its courses do not have to be identical to work together.",
+      "translation": "Jego kursy nie muszą być identyczne, aby pracować razem."
+    },
+    {
+      "source": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "mt_input": "Weight travels down through the stones, while the wall's thickness and inward lean help keep that weight supported.",
+      "translation": "Ciężar przemieszcza się w dół przez kamienie, podczas gdy grubość ściany i pochylenie do wewnątrz pomagają utrzymać ten ciężar."
+    },
+    {
+      "source": "A dry wall is not a stack that somehow ignores gravity.",
+      "mt_input": "A dry wall is not a stack that somehow ignores gravity.",
+      "translation": "Sucha ściana nie jest stosem, który w jakiś sposób ignoruje grawitację."
+    },
+    {
+      "source": "Its arrangement depends on gravity.",
+      "mt_input": "Its arrangement depends on gravity.",
+      "translation": "Jego układ zależy od grawitacji."
+    },
+    {
+      "source": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "mt_input": "The surrounding granite could split into useful pieces that builders then selected and fitted.",
+      "translation": "Okoliczny granit mógł podzielić się na użyteczne kawałki, które budowniczowie następnie wybierali i montowali."
+    },
+    {
+      "source": "Look at one contact, then the next.",
+      "mt_input": "Look at one contact, then the next.",
+      "translation": "Spójrz na jeden kontakt, a następnie na następny."
+    },
+    {
+      "source": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "mt_input": "The achievement grows through repeated choices, made across a much larger piece of architecture.",
+      "translation": "Osiągnięcie rośnie poprzez powtarzające się wybory, dokonywane na znacznie większym kawałku architektury."
+    }
+  ]
+}

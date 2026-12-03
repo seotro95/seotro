@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "section": 6,
+  "paragraph": 1,
+  "text": "Vend tilbage til sømmen fra åbningen. Billeder forbundet med Gornaya Shoria i det sydlige Sibirien viser klipper opdelt i store, bloklignende former. Et fjernt syn kan få arrangementet til at føles bevidst. Flyt synspunktet lidt, og der kan opstå et andet forhold. Et fotografi giver en overflade, en vinkel og en skala, der skal kontrolleres. Det afslører ikke automatisk den proces, der producerede dem. Det første nyttige objekt her er ikke et imaginært værktøj. Det er revnen, der løber ud over kanten af den tilsyneladende blok.",
+  "source_sha256": "ccab00e10ae2086adc604524b0d2f7470e2f4e031917f7e78f75da61a7ac0357",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "a70275b109dd92d3aa37a8ad6681ac81210ebd1c680ca9ce57a4643b80db0338",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the seam from the opening.",
+      "mt_input": "Return to the seam from the opening.",
+      "translation": "Vend tilbage til sømmen fra åbningen."
+    },
+    {
+      "source": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "mt_input": "Images associated with Gornaya Shoria in southern Siberia show rock divided into large, block-like forms.",
+      "translation": "Billeder forbundet med Gornaya Shoria i det sydlige Sibirien viser klipper opdelt i store, bloklignende former."
+    },
+    {
+      "source": "A distant view can make the arrangement feel deliberate.",
+      "mt_input": "A distant view can make the arrangement feel deliberate.",
+      "translation": "Et fjernt syn kan få arrangementet til at føles bevidst."
+    },
+    {
+      "source": "Move the viewpoint a little and a different relationship may emerge.",
+      "mt_input": "Move the viewpoint a little and a different relationship may emerge.",
+      "translation": "Flyt synspunktet lidt, og der kan opstå et andet forhold."
+    },
+    {
+      "source": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "mt_input": "A photograph gives a surface, an angle, and a scale that must be checked.",
+      "translation": "Et fotografi giver en overflade, en vinkel og en skala, der skal kontrolleres."
+    },
+    {
+      "source": "It does not automatically reveal the process that produced them.",
+      "mt_input": "It does not automatically reveal the process that produced them.",
+      "translation": "Det afslører ikke automatisk den proces, der producerede dem."
+    },
+    {
+      "source": "The first useful object here is not an imaginary tool.",
+      "mt_input": "The first useful object here is not an imaginary tool.",
+      "translation": "Det første nyttige objekt her er ikke et imaginært værktøj."
+    },
+    {
+      "source": "It is the crack running beyond the edge of the apparent block.",
+      "mt_input": "It is the crack running beyond the edge of the apparent block.",
+      "translation": "Det er revnen, der løber ud over kanten af den tilsyneladende blok."
+    }
+  ]
+}

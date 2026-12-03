@@ -1,0 +1,50 @@
+{
+  "id": 40,
+  "section": 10,
+  "paragraph": 4,
+  "text": "Navnene på individuelle arbeidere er ofte tapt, og noen konstruksjonssekvenser er ufullstendige. Det er grensen for svaret, ikke en grunn til å slutte å undersøke. Følg steinbruddsmerker, begravde overflater, endring av nivå, og rutene mellom nyttige steder. Hver kan bringe en person eller en operasjon tilbake i syne. Vår åpningssøm ber endelig om bevis i stedet for en legende. Steinene kan fortelle oss mer når vi stiller et presist spørsmål. Hvilket overlevende spor vil avsløre neste trinn i Baalbeks uferdige transporthistorie?",
+  "source_sha256": "b3140a9ef228dcec64d7a6874a3d683ab83f14645726bbca8918142e217a4909",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "0e28515cbc33ed66f8d559c7472c9b44d4ba74c045be028798b991208316fbca",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+      "mt_input": "Individual workers' names are often lost, and some construction sequences remain incomplete.",
+      "translation": "Navnene på individuelle arbeidere er ofte tapt, og noen konstruksjonssekvenser er ufullstendige."
+    },
+    {
+      "source": "That is the boundary of the answer, not a reason to stop investigating.",
+      "mt_input": "That is the boundary of the answer, not a reason to stop investigating.",
+      "translation": "Det er grensen for svaret, ikke en grunn til å slutte å undersøke."
+    },
+    {
+      "source": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+      "mt_input": "Follow the quarry marks, the buried surfaces, the change of level, and the routes between useful places.",
+      "translation": "Følg steinbruddsmerker, begravde overflater, endring av nivå, og rutene mellom nyttige steder."
+    },
+    {
+      "source": "Each can bring a person or an operation back into view.",
+      "mt_input": "Each can bring a person or an operation back into view.",
+      "translation": "Hver kan bringe en person eller en operasjon tilbake i syne."
+    },
+    {
+      "source": "Our opening seam finally asks for evidence instead of a legend.",
+      "mt_input": "Our opening seam finally asks for evidence instead of a legend.",
+      "translation": "Vår åpningssøm ber endelig om bevis i stedet for en legende."
+    },
+    {
+      "source": "The stones can tell us more when we ask a precise question.",
+      "mt_input": "The stones can tell us more when we ask a precise question.",
+      "translation": "Steinene kan fortelle oss mer når vi stiller et presist spørsmål."
+    },
+    {
+      "source": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+      "mt_input": "Which surviving trace will reveal the next step in Baalbek's unfinished transport story?",
+      "translation": "Hvilket overlevende spor vil avsløre neste trinn i Baalbeks uferdige transporthistorie?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 36,
+  "section": 9,
+  "paragraph": 4,
+  "text": "Dokładna sekwencja transportu nie została w pełni odzyskana, ale monumentalna platforma należy do starożytnej historii architektonicznej Baalbeku, w tym jego rzymskiego sanktuarium. Twierdzenia, że nowoczesne maszyny nie są w stanie podnieść porównywalnych ciężarów, są błędne: specjalistyczne dźwigi mają w określonych warunkach większe nośności znamionowe. To nie rozwiązuje starożytnej operacji. Usuwa wprowadzające w błąd porównanie. Możemy teraz wrócić do otwarcia szew z dziewięciu różnych problemów dowodowych w umyśle. Jakie pytania pozostają, gdy przestaniemy zamieniać każdy brakujący szczegół w brakującą cywilizację?",
+  "source_sha256": "cdd7f6e62a420a135b70164ea2ab773c16fa21e33275ac6e87452063ba046983",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "d4900a4e3c42eb257313fa1f0adadce5a2b0ef618978dba459f46323e032356a",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "mt_input": "The exact transport sequence is not fully recovered, but the monumental platform belongs within Baalbek's ancient architectural history, including its Roman sanctuary.",
+      "translation": "Dokładna sekwencja transportu nie została w pełni odzyskana, ale monumentalna platforma należy do starożytnej historii architektonicznej Baalbeku, w tym jego rzymskiego sanktuarium."
+    },
+    {
+      "source": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "mt_input": "Claims that modern machinery cannot lift comparable weights are wrong: specialist cranes have rated capacities above them under specified conditions.",
+      "translation": "Twierdzenia, że nowoczesne maszyny nie są w stanie podnieść porównywalnych ciężarów, są błędne: specjalistyczne dźwigi mają w określonych warunkach większe nośności znamionowe."
+    },
+    {
+      "source": "That does not solve the ancient operation.",
+      "mt_input": "That does not solve the ancient operation.",
+      "translation": "To nie rozwiązuje starożytnej operacji."
+    },
+    {
+      "source": "It removes a misleading comparison.",
+      "mt_input": "It removes a misleading comparison.",
+      "translation": "Usuwa wprowadzające w błąd porównanie."
+    },
+    {
+      "source": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "mt_input": "We can now return to the opening seam with nine different evidence problems in mind.",
+      "translation": "Możemy teraz wrócić do otwarcia szew z dziewięciu różnych problemów dowodowych w umyśle."
+    },
+    {
+      "source": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "mt_input": "Which questions remain once we stop turning every missing detail into a missing civilization?",
+      "translation": "Jakie pytania pozostają, gdy przestaniemy zamieniać każdy brakujący szczegół w brakującą cywilizację?"
+    }
+  ]
+}

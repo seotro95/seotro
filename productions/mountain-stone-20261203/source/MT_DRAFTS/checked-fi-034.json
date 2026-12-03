@@ -1,0 +1,55 @@
+{
+  "id": 34,
+  "section": 9,
+  "paragraph": 2,
+  "text": "Kuvittele käveleväsi kesken jäänyttä louhosleikkausta pitkin. Materiaali yhdistää edelleen tarkoitetun lohkon sen ympäristöön. Ennen kuljetusta työntekijöiden on erotettava se, tarjottava työtilaa ja valmistauduttava siihen, että sen painoa tuetaan muualla. Siirrä nyt näkökulma kohti temppelin tasoa. Näiden paikkojen välillä on operaatio, johon liittyy maaperän olosuhteet, suunta, voima ja hallinta. Sanomalla, että se oli raskas kuvaa ongelmaa; se ei selitä menetelmää. Se, että se oli mahdotonta, kuvaa reaktiotamme. Kumpikaan lausunto ei anna järjestystä, jota kivet vaativat.",
+  "source_sha256": "84d96ddfb672e86757621749892d41b0d92cc7b9551debc44496bdfac4c70999",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "4053d88bd631102e2af373656874ca412f822d9fcee37af98a2d93a3bdbf8eaf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine walking along an unfinished quarry cut.",
+      "mt_input": "Imagine walking along an unfinished quarry cut.",
+      "translation": "Kuvittele käveleväsi kesken jäänyttä louhosleikkausta pitkin."
+    },
+    {
+      "source": "Material still connects the intended block to its surroundings.",
+      "mt_input": "Material still connects the intended block to its surroundings.",
+      "translation": "Materiaali yhdistää edelleen tarkoitetun lohkon sen ympäristöön."
+    },
+    {
+      "source": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+      "mt_input": "Before transport, workers must separate it, provide working space, and prepare for its weight to be supported somewhere else.",
+      "translation": "Ennen kuljetusta työntekijöiden on erotettava se, tarjottava työtilaa ja valmistauduttava siihen, että sen painoa tuetaan muualla."
+    },
+    {
+      "source": "Now move the viewpoint towards the temple platform.",
+      "mt_input": "Now move the viewpoint towards the temple platform.",
+      "translation": "Siirrä nyt näkökulma kohti temppelin tasoa."
+    },
+    {
+      "source": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+      "mt_input": "Between those places lies an operation involving ground conditions, direction, force, and control.",
+      "translation": "Näiden paikkojen välillä on operaatio, johon liittyy maaperän olosuhteet, suunta, voima ja hallinta."
+    },
+    {
+      "source": "Saying that it was heavy describes the problem; it does not explain the method.",
+      "mt_input": "Saying that it was heavy describes the problem; it does not explain the method.",
+      "translation": "Sanomalla, että se oli raskas kuvaa ongelmaa; se ei selitä menetelmää."
+    },
+    {
+      "source": "Saying that it was impossible describes our reaction.",
+      "mt_input": "Saying that it was impossible describes our reaction.",
+      "translation": "Se, että se oli mahdotonta, kuvaa reaktiotamme."
+    },
+    {
+      "source": "Neither statement gives the sequence that the stones demand.",
+      "mt_input": "Neither statement gives the sequence that the stones demand.",
+      "translation": "Kumpikaan lausunto ei anna järjestystä, jota kivet vaativat."
+    }
+  ]
+}

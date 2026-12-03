@@ -1,0 +1,45 @@
+{
+  "id": 28,
+  "section": 7,
+  "paragraph": 4,
+  "text": "Jokaisen huoneen tarkkaa toimintaa ei ole selvitetty, mutta se ei jätä koko rakennusluokkaa selittämättömäksi. Arkkitehtuuri, siihen liittyvät löydöt ja asutusmallit mahdollistavat tarkempia kysymyksiä. Edes vakuuttavaa selitystä yhdelle kammiolle ei pitäisi soveltaa automaattisesti kaikkiin saaren torneihin. New Hampshiressa toinen kivikompleksi tuo päivämääräongelman takaisin. Pimeällä fragmentilla on muinainen ikä. Miten voimme osoittaa, että se kuuluu sen vieressä olevaan seinään?",
+  "source_sha256": "e5ad4cc85167c1aa42ca522686ec5306c66b03eab2d827d28c815b7cc61cb618",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8dd39836cb626d464422846983c96e84481881f58efa346b07353acebf63087b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+      "mt_input": "The precise activities of every room are not settled, but that does not leave the whole class of buildings without explanation.",
+      "translation": "Jokaisen huoneen tarkkaa toimintaa ei ole selvitetty, mutta se ei jätä koko rakennusluokkaa selittämättömäksi."
+    },
+    {
+      "source": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+      "mt_input": "Architecture, associated finds, and settlement patterns allow more specific questions.",
+      "translation": "Arkkitehtuuri, siihen liittyvät löydöt ja asutusmallit mahdollistavat tarkempia kysymyksiä."
+    },
+    {
+      "source": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+      "mt_input": "Even a convincing explanation for one chamber should not be applied automatically to every tower on the island.",
+      "translation": "Edes vakuuttavaa selitystä yhdelle kammiolle ei pitäisi soveltaa automaattisesti kaikkiin saaren torneihin."
+    },
+    {
+      "source": "In New Hampshire, another stone complex brings the date problem back.",
+      "mt_input": "In New Hampshire, another stone complex brings the date problem back.",
+      "translation": "New Hampshiressa toinen kivikompleksi tuo päivämääräongelman takaisin."
+    },
+    {
+      "source": "A dark fragment has an ancient age.",
+      "mt_input": "A dark fragment has an ancient age.",
+      "translation": "Pimeällä fragmentilla on muinainen ikä."
+    },
+    {
+      "source": "How do we show that it belongs to the wall beside it?",
+      "mt_input": "How do we show that it belongs to the wall beside it?",
+      "translation": "Miten voimme osoittaa, että se kuuluu sen vieressä olevaan seinään?"
+    }
+  ]
+}

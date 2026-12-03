@@ -1,0 +1,45 @@
+{
+  "id": 16,
+  "section": 4,
+  "paragraph": 4,
+  "text": "Tarkka työaikataulu ja täydellinen luettelo yksittäisistä käsityöläisistä ei ole säilynyt meille toistettavaksi. Se on eri asia kuin se, ettei ole olemassa historiallista attribuutiota tai ymmärrettävää tekniikkaa. Väitteet, että jokainen pinta oli virheetön, että rakennustelineet olivat tarpeettomia kaikkialla tai että yksi virhe tuhoaa koko projektin, menevät todisteita pidemmälle. Temppeli pysyy huomattavana ilman näitä lisäyksiä. Seuraa nyt kaivausideaa Etiopiaan. Mitä muutoksia tapahtuu, kun kirkkoon pääsee laskeutumalla ympäröivän maan alle?",
+  "source_sha256": "84fe09f8eb26271c12a25bb7546577207ac5ffc5281e767b48ae8eb9a5b3a6d2",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "be64d3c567e4fb51f0e68e177f9fa3f275254808717cc3bb10ed6a795779fd6b",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+      "mt_input": "An exact work schedule and a complete list of individual craftsmen do not survive for us to replay.",
+      "translation": "Tarkka työaikataulu ja täydellinen luettelo yksittäisistä käsityöläisistä ei ole säilynyt meille toistettavaksi."
+    },
+    {
+      "source": "That is different from having no historical attribution or no understandable technique.",
+      "mt_input": "That is different from having no historical attribution or no understandable technique.",
+      "translation": "Se on eri asia kuin se, ettei ole olemassa historiallista attribuutiota tai ymmärrettävää tekniikkaa."
+    },
+    {
+      "source": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+      "mt_input": "Claims that every surface was flawless, that scaffolding was unnecessary everywhere, or that one error must destroy the whole project go beyond the evidence.",
+      "translation": "Väitteet, että jokainen pinta oli virheetön, että rakennustelineet olivat tarpeettomia kaikkialla tai että yksi virhe tuhoaa koko projektin, menevät todisteita pidemmälle."
+    },
+    {
+      "source": "The temple remains remarkable without those additions.",
+      "mt_input": "The temple remains remarkable without those additions.",
+      "translation": "Temppeli pysyy huomattavana ilman näitä lisäyksiä."
+    },
+    {
+      "source": "Now follow the idea of excavation across to Ethiopia.",
+      "mt_input": "Now follow the idea of excavation across to Ethiopia.",
+      "translation": "Seuraa nyt kaivausideaa Etiopiaan."
+    },
+    {
+      "source": "What changes when a church is reached by descending below the surrounding ground?",
+      "mt_input": "What changes when a church is reached by descending below the surrounding ground?",
+      "translation": "Mitä muutoksia tapahtuu, kun kirkkoon pääsee laskeutumalla ympäröivän maan alle?"
+    }
+  ]
+}

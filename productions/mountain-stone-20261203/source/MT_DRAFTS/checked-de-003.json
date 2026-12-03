@@ -1,0 +1,50 @@
+{
+  "id": 3,
+  "section": 1,
+  "paragraph": 3,
+  "text": "Steigen Sie nun zu den sichtbaren Terrassen auf. Dunkle Steinsäulen liegen in Arrangements, die den Gipfel zu einem menschlichen Ort in einer vulkanischen Landschaft machen. Die Natur liefert Material; der Mensch kann es auswählen und neu anordnen. Das sind getrennte Ereignisse. Stellen Sie sich eine Illustration vor, in der lose Stücke zu einer ebenen Gehfläche werden, mit Stützsteinen am Rand. Dann entfernen Sie die Personen aus dem Bild und fragen Sie, welche Beweise ihre Aktivität hinterlassen soll. Die nützliche Suche ist nach Beziehungen: platzierte Steine, gestörter Boden, assoziierte Objekte und Sequenzen, die zusammenpassen.",
+  "source_sha256": "238f25d018e7cb9fc516946ca623fd4cfb12aadaf7fa3e4d59006fde015afb16",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "9f8180d11fb170fe5e96741be82ff52651b1c48461b8d5feee69a0260e0b4570",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now climb towards the visible terraces.",
+      "mt_input": "Now climb towards the visible terraces.",
+      "translation": "Steigen Sie nun zu den sichtbaren Terrassen auf."
+    },
+    {
+      "source": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "mt_input": "Dark stone columns lie in arrangements that make the summit a human place within a volcanic landscape.",
+      "translation": "Dunkle Steinsäulen liegen in Arrangements, die den Gipfel zu einem menschlichen Ort in einer vulkanischen Landschaft machen."
+    },
+    {
+      "source": "Nature supplies material; people can select and rearrange it.",
+      "mt_input": "Nature supplies material; people can select and rearrange it.",
+      "translation": "Die Natur liefert Material; der Mensch kann es auswählen und neu anordnen."
+    },
+    {
+      "source": "Those are separate events.",
+      "mt_input": "Those are separate events.",
+      "translation": "Das sind getrennte Ereignisse."
+    },
+    {
+      "source": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "mt_input": "Picture an illustration in which loose pieces become a level walking surface, with supporting stones at its edge.",
+      "translation": "Stellen Sie sich eine Illustration vor, in der lose Stücke zu einer ebenen Gehfläche werden, mit Stützsteinen am Rand."
+    },
+    {
+      "source": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "mt_input": "Then remove the people from the image and ask what evidence their activity should leave.",
+      "translation": "Dann entfernen Sie die Personen aus dem Bild und fragen Sie, welche Beweise ihre Aktivität hinterlassen soll."
+    },
+    {
+      "source": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "mt_input": "The useful search is for relationships: placed stones, disturbed ground, associated objects, and sequences that fit together.",
+      "translation": "Die nützliche Suche ist nach Beziehungen: platzierte Steine, gestörter Boden, assoziierte Objekte und Sequenzen, die zusammenpassen."
+    }
+  ]
+}

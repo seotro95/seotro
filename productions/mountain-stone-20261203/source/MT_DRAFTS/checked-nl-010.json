@@ -1,0 +1,59 @@
+{
+  "id": 10,
+  "section": 3,
+  "paragraph": 2,
+  "text": "Een moderne onderzoeksexpeditie bereikte de top in 1944. Dat was een gedocumenteerd modern onderzoek, niet de eerste menselijke aankomst op een plaats waar al gebouwen stonden. De overblijfselen van de top horen bij de christelijke geschiedenis van Georgië en de tradities van religieuze retraites. De stenen zuil is natuurlijk; de bewoning erboven is menselijk. Vanuit het bos kunnen die twee geschiedenissen één onmogelijk monument lijken. Beweeg dichterbij en ze scheiden. De rots zorgt voor een moeilijke locatie. Mensen besluiten daar te gaan wonen en moeten een manier organiseren om daar te blijven wonen.",
+  "source_sha256": "85712cd7c085d132491b9e16c2a3abeb80d0ff5177d0b9625401f47a501aff57",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "3b773929ecffe4f0da8440fed4cc3b266276d7731142bd5ca117f886bfd60758",
+  "editorial_reviewed": false,
+  "numeric_expected": [
+    "1944"
+  ],
+  "numeric_seen": [
+    "1944"
+  ],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "A modern survey expedition reached the summit in nineteen forty-four.",
+      "mt_input": "A modern survey expedition reached the summit in 1944.",
+      "translation": "Een moderne onderzoeksexpeditie bereikte de top in 1944."
+    },
+    {
+      "source": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+      "mt_input": "That was a documented modern investigation, not the first human arrival at a place already bearing buildings.",
+      "translation": "Dat was een gedocumenteerd modern onderzoek, niet de eerste menselijke aankomst op een plaats waar al gebouwen stonden."
+    },
+    {
+      "source": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+      "mt_input": "The summit remains belong within Georgia's Christian history and traditions of religious retreat.",
+      "translation": "De overblijfselen van de top horen bij de christelijke geschiedenis van Georgië en de tradities van religieuze retraites."
+    },
+    {
+      "source": "The stone column is natural; the occupation above it is human.",
+      "mt_input": "The stone column is natural; the occupation above it is human.",
+      "translation": "De stenen zuil is natuurlijk; de bewoning erboven is menselijk."
+    },
+    {
+      "source": "From the forest, those two histories can appear to be one impossible monument.",
+      "mt_input": "From the forest, those two histories can appear to be one impossible monument.",
+      "translation": "Vanuit het bos kunnen die twee geschiedenissen één onmogelijk monument lijken."
+    },
+    {
+      "source": "Move closer and they separate.",
+      "mt_input": "Move closer and they separate.",
+      "translation": "Beweeg dichterbij en ze scheiden."
+    },
+    {
+      "source": "The rock provides a difficult location.",
+      "mt_input": "The rock provides a difficult location.",
+      "translation": "De rots zorgt voor een moeilijke locatie."
+    },
+    {
+      "source": "People decide to live there and must organize a way to keep living there.",
+      "mt_input": "People decide to live there and must organize a way to keep living there.",
+      "translation": "Mensen besluiten daar te gaan wonen en moeten een manier organiseren om daar te blijven wonen."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Nyní změňte kameru z dramatického nízkého úhlu na šikmý pohled podél výběžku. Pokračují zdánlivé spoje skrz skálu za obličejem? Jsou kousky skutečně odděleny a umístěny, nebo jsou stále součástí zlomené hmoty? Podívejte se za nejčistší roh. Konstrukční argument potřebuje kontext, jako je přesvědčivé umístění, zpracované povrchy, související zaměstnání nebo jiné důkazy, které odpovídají sekvenci činností. Čím větší je navrhovaná stavební operace, tím více otázek by mělo vyvolávat její okolí. Začátkem tohoto vyšetřování je mimořádná fotografie.",
+  "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "translation": "Nyní změňte kameru z dramatického nízkého úhlu na šikmý pohled podél výběžku."
+    },
+    {
+      "source": "Do the apparent joints continue through the rock behind the face?",
+      "mt_input": "Do the apparent joints continue through the rock behind the face?",
+      "translation": "Pokračují zdánlivé spoje skrz skálu za obličejem?"
+    },
+    {
+      "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "translation": "Jsou kousky skutečně odděleny a umístěny, nebo jsou stále součástí zlomené hmoty?"
+    },
+    {
+      "source": "Look beyond the neatest corner.",
+      "mt_input": "Look beyond the neatest corner.",
+      "translation": "Podívejte se za nejčistší roh."
+    },
+    {
+      "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "translation": "Konstrukční argument potřebuje kontext, jako je přesvědčivé umístění, zpracované povrchy, související zaměstnání nebo jiné důkazy, které odpovídají sekvenci činností."
+    },
+    {
+      "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "translation": "Čím větší je navrhovaná stavební operace, tím více otázek by mělo vyvolávat její okolí."
+    },
+    {
+      "source": "An extraordinary photograph is the beginning of that investigation.",
+      "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+      "translation": "Začátkem tohoto vyšetřování je mimořádná fotografie."
+    }
+  ]
+}

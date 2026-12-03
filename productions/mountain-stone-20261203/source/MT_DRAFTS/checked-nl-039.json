@@ -1,0 +1,50 @@
+{
+  "id": 39,
+  "section": 10,
+  "paragraph": 3,
+  "text": "Bij Gornaya Shoria is natuurlijke verbinding een proces dat een metselwerkclaim moet aanpakken. Bij Mystery Hill hangen daterings- en uitlijningsclaims af van de context. In Baalbek behoren de geïnstalleerde blokken en onvoltooide steengroevestenen tot verschillende stappen. Leg die lessen bij elkaar en het centrale antwoord wordt duidelijker. Er is geen enkele klasse van onmogelijk monument dat één verloren verklaring vereist. Er zijn menselijke werken, natuurlijke vormen, onvolledige verslagen en claims van zeer verschillende kwaliteit. De meest bruikbare reactie op een spectaculair beeld is een test die onderscheid kan maken tussen de mogelijke oorzaken.",
+  "source_sha256": "730dde52509b3c3a48ad8b30fcb41b26b39ce776fcf45d75e54d7327c74d39d5",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "369d6945e4a8b6e74bf731287c678245487c360410ac80e079627bdb53450d42",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+      "mt_input": "At Gornaya Shoria, natural jointing is a process that a masonry claim must address.",
+      "translation": "Bij Gornaya Shoria is natuurlijke verbinding een proces dat een metselwerkclaim moet aanpakken."
+    },
+    {
+      "source": "At Mystery Hill, dating and alignment claims depend on context.",
+      "mt_input": "At Mystery Hill, dating and alignment claims depend on context.",
+      "translation": "Bij Mystery Hill hangen daterings- en uitlijningsclaims af van de context."
+    },
+    {
+      "source": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+      "mt_input": "At Baalbek, the installed blocks and unfinished quarry stones belong to different steps.",
+      "translation": "In Baalbek behoren de geïnstalleerde blokken en onvoltooide steengroevestenen tot verschillende stappen."
+    },
+    {
+      "source": "Put those lessons together and the central answer becomes clearer.",
+      "mt_input": "Put those lessons together and the central answer becomes clearer.",
+      "translation": "Leg die lessen bij elkaar en het centrale antwoord wordt duidelijker."
+    },
+    {
+      "source": "There is no single class of impossible monument requiring one lost explanation.",
+      "mt_input": "There is no single class of impossible monument requiring one lost explanation.",
+      "translation": "Er is geen enkele klasse van onmogelijk monument dat één verloren verklaring vereist."
+    },
+    {
+      "source": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+      "mt_input": "There are human works, natural forms, incomplete records, and claims of very different quality.",
+      "translation": "Er zijn menselijke werken, natuurlijke vormen, onvolledige verslagen en claims van zeer verschillende kwaliteit."
+    },
+    {
+      "source": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+      "mt_input": "The most useful response to a spectacular image is a test that can distinguish between its possible causes.",
+      "translation": "De meest bruikbare reactie op een spectaculair beeld is een test die onderscheid kan maken tussen de mogelijke oorzaken."
+    }
+  ]
+}

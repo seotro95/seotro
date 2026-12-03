@@ -1,0 +1,60 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Immaginate di esaminare un piccolo pezzo di carbone registrato vicino a una caratteristica di pietra. Un risultato al radiocarbonio riguarda il materiale organico in quel campione. Per collegarlo alla costruzione, dobbiamo sapere come è entrato in quella posizione. È stato sigillato dall'evento di costruzione? Apparteneva a un fuoco precedente? Un disturbo successivo avrebbe potuto spostarlo? Le domande collegano la data a un'azione. Questo è lo stesso problema che ha reso insufficiente una profonda età del suolo a Gunung Padang. La vecchia attività su una collina non data ogni struttura su di essa.",
+  "source_sha256": "dc5e74a767a68158525909734e299e3aed9c6f66647a8ec7c71e1407e0013fec",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7e39af860eb037cf7bad2edd7dc7d2531263d78b7d0dc8bafb824b51382b2bdb",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+      "mt_input": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+      "translation": "Immaginate di esaminare un piccolo pezzo di carbone registrato vicino a una caratteristica di pietra."
+    },
+    {
+      "source": "A radiocarbon result concerns the organic material in that sample.",
+      "mt_input": "A radiocarbon result concerns the organic material in that sample.",
+      "translation": "Un risultato al radiocarbonio riguarda il materiale organico in quel campione."
+    },
+    {
+      "source": "To link it to construction, we need to know how it entered that position.",
+      "mt_input": "To link it to construction, we need to know how it entered that position.",
+      "translation": "Per collegarlo alla costruzione, dobbiamo sapere come è entrato in quella posizione."
+    },
+    {
+      "source": "Was it sealed by the building event?",
+      "mt_input": "Was it sealed by the building event?",
+      "translation": "È stato sigillato dall'evento di costruzione?"
+    },
+    {
+      "source": "Did it belong to an earlier fire?",
+      "mt_input": "Did it belong to an earlier fire?",
+      "translation": "Apparteneva a un fuoco precedente?"
+    },
+    {
+      "source": "Could later disturbance have moved it?",
+      "mt_input": "Could later disturbance have moved it?",
+      "translation": "Un disturbo successivo avrebbe potuto spostarlo?"
+    },
+    {
+      "source": "The questions connect the date to an action.",
+      "mt_input": "The questions connect the date to an action.",
+      "translation": "Le domande collegano la data a un'azione."
+    },
+    {
+      "source": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+      "mt_input": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+      "translation": "Questo è lo stesso problema che ha reso insufficiente una profonda età del suolo a Gunung Padang."
+    },
+    {
+      "source": "Old activity on a hill does not date every structure on it.",
+      "mt_input": "Old activity on a hill does not date every structure on it.",
+      "translation": "La vecchia attività su una collina non data ogni struttura su di essa."
+    }
+  ]
+}

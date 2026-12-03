@@ -1,0 +1,50 @@
+{
+  "id": 12,
+  "section": 3,
+  "paragraph": 4,
+  "text": "Les bâtiments survivants ne nous donnent pas un manuel d'utilisation complet pour chaque ascension précoce. L'échelle d'aujourd'hui ne devrait pas non plus être projetée inchangée dans le passé. Le cadre général de l'occupation religieuse est beaucoup plus clair que la séquence précise des livraisons. Gardez cette distinction tout en regardant le minuscule sommet. À Ellora en Inde, les constructeurs suivants ont été confrontés à un autre type de problème. Au lieu de porter la pierre jusqu'à une pièce, ils ont laissé une pièce à l'intérieur de la pierre. Qu'est-ce qui doit être enlevé avant que le bâtiment puisse apparaître?",
+  "source_sha256": "7b72abb4db34ee806b57ab89b8d8f0b468aefdc7e2eb94b5654fde2b817b5329",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "92470972fbb126e4d62a7ef7e4aded5375bbd5f077056b36e90183f5ac360e9f",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "mt_input": "The surviving buildings do not give us a complete operating manual for every early ascent.",
+      "translation": "Les bâtiments survivants ne nous donnent pas un manuel d'utilisation complet pour chaque ascension précoce."
+    },
+    {
+      "source": "Nor should today's ladder be projected unchanged into the past.",
+      "mt_input": "Nor should today's ladder be projected unchanged into the past.",
+      "translation": "L'échelle d'aujourd'hui ne devrait pas non plus être projetée inchangée dans le passé."
+    },
+    {
+      "source": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "mt_input": "The broad setting of religious occupation is much clearer than the precise sequence of deliveries.",
+      "translation": "Le cadre général de l'occupation religieuse est beaucoup plus clair que la séquence précise des livraisons."
+    },
+    {
+      "source": "Keep that distinction while looking at the tiny summit.",
+      "mt_input": "Keep that distinction while looking at the tiny summit.",
+      "translation": "Gardez cette distinction tout en regardant le minuscule sommet."
+    },
+    {
+      "source": "At Ellora in India, the next builders faced another kind of problem.",
+      "mt_input": "At Ellora in India, the next builders faced another kind of problem.",
+      "translation": "À Ellora en Inde, les constructeurs suivants ont été confrontés à un autre type de problème."
+    },
+    {
+      "source": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "mt_input": "Instead of carrying stone up to a room, they left a room inside the stone.",
+      "translation": "Au lieu de porter la pierre jusqu'à une pièce, ils ont laissé une pièce à l'intérieur de la pierre."
+    },
+    {
+      "source": "What must be removed before the building can appear?",
+      "mt_input": "What must be removed before the building can appear?",
+      "translation": "Qu'est-ce qui doit être enlevé avant que le bâtiment puisse apparaître?"
+    }
+  ]
+}

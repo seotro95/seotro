@@ -1,0 +1,55 @@
+{
+  "id": 11,
+  "section": 3,
+  "paragraph": 3,
+  "text": "Considere uma possível operação de abastecimento como uma ilustração, não uma cena recuperada. Um contêiner protegido sobe enquanto os trabalhadores o controlam de posições protegidas. O recipiente deve evitar bater na rocha. Alguém deve recebê-lo sem ir além de uma borda segura. Corda, fixação, carga e comunicação tornam-se partes de um sistema. Reduzir o tamanho de cada entrega pode tornar uma altura difícil mais gerenciável, embora as viagens repetidas aumentem o trabalho. Uma sala modesta acima da floresta, portanto, implica atividade abaixo dela. A solidão no topo ainda requer conexões.",
+  "source_sha256": "a563a0340fd3713d262c2d5345256d656fcd73c38e096f7e8da083a20cc80ac0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "1e0c6011ba612285c91cee1a11e2af2b7f30a12a2824caa6fbcb39a99a2e3947",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "mt_input": "Consider a possible supply operation as an illustration, not a recovered scene.",
+      "translation": "Considere uma possível operação de abastecimento como uma ilustração, não uma cena recuperada."
+    },
+    {
+      "source": "A secured container rises while workers control it from protected positions.",
+      "mt_input": "A secured container rises while workers control it from protected positions.",
+      "translation": "Um contêiner protegido sobe enquanto os trabalhadores o controlam de posições protegidas."
+    },
+    {
+      "source": "The container must avoid striking the rock.",
+      "mt_input": "The container must avoid striking the rock.",
+      "translation": "O recipiente deve evitar bater na rocha."
+    },
+    {
+      "source": "Someone must receive it without stepping beyond a safe edge.",
+      "mt_input": "Someone must receive it without stepping beyond a safe edge.",
+      "translation": "Alguém deve recebê-lo sem ir além de uma borda segura."
+    },
+    {
+      "source": "Rope, attachment, load, and communication become parts of one system.",
+      "mt_input": "Rope, attachment, load, and communication become parts of one system.",
+      "translation": "Corda, fixação, carga e comunicação tornam-se partes de um sistema."
+    },
+    {
+      "source": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "mt_input": "Reducing the size of each delivery can make a difficult height more manageable, although repeated journeys increase the work.",
+      "translation": "Reduzir o tamanho de cada entrega pode tornar uma altura difícil mais gerenciável, embora as viagens repetidas aumentem o trabalho."
+    },
+    {
+      "source": "A modest room above the forest therefore implies activity below it.",
+      "mt_input": "A modest room above the forest therefore implies activity below it.",
+      "translation": "Uma sala modesta acima da floresta, portanto, implica atividade abaixo dela."
+    },
+    {
+      "source": "Solitude at the top still requires connections.",
+      "mt_input": "Solitude at the top still requires connections.",
+      "translation": "A solidão no topo ainda requer conexões."
+    }
+  ]
+}

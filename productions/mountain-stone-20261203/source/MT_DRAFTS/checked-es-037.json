@@ -1,0 +1,55 @@
+{
+  "id": 37,
+  "section": 10,
+  "paragraph": 1,
+  "text": "Regreso a la cara de la montaña. La costura recta no ha cambiado, pero nuestras preguntas sí. En Gunung Padang, separamos la edad de un material de un evento de construcción. En el Gran Zimbabwe, separamos la identidad de los constructores del significado de una torre. En Katskhi, una cumbre habitada reveló un problema de suministro. Estos no son misterios intercambiables. Imagina colocar una pista de cada lugar al lado de otra: una capa de tierra, una piedra colocada, un contenedor esperando debajo de un acantilado. Cada uno pide una conexión diferente antes de que se pueda confiar en su historia.",
+  "source_sha256": "8252a7ce2e088f62b6029c5687d2af5dc5f0fdbf2cecd55d6cdb6e0bfabe65b0",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e691a74f4bcf518157dec7ebfddffac1c7853b358b52563a752b6788353fbdbf",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Return to the mountain face.",
+      "mt_input": "Return to the mountain face.",
+      "translation": "Regreso a la cara de la montaña."
+    },
+    {
+      "source": "The straight seam has not changed, but our questions have.",
+      "mt_input": "The straight seam has not changed, but our questions have.",
+      "translation": "La costura recta no ha cambiado, pero nuestras preguntas sí."
+    },
+    {
+      "source": "At Gunung Padang, we separated a material's age from a building event.",
+      "mt_input": "At Gunung Padang, we separated a material's age from a building event.",
+      "translation": "En Gunung Padang, separamos la edad de un material de un evento de construcción."
+    },
+    {
+      "source": "At Great Zimbabwe, we separated the identity of the builders from the meaning of one tower.",
+      "mt_input": "At Great Zimbabwe, we separated the identity of the builders from the meaning of one tower.",
+      "translation": "En el Gran Zimbabwe, separamos la identidad de los constructores del significado de una torre."
+    },
+    {
+      "source": "At Katskhi, an inhabited summit revealed a supply problem.",
+      "mt_input": "At Katskhi, an inhabited summit revealed a supply problem.",
+      "translation": "En Katskhi, una cumbre habitada reveló un problema de suministro."
+    },
+    {
+      "source": "These are not interchangeable mysteries.",
+      "mt_input": "These are not interchangeable mysteries.",
+      "translation": "Estos no son misterios intercambiables."
+    },
+    {
+      "source": "Imagine setting one clue from each place beside another: a soil layer, a fitted stone, a container waiting below a cliff.",
+      "mt_input": "Imagine setting one clue from each place beside another: a soil layer, a fitted stone, a container waiting below a cliff.",
+      "translation": "Imagina colocar una pista de cada lugar al lado de otra: una capa de tierra, una piedra colocada, un contenedor esperando debajo de un acantilado."
+    },
+    {
+      "source": "Each asks for a different connection before its story can be trusted.",
+      "mt_input": "Each asks for a different connection before its story can be trusted.",
+      "translation": "Cada uno pide una conexión diferente antes de que se pueda confiar en su historia."
+    }
+  ]
+}

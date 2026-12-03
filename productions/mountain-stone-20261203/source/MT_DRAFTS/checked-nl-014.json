@@ -1,0 +1,55 @@
+{
+  "id": 14,
+  "section": 4,
+  "paragraph": 2,
+  "text": "Stel je een illustratieve reeks voor die begint aan de bovenkant van een vaste massa. Werkruimte opent zich rond de beoogde structuur. Meer steen komt naar buiten, terwijl geselecteerd materiaal blijft om muren, kolommen en gebeeldhouwde oppervlakken te worden. De werknemers moeten net zo zorgvuldig bijhouden wat ze opslaan als wat ze verwijderen. Een stuk weggesneden kan niet als ongebroken rots worden teruggezet. Daarom is planning en controle belangrijk. Het maakt geschoold menselijk werk niet onmogelijk. De negatieve ruimte is evenzeer een verslag van beslissingen als de tempel zelf.",
+  "source_sha256": "0f85e7c83f0264aacc1b044a262edef9736ca121bf0da9a2c3ea8414cef5c703",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "e5270db0e11f06dd38a320aad483cad061751b777e143a8d88a3d7653745087c",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+      "mt_input": "Imagine an illustrative sequence beginning at the top of a solid mass.",
+      "translation": "Stel je een illustratieve reeks voor die begint aan de bovenkant van een vaste massa."
+    },
+    {
+      "source": "Working space opens around the intended structure.",
+      "mt_input": "Working space opens around the intended structure.",
+      "translation": "Werkruimte opent zich rond de beoogde structuur."
+    },
+    {
+      "source": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+      "mt_input": "More rock comes out, while selected material remains to become walls, columns, and sculpted surfaces.",
+      "translation": "Meer steen komt naar buiten, terwijl geselecteerd materiaal blijft om muren, kolommen en gebeeldhouwde oppervlakken te worden."
+    },
+    {
+      "source": "The workers must keep track of what they are saving as carefully as what they are removing.",
+      "mt_input": "The workers must keep track of what they are saving as carefully as what they are removing.",
+      "translation": "De werknemers moeten net zo zorgvuldig bijhouden wat ze opslaan als wat ze verwijderen."
+    },
+    {
+      "source": "A piece cut away cannot be put back as unbroken rock.",
+      "mt_input": "A piece cut away cannot be put back as unbroken rock.",
+      "translation": "Een stuk weggesneden kan niet als ongebroken rots worden teruggezet."
+    },
+    {
+      "source": "That makes planning and control important.",
+      "mt_input": "That makes planning and control important.",
+      "translation": "Daarom is planning en controle belangrijk."
+    },
+    {
+      "source": "It does not make skilled human work impossible.",
+      "mt_input": "It does not make skilled human work impossible.",
+      "translation": "Het maakt geschoold menselijk werk niet onmogelijk."
+    },
+    {
+      "source": "The negative space is a record of decisions as much as the temple itself.",
+      "mt_input": "The negative space is a record of decisions as much as the temple itself.",
+      "translation": "De negatieve ruimte is evenzeer een verslag van beslissingen als de tempel zelf."
+    }
+  ]
+}

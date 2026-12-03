@@ -1,0 +1,50 @@
+{
+  "id": 22,
+  "section": 6,
+  "paragraph": 2,
+  "text": "Granit kann Fugen entwickeln, die ihn in regelmäßig aussehende Massen aufteilen. Verwitterung und Erosion können diese Trennungen vergrößern und die verbleibenden Blöcke freilegen. Stellen Sie sich ein bewusst vereinfachtes Outdoor-Modell vor: Eine ungebrochene Gesteinsmasse entwickelt sich in sich kreuzende Risse, dann wird loses Material dazwischen entfernt. Was übrig bleibt, ähnelt zunehmend riesigen Steinabschnitten. Kein Maurer hat das Modell betreten. Dies zeigt einen natürlichen Mechanismus, nicht eine abgeschlossene geologische Untersuchung aller Gegebenheiten in Sibirien. Sie sagt uns, wovon sich ein Konstruktionsanspruch unterscheiden müsste.",
+  "source_sha256": "63d7a8c39a2086d5d9fa02def9eb85aa6250b2562934d1c9a2c4612e729be28f",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "af79412cd513489e2c64d553560028803273a3ee43a00866eff1875138575582",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Granite can develop joints that divide it into regular-looking masses.",
+      "mt_input": "Granite can develop joints that divide it into regular-looking masses.",
+      "translation": "Granit kann Fugen entwickeln, die ihn in regelmäßig aussehende Massen aufteilen."
+    },
+    {
+      "source": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "mt_input": "Weathering and erosion can enlarge those divisions and expose the remaining blocks.",
+      "translation": "Verwitterung und Erosion können diese Trennungen vergrößern und die verbleibenden Blöcke freilegen."
+    },
+    {
+      "source": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "mt_input": "Picture a deliberately simplified outdoor model: an unbroken rock mass develops intersecting cracks, then loose material is removed from between them.",
+      "translation": "Stellen Sie sich ein bewusst vereinfachtes Outdoor-Modell vor: Eine ungebrochene Gesteinsmasse entwickelt sich in sich kreuzende Risse, dann wird loses Material dazwischen entfernt."
+    },
+    {
+      "source": "What remains begins to resemble courses of giant stone.",
+      "mt_input": "What remains begins to resemble courses of giant stone.",
+      "translation": "Was übrig bleibt, ähnelt zunehmend riesigen Steinabschnitten."
+    },
+    {
+      "source": "No mason has entered the model.",
+      "mt_input": "No mason has entered the model.",
+      "translation": "Kein Maurer hat das Modell betreten."
+    },
+    {
+      "source": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "mt_input": "This demonstrates a natural mechanism, not a completed geological survey of every feature in Siberia.",
+      "translation": "Dies zeigt einen natürlichen Mechanismus, nicht eine abgeschlossene geologische Untersuchung aller Gegebenheiten in Sibirien."
+    },
+    {
+      "source": "It tells us what a construction claim would have to distinguish itself from.",
+      "mt_input": "It tells us what a construction claim would have to distinguish itself from.",
+      "translation": "Sie sagt uns, wovon sich ein Konstruktionsanspruch unterscheiden müsste."
+    }
+  ]
+}

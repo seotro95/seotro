@@ -1,0 +1,50 @@
+{
+  "id": 32,
+  "section": 8,
+  "paragraph": 4,
+  "text": "Las fuentes consultadas no justifican presentar todo el complejo como un asentamiento prehistórico establecido en el extranjero, ni tampoco borran la historia indígena del paisaje. Diferentes objetos y estructuras requieren su propio contexto. No debemos reemplazar una historia no probada con otra certeza total. En Baalbek, en el Líbano, la piedra en sí es menos ambigua. Algunos bloques gigantes están en la plataforma del templo. Otros permanecen en la cantera. Esas dos ubicaciones contienen la clave para una pregunta mucho mejor sobre el movimiento de peso.",
+  "source_sha256": "fc92e46b899c6e063249067416f4e571533e8eae1f7d619b2ceff311fe4fbe0e",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "8cdfb0065c9ae54cf7f809fe22e30eb1c1939723641fb76e9d9ac6a40da981e7",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+      "mt_input": "The sources consulted do not justify presenting the entire complex as a securely established prehistoric overseas settlement, nor do they erase Indigenous history from the landscape.",
+      "translation": "Las fuentes consultadas no justifican presentar todo el complejo como un asentamiento prehistórico establecido en el extranjero, ni tampoco borran la historia indígena del paisaje."
+    },
+    {
+      "source": "Different objects and structures require their own context.",
+      "mt_input": "Different objects and structures require their own context.",
+      "translation": "Diferentes objetos y estructuras requieren su propio contexto."
+    },
+    {
+      "source": "We should not replace one untested story with another total certainty.",
+      "mt_input": "We should not replace one untested story with another total certainty.",
+      "translation": "No debemos reemplazar una historia no probada con otra certeza total."
+    },
+    {
+      "source": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+      "mt_input": "At Baalbek in Lebanon, the stone itself is less ambiguous.",
+      "translation": "En Baalbek, en el Líbano, la piedra en sí es menos ambigua."
+    },
+    {
+      "source": "Some giant blocks are in the temple platform.",
+      "mt_input": "Some giant blocks are in the temple platform.",
+      "translation": "Algunos bloques gigantes están en la plataforma del templo."
+    },
+    {
+      "source": "Others remain in the quarry.",
+      "mt_input": "Others remain in the quarry.",
+      "translation": "Otros permanecen en la cantera."
+    },
+    {
+      "source": "Those two locations hold the key to a much better question about moving weight.",
+      "mt_input": "Those two locations hold the key to a much better question about moving weight.",
+      "translation": "Esas dos ubicaciones contienen la clave para una pregunta mucho mejor sobre el movimiento de peso."
+    }
+  ]
+}

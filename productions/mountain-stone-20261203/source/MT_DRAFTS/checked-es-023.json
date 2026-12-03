@@ -1,0 +1,50 @@
+{
+  "id": 23,
+  "section": 6,
+  "paragraph": 3,
+  "text": "Ahora cambie la cámara de un ángulo bajo dramático a una vista oblicua a lo largo del afloramiento. ¿Las juntas aparentes continúan a través de la roca detrás de la cara? ¿Están las piezas realmente separadas y colocadas, o siguen siendo partes de una masa fracturada? Mira más allá de la esquina más limpia. Un argumento de construcción necesita contexto, como una ubicación convincente, superficies trabajadas, ocupación asociada u otra evidencia que se ajuste a una secuencia de actividades. Cuanto más grande sea la operación de construcción propuesta, más preguntas deberían plantear sus alrededores. Una extraordinaria fotografía es el comienzo de esa investigación.",
+  "source_sha256": "1c40e350f4670fcdc7f89b59c845be1502bf649859bb7960a45b703d1850febf",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "ac7e18a301689740c69448706421f70afb43e424a44f067858e5f8478cae38df",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "mt_input": "Now change the camera from a dramatic low angle to an oblique view along the outcrop.",
+      "translation": "Ahora cambie la cámara de un ángulo bajo dramático a una vista oblicua a lo largo del afloramiento."
+    },
+    {
+      "source": "Do the apparent joints continue through the rock behind the face?",
+      "mt_input": "Do the apparent joints continue through the rock behind the face?",
+      "translation": "¿Las juntas aparentes continúan a través de la roca detrás de la cara?"
+    },
+    {
+      "source": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "mt_input": "Are the pieces actually detached and placed, or still parts of a fractured mass?",
+      "translation": "¿Están las piezas realmente separadas y colocadas, o siguen siendo partes de una masa fracturada?"
+    },
+    {
+      "source": "Look beyond the neatest corner.",
+      "mt_input": "Look beyond the neatest corner.",
+      "translation": "Mira más allá de la esquina más limpia."
+    },
+    {
+      "source": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "mt_input": "A construction argument needs context, such as convincing placement, worked surfaces, associated occupation, or other evidence that fits an activity sequence.",
+      "translation": "Un argumento de construcción necesita contexto, como una ubicación convincente, superficies trabajadas, ocupación asociada u otra evidencia que se ajuste a una secuencia de actividades."
+    },
+    {
+      "source": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "mt_input": "The larger the proposed builders' operation, the more questions its surroundings should raise.",
+      "translation": "Cuanto más grande sea la operación de construcción propuesta, más preguntas deberían plantear sus alrededores."
+    },
+    {
+      "source": "An extraordinary photograph is the beginning of that investigation.",
+      "mt_input": "An extraordinary photograph is the beginning of that investigation.",
+      "translation": "Una extraordinaria fotografía es el comienzo de esa investigación."
+    }
+  ]
+}

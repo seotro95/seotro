@@ -1,0 +1,60 @@
+{
+  "id": 30,
+  "section": 8,
+  "paragraph": 2,
+  "text": "Představte si, že zkoumáte malý kousek dřevěného uhlí zaznamenaný v blízkosti kamenného útvaru. Radiokarbonový výsledek se týká organického materiálu ve vzorku. Chceme-li ji propojit s výstavbou, potřebujeme vědět, jak se dostala do této pozice. Bylo to zapečetěno stavební událostí? Patřil k dřívějšímu ohni? Mohla se později nějakým rozruchem pohnout? Otázky spojují datum s nějakou akcí. Jedná se o stejný problém, který způsobil nedostatečné hluboké stáří půdy na Gunung Padang. Stará činnost na kopci nedatuje každou stavbu na něm.",
+  "source_sha256": "dc5e74a767a68158525909734e299e3aed9c6f66647a8ec7c71e1407e0013fec",
+  "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
+  "mt_input_signature": "7e39af860eb037cf7bad2edd7dc7d2531263d78b7d0dc8bafb824b51382b2bdb",
+  "editorial_reviewed": false,
+  "numeric_expected": [],
+  "numeric_seen": [],
+  "numeric_review_required": false,
+  "sentence_pairs": [
+    {
+      "source": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+      "mt_input": "Imagine examining a small piece of charcoal recorded near a stone feature.",
+      "translation": "Představte si, že zkoumáte malý kousek dřevěného uhlí zaznamenaný v blízkosti kamenného útvaru."
+    },
+    {
+      "source": "A radiocarbon result concerns the organic material in that sample.",
+      "mt_input": "A radiocarbon result concerns the organic material in that sample.",
+      "translation": "Radiokarbonový výsledek se týká organického materiálu ve vzorku."
+    },
+    {
+      "source": "To link it to construction, we need to know how it entered that position.",
+      "mt_input": "To link it to construction, we need to know how it entered that position.",
+      "translation": "Chceme-li ji propojit s výstavbou, potřebujeme vědět, jak se dostala do této pozice."
+    },
+    {
+      "source": "Was it sealed by the building event?",
+      "mt_input": "Was it sealed by the building event?",
+      "translation": "Bylo to zapečetěno stavební událostí?"
+    },
+    {
+      "source": "Did it belong to an earlier fire?",
+      "mt_input": "Did it belong to an earlier fire?",
+      "translation": "Patřil k dřívějšímu ohni?"
+    },
+    {
+      "source": "Could later disturbance have moved it?",
+      "mt_input": "Could later disturbance have moved it?",
+      "translation": "Mohla se později nějakým rozruchem pohnout?"
+    },
+    {
+      "source": "The questions connect the date to an action.",
+      "mt_input": "The questions connect the date to an action.",
+      "translation": "Otázky spojují datum s nějakou akcí."
+    },
+    {
+      "source": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+      "mt_input": "This is the same problem that made a deep soil age insufficient at Gunung Padang.",
+      "translation": "Jedná se o stejný problém, který způsobil nedostatečné hluboké stáří půdy na Gunung Padang."
+    },
+    {
+      "source": "Old activity on a hill does not date every structure on it.",
+      "mt_input": "Old activity on a hill does not date every structure on it.",
+      "translation": "Stará činnost na kopci nedatuje každou stavbu na něm."
+    }
+  ]
+}
