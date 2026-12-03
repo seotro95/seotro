@@ -45,7 +45,7 @@
     "id": 2,
     "section": 1,
     "paragraph": 2,
-    "text": "Tsaparang fue un centro político y religioso de Guge, un reino del oeste del Tíbet. Su poder real acabó hacia 1630, tras la conquista del vecino Ladakh. El reino no se esfumó en el siglo XV. Situar bien la fecha nos permite ver el conflicto, el cambio de gobierno y una vida cotidiana que se fue transformando. Una dinastía puede caer mucho antes de que se marche la última familia.",
+    "text": "Tsaparang fue un centro político y religioso de Guge, un reino del oeste del Tíbet. Su poder real acabó hacia 1630, después de que el vecino Ladakh conquistara el reino. El reino no se esfumó en el siglo XV. Situar bien la fecha nos permite ver el conflicto, el cambio de gobierno y una vida cotidiana que se fue transformando. Una dinastía puede caer mucho antes de que se marche la última familia.",
     "source_sha256": "a3bea8ab4e98b6d4d924c98c6ac92f38335c8323e3a18e931ac161da0d13f801",
     "provider": "MADLAD-400 3B CT2 int8 sentencewise draft, with full editorial rewrite for fixed-tempo narration",
     "mt_input_signature": "350c48b6bd30ab8b93b9e0ce27e57fa037fa4185596f5106be2614b1c3c09cf7",
@@ -92,7 +92,7 @@
     ],
     "editor": "OpenAI editorial rewrite from the locked English master",
     "review_scope": "All source paragraphs and draft sentences reviewed. The paragraph text is the spoken adaptation. Sentence pairs record the original machine draft. Secondary clauses and repeated scene details were condensed. Independent native listening review was not performed.",
-    "numeric_review_note": "The royal power ended around 1630. The earlier fifteenth-century claim is rejected and expressed with a Roman numeral in the script."
+    "numeric_review_note": "The royal power ended around 1630. The earlier fifteenth-century claim is rejected and rendered in the local spoken script."
   },
   {
     "id": 3,
@@ -269,7 +269,7 @@
     "id": 6,
     "section": 2,
     "paragraph": 2,
-    "text": "Guge estaba conectado con otras regiones del Himalaya. Por el oeste del Tíbet circulaban personas, creencias y maneras de pintar. El arte de Tsaparang forma parte de esos intercambios. Imagina a un viajero que se acerca a la ciudad con un animal de carga. Para llegar hasta aquí ha tenido que avanzar por etapas y conocer el terreno. Y aún falta subir las mercancías y llevar las noticias hasta su destino.",
+    "text": "Guge estaba conectado con otras regiones del Himalaya. Por el oeste del Tíbet circulaban personas, ideas religiosas y formas de hacer arte. El arte de Tsaparang forma parte de esos intercambios. Imagina a un viajero que se acerca a la ciudad con un animal de carga. Para llegar hasta aquí ha tenido que avanzar por etapas y conocer el terreno. Y aún falta subir las mercancías y llevar las noticias hasta su destino.",
     "source_sha256": "e9e9e26b527977dc18ff92d763456270a58bf0daad8f5f7a5ec7fd890450c17a",
     "provider": "MADLAD-400 3B CT2 int8 sentencewise draft, with full editorial rewrite for fixed-tempo narration",
     "mt_input_signature": "31fe289be1421084b6a8ddf4e47b5e4e8fdcf70f58c97116e88456288caa4f88",

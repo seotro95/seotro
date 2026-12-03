@@ -1,0 +1,31 @@
+Spanish and French narration editorial review
+
+The 40 paragraphs in each MADLAD draft were reviewed against the locked English master and rewritten for speech in Spain Spanish and France French. Each localized paragraph keeps its original ID, section, paragraph number, and English source SHA-256. The sentence pairs in the JSON record the machine draft. The text field contains the editorial adaptation.
+
+The scripts retain the opening doorway and the question about life across seven landscapes, including what survives after the roads, political rulers, and roofs disappear. The chapter transitions, scene prompts, and limits on what the evidence can establish remain. In both languages, the rewrites condense repeated descriptions of climbs and passages, repeated views of the same surface, and secondary clauses inside imagined scenes. The chapter summaries are also shorter. These are timing edits to the narration, with the key dates, places, objects, processes, and archaeological uncertainties retained.
+
+Chapter   Target (s)   Spanish words   French words
+  1           124           282            282
+  2           124           288            281
+  3           124           287            306
+  4           124           287            287
+  5           124           286            294
+  6           124           299            307
+  7           124           292            302
+  8           124           299            306
+  9           124           279            302
+ 10           126           295            311
+Total       1,242         2,894          2,978
+
+Counts treat whitespace-delimited tokens with letters or digits as words. French apostrophe and hyphen forms count as one word, and standalone punctuation is excluded.
+
+Substantive editorial corrections
+
+- Tsaparang was a political and religious center of Guge, whose royal power ended around 1630 after Ladakh conquered the kingdom. The earlier fifteenth-century disappearance claim is explicitly corrected. The last departure from any particular room remains a separate question.
+- The settlements and art of Guge are put in the context of Himalayan exchanges. The physical description of Zanda uses sediment layers, runoff, channels and erosion, and the cave painting chapters use the material support, damaged plaster, and evidence for dates and patrons.
+- Kailash is sacred in the Hindu, Buddhist, Jain and Bön traditions. The approximately fifty-two-kilometer pilgrimage circuit, the climb prohibition, the lack of a generally recognized documented modern ascent, and the separate headwater areas around Kailash and Manasarovar are retained. The four named river systems do not originate at four outlets on the summit.
+- The ruins near Khyunglung village and Khardong farther upstream remain candidates in the upper Sutlej. The affiliation with Zhangzhung and Bön does not establish a royal palace or a common date for the remains.
+- Yamdrok is described as a closed-basin lake, with precipitation and runoff as inputs and evaporation as a loss. The lake’s color is an observation whose meaning depends on conditions, and secret drain tunnels would require independent evidence. Research differs by study and period on the effects of weather, climate, meltwater and hydropower.
+- Upper Mustang is placed in Nepal, in the Himalayan region above the Kali Gandaki valley. Wooden galleries and stairs are evidence of earlier access at researched sites. The caves vary in access, age and use. At Samdzong, the gold mask, mirrors and bracelets come from burial contexts. Objects and exchange routes do not identify a traveler’s language or beliefs or the identity of the last owner.
+
+The locked profiles are es-ES-AlvaroNeural and fr-FR-HenriNeural, with playback tempo 0.98 and original pitch. These figures are editorial word counts. Actual pacing and the timing of the opening question depend on synthesis. The editorial review did not include independent native listening.
