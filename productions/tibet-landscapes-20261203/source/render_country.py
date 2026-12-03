@@ -62,7 +62,7 @@ def main(lang, edge_workers=None):
  pending=[]
  # Local model instances are used sequentially; Edge has at most two requests.
  if edge:
-  with concurrent.futures.ThreadPoolExecutor(max_workers=edge_workers or (1 if lang=='fi' else 2)) as ex:
+  with concurrent.futures.ThreadPoolExecutor(max_workers=edge_workers or 2) as ex:
    futures={ex.submit(one,r):r['id'] for r in rows}
    for f in concurrent.futures.as_completed(futures):
     try:k,files,words=f.result();raws[k]=(files,words)
