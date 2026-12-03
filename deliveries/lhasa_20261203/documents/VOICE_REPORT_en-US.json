@@ -1,0 +1,17 @@
+{
+  "locale": "en-US",
+  "voice_id": "en-US-AndrewNeural",
+  "base_speed": 0.98,
+  "alignment_speed": 1.0,
+  "pitch_shift": false,
+  "target_seconds": 1352,
+  "decoded_samples_48000": 64896000,
+  "source_commit": "4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043",
+  "mp3_filename": "LHASA_My_Tieng_Anh_22m32s.mp3",
+  "mp3_bytes": 16224812,
+  "mp3_sha256": "0fa455cda22d694c7e235b8b14ffa61472b4e5528f6294e6f6bf27b217851f98",
+  "narration_cues": 173,
+  "provider_text_all_selected_units_match": true,
+  "provider_boundary_mode": "Word or sentence metadata as available; any estimated caption split logged; speech is never cut",
+  "independent_native_listening_review": false
+}

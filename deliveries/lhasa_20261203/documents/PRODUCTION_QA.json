@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "target_seconds": 1352,
+  "main_scenes": 136,
+  "optional_replacements": 4,
+  "prompt_files": 14,
+  "prompts_per_file": 10,
+  "voice_files": 17,
+  "full_mp3_decodes_verified": true,
+  "retention_numeric_checks_pass": true,
+  "independent_native_editorial_listening_review": false,
+  "actual_video_or_thumbnail_rendered": false
+}

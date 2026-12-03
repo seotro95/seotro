@@ -1,0 +1,22 @@
+name: Publish requested Lhasa twenty minute documentary materials
+on:
+  push:
+    branches: [codex/lhasa-22m32s-20261203]
+    paths: ['deliveries/lhasa_20261203/READY.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /deliveries/lhasa_20261203/
+      - name: Verify completed files and publish authorized downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python deliveries/lhasa_20261203/publish_release.py

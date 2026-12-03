@@ -1,0 +1,149 @@
+{
+  "topic": "Lhasa",
+  "duration": 1352,
+  "words": 3419,
+  "english_cues": 173,
+  "cue_duration_range": [
+    3.2636943019999975,
+    9.951145834000044
+  ],
+  "caveat_and_turn_starts": [
+    112,
+    232,
+    352,
+    472,
+    592,
+    712,
+    832,
+    952,
+    1072,
+    1214.6144791666666,
+    1344
+  ],
+  "central_question_before30": 12.553916666666666,
+  "first_concrete_discovery": 19.6759375,
+  "caption_notes": "Sentence/unit boundaries from provider; any estimated internal caption splits are logged in English assembly, no speech cut.",
+  "rehook_anchors": [
+    {
+      "time": 0.0,
+      "section": 1,
+      "text": "A stone hammer rises above a roof. Why would beating stone help keep the rain outside?"
+    },
+    {
+      "time": 63.318083333,
+      "section": 1,
+      "text": "The air still contains about the same proportion of oxygen as air beside the sea. The pressure is lower."
+    },
+    {
+      "time": 120.0,
+      "section": 2,
+      "text": "A pilgrim turns a corner, keeping the Jokhang on the right. The route curves around the temple instead of crossing straight through."
+    },
+    {
+      "time": 181.259864371,
+      "section": 2,
+      "text": "This high valley was not culturally sealed."
+    },
+    {
+      "time": 240.0,
+      "section": 3,
+      "text": "Two names appear in accounts of Lhasa: Rasa and Lhasa. A simple translation can make the entire past seem settled."
+    },
+    {
+      "time": 298.295583333,
+      "section": 3,
+      "text": "From a distance, the Potala seems to rise as a single mass from the rock. White walls spread beneath a red centre."
+    },
+    {
+      "time": 360.0,
+      "section": 4,
+      "text": "A roof presses downward. Before that force reaches the ground, it must pass through a chain of supports."
+    },
+    {
+      "time": 424.160833333,
+      "section": 4,
+      "text": "The lintel and its supports turn an attractive dark rectangle into a working part of the structure."
+    },
+    {
+      "time": 480.0,
+      "section": 5,
+      "text": "A basket tips onto a low roof section. The material does not look like the finished surface we saw at the beginning."
+    },
+    {
+      "time": 543.4120625,
+      "section": 5,
+      "text": "Now watch a drop of rain. It reaches the roof, travels across the surface, and must find a safe route away."
+    },
+    {
+      "time": 600.0,
+      "section": 6,
+      "text": "White slurry runs down a wall, leaving a fresh band across the older surface. The palace's brightness is made again through work."
+    },
+    {
+      "time": 659.923333333,
+      "section": 6,
+      "text": "Look for the line where one application meets another. Annual renewal means that a historic appearance is not necessarily an untouched old surface."
+    },
+    {
+      "time": 720.0,
+      "section": 7,
+      "text": "A doorway opens into a courtyard that a distant palace photograph would never show. Around it, everyday movement connects rooms and stairs."
+    },
+    {
+      "time": 780.154979167,
+      "section": 7,
+      "text": "That is an important change of scale. The skyline tells you where the major monuments stand; a doorway tells you how a person lives."
+    },
+    {
+      "time": 840.0,
+      "section": 8,
+      "text": "One adult monk stands. Another sits facing him. A question ends with a forceful hand gesture, and the exchange continues."
+    },
+    {
+      "time": 900.6335,
+      "section": 8,
+      "text": "A monastery could hold teaching spaces, worship spaces, accommodation, and stores. Its scale involved organisation as well as impressive architecture."
+    },
+    {
+      "time": 960.0,
+      "section": 9,
+      "text": "A path leaves an open patch of sunlight and passes beneath trees. The approach has changed before we reach a doorway."
+    },
+    {
+      "time": 1019.806708333,
+      "section": 9,
+      "text": "Those are dates of international recognition, not dates when the buildings were founded. They belong to a different clock."
+    },
+    {
+      "time": 1080.0,
+      "section": 10,
+      "text": "The hammer falls again. This time the movement no longer looks like a curious detail beside a famous palace."
+    },
+    {
+      "time": 1140.1619375,
+      "section": 10,
+      "text": "The extraordinary city is made from relationships between ordinary physical things and meanings that people continue to give them."
+    },
+    {
+      "time": 1202.133428997,
+      "section": 10,
+      "text": "What knowledge is still practised? Now stop at a closed wooden door. The building has more purposes than the visitor route."
+    },
+    {
+      "time": 1262.237416667,
+      "section": 10,
+      "text": "Someone knows how the mixture feels, how the surface responds, and where a previous repair failed. Preserving the method includes preserving opportunities to learn it."
+    },
+    {
+      "time": 1315.823208333,
+      "section": 10,
+      "text": "At the roof edge, a worker pauses and checks the surface. The next movement follows from what the material needs, not from the height of the palace in a postcard."
+    }
+  ],
+  "internal_evidence_subsection_caveat": {
+    "start": 1214.6144791666666,
+    "end": 1225.1579583333332,
+    "source_unit": 147,
+    "description": "Restricted-access evidence limit closes the source-reading subsection and turns toward repair documentation"
+  }
+}
