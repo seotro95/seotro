@@ -1,0 +1,28 @@
+HƯỚNG DẪN DỰNG — NINE MOUNTAIN STONE SITES — 21:42
+Bản phim chính dùng voice Anh Andrew. Các MP3 khác là bản lồng tiếng riêng, không trộn vào bản Anh. Xóa toàn bộ audio gốc của clip sinh. Không cần nhạc hoặc âm thanh bổ sung để dùng bộ prompt này.
+
+Đích: 1.302 giây. 131 clip sinh, mỗi clip mười giây. Dùng 130 clip đầu đủ mười giây; clip 131 dùng hai giây. Tổng thời lượng nguồn nếu sinh đủ là 1.310 giây. Tệp TIMELINE_131_CANH.csv liên kết cảnh với lời Anh thực tế; ALL_PROMPTS.json có đoạn voice và ID từng đoạn. Mười ba TXT đầu có mười prompt; TXT thứ mười bốn có một prompt.
+
+Mở đầu: giữ một khe đá làm hình trung tâm trong mười giây đầu. Sau đó mở rộng góc nhìn và chuyển về Gunung Padang theo lời voice. Không chèn intro, logo hoạt họa hoặc lời giới thiệu kênh vào đầu. Không tiết lộ cả chuỗi chín cảnh khác nhau trước khi người xem hiểu câu hỏi mở đầu.
+
+Mười phần thời gian danh nghĩa:
+00:00–02:10 Gunung Padang và tuổi vật liệu so với tuổi xây.
+02:10–04:20 Great Zimbabwe: cộng đồng xây dựng được xác lập, chức năng cụ thể còn câu hỏi.
+04:20–06:30 Katskhi: trụ tự nhiên và bài toán tiếp tế.
+06:30–08:40 Kailasa: không gian được lấy khỏi đá.
+08:40–10:50 Lalibela: lối xuống, các kiểu kiến trúc và nước.
+10:50–13:00 Gornaya Shoria: ảnh khối đá cần được kiểm tra bằng bối cảnh.
+13:00–15:10 Nuraghi: vòm xếp nhô và cộng đồng xung quanh.
+15:10–17:20 Mystery Hill: tuổi than, bối cảnh và tuyến nhìn.
+17:20–19:30 Baalbek: phân biệt khối mỏ với khối đã đặt.
+19:30–21:42 Tổng hợp và một câu hỏi cuối về trình tự vận chuyển ở Baalbek.
+
+Nhịp dựng: ưu tiên cắt thẳng khi voice đổi vật thể hoặc câu hỏi. Có thể cắt bên trong clip tại các nhịp ba đến mười giây; tổng chiều dài cảnh trên timeline phải giữ đúng. Không dùng chuyển cảnh kéo dài làm thiếu hình hoặc lệch voice. Nếu dissolve, bù đúng phần chồng lấn bằng trim nguồn; không làm timeline ngắn đi. Chỉ dùng match cut có ý nghĩa: mạch đá sang tiếp xúc giữa các khối, trụ đá tự nhiên sang cột đá chạm, phần rỗng đào đá sang phòng vòm. Tránh zoom giật và hiệu ứng rung phá tính đọc hình.
+
+Hình sinh không phải chứng cứ khảo cổ. Các period trong JSON phân biệt hiện tại, tái hiện lịch sử và minh họa cơ chế. Cảnh tái hiện/mô hình có thể được người dựng gắn nhãn nhỏ “Illustrative reconstruction” hoặc “Conceptual illustration” bằng công cụ dựng; không tạo chữ vào video bằng mô hình. Không dựng hình labo. Không có trẻ em kể cả trong nền, tranh, tượng và phản chiếu. Chọn bề mặt kiến trúc tránh hình tượng thần linh trẻ nhỏ.
+
+Lưu ý địa điểm: không chèn thợ xây cổ vào phần Gornaya Shoria; không chèn người Phoenicia lập Mystery Hill; không vẽ nền văn minh toàn cầu đã mất; không cho đá mỏ Baalbek bay hay di chuyển như sự kiện lịch sử được ghi nhận. Mô hình lực hoặc vận chuyển chỉ dùng để giải thích câu hỏi. Không coi hình do AI tạo là phép khảo sát đo đạc thực.
+
+Phụ đề Anh lấy từ sự kiện lời nói của voice. Tệp KICH_BAN_EN_THEO_NHIP_3_10S.txt là nhịp đọc, không bắt buộc mỗi khối phải là một clip riêng. Khi đổi ngôn ngữ, dùng voice và kịch bản của chính ngôn ngữ đó; các giọng cố định 0,98× căn theo chương, các giọng còn lại căn theo từng đoạn tiếng Anh. Giữ cao độ gốc.
+
+Đầu ra yêu cầu này gồm tài liệu, prompt và audio. MP4 hoàn chỉnh cần clip nguồn được tạo/tập hợp và dựng theo timeline; bộ này chưa tự tạo hay dựng video.

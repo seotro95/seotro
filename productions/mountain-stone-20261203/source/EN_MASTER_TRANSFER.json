@@ -1,0 +1,57 @@
+{
+  "filename": "MOUNTAIN_STONE_My_Tieng_Anh.mp3",
+  "bytes": 20832812,
+  "sha256": "cc4df99c348fe9e9b26238bdaf5e0cf5e819e1ebb288e31842e2789a1e43f1a1",
+  "parts": [
+    {
+      "name": "EN_001.bin",
+      "bytes": 2097152,
+      "sha256": "77027c480d4982404681d966ae2e8535459c1ded2fbff0781bac03f0e1b8bd6c"
+    },
+    {
+      "name": "EN_002.bin",
+      "bytes": 2097152,
+      "sha256": "0ad0100578185c156f5f46d10c47bedd18df62578c5f1a4b09489b47874a3cc4"
+    },
+    {
+      "name": "EN_003.bin",
+      "bytes": 2097152,
+      "sha256": "f451596c8e2d950029488cfebfdd02b971484db732669e2caeee6f20b2d9a810"
+    },
+    {
+      "name": "EN_004.bin",
+      "bytes": 2097152,
+      "sha256": "1c2cbfe505e541a9ceeb7d7acdadbd3f143adea0c2809b0b464d90d98dd27660"
+    },
+    {
+      "name": "EN_005.bin",
+      "bytes": 2097152,
+      "sha256": "1a69efe602f6b927a62205a95528591f89dc08836dd9ec8372cc6a31ec7a130f"
+    },
+    {
+      "name": "EN_006.bin",
+      "bytes": 2097152,
+      "sha256": "0164dd7775cb93d30be4dd2d443a8139a842615c90724071b9a27dba8f6231a9"
+    },
+    {
+      "name": "EN_007.bin",
+      "bytes": 2097152,
+      "sha256": "2e03698d16d1600a06991bfc9cf500b5efda39951a2885c3e6ab7af26421377f"
+    },
+    {
+      "name": "EN_008.bin",
+      "bytes": 2097152,
+      "sha256": "50b5f0810557353c1b15bcf8c950706310a5289b4d8f978e909de85cda46e020"
+    },
+    {
+      "name": "EN_009.bin",
+      "bytes": 2097152,
+      "sha256": "a84957e692cdbdf8d45945ad12121947116c38eaf032f4b8d530292632acba1a"
+    },
+    {
+      "name": "EN_010.bin",
+      "bytes": 1958444,
+      "sha256": "9127f557e6849748ee2abb7479e119e45f3370563e218b408a22f76a93919d0a"
+    }
+  ]
+}
