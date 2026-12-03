@@ -1,0 +1,16 @@
+{
+  "project": "mountain-stone",
+  "target_seconds": 1302,
+  "frames_48000": 62496000,
+  "source_prefix": "productions/mountain-stone-20261203/source/",
+  "branch": "codex/mountain-stone-21m42s-20261203",
+  "release": "mountain-stone-21m42s-20261203",
+  "base_name": "MOUNTAIN_STONE",
+  "voice_count_requested": 17,
+  "prompt_count": 131,
+  "prompt_txt_count": 14,
+  "finnish_requested": "fi-FI-HarriNeural",
+  "finnish_choice_pending": false,
+  "finnish_voice": "fi-FI-HarriNeural",
+  "finnish_probe_passed": 2
+}
