@@ -1,0 +1,36 @@
+TIBET LANDSCAPES — FIXED-TEMPO EDITORIAL REVIEW
+
+Each locale was rewritten across all 40 paragraphs after comparing MASTER_EN.json with the corresponding MADLAD-400 draft. Paragraph IDs, chapter order, and SHA-256 hashes were checked against the 3,228-word English master. Each chapter retains an imagined scene as well as its question or transition.
+
+WORDS PER CHAPTER
+Counts use whitespace-separated words. Written numbers and compounds can take longer to speak than their counts suggest.
+
+Chapter  Target       Finnish        European Portuguese
+01      124 s          182            327
+02      124 s          187            329
+03      124 s          181            325
+04      124 s          185            323
+05      124 s          182            328
+06      124 s          180            329
+07      124 s          184            325
+08      124 s          184            330
+09      124 s          183            326
+10      126 s          184            325
+Total   1242 s         1832           3267
+
+EDITORIAL CHANGES
+
+- Finnish uses short spoken clauses and precise terms such as hallitsijat for rulers, kova kerros for a resistant geological layer, and valuma-alue for a catchment. It reinstates the seven landscapes in the opening and ends the Dungkar and Piyang chapter without the draft's invented continuation uphill.
+- European Portuguese uses local syntax and vocabulary, including quotidiana, registo, grutas, ribeiro, escarpa and quilómetros. It replaces false senses of rulers, a cliff face, a site, and a shot from the air with governantes, parede or escarpa, sítio, and imagem aérea.
+- Both versions retain Guge's conquest by Ladakh around 1630 and distinguish the political end from the last residents' departure. They preserve the sediment and erosion sequence, the limits of dating and attribution, and the need to preserve the murals' physical support.
+- Both distinguish Kailash's separate regional headwaters from four summit outlets and its pilgrimage from a summit ascent. They leave the location of the Zhangzhung capital open, distinguish the two sites and their contexts, and retain Yamdrok's closed-basin evaporation, the limits of colour as evidence, and the separate evidence requirement for hidden tunnels.
+- Both locate Upper Mustang in Nepal and retain the tentative reconstructions of its former access, the varied cave uses, and the named Samdzong finds. They preserve the distinction between an object's origin, its exchange route and its owner.
+
+CONDENSATION FOR FIXED PACE
+
+- Finnish compresses the photographic and spatial comparisons in the climb at Tsaparang, the repeated journeys within the capital, and some of the recap in the final return. It reduces repeated geological imagery and combines the separate images of a chipped mural and lost pictorial continuity. It shortens the reflections linking the pilgrimage, the archaeology of the competing sites, and the first view of Yamdrok. At Mustang and Samdzong it shortens the view of the space outside the doorway and the contrast between isolated and contextualised objects. The scenes and their evidence or caveats remain.
+- European Portuguese makes smaller cuts. It removes some repeated imagery about movement across regional boundaries, trims the description of shifting from distant to close views in the painted caves, and shortens the map and first impressions at Khyunglung and Yamdrok. It compresses the trade and burial descriptions and the closing recap while keeping their examples and restrictions on inference.
+
+VOICE AND REVIEW SCOPE
+
+Text prepared for HarriNeural (fi-FI) and DuarteNeural (pt-PT), both at 0.98× with original pitch. This was a written editorial and metadata review. Timing remains subject to the generated audio. No audio was generated or listened to as part of this pass.

@@ -98,7 +98,7 @@
     "id": 3,
     "section": 1,
     "paragraph": 3,
-    "text": "Imagina que estás al pie de las ruinas. La mirada sube desde los huecos de la ladera hasta los muros de arriba. Para un visitante, toda la colina es una sola estampa. Para quien vivía allí, planteaba preguntas a diario. ¿Por dónde subes el agua? ¿Por dónde llega la comida? ¿Qué paso te lleva a casa antes de que anochezca? Una foto aplana la cuesta. A pie se nota el esfuerzo de ir del río a una habitación.",
+    "text": "Imagina que estás al pie de las ruinas. La mirada sube desde los huecos de la ladera hasta los muros de arriba. Para un visitante, toda la colina es una sola estampa. Para quien vivía allí, planteaba preguntas a diario. ¿Por dónde subes el agua? ¿Por dónde llega la comida? ¿Qué paso te lleva a casa antes de que anochezca? Imagina llegar a una puerta con las manos ocupadas. Una foto aplana la cuesta. A pie se nota el esfuerzo de ir del río a una habitación.",
     "source_sha256": "cbdc1261ac14de61e40ee72fe493f58280cb4e71ad41314c5e4160351355e7ff",
     "provider": "MADLAD-400 3B CT2 int8 sentencewise draft, with full editorial rewrite for fixed-tempo narration",
     "mt_input_signature": "048d00cc0c3f61081cc1e03871e073e7b39a2c28ec50f17ac145d8e6369f231d",
