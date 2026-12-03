@@ -1876,7 +1876,7 @@
     "id": 34,
     "section": 9,
     "paragraph": 2,
-    "text": "Imagine caminar a lo largo de un corte de cantera sin terminar. El material todavía conecta el bloque previsto con su entorno. Antes del transporte, los trabajadores deben separarlo, proporcionar espacio de trabajo y prepararse para que su peso sea soportado en otro lugar. Ahora mueve el punto de vista hacia la plataforma del templo. Entre esos lugares se encuentra una operación que involucra condiciones del suelo, dirección, fuerza y control. Decir que era pesado describe el problema; no explica el método. Decir que era imposible describe nuestra reacción. Ninguna de las declaraciones da la secuencia que las piedras exigen.",
+    "text": "Imagina recorrer un corte de cantera inacabado. La roca todavía une el bloque previsto con su entorno. Antes del transporte hay que separarlo, abrir espacio de trabajo y preparar otro apoyo para su peso. Mira ahora hacia la plataforma del templo. Entre ambos lugares hay un problema de suelo, dirección, fuerza y control. Decir que era pesado describe el problema, no el método. Decir que era imposible expresa nuestra reacción. Ninguna frase explica la secuencia que las piedras exigen.",
     "source_sha256": "84d96ddfb672e86757621749892d41b0d92cc7b9551debc44496bdfac4c70999",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "4053d88bd631102e2af373656874ca412f822d9fcee37af98a2d93a3bdbf8eaf",
@@ -1928,13 +1928,13 @@
     ],
     "review_scope": "Source facts, dates and sentence coverage checked; masonry courses, natural fractures and corbel vault corrected. Paragraph25 rewritten directly. Fixed-tempo condensation follows. No independent native listening review.",
     "omitted_secondary_source_sentences": [],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured chapter9 speech exceeded130s by4.35s at.98. Two paragraphs rewritten concisely, all core mechanisms and caveats retained; tempo and pitch unchanged."
   },
   {
     "id": 35,
     "section": 9,
     "paragraph": 3,
-    "text": "Las posibles ilustraciones de transporte pueden explorar una ruta preparada, tirón controlado, soporte y posicionamiento incremental. Deben seguir siendo propuestas a menos que estén vinculadas a pruebas de la operación real. Imagine un movimiento corto seguido de una inspección, en lugar de un espectacular ascenso al aire libre. El escenario pequeño es más fácil de cuestionar: ¿dónde actúa la fuerza, qué soporta la carga y qué evita el movimiento no deseado? La gente, el equipo, la preparación del terreno y la coordinación tendrían que hacer que el sistema propuesto funcionara en conjunto.",
+    "text": "Una ilustración del transporte puede explorar un camino preparado, tracción controlada, apoyos y ajustes graduales. Seguirá siendo una propuesta hasta relacionarse con pruebas del trabajo real. Imagina un movimiento corto seguido de una inspección, en vez de una gran elevación por el aire. ¿Dónde actúa la fuerza? ¿Qué sostiene la carga y frena movimientos imprevistos? Una línea dibujada no arrastra una piedra. Personas, equipos, preparación del terreno y coordinación tendrían que hacer funcionar el sistema.",
     "source_sha256": "770d8a2766eb70181f3b6682968f6c269a20e7c986586fd3a164338ce0c58b92",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "72262ce69a7a59187a62e2ebbf06238049ce6f471be79435c0fc93d7c00b90cc",
@@ -1978,7 +1978,7 @@
     "omitted_secondary_source_sentences": [
       "A line on a diagram does not pull a stone."
     ],
-    "pacing_edit": "Secondary source sentences condensed for fixed .98 tempo. All40paragraphs retained, core dates, mechanisms and chapter transitions retained. Native timing to be verified."
+    "pacing_edit": "Measured chapter9 speech exceeded130s by4.35s at.98. Two paragraphs rewritten concisely, all core mechanisms and caveats retained; tempo and pitch unchanged."
   },
   {
     "id": 36,
