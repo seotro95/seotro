@@ -1156,7 +1156,7 @@
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "Uma chegada mais específica dá à história uma data. Em 1580, a primeira missão jesuíta chegou a Fatehpur Sikri. Os missionários trouxeram suas próprias esperanças e interpretações, e seus relatórios preservam outra visão da corte imperial. Coloque seus relatos escritos ao lado de crônicas mughals e imagens sobreviventes. Estes são diferentes tipos de testemunhos, produzidos para diferentes públicos. Eles nos permitem perguntar quem estava falando, quem estava ouvindo e quem estava descrevendo a reunião depois. A cidade torna-se mais do que uma coleção de edifícios vermelhos. Torna-se um lugar onde as pessoas tentam explicar umas às outras.",
+    "text": "Em 1580, a primeira missão jesuíta chegou a Fatehpur Sikri. Os missionários trouxeram as suas próprias esperanças e interpretações. Os seus relatos mostram outro olhar sobre a corte. Compare-os com as crónicas mogóis e as imagens preservadas. Quem falava, quem ouvia e quem descreveu depois o encontro? Estas fontes foram produzidas para públicos diferentes. A cidade deixa de ser apenas um conjunto de edifícios vermelhos. Torna-se um lugar onde pessoas de tradições diferentes tentaram compreender-se.",
     "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
@@ -1211,7 +1211,8 @@
       }
     ],
     "omitted_secondary_source_sentences": [],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 23,
@@ -1450,7 +1451,7 @@
     "id": 27,
     "section": 7,
     "paragraph": 3,
-    "text": "Um telhado dá a essas decisões uma consequência material. Os edifícios precisam de atenção mesmo quando o seu ocupante principal está ausente. A água deve ser desviada, as superfícies reparadas e os espaços mantidos utilizáveis. Em uma cena ilustrativa, um trabalhador examina uma abertura de drenagem danificada enquanto um pátio adjacente permanece quieto. O mecanismo é familiar: uma mudança no uso pode alterar a manutenção, o que pode alterar a condição de um edifício. Aplicado a essa cidade, sugere questões a serem investigadas sobre espaços particulares. Não precisamos imaginar uma única noite dramática em que todas as portas estivessem permanentemente fechadas.",
+    "text": "Os edifícios precisam de cuidados mesmo sem o seu principal ocupante. É preciso encaminhar a água, reparar superfícies e manter os espaços utilizáveis. Numa cena ilustrativa, um trabalhador examina uma saída de água danificada junto de um pátio silencioso. Uma mudança de uso pode alterar a manutenção e, com ela, o estado do edifício. É uma relação a investigar em cada espaço. Não exige imaginar uma noite em que todas as portas se fecharam para sempre.",
     "source_sha256": "987549800a5b48491647a2d794ca871a89656354dbc66c3e349ee29e43954856",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "994c75c62d3f942ed07e70fce09ec684ce22e8dc386bd92b5a5df1c68f57426f",
@@ -1496,13 +1497,14 @@
       }
     ],
     "omitted_secondary_source_sentences": [],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 28,
     "section": 7,
     "paragraph": 4,
-    "text": "O movimento em direção a Lahore é apoiado pela sequência histórica. Isso estabelece uma grande mudança política; não fornece uma contagem exata de pessoas para cada bairro ou prova que a água não teve nenhum papel em qualquer decisão. Siga a condição posterior de cada edifício separadamente. Suas descrições não produzem todas a mesma imagem. Para entender essa diferença, devemos fazer uma pergunta enganosamente simples: qual parte de Fatehpur Sikri cada observador estava realmente vendo?",
+    "text": "A sequência histórica confirma a deslocação para Lahore. Foi uma grande mudança política. Não revela a população exata de cada bairro nem prova que a água não influenciou decisão alguma. Examine o percurso de cada edifício. Depois, compare os relatos de quem visitou a cidade após a partida de Akbar. As descrições diferem. Para compreender porquê, pergunte: que parte de Fatehpur Sikri estava cada observador a ver?",
     "source_sha256": "f0a86124dfd8fb13f64673be17fff48fb870d8b528972ac2751e90119340502c",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "bbc78783d4ba05f33887dc613370104ad1fbfcc3ac751b6f14d24ceb83ef2605",
@@ -1545,7 +1547,8 @@
     "omitted_secondary_source_sentences": [
       "Next, listen to people who encountered the city after Akbar's departure."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 29,

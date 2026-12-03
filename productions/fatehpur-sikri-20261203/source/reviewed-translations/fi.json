@@ -362,7 +362,7 @@
     "id": 7,
     "section": 2,
     "paragraph": 3,
-    "text": "Sitten kivi alkoi lisääntyä. 1570-luvun alussa harjanteelle rakennettiin suuria uskonnollisia, asuin- ja hallintorakennuksia. Suuri seurakuntamoskeija valmistui noin vuosina 1571–1572. Voitoista Gujaratissa tuli myös osa kaupungin identiteettiä, mikä heijastuu nimessä Fatehpur, joka tarkoittaa voiton kaupunkia. Kävele rakennuspihan läpi: käsiteltyä hiekkakiveä, karkeita lohkareita, työkaluja, varjoa ja aikuisia siirtämässä materiaaleja. Keisarillinen keskus on ottamassa fyysistä muotoa.",
+    "text": "1570-luvun alussa harjanteelle nousi uskonnollisia, asuin- ja hallintorakennuksia. Suuri moskeija valmistui noin vuosina 1571–1572. Gujaratin voitto kuuluu kaupungin nimeen: Fatehpur tarkoittaa voiton kaupunkia. Kuvittele työmaa, karkeat lohkareet, työkalut ja aikuiset siirtämässä hiekkakiveä. Punainen kivi yhdistää rakennukset, joiden tekijät hyödynsivät eri alueiden rakennusperinteitä. Keisarillinen keskus saa muotonsa.",
     "source_sha256": "2db64148ba468db2c603846e2e5f54403445e8ea5ed5fccd42a7381df6e7f5e8",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "30c90da728653ce6ded1a3062448fa845c6f6f3909515642fcbf7f52ad7f0805",
@@ -418,13 +418,14 @@
     "omitted_secondary_source_sentences": [
       "The red colour ties the buildings together, while the work draws on different regional building traditions."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 8,
     "section": 2,
     "paragraph": 4,
-    "text": "Valtava Buland Darwaza tekee tämän kunnianhimon näkyväksi alhaalta. Leveä portaikko johtaa sen korkealle sisäänkäynnille, joka vetää lähestyvää kävijää ylöspäin. Tiettyjen lisäyksien ajankohta ja tulkinta vaativat huolellista käsittelyä, jotta portista ei tulisi sopivasti ajoitettu ennuste keisarillisen hovin lähtemisestä. Ihmiset voivat kiivetä portaita. Vesi ei voi kiivetä niiden kanssa. Miten vesi toimitetaan järven yläpuolella sijaitsevaan keisarilliseen hoviin?",
+    "text": "Valtava Buland Darwaza tekee kunnianhimon näkyväksi. Leveät portaat vetävät kävijää kohti korkeaa sisäänkäyntiä. Eri rakennusvaiheiden ajoitusta pitää käsitellä varoen: portti ei ennusta hovin lähtöä. Huomaa korkeusero jalkojesi alla. Ihmiset voivat nousta portaita. Vesi ei nouse heidän mukanaan. Miten sitä toimitetaan järven yläpuolella sijaitsevaan keisarilliseen hoviin?",
     "source_sha256": "03318a2d07ca4bd1003e625d9fe6e0ecfcf088ef12341cd8b2591f9cab3576d7",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "26ef09490ea122fbe0196fcec8789b6825c80040f759a62795503f93a8111a72",
@@ -478,7 +479,8 @@
       "Beyond the scale is another requirement: buildings that can actually be used.",
       "What matters here is the change of level beneath your feet."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 9,
@@ -1040,7 +1042,7 @@
     "id": 19,
     "section": 5,
     "paragraph": 3,
-    "text": "Kävele nyt perinteisesti Jodha Baihin yhdistetyn asuinpihan ohitse kohti rakennusta, joka on yleisesti yhdistetty Birbaliin. Niiden tutut nimet auttavat vierailijoita muistamaan reitin. Varsinaiset jäännökset tarjoavat toisenlaisia vihjeitä: veistetyt kannattimet, parvekkeet, sisäänkäynnit, katon muodot ja tilojen väliset suhteet. Kuvittele, että henkilökunta kulkee valvotun oven läpi peitetyn tarjottimen kanssa. Tarjotin tarvitsee kohteen. Tämä pieni matka muistuttaa meitä siitä, että asuinpaikka oli riippuvainen sellaisten ihmisten toistuvista liikkeistä, joiden nimet ovat vähemmän näkyviä kuin keisareiden ja neuvonantajien.",
+    "text": "Kulje perinteisesti Jodha Baihin yhdistetyn asuinpihan ohi kohti Birbaliin liitettyä rakennusta. Tutut nimet auttavat muistamaan reitin. Kivessä on muitakin vihjeitä: veistetyt kannattimet, parvekkeet, ovet ja huoneiden yhteydet. Kuvittele palvelija kulkemassa valvotusta ovesta peitetyn tarjottimen kanssa. Asuinpaikka riippui toistuvista työmatkoista, joiden tekijöiden nimet jäävät keisareita ja neuvonantajia vähemmälle huomiolle.",
     "source_sha256": "98ec6e4ab1b64349de2a75ecff0ee1f941d33dc3f94a8d999604f2cb2128b82f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "b7461788826b53b8a5b71eb40acfcf197ada207d8769c551cccda9ac7f1b43e7",
@@ -1081,7 +1083,8 @@
       }
     ],
     "omitted_secondary_source_sentences": [],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 20,
@@ -1195,7 +1198,7 @@
     "id": 22,
     "section": 6,
     "paragraph": 2,
-    "text": "Vuonna 1580 ensimmäinen jesuiittalähetystö saapui Fatehpur Sikriin. Lähetyssaarnaajat toivat mukanaan omia toiveitaan ja tulkintojaan, ja heidän kertomuksensa säilyttivät toisenlaisen kuvan keisarillisesta hovista. Laita heidän kirjalliset kertomuksensa vierekkäin Moghulien kronikoiden ja säilyneiden kuvien kanssa. Niiden avulla voimme kysyä, kuka puhui, kuka kuunteli ja kuka kuvaili kokousta sen jälkeen. Siitä tulee paikka, jossa ihmiset yrittävät ymmärtää toisiaan.",
+    "text": "Vuonna 1580 ensimmäinen jesuiittalähetystö saapui Fatehpur Sikriin. Lähetyssaarnaajilla oli omat toiveensa ja tulkintansa. Vertaa heidän kirjallisia kertomuksiaan mogulien kronikoihin ja säilyneisiin kuviin. Kuka puhui, kuka kuunteli ja kuka kuvasi tapaamisen jälkikäteen? Eri yleisöille laaditut todistukset avaavat erilaisia näkökulmia hoviin. Kaupunki oli myös paikka, jossa ihmiset yrittivät ymmärtää toisiaan.",
     "source_sha256": "0657c7d3078bd1f59e3a826555ac884158e471971d2c2d4941a0a0010ae96d2f",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "c5bb73233e1d3081f0afa4303f43b5c4aab6822519e903ca243ba4bc6ebe10a4",
@@ -1254,13 +1257,14 @@
       "These are different kinds of testimony, produced for different audiences.",
       "The city becomes more than a collection of red buildings."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 23,
     "section": 6,
     "paragraph": 3,
-    "text": "Seuraa sitten käsikirjoitusta kuvitteelliseen työpajaan. Yksi henkilö lukee, toinen selittää ja toinen kirjoittaa. Vuonna 1582 Akbar tilasi sanskritinkielisen Mahabharatan käännöksen persiaksi. Teos tunnetaan nimellä Razmnama ja se kuului laajempaan kääntämisen ja kuvittamisen kulttuuriin. Säilynyt sivu on konkreettinen esine, joka on tehty työllä, materiaalilla, tulkinnalla ja suojeluksella. Ihmisten piti tehdä valintoja siitä, miten yksi teksti puhuisi toisella kielellä.",
+    "text": "Seuraa käsikirjoitusta kuviteltuun työpajaan. Yksi lukee, toinen selittää, kolmas kirjoittaa. Vuonna 1582 Akbar tilasi sanskritinkielisen Mahabharatan persiankielisen käännöksen. Razmnama kuului laajempaan kääntämisen ja kuvittamisen kulttuuriin. Säilynyt sivu kertoo työstä, materiaaleista, tulkinnasta ja tukijoista. Kahden kirjan asettaminen vierekkäin ei riittänyt. Jonkun piti päättää, miten teksti puhuisi toisella kielellä.",
     "source_sha256": "f9d65b529b0baa176a4358c45fb960c63ec3b3a9b9b350560ddbc6567106af2c",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "36b2baabffc39d80a4f60e810e56390fe0848fd20521339fc57f163a0456a7a1",
@@ -1318,7 +1322,8 @@
       "Its existence shows an organized project crossing a language boundary.",
       "The task was not solved by placing two books beside each other."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 24,
@@ -1962,7 +1967,7 @@
     "id": 35,
     "section": 9,
     "paragraph": 3,
-    "text": "Laitteiden on toimittava, varastointia on hallittava ja jakelu tarvitsee ihmisiä. Jos nämä järjestelyt muuttuvat, kaupungilla voi olla vaikeuksia, vaikka jotkin lähteet olisivat edelleen käytettävissä. Sitä vastoin ongelman olemassaolo ei osoita, että se olisi aiheuttanut keisarin siirtymisen. Ajattele keisarillista hovia ja vesilaitoksia toisiinsa liittyvinä järjestelminä sen sijaan, että ne olisivat kilpailevia vastauksia arvauspelissä. Ihmiset, jotka siirtävät kuormaa mäkeä ylöspäin ja ihmiset, jotka tekevät imperiumipäätöksiä, kuuluvat samaan historialliseen tutkimukseen.",
+    "text": "Laitteiden on toimittava, varastointia on hallittava ja jakelu tarvitsee ihmisiä. Järjestelyjen muuttuessa kaupunki voi kärsiä, vaikka osa lähteistä pysyy käytössä. Ongelman olemassaolo ei kuitenkaan todista sen aiheuttaneen keisarin muuttoa. Hovi ja vesihuolto olivat toisiinsa liittyviä järjestelmiä. Ylämäkeen kuormaa siirtävät työntekijät ja keisarillisia päätöksiä tekevät ihmiset kuuluvat samaan historialliseen tutkimukseen.",
     "source_sha256": "14623b30240edf862c251428bc26d34c7ecdc21cc53dac01ffb01c2786ef413c",
     "provider": "MADLAD-400 3B CT2 int8, sentencewise, numeric and terminology preprocessing",
     "mt_input_signature": "fbe6bbf97142b9552dd859db69a50305f42f4ba0fbcb76b4fbf841a73383d18f",
@@ -2011,7 +2016,8 @@
       "A large water network also creates dependence.",
       "Political priorities and operating pressures can act together."
     ],
-    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review."
+    "review_scope": "Localized condensation for fixed .98 tempo; core dates, argument, scene and caveats retained; court/ruler/architectural terms corrected. No independent native listening review.",
+    "pacing_edit": "Measured native audio at .98; source-based paragraph rewrite to fit chapter without changing tempo or pitch."
   },
   {
     "id": 36,
