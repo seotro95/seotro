@@ -1,0 +1,15 @@
+SHIPWRECKS — 20:42
+
+Gói này gồm kịch bản mới về chín xác tàu, phân tích bài nguồn, nguồn kiểm chứng, phụ đề tiếng Anh, timeline hình và prompt, năm tiêu đề cùng năm prompt thumbnail. File MP3 được giao riêng và trong ZIP voice. Không có video hoặc ảnh thumbnail đã render.
+
+Dựng hình: dùng cảnh chính 001–125. Cảnh 001–124 dùng đủ mười giây. Cảnh 125 tạo mười giây nhưng chỉ lấy giây tám đến mười, để kết thúc ở 20:42. Cảnh 126–130 là lựa chọn thay hình; không nối thêm vào cuối. Mỗi TXT có đúng mười prompt, đánh số liên tục. Trong từng prompt có lệnh im lặng và không có hình trẻ em. Nạp voice ở track riêng, tắt toàn bộ âm thanh clip tạo.
+
+Mỗi prompt kèm lời đọc đang phủ lên đoạn hình, một góc/move máy, bối cảnh và trạng thái minh hoạ. Ưu tiên biển, tàu lịch sử, di tích dưới nước và mô hình ngoài trời. Không có phòng thí nghiệm hoặc cảnh nhà khoa học. Tất cả hình AI là minh hoạ, không phải chứng cứ quay thật. Biên tập viên thêm nhãn PHỤC DỰNG / MÔ HÌNH KHÁI NIỆM, tên tàu, ngày và đối chiếu nguồn đã kiểm tra. Không để mô hình hoặc đồ giả lập bị hiểu là hiện vật gốc.
+
+Giọng: dùng hồ sơ khoá đã lưu. Tiếng Việt Nam Minh, tiếng Anh Andrew, tiếng Pháp Yves theo lựa chọn thay Henri đã xác nhận. Tiếng Nhật/Hàn dùng Supertonic cùng mã nhưng backend ngôn ngữ riêng. Mười bảy bản gồm cả tiếng Hindi theo bảng mới; không có bản H'mông trong tập này. Năm giọng EN/ES/FR/PT/FI giữ tốc độ nền 0,98×, không đổi cao độ và không tự tăng thêm để ép thời lượng. Mười hai giọng còn lại căn từng chương theo mốc tiếng Anh bằng thay đổi tempo giữ cao độ. Khoảng nghỉ được thêm tại chỗ nghỉ tự nhiên; không cắt mất từ để vừa thời gian.
+
+Dịch: bản Việt, Nhật và Hindi được biên soạn theo chương từ mạch tiếng Anh. Các bản khác dùng dịch máy cục bộ từng câu, chỉnh các dữ kiện và thuật ngữ trọng yếu. Phù hợp theo chương không có nghĩa đồng bộ từng từ với từng cảnh mười giây. Hình và phụ đề bám voice tiếng Anh. Các bản dịch chưa được biên tập viên bản ngữ độc lập nghe duyệt toàn bộ; nên nghe duyệt trước khi xuất bản từng kênh.
+
+Công cụ: chạy các backend Python của Melo-Viet-Studio từ mã nguồn GitHub đã khoá commit, trong môi trường Linux; không tuyên bố đã mở giao diện Windows. Đối chiếu mã giọng, thông số và model trong các JSON đi kèm. Không tạo lại model hoặc đổi giọng âm thầm khi dịch vụ lỗi. Giọng online có thể được nhà cung cấp cập nhật; lưu ID và đoạn tham chiếu giúp giữ cùng nhân vật giọng, không bảo đảm tổng hợp tương lai giống từng mẫu âm thanh.
+
+Chứng cứ: tránh suy nguyên nhân, giá trị hoặc tên tàu từ một đồ vật đơn lẻ. Không dùng giá kho báu chưa xác nhận làm kết luận. Không gọi Merchant Royal đã tìm thấy, không dùng mỏ neo như nhận dạng chắc chắn. Không gọi cảnh AI là ảnh tư liệu. Xem NGUON_KIEM_CHUNG.tsv và PHAN_TICH_NGUON_VA_HUONG_KE_MOI.txt để kiểm tra trước xuất bản.

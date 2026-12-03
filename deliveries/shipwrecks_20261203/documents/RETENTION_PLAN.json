@@ -1,0 +1,132 @@
+{
+  "topic": "Nine shipwrecks",
+  "duration": 1242,
+  "words": 3221,
+  "english_cues": 187,
+  "cue_duration_range": [
+    3.2092933669999866,
+    10.0
+  ],
+  "caveat_and_turn_starts": [
+    112,
+    232,
+    352,
+    472,
+    592,
+    712,
+    832,
+    952,
+    1072,
+    1234
+  ],
+  "central_question_before30": 8.16326530612245,
+  "first_concrete_discovery": 32.72389200680272,
+  "rehook_anchors": [
+    {
+      "time": 0.0,
+      "section": 1,
+      "text": "A bronze bell lies in the sand. Why could its lettering matter more than a chest of gold? Across nine wrecks, we will follow one question."
+    },
+    {
+      "time": 58.49075,
+      "section": 1,
+      "text": "by Samuel Bellamy and turned into a pirate ship."
+    },
+    {
+      "time": 120.0,
+      "section": 2,
+      "text": "A silver bar is heavy enough to make its value feel obvious. Turn it over. The marks are the more interesting part."
+    },
+    {
+      "time": 178.503833333,
+      "section": 2,
+      "text": "Centuries later, those two kinds of evidence met again."
+    },
+    {
+      "time": 240.0,
+      "section": 3,
+      "text": "A small underwater vehicle passes above the bottom. Its camera sees the same patch of seabed from one measured position after another."
+    },
+    {
+      "time": 295.559479167,
+      "section": 3,
+      "text": "Its location becomes part of the record, alongside the seabed and nearby objects. Those connections matter because moving something changes the site."
+    },
+    {
+      "time": 360.0,
+      "section": 4,
+      "text": "A ceramic bowl carries a date from the ninth century. Around it are thousands of other vessels."
+    },
+    {
+      "time": 424.126752551,
+      "section": 4,
+      "text": "The engineering belongs to a wider Indian Ocean world."
+    },
+    {
+      "time": 480.0,
+      "section": 5,
+      "text": "A copper ingot appears in a coastal mining area in Namibia. Nearby are ship timbers and more cargo."
+    },
+    {
+      "time": 539.306145833,
+      "section": 5,
+      "text": "Their value as evidence goes beyond the quantity of metal. A mark can connect an apparently remote coastline to merchants, finance, mining, and transport far away."
+    },
+    {
+      "time": 600.0,
+      "section": 6,
+      "text": "The next object is a corroded fragment with teeth. Not an animal's teeth. Gear teeth, cut to engage another wheel."
+    },
+    {
+      "time": 660.927937075,
+      "section": 6,
+      "text": "The model shows movement. The fragment shows the constraint."
+    },
+    {
+      "time": 720.0,
+      "section": 7,
+      "text": "An underwater robot approaches a gold bar far below the surface. Lights reveal stamped measurements."
+    },
+    {
+      "time": 782.505539541,
+      "section": 7,
+      "text": "The bar beneath the lights offers its own practical history."
+    },
+    {
+      "time": 840.0,
+      "section": 8,
+      "text": "An auction catalogue lies open beside a photograph of a porcelain vessel. The object has survived the sea."
+    },
+    {
+      "time": 897.61625,
+      "section": 8,
+      "text": "The shared voyage is divided into entries, estimates, and purchases. A catalogue creates a record of the sale, sometimes a very useful one."
+    },
+    {
+      "time": 960.0,
+      "section": 9,
+      "text": "An anchor comes out of the water, and a famous lost treasure immediately enters the conversation. The temptation is powerful."
+    },
+    {
+      "time": 1022.146958333,
+      "section": 9,
+      "text": "Beside it is a drawing of the anchor. What would connect them? Not a dramatic soundtrack. Not the size of the promised fortune."
+    },
+    {
+      "time": 1080.0,
+      "section": 10,
+      "text": "Return to the bronze bell. Its surface is worn, its setting has changed, and the ship which carried it no longer floats."
+    },
+    {
+      "time": 1142.449784864,
+      "section": 10,
+      "text": "The San José survey records objects in relation to the seabed. A Belitung bowl carries a date inside an ocean trading network."
+    },
+    {
+      "time": 1200.447270833,
+      "section": 10,
+      "text": "Future investigators may ask something the first search team never considered. A careful record gives them a place to begin."
+    }
+  ],
+  "caption_notes": "Provider sentence/unit boundaries; three estimated caption splits logged, speech never cut."
+}

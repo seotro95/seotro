@@ -1,0 +1,274 @@
+[
+  {
+    "locale": "en-US",
+    "voice_id": "en-US-AndrewNeural",
+    "engine": "edge",
+    "backend_language": "en-US",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_My_Tieng_Anh_20m42s.mp3",
+    "reference_full_audio_sha256": "74e7544b936c5f404c0a294491735b2a21b0560bea2d5ea280376769829e6bcb",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/en-US.mp3",
+    "reference_excerpt_sha256": "2fe76591a9d4e6d27ab164eb5c59abae643b90344626035e23184f71603612bf",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "vi-VN",
+    "voice_id": "vi-VN-NamMinhNeural",
+    "engine": "edge",
+    "backend_language": "vi-VN",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Viet_Nam_Nam_Minh_20m42s.mp3",
+    "reference_full_audio_sha256": "db5d9699863a1e557edf180140d9897f05c3e07e4af8010243a0f4f4ff6652c6",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/vi-VN.mp3",
+    "reference_excerpt_sha256": "483c9c5776154acc5da3d78f5331415acaca4b088410ac0de548c3873c0c9693",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "es-ES",
+    "voice_id": "es-ES-AlvaroNeural",
+    "engine": "edge",
+    "backend_language": "es-ES",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Tay_Ban_Nha_20m42s.mp3",
+    "reference_full_audio_sha256": "48bee545ecc6bb3cd2d9aef5940e141b37b1fe22fb03fa32c3f26fcb1cad69cd",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/es-ES.mp3",
+    "reference_excerpt_sha256": "61423d9886bcb807982f2d93d6841497a55c2a95839cf229ad96e0b8f4c8e87c",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fr-FR",
+    "voice_id": "fr-FR-YvesNeural",
+    "engine": "edge",
+    "backend_language": "fr-FR",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Phap_Yves_20m42s.mp3",
+    "reference_full_audio_sha256": "11f6fbd15b9dcb3fb27f95add27352c99ea29fedb179dc69e4c6fb41dfc11f8a",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/fr-FR.mp3",
+    "reference_excerpt_sha256": "4d4fd8fb10719805905feefe3f0c6b5311dada3f145889918d261c233eaed646",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ja-JP",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "JP",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Nhat_Ban_20m42s.mp3",
+    "reference_full_audio_sha256": "8337382bc2346e7e99559072a0a634a7effeadf6340424d86929b7d2d62b5a72",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/ja-JP.mp3",
+    "reference_excerpt_sha256": "e63e14e07d3ea112d8213bd1004e49e81fb953c45dca40e988bfc42f051722ea",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ko-KR",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "KR",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Han_Quoc_20m42s.mp3",
+    "reference_full_audio_sha256": "7646e1a05f64ac0c2771a3c2ead07012e2494c511cc1d6236e7b3efad800905a",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/ko-KR.mp3",
+    "reference_excerpt_sha256": "8bb1437b3f570abef00c4e86174662c1c7cb10fe7be6898fceae972f0e51c460",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "de-DE",
+    "voice_id": "piper:de_DE-thorsten-medium:0",
+    "engine": "piper",
+    "backend_language": "DE",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Duc_20m42s.mp3",
+    "reference_full_audio_sha256": "4d732a5c87cc02be7ce6a465c5899f5a820eb0105a010f95aa3381d4374761c8",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/de-DE.mp3",
+    "reference_excerpt_sha256": "ad1288500caa57af9af270a4584479747b9902a52c13afd9cf4ce44351eb1886",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "it-IT",
+    "voice_id": "piper:it_IT-riccardo-x_low:0",
+    "engine": "piper",
+    "backend_language": "IT",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Y_20m42s.mp3",
+    "reference_full_audio_sha256": "3c97303f0c5a80d37ed285ed374f65a5963203f0b7db61c4eb280d1a74078faf",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/it-IT.mp3",
+    "reference_excerpt_sha256": "f86136c1038915d0c17db28b51383b83392c4daa7d37172c59b1a09405399d39",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pt-PT",
+    "voice_id": "pt-PT-DuarteNeural",
+    "engine": "edge",
+    "backend_language": "pt-PT",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Bo_Dao_Nha_20m42s.mp3",
+    "reference_full_audio_sha256": "e718b458792c365db425c3b1137a6cf800b1de14fbcc2d840d26f84bb21fb588",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/pt-PT.mp3",
+    "reference_excerpt_sha256": "22948cd0dcf2221979e50deb56a794e0c83690f9fa5c04b607c7e00933c20de1",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nl-NL",
+    "voice_id": "piper:nl_NL-pim-medium:0",
+    "engine": "piper",
+    "backend_language": "NL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Ha_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "fe10b4c86395d11275831646fae54b4379774b2c877cef36b11c67a587e70e81",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/nl-NL.mp3",
+    "reference_excerpt_sha256": "eb0ff67c0b225d167444741219ddc9bba42bd5cef2d61258c3d691d877caf382",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pl-PL",
+    "voice_id": "piper:pl_PL-mc_speech-medium:0",
+    "engine": "piper",
+    "backend_language": "PL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Ba_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "2bb5e1c294ef165f53c80dbd923ba006ff17c0f815734540c51b741a282a0ec4",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/pl-PL.mp3",
+    "reference_excerpt_sha256": "366c2e7509eabc3c6bc55cefa28f64cd0f906668dfb4768099b16d25f5676779",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "sv-SE",
+    "voice_id": "piper:sv_SE-nst-medium:0",
+    "engine": "piper",
+    "backend_language": "SV",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Thuy_Dien_20m42s.mp3",
+    "reference_full_audio_sha256": "03baab8f04eeea74cb5357ac307139e75f7d17a6b80ba68a2d106a6c428ffde3",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/sv-SE.mp3",
+    "reference_excerpt_sha256": "a14f9710129d4665f9d6056cb74501cab4308787fdad85019d3efc61a066de03",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "da-DK",
+    "voice_id": "piper:da_DK-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "DA",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Dan_Mach_20m42s.mp3",
+    "reference_full_audio_sha256": "21feb8f0142046858a413092c7e69dc0c89c1a5b3c2848a5845866c1cd2a509c",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/da-DK.mp3",
+    "reference_excerpt_sha256": "755f141de1abbf97b02af5078d9479b9414a0362a45b0df177fde958af2f7dac",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fi-FI",
+    "voice_id": "fi-FI-HarriNeural",
+    "engine": "edge",
+    "backend_language": "fi-FI",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Phan_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "116ccf029b3ddbef0825800b217a000ec0d859c36df7a58f3aabc4160c65c68b",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/fi-FI.mp3",
+    "reference_excerpt_sha256": "6b0ed543aaf3d60d2c38101a16db664f7bd73b51c58f39b3e23e57b9edb15d56",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nb-NO",
+    "voice_id": "piper:no_NO-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "NO",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Na_Uy_20m42s.mp3",
+    "reference_full_audio_sha256": "0f2b3fcf68ab6bdca5a3e288eea0f72529caf13dafd957152c663fdcc9052a80",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/nb-NO.mp3",
+    "reference_excerpt_sha256": "8fcaeedbd2800d2db9c53a2cde5a8eff82b9b94c15e094fe08f3c330ae0eee02",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "cs-CZ",
+    "voice_id": "piper:cs_CZ-jirka-medium:0",
+    "engine": "piper",
+    "backend_language": "CS",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_Sec_20m42s.mp3",
+    "reference_full_audio_sha256": "06dc947f458d2e3210b356d9f004e7047c63960cd6434ea8cbaf945e25cb4b51",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/cs-CZ.mp3",
+    "reference_excerpt_sha256": "09a6842b822559de0c5d7346777aba46b62a41e8b655ed9e2cfc2cfe651c287b",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "hi-IN",
+    "voice_id": "piper:hi_IN-rohan-medium:0",
+    "engine": "piper",
+    "backend_language": "HI",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/shipwrecks-20m42s-20261203/SHIPWRECKS_An_Do_20m42s.mp3",
+    "reference_full_audio_sha256": "c12dca611eb3cb7b89fde5f14ab785d4fd0fa04cc234407faddef31842099d1a",
+    "reference_excerpt_local": "/workspace/series_current/SHIPWRECKS_REFERENCE_15S/hi-IN.mp3",
+    "reference_excerpt_sha256": "1d2fb472c0b04e75a05bdb42ab47e3cf9e9668928758bd17ba5a089597ce74c3",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  }
+]

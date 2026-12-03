@@ -1,0 +1,26 @@
+{
+  "checked_selected_translation_units": 1419,
+  "unexpected_numeric_tokens": [],
+  "explicit_critical_fact_terminology_postedits": {
+    "fi-FI": 20,
+    "ko-KR": 39,
+    "de-DE": 11,
+    "es-ES": 9,
+    "fr-FR": 8,
+    "pt-PT": 8,
+    "it-IT": 11,
+    "nl-NL": 13,
+    "pl-PL": 17,
+    "sv-SE": 17,
+    "da-DK": 20,
+    "nb-NO": 19,
+    "cs-CZ": 20
+  },
+  "authored_chapter_adaptations": [
+    "vi-VN",
+    "ja-JP",
+    "hi-IN"
+  ],
+  "independent_native_listening_review": false,
+  "note": "Numeric-token comparison is a limited safeguard, not a claim of complete semantic or pronunciation verification. Written-out numbers and equivalent local units reviewed in context."
+}
