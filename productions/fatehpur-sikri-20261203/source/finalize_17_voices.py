@@ -20,8 +20,11 @@ for p in profile['profiles']:
  else:
   q=json.loads(download('QA_'+l+'.json').read_text());assert q['status']=='passed' and q['voice_id']==p['voice_id'] and q['sha256']==digest and q['pitch_shift_applied'] is False
   assert q['frames_at_48000']==65376000 and q['target_seconds']==1362
+  assert q['language']==l and q['backend_language']==p['backend_language']
   assert q['fixed_tempo']==p['fixed_tempo'];assert len(q['paragraphs'])==40 and all(.55<=r['tempo']<=1.65 for r in q['paragraphs'])
   if p['fixed_tempo']:assert all(r['tempo']==.98 for r in q['paragraphs'])
+  assert abs(q['paragraphs'][0]['start'])<1/48000 and abs(q['paragraphs'][-1]['end']-1362)<1/48000
+  assert all(abs(a['end']-b['start'])<1/48000 for a,b in zip(q['paragraphs'],q['paragraphs'][1:]))
   current=json.loads((R/'reviewed-translations'/f'{l}.json').read_text());assert len(current)==40
   for row,plan in zip(current,q['paragraphs']):
    assert row['id']==plan['id'] and hashlib.sha256(row['text'].encode()).hexdigest()==plan['translated_text_sha256'],('Published voice is stale',l,row['id'])
