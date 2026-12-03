@@ -21,7 +21,7 @@ async def download(text,voice,output):
    if item['type']=='audio':f.write(item['data'])
    elif item['type'] in ['WordBoundary','SentenceBoundary']:words.append(item)
  if not words or not Path(output).stat().st_size:raise RuntimeError('No complete audio returned')
- if voice.startswith('en-') and norm(''.join(x['text'] for x in words))!=norm(text):raise RuntimeError('English word metadata differs from script')
+ if norm(''.join(x['text'] for x in words))!=norm(text):raise RuntimeError('Provider metadata differs from complete requested text')
  Path(output).with_suffix('.words.json').write_text(json.dumps(words,ensure_ascii=False))
 
 def render(text,voice,path,locale,attempts=4):
@@ -29,7 +29,9 @@ def render(text,voice,path,locale,attempts=4):
  sig=hashlib.sha256((text+'\0'+voice+'\0native-rate0-pitch0'+('\0sentence-boundary-v1' if voice=='fi-FI-HarriNeural' else '')).encode()).hexdigest();mp=path.with_suffix('.request.json')
  if path.exists() and mp.exists():
   m=json.loads(mp.read_text())
-  if m['signature']==sig and m['sha256']==hashlib.sha256(path.read_bytes()).hexdigest():return m
+  if m['signature']==sig and m['sha256']==hashlib.sha256(path.read_bytes()).hexdigest():
+   metadata=path.with_suffix('.edge.words.json')
+   if metadata.exists() and norm(''.join(x['text'] for x in json.loads(metadata.read_text())))==norm(text):return m
  # Henri remains accepted by the synthesis service even when omitted from the current discovery list.
  # The exact requested ID was successfully probed; never substitute Yves or another voice.
  if voice=='fr-FR-HenriNeural':

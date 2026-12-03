@@ -1,0 +1,20 @@
+name: Publish Tibet landscapes Vietnamese master
+on:
+  push:
+    branches: [codex/tibet-landscapes-20m42s-20261203]
+    paths: [.github/workflows/tibet-landscapes-20261203-publish-vi.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install imageio-ffmpeg==0.6.0
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u productions/tibet-landscapes-20261203/source/publish_country.py vi --transfer
