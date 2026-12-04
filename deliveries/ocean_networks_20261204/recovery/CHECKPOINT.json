@@ -35,13 +35,13 @@
     },
     "es-ES": {
       "path": "voices/OCEAN_Tay_Ban_Nha_20m42s.mp3",
-      "blob_sha": "c9bc06919aa64c7cc194082b433b4489a64612d4",
-      "sha256": "278fff7fe4f9705392d271d3413c1d5de5e209b5cb80d26c37569bb0e661bebe",
+      "blob_sha": "73de51bcf22bee6db753966c20e6ff0c0da533bb",
+      "sha256": "4f5917fd38f214b8d98ec2911dd6588a41e4a597711a03ec302b3ec5c35bfe81",
       "bytes": 14904620,
       "voice_id": "es-ES-AlvaroNeural",
-      "script_sha256": "654c24fb5187f68e839dcf294c526e5648c2774f0bf411243d8ff15ce98289f9",
-      "report_blob_sha": "17b5792272bef45cc6d25ded4b3ba7ebe83dd1cb",
-      "input_blob_sha": "16e985475cafbba3c2976a5bdf270d08aa8d751c"
+      "script_sha256": "fa2405e84297afedad16c7f0acb9abc4c63e5a5db8cf5d50f96babd343c176c7",
+      "report_blob_sha": "bd2731cb5a90258881f75e0248811187c9b9709b",
+      "input_blob_sha": "2482e66b24ee36bd1d66aef8ff273ea4a364ea82"
     },
     "fr-FR": {
       "path": "voices/OCEAN_Phap_Yves_20m42s.mp3",
