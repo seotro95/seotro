@@ -32,6 +32,16 @@
       "script_sha256": "67b33e39c3b8a75626cfd661e4d212aa417ec2cbdd1c4c370bbc57d63f24c952",
       "report_blob_sha": "e394b570514fd285cd09e3bc044558958cf41040",
       "input_blob_sha": "f3a9f300ffce204a47709e8f3ff8bea96a122546"
+    },
+    "es-ES": {
+      "path": "voices/OCEAN_Tay_Ban_Nha_20m42s.mp3",
+      "blob_sha": "c9bc06919aa64c7cc194082b433b4489a64612d4",
+      "sha256": "278fff7fe4f9705392d271d3413c1d5de5e209b5cb80d26c37569bb0e661bebe",
+      "bytes": 14904620,
+      "voice_id": "es-ES-AlvaroNeural",
+      "script_sha256": "654c24fb5187f68e839dcf294c526e5648c2774f0bf411243d8ff15ce98289f9",
+      "report_blob_sha": "17b5792272bef45cc6d25ded4b3ba7ebe83dd1cb",
+      "input_blob_sha": "16e985475cafbba3c2976a5bdf270d08aa8d751c"
     }
   }
 }
