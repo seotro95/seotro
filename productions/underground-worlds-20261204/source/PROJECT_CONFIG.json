@@ -1,0 +1,29 @@
+{
+  "project": "underground-worlds",
+  "target_seconds": 1422,
+  "frames_48000": 68256000,
+  "source_prefix": "productions/underground-worlds-20261204/source/",
+  "branch": "codex/underground-worlds-23m42s-20261204",
+  "release": "underground-worlds-23m42s-20261204",
+  "base_name": "UNDERGROUND_WORLDS",
+  "voice_count_requested": 17,
+  "prompt_count": 143,
+  "prompt_txt_count": 15,
+  "finnish_voice": "fi-FI-HarriNeural",
+  "finnish_requested": "fi-FI-HarriNeural",
+  "finnish_choice_pending": false,
+  "chapter_seconds": [
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    142,
+    144
+  ],
+  "hook_question_ordinal": 1,
+  "central_question_ordinal": 2
+}
