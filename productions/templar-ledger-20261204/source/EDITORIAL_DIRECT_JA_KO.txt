@@ -1,0 +1,14 @@
+Japanese and Korean editorial review
+
+Both scripts were translated directly from the same frozen English master and reviewed paragraph by paragraph for factual scope, chronology, speech flow, and local terminology. The review preserves the imagined scenes as illustrations, differentiates a royal order from a payment instruction, and checks that the original questions and qualifications carry through.
+
+The review checked the September and October 1307 dates, the early 1308 English inventories, the scope and Iberian exceptions of the 1312 property settlement, and the distinction between ecclesiastical absolution and the suppression of the order. It also checked the 1319 foundation of the Order of Christ and its initial base at Castro Marim, the 1446 foundation of Rosslyn Chapel, and Nogaret's death in 1313 before Molay's execution in March 1314.
+
+The script distinguishes Jean de Châlons's encounter with Gérard de Villiers from his hearsay about eighteen galleys. It preserves the absence of a named port, a destination, or proof that treasure was loaded onto those ships. The claim concerning Hugues de Châlons and Hugues de Pairaud remains separate.
+
+Order names, titles, and personal and place names use Japanese and Korean forms. Checks confirmed 40 unique paragraphs per file, matching source order and identifiers, an exact SHA-256 match to every English paragraph, and retention of each English question. Native-speaker audio listening was not performed as part of this text editorial review.
+
+SHA-256
+MASTER_EN.json  e1ab5ebefccd7b012b75c808a7a993e07647309575a16824c92563deb6775743
+translations/ja.json  61957f2f9cbda5532b5d2ba4aac4950da730b2ad973565ec8f063d61e773ad2b
+translations/ko.json  d9ea98ef1650f1052e9f1364dfa22a379b282477398dd632987c41938d486f69
