@@ -23,6 +23,16 @@
     "vi-VN"
   ],
   "voices": {
+    "da-DK": {
+      "path": "voices/OCEAN_Dan_Mach_20m42s.mp3",
+      "blob_sha": "9520b0c152108dec37d9b11ac41417807ed2998c",
+      "sha256": "0aac4934bd8976d0aff8893a7b977dbb003980e242a727adbc90121c01ff4b6a",
+      "bytes": 14904620,
+      "voice_id": "piper:da_DK-talesyntese-medium:0",
+      "script_sha256": "ee44565deab5c7e4e5f73a7dda58bc58ac306fb85fd68e81d7dc48a2646ee3e6",
+      "report_blob_sha": "807a08e6cbaf6ad2c1436ebf2e2516e68c781452",
+      "input_blob_sha": "b25408a0585ef561ffb8af0ae8711e2f6be62a45"
+    },
     "de-DE": {
       "path": "voices/OCEAN_Duc_20m42s.mp3",
       "blob_sha": "f6b368bab0f165f1803f6e634825db9d5ff0f274",
