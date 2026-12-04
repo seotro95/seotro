@@ -5,17 +5,17 @@ The 40 paragraphs in each MADLAD draft were reviewed against the locked English 
 The scripts retain the opening doorway and the question about life across seven landscapes, including what survives after the roads, political rulers, and roofs disappear. The chapter transitions, scene prompts, and limits on what the evidence can establish remain. In both languages, the rewrites condense repeated descriptions of climbs and passages, repeated views of the same surface, and secondary clauses inside imagined scenes. The chapter summaries are also shorter. These are timing edits to the narration, with the key dates, places, objects, processes, and archaeological uncertainties retained.
 
 Chapter   Target (s)   Spanish words   French words
-  1           124           282            282
-  2           124           288            281
-  3           124           287            306
-  4           124           287            287
+  1           124           291            316
+  2           124           288            321
+  3           124           287            317
+  4           124           287            323
   5           124           286            294
-  6           124           299            307
+  6           124           299            330
   7           124           292            302
   8           124           299            306
   9           124           279            302
  10           126           295            311
-Total       1,242         2,894          2,978
+Total       1,242         2,903          3,122
 
 Counts treat whitespace-delimited tokens with letters or digits as words. French apostrophe and hyphen forms count as one word, and standalone punctuation is excluded.
 
@@ -31,3 +31,16 @@ Substantive editorial corrections
 The locked profiles are es-ES-AlvaroNeural and fr-FR-HenriNeural, with playback tempo 0.98 and original pitch. These figures are editorial word counts. Actual pacing and the timing of the opening question depend on synthesis. The editorial review did not include independent native listening.
 
 Ajuste tras medir audio ES: el primer intento dejó17,80225segundos de pausa en el capítulo uno. Se restituye en el párrafo3 la escena inglesa de llegar al umbral con las manos ocupadas. Se vuelven a sintetizar los párrafos2,3,6; velocidad0,98× y tono original.
+
+French pacing revision after the first fixed-tempo render
+
+The first render left the following chapter time to be filled by paragraph pauses. Chapters 1, 2, 3, 4 and 6 exceeded the allowed total of 16 seconds of added pauses per chapter. Each received one paragraph with details restored from the English master.
+
+Chapter   Initial gap (s)   Paragraph   Words added   Source details restored
+  1           21.990           3            34        The effort of each trip and the climb ahead after arriving at a door with full hands.
+  2           23.582           7            40        Shelter from the exposed hillside, repeated and dependent trips, and a backward glance at the path.
+  3           16.186          10            11        Water’s role in both the accumulation and exposure of sediment layers.
+  4           22.210          15            36        Untouched flaking paint, the difference between remembering and conserving a picture, and the break between an intact line and missing plaster.
+  6           18.170          23            23        A reverse view of the wall and how its relation to the ground reads from that angle.
+
+The French opening paragraph and all five chapters that passed the first timing check are identical to the first editorial version. Henri remains at tempo 0.98 with original pitch. The second synthesis will establish the revised chapter pauses.
