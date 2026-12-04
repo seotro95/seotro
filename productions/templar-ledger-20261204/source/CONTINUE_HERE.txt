@@ -1,3 +1,5 @@
-IN PROGRESS: Templar Ledger22:12,1332seconds,17voiceprofile. ENGLISHFROZEN3442words40paras10chapters133x9+135. ENmastercomplete63936000mono48kframesat.98originalpitch.134silent10secclips14TXTlast4lastclipuse2sec. Nochildren/noLabs.
-TranslationsDIRECTfromEnglishviaassignedmodels; noautomaticMADLADjobs. Freezeeachlanguagebeforevoice; doNOTpolishafterREADYwithoutnotifyingrootandrereadchangedparas. All40sourceSHAchecks. Exact5stars.98;other12ENparagraphaligned. FinnishHarriNeuralnotPiper. PipelinevalidgenericfromTibet; preserveoldermasterfiles.
-Branchcodex/templar-ledger-22m12s-20261204, release templar-ledger-22m12s-20261204. Rootowner seotro95/seotro. Finalizerall17fullMP3decodes/scriptsha/voiceIDs/uniqueaudios/CRC beforecomplete.
+Hồ sơ Hiệp sĩ Dòng Đền — 17 verified voices, each 22:12 and 63936000 mono frames at 48 kHz.
+Published MP3 and script hashes were checked against each current narration paragraph. English Andrew, Vietnamese Nam Minh and Finnish Harri Neural use the locked voice IDs. The five starred voices use 0.98× tempo and original pitch.
+The production documents contain 134 silent ten-second scene prompts in 14 TXT files, with the closing shot using 2 seconds of the final source clip.
+Release https://github.com/seotro95/seotro/releases/tag/templar-ledger-22m12s-20261204
+Pinned voice backend 4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043
