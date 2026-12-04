@@ -1,4 +1,5 @@
-IN PROGRESS: Tibet Landscapes, 20:42 (1242 seconds), 17 voices. English master rendered at original-pitch0.98 and verified59616000mono48kframes. Do not regenerate validEnglish. MASTER_EN40paragraphs10chapters[first9=124,last126]. Draft3228words. 125silent10secondsourceclip prompts13TXT(last5), lastclipuse2seconds. Nochildren/noLabs. Sceneplan84presentday25historical16mechanism.
-Source transcript Tibet seven secrets useruploaded; originalrework separates Gugeconquest1630, Zandageology, DungkarPiyangart, Kailashkora/headwaters,Khyunglungcandidatecapital,Yamdrokwaterbalance,MustangNepal.
-Branchcodex/tibet-landscapes-20m42s-20261203; release tibet-landscapes-20m42s-20261203. Same17voiceIDs as previous mountain-stone; five stars .98(no pitchshift), twelve paragraphaligned. Finnishexactfi-FI-HarriNeural. VietnameseNamMinh. HindiRohan17th.
-Luna sourceaudit/Vietnamese;Sol research,pipeline,scenes,JapaneseKorean;root synthesisreviewandpublication. MT remaininglanguagesMADLADdrafts neededitorialreviewbeforevoice. Finalizerrequiresall17reports/scripthashes andfullsampledecode beforecomplete. NoMP4generatedor edited.
+Bảy cảnh quan Tây Tạng và Himalaya — 17 verified voices, each 20:42 and 59616000 mono frames at 48 kHz.
+Published MP3 and script hashes were checked against each current narration paragraph. English Andrew, Vietnamese Nam Minh and Finnish Harri Neural use the locked voice IDs. The five starred voices use 0.98× tempo and original pitch.
+The production documents contain 125 silent ten-second scene prompts in 13 TXT files, with the closing shot cut to fit the 1242-second timeline.
+Release https://github.com/seotro95/seotro/releases/tag/tibet-landscapes-20m42s-20261203
+Pinned voice backend 4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043
