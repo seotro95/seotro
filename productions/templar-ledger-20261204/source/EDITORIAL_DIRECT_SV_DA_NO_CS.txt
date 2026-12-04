@@ -1,0 +1,28 @@
+Direct English translation and editorial review
+
+Swedish, Danish, Norwegian Bokmål, and Czech
+
+Source master SHA-256
+e1ab5ebefccd7b012b75c808a7a993e07647309575a16824c92563deb6775743
+English master   40 paragraphs   3442 whitespace-delimited words
+
+Frozen narrative files
+
+translations/sv.json   Swedish   40 paragraphs   3478 words
+File SHA-256  2c38e3ea0bdd62b2ae9380a8bcc3851d998217f881e96e5faaf8814b457f4ed2
+translations/da.json   Danish   40 paragraphs   3673 words
+File SHA-256  0a2dab7f6a3d0beec1b2350a94fbb6bf12aa52210d60310b2c5d4d988f9f16d8
+translations/no.json   Norwegian Bokmål   40 paragraphs   3658 words
+File SHA-256  4372a939067abf182cfee62b0e8d575031d582d97e20f9b252aa1ea29ed39db7
+translations/cs.json   Czech   40 paragraphs   3204 words
+File SHA-256  1e1870fa1f04000b6bd87f19a9b3a03cff4b0d6b02e25ca25c3969561f6f25bd
+
+Review scope
+
+Translated directly from the same 40 English paragraphs. Reviewed each local paragraph against the source for narrative order, scene status, qualifications, historical claims, and questions. Used natural phrasing for spoken documentary narration while preserving the source detail and paragraph boundaries.
+
+Distinguished royal orders from payment instructions, estate holdings from kingdoms, and accounting entries from archival documents. Used each language’s name for the Hospitaller religious military order.
+
+Checked the September and October 1307 sequence, the English inventories in 1308, and the papal property settlement and Iberian exceptions in 1312. Preserved the initial base of Portugal’s Order of Christ at Castro Marim in 1319 and Tomar’s later role. Preserved the hearsay status of the eighteen galleys, the absence of a stated port and destination, and the separate statement involving Hugues de Châlons. Checked Rosslyn’s 1446 foundation date and the sequence of Nogaret’s death in 1313 and Molay’s execution in March 1314.
+
+Validated all 160 source paragraph SHA-256 values, metadata alignment, and retention of source year references and questions. Word totals use whitespace splitting. Review covered the scripts and their metadata. Audio review is separate.

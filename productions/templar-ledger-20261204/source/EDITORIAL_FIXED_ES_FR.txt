@@ -3,17 +3,17 @@ Spain Spanish and France French narration
 Both scripts were translated directly from the frozen English master and adapted for spoken delivery at the established 0.98× pace with the original pitch. The durations below are chapter targets shared with the English master. Chapter counts are whitespace-delimited for planning, so French punctuation separated by a space counts as a token.
 
 Chapter    Target       Spain Spanish    France French
-1          133 s        317              350
+1          133 s        309              350
 2          133 s        317              345
 3          133 s        312              338
 4          133 s        307              344
 5          133 s        314              342
 6          133 s        310              337
 7          133 s        307              340
-8          133 s        306              342
+8          133 s        320              342
 9          133 s        314              346
 10         135 s        319              351
-Total      1,332 s      3,123            3,435
+Total      1,332 s      3,129            3,435
 
 Both scripts retain forty paragraphs, four per chapter, matched in order to the English IDs and source text hashes. The opening seal and wealth question, the early inventory and property payoff, the evidence caveats, the imagined scenes, and the closing question about overlooked accounts were reviewed in context.
 
@@ -22,3 +22,5 @@ The Spanish adaptation compresses secondary details of the estate's next morning
 The textual review checked the arrest and inventory chronology, the Hospitaliers or Hospitalarios as a religious military order, the Iberian exceptions to the papal settlement, Castro Marim as the initial seat of Portugal's Order of Christ, and the separate status of Chinon absolution and institutional suppression. It also checked the hearsay status of the eighteen galleys, the absence of a documented cargo and destination for them, the founding date of Rosslyn Chapel, and Nogaret's death before Molay's execution. The financial examples are illustrative and retain the source limits on claims of banking inventions.
 
 This note records the text and structure review. Spoken runtime and audio quality are determined during synthesis and rendering.
+
+Álvaro’s first synthesis measured a gap of −0.896 seconds for chapter 1 and +17.096 seconds for chapter 8 at 0.98×, against 133-second targets. Spanish paragraph 3 was shortened by removing secondary details of the official’s arrival at the commandery. Spanish paragraph 31 restores the scene of an imagined route extending on a map while the evidence stays in place. These figures are the measured gaps before those two edits.
