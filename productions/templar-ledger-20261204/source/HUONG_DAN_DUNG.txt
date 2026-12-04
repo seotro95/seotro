@@ -1,0 +1,33 @@
+HƯỚNG DẪN DỰNG — TEMPLAR LEDGER — 22:12
+
+Tổng1.332giây. Bản chính chỉ voice Mỹ Andrew. Bỏ toàn bộ âm thanh clip nguồn, không thêm nhạc, tiếng gió, hiệu ứng hoặc thoại do công cụ sinh. Các voice quốc gia khác là tệp riêng cùng thời lượng.
+
+Mười chương:
+00:00–02:13: Dấu sáp, câu hỏi tài sản, phát hiện đầu từ hồ sơ còn lại.
+02:13–04:26: Cộng đồng Dòng Đền, hiến tặng, trách nhiệm và nguồn lực.
+04:26–06:39: Kho Cressing, điền trang, sản vật, công việc và công nợ.
+06:39–08:52: New Temple London, nhật ký Paris, cơ chế thanh toán.
+08:52–11:05: Lệnh14/9 và bắt giữ13/10/1307, người nắm chìa khóa đổi.
+11:05–13:18: Đọc biên bản thẩm vấn và phân biệt Chinon.
+13:18–15:31: Phân bổ tài sản1312, quá trình bàn giao và Bồ Đào Nha1319.
+15:31–17:44: Lời khai về ngựa, galley và khoảng trống của câu chuyện tàu.
+17:44–19:57: Niên đại Rosslyn, cách xét hiện vật, rương văn thư Scotland.
+19:57–22:12: Molay và truyền thuyết lời nguyền; trả lời bằng các đường tài sản có hồ sơ.
+
+134clip nguồn mười giây, tổng1.340giây nguyên liệu. Dùng1.332giây: cảnh134 dùng hai giây đầu. 14TXT: mười ba tệp đầu mỗi tệp mười prompt, tệp cuối bốn prompt. Mã001–134 liên tục. Không bỏ cảnh ngầm. Các mô-típ dấu sáp/cổng/sổ trở lại ở góc và hành động khác để khép mạch.
+
+Mỗi prompt một cú máy liên tục mười giây. Timeline CSV/JSON lấy mốc từ voice Anh đã đo, ghi mã cảnh, phần lời và đoạn chồng. Một cảnh có thể vượt ranh giới đoạn/chương; không chia đều số chữ rồi coi đó là căn khớp. Sau khi sinh phải kiểm từng clip về vật liệu, niên đại, tuổi người và sự phù hợp với lời thực tế.
+
+Mở đầu: giữ một dấu sáp làm hình trung tâm trọn mười giây đầu, không intro hoặc tên kênh. Sau đó mở ra người đưa thư/cổng và hệ thống tài sản. Thông tin sổ kiểm kê và chuyển giao xuất hiện ngay phần đầu. Không dựng cảnh vua mở hầm vàng trống như một biến cố chắc chắn.
+
+Cắt thẳng theo đổi chi tiết hoặc dấu câu là chính. Toàn cảnh cho khu đất/cổng/bến, trung cảnh cho lao động và trao giấy, cận cho dấu sáp/dòng sổ/chìa khóa. Chuyển mềm0,2–0,4giây dùng khi đổi địa điểm hoặc thời kỳ. Nếu chồng cảnh phải bù handles để tổng phim vẫn1.332giây. Không thêm chuyển động zoom mạnh vào clip đã có máy chạy. Màu vật liệu tự nhiên, tuyết trắng/kim loại không cháy sáng; không áp một màu huyền bí cho mọi cảnh.
+
+Các cảnh minh họa tài chính, lịch sử hoặc mô hình giấy tờ cần nhãn do người dựng thêm khi cần. Không yêu cầu AI tạo chữ gốc đọc được hoặc giả tài liệu xác thực. Phụ đề Anh lấy SRT đi kèm; nhịp chia lời ba đến mười giây, giữ chỗ cho vật thể đang giải thích. Có thể xuất bản không cháy phụ đề và nộp SRT riêng.
+
+Phân biệt phục trang và thời kỳ: không phải người làm công đều là hiệp sĩ; Templar, quan vua và Hospitaller là vai khác. Hiện trạng Rosslyn1446 có thể làm cảnh hiện tại, không đưa cả nhà nguyện vào1307. Tránh tháp Saint-Nicolas La Rochelle thế kỷXIV muộn trong cảnh1307. Tomar không là trụ sở đầu của Dòng Chúa Kitô1319. Không galleon/caravel thế kỷsau, máy quét dấu vân tay, ngân hàng hiện đại hoặc đoàn tàu kho báu đi Mỹ như sự thật.
+
+Không trẻ em/minor kể cả đám đông xa, tranh, tượng hoặc phản chiếu; người xuất hiện tối thiểu hai mươi lăm tuổi. Không phòng thí nghiệm. Không tra tấn/hành hình đồ họa, xác người hoặc lễ quỷ được cáo buộc như sự thật. Cảnh bắt giữ chỉ cần thao tác khóa cổng, quan vào sân, ghế trống hoặc giấy tờ.
+
+Năm giọng có dấu sao giữ tốc độ0,98× và cao độ gốc; căn theo chương. Mười hai giọng khác căn theo đoạn Anh. Khi một chương đọc quá nhanh/chậm để vừa thời lượng, biên tập lại bản lời phù hợp rồi chỉ tạo lại đoạn đổi; không cắt mất câu hoặc thêm lặng quá dài. Cache chỉ dùng khi chữ/hash/mã giọng còn đúng.
+
+Bộ hiện tại là kịch bản, prompt, SRT và voice. Chưa sinh134clip hoặc xuất MP4 dựng cuối trong lần giao này. Các ví dụ cảnh lịch sử là minh họa, không hình ảnh khảo cổ mới.

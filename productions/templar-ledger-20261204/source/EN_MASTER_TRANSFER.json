@@ -1,0 +1,62 @@
+{
+  "filename": "TEMPLAR_LEDGER_My_Tieng_Anh.mp3",
+  "bytes": 21312812,
+  "sha256": "ded190d2fdef7b7a80555f34b5f7b49fb0cf731750120d4de2f40ee2c9d9788e",
+  "parts": [
+    {
+      "name": "EN_001.bin",
+      "bytes": 2097152,
+      "sha256": "d1ed4f0749315946d05490bb4877451168c86e7c70dc9c419f1abd0b661556b4"
+    },
+    {
+      "name": "EN_002.bin",
+      "bytes": 2097152,
+      "sha256": "d96b28c0396a82d43e177adc883b38fadafa7ae61044aba8494cf296dd08db8c"
+    },
+    {
+      "name": "EN_003.bin",
+      "bytes": 2097152,
+      "sha256": "d0fd9760b7190e928c92b44552fff16765fc91f9586217c970957e676d93a1ef"
+    },
+    {
+      "name": "EN_004.bin",
+      "bytes": 2097152,
+      "sha256": "541e6880018292594cfafab3a9aa475646b472fab7634f60700f0c57b0968568"
+    },
+    {
+      "name": "EN_005.bin",
+      "bytes": 2097152,
+      "sha256": "7f7490b52b7cbddeb66db70609063b8fb068a890a146ee055b3a90986c714240"
+    },
+    {
+      "name": "EN_006.bin",
+      "bytes": 2097152,
+      "sha256": "b1c90c1ea2328a636dee8781811fc381bc03bf69524623fecfcffb00afacad7b"
+    },
+    {
+      "name": "EN_007.bin",
+      "bytes": 2097152,
+      "sha256": "189ecb68ffbbfa7af6298a674c410df72c7ae31ba43528d3803aeccde93a8b95"
+    },
+    {
+      "name": "EN_008.bin",
+      "bytes": 2097152,
+      "sha256": "ff9e87b8372f0b509a236a8d0b35eb9ad3ab65712d0f31f9a0ce5ada2739ba9f"
+    },
+    {
+      "name": "EN_009.bin",
+      "bytes": 2097152,
+      "sha256": "2735a1922371413ea677bdc2698294a223422801989b5cb7e938ef515b97a9a6"
+    },
+    {
+      "name": "EN_010.bin",
+      "bytes": 2097152,
+      "sha256": "8d10f523f366e03e6be851a3a675e9c2fbd165a03e8005d470a8b36ace8a184d"
+    },
+    {
+      "name": "EN_011.bin",
+      "bytes": 341292,
+      "sha256": "f26cbc5849c84c929e9dd44780d4ea5097de827a5495662dd87637b75ddaef87"
+    }
+  ]
+}
