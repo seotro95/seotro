@@ -123,6 +123,16 @@
       "report_blob_sha": "74750869b414d5200a8ce516a1b0cb9027df7026",
       "input_blob_sha": "aae7c56a3d5a72d0caa69327099dd2c282f61e27"
     },
+    "ko-KR": {
+      "path": "voices/OCEAN_Han_Quoc_20m42s.mp3",
+      "blob_sha": "8a284139b4e737ed847c3764c8795fe950202750",
+      "sha256": "95093b1ae898e124a1d0b76b401fa38964948a37134aba0b8bc04543209689d8",
+      "bytes": 14904620,
+      "voice_id": "supertonic:5",
+      "script_sha256": "bac4cbbd019d201127891782111dbbdb818c9688017401cb87eb42598d5ae643",
+      "report_blob_sha": "00e7a502e6016c8634f9370497801b0f2c7285c8",
+      "input_blob_sha": "670e6537e1681e2c94a6b32204d2faba3299af80"
+    },
     "nb-NO": {
       "path": "voices/OCEAN_Na_Uy_20m42s.mp3",
       "blob_sha": "dbb635e13a083a86e0f5993912e62afbd0bef393",
