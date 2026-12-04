@@ -1,0 +1,24 @@
+HƯỚNG DẪN SỬ DỤNG GÓI TÀI LIỆU OCEAN NETWORKS
+
+1. Tình trạng hiện tại
+Gói tài liệu đang được chuẩn bị. Trạng thái hiện tại: đang chờ hoàn tất âm thanh và xác minh âm thanh. Chưa ghi nhận đây là một bản phát hành hoàn tất. Tệp QA và tài liệu cuối sẽ được bước hoàn thiện cập nhật sau khi có các kết quả cần thiết.
+
+2. Kịch bản và hình ảnh
+Kịch bản tiếng Anh gồm 10 chương, tổng thời lượng đích 20 phút 42 giây (1.242 giây). Tài liệu lời thoại, cue, phụ đề và bảng cảnh dùng cùng mốc thời gian khi được tạo. Có 125 cảnh chính, mỗi cảnh lấy tối đa 10 giây; cảnh chính cuối chỉ dùng hai giây cuối của nguồn hình, tức giây 8–10. Có thêm 5 cảnh thay thế, tổng cộng 130 prompt hình.
+
+Prompt được chia thành 13 tệp TXT, mỗi tệp 10 prompt. Số cảnh chạy liên tục từ 1 đến 130, không đánh số lại ở đầu mỗi tệp. Năm prompt thay thế chỉ thay hình; không đổi lời đọc hay tổng thời lượng. Video được yêu cầu im lặng. Không tạo trẻ em, hình người vị thành niên hoặc hình trẻ em trong nghệ thuật; mọi người xuất hiện phải trông rõ ràng ít nhất 40 tuổi. Không dùng phòng thí nghiệm, nhà khoa học hiện đại hoặc phòng nghiên cứu. Hình ảnh chỉ là minh họa, không được trình bày như bằng chứng quay tại địa điểm.
+
+3. Giọng đọc và bản địa hóa
+Có 17 hồ sơ giọng đọc đã khóa. Mỗi bản được căn tới cùng thời lượng đích 1.242 giây; hồ sơ lưu mã giọng, ngôn ngữ backend, preset và tốc độ. Giữ đúng mã đã khóa; không tự thay giọng. Mã tiếng Pháp fr-FR-YvesNeural là lựa chọn Yves đã được người dùng chấp thuận trước đó.
+
+Năm giọng cố định ở tốc độ cơ sở 0,98× là en-US Andrew, es-ES Álvaro, fr-FR Yves, pt-PT Duarte và fi-FI Harri. Với năm giọng này, không thêm atempo để ép thời lượng; cần sửa văn bản hoặc căn bằng khoảng lặng theo quy trình đã định. Các giọng còn lại được căn thời gian theo từng chương trong giới hạn quy trình, giữ nguyên cao độ. Không cắt lời nói để vừa khung.
+
+Âm thanh được tạo bằng các backend Melo Linux và các backend giọng địa phương đã cấu hình. Quy trình không cần giao diện Windows hay thao tác GUI. Không coi việc cài đặt backend hoặc tạo báo cáo là bằng chứng âm thanh đã được nghe kiểm tra.
+
+Bản dịch máy MADLAD là bản nháp để biên tập hậu kỳ, không thay cho người hiệu đính bản ngữ. Các chỉnh sửa thuật ngữ và sự kiện có thể giúp giảm lỗi nhưng không chứng minh bản dịch tự nhiên hoặc chính xác hoàn toàn. Hiện chưa có tuyên bố rằng toàn bộ bản địa hóa đã được người bản ngữ nghe duyệt.
+
+4. Kiểm chứng và dùng nguồn
+Đọc SOURCES/FACTS_AND_SOURCES.txt để xem tóm tắt kiểm chứng và SOURCES/FACTS_AND_SOURCES.tsv để tra từng nguồn cùng giới hạn của nó. SOURCES/SOURCE_TRANSCRIPT_RU.txt là bản lời nguồn dùng để đối chiếu. Không biến giả thuyết, giá trị ước tính hoặc địa điểm chưa xác nhận thành dữ kiện chắc chắn. Không tuyên bố đã xem video gốc; phân tích bài nguồn ở đây dựa trên văn bản.
+
+5. Trạng thái phát hành
+Chỉ sử dụng nhãn hoàn tất sau khi âm thanh được tạo đủ, giải mã và xác minh theo báo cáo, các tài liệu cuối vượt qua bước QA và bước phát hành cập nhật trạng thái. Báo cáo cuối sẽ nêu rõ giới hạn nghe duyệt bản ngữ và những gì thực sự đã được xác minh. Gói phát hành này đã hoàn tất kiểm tra kỹ thuật âm thanh và tài liệu; xem PRODUCTION_QA.json và VOICE_QA.json. Giới hạn nghe duyệt bản ngữ vẫn giữ nguyên.

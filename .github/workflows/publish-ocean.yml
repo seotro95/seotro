@@ -1,0 +1,22 @@
+name: Publish requested Ocean Networks twenty minute documentary materials
+on:
+  push:
+    branches: [codex/ocean-networks-20m42s-20261204]
+    paths: ['deliveries/ocean_networks_20261204/READY.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /deliveries/ocean_networks_20261204/
+      - name: Verify completed files and publish authorized downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python deliveries/ocean_networks_20261204/publish_release.py

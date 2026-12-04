@@ -1,0 +1,18 @@
+{
+  "script_sha256": "67b33e39c3b8a75626cfd661e4d212aa417ec2cbdd1c4c370bbc57d63f24c952",
+  "locale": "en-US",
+  "voice_id": "en-US-AndrewNeural",
+  "base_speed": 0.98,
+  "alignment_speed": 1.0,
+  "pitch_shift": false,
+  "target_seconds": 1242,
+  "decoded_samples_48000": 59616000,
+  "source_commit": "4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043",
+  "mp3_filename": "OCEAN_My_Tieng_Anh_20m42s.mp3",
+  "mp3_bytes": 14904620,
+  "mp3_sha256": "f7bda2ffcd0bb467e75421d591497c364e36189a1048a253f4ad4c83713657e6",
+  "narration_cues": 189,
+  "provider_text_all_selected_units_match": true,
+  "provider_boundary_mode": "Word or sentence metadata as available; any estimated caption split logged; speech is never cut",
+  "independent_native_listening_review": false
+}

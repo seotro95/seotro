@@ -1,0 +1,25 @@
+{
+  "review_type": "AI-assisted textual comparison against English and verified source notes; not independent human native review or listening",
+  "source_units": 128,
+  "locales_reviewed": [
+    "es-ES",
+    "fr-FR",
+    "pt-PT",
+    "fi-FI",
+    "ja-JP",
+    "ko-KR",
+    "de-DE",
+    "it-IT",
+    "nl-NL",
+    "pl-PL",
+    "sv-SE",
+    "da-DK",
+    "nb-NO",
+    "cs-CZ"
+  ],
+  "authored_adaptations": [
+    "vi-VN",
+    "hi-IN"
+  ],
+  "notes": "Localized narration may condense descriptive examples to match chapter timing. Primary factual corrections and uncertainties retained."
+}

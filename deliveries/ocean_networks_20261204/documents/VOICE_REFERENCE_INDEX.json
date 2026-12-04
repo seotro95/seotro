@@ -1,0 +1,274 @@
+[
+  {
+    "locale": "en-US",
+    "voice_id": "en-US-AndrewNeural",
+    "engine": "edge",
+    "backend_language": "en-US",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_My_Tieng_Anh_20m42s.mp3",
+    "reference_full_audio_sha256": "f7bda2ffcd0bb467e75421d591497c364e36189a1048a253f4ad4c83713657e6",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/en-US.mp3",
+    "reference_excerpt_sha256": "183e73413e936b658b8bab88e1715a81b9a79a471bbccabd8d31dab724c6e2a3",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "vi-VN",
+    "voice_id": "vi-VN-NamMinhNeural",
+    "engine": "edge",
+    "backend_language": "vi-VN",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Viet_Nam_Nam_Minh_20m42s.mp3",
+    "reference_full_audio_sha256": "e7e3951d2030b9b6225b9e19c99e571660fb7215710dff42a69ead52f01d19be",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/vi-VN.mp3",
+    "reference_excerpt_sha256": "77aeba2db6a3b68d16ead3af21ead0e4bb4f5fadfbbc054833966f221a1ec9fe",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "es-ES",
+    "voice_id": "es-ES-AlvaroNeural",
+    "engine": "edge",
+    "backend_language": "es-ES",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Tay_Ban_Nha_20m42s.mp3",
+    "reference_full_audio_sha256": "4f5917fd38f214b8d98ec2911dd6588a41e4a597711a03ec302b3ec5c35bfe81",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/es-ES.mp3",
+    "reference_excerpt_sha256": "7585c09683d8596e24681be7c198a85cec4959cc87926971cea8a44c9ec0f628",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fr-FR",
+    "voice_id": "fr-FR-YvesNeural",
+    "engine": "edge",
+    "backend_language": "fr-FR",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Phap_Yves_20m42s.mp3",
+    "reference_full_audio_sha256": "00fa91598eaa45da250c18852a2ded45d984f30b1e374afd79277e50a45c70ef",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/fr-FR.mp3",
+    "reference_excerpt_sha256": "cbaae18435304f04b78acb02ef06e2ccac906e38cc723193085abeb43e508fac",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ja-JP",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "JP",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Nhat_Ban_20m42s.mp3",
+    "reference_full_audio_sha256": "a08bf67e9bc05e13a0b1b23689508768138ee8130ad806a3d9b09287ac876273",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/ja-JP.mp3",
+    "reference_excerpt_sha256": "1c229b550d8410e0bf326f3eb9a9eb85f4507e1c9110c9aaf9dbf1ccd95e8247",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ko-KR",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "KR",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Han_Quoc_20m42s.mp3",
+    "reference_full_audio_sha256": "95093b1ae898e124a1d0b76b401fa38964948a37134aba0b8bc04543209689d8",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/ko-KR.mp3",
+    "reference_excerpt_sha256": "f83e2324bb05ed18a14b6dfd17fd342eabb1230076187f5571bad62567f6a48c",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "de-DE",
+    "voice_id": "piper:de_DE-thorsten-medium:0",
+    "engine": "piper",
+    "backend_language": "DE",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Duc_20m42s.mp3",
+    "reference_full_audio_sha256": "6f81f870db6bd092ca7f419aecf0e1926e2249f5358ef37dc276e7e8a611bb23",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/de-DE.mp3",
+    "reference_excerpt_sha256": "97499e26794f84212182be0adbdb22c699e137a4a37f3f29813fc5bf7d4e0dc6",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "it-IT",
+    "voice_id": "piper:it_IT-riccardo-x_low:0",
+    "engine": "piper",
+    "backend_language": "IT",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Y_20m42s.mp3",
+    "reference_full_audio_sha256": "81a8a69d4104006b5cdb64dc5062712f7e586d6212e89ec75952d2bbe380e09f",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/it-IT.mp3",
+    "reference_excerpt_sha256": "433c8e1d3ba796d86c458810930b5851834d784c861fa672886a0bbb78f2b14e",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pt-PT",
+    "voice_id": "pt-PT-DuarteNeural",
+    "engine": "edge",
+    "backend_language": "pt-PT",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Bo_Dao_Nha_20m42s.mp3",
+    "reference_full_audio_sha256": "117ade4df0521bd48c4dd3ec85f83578ad9e75aa8f3431afb2158b2deb8bd5cb",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/pt-PT.mp3",
+    "reference_excerpt_sha256": "65f5ed307c4de77dcc656cbda986e2711ff9e50527f885fb69424d823767b92c",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nl-NL",
+    "voice_id": "piper:nl_NL-pim-medium:0",
+    "engine": "piper",
+    "backend_language": "NL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Ha_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "618b2bb6bd5a3e62947c058a69d4a84a4987d3a9186798e9d42fe70cf5298932",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/nl-NL.mp3",
+    "reference_excerpt_sha256": "0c1cd466847234487f2f98258ec1a8da6880850b59095b65d6740dc06f5c2458",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pl-PL",
+    "voice_id": "piper:pl_PL-mc_speech-medium:0",
+    "engine": "piper",
+    "backend_language": "PL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Ba_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "be275d55add3827035add0b8673f62a12bb8d6e6fab4e6c85b297b6eed823c3e",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/pl-PL.mp3",
+    "reference_excerpt_sha256": "38fe8b5ccd6b35d5e219b30324ba76a892c2414bd2ae6c3d0952146c644422b8",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "sv-SE",
+    "voice_id": "piper:sv_SE-nst-medium:0",
+    "engine": "piper",
+    "backend_language": "SV",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Thuy_Dien_20m42s.mp3",
+    "reference_full_audio_sha256": "dc3fffc0498f56e77a5e66b8c0ecfd39c5e7fc969cff2338d7a18f221fcc7d15",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/sv-SE.mp3",
+    "reference_excerpt_sha256": "ced335d894a690c93502db1b8e3452b551b997dd4af4393da271ff2caddb212d",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "da-DK",
+    "voice_id": "piper:da_DK-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "DA",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Dan_Mach_20m42s.mp3",
+    "reference_full_audio_sha256": "0aac4934bd8976d0aff8893a7b977dbb003980e242a727adbc90121c01ff4b6a",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/da-DK.mp3",
+    "reference_excerpt_sha256": "7c6938a83357517e84464285ae5fde8d8bf83ee2cc07ec49b7d024ffc0a4cd92",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fi-FI",
+    "voice_id": "fi-FI-HarriNeural",
+    "engine": "edge",
+    "backend_language": "fi-FI",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Phan_Lan_20m42s.mp3",
+    "reference_full_audio_sha256": "00cfb4e8d06e0a0bd8920bd63b4f4ec577a535dcd87676dafb4ae82fbcbb9c3d",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/fi-FI.mp3",
+    "reference_excerpt_sha256": "a3766f2e6fcd38689d888b45382f9e889626a398f08a87feda42014aad484844",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nb-NO",
+    "voice_id": "piper:no_NO-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "NO",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Na_Uy_20m42s.mp3",
+    "reference_full_audio_sha256": "59b85092e48094f5232eea1b4860174cc373097eb50e2785c1408d8ea2b67cb5",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/nb-NO.mp3",
+    "reference_excerpt_sha256": "11d2771bfdca98030b21df1affecd5874419d6e3e5a53d7f68dc41ed6de7d4da",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "cs-CZ",
+    "voice_id": "piper:cs_CZ-jirka-medium:0",
+    "engine": "piper",
+    "backend_language": "CS",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_Sec_20m42s.mp3",
+    "reference_full_audio_sha256": "f6884f0672947c2d62bda3332b5b104a66bdb18eceb01cf33dc97bdfb842efff",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/cs-CZ.mp3",
+    "reference_excerpt_sha256": "c10913963b80cb88057840fecc3634356726373ef91c29c093f01937bfb04932",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "hi-IN",
+    "voice_id": "piper:hi_IN-rohan-medium:0",
+    "engine": "piper",
+    "backend_language": "HI",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/ocean-networks-20m42s-20261204/OCEAN_An_Do_20m42s.mp3",
+    "reference_full_audio_sha256": "993b8382208d25b57d2971cf439b7d3bf66e0aa8c94a5eab138723bfe1d73557",
+    "reference_excerpt_local": "/workspace/series_current/OCEAN_REFERENCE_15S/hi-IN.mp3",
+    "reference_excerpt_sha256": "fb04f1183f44762ef3704bd466b9ce55bfd2c3b70b5af0e9cf325bf69c1eba09",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  }
+]

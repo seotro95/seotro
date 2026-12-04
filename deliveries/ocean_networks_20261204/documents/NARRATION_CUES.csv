@@ -1,0 +1,190 @@
+cue,start,end,section,kind,voice
+1,0.0,7.828895833,1,body,A blue glass disk lies under water. The colour goes all the way through. Who was waiting for a piece this thick?
+2,7.828895833,11.894,1,body,Who depends on a ship long before it reaches a harbour?
+3,11.894,18.9585,1,body,"Off the southern coast of Turkey, a diver looking for sponges sees broad lumps of metal on a steep slope."
+4,18.9585,25.281875,1,body,The year is nineteen eighty-two. Each lump has corners that stick out like handles.
+5,25.281875,31.569,1,body,Down the slope are jars and other pieces of cargo. The diver comes back to shore with a description of a
+6,31.569,35.755291667,1,body,shipwreck. The headland is Uluburun.
+7,35.755291667,42.284083333,1,body,"More than three thousand years earlier, a ship off this coast carries goods in forms meant to travel."
+8,42.284083333,47.477875,1,body,Its jars hold resin. Its copper lies in heavy slabs.
+9,47.477875,52.9865625,1,body,"And the blue comes in disks, with broad faces and edges still thick enough to grip."
+10,52.9865625,58.612541667,1,body,They have the shape of the vessel the glass was cast in. Raw glass.
+11,58.612541667,67.151125,1,body,The disk is material for a workshop. A glassworker can lift a disk from a stack beside the furnace.
+12,67.151125,74.139416667,1,body,Heat it again and a glassworker can shape it into beads or turn it into a vessel. A bead can pass through a single
+13,74.139416667,77.257291667,1,body,hand at a market stall.
+14,77.257291667,87.020625,1,body,A disk can keep a whole bench busy. Someone has made the colour at one end of the journey so that someone else can put it to work at the other.
+15,87.020625,94.199458333,1,body,Then there is a piece of gold. The name of the Egyptian queen Nefertiti is cut into a scarab. The scarab
+16,94.199458333,97.322625,1,body,has travelled far from Egypt.
+17,97.322625,107.1348125,1,body,Set it beside the blue disk and you can see two kinds of skill crossing the same water. One is small enough to carry in a closed hand.
+18,107.1348125,112,1,body,The other arrives in a shape you can stack.
+19,112,120,1,caveat_and_turn,Who ordered this glass is unknown. The heavier pieces show what happened well before the loading.
+20,120.0,129.389104167,2,body,"On the slope at Uluburun, the broad copper slabs lie one above another. The corners give a pair of hands somewhere to grip."
+21,129.389104167,136.282979167,2,body,"Imagine the same grip on a quay, then again on the deck, as each load is lowered into place. The"
+22,136.282979167,141.202875,2,body,cargo contains roughly ten tonnes of copper and one tonne of tin.
+23,141.202875,150.8126875,2,body,Those two weights tell you what a workshop can do with the delivery. Melt copper with a smaller amount of tin and you can make bronze.
+24,150.8126875,157.875291667,2,body,"The smith can pour it into a mould for a blade, a tool edge, or a fitting."
+25,157.875291667,165.081541667,2,body,"First, someone has to dig the ores, burn fuel to smelt them, cast the metal into loads,"
+26,165.081541667,171.999229167,2,body,"and haul each load out to a shore. With both metals aboard, a single sailing links two chains of"
+27,171.999229167,180.35175,2,body,work. Copper and tin can carry traces of the rock they came from. Much of the copper points to Cyprus.
+28,180.35175,187.283895833,2,body,"Look at a tin ingot with the pale metal showing through. To get it from an inland source to the water, people"
+29,187.283895833,190.475791667,2,body,have to carry its weight over land.
+30,190.475791667,199.5465,2,body,One sea crossing can be the last stretch of a much longer journey. A set of balance weights survives among the goods.
+31,199.5465,206.638145833,2,body,"Imagine a seller and a buyer meeting beside baskets and rolled ropes, with a weight on one side of a balance and"
+32,206.638145833,209.91525,2,body,a piece of metal on the other.
+33,209.91525,217.434125,2,body,"That small act lets two people agree on part of a much longer chain. The ore can pass through a smelter's yard,"
+34,217.434125,222.218791667,2,body,"a market, and several hands before a sailor ever sees it."
+35,222.218791667,232,2,body,"At the other end, the smith needs fuel and a mould waiting when the metal comes ashore. Work on land sets the terms of the sailing."
+36,232,240,2,caveat_and_turn,"The tin's link to Central Asia is debated. At Antikythera, the bronze has teeth."
+37,240.0,247.017458333,3,body,"By the Greek island of Antikythera, bronze lies among fragments of marble on the seabed. Greek sponge"
+38,247.017458333,250.3454375,3,body,divers find the wreck in nineteen hundred.
+39,250.3454375,257.654291667,3,body,"The ship goes down in the first century before the common era, with heavy statues aboard."
+40,257.654291667,267.485479167,3,body,Among the things lifted from the site is a corroded lump of bronze you could hold in your hands. The teeth of a gear show through its broken face.
+41,267.485479167,274.721041667,3,body,Put two toothed wheels next to each other. Turn the first and its teeth push the second.
+42,274.721041667,281.809604167,3,body,Count the teeth on both wheels and you can work out how far one moves for each turn of the other.
+43,281.809604167,289.166479167,3,body,A maker who wants two pointers to mark different cycles can build that difference into the metal. The person turning the mechanism
+44,289.166479167,292.889958333,3,body,can watch the result move across a dial.
+45,292.889958333,300.417625,3,body,One dial tracks repeating patterns that help predict eclipses. Its cycle runs for more than eighteen years.
+46,300.417625,305.660020833,3,body,Imagine looking up from a harbour wall and seeing the moon passing into shadow.
+47,305.660020833,309.564583333,3,body,Now look back down at the gear.
+48,309.564583333,316.5515625,3,body,"For the maker to put that pattern into the device, people have to keep observations over many years and work out how"
+49,316.5515625,319.934854167,3,body,to represent the cycle with wheels.
+50,319.934854167,327.003333333,3,body,Knowledge of the sky travels with the bronze. Some of the lettering survives on the fragments too. A pointer needs
+51,327.003333333,330.011166667,3,body,a scale to give its movement meaning.
+52,330.011166667,337.023645833,3,body,Cut marks and words into the face and a turn becomes something someone else can read. That makes the completed object
+53,337.023645833,341.679020833,3,body,a piece of equipment a skilled person can use in another port.
+54,341.679020833,348.339333333,3,body,"It goes to sea on the ship with the statues. One voyage can carry the work of metalworkers, marble"
+55,348.339333333,352,3,body,"carvers, and people who study the sky."
+56,352,360,3,caveat_and_turn,"The missing pieces leave room for different reconstructions. Across another sea, repeated shapes tell their own story."
+57,360.0,366.85725,4,body,"A bowl sits inside another bowl on the bottom off Belitung, an island in what is now Indonesia. A wreck"
+58,366.85725,373.8005625,4,body,"discovered in nineteen ninety-eight yields about sixty thousand ceramic pieces, most of them stoneware."
+59,373.8005625,381.944041667,4,body,Picture the work of packing them. The curves fit together. Much of the air between the bowls disappears.
+60,381.944041667,389.622145833,4,body,"When a stack goes into a jar and the jar is wedged in a hold, the bowls can travel as a batch."
+61,389.622145833,397.045729167,4,body,Most of the bowls come from the kilns of Changsha in China during the Tang dynasty. A potter turns the clay.
+62,397.045729167,400.655666667,4,body,A painter makes quick marks under the glaze.
+63,400.655666667,407.543541667,4,body,A few strokes carry the design. The same size of bowl comes off wheel after wheel. A buyer gets a
+64,407.543541667,411.8113125,4,body,bowl whose shape looks familiar even if the painting varies.
+65,411.8113125,419.857083333,4,body,A merchant gets a stack of goods that will fit the next jar. Turn one bowl far enough to see its inscription.
+66,419.857083333,426.591833333,4,body,"It records a date that corresponds to the year eight hundred and twenty-six, putting the making of that bowl in the ninth"
+67,426.591833333,431.625083333,4,body,century. That is a moment of work you can place in time.
+68,431.625083333,438.801208333,4,body,"The bowl must still cool, be sorted, be packed up, and reach the vessel that is going to carry it out of Chinese"
+69,438.801208333,442.536,4,body,waters. Look beneath the jars.
+70,442.536,448.9165,4,body,"The hull planks are sewn together with cord, in an Indian Ocean tradition."
+71,448.9165,457.084375,4,body,"The wood and stitching belong to a building tradition with its own skills, far from the kilns where the bowls take shape."
+72,457.084375,464.933875,4,body,Someone organises enough jars and hold space for those workshops to reach buyers across the water.
+73,464.933875,472,4,body,The small stroke of a brush and the long stitch in the hull both have a place in that order.
+74,472,480,4,caveat_and_turn,"The final destination remains uncertain. At Malacca, the route itself becomes something a ruler wants to possess."
+75,480.0,487.234166667,5,body,"At Malacca, ships pass through a narrow sea lane between the Malay Peninsula and Sumatra. On land,"
+76,487.234166667,493.413979167,5,body,"a merchant can change vessels, find a pilot, or ask what is selling in the next port."
+77,493.413979167,500.0495,5,body,A pilot brings a different kind of cargo to the conversation. He knows which coast lies past a stretch of open
+78,500.0495,504.378916667,5,body,water and where to look for an anchorage when he gets there.
+79,504.378916667,511.447270833,5,body,"In fifteen eleven, a Portuguese force under Afonso de Albuquerque takes Malacca. Albuquerque sails"
+80,511.447270833,516.9846875,5,body,away aboard the Flor de la Mar. The ship is lost off Sumatra.
+81,516.9846875,523.782708333,5,body,The Portuguese want to carry away something the local trade depends on. A large chart associated with a Javanese
+82,523.782708333,527.5335,5,body,pilot is aboard when the ship goes down.
+83,527.5335,534.244708333,5,body,"A chart can hold a route far longer than the stretch of water a sailor can see. A Portuguese pilot,"
+84,534.244708333,540.261791667,5,body,"Francisco Rodrigues, copies an eastern section with help from a Javanese reader."
+85,540.261791667,549.928666667,5,body,The copy preserves information on routes to the spice islands. A spice buyer waiting on the quay has a reason to care about each route.
+86,549.928666667,556.513145833,5,body,"Albuquerque sends that part to the king of Portugal in fifteen twelve, in the year after the ship takes the original"
+87,556.513145833,561.28525,5,body,down. Picture the part of the chart that makes the journey.
+88,561.28525,569.115416667,5,body,A navigator can bring his finger back to the same stretch of coast and show someone else where a route leads.
+89,569.115416667,576.040979167,5,body,"From a port that the Portuguese have just seized, information gathered by people who sail Asian waters now travels"
+90,576.040979167,579.639375,5,body,to a court on the other side of the world.
+91,579.639375,586.172833333,5,body,Stories about fabulous cargo keep circulating around the Flor de la Mar. The chart has a trail in the
+92,586.172833333,592,5,body,"letters, from the account of its loss to the information that does reach the king."
+93,592,600,5,caveat_and_turn,The wreck's location remains unconfirmed. A galleon off Cartagena leaves a different kind of record on the seabed.
+94,600.0,605.573229167,6,body,A camera passes over a cannon in deep water off Cartagena.
+95,605.573229167,612.127666667,6,body,"In twenty fifteen an underwater vehicle finds the site, and photographs of the cannon help identify the San"
+96,612.127666667,617.562875,6,body,"José, a Spanish galleon sunk in battle in seventeen oh eight."
+97,617.562875,624.524916667,6,body,Each pass of the vehicle can show part of the field of objects. To follow the ship's story you need to know where that part
+98,624.524916667,627.568854167,6,body,sits beside everything else.
+99,627.568854167,634.617166667,6,body,Think back to the galleon under sail. It belongs to a fleet carrying colonial cargo through the Caribbean. The
+100,634.617166667,641.444041667,6,body,"fleet depends on people who break silver ore from rock, many working under colonial coercion."
+101,641.444041667,648.3775625,6,body,"Loads travel down from mining country. Merchants, money handlers, and officials deal with it as it passes through"
+102,648.3775625,653.3355625,6,body,ports. Only then does it reach the crew that takes it out to sea.
+103,653.3355625,660.3475,6,body,"Now come back to the camera. A coin lies in the sediment. In photographs taken in twenty twenty-two,"
+104,660.3475,665.153791667,6,body,marks on coins point to the Lima mint and to seventeen oh seven.
+105,665.153791667,672.1285625,6,body,Imagine a die striking that date into the metal while the coin is still in Lima. An image of a coin ties this wreck to
+106,672.1285625,675.796541667,6,body,a place where metal is shaped and stamped.
+107,675.796541667,683.671833333,6,body,"On the site map, the gaps between such finds can show where loads stay together and where pieces spread out."
+108,683.671833333,690.975229167,6,body,"Recording the site also gives each find a place to return to on the map when it comes up. In twenty twenty-five, Colombia"
+109,690.975229167,696.44525,6,body,"recovers selected pieces, including a porcelain cup and three coins."
+110,696.44525,706.108375,6,body,Study of the recovered materials continues in twenty twenty-six. A piece can be turned over to see a mark that faced down on the seabed.
+111,706.108375,712,6,body,The map keeps that detail tied to its original place among the other finds.
+112,712,720,6,caveat_and_turn,"The scatter is still being studied. At the Atocha, the silver bars carry their own clues."
+113,720.0,727.890541667,7,body,A silver bar lies on the bottom off the Florida Keys. The marks cut into it are worth looking at closely.
+114,727.890541667,734.836958333,7,body,"A bar can be carried through a warehouse, sent down into a hold, and pulled up at another port. The people"
+115,734.836958333,738.450416667,7,body,handling it need a way of telling one load from another.
+116,738.450416667,745.468541667,7,body,A mark on the metal lets an entry on paper travel with the weight that somebody has to pick up. The Atocha leaves Havana
+117,745.468541667,749.230541667,7,body,in sixteen twenty-two with a Spanish fleet.
+118,749.230541667,758.125125,7,body,A hurricane sends the ship down off the Keys. The fleet gathers goods in Havana so vessels can cross the Atlantic together.
+119,758.125125,767.6565,7,body,"For the people sending a load, putting it on board is a point in a longer journey that involves collecting and moving goods through colonial ports."
+120,767.6565,774.959083333,7,body,"Given a fair crossing, someone in Spain will have to recognise what arrives and record its arrival."
+121,774.959083333,782.004145833,7,body,"More than three centuries later, in nineteen seventy-three, searchers match the weights and tally marks on three"
+122,782.004145833,785.567791667,7,body,bars to the Atocha's manifest in Seville.
+123,785.567791667,792.5086875,7,body,A mark meant for cargo handlers now helps identify the ship that carried the bar. The connection depends on two things
+124,792.5086875,797.939916667,7,body,made to survive different journeys. The silver can endure under water.
+125,797.939916667,807.398041667,7,body,The paperwork can move inland and remain readable there. In nineteen eighty-five the search finds the main concentration of the wreck.
+126,807.398041667,815.631416667,7,body,"Down on the seabed, you can follow the search from scattered material to the place where large numbers of objects lie together."
+127,815.631416667,822.909583333,7,body,"The bars give the searchers a way of testing what they are looking at, years before the main pile appears."
+128,822.909583333,832,7,body,Put the manifest beside those marks and you can see the hand of a port official at work long after the official's harbour has changed.
+129,832,840,7,caveat_and_turn,"A manifest leaves some things unrecorded. In Egypt, an order in stone shows where certain port dues go."
+130,840.0,849.770145833,8,body,"A slab of dark stone lies face down under the waters of Abu Qir Bay. When it is brought up, the small cut signs can be read again."
+131,849.770145833,856.371604167,8,body,"In two thousand, the ruins in the bay are identified as the ancient port. The slab is found the following"
+132,856.371604167,860.372958333,8,body,year. The Egyptian name on it is Thonis.
+133,860.372958333,867.499125,8,body,Greek writing about Egypt calls the place Heracleion. Both names lead to this harbour near a mouth of the Nile.
+134,867.499125,871.955395833,8,body,Picture a merchant waiting where a sea voyage meets a river journey.
+135,871.955395833,878.930479167,8,body,His cargo can change hands before it reaches towns farther inland. A jar can come off one deck and go onto
+136,878.930479167,883.70925,8,body,"another vessel, smaller and better suited to the river."
+137,883.70925,892.181375,8,body,"Each time the cargo moves, someone has to know what it is, who is responsible for it, and what payment is due."
+138,892.181375,899.189791667,8,body,The inscription sends part of the revenue from trade to the temple of the goddess Neith at Sais. That takes the business of
+139,899.189791667,902.784166667,8,body,the harbour inland by a different route.
+140,902.784166667,910.3255,8,body,"A close parallel to this decree comes from Naukratis, another place for trade in the Nile Delta."
+141,910.3255,920.1445,8,body,The words carved into stone show that the terms for doing business here can be fixed in Egypt and put on display where traders meet officials.
+142,920.1445,929.155291667,8,body,Around the ruins are anchors and the remains of vessels. An anchor holds a ship in reach of people at the water's edge.
+143,929.155291667,934.688541667,8,body,The order in stone reaches people who may never see that ship.
+144,934.688541667,944.531958333,8,body,"A crew working a line, the person collecting a duty, and the temple receiving a share of it all depend on what happens at the same entrance."
+145,944.531958333,952,8,body,The harbour makes it possible for goods to move and for someone on land to claim part of their value.
+146,952,960,8,caveat_and_turn,"The decree leaves everyday bargains out of view. Below the quays, the ground keeps a slower record."
+147,960.0,967.186041667,9,body,"Under the water of Abu Qir Bay, a block rests away from the wall it once helped support. Elsewhere,"
+148,967.186041667,970.8295625,9,body,the bottoms of vessels lie low in the sediment.
+149,970.8295625,978.030979167,9,body,"A working port needs ground firm enough to take the load of buildings, people, and cargo at the place where the water"
+150,978.030979167,981.096041667,9,body,is deep enough for boats.
+151,981.096041667,990.823854167,9,body,"On the delta, that edge rests on layers of sediment laid down by the river. Under a heavy structure those layers can compress."
+152,990.823854167,997.856833333,9,body,"Over time, the ground drops and the water reaches farther across what used to be dry. A landing place"
+153,997.856833333,1002.559791667,9,body,that works for one generation can become harder to use in another.
+154,1002.559791667,1009.51625,9,body,The consequences show up in ordinary decisions. A person coming to the harbour with a load has to find a
+155,1009.51625,1013.8791875,9,body,way across ground that gets wet more often than it used to.
+156,1013.8791875,1020.8255,9,body,There is also a faster way for the ground to give. Shake wet sediment hard and its grains can lose the contact
+157,1020.8255,1023.97425,9,body,that lets them support a weight.
+158,1023.97425,1033.187375,9,body,"Soil beneath a wall can suddenly behave much more like a liquid. Even after the shaking stops, the wall stays down."
+159,1033.187375,1040.7845,9,body,A patch of soft sediment can fail beneath one part of the town while other parts remain usable.
+160,1040.7845,1047.909375,9,body,The relationship between land and water keeps changing as the ground sinks and the sea level changes. At the old
+161,1047.909375,1052.202,9,body,"port, hold your eye on the base of a stone wall."
+162,1052.202,1060.166375,9,body,A drop there can be slow enough to pass unnoticed until water collects on a step that used to stay dry.
+163,1060.166375,1067.1254375,9,body,"Across the submerged ruins, the positions of blocks and hulls matter as evidence of how the harbour changes over"
+164,1067.1254375,1072,9,body,the working lives of people who come back to the same shore.
+165,1072,1080,9,caveat_and_turn,The timing varies across the site and remains incomplete. The glass brings us back to one delivery.
+166,1080.0,1087.890979167,10,body,Return to the blue disk on the slope at Uluburun. Run a finger along the edge in your mind.
+167,1087.890979167,1094.917270833,10,body,"It has the thickness it needs to travel in a load, and it carries colour made ready for someone to use."
+168,1094.917270833,1099.161375,10,body,Picture a worker letting that disk harden in its mould.
+169,1099.161375,1109.1093125,10,body,"Once it cools, someone has to get it to the water. A worker elsewhere needs a piece of this colour for a job waiting on a bench."
+170,1109.1093125,1116.232916667,10,body,Who depends on a ship long before it reaches a harbour? Put the disk in a workshop that has ordered the colour.
+171,1116.232916667,1121.359333333,10,body,Fuel has to be set aside. Work has to be planned.
+172,1121.359333333,1128.042125,10,body,"The people who make a living shaping glass depend on the workers who prepare the material, the merchant who arranges the"
+173,1128.042125,1132.531604167,10,body,"load, and the crew that keeps it moving."
+174,1132.531604167,1141.940875,10,body,"If a shipment fails, the next task at that workshop has to change. You can put the same question to the hold at Belitung."
+175,1141.940875,1148.928895833,10,body,"To fill the hold, potters keep turning clay as other workers tend the kilns. A merchant has batches"
+176,1148.928895833,1152.9665625,10,body,of wares to offer for sale after the crossing.
+177,1152.9665625,1160.832666667,10,body,The people who sew the planks help the painted bowls take a route the people who paint them may never sail.
+178,1160.832666667,1169.7276875,10,body,"By the time a bowl comes off the ship, it has already supported work at a kiln, on a quay, and on the water."
+179,1169.7276875,1177.397958333,10,body,"At Thonis, a temple inland receives part of what passes a port officer at the coast."
+180,1177.397958333,1186.709104167,10,body,"In the Caribbean, a mark on silver allows an official on one shore to read the record of a load put together on another."
+181,1186.709104167,1193.767416667,10,body,The metal from Uluburun reaches us with clues to work at mines and furnaces.
+182,1193.767416667,1200.870229167,10,body,"At Antikythera, a row of teeth carries the work of someone who has learned to count the movements of the sky."
+183,1200.870229167,1204.474666667,10,body,Hold the image of the disk a little longer.
+184,1204.474666667,1211.850958333,10,body,Its edges still carry the shape chosen for a journey that stops halfway through the work.
+185,1211.850958333,1219.069166667,10,body,"The people waiting for a ship are the ones who have committed their materials, their time, or their next job to the arrival"
+186,1219.069166667,1222.215416667,10,body,of goods from elsewhere.
+187,1222.215416667,1229.279354167,10,body,"At Malacca, the work of a pilot survives on a copied piece of a chart. The copy keeps that"
+188,1229.279354167,1234,10,body,work in use after the ship carrying the original sinks off Sumatra.
+189,1234,1242,10,caveat_and_turn,What trace off Sumatra would let us identify the wreck of the Flor de la Mar?

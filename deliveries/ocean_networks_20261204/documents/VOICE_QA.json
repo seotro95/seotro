@@ -1,0 +1,342 @@
+[
+  {
+    "locale": "en-US",
+    "voice_id": "en-US-AndrewNeural",
+    "script_sha256": "67b33e39c3b8a75626cfd661e4d212aa417ec2cbdd1c4c370bbc57d63f24c952",
+    "decoded": {
+      "signal_rms_pcm16": 2540.622124872226,
+      "peak_pcm16": 21780.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_My_Tieng_Anh_20m42s.mp3",
+      "sha256": "f7bda2ffcd0bb467e75421d591497c364e36189a1048a253f4ad4c83713657e6",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 0.98,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "vi-VN",
+    "voice_id": "vi-VN-NamMinhNeural",
+    "script_sha256": "3d77e067f80830d8cb6f4c58d21f367d4015602c3b9bc3ff995f685c14fbd4fd",
+    "decoded": {
+      "signal_rms_pcm16": 3039.78459913127,
+      "peak_pcm16": 22940.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Viet_Nam_Nam_Minh_20m42s.mp3",
+      "sha256": "e7e3951d2030b9b6225b9e19c99e571660fb7215710dff42a69ead52f01d19be",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "es-ES",
+    "voice_id": "es-ES-AlvaroNeural",
+    "script_sha256": "fa2405e84297afedad16c7f0acb9abc4c63e5a5db8cf5d50f96babd343c176c7",
+    "decoded": {
+      "signal_rms_pcm16": 2402.376717909113,
+      "peak_pcm16": 21740.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Tay_Ban_Nha_20m42s.mp3",
+      "sha256": "4f5917fd38f214b8d98ec2911dd6588a41e4a597711a03ec302b3ec5c35bfe81",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 0.98,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "fr-FR",
+    "voice_id": "fr-FR-YvesNeural",
+    "script_sha256": "9740462bbcac6e4e306c382742ca7b3b8151c7825352906de90b41984d237605",
+    "decoded": {
+      "signal_rms_pcm16": 2201.138573188633,
+      "peak_pcm16": 21406.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Phap_Yves_20m42s.mp3",
+      "sha256": "00fa91598eaa45da250c18852a2ded45d984f30b1e374afd79277e50a45c70ef",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 0.98,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "ja-JP",
+    "voice_id": "supertonic:5",
+    "script_sha256": "51ad2d7b3e0855dda66331024edf388812d73ceab4903114831ff01d9c6e8e5f",
+    "decoded": {
+      "signal_rms_pcm16": 1955.6807601137468,
+      "peak_pcm16": 27274.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Nhat_Ban_20m42s.mp3",
+      "sha256": "a08bf67e9bc05e13a0b1b23689508768138ee8130ad806a3d9b09287ac876273",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "ko-KR",
+    "voice_id": "supertonic:5",
+    "script_sha256": "bac4cbbd019d201127891782111dbbdb818c9688017401cb87eb42598d5ae643",
+    "decoded": {
+      "signal_rms_pcm16": 2245.898367035092,
+      "peak_pcm16": 25125.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Han_Quoc_20m42s.mp3",
+      "sha256": "95093b1ae898e124a1d0b76b401fa38964948a37134aba0b8bc04543209689d8",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "de-DE",
+    "voice_id": "piper:de_DE-thorsten-medium:0",
+    "script_sha256": "011cfa7bb580a510aa9453495762bfedb92218fa6a6e0daff37527570213e17f",
+    "decoded": {
+      "signal_rms_pcm16": 2141.419300293065,
+      "peak_pcm16": 16137.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Duc_20m42s.mp3",
+      "sha256": "6f81f870db6bd092ca7f419aecf0e1926e2249f5358ef37dc276e7e8a611bb23",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "it-IT",
+    "voice_id": "piper:it_IT-riccardo-x_low:0",
+    "script_sha256": "4e071c6ade4adeeb8b1609cd8cbee9b400d1c387d4b148db9c0003649837aa5a",
+    "decoded": {
+      "signal_rms_pcm16": 3182.351649966942,
+      "peak_pcm16": 22083.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Y_20m42s.mp3",
+      "sha256": "81a8a69d4104006b5cdb64dc5062712f7e586d6212e89ec75952d2bbe380e09f",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "pt-PT",
+    "voice_id": "pt-PT-DuarteNeural",
+    "script_sha256": "a3a3000d6f8be95a4b56c11febe954a41fc67a399d83f917b02fb80fad2756f0",
+    "decoded": {
+      "signal_rms_pcm16": 2088.828155367975,
+      "peak_pcm16": 22343.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Bo_Dao_Nha_20m42s.mp3",
+      "sha256": "117ade4df0521bd48c4dd3ec85f83578ad9e75aa8f3431afb2158b2deb8bd5cb",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 0.98,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "nl-NL",
+    "voice_id": "piper:nl_NL-pim-medium:0",
+    "script_sha256": "ec82433b23a70ee9ae633caf862c5e5adbc8f7436efef6f9ea57d3c1ba5911ec",
+    "decoded": {
+      "signal_rms_pcm16": 2954.075272814053,
+      "peak_pcm16": 26222.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Ha_Lan_20m42s.mp3",
+      "sha256": "618b2bb6bd5a3e62947c058a69d4a84a4987d3a9186798e9d42fe70cf5298932",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "pl-PL",
+    "voice_id": "piper:pl_PL-mc_speech-medium:0",
+    "script_sha256": "9d9d46908d9edde489818416ae05c91eec7b836dec60683b0e45e65561a9c3cf",
+    "decoded": {
+      "signal_rms_pcm16": 814.4821437630827,
+      "peak_pcm16": 13903.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Ba_Lan_20m42s.mp3",
+      "sha256": "be275d55add3827035add0b8673f62a12bb8d6e6fab4e6c85b297b6eed823c3e",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "sv-SE",
+    "voice_id": "piper:sv_SE-nst-medium:0",
+    "script_sha256": "b3cbdbd959f46d4bb8a8ab409696e3abcdcfa965f62657683ef1e52a376bdd77",
+    "decoded": {
+      "signal_rms_pcm16": 3262.522613961892,
+      "peak_pcm16": 27945.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Thuy_Dien_20m42s.mp3",
+      "sha256": "dc3fffc0498f56e77a5e66b8c0ecfd39c5e7fc969cff2338d7a18f221fcc7d15",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "da-DK",
+    "voice_id": "piper:da_DK-talesyntese-medium:0",
+    "script_sha256": "ee44565deab5c7e4e5f73a7dda58bc58ac306fb85fd68e81d7dc48a2646ee3e6",
+    "decoded": {
+      "signal_rms_pcm16": 3581.721871502923,
+      "peak_pcm16": 24604.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Dan_Mach_20m42s.mp3",
+      "sha256": "0aac4934bd8976d0aff8893a7b977dbb003980e242a727adbc90121c01ff4b6a",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "fi-FI",
+    "voice_id": "fi-FI-HarriNeural",
+    "script_sha256": "f3181a4e034df06c40d9ececfd43ed2ad115aad4eabcec150d611269b0dd5f80",
+    "decoded": {
+      "signal_rms_pcm16": 1851.0336244734754,
+      "peak_pcm16": 17835.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Phan_Lan_20m42s.mp3",
+      "sha256": "00cfb4e8d06e0a0bd8920bd63b4f4ec577a535dcd87676dafb4ae82fbcbb9c3d",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 0.98,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "nb-NO",
+    "voice_id": "piper:no_NO-talesyntese-medium:0",
+    "script_sha256": "c65642fd8ff9dafc6be49258d2e89ac1fab84aec7f93c37e655bba1334f8fb79",
+    "decoded": {
+      "signal_rms_pcm16": 3128.199083435186,
+      "peak_pcm16": 24204.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Na_Uy_20m42s.mp3",
+      "sha256": "59b85092e48094f5232eea1b4860174cc373097eb50e2785c1408d8ea2b67cb5",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "cs-CZ",
+    "voice_id": "piper:cs_CZ-jirka-medium:0",
+    "script_sha256": "9641913a251c5184901149e5f0d170cd9b27d38683defdd5e9a6b2aaa580bb3f",
+    "decoded": {
+      "signal_rms_pcm16": 4294.369121533112,
+      "peak_pcm16": 30312.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_Sec_20m42s.mp3",
+      "sha256": "f6884f0672947c2d62bda3332b5b104a66bdb18eceb01cf33dc97bdfb842efff",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  },
+  {
+    "locale": "hi-IN",
+    "voice_id": "piper:hi_IN-rohan-medium:0",
+    "script_sha256": "b85298ce5b656fe458f66cb0ae46619f8b6a86a36f4f4c94cac14e3725a948dc",
+    "decoded": {
+      "signal_rms_pcm16": 4856.586124894074,
+      "peak_pcm16": 28019.0,
+      "clipped_frame_fraction": 0.0,
+      "filename": "OCEAN_An_Do_20m42s.mp3",
+      "sha256": "993b8382208d25b57d2971cf439b7d3bf66e0aa8c94a5eab138723bfe1d73557",
+      "bytes": 14904620,
+      "decoded_frames": 59616000,
+      "sample_rate": 48000,
+      "seconds": 1242.0,
+      "full_decode_pass": true
+    },
+    "base_speed": 1.0,
+    "original_pitch_preserved": true,
+    "independent_native_listening_review": false
+  }
+]

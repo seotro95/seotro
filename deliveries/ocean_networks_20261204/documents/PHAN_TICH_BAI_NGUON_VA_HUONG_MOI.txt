@@ -1,0 +1,23 @@
+PHÂN TÍCH BÀI NGUỒN VÀ HƯỚNG KỂ MỚI
+
+Cơ sở biên soạn
+Tài liệu này đối chiếu bản ghi lời tiếng Nga SOURCE_TRANSCRIPT_RU.txt, bảng FACTS_AND_SOURCES.tsv, bản tổng hợp kiểm chứng FACTS_AND_SOURCES.txt và bản thảo tiếng Anh ENGLISH_CHAPTER_DRAFT.json. Đây là phân tích văn bản. Không có tuyên bố rằng người biên soạn đã xem video gốc trên GitHub hay đã xác nhận các cảnh quay của video.
+
+Bài nguồn tổ chức câu chuyện như một danh sách bảy kho báu dưới biển: sáu xác tàu và một thành phố cảng chìm. Giọng kể lấy vàng, giá trị tiền tệ, bí mật và hạn chót tưởng tượng làm lực kéo. Bản thảo mới giữ lại bảy địa điểm nhưng đổi câu hỏi trung tâm: ai phụ thuộc vào một chuyến tàu, hàng hóa ấy nối những người và công việc nào, và dấu vết nào còn cho phép ta biết điều đó?
+
+Các ý đã bỏ hoặc giới hạn
+- Bỏ so sánh tổng lượng vàng dưới biển với mọi ngân khố ngân hàng; vàng tự nhiên trong nước biển không phải kiểm kê hàng hóa từ xác tàu.
+- Bỏ lời dự báo rằng sau một trăm năm không thể tìm thấy xác tàu. Tình trạng bảo tồn tùy trầm tích, oxy, dòng chảy, sinh vật và lịch sử riêng của từng địa điểm.
+- Không đưa các tổng giá trị kho báu, con số thiệt hại hay kết luận quyền sở hữu không có căn cứ đủ vững. Không dựng hạn chót cứu hộ hoặc cuộc chạy đua trước khi biển “xóa sạch” dấu tích.
+- Không biến một cách giải thích còn tranh luận thành kết luận: nguồn gốc thiếc Uluburun, điểm đến cuối cùng của Belitung, vị trí xác tàu Flor de la Mar, hay nguyên nhân và thời điểm chìm của toàn bộ Thonis-Heracleion.
+- Không mô tả cơ cấu Antikythera như một thiết bị hoàn chỉnh còn nguyên, cũng không gọi mọi đồ gốm Belitung là sứ. Năm 826 trên bát Changsha chỉ cho mốc sớm nhất có thể của vụ chìm.
+
+Hướng kể mới
+Mười chương lần lượt đi từ đĩa thủy tinh thô và chuỗi cung ứng đồng thiếc ở Uluburun, qua bánh răng Antikythera, cách đóng gói gốm trên tàu Belitung, tấm hải đồ mất cùng Flor de la Mar, dấu đọc được dưới nước ở San José, dấu cân và số kiểm kê trên thỏi bạc Atocha, đến cảng Thonis-Heracleion và vùng đất chuyển động quanh nó. Chương cuối quay lại thủy tinh để khép vòng lặp. Nhịp kể chuyển từ vật thể sang công việc, tuyến trao đổi, cảng, hồ sơ và giới hạn của bằng chứng; một vật quý không tự cho biết ai mua, ai nhận hay con tàu định đi đâu.
+
+Công thức giữ chân được phép dùng từ bản thảo: đặt câu hỏi “Who depends on a ship” trước giây 30; đưa mốc trả lời đầu tiên “Raw glass” trước giây 120; sau đó tạo các điểm mở lại chú ý trong từng chương và kết chương bằng một câu chuyển có căn cứ sang vấn đề tiếp theo. Đây là công thức biên tập dựa trên chữ viết, không phải kết quả đo lường từ việc xem video gốc.
+
+Nguyên tắc hình ảnh và độ chính xác
+Các hình được yêu cầu là minh họa, không giả dạng tư liệu khảo cổ, ảnh khảo sát, hiện vật xác thực hay phát hiện mới. Phân biệt điều đã ghi nhận với diễn giải và tái dựng; không gọi xác tàu chưa định danh là đã xác nhận. Không tạo trẻ em hoặc hình người vị thành niên trong bất kỳ bối cảnh nào, kể cả tranh, tượng hay hình trang trí; người xuất hiện phải trông rõ ràng ít nhất 40 tuổi. Không dùng phòng thí nghiệm, nhà khoa học hiện đại hay phòng nghiên cứu làm cảnh. Không tạo chữ, ngày tháng hoặc dữ liệu giả trong hình.
+
+Nguồn làm việc nằm trong thư mục SOURCES kèm theo. FACTS_AND_SOURCES.tsv ghi từng nguồn và giới hạn của phát hiện; FACTS_AND_SOURCES.txt tóm tắt các điểm kiểm chứng; bản lời tiếng Nga được giữ để đối chiếu nội dung đầu vào. Danh sách này mô tả cơ sở biên soạn, không phải lời khẳng định rằng mọi câu trong bản thảo mới đã được chuyên gia độc lập duyệt.
