@@ -1,0 +1,36 @@
+name: Publish Ancient Cities Hidden Work 20m32 package
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ancient-cities-hidden-work-20m32-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify production package
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat delivery/ancient-cities-hidden-work-20m32/Ancient-Cities-Hidden-Work-20m32-17-Voices.zip.part-* > "$RUNNER_TEMP/Ancient-Cities-Hidden-Work-20m32-17-Voices.zip"
+          cp delivery/ancient-cities-hidden-work-20m32/Ancient-Cities-Hidden-Work-SHA256SUMS.txt "$RUNNER_TEMP/"
+          cd "$RUNNER_TEMP"
+          sha256sum --check Ancient-Cities-Hidden-Work-SHA256SUMS.txt
+          python - <<'PYCODE'
+          import zipfile
+          with zipfile.ZipFile("Ancient-Cities-Hidden-Work-20m32-17-Voices.zip") as archive:
+              assert archive.testzip() is None
+              assert sum(name.endswith(".flac") for name in archive.namelist()) == 17
+          PYCODE
+      - name: Upload and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release upload ancient-cities-hidden-work-20m32-17voices-v1 "$RUNNER_TEMP/Ancient-Cities-Hidden-Work-20m32-17-Voices.zip" "$RUNNER_TEMP/Ancient-Cities-Hidden-Work-SHA256SUMS.txt" --clobber
+          gh release edit ancient-cities-hidden-work-20m32-17voices-v1 --draft=false --latest=false
