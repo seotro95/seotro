@@ -1,0 +1,194 @@
+{
+  "profile_id": "templar-ledger-user17-fi-neural-098-22m12",
+  "source_commit": "4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043",
+  "profiles": [
+    {
+      "country": "Mỹ",
+      "name": "Andrew",
+      "language": "en",
+      "voice_id": "en-US-AndrewNeural",
+      "backend_language": "EN",
+      "fixed_tempo": 0.98,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Việt Nam",
+      "name": "Nam Minh",
+      "language": "vi",
+      "voice_id": "vi-VN-NamMinhNeural",
+      "backend_language": "VI",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Tây Ban Nha",
+      "name": "Álvaro",
+      "language": "es",
+      "voice_id": "es-ES-AlvaroNeural",
+      "backend_language": "ES",
+      "fixed_tempo": 0.98,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Pháp",
+      "name": "Henri",
+      "language": "fr",
+      "voice_id": "fr-FR-HenriNeural",
+      "backend_language": "FR",
+      "fixed_tempo": 0.98,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Nhật Bản",
+      "name": "Supertonic 3 M1",
+      "language": "ja",
+      "voice_id": "supertonic:5",
+      "backend_language": "JP",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Hàn Quốc",
+      "name": "Supertonic 3 M1",
+      "language": "ko",
+      "voice_id": "supertonic:5",
+      "backend_language": "KR",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Đức",
+      "name": "Thorsten",
+      "language": "de",
+      "voice_id": "piper:de_DE-thorsten-medium:0",
+      "backend_language": "DE",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Ý",
+      "name": "Riccardo",
+      "language": "it",
+      "voice_id": "piper:it_IT-riccardo-x_low:0",
+      "backend_language": "IT",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Bồ Đào Nha",
+      "name": "Duarte",
+      "language": "pt",
+      "voice_id": "pt-PT-DuarteNeural",
+      "backend_language": "PT",
+      "fixed_tempo": 0.98,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Hà Lan",
+      "name": "Pim",
+      "language": "nl",
+      "voice_id": "piper:nl_NL-pim-medium:0",
+      "backend_language": "NL",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Ba Lan",
+      "name": "mc_speech",
+      "language": "pl",
+      "voice_id": "piper:pl_PL-mc_speech-medium:0",
+      "backend_language": "PL",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Thụy Điển",
+      "name": "NST",
+      "language": "sv",
+      "voice_id": "piper:sv_SE-nst-medium:0",
+      "backend_language": "SV",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Đan Mạch",
+      "name": "Talesyntese",
+      "language": "da",
+      "voice_id": "piper:da_DK-talesyntese-medium:0",
+      "backend_language": "DA",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Phần Lan",
+      "name": "Harri Neural",
+      "language": "fi",
+      "voice_id": "fi-FI-HarriNeural",
+      "backend_language": "FI",
+      "fixed_tempo": 0.98,
+      "pitch": "original",
+      "selection": "Exact current user-specified ID; two short synthesis probes succeeded on 2026-12-03",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Na Uy",
+      "name": "Talesyntese",
+      "language": "no",
+      "voice_id": "piper:no_NO-talesyntese-medium:0",
+      "backend_language": "NO",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Séc",
+      "name": "Jirka",
+      "language": "cs",
+      "voice_id": "piper:cs_CZ-jirka-medium:0",
+      "backend_language": "CS",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    },
+    {
+      "country": "Ấn Độ",
+      "name": "Rohan",
+      "language": "hi",
+      "voice_id": "piper:hi_IN-rohan-medium:0",
+      "backend_language": "HI",
+      "fixed_tempo": null,
+      "pitch": "original",
+      "selection": "Exact user-specified ID",
+      "gender_requested": "Male"
+    }
+  ],
+  "english_master_seconds": 1332
+}

@@ -1,0 +1,47 @@
+{
+  "repository": "cstr/madlad400-3b-ct2-int8",
+  "revision": "fd0b55729c074372eb84b52b9309a00dc65c40c4",
+  "license": "apache-2.0",
+  "files": [
+    {
+      "name": "model.bin",
+      "bytes": 2950208290,
+      "sha256": "890ed3b7e4654dcf1b9e7f2ce6ce641447462e782881e81aac443568eb1ca702"
+    },
+    {
+      "name": "config.json",
+      "bytes": 224,
+      "sha256": "90fb54962455a4e0a0bc7235c0f063d7e46d9c1a1ae003af8059809abd6aeece"
+    },
+    {
+      "name": "shared_vocabulary.json",
+      "bytes": 5477099,
+      "sha256": "c327551ce3ca6efc7b437e11a267f79979893332dda8a1d146e2c950815193f8"
+    },
+    {
+      "name": "spiece.model",
+      "bytes": 4427844,
+      "sha256": "ef11ac9a22c7503492f56d48dce53be20e339b63605983e9f27d2cd0e0f3922c"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 16629031,
+      "sha256": "a2799ccc696b752ba00c34f58726bfe253a04921ceb6cfc620400f560474790b"
+    },
+    {
+      "name": "added_tokens.json",
+      "bytes": 4,
+      "sha256": "d914176fd50bd7f565700006a31aa97b79d3ad17cee20c8e5ff2061d5cb74817"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 830,
+      "sha256": "641fc660745306dfb935f666a68f8bc10a44c39241cfb357be518fda8c09662d"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 414,
+      "sha256": "7f79f1d5063d56c4b980eec0692f3c7429bdef335071d34e566bd00fd4b5e3e0"
+    }
+  ]
+}

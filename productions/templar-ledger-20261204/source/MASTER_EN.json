@@ -1,0 +1,479 @@
+{
+  "target_seconds": 1332,
+  "voice": "en-US-AndrewNeural",
+  "fixed_tempo": 0.98,
+  "sections": [
+    {
+      "id": 1,
+      "title": "The sealed order",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The people behind the cross",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Wealth under a timber roof",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 4,
+      "title": "A payment without a wagon of coins",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 5,
+      "title": "A month between the order and the arrest",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Reading the interrogation",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The fortune after the Temple",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The fleet inside a sentence",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "id": 9,
+      "title": "A place, a date, and a missing link",
+      "target_seconds": 133,
+      "paragraph_ids": [
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "id": 10,
+      "title": "The record and the legend",
+      "target_seconds": 135,
+      "paragraph_ids": [
+        37,
+        38,
+        39,
+        40
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 1,
+      "section": 1,
+      "paragraph": 1,
+      "text": "A wax seal holds an order shut. What happens to a fortune when it is opened? In the autumn of thirteen hundred and seven, sealed instructions prepared the arrest of the Knights Templar across the kingdom of France. What actually happened to the Templars' wealth? Follow the property, the payments, and the people claiming them, and the famous missing treasure begins to look very different from a single chest carried into the night.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 2,
+      "section": 1,
+      "paragraph": 2,
+      "text": "Here is our first discovery. The wealth left records after the arrests. In England, officials drew up inventories when they seized Templar houses early in thirteen hundred and eight. They recorded property, goods, and the workings of estates. A few years later, a papal decision directed much of the suppressed order's property toward the Hospitallers, another religious military order. There was something to administer, dispute, and transfer. The history continues beyond the moment a locked door opens.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "paragraph": 3,
+      "text": "Imagine standing outside a commandery as an official arrives. The gate closes behind him. Somewhere beyond it are animals, stored produce, buildings, workers, and documents recording rights or obligations. A chest can leave through a doorway. A field cannot. Nor can the next harvest be lifted out tonight. If we picture the fortune only as gold, we overlook much of what made the institution valuable. Walk from the gate toward the land around it. The treasure problem has already grown larger. Imagine the next morning’s tasks still waiting: a gate to open, a room to maintain, a load to count. The names giving the instructions have changed. The work has not vanished.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 4,
+      "section": 1,
+      "paragraph": 4,
+      "text": "Inventories capture particular places at particular times, and surviving records are incomplete. An entry in England cannot settle every question about cash in Paris. But an empty treasury in a popular story is not a reliable starting balance either. Our investigation needs to distinguish assets that survived, assets that changed hands, and stories that later filled gaps. Before we follow that trail, we need to identify the institution behind the seal. How did a community of religious soldiers acquire so much to lose?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 5,
+      "section": 2,
+      "paragraph": 1,
+      "text": "The Templars formed in the early twelfth century in the setting of the crusader kingdom of Jerusalem. Their identity joined religious commitment with armed service. The order's name drew on its connection with the Temple area, where the brothers were housed. That setting later became fertile ground for stories about secret excavations. Yet the growth we can follow is also visible in much more ordinary acts: people entering the community, patrons giving support, and property being recorded in documents.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 6,
+      "section": 2,
+      "paragraph": 2,
+      "text": "Imagine a donation being discussed at an estate boundary. A donor is not simply handing over a sparkling object. The gift may concern land, income, or rights that other people already use. Someone must know where the boundary lies and what the agreement requires. A written grant and its witnesses connect a religious promise to a local landscape. The order's European network grew through many such relationships, with obligations extending beyond the people who first made the arrangement. Walk the edge of that land in your mind. A boundary separates neighbors whose lives continue after the donor leaves. Giving a right can also leave responsibilities behind.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 7,
+      "section": 2,
+      "paragraph": 3,
+      "text": "Now look at the contrast inside the community. A brother's commitment to a disciplined religious life did not mean the whole institution could function without resources. Horses needed care. Houses needed maintenance. Military activity overseas required supplies and money. Picture the steps between a field's produce and a payment supporting work far away. Storage, sale, transport, accounting, and authority each become part of the story. The red cross identifies the order, but it does not explain every person working around it.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 8,
+      "section": 2,
+      "paragraph": 4,
+      "text": "The early record does not let us rebuild every founder's day, and a religious association with the Temple area does not establish a search for the Ark or a blackmail archive. Those are separate claims needing separate evidence. Patronage, landholding, and organization give us a documented route toward influence. The next clue is large enough to walk inside. It stands in an English farmyard, where the shape of the building tells us what a fortune had to hold.",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 9,
+      "section": 3,
+      "paragraph": 1,
+      "text": "At Cressing Temple in Essex, two great medieval timber barns survive. They were built for the Templars in the thirteenth century. Step beneath the frame and look upward. Repeated timbers carry a roof over a huge working space. This is a different image of wealth from a cellar filled with gold. The building belongs to an agricultural landscape, where producing, collecting, and keeping material could matter as much as spending coins. A working roof is itself an investment.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 10,
+      "section": 3,
+      "paragraph": 2,
+      "text": "Imagine a load arriving at a barn entrance. People have to move it, find space, and keep track of what comes in. The scene is an illustration of estate work, not a recorded delivery at Cressing on a particular day. But it makes the practical problem visible. Resources must survive the interval between production and use. A damaged roof or a poorly managed store can turn expected income into a loss. The estate depends on labor repeated through the seasons.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 11,
+      "section": 3,
+      "paragraph": 3,
+      "text": "Post-arrest English records open smaller doors into this world. Inventories and custodians' accounts describe goods, equipment, livestock, produce, payments, and debts. They also bring people outside the order into view. Picture a local worker expecting payment or someone dealing with an estate after its former managers have been removed. An arrest does not cancel every relationship at the gate. Someone still has to decide what happens next. That is why a list of ordinary things can reveal more than a grand claim about vanished riches. Notice how many of those questions involve people who are absent from a picture of mounted knights. Their claims can survive as entries even when their faces and voices are gone.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 12,
+      "section": 3,
+      "paragraph": 4,
+      "text": "The surviving barns and accounts do not describe every Templar property across Europe, and later changes must be separated from medieval fabric. A local record is strongest in its own context. Still, this evidence establishes a basic point: much of the institution's wealth existed as productive property and enforceable claims. To follow another part of it, we must leave the farmyard for a house in a city. What could the Templars do with money entrusted to them by someone else?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 13,
+      "section": 4,
+      "paragraph": 1,
+      "text": "In London, the New Temple provided financial services that included safekeeping, loans, and making payments for clients. The order's houses did not all offer the same range of services. A network's name on a map is not a guarantee that every door functions identically. Imagine approaching an urban house with a valuable deposit. The important questions begin before a coin changes hands. Who accepts responsibility? How is the transaction recorded? Who is entitled to request a payment later?",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 14,
+      "section": 4,
+      "paragraph": 2,
+      "text": "To understand the mechanism, picture an illustrative instruction moving between people who recognize one another's authority. One party places value into an arrangement; an authenticated message directs a payment elsewhere; records help establish what is owed and whether an obligation has been met. This is an explanation of principles, not a surviving universal Templar travel voucher. The system needs recognized agents, dependable records, and a way of settling claims. A piece of writing works because relationships give it force.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 15,
+      "section": 4,
+      "paragraph": 3,
+      "text": "A surviving Paris cash journal brings that work into focus. Entries associate money with dates, people, and accounts. Imagine following one recorded receipt across a page, then asking what happened to the obligation it represents. Money held for another person is not automatically the institution's free wealth. A loan is not the same thing as cash available in a chest. When a crisis arrives, those distinctions matter. Different claimants can look at the same accounts and believe that value belongs to them.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 16,
+      "section": 4,
+      "paragraph": 4,
+      "text": "The Templars participated in an existing, varied financial world. The evidence does not justify giving them the invention of banking, double entry bookkeeping, or a universal fingerprint-based cheque system. Particular documents must support particular practices. What we can follow is sophisticated work involving trust, property, records, and powerful clients. That made the order useful. It also created dangerous relationships when authority broke down. Who could seize the people keeping the accounts, and who could decide the fate of the order itself?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 17,
+      "section": 5,
+      "paragraph": 1,
+      "text": "The secret royal instructions were dated the fourteenth of September, thirteen hundred and seven. The arrests in France followed on Friday, the thirteenth of October. Those two dates reveal preparation rather than a spontaneous discovery of wrongdoing. Imagine a sealed packet arriving before the operation. The official receiving it must act at the appointed time. The authority behind the instructions is Philip the Fourth, king of France. The consequences reach through an institution that answers to a different, papal authority.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 18,
+      "section": 5,
+      "paragraph": 2,
+      "text": "At dawn, the operation changes control over bodies, buildings, and information. A gate that once admitted the order's business now admits royal officers. Documents, keys, and inventories become instruments of power. Picture a room after its managers are taken away. A record can still be there, but access to it has changed. Seizing a house is not simply taking its contents. It gives someone the opportunity to define what the contents are, what they are worth, and who may claim them. Set a key beside a list. Possessing one gives access; writing the other can shape the next owner’s claim.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 19,
+      "section": 5,
+      "paragraph": 3,
+      "text": "The accusations concerned religion and the order's alleged conduct. Royal power, papal jurisdiction, money, and reputation became entangled. Philip's government could benefit from the seizure, but historians debate how the motives fit together. We should not pretend to stand inside the king's private thoughts beside a newly opened treasure chest. Instead, imagine two lines spreading from the arrested house. One leads toward the handling of property. The other leads toward interrogation, testimony, and a struggle over who has the right to judge.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 20,
+      "section": 5,
+      "paragraph": 4,
+      "text": "No single financial motive explains every action or every stage of the proceedings. The famous scene of Philip opening a completely empty treasury is not established by the evidence used here. The king's operation in France also did not erase the order everywhere on the same morning. The question now becomes sharper. An arrest can create a record, but what kind of evidence does an interrogation produce when the people answering have lost control of their own lives?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 21,
+      "section": 6,
+      "paragraph": 1,
+      "text": "One surviving record of the Paris interrogations extends for roughly twenty two meters. The physical length is striking, but the harder question is how to read what it contains. Testimony is a record of people speaking within a procedure, under particular conditions. In the Templar case, coercion and torture shaped important parts of that process. A confession cannot be lifted out of those conditions and treated as a transparent window into secret rituals. The document preserves an encounter with power.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 22,
+      "section": 6,
+      "paragraph": 2,
+      "text": "Imagine the account being written while a question is put to a prisoner. The words that survive have passed through questioning, recording, and the language of the proceeding. A repeated allegation may reflect repeated pressure rather than independent confirmation. To assess it, historians compare circumstances, recantations, testimony from different places, and the way the questions were framed. The scene is not a mystery solved by finding one dramatic sentence. It is a sequence of decisions about what a statement can establish.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 23,
+      "section": 6,
+      "paragraph": 3,
+      "text": "The Chinon parchment makes another distinction essential. It records ecclesiastical absolution and readmission involving five leading Templars. That is a specific action concerning specific people. It is not a modern verdict that answers every historical question about the entire institution. Now place that record beside the later decision suppressing the order in thirteen twelve. Personal ecclesiastical status, the judgment of allegations, and the institutional future of the Temple are connected matters. They are not interchangeable entries on a single page. Receiving someone back into communion and deciding what happens to his organization are different actions.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 24,
+      "section": 6,
+      "paragraph": 4,
+      "text": "The accusations and proceedings still require careful interpretation, but the surviving record does not justify presenting sensational charges as proven everyday practice. Nor should one act of absolution become a blanket solution to the whole case. We have reached the point at which the institution is being ended through papal authority. Its property, however, still exists in many places. What happens when a written decision tells people to hand it to another order, while local claimants are already holding the keys?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 25,
+      "section": 7,
+      "paragraph": 1,
+      "text": "In thirteen twelve, the papal settlement directed much of the Templar property toward the Hospitallers. The provision had exceptions, including several Iberian kingdoms. This is our central answer taking a legal shape: the order's property was assigned a future. But a grant on parchment is not the same thing as a completed transfer on the ground. Imagine arriving at an estate with a document supporting your claim. The person occupying it may have another reason for keeping the gate closed.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 26,
+      "section": 7,
+      "paragraph": 2,
+      "text": "The English transition took time. Records from the period of royal custody and later Hospitaller holdings allow parts of the process to be followed. There were people to maintain, expenses to meet, rights to establish, and competing interests to satisfy. Picture an account with income on one side of the problem and costs on the other. A claimant may be entitled to property yet receive something reduced by administration, delay, or dispute. That is a more difficult story to summarize than a hidden chest. Now imagine opening the gate again several years later, and asking which of the claims made outside it were actually satisfied.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 27,
+      "section": 7,
+      "paragraph": 3,
+      "text": "Portugal followed its own institutional route. The Order of Christ was canonically founded in thirteen nineteen. Tomar became a major part of that later history, although the new order was initially based at Castro Marim. Imagine looking at Tomar's surviving architecture and separating its phases rather than making every stone contemporary with the Templars. Continuity of property and purpose can be investigated without claiming that an institution simply changed its name, kept every member unchanged, and carried a secret intact across the centuries.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 28,
+      "section": 7,
+      "paragraph": 4,
+      "text": "The papal arrangement does not account for every movable object or prove that every intended recipient obtained everything promptly. That unfinished detail belongs to a fragmented history of property, not automatically to one concealed reserve. So why does the best-known version send us away from accounts and estates? Because a much more portable fortune appears in a different kind of evidence. A witness speaks of escape, horses, and galleys. Can those words really plot a fleet across the sea?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 29,
+      "section": 8,
+      "paragraph": 1,
+      "text": "In testimony from thirteen hundred and eight, Jean de Châlons described an encounter with Gérard de Villiers and horses. Another part of his statement reported that he had heard that Gérard had put to sea with eighteen galleys. Notice the change in the kind of claim. Meeting someone and hearing a story are different forms of knowledge. A vivid retelling can join them so smoothly that the seam disappears. The resulting scene looks like an eyewitness watching a treasure fleet depart.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 30,
+      "section": 8,
+      "paragraph": 2,
+      "text": "Imagine a quay during ordinary maritime business. A vessel requires a crew, supplies, cargo space, and a destination. Templar shipping served the practical demands of an organization operating across distances; historians examine both owned and hired vessels. The evidence does not give us a perfectly known, enormous fleet. Picture a sailor easing a rope as a modest cargo load settles onto the deck in front of him. Now ask what a departure story needs before it becomes a route. Who identifies the vessel? Who saw its cargo? What record connects its arrival somewhere else with the people supposedly aboard?",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 31,
+      "section": 8,
+      "paragraph": 3,
+      "text": "The testimony does not name a port or a destination for those reported galleys. It cannot, by itself, become a loading list at La Rochelle or a navigation record to Scotland. Separately, he said that Hugues de Châlons fled with the treasure of Hugues de Pairaud. That statement supplies no verified inventory of all Templar wealth and no documented loading of treasure aboard those galleys. Picture a line being added to a map each time a storyteller supplies a missing connection. Soon the line reaches another continent, although the underlying evidence has not traveled any farther.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 32,
+      "section": 8,
+      "paragraph": 4,
+      "text": "An account of possible escape deserves examination, but hearsay is not a recovered cargo manifest. The number of ships cannot prove what they carried, and silence about a later arrival cannot establish an ocean crossing. We can stop the route where the evidence stops without claiming to know the destination. The next question is about the afterlife of that gap. How does a place far from medieval France become a convincing location for treasure simply because its stones look mysterious?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 33,
+      "section": 9,
+      "paragraph": 1,
+      "text": "Rosslyn Chapel in Scotland was founded in fourteen forty six, long after the arrests of thirteen hundred and seven. Its extraordinary carved surfaces reward close attention. The building also demonstrates why an impressive location needs a chronology. Imagine entering the grounds with a Templar story already in mind. You will notice details that seem to fit it. Now place the foundation date beside the proposed story. A connection still has to cross the interval; the atmosphere cannot do that work.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 34,
+      "section": 9,
+      "paragraph": 2,
+      "text": "The same test helps with distant treasure claims. At Oak Island, a story about the Templars requires more than an old object or an ingenious-looking excavation. It needs evidence connecting people, movement, place, and time. Imagine an object laid beside a map. Its material may permit one question; its archaeological setting may permit another. The route drawn between that object and a medieval order needs evidence of its own. An interesting find does not supply every missing stage of a journey.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 35,
+      "section": 9,
+      "paragraph": 3,
+      "text": "Return to the quieter Scottish record. Templar charters associated with Scotland were recorded in a chest at East Cowton in England in thirteen hundred and eight. Here, documents have a specific recorded location. That is a different sort of clue from a later carving interpreted as a travel signal. The inventory even records whose seal secured the chest: Robert Ughtred’s. Picture the official placing that seal where a later reader could identify the authority behind it. Custody becomes part of the evidence alongside the documents inside. A piece of administration gives us a trace we can question, compare, and follow beyond a dramatic landscape.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 36,
+      "section": 9,
+      "paragraph": 4,
+      "text": "These examples do not establish a secret Templar settlement in Scotland or a Templar deposit on a Canadian island. They show why dates, provenance, and independent links matter. A compelling setting is a reason to ask a question, not its answer. One final setting has proved even more powerful: a fire beside the Seine. The last master's death left later storytellers with a perfect ending. Did the famous curse preserve his words, or the needs of the people telling them?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    },
+    {
+      "id": 37,
+      "section": 10,
+      "paragraph": 1,
+      "text": "Jacques de Molay was executed in Paris in March of thirteen fourteen. His death became the center of a long and changing legend. Stories turned it into a summons calling his enemies before divine judgment. Clement the Fifth and Philip the Fourth died later that year. That sequence gave later writers powerful material. But Guillaume de Nogaret, often included in popular versions of the curse, had died in thirteen thirteen. A chronology can interrupt a gripping scene before any argument about the supernatural begins.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": false
+    },
+    {
+      "id": 38,
+      "section": 10,
+      "paragraph": 2,
+      "text": "Imagine the scene retold many generations later. A crowd disappears, a witness becomes a narrator, and uncertainty contracts into an exact quotation. Modern historical fiction helped fix the curse into a memorable form. We can study that legend as part of the Templars' afterlife while keeping it separate from a verified transcript of the last master's words. The historical death and the later story are both important. They answer different questions about the past and about the people who remember it.",
+      "rehook": false,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 39,
+      "section": 10,
+      "paragraph": 3,
+      "text": "Now return to the sealed order from our opening. We can answer what happened to much of the fortune. Property was seized, administered, claimed, and reassigned through processes that varied across regions. The wealth included land, produce, buildings, debts, and money held within relationships. Picture the trail again: a barn roof, an account entry, a gate, a charter, a ship's working deck. A royal operation could transform those relationships without making their material world disappear overnight. The scattered record preserves parts of that transformation. Move from one object to the next and ask whose hands could touch it, manage it, or make a claim.",
+      "rehook": true,
+      "caveat_beat": false,
+      "scene": true
+    },
+    {
+      "id": 40,
+      "section": 10,
+      "paragraph": 4,
+      "text": "No surviving collection gives us a complete balance for the entire order, and that leaves real work for historians. It does not establish one lost treasury waiting beneath a final slab. The strongest investigation follows each surviving claim as far as its evidence will carry it. A named payment, a disputed possession, or a neglected account can return a fragment of the fortune to view. Keep the broken seal beside the open record. Which overlooked account will let us follow the money one step further?",
+      "rehook": false,
+      "caveat_beat": true,
+      "scene": false
+    }
+  ]
+}

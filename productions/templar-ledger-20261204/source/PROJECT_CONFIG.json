@@ -1,0 +1,15 @@
+{
+  "project": "templar-ledger",
+  "target_seconds": 1332,
+  "frames_48000": 63936000,
+  "source_prefix": "productions/templar-ledger-20261204/source/",
+  "branch": "codex/templar-ledger-22m12s-20261204",
+  "release": "templar-ledger-22m12s-20261204",
+  "base_name": "TEMPLAR_LEDGER",
+  "voice_count_requested": 17,
+  "prompt_count": 134,
+  "prompt_txt_count": 14,
+  "finnish_voice": "fi-FI-HarriNeural",
+  "finnish_requested": "fi-FI-HarriNeural",
+  "finnish_choice_pending": false
+}

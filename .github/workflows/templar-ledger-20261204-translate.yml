@@ -1,0 +1,75 @@
+name: Templar ledger localized drafts at 22m12s
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: productions/templar-ledger-20261204/source/runtime/madlad
+          key: templar-ledger-madlad-fd0b55729c074372eb84b52b9309a00dc65c40c4-v1
+      - run: python -u productions/templar-ledger-20261204/source/fetch_madlad.py
+  translate:
+    needs: model
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        language: [es, fr, pt, fi, de, it, nl, pl, sv, da, no, cs, hi]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ctranslate2==4.6.0 sentencepiece==0.2.1 transformers==4.57.1 tokenizers==0.22.0
+      - uses: actions/cache/restore@v4
+        with:
+          path: productions/templar-ledger-20261204/source/runtime/madlad
+          key: templar-ledger-madlad-fd0b55729c074372eb84b52b9309a00dc65c40c4-v1
+          fail-on-cache-miss: true
+      - run: python -u productions/templar-ledger-20261204/source/translate_sentencewise.py '${{ matrix.language }}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: templar-ledger-draft-${{ matrix.language }}
+          path: |
+            productions/templar-ledger-20261204/source/translations/${{ matrix.language }}.json
+            productions/templar-ledger-20261204/source/translations/checked-${{ matrix.language }}-*.json
+          retention-days: 30
+  collect:
+    needs: translate
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: templar-ledger-collect-available-drafts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/templar-ledger-22m12s-20261204
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: templar-ledger-draft-*
+          path: collected
+      - run: |
+          set -euo pipefail
+          python productions/templar-ledger-20261204/source/collect_available.py collected
+          if [[ ! -d productions/templar-ledger-20261204/source/MT_DRAFTS ]]; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add productions/templar-ledger-20261204/source/MT_DRAFTS
+          git diff --cached --quiet || git commit -m "Save Templar ledger sentence-complete translation drafts for editorial review"
+          git pull --rebase origin codex/templar-ledger-22m12s-20261204
+          git push origin HEAD:codex/templar-ledger-22m12s-20261204
+
