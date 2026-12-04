@@ -1,0 +1,28 @@
+PHÂN TÍCH NGUỒN VÀ HƯỚNG KỂ MỚI
+
+Phạm vi
+
+Bản phân tích này dựa trên văn bản tiếng Tây Ban Nha người dùng đã cung cấp và công thức thời lượng được yêu cầu. Chúng tôi không tuyên bố đã xem hoặc đo video nguồn trên GitHub. Bản tiếng Tây Ban Nha tự ghi mốc kết thúc 28:14; bản thuyết minh mới được biên tập thành 22:32. Danh mục NGUON_KIEM_CHUNG.txt và NGUON_KIEM_CHUNG.tsv ghi các nguồn và giới hạn cho từng nhóm thông tin.
+
+Cách kể mới
+
+Bản gốc là một chuyến du ký lần lượt đưa người xem qua các địa danh, xen mô tả phong cảnh với truyền thuyết và những tuyên bố gây tò mò. Bản mới giữ các địa điểm và sức hấp dẫn của chúng, nhưng tổ chức lại thành 11 chương theo hướng câu hỏi–bằng chứng. Chương đầu bắt đầu ở ngọn lửa cạnh nước tại Muktinath; các chương tiếp theo lần lượt xem xét Lo Manthang, Bandipur, Janakpur, Panauti, Halesi, Siddha Gufa, Khaptad và Manakamana; chương Yeti phân biệt truyện kể với kết quả xét nghiệm; chương cuối chuyển tới các hang vách đá Mustang.
+
+Cách sắp xếp này mở đầu bằng một hiện tượng có thể giải thích vật lý—khí tự nhiên nuôi ngọn lửa trong khi nước chảy gần đó—rồi mở rộng sang lịch sử, kiến trúc, địa lý và ý nghĩa tôn giáo. Kết thúc ở các hang động đưa câu chuyện trở lại Mustang, nhưng thay câu hỏi giật gân “ai đã khoét chúng và vì sao?” bằng những điều khảo cổ học thực sự cho biết về các cách sử dụng khác nhau qua thời gian. Kịch bản giữ hình ảnh và không khí của một hành trình, đồng thời nói rõ đâu là dữ kiện, đâu là truyền thống và đâu là điều chưa thể kết luận.
+
+Các hiệu chỉnh quan trọng
+
+• Tiji ở Lo Manthang là lễ hội hằng năm. Thị trấn có lịch sử giao thương, quan hệ bên ngoài, sửa chữa và thay đổi; không mô tả các cộng đồng đang sống như một xã hội bị đóng băng hoặc không đổi thay.
+• Janaki Mandir đã hơn một thế kỷ tuổi. Các trang của Nepal Tourism Board nêu những niên đại khác nhau (1874 và 1910), vì vậy không chọn một ngày xây dựng chính xác như thể đã thống nhất.
+• Panauti chịu thiệt hại trong trận động đất năm 2015 và có hoạt động sửa chữa, bảo tồn. Truyền thuyết thị trấn nằm trên một phiến đá được trình bày như tín ngưỡng địa phương, không phải bằng chứng về khả năng chống động đất.
+• Halesi được đặt trong bối cảnh các truyền thống Kirat, Hindu và Phật giáo; những liên hệ với Shiva và Padmasambhava được quy về đúng truyền thống kể chuyện, không gộp thành một lịch sử duy nhất.
+• Ở Muktinath, khí tự nhiên là nguồn nhiên liệu của ngọn lửa; nước chảy gần đó không phải là nước đang cháy. “Ngọn lửa vĩnh cửu” được nhận diện là cách diễn đạt tín ngưỡng. Không có hồ sơ liên tục xác nhận ngọn lửa cháy suốt một nghìn năm.
+• Nghiên cứu năm 2017 về mẫu vật được cho là liên quan tới Yeti nhận diện tám mẫu thuộc về gấu và một mẫu thuộc về chó. Chín mẫu đó không cung cấp bằng chứng về một loài linh trưởng chưa biết. Điều này không xóa bỏ vai trò văn hóa của các câu chuyện Yeti.
+• Mustang có hàng nghìn hang khoét trong vách đá; khoảng 10.000 là ước tính thường được trích dẫn cho cả vùng, không phải số đếm chính xác của một địa điểm. Hang có những công dụng và niên đại khác nhau. Các mộ Samdzong khoảng 450–650 CN cho thấy hiện vật dệt và kim loại; lụa gợi ý liên hệ đường dài. Một lối mở cao trên vách tự nó không chứng minh người xưa đã tiếp cận bằng cách nào.
+• Các đoạn về Bandipur, Khaptad và các địa điểm khác tránh gọi khu dân cư là “nguyên vẹn” hay “đứng ngoài thời gian”. Nhà cửa được sửa chữa, tái sử dụng và thích nghi; cảnh quan và đời sống hiện tại không phải vật trưng bày bất động.
+
+Thời lượng và tiêu chuẩn biên tập
+
+Kịch bản mới dài 22 phút 32 giây, chia thành 11 chương. Hình minh họa được dự kiến theo 136 cảnh chính và 4 phương án thay thế, trong 14 tệp TXT, đánh số prompt từ 1 đến 140. Cảnh chính cuối cùng dùng hai giây cuối của nguồn hình 10 giây (giây 8–10) để khớp khe thời lượng 1350–1352 giây. Prompt yêu cầu hình minh họa có nhãn được biên tập viên kiểm tra; không tạo dữ liệu lưu trữ giả, trẻ em hoặc tượng/hình tượng trẻ em, cảnh phòng thí nghiệm hay hình ảnh người hiện đại giả dạng nhà khoa học.
+
+Nguồn kiểm chứng được liệt kê riêng để người biên tập có thể truy lại từng điểm. Không dùng cách kể để biến tín ngưỡng thành chứng cứ khoa học, hoặc biến một hình ảnh minh họa thành tư liệu khảo cổ thật.

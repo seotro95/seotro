@@ -1,0 +1,29 @@
+Nepal documentary translation spot check
+
+The local MADLAD voice drafts for eight locales were compared with the English narration and checked against FACTS_AND_SOURCES.txt. The review covered 66 distinct original units per locale, including 25 priority units, four ordinary samples, both opening narration units in all 11 chapters, and nearby passages for context.
+
+Priority units
+3, 4, 8, 11, 17, 19, 20, 35, 36, 49, 50, 55, 57, 70, 71, 72, 77, 78, 85, 91, 106, 112, 114, 117, 118
+
+Ordinary samples
+1, 30, 66, 123
+
+Chapter openings checked for geographic and name errors
+1–2, 12–13, 23–24, 34–35, 45–46, 56–57, 67–68, 79–80, 90–91, 101–102, 113–114
+
+Additional context outside those groups
+5, 6, 7, 9, 10, 48, 51, 52, 53, 54, 73, 74, 75, 76, 81, 84, 86, 105, 107, 116
+
+The 114 corrections are keyed by locale and original unit ID in input/REVIEW_EUROPEAN.json. They address combustion terminology, Muktinath’s 108 water spouts and the unverified duration of its flame, the annual Tiji festival, foreign access in the 1990s, the links between Janakpur and the Ramayana tradition, Panauti’s single-rock tradition and documented earthquake damage, natural cave formation, the 2017 study of nine samples attributed to the yeti, and the regional extent and human origins of Mustang’s cliff caves. The Swedish Khaptad opening now places the protected highlands in western Nepal. The review also checked Nepal’s 2008 change in official royal status, Janaki Mandir’s age, Halesi’s Hindu, Buddhist, and Kirat traditions, the distinction between customary plant uses and evidence, the Manakamana cable car’s 1998 opening, and the Samdzong tomb dates and finds.
+
+Corrections by locale
+de-DE 14
+it-IT 11
+nl-NL 13
+pl-PL 15
+sv-SE 14
+da-DK 15
+nb-NO 18
+cs-CZ 14
+
+The review was a targeted comparison of narration text. Independent native-language editorial review, pronunciation, pacing, and listening quality remain unverified.

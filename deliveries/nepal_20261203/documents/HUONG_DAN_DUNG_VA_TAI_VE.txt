@@ -1,0 +1,21 @@
+HƯỚNG DẪN SỬ DỤNG VÀ TẢI VỀ
+
+Bộ tài liệu này được chuẩn bị cho phim tài liệu Nepal dài 22 phút 32 giây. Hãy dùng kịch bản tiếng Anh có mốc thời gian và tệp phụ đề/cues để dựng lời dẫn; dùng EDL và hướng dẫn prompt để ráp hình minh họa im lặng. Tệp NGUON_KIEM_CHUNG.txt và NGUON_KIEM_CHUNG.tsv là danh mục nguồn và ghi chú kiểm chứng, không phải lời dẫn thay thế.
+
+Thành phần dự kiến
+
+• Kịch bản tiếng Anh theo 11 chương, cue lời dẫn có thời gian, EDL 136 cảnh chính và 4 cảnh thay thế (137–140), cùng 14 tệp TXT chứa 140 prompt.
+• 17 bản ghi âm riêng: gồm tiếng Anh, tiếng Việt, tiếng Tây Ban Nha, tiếng Pháp và các ngôn ngữ khác trong hồ sơ giọng. Danh sách này có Hindi, không có Hmong. Tiếng Việt dùng Nam Minh; tiếng Pháp dùng Yves theo lựa chọn đã được xác nhận.
+• Bộ hồ sơ giọng khóa, báo cáo kiểm tra, dấu vân tay model, kịch bản bản địa hóa và tệp nguồn để biên tập.
+
+Dựng hình và lời dẫn
+
+Mỗi prompt hình yêu cầu một cảnh liên tục 10 giây, chuyển động máy quay đơn giản và hình minh họa im lặng. Cảnh chính 136 là khe cuối dài hai giây; lấy giây nguồn 8–10. Bốn clip thay thế chỉ thay phần hình, không thay lời dẫn hoặc tổng thời lượng. Dùng nhãn do biên tập viên kiểm tra để phân biệt minh họa lịch sử, mô hình khái niệm và bằng chứng có nguồn. Chưa có video hoặc thumbnail thực tế được tạo trong bộ tài liệu prompt.
+
+Bản tiếng Anh có cue theo lời nói và thời gian. Các bản ngôn ngữ khác được căn theo chương, không phải theo từng cảnh. Năm giọng giữ tốc độ cơ sở 0,98×; các giọng còn lại được căn tốc độ theo chương trong khi giữ cao độ gốc. Các bản ghi dùng backend cục bộ được chuẩn bị cho Linux từ mã nguồn Melo có commit 4f4fa1d72d976d6e2b9c94f906b0e12c6a2cf043; đây không phải quy trình GUI trên Windows. Việc nghe duyệt độc lập bởi biên tập viên bản ngữ vẫn đang chờ.
+
+Tải về
+
+Sau khi bản phát hành được đăng, tải gói kịch bản/prompt và gói âm thanh riêng từ mục Releases có thẻ nepal-22m32s-20261203. Dùng tệp SHA256SUMS.txt để kiểm tra các tệp tài liệu; đối chiếu SHA256 trong báo cáo giọng cho từng MP3. Nếu chưa thấy bản phát hành hoặc liên kết tải, bộ tài liệu chưa được xuất bản công khai—không coi thư mục chuẩn bị là liên kết tải công khai.
+
+Trước khi xuất bản, xác nhận mọi đường dẫn và checksum trong danh mục READY khớp với các tệp đã hoàn tất. Không tuyên bố đã có video, thumbnail kết xuất, hoặc nghe duyệt độc lập khi các bước đó chưa thực sự hoàn tất.

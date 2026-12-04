@@ -1,0 +1,143 @@
+{
+  "topic": "Nepal",
+  "duration": 1352,
+  "words": 3357,
+  "english_cues": 209,
+  "cue_duration_range": [
+    3.014541667000003,
+    9.974532313000054
+  ],
+  "caveat_and_turn_starts": [
+    112,
+    232,
+    352,
+    472,
+    592,
+    712,
+    832,
+    952,
+    1072,
+    1192,
+    1344
+  ],
+  "central_question_before30": 11.19435331632653,
+  "first_concrete_discovery": 32.49396003401361,
+  "rehook_anchors": [
+    {
+      "time": 0.0,
+      "section": 1,
+      "text": "A small flame burns beside running water. What is feeding it, high in the Himalaya?"
+    },
+    {
+      "time": 59.183833333,
+      "section": 1,
+      "text": "A tiny source of heat becomes more noticeable against that enormous setting. For pilgrims, this is more than a geological curiosity."
+    },
+    {
+      "time": 120.0,
+      "section": 2,
+      "text": "A wall runs around closely packed houses in Lo Manthang. From outside, the town looks like an island of white buildings in a dry landscape."
+    },
+    {
+      "time": 177.273625,
+      "section": 2,
+      "text": "The royal institution lasted into the modern era. Its official status ended in two thousand eight, during Nepal's wider political transformation."
+    },
+    {
+      "time": 240.0,
+      "section": 3,
+      "text": "A carved timber window looks down onto a trading street in Bandipur. The carving survives. The flow of travellers beneath it has changed."
+    },
+    {
+      "time": 300.968879252,
+      "section": 3,
+      "text": "Timber still needs attention. Houses which remain useful have to be maintained, adapted, and occupied."
+    },
+    {
+      "time": 360.0,
+      "section": 4,
+      "text": "A bright temple facade rises above the plains at Janakpur. Its arches and repeated openings seem to promise a very old story."
+    },
+    {
+      "time": 416.912881803,
+      "section": 4,
+      "text": "Water adds another pattern. Janakpur's ponds are part of its sacred and urban landscape."
+    },
+    {
+      "time": 480.0,
+      "section": 5,
+      "text": "Two rivers meet beside Panauti. Local tradition also speaks of an unseen third river."
+    },
+    {
+      "time": 541.09375,
+      "section": 5,
+      "text": "That story is sometimes turned into a much stronger claim: that the town is protected from earthquakes."
+    },
+    {
+      "time": 600.0,
+      "section": 6,
+      "text": "A dark opening leads into the stone at Halesi. The threshold is physical. The meanings carried across it are not all the same."
+    },
+    {
+      "time": 663.380869048,
+      "section": 6,
+      "text": "The rock controls the sequence of arrival."
+    },
+    {
+      "time": 720.0,
+      "section": 7,
+      "text": "A drop hangs from the ceiling of Siddha Gufa. Below it, stone has grown into shapes which seem much too large to begin with something so small."
+    },
+    {
+      "time": 776.085291667,
+      "section": 7,
+      "text": "Material gradually accumulates instead of simply being carried away. A stalactite hangs down. A stalagmite rises from below."
+    },
+    {
+      "time": 840.0,
+      "section": 8,
+      "text": "A narrow path crosses open grass at Khaptad."
+    },
+    {
+      "time": 901.4786875,
+      "section": 8,
+      "text": "A landscape can be protected for its natural features while carrying memories and practices which matter to people."
+    },
+    {
+      "time": 960.0,
+      "section": 9,
+      "text": "A cable car cabin moves above a green hillside toward Manakamana. The destination is a shrine."
+    },
+    {
+      "time": 1017.543166667,
+      "section": 9,
+      "text": "That offers a useful comparison with the old towns. A route is never just a line on a map."
+    },
+    {
+      "time": 1080.0,
+      "section": 10,
+      "text": "A large footprint interrupts a smooth surface of snow. The photograph is convincing as an image. The harder question is what made the mark."
+    },
+    {
+      "time": 1138.675636054,
+      "section": 10,
+      "text": "The remaining specimen came from a dog."
+    },
+    {
+      "time": 1200.0,
+      "section": 11,
+      "text": "Dark openings cross an exposed cliff in Mustang. From the valley, they look like windows cut far above the ground."
+    },
+    {
+      "time": 1262.603878401,
+      "section": 11,
+      "text": "Such finds connect the valley to skills and exchanges beyond the nearest settlement."
+    },
+    {
+      "time": 1322.603,
+      "section": 11,
+      "text": "communities, inherited stories, and evidence that can be checked."
+    }
+  ],
+  "caption_notes": "Provider sentence/unit boundaries; any estimated caption splits logged, speech never cut."
+}

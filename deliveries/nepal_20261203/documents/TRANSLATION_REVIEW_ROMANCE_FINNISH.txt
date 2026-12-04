@@ -1,0 +1,22 @@
+Nepal documentary translation spot check
+
+Completed locales
+es-ES (16 overrides)
+fr-FR (18 overrides)
+pt-PT (20 overrides)
+fi-FI (29 overrides)
+
+Critical units checked per locale
+3, 4, 8, 11, 17, 19, 20, 35, 36, 49, 50, 55, 57, 70, 71, 72, 77, 78, 85, 91, 106, 112, 114, 117, 118
+
+Ordinary units sampled per locale
+1, 30, 66, 123
+
+Corrected the Finnish date of wider foreign access to Upper Mustang from the 1890s to the 1990s. Restored the direction of mineral deposition and the term for a ceiling stalactite. Clarified the location and count of water spouts, the attribution and earthquake implications of Panauti's single-rock tradition, and the provenance of the nine samples attributed to yetis. The revised passages preserve eight bear and one dog identification and give the cave count as a regional estimate. The Portuguese revision also restores the detail that pilgrims previously made the demanding journey to Manakamana on foot.
+
+Chapter openings checked per locale
+1, 2, 12, 13, 23, 24, 34, 35, 45, 46, 56, 57, 67, 68, 79, 80, 90, 91, 101, 102, 113, 114
+
+The follow-up pass checked names and geography in the first two body units of each chapter. It anchors Khaptad explicitly in western Nepal, restores the closely spaced houses of Lo Manthang and Bandipur’s hill setting, and clarifies several Finnish descriptions of the landscape and cave features. All four existing unit 55 overrides treat the single-rock account as a local story or tradition.
+
+Overrides are keyed by original unit ID in input/REVIEW_ROMANCE_FINNISH.json. This was a source-to-draft spot check. Independent native editorial and listening reviews remain unverified.

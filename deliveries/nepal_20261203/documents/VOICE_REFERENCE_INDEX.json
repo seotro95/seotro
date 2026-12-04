@@ -1,0 +1,274 @@
+[
+  {
+    "locale": "en-US",
+    "voice_id": "en-US-AndrewNeural",
+    "engine": "edge",
+    "backend_language": "en-US",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_My_Tieng_Anh_22m32s.mp3",
+    "reference_full_audio_sha256": "d24b54695180fdde259c3a07935c54f354eab83332161cc70248d4607fa6c3d9",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/en-US.mp3",
+    "reference_excerpt_sha256": "09764f5aa2c4d3848caea09acf10ec475a2c362e8909f7c3e0ecc5d58c0d3c93",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "vi-VN",
+    "voice_id": "vi-VN-NamMinhNeural",
+    "engine": "edge",
+    "backend_language": "vi-VN",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Viet_Nam_Nam_Minh_22m32s.mp3",
+    "reference_full_audio_sha256": "eae29d19dd1254b17c6de136470d305249ca226266a60656c2b0412971c865e8",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/vi-VN.mp3",
+    "reference_excerpt_sha256": "bd7ec96580b7bbf7472476ba4e7e1416489879941778b2a1c245f06a26db37cc",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "es-ES",
+    "voice_id": "es-ES-AlvaroNeural",
+    "engine": "edge",
+    "backend_language": "es-ES",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Tay_Ban_Nha_22m32s.mp3",
+    "reference_full_audio_sha256": "62ac5668d783159c36d8ddaf81f3ade27d4f6d9d5efc7d5a160c933786c6e6c3",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/es-ES.mp3",
+    "reference_excerpt_sha256": "7f4a34b9ba98e358b466ed899799e408fedb5d56a3bf22905ec5dc2243aa6f7c",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fr-FR",
+    "voice_id": "fr-FR-YvesNeural",
+    "engine": "edge",
+    "backend_language": "fr-FR",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Phap_Yves_22m32s.mp3",
+    "reference_full_audio_sha256": "5233b2a1dd2fe5b1b43360a4c2312370ce6689185bfc366c0c6d04356723e0d1",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/fr-FR.mp3",
+    "reference_excerpt_sha256": "33f5aba657b8d40d467ef66aa225086b1ac8138a8d465f2bd481e6e0928fd8fc",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ja-JP",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "JP",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Nhat_Ban_22m32s.mp3",
+    "reference_full_audio_sha256": "ef5ec328257ebb58db0e9abeff3733e9cf1fe8101aecf2ca5d2e9c86124589e2",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/ja-JP.mp3",
+    "reference_excerpt_sha256": "46f1a1cb9a469661045f4c5d7534b2683dc5a081cabf6ba3fe94da454a100de0",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "ko-KR",
+    "voice_id": "supertonic:5",
+    "engine": "supertonic",
+    "backend_language": "KR",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Han_Quoc_22m32s.mp3",
+    "reference_full_audio_sha256": "1f4c187ce67473cc42ed91e55b7d058f77753d5c0f629bec5cf1ac505df9dad8",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/ko-KR.mp3",
+    "reference_excerpt_sha256": "5ebf98a1ca21f9519eccc81baf98ef4cfd9f0002921541ab417d60b30642ed45",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "de-DE",
+    "voice_id": "piper:de_DE-thorsten-medium:0",
+    "engine": "piper",
+    "backend_language": "DE",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Duc_22m32s.mp3",
+    "reference_full_audio_sha256": "c13c62f7a6bf7f626b946fa9f975f0e9641e5f1aba8fd64f9c3a319c30630909",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/de-DE.mp3",
+    "reference_excerpt_sha256": "c8b61ef70488121cc7b1b2445510841455217690b329490cac7ecfe221eb3cdb",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "it-IT",
+    "voice_id": "piper:it_IT-riccardo-x_low:0",
+    "engine": "piper",
+    "backend_language": "IT",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Y_22m32s.mp3",
+    "reference_full_audio_sha256": "7980dd572f521424a8c13d5448600f8925f9f78286004dc3cb0131ee249111af",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/it-IT.mp3",
+    "reference_excerpt_sha256": "faa419e07032b0e28ea7563850cd172e93b1d09ebe435e31127baa17683b6637",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pt-PT",
+    "voice_id": "pt-PT-DuarteNeural",
+    "engine": "edge",
+    "backend_language": "pt-PT",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Bo_Dao_Nha_22m32s.mp3",
+    "reference_full_audio_sha256": "7ce7f483d218e841eedbac7db1d297a1669839a31d593d76359104d6744351bd",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/pt-PT.mp3",
+    "reference_excerpt_sha256": "c1bbe3add699ea37e920bcc258520dee608721d7eb49a647d866aa3b3016e7d6",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nl-NL",
+    "voice_id": "piper:nl_NL-pim-medium:0",
+    "engine": "piper",
+    "backend_language": "NL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Ha_Lan_22m32s.mp3",
+    "reference_full_audio_sha256": "78e0511ff4d253af7d879c2a169adbd1af16136e6d78f85cbe1335b06b72a696",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/nl-NL.mp3",
+    "reference_excerpt_sha256": "62e3b694187f6794a51df35e2bc0295086648990b67452c8ebc4989e453c0571",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "pl-PL",
+    "voice_id": "piper:pl_PL-mc_speech-medium:0",
+    "engine": "piper",
+    "backend_language": "PL",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Ba_Lan_22m32s.mp3",
+    "reference_full_audio_sha256": "fb943a25dd49c63e9e8a52ab69caac83cb44ecea57d4725b23e049cf49750423",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/pl-PL.mp3",
+    "reference_excerpt_sha256": "c3938c0cf0fbedb8f5fbe490891e6fdfd598d0e280cb13becd04a59a8f9ec37d",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "sv-SE",
+    "voice_id": "piper:sv_SE-nst-medium:0",
+    "engine": "piper",
+    "backend_language": "SV",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Thuy_Dien_22m32s.mp3",
+    "reference_full_audio_sha256": "8064da8b9de46e07ccf9b7fbf0555cd3bf15008998a29cf6b47d61cd44001360",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/sv-SE.mp3",
+    "reference_excerpt_sha256": "e1b17e3a73802aee77f6aa311b44c01ed66bb3d8c7e6b7b2753a648a71e9cdfe",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "da-DK",
+    "voice_id": "piper:da_DK-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "DA",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Dan_Mach_22m32s.mp3",
+    "reference_full_audio_sha256": "0a05cf396b1194f47b64307d2605244efcee47976ceccc9cdf1fad1b1d77e4c2",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/da-DK.mp3",
+    "reference_excerpt_sha256": "8179fd058dd8fc41756695a3244d14dcdd4f97c9b36abcacaf4e45a2fe56b623",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "fi-FI",
+    "voice_id": "fi-FI-HarriNeural",
+    "engine": "edge",
+    "backend_language": "fi-FI",
+    "base_speed": 0.98,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Phan_Lan_22m32s.mp3",
+    "reference_full_audio_sha256": "c571a78a1984648a2c523f646d2ce6bf016c633a132535d3fc677dd34e2f7ee7",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/fi-FI.mp3",
+    "reference_excerpt_sha256": "668f4d15bd11814b90082ae0c51d8cfef7dfa62bdf2c2691274d93727687f840",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "nb-NO",
+    "voice_id": "piper:no_NO-talesyntese-medium:0",
+    "engine": "piper",
+    "backend_language": "NO",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Na_Uy_22m32s.mp3",
+    "reference_full_audio_sha256": "d4a3b9764c9a3799dec50b8a856d9c7e178045885def72eda3334df5b52b9a87",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/nb-NO.mp3",
+    "reference_excerpt_sha256": "e5e166efffa007ed5181eade86d8a5dfcf3f3f3f45843fe93778004dbfc9df22",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "cs-CZ",
+    "voice_id": "piper:cs_CZ-jirka-medium:0",
+    "engine": "piper",
+    "backend_language": "CS",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_Sec_22m32s.mp3",
+    "reference_full_audio_sha256": "a04a76d0cac80cb9b83448c04e1adf1638a1f297c3ab54dea7efdb1e0e9c6c5b",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/cs-CZ.mp3",
+    "reference_excerpt_sha256": "1b8c564dc56c205de65bbca8624b3575b81d92a755933f8aefe38efd241da18e",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  },
+  {
+    "locale": "hi-IN",
+    "voice_id": "piper:hi_IN-rohan-medium:0",
+    "engine": "piper",
+    "backend_language": "HI",
+    "base_speed": 1.0,
+    "reference_full_audio_url": "https://github.com/seotro95/seotro/releases/download/nepal-22m32s-20261203/NEPAL_An_Do_22m32s.mp3",
+    "reference_full_audio_sha256": "e9687de6687d8779cee60f04ba1dc703817319e7a3951c098c23d15d4cc923c7",
+    "reference_excerpt_local": "/workspace/series_current/NEPAL_REFERENCE_15S/hi-IN.mp3",
+    "reference_excerpt_sha256": "542069a3b52ea84892d0469fd3ecc888e7fa73a3803ade6c302a22f756859c2c",
+    "reference_excerpt_approximately_seconds": [
+      0,
+      15
+    ],
+    "reference_sample_listened_and_approved_by_user": false
+  }
+]

@@ -1,0 +1,7 @@
+NEPAL DOCUMENTARY — JAPANESE, HINDI AND KOREAN TRANSLATION REVIEW
+
+Compared MADLAD draft narration to the frozen English source and the production fact notes. Japanese (ja-JP), Hindi (hi-IN), and Korean (ko-KR) each received corrections for the same 40 units. The reviewed IDs were 1, 2, 3, 4, 8, 11, 12, 17, 19, 20, 30, 35, 36, 39, 49, 50, 55, 56, 57, 66, 67, 70, 71, 72, 77, 78, 84, 85, 90, 91, 105, 106, 107, 111, 112, 113, 114, 117, 118, and 123.
+
+input/REVIEW_ASIAN.json contains targeted corrections. The Japanese and Korean IDs above are the scope of their text review. Hindi required a full replacement after the draft introduced unrelated content and incorrect locations and research findings. input/authored/hi-IN.txt contains a complete 11-chapter Hindi adaptation of the frozen English narration, with facts checked against FACTS_AND_SOURCES.txt.
+
+No independent native editorial pass, listening pass, or audio timing verification was conducted as part of this review.

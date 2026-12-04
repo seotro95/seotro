@@ -1,0 +1,94 @@
+{
+  "checked_used_units": 1688,
+  "explicit_corrected_units": {
+    "es-ES": 16,
+    "fr-FR": 18,
+    "pt-PT": 20,
+    "fi-FI": 29,
+    "ja-JP": 40,
+    "ko-KR": 40,
+    "de-DE": 14,
+    "it-IT": 11,
+    "nl-NL": 13,
+    "pl-PL": 15,
+    "sv-SE": 14,
+    "da-DK": 15,
+    "nb-NO": 18,
+    "cs-CZ": 14
+  },
+  "numeric_tokens_for_context_review": [
+    {
+      "locale": "fi-FI",
+      "unit": 118,
+      "source": "at samdzong, tombs dating roughly to the fifth through seventh centuries preserved evidence including textiles and metal objects. such finds connect the valley to skills and exchanges beyond the nearest settlement.",
+      "unexpected_numbers": [
+        400,
+        600
+      ],
+      "voice": "Samdzongin haudoista, jotka ovat peräisin noin 400–600-luvuilta, on löydetty tekstiilejä ja metalliesineitä. Tällaiset löydöt yhdistävät laakson taitoihin ja vaihtoon lähimmän kylän ulkopuolella."
+    },
+    {
+      "locale": "sv-SE",
+      "unit": 118,
+      "source": "at samdzong, tombs dating roughly to the fifth through seventh centuries preserved evidence including textiles and metal objects. such finds connect the valley to skills and exchanges beyond the nearest settlement.",
+      "unexpected_numbers": [
+        400,
+        600
+      ],
+      "voice": "I Samdzong finns gravar från ungefär 400- till 600-talet med bevarade textilier och metallföremål. Sådana fynd kopplar samman dalen med färdigheter och utbyten bortom närmaste bosättning."
+    },
+    {
+      "locale": "nb-NO",
+      "unit": 118,
+      "source": "at samdzong, tombs dating roughly to the fifth through seventh centuries preserved evidence including textiles and metal objects. such finds connect the valley to skills and exchanges beyond the nearest settlement.",
+      "unexpected_numbers": [
+        400,
+        600
+      ],
+      "voice": "Ved Samdzong er det funnet graver fra omtrent 400- til 600-tallet som inneholder tekstiler og metallgjenstander. Slike funn knytter dalen til ferdigheter og utveksling utover nærmeste bosetning."
+    }
+  ],
+  "authored_languages": [
+    "vi-VN",
+    "hi-IN"
+  ],
+  "independent_native_editor_and_listening_review": false,
+  "note": "This is a limited numeric safeguard, alongside targeted semantic checks; written-out numbers and equivalent local units require context.",
+  "accepted_context_equivalences": [
+    {
+      "locale": "fi-FI",
+      "unit": 118,
+      "source": "at samdzong, tombs dating roughly to the fifth through seventh centuries preserved evidence including textiles and metal objects. such finds connect the valley to skills and exchanges beyond the nearest settlement.",
+      "unexpected_numbers": [
+        400,
+        600
+      ],
+      "voice": "Samdzongin haudoista, jotka ovat peräisin noin 400–600-luvuilta, on löydetty tekstiilejä ja metalliesineitä. Tällaiset löydöt yhdistävät laakson taitoihin ja vaihtoon lähimmän kylän ulkopuolella.",
+      "assessment": "Equivalent local notation: the four-hundreds through six-hundreds describe the fifth through seventh centuries, consistent with broad Samdzong dating."
+    },
+    {
+      "locale": "sv-SE",
+      "unit": 118,
+      "source": "at samdzong, tombs dating roughly to the fifth through seventh centuries preserved evidence including textiles and metal objects. such finds connect the valley to skills and exchanges beyond the nearest settlement.",
+      "unexpected_numbers": [
+        400,
+        600
+      ],
+      "voice": "I Samdzong finns gravar från ungefär 400- till 600-talet med bevarade textilier och metallföremål. Sådana fynd kopplar samman dalen med färdigheter och utbyten bortom närmaste bosättning.",
+      "assessment": "Equivalent local notation: the four-hundreds through six-hundreds describe the fifth through seventh centuries, consistent with broad Samdzong dating."
+    },
+    {
+      "locale": "nb-NO",
+      "unit": 118,
+      "source": "at samdzong, tombs dating roughly to the fifth through seventh centuries preserved evidence including textiles and metal objects. such finds connect the valley to skills and exchanges beyond the nearest settlement.",
+      "unexpected_numbers": [
+        400,
+        600
+      ],
+      "voice": "Ved Samdzong er det funnet graver fra omtrent 400- til 600-tallet som inneholder tekstiler og metallgjenstander. Slike funn knytter dalen til ferdigheter og utveksling utover nærmeste bosetning.",
+      "assessment": "Equivalent local notation: the four-hundreds through six-hundreds describe the fifth through seventh centuries, consistent with broad Samdzong dating."
+    }
+  ],
+  "unresolved_numeric_flags": [],
+  "status": "PASS"
+}
