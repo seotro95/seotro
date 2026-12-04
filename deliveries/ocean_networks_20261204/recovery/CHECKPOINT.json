@@ -93,6 +93,16 @@
       "report_blob_sha": "f1aa3b066399ac729bf7ed2f38ab1c625f2f8e8f",
       "input_blob_sha": "cd82b7c32917075f6bba1a164080290d3084f7b5"
     },
+    "hi-IN": {
+      "path": "voices/OCEAN_An_Do_20m42s.mp3",
+      "blob_sha": "bff7b2b6a9f4a9b839aa6fd4d26ceed47c00e610",
+      "sha256": "993b8382208d25b57d2971cf439b7d3bf66e0aa8c94a5eab138723bfe1d73557",
+      "bytes": 14904620,
+      "voice_id": "piper:hi_IN-rohan-medium:0",
+      "script_sha256": "b85298ce5b656fe458f66cb0ae46619f8b6a86a36f4f4c94cac14e3725a948dc",
+      "report_blob_sha": "19fd87ffc1b60cde7f1f4314b4072b05543d6df7",
+      "input_blob_sha": "dabc25ba1bbc5e938a84ba53cf85c6f2663aac1b"
+    },
     "it-IT": {
       "path": "voices/OCEAN_Y_20m42s.mp3",
       "blob_sha": "2451ca8db6e3aadd339045d52f7880a6235d4321",
