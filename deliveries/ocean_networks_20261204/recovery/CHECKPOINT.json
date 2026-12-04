@@ -25,13 +25,13 @@
   "voices": {
     "en-US": {
       "path": "voices/OCEAN_My_Tieng_Anh_20m42s.mp3",
-      "blob_sha": "49a657a84bc09e9597050e3ea3c1e277b676cd81",
-      "sha256": "1f9f8732dd3c49f1f5f1218c4696541686389ac59f8ecb2c6b5f37a32aa66865",
+      "blob_sha": "4740e06d2a49f8997e169551403122d81dacd12e",
+      "sha256": "f7bda2ffcd0bb467e75421d591497c364e36189a1048a253f4ad4c83713657e6",
       "bytes": 14904620,
       "voice_id": "en-US-AndrewNeural",
-      "script_sha256": "94795d06dd564911357ed04d0726acfd4e89d4e27561ab9ceb28ba7245a4e434",
-      "report_blob_sha": "4261b2dd6a1272b26449217d168f2352d299f6a4",
-      "input_blob_sha": "ae64a4210a4f33c8ef4cce98d2c263b7016d8b4e"
+      "script_sha256": "67b33e39c3b8a75626cfd661e4d212aa417ec2cbdd1c4c370bbc57d63f24c952",
+      "report_blob_sha": "e394b570514fd285cd09e3bc044558958cf41040",
+      "input_blob_sha": "f3a9f300ffce204a47709e8f3ff8bea96a122546"
     }
   }
 }
