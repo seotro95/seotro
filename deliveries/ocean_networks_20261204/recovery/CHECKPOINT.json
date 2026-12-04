@@ -43,6 +43,16 @@
       "report_blob_sha": "17b5792272bef45cc6d25ded4b3ba7ebe83dd1cb",
       "input_blob_sha": "16e985475cafbba3c2976a5bdf270d08aa8d751c"
     },
+    "fr-FR": {
+      "path": "voices/OCEAN_Phap_Yves_20m42s.mp3",
+      "blob_sha": "e5a660e7b7922e6c662588cb5d5f85529c645678",
+      "sha256": "00fa91598eaa45da250c18852a2ded45d984f30b1e374afd79277e50a45c70ef",
+      "bytes": 14904620,
+      "voice_id": "fr-FR-YvesNeural",
+      "script_sha256": "9740462bbcac6e4e306c382742ca7b3b8151c7825352906de90b41984d237605",
+      "report_blob_sha": "f1aa3b066399ac729bf7ed2f38ab1c625f2f8e8f",
+      "input_blob_sha": "cd82b7c32917075f6bba1a164080290d3084f7b5"
+    },
     "vi-VN": {
       "path": "voices/OCEAN_Viet_Nam_Nam_Minh_20m42s.mp3",
       "blob_sha": "391f34de2ebd43acecf547e12bc05b9078494b64",
