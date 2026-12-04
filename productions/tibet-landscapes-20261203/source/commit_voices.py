@@ -35,6 +35,8 @@ def main(transfer_languages):
     assert reviewed and set(transfer_languages) <= reviewed
     for language in dict.fromkeys(transfer_languages):
         files.extend((f'{language.upper()}_MASTER_TRANSFER.json', f'QA_{language}.json', f'SCRIPT_{language}.txt'))
+        coverage = ROOT / f'{language.upper()}_PROVIDER_TEXT_COVERAGE.json'
+        if coverage.exists():files.append(coverage.name)
         entries.extend(json.loads((ROOT / f'{language}-tree-entries.json').read_text()))
         if language in ('fi', 'vi'):
             entries.append(dict(
