@@ -94,6 +94,7 @@ def main():
         links.extend([f'{profile["country"]} — {profile["name"]}', asset_url + filename, ''])
         print('FINAL_FULL_DECODE_PASSED', language, flush=True)
 
+    assert len({report['sha256'] for report in reports}) == voice_count, 'Duplicate audio masters across languages'
     completed = [report['language'] for report in reports]
     state = dict(
         stage='all_17_voices_complete', project=config['project'], target_seconds=seconds,
@@ -113,6 +114,7 @@ def main():
         'Mười hai bản còn lại căn theo từng đoạn tiếng Anh. Tất cả giữ nguyên cao độ.\n'
         f'Mỗi bản MP3 đã được giải mã trọn vẹn và xác minh đủ {frames:,} mẫu đơn kênh ở 48 kHz. '
         'Báo cáo QA ghi mã giọng, SHA-256 của MP3, SHA-256 của kịch bản và kết quả đối chiếu từng đoạn.\n'
+        'Chưa kiểm nghe độc lập toàn bộ bản đọc bởi người bản ngữ từng nước. Backend gốc Melo chạy trên Linux; không chạy giao diện Windows. Bộ này chưa bao gồm MP4 dựng cuối.\n'
         f'Bộ tài liệu gồm kịch bản, phụ đề, danh mục nguồn, hướng dẫn dựng và {prompt_count} prompt cảnh im lặng '
         f'chia thành {prompt_files} tệp TXT.\n', encoding='utf-8',
     )

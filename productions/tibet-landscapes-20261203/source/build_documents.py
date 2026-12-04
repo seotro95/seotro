@@ -60,8 +60,9 @@ qa=dict(status='passed',target_seconds=TARGET,english_words=len(script.split()),
 assert sum(p['use_seconds'] for p in plans)==TARGET and len({p['prompt'] for p in plans})==125
 assert all(p['prompt'].endswith('Video không có âm thanh, không có lời nói.') for p in plans)
 dump(D/'DOCUMENT_QA.json',qa)
-for name in ['5_TIEU_DE_VA_THUMBNAIL.txt','PHAN_TICH_BAI_NGUON.txt','NGUON_VA_KIEM_CHUNG.txt','HUONG_DAN_DUNG.txt','VOICE_PROFILES_LOCKED.json','research_KAILASH_KHYUNGLUNG_ZANDA.txt']:
+for name in ['5_TIEU_DE_VA_THUMBNAIL.txt','PHAN_TICH_BAI_NGUON.txt','NGUON_VA_KIEM_CHUNG.txt','HUONG_DAN_DUNG.txt','VOICE_PROFILES_LOCKED.json','research_KAILASH_KHYUNGLUNG_ZANDA.txt','QUY_TRINH_TIEP_TUC.txt']:
  if (R/name).exists():shutil.copyfile(R/name,D/name)
+for editorial in sorted(R.glob('EDITORIAL_*.txt')):shutil.copyfile(editorial,D/editorial.name)
 with zipfile.ZipFile(D/'TIBET_LANDSCAPES_13_TXT_PROMPTS.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in sorted(P.glob('*.txt')):z.write(p,p.name)
 with zipfile.ZipFile(D/'TIBET_LANDSCAPES_TAI_LIEU_20m42s.zip','w',zipfile.ZIP_DEFLATED) as z:
