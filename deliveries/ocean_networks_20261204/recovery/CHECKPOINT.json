@@ -23,6 +23,16 @@
     "vi-VN"
   ],
   "voices": {
+    "cs-CZ": {
+      "path": "voices/OCEAN_Sec_20m42s.mp3",
+      "blob_sha": "e41d56d70b7f2cbb7ae81f44d1591a3367cea609",
+      "sha256": "f6884f0672947c2d62bda3332b5b104a66bdb18eceb01cf33dc97bdfb842efff",
+      "bytes": 14904620,
+      "voice_id": "piper:cs_CZ-jirka-medium:0",
+      "script_sha256": "9641913a251c5184901149e5f0d170cd9b27d38683defdd5e9a6b2aaa580bb3f",
+      "report_blob_sha": "2f49c235587aaa328be0c21388f0d9518e7529de",
+      "input_blob_sha": "786997adfda820767a94030998b3bbd064a5efc7"
+    },
     "da-DK": {
       "path": "voices/OCEAN_Dan_Mach_20m42s.mp3",
       "blob_sha": "9520b0c152108dec37d9b11ac41417807ed2998c",
