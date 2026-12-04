@@ -1,0 +1,36 @@
+name: Publish Sapiens Last Humans 21m22 package
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sapiens-last-humans-21m22-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify production package
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat delivery/sapiens-last-humans-21m22/Sapiens-Last-Humans-21m22-17-Voices.zip.part-* > "$RUNNER_TEMP/Sapiens-Last-Humans-21m22-17-Voices.zip"
+          cp delivery/sapiens-last-humans-21m22/Sapiens-Last-Humans-SHA256SUMS.txt "$RUNNER_TEMP/"
+          cd "$RUNNER_TEMP"
+          sha256sum --check Sapiens-Last-Humans-SHA256SUMS.txt
+          python - <<'PYCODE'
+          import zipfile
+          with zipfile.ZipFile("Sapiens-Last-Humans-21m22-17-Voices.zip") as archive:
+              assert archive.testzip() is None
+              assert sum(name.endswith(".flac") for name in archive.namelist()) == 17
+          PYCODE
+      - name: Upload and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release upload sapiens-last-humans-21m22-17voices-v1 "$RUNNER_TEMP/Sapiens-Last-Humans-21m22-17-Voices.zip" "$RUNNER_TEMP/Sapiens-Last-Humans-SHA256SUMS.txt" --clobber
+          gh release edit sapiens-last-humans-21m22-17voices-v1 --draft=false --latest=false
