@@ -23,6 +23,16 @@
     "vi-VN"
   ],
   "voices": {
+    "de-DE": {
+      "path": "voices/OCEAN_Duc_20m42s.mp3",
+      "blob_sha": "f6b368bab0f165f1803f6e634825db9d5ff0f274",
+      "sha256": "6f81f870db6bd092ca7f419aecf0e1926e2249f5358ef37dc276e7e8a611bb23",
+      "bytes": 14904620,
+      "voice_id": "piper:de_DE-thorsten-medium:0",
+      "script_sha256": "011cfa7bb580a510aa9453495762bfedb92218fa6a6e0daff37527570213e17f",
+      "report_blob_sha": "df8855e0dadaea8099819c8614700aa7f4d00ac5",
+      "input_blob_sha": "e01b80f7b2f3ac8223f5a833ab16b5266e22b0ad"
+    },
     "en-US": {
       "path": "voices/OCEAN_My_Tieng_Anh_20m42s.mp3",
       "blob_sha": "4740e06d2a49f8997e169551403122d81dacd12e",
