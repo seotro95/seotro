@@ -1,0 +1,62 @@
+{
+  "filename": "TEMPLAR_LEDGER_Phan_Lan.mp3",
+  "bytes": 21312812,
+  "sha256": "114bde2c6925868613dc5480eb17b325c3067dad2f52aa465a910d6a90aa246d",
+  "parts": [
+    {
+      "name": "FI_001.bin",
+      "bytes": 2097152,
+      "sha256": "59561256a6d83acf1b00acb0eae8a0df5d53ddd4a6c96b3dfa13cb66b6ef957f"
+    },
+    {
+      "name": "FI_002.bin",
+      "bytes": 2097152,
+      "sha256": "c999fafd80609735586cf634d3aad7b80177ac8aaf849c7b356b8b250fc387f0"
+    },
+    {
+      "name": "FI_003.bin",
+      "bytes": 2097152,
+      "sha256": "55cb9b5ad32f388513ea151a3377f31e8fda878f79288b0644128dbd93e14f65"
+    },
+    {
+      "name": "FI_004.bin",
+      "bytes": 2097152,
+      "sha256": "07cb5ddf087b02395d5ce863813d52ef88029d51cdf1e737e4e17a93a79486f0"
+    },
+    {
+      "name": "FI_005.bin",
+      "bytes": 2097152,
+      "sha256": "8edd0b1e39d2390ef63a28499462b46a00814f30946d86ef3f7366c0de01df60"
+    },
+    {
+      "name": "FI_006.bin",
+      "bytes": 2097152,
+      "sha256": "3df140f97a17c2ac3d2ce2e2b5bc1f9bd579f82a71f96894aa4ddf333d271c28"
+    },
+    {
+      "name": "FI_007.bin",
+      "bytes": 2097152,
+      "sha256": "4c523e0803f083318682eab7621a344c18f4e14790dde32a788cf4324e5ae523"
+    },
+    {
+      "name": "FI_008.bin",
+      "bytes": 2097152,
+      "sha256": "2011608428624ef8b95207d9642fcf355329d00c7914e12b50efd85cb45d8b04"
+    },
+    {
+      "name": "FI_009.bin",
+      "bytes": 2097152,
+      "sha256": "00a0cb13063cff029819b660ced6fd573a03331557aed85e7e4b964386dd43d9"
+    },
+    {
+      "name": "FI_010.bin",
+      "bytes": 2097152,
+      "sha256": "025c1fa044feb9c9a487016f44e386c783693b1e174edc2f9a0d18f47c7cba53"
+    },
+    {
+      "name": "FI_011.bin",
+      "bytes": 341292,
+      "sha256": "18cc7005ab606c40fda9f7fcb4157adf9b6d167039c5925b93609c93fe62a23c"
+    }
+  ]
+}
