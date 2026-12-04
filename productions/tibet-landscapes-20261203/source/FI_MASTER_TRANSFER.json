@@ -1,0 +1,57 @@
+{
+  "filename": "TIBET_LANDSCAPES_Phan_Lan.mp3",
+  "bytes": 19872812,
+  "sha256": "5ed334bdedfc44870171a2d465e9e9c1fa5bbd2438ab1aa9c84a50264aa0a574",
+  "parts": [
+    {
+      "name": "FI_001.bin",
+      "bytes": 2097152,
+      "sha256": "232936a186766aacd426a53ab79f92833dbe68b31520d35244547723e91b062f"
+    },
+    {
+      "name": "FI_002.bin",
+      "bytes": 2097152,
+      "sha256": "bd38104946a562dd2997d6a7405836d4529ddaa7e770d263a33147e8f0fffb1f"
+    },
+    {
+      "name": "FI_003.bin",
+      "bytes": 2097152,
+      "sha256": "a794556df8100dbf5b3e75815dd2a7ce23d275a1399aa4a97375664af8665f73"
+    },
+    {
+      "name": "FI_004.bin",
+      "bytes": 2097152,
+      "sha256": "3fa19d708039a7792cb3dff5f36353f080f77a5455ec07d964e5ce4fab76255d"
+    },
+    {
+      "name": "FI_005.bin",
+      "bytes": 2097152,
+      "sha256": "297b2d350a67d77f620a1e563836d05dfc1f161fba77fcf9b08de7fd3e8c4de4"
+    },
+    {
+      "name": "FI_006.bin",
+      "bytes": 2097152,
+      "sha256": "0bd57ceabf63808584a2928de4890b98696223c26b0c9aaec1b65a0fb8bf11e7"
+    },
+    {
+      "name": "FI_007.bin",
+      "bytes": 2097152,
+      "sha256": "b980f0965a10b139cd8a16fc0f141768d84c7de90e54671aef426a42f22065c0"
+    },
+    {
+      "name": "FI_008.bin",
+      "bytes": 2097152,
+      "sha256": "85151e72ab03318a7e46aa8d275568d966d17f17dfd414dd7a92870020b57c76"
+    },
+    {
+      "name": "FI_009.bin",
+      "bytes": 2097152,
+      "sha256": "f62ca7f2c05a0076a098190250c0529d5e729a9a5768a7cfe38d0bed344d0280"
+    },
+    {
+      "name": "FI_010.bin",
+      "bytes": 998444,
+      "sha256": "b3b18cec185b3d2ad64a93b9a6c5dcf0f30c7d4a768255e5636bf32bfb2aca09"
+    }
+  ]
+}
