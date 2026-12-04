@@ -113,6 +113,16 @@
       "report_blob_sha": "4f911cdac423a8736e71477c06c8cce46aff4331",
       "input_blob_sha": "14fe3ac27b79e2b443a257cc3ef9d47006174417"
     },
+    "ja-JP": {
+      "path": "voices/OCEAN_Nhat_Ban_20m42s.mp3",
+      "blob_sha": "9a8cbb43babbcaa73f95c677f2b6622b58e666ee",
+      "sha256": "a08bf67e9bc05e13a0b1b23689508768138ee8130ad806a3d9b09287ac876273",
+      "bytes": 14904620,
+      "voice_id": "supertonic:5",
+      "script_sha256": "51ad2d7b3e0855dda66331024edf388812d73ceab4903114831ff01d9c6e8e5f",
+      "report_blob_sha": "74750869b414d5200a8ce516a1b0cb9027df7026",
+      "input_blob_sha": "aae7c56a3d5a72d0caa69327099dd2c282f61e27"
+    },
     "nb-NO": {
       "path": "voices/OCEAN_Na_Uy_20m42s.mp3",
       "blob_sha": "dbb635e13a083a86e0f5993912e62afbd0bef393",
