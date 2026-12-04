@@ -21,9 +21,17 @@ jobs:
           sha256sum --check Sapiens-Last-Humans-SHA256SUMS.txt
           python - <<'PYCODE'
           import zipfile
+          from pathlib import Path
           with zipfile.ZipFile("Sapiens-Last-Humans-21m22-17-Voices.zip") as archive:
               assert archive.testzip() is None
               assert sum(name.endswith(".flac") for name in archive.namelist()) == 17
+              voices = Path("voices")
+              voices.mkdir(exist_ok=True)
+              for name in archive.namelist():
+                  if name.endswith(".flac") or name.endswith("-actual.srt"):
+                      (voices / Path(name).name).write_bytes(archive.read(name))
+                  elif name.endswith("05-Voice-profiles.json"):
+                      (voices / "Voice-presets.json").write_bytes(archive.read(name))
           PYCODE
       - name: Upload and publish release
         env:
@@ -32,5 +40,5 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          gh release upload sapiens-last-humans-21m22-17voices-v1 "$RUNNER_TEMP/Sapiens-Last-Humans-21m22-17-Voices.zip" "$RUNNER_TEMP/Sapiens-Last-Humans-SHA256SUMS.txt" --clobber
+          gh release upload sapiens-last-humans-21m22-17voices-v1 "$RUNNER_TEMP/Sapiens-Last-Humans-21m22-17-Voices.zip" "$RUNNER_TEMP/Sapiens-Last-Humans-SHA256SUMS.txt" "$RUNNER_TEMP/voices/"*.flac "$RUNNER_TEMP/voices/"*.srt "$RUNNER_TEMP/voices/Voice-presets.json" --clobber
           gh release edit sapiens-last-humans-21m22-17voices-v1 --draft=false --latest=false
