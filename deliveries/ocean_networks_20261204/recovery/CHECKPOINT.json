@@ -53,6 +53,16 @@
       "report_blob_sha": "bd2731cb5a90258881f75e0248811187c9b9709b",
       "input_blob_sha": "2482e66b24ee36bd1d66aef8ff273ea4a364ea82"
     },
+    "fi-FI": {
+      "path": "voices/OCEAN_Phan_Lan_20m42s.mp3",
+      "blob_sha": "f7bb19b77228ea0a7843c9e747eca25d8993d1cd",
+      "sha256": "00cfb4e8d06e0a0bd8920bd63b4f4ec577a535dcd87676dafb4ae82fbcbb9c3d",
+      "bytes": 14904620,
+      "voice_id": "fi-FI-HarriNeural",
+      "script_sha256": "f3181a4e034df06c40d9ececfd43ed2ad115aad4eabcec150d611269b0dd5f80",
+      "report_blob_sha": "be9bd4de252fdbf7114d324e58b6e65ff1765e9c",
+      "input_blob_sha": "880ce8b1d07b163b58155a897a6284e7e109f5b0"
+    },
     "fr-FR": {
       "path": "voices/OCEAN_Phap_Yves_20m42s.mp3",
       "blob_sha": "e5a660e7b7922e6c662588cb5d5f85529c645678",
