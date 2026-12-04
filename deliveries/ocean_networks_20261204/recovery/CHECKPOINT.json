@@ -42,6 +42,16 @@
       "script_sha256": "654c24fb5187f68e839dcf294c526e5648c2774f0bf411243d8ff15ce98289f9",
       "report_blob_sha": "17b5792272bef45cc6d25ded4b3ba7ebe83dd1cb",
       "input_blob_sha": "16e985475cafbba3c2976a5bdf270d08aa8d751c"
+    },
+    "vi-VN": {
+      "path": "voices/OCEAN_Viet_Nam_Nam_Minh_20m42s.mp3",
+      "blob_sha": "391f34de2ebd43acecf547e12bc05b9078494b64",
+      "sha256": "e7e3951d2030b9b6225b9e19c99e571660fb7215710dff42a69ead52f01d19be",
+      "bytes": 14904620,
+      "voice_id": "vi-VN-NamMinhNeural",
+      "script_sha256": "3d77e067f80830d8cb6f4c58d21f367d4015602c3b9bc3ff995f685c14fbd4fd",
+      "report_blob_sha": "36371406c59a70daa6200b559fa8ceee9e9cc81f",
+      "input_blob_sha": "0de9b51c6433ba8cf2d00c4c0e5f11ec28f88288"
     }
   }
 }
