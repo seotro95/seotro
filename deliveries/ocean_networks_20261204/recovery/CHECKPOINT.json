@@ -53,6 +53,16 @@
       "report_blob_sha": "f1aa3b066399ac729bf7ed2f38ab1c625f2f8e8f",
       "input_blob_sha": "cd82b7c32917075f6bba1a164080290d3084f7b5"
     },
+    "it-IT": {
+      "path": "voices/OCEAN_Y_20m42s.mp3",
+      "blob_sha": "2451ca8db6e3aadd339045d52f7880a6235d4321",
+      "sha256": "81a8a69d4104006b5cdb64dc5062712f7e586d6212e89ec75952d2bbe380e09f",
+      "bytes": 14904620,
+      "voice_id": "piper:it_IT-riccardo-x_low:0",
+      "script_sha256": "4e071c6ade4adeeb8b1609cd8cbee9b400d1c387d4b148db9c0003649837aa5a",
+      "report_blob_sha": "4f911cdac423a8736e71477c06c8cce46aff4331",
+      "input_blob_sha": "14fe3ac27b79e2b443a257cc3ef9d47006174417"
+    },
     "vi-VN": {
       "path": "voices/OCEAN_Viet_Nam_Nam_Minh_20m42s.mp3",
       "blob_sha": "391f34de2ebd43acecf547e12bc05b9078494b64",
