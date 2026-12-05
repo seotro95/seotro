@@ -1,0 +1,21 @@
+QUY TRÌNH LƯU CHO TẬP SAU — UNDERGROUND WORLDS
+
+Tập23:42 =1.422giây,17voice. Nhánh codex/underground-worlds-23m42s-20261204 trong seotro95/seotro, thư mục productions/underground-worlds-20261204/source/, release underground-worlds-23m42s-20261204. Không ghi đè các master đã đạt của tập cũ.
+
+1. Đọc bản chép mới và công thức người dùng. Tách lời quảng bá/giả thuyết khỏi dữ kiện. Ghi URL và phạm vi thật sự đã đọc.
+2. Viết Anh mới có hook một vật và câu hỏi, hỏi chính trước30giây, trả thông tin trước2phút, chi tiết/câu hỏi mới không quá90giây. Mười phần với bốn đoạn/phần; gom giới hạn bằng chứng cuối phần. Số trong lời Anh viết bằng chữ.
+3. prepare_script.py tạo MASTER_EN.json; render_english.py dùng đúng Andrew. Đo raw, sửa lời cần thiết rồi build_english_audio.py giữ0,98×/cao độ gốc. Tập này chín chương142giây, chương cuối144giây; không padding dài để thay nội dung.
+4. Chốt/freeze chữ Anh trước dịch. Tập này dịch trực tiếp bằng các model được phân công, không tự chạy luồng MADLAD. Workflow dịch máy còn để tùy chọn thủ công, không tự khởi động. Các bản dịch JSON có40đoạn, id/section/paragraph và source_sha256 của đúng chữ Anh. Chỉ đánh dấu duyệt sau khi so từng đoạn.
+5. Khóa riêng từng ngôn ngữ trước khi tạo audio. Khi đã báo READY/FROZEN không sửa thầm. Nếu cần sửa, ghi rõ mã đoạn, cập nhật bản lời và tạo lại đúng đoạn thay đổi. Giữ câu hỏi, điều kiện và sự phân biệt sự kiện/lời khai/truyền thuyết. Không dịch Hospitaller thành nhân viên bệnh viện hoặc estate thành quốc gia.
+6. Giữ VOICE_PROFILES_LOCKED.json: AnhAndrew, ViệtNamNamMinh, TâyBanNhaÁlvaro, PhápHenri, BồĐàoNhaDuarte, PhầnLanHarriNeural và các mã Piper/Supertonic đã chốt. Năm giọng sao0,98×, mười hai giọng khác căn từng đoạn. Tất cả không đổi cao độ.
+7. render_country.py tạo từng ngôn ngữ; render_fi_local.py dùng cùng cơ chế với hai lượt Phần Lan đồng thời. Provider Edge phải trả đủ chữ; Piper/Supertonic phải bảo toàn input qua chia đoạn. Khoảng nghỉ/tốc độ không phù hợp thì sửa lời, không bỏ từ hoặc đổi giọng.
+8. transfer_local_voice.py chỉ chuyển master đã đạt, chia phần có hash. Workflow trên GitHub ráp lại bản gốc rồi công bố, không tạo giọng thay thế. Countrypublisher kiểm mã giọng, SHA-256, chữ từng đoạn và toàn bộ MP3.
+9. scene_plan.txt có143cú máy liên tục nguồn10giây; clip cuối dùng2giây. build_documents.py tạo15TXT (13tệp10prompt, tệp cuối4), SRT và timeline từ lời Anh thực tế. Mỗi prompt kết “Video không có âm thanh, không có lời nói.” Không trẻ em và không phòng thí nghiệm.
+10. Khi đủ17master, chạy workflow underground-worlds-20261204-finalize.yml. Nó tải lại audio/kịch bản công khai, so mã giọng/hash/40đoạn, giải mã đủ63.936.000mẫu mono48kHz từng MP3, kiểm các master khác nhau và CRC của ZIP. Chỉ sau đó ghi all_17_voices_complete và manifest tiếp tục.
+11. Giao ZIP17voice, TXT link riêng quốc gia, ZIP17lời đọc, ZIPprompt, TXT5tiêu đề/thumbnail và bộ tài liệu. Chưa có MP4 nếu người dùng mới yêu cầu kịch bản/prompt/voice. Khi có clip để dựng, bỏ audio clip nguồn và đối chiếu từng cảnh với voiceAnh.
+
+Backend gốc Melo được ghim theo source_commit trong hồ sơ. Các backend chạy trên Linux, không tuyên bố mở giao diện Windows. Chưa kiểm nghe độc lập toàn bộ mười bảy bản bởi người bản ngữ; kiểm tra kỹ thuật không chứng minh mọi phát âm đều tự nhiên tuyệt đối.
+
+Tiết kiệm model: Luna cho đọc bản nguồn và các bản dịch Việt/Hindi, Sol cho kiểm chứng, pipeline, cảnh và các nhóm ngôn ngữ; tác giả chính tổng hợp và chịu trách nhiệm đối chiếu/phát hành. Không khẳng định số token hay tiền tiết kiệm cụ thể khi chưa có số đo.
+
+Tập này có 143 prompt, 15 TXT (14×10+3); clip cuối dùng 2 giây. Nội dung đối chiếu bảy công trình: cửa/cột/không khí/hiện vật/niên đại, không kết luận mạng lưới chung. Nghiên cứu gốc lưu RESEARCH_*.txt và SOURCES_*.json. Workflow voices có sự kiện push chỉ để đăng ký, job bị bỏ qua khi push; chỉ chạy khi dispatch thủ công danh sách bản dịch đã khóa. Kịch bản Anh và bản dịch trực tiếp phải qua kiểm tra lời, độ dài và các hash hiện hành.

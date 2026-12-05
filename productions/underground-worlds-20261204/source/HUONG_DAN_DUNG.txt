@@ -1,0 +1,9 @@
+HƯỚNG DẪN DỰNG — UNDERGROUND WORLDS — 23:42
+
+Voice chính chỉ tiếng Anh Andrew; tắt toàn bộ âm thanh clip, không thêm nhạc hay hiệu ứng âm thanh. Đặc điểm âm học được giải thích bằng lời và hình minh họa im lặng.
+143 clip nguồn, mỗi clip tạo 10 giây. Dùng tổng 1.422 giây; clip cuối chỉ dùng hai giây đầu. 15 TXT: mười bốn tệp mười prompt và tệp cuối ba prompt. Không có trẻ em, kể cả trong tượng, tranh, phản chiếu và đám đông. Không dùng phòng thí nghiệm.
+Mở bằng một cửa đá dạng bánh xe và câu hỏi. Trong 30 giây đầu có thể cắt xen chi tiết trục kể (rãnh cửa, hàng giếng, dấu đục, nền đá, đường hầm) theo lời Anh, nhưng giữ vật thể mở đầu đủ rõ để người xem hiểu. Không thêm đoạn intro/logo mở màn kéo dài.
+Đọc TIMELINE_143_CANH.csv hoặc ALL_PROMPTS.json để ghép cảnh theo đoạn voice thật; tránh ghép tuần tự theo tên clip khi nội dung không khớp. Đan xen toàn cảnh định vị, cận hiện vật và cảnh cơ chế minh họa. Cắt rõ khi đổi quốc gia, thời kỳ hoặc loại bằng chứng; dùng match cut hình tròn/cửa/lớp đá có chủ đích.
+Cảnh AI là minh họa. Không dựng một mô hình như bản khảo sát chính xác; không tự tạo đường nối đã được xác minh giữa các công trình. Teotihuacan không có sông thủy ngân hoặc cổng liên chiều đã được chứng minh. Chavín không ghép bát Kền Kền với nơi khai quật kèn vỏ ốc như cùng một phòng. Longyou giữ cột nguyên khối và vân đục; Naours không tự tạo chữ đọc được như văn bản lịch sử.
+Nếu clip thiếu, thay bằng cảnh động liên quan cùng địa điểm/cơ chế, không chèn ảnh có chữ thay đoạn. Phụ đề SRT là tùy chọn, không bắt buộc chèn vào video.
+Bộ sản xuất này cung cấp lời, voice, nguồn, prompt và phụ đề; chưa tạo các clip hoặc dựng MP4 cuối. Chỉ ghi đã hoàn tất giọng khi QA từng nước và kiểm tra giải mã toàn bộ đã đạt.

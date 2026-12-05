@@ -1,0 +1,62 @@
+{
+  "filename": "UNDERGROUND_WORLDS_My_Tieng_Anh.mp3",
+  "bytes": 22752812,
+  "sha256": "2178e8ecc08da13e60d937ae13807212e83ecf6f8900b65d4b38d7f385340f58",
+  "parts": [
+    {
+      "name": "EN_001.bin",
+      "bytes": 2097152,
+      "sha256": "7538a29425877469ad730af4d5ffd4aca6aba7532bfb306a6d2b479df7bf395b"
+    },
+    {
+      "name": "EN_002.bin",
+      "bytes": 2097152,
+      "sha256": "4dcb4b0782d6439541a71cb14b2ac4d82259f557c0939c8b2d3fba561c504453"
+    },
+    {
+      "name": "EN_003.bin",
+      "bytes": 2097152,
+      "sha256": "76fd882eb5e24d3d618835d31b5ba0c570006e25cafda04ebf12025632758363"
+    },
+    {
+      "name": "EN_004.bin",
+      "bytes": 2097152,
+      "sha256": "80087c5fc764e30ea3ba420b69185fb15750ccde888d3cb73e1a37ad90985dbd"
+    },
+    {
+      "name": "EN_005.bin",
+      "bytes": 2097152,
+      "sha256": "4b16ff253315cb8b84fcad2a46613ef992dd8f36fcf95ce81f09e233df12658d"
+    },
+    {
+      "name": "EN_006.bin",
+      "bytes": 2097152,
+      "sha256": "856b9937eccb9dd57c6d69e76386e55127050f3bbfbd1af88089e37f5c900c56"
+    },
+    {
+      "name": "EN_007.bin",
+      "bytes": 2097152,
+      "sha256": "e69390df80af6d81bf8e628b711cdf4c33ed6d036eaae5de4c75fb09ef797f54"
+    },
+    {
+      "name": "EN_008.bin",
+      "bytes": 2097152,
+      "sha256": "e7af32276f09d26080687b5e2ee0e2c9bf5172c951de65434a8cf89bdce48e3a"
+    },
+    {
+      "name": "EN_009.bin",
+      "bytes": 2097152,
+      "sha256": "f35700624e6f110edcf18779232c8be205a87bf2921d99a1a2a5c385091d31df"
+    },
+    {
+      "name": "EN_010.bin",
+      "bytes": 2097152,
+      "sha256": "27aede96495d48faf464ee8cb5b3a738b2d114622d47d5fa549394b3a0f414ce"
+    },
+    {
+      "name": "EN_011.bin",
+      "bytes": 1781292,
+      "sha256": "31b84d1ced715ea811516d034aeebd31226946d26b0a1f968c060bcd8291af79"
+    }
+  ]
+}

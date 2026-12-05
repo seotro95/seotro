@@ -1,0 +1,80 @@
+[
+  {
+    "url": "https://whc.unesco.org/en/list/130",
+    "title": "Ħal Saflieni Hypogeum — UNESCO World Heritage Centre",
+    "read_scope": "Outstanding Universal Value, Brief Synthesis, criterion iii and Authenticity, lines 49–73.",
+    "key_facts": "UNESCO dates cemetery use roughly 4000–2500 BCE, estimates remains of about 7,000 people, describes three rock-cut levels, false trilithon bays and corbelled ceiling imitations, red ochre motifs, niche sound, collective burial and Sleeping Lady. Suggested ritual use of the acoustic effect and burial stages are interpretations."
+  },
+  {
+    "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/",
+    "title": "Ħal Saflieni Hypogeum — Heritage Malta",
+    "read_scope": "Site description, lines 35–45, and FAQ on Sleeping Lady, lines 190–192.",
+    "key_facts": "New house foundations in 1902, Paola, three levels in globigerina limestone, deepest room 10.6 m under street, Sleeping Lady on display in Valletta. Broader chronology given here differs from UNESCO. Use UNESCO’s range with attribution or the shared IV millennium BCE onset."
+  },
+  {
+    "url": "https://heritagemalta.mt/news/a-subterranean-neolithic-masterpiece-the-hal-saflieni-hypogeum/",
+    "title": "A Subterranean Neolithic Masterpiece — The Ħal Saflieni Hypogeum — Heritage Malta",
+    "read_scope": "Article body, lines 23–31, describing tools and route through all three levels.",
+    "key_facts": "Earliest remains about 4000 BCE, nearby Tarxien, stone and antler tools, red ochre spirals and honeycombs, Oracle Room niche, reclining figure on a bed, lowest level about 11 m below the street."
+  },
+  {
+    "url": "https://doi.org/10.15184/aqy.2016.258",
+    "title": "Rupert Till, An archaeoacoustic study of the Ħal Saflieni Hypogeum on Malta — Antiquity (2017)",
+    "read_scope": "Cambridge Core abstract and publication details. Full article behind access controls. Measurement tables read separately in the publisher’s open supplement.",
+    "key_facts": "Systematic measurements tested previous acoustic claims and corroborated some. Significance to ancient rituals is the author’s interpretation."
+  },
+  {
+    "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003598X16002581/resource/name/S0003598X16002581sup001.pdf",
+    "title": "Rupert Till, Ħal Saflieni Hypogeum — Antiquity supplementary material",
+    "read_scope": "Tables S2–S8 on acoustic measurement positions, speech transmission, bass ratio, and octave-by-octave metrics.",
+    "key_facts": "Sound level, speech intelligibility and bass ratios vary by position. At one source/receiver pair the 63 Hz octave band has a much longer measured decay than the 1000 Hz octave band. These are band-specific and position-specific measurements."
+  },
+  {
+    "url": "https://whc.unesco.org/en/list/330/",
+    "title": "Chavin (Archaeological Site) — UNESCO World Heritage Centre",
+    "read_scope": "Outstanding Universal Value, Brief Synthesis, Integrity and Authenticity, lines 45–65.",
+    "key_facts": "Andean ceremonial and pilgrimage centre. Culture developed in the valley between the fifteenth and fifth centuries BCE. Quarried stone buildings enclose internal galleries, vents and drains. Site developed through construction phases. Lists Lanzón and Circular Plaza."
+  },
+  {
+    "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=654",
+    "title": "Chavín de Huántar — MINCETUR national tourism inventory",
+    "read_scope": "Site description and archaeology summary, lines 19–30.",
+    "key_facts": "Site altitude 3180 m, river confluence, approx. 4.53 m granite Lanzón. Register gives a different site chronology and notes 2019 gallery work. Use the contemporary 2022 and 2023 announcements for discovery chronology."
+  },
+  {
+    "url": "https://elperuano.pe/noticia/158596-ancash-hallan-nueva-galeria-en-chavin-de-huantar-de-3000-anos-de-antiguedad-video",
+    "title": "Áncash: hallan nueva galería en Chavín de Huántar de 3000 años de antigüedad — Diario Oficial El Peruano (2022)",
+    "read_scope": "Contemporary government gazette coverage, lines 70–93, including artifact description and institutional attribution.",
+    "key_facts": "Early gallery estimated to be about 3,000 years old. Researchers led by John Rick with Peruvian colleagues. Two stone vessels around 30 cm wide by 25 cm high, one with three-dimensional condor head and wing and tail details."
+  },
+  {
+    "url": "https://elperuano.pe/noticia/217669-chavin-de-huantar-descubren-nuevo-acceso-a-zona-de-galerias-del-monumento-arqueologico-fotos",
+    "title": "Chavín de Huántar: descubren nuevo acceso a zona de galerías — Diario Oficial El Peruano (2023)",
+    "read_scope": "Contemporary government gazette reproduction of Ministry announcement, lines 70–83.",
+    "key_facts": "South corridor entrance reported July 2023 following May 2022 discovery. Rick describes suspected early architectural phase. Deposition as offerings about 3,000 years ago is estimated."
+  },
+  {
+    "url": "https://andina.pe/agencia/noticia-chavin-huantar-revelan-hallazgos-galeria-del-condor-sobre-su-proceso-cultural-972455.aspx",
+    "title": "Chavín de Huántar: ¿Qué revelan hallazgos en Galería del Cóndor? — Agencia Andina (2024)",
+    "read_scope": "John Rick interview, lines 217–236 and publication date.",
+    "key_facts": "Possible still-earlier origins were a hypothesis pending preparation of radiocarbon samples. Rick recounts entering in May 2022 and locating two stone vessels. No definitive origin date derived from this interview."
+  },
+  {
+    "url": "https://culturalacoustics.org/publications/KolarEtAl2012_IntegrativeArchaeoacousticsPututus_Chavin.pdf",
+    "title": "Kolar, Rick, Cook and Abel, Ancient Pututus Contextualized: Integrative Archaeoacoustics at Chavín de Huántar, Perú (2012)",
+    "read_scope": "Author copy, instrument find and use-wear around pp. 28–29, gallery methods pp. 37–38, Lanzón ducts and Circular Plaza pp. 40–44.",
+    "key_facts": "Twenty site-excavated shell horns in 2001 from Caracolas Gallery. Nineteen measured in instrument tests. Measured ducts between Lanzón Gallery and Circular Plaza preserve the fundamental range of these horns. Central duct preferentially transmits their third harmonic relative to side ducts. Present ruins cannot exactly reproduce past outdoor acoustics."
+  },
+  {
+    "url": "https://acousticstoday.org/wp-content/uploads/2018/12/Archaeoacoustics-Re-Sounding-Material-Culture-Miriam-A.-Kolar.pdf",
+    "title": "Miriam A. Kolar, Archaeoacoustics: Re-Sounding Material Culture — Acoustics Today (2018)",
+    "read_scope": "Field experiment introduction and shell-horn cache caption p. 28, discussion of Chavín material evidence and gallery acoustics pp. 32–34.",
+    "key_facts": "Field project measured a 3180 m Andean valley site. Shell horns from first millennium BCE architecture, 20 excavated as a cache in 2001. Discusses central duct position by the Lanzón’s carved mouth, filtering of speech clarity frequencies and experimental limits on inferring ancient performance."
+  },
+  {
+    "url": "https://acoustics.org/4paaa2-uncanny-acoustics-phantom-instrument-guides-at-ancient-chavin-de-huantar-peru-miriam-kolar-ph-d/",
+    "title": "Miriam Kolar, Uncanny Acoustics: Phantom Instrument Guides at Ancient Chavín de Huántar — Acoustical Society of America",
+    "read_scope": "Researcher’s conference release, lines 54–77, including captions for figures 5–7 and linked recordings.",
+    "key_facts": "Documents modern playability and measurement of site-excavated horns. Fig. 6 is Tito La Rosa playing one of the excavated instruments at Museo Nacional Chavín. Fig. 7 is a demonstration with replica horns in Doble Ménsula Gallery. Text captions verified. Media playback and reuse rights not verified."
+  }
+]
