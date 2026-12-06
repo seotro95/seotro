@@ -1,6 +1,7 @@
 """Giao diện ghép video theo danh sách nhạc."""
 import json
 import os
+import re
 from pathlib import Path
 from queue import Empty, Queue
 import shutil
@@ -15,6 +16,7 @@ from montage import (BUNDLED_WAVE, BUNDLED_WAVE_FILE, DEFAULT_WAVE_MODE, FONTS,
                      LOGO_POSITIONS, RESOLUTIONS, WAVES, WAVE_SLOTS, hex_color,
                      render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
+from batch_window import BatchWindow
 
 try:
     from tkinterdnd2 import DND_FILES, TkinterDnD
@@ -134,6 +136,7 @@ class MontageApp(ttk.Frame):
         self.running = False
         self.last_mp4 = None
         self.preview_window = None
+        self.batch_window = None
         self.pending_save = None
         try:
             saved = json.loads(SETTINGS.read_text(encoding="utf-8"))
@@ -189,6 +192,8 @@ class MontageApp(ttk.Frame):
             row=5, column=0, columnspan=2, sticky="w")
         ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(
             row=6, column=0, columnspan=2, sticky="w")
+        self.import_set_button = ttk.Button(wave_panel, text="Nạp bộ mẫu 1–5…", command=self.import_wave_set)
+        self.import_set_button.grid(row=7, column=0, columnspan=2, sticky="w", pady=3)
 
         text_panel = ttk.LabelFrame(self, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
@@ -237,6 +242,8 @@ class MontageApp(ttk.Frame):
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
         self.preview_button = ttk.Button(export, text="Xem thử trong tool", command=self.refresh_preview)
         self.preview_button.grid(row=1, column=3)
+        ttk.Button(export, text="Hàng đợi · 5 luồng", command=self.open_batch).grid(
+            row=2, column=2, columnspan=2, sticky="ew", padx=10)
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
         for key in (*DEFAULT_WAVE, "text_color", "channel_color"):
             getattr(self, key).trace_add("write", self.schedule_settings_save)
@@ -359,9 +366,56 @@ class MontageApp(ttk.Frame):
 
         Thread(target=worker, daemon=True).start()
 
+    def import_wave_set(self):
+        files = filedialog.askopenfilenames(
+            parent=self, filetypes=[("Clip sóng nền đen", "*.mp4 *.mov *.webm *.mkv")])
+        if not files:
+            return
+        slots = {}
+        for file in files:
+            source = Path(file)
+            match = re.search(r"(?:\(([1-5])\)|(?:^|[ _-])([1-5]))$", source.stem)
+            number = int(match.group(1) or match.group(2)) if match else 5
+            if number in slots:
+                messagebox.showerror("Trùng số mẫu", "Đặt tên các clip theo số 1–5, mỗi số một tệp.",
+                                     parent=self)
+                return
+            slots[number] = source
+        settings = CropDialog(self, title="Vùng cắt dùng chung cho bộ sóng").result
+        if settings is None:
+            return
+        start, length, *crop = settings
+        library = SETTINGS.parent / "waves"
+        if any((library / f"mau-{number}.mov").exists() for number in slots):
+            if not messagebox.askyesno("Thay mẫu đã lưu", "Thay các mẫu đã lưu có cùng số?", parent=self):
+                return
+        self.begin_work("Đang nạp bộ mẫu sóng…")
+
+        def worker():
+            saved, errors = [], []
+            for number, source in sorted(slots.items()):
+                self.events.put(("progress", f"Đang tách mẫu {number}…"))
+                try:
+                    destination = library / f"mau-{number}.mov"
+                    save_wave_sample(source, destination, start=start, length=length, crop=crop)
+                    saved.append(number)
+                except (OSError, ValueError) as error:
+                    errors.append(f"Mẫu {number}: {error}")
+            self.events.put(("wave_set", (saved, errors)))
+
+        Thread(target=worker, daemon=True).start()
+
+    def open_batch(self):
+        if self.batch_window is None or not self.batch_window.winfo_exists():
+            self.batch_window = BatchWindow(self)
+        else:
+            self.batch_window.deiconify()
+            self.batch_window.lift()
+
     def begin_work(self, status):
         self.button.state(["disabled"])
         self.import_button.state(["disabled"])
+        self.import_set_button.state(["disabled"])
         self.preview_button.state(["disabled"])
         self.running = True
         self.status.set(status)
@@ -423,7 +477,7 @@ class MontageApp(ttk.Frame):
                     logo_size=logo_size)
 
     def refresh_preview(self):
-        if self.running:
+        if self.running or (self.batch_window and self.batch_window.running):
             return
         try:
             options = self.options()
@@ -444,24 +498,34 @@ class MontageApp(ttk.Frame):
 
         Thread(target=worker, daemon=True).start()
 
-    def export(self):
+    def export_options(self, parent=None):
+        parent = parent or self
         if not self.videos.paths or not self.tracks.paths:
-            messagebox.showerror("Thiếu tệp", "Hãy thêm video và bài hát.", parent=self)
+            messagebox.showerror("Thiếu tệp", "Hãy thêm video và bài hát.", parent=parent)
             return
         try:
             params = self.options()
         except ValueError as error:
-            messagebox.showerror("Kiểm tra thiết lập", str(error), parent=self)
+            messagebox.showerror("Kiểm tra thiết lập", str(error), parent=parent)
             return
-        value = filedialog.asksaveasfilename(defaultextension=".mp4", filetypes=[("Video MP4", "*.mp4")])
+        value = filedialog.asksaveasfilename(defaultextension=".mp4", filetypes=[("Video MP4", "*.mp4")], parent=parent)
         if not value:
             return
         output = Path(value)
         save_wave = self.save_wave.get()
         if save_wave and (params["custom_wave"] or WAVES[params["wave"]]) and output.with_name(output.stem + "-song-nhac.mov").exists():
-            if not messagebox.askyesno("Ghi đè", "Ghi đè lớp sóng nhạc đã có?", parent=self):
+            if not messagebox.askyesno("Ghi đè", "Ghi đè lớp sóng nhạc đã có?", parent=parent):
                 return
         params.update(output=output, save_wave=save_wave, fast=self.fast.get(), fps=int(self.fps.get()))
+        return params
+
+    def export(self):
+        if self.running or (self.batch_window and self.batch_window.running):
+            return
+        params = self.export_options()
+        if not params:
+            return
+        output = params["output"]
         self.begin_work("Đang chuẩn bị…")
 
         def worker():
@@ -486,6 +550,7 @@ class MontageApp(ttk.Frame):
                 self.running = False
                 self.button.state(["!disabled"])
                 self.import_button.state(["!disabled"])
+                self.import_set_button.state(["!disabled"])
                 self.preview_button.state(["!disabled"])
                 if kind == "sample":
                     path, slot = value
@@ -495,6 +560,16 @@ class MontageApp(ttk.Frame):
                     self.tint_custom.set(False)
                     self.describe_wave()
                     self.status.set(f"Đã lưu mẫu sóng: {path}")
+                elif kind == "wave_set":
+                    saved, errors = value
+                    if saved:
+                        self.wave.set(f"Mẫu sóng {3 if 3 in saved else saved[0]}")
+                        self.custom_wave.set("")
+                        self.tint_custom.set(False)
+                    self.describe_wave()
+                    self.status.set(f"Đã lưu {len(saved)} mẫu sóng · Lỗi {len(errors)}")
+                    if errors:
+                        messagebox.showerror("Mẫu chưa lưu được", "\n".join(errors), parent=self)
                 elif kind == "preview":
                     if self.preview_window and self.preview_window.winfo_exists():
                         self.preview_window.set_frames(value)
@@ -510,7 +585,7 @@ class MontageApp(ttk.Frame):
             self.after(100, self.check_export)
 
     def close(self):
-        if self.running:
+        if self.running or (self.batch_window and self.batch_window.running):
             messagebox.showinfo("Đang xuất", "Hãy chờ xuất xong trước khi đóng.", parent=self)
             return
         if self.pending_save:

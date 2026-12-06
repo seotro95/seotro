@@ -24,6 +24,12 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 - Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
 - Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Chỉnh chữ, sóng hoặc logo ở cửa sổ chính rồi bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
 
+## Nạp bộ sóng và xuất bằng 5 luồng
+
+- **Nạp bộ mẫu 1–5…** nhận một hoặc nhiều clip nền đen, cắt theo vùng bạn chọn và lưu từng mẫu trong thư viện. Tên kết thúc bằng `(1)` đến `(5)` hoặc số 1–5 sau dấu cách, gạch ngang hay gạch dưới sẽ vào đúng ô. Clip không có số được xếp vào ô 5. Các ô đã nạp xuất hiện ở mọi dự án sau khi mở lại ứng dụng.
+- Mở **Hàng đợi · 5 luồng**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Chọn số luồng từ 1 đến 5 và bấm **Chạy hàng đợi** một lần. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
+- Mỗi luồng xử lý một video riêng. Chạy 5 luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
+
 ### Xem video đã xuất
 
 Bấm **Xem MP4** sau khi xuất. Trên Windows, nút này ưu tiên phát bằng Edge hoặc Chrome nếu có. Tệp `.mp4` chứa video hoàn chỉnh và nhạc. Tệp `-song-nhac.mov` chỉ chứa lớp sóng trong suốt để dựng lại. Một số trình phát, trong đó có các phiên bản MPC-HC tùy bộ giải mã, có thể không mở được lớp sóng.
