@@ -18,11 +18,14 @@ RESOLUTIONS = {"720p": (1280, 720), "1080p": (1920, 1080),
                "2K": (2560, 1440), "4K": (3840, 2160)}
 WAVES = {NEON: "cline", BARS: "cline", "Tắt": None, "Sóng nét": "cline", "Sóng điểm": "point",
          "Sóng cột": "p2p", "Sóng hai phía": "line"}
-BUNDLED_WAVE = "Sóng nhạc của tôi"
+WAVE_SLOTS = {f"Mẫu sóng {i}": i for i in range(1, 6)}
+BUNDLED_WAVE = "Mẫu sóng 3"
 BUNDLED_WAVE_FILE = Path(__file__).resolve().parent / "waves" / "mau-cua-ban.mov"
-if BUNDLED_WAVE_FILE.is_file():
-    WAVES = {BUNDLED_WAVE: "sample", **WAVES}
-DEFAULT_WAVE_MODE = BUNDLED_WAVE if BUNDLED_WAVE in WAVES else NEON
+WAVES = {**dict.fromkeys(WAVE_SLOTS, "sample"), **WAVES}
+DEFAULT_WAVE_MODE = BUNDLED_WAVE if BUNDLED_WAVE_FILE.is_file() else NEON
+LOGO_POSITIONS = {"Trên phải": ("W-w-W/34", "H/28"), "Trên trái": ("W/34", "H/28"),
+                  "Dưới phải": ("W-w-W/34", "H-h-H/9"),
+                  "Dưới trái": ("W/34", "H-h-H/9")}
 
 FONTS = {"Đậm": ("DejaVu Sans:bold", "arialbd.ttf"),
          "Thanh lịch": ("DejaVu Serif", "georgia.ttf"),
@@ -66,14 +69,20 @@ def font_path(style):
     raise ValueError("Không tìm thấy phông chữ mẫu. Hãy chọn tệp phông .ttf hoặc .otf.")
 
 
-def join_music(tracks, target, progress):
+def join_music(tracks, target, progress, limit=None):
     with target.open("wb") as pcm:
         for i, track in enumerate(tracks, 1):
             progress(f"Đang nối bài hát {i}/{len(tracks)}…")
             index = stream(probe(track), track, "audio")["index"]
             before = pcm.tell()
+            cap = []
+            if limit is not None:
+                remaining = limit - before / (4 * RATE)
+                if remaining <= 0:
+                    break
+                cap = ["-t", str(remaining)]
             command(["-i", str(track), "-map", f"0:{index}", "-ac", "2", "-ar", str(RATE),
-                     "-f", "s16le", "pipe:1"], stdout=pcm)
+                     *cap, "-f", "s16le", "pipe:1"], stdout=pcm)
             if pcm.tell() == before:
                 raise ValueError(f"Bài hát không có mẫu âm thanh: {track.name}")
     return target.stat().st_size / (4 * RATE)
@@ -193,12 +202,13 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    wave=DEFAULT_WAVE_MODE, wave_color="#26CEFF", custom_wave=None, save_wave=True,
                    text="", text_color="#FFC24A", style="Đậm", font=None, move_minutes=1,
                    channel_label="", channel_color=None, fast=True, fps=FPS, tint_custom=False,
+                   logo=None, logo_position="Trên phải", logo_size=12, preview_seconds=None,
                    progress=lambda _: None):
     if fps not in (15, FPS):
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
     if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
         raise ValueError("Số phút đổi vị trí chữ phải từ 0 đến 600.")
-    if not videos or not tracks:
+    if not videos or (not tracks and preview_seconds is None):
         raise ValueError("Hãy thêm ít nhất một video và một bài hát.")
     for executable in ("ffmpeg", "ffprobe"):
         if not shutil.which(executable):
@@ -207,23 +217,34 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     tracks = [path.resolve() for path in tracks]
     if custom_wave:
         custom_wave = custom_wave.resolve()
-    elif wave == BUNDLED_WAVE:
+    elif wave == BUNDLED_WAVE and BUNDLED_WAVE_FILE.is_file():
         custom_wave = BUNDLED_WAVE_FILE
+    elif wave in WAVE_SLOTS:
+        raise ValueError(f"{wave} chưa có tệp. Hãy cắt và lưu clip vào ô mẫu này.")
+    if logo:
+        logo = logo.resolve()
+        if not logo.is_file() or logo_position not in LOGO_POSITIONS or not 3 <= logo_size <= 40:
+            raise ValueError("Kiểm tra tệp logo, vị trí và kích thước từ 3% đến 40%.")
     output = output.resolve()
     if output.suffix.lower() != ".mp4" or not output.parent.is_dir():
         raise ValueError("Chọn thư mục có sẵn và tên tệp .mp4.")
     wave_file = output.with_name(output.stem + "-song-nhac.mov")
-    sources = {path.resolve() for path in [*videos, *tracks, custom_wave, font] if path}
+    sources = {path.resolve() for path in [*videos, *tracks, custom_wave, font, logo] if path}
     wave_enabled = bool(custom_wave or WAVES[wave])
     if output in sources or (wave_enabled and save_wave and wave_file in sources):
         raise ValueError("Tệp xuất không được trùng với tệp nguồn.")
-    width, height = RESOLUTIONS[resolution]
+    width, height = (640, 360) if preview_seconds else RESOLUTIONS[resolution]
     if portrait:
         width, height = height, width
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".dance-") as temp:
         root = Path(temp)
         music = root / "music.pcm"
-        length = join_music(tracks, music, progress)
+        if tracks:
+            length = join_music(tracks, music, progress, preview_seconds)
+        else:
+            length = preview_seconds
+            command(["-f", "lavfi", "-i", f"anullsrc=r={RATE}:cl=stereo",
+                     "-t", str(length), "-f", "s16le", str(music)])
         if length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
         prepare_videos(videos, root, width, height, length, fps, progress)
@@ -261,6 +282,18 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
                         f"{picture}[w]overlay=(W-w)/2:H*0.936-h/2[with_wave]"]
             picture = "[with_wave]"
+        if logo:
+            logo_index = 3 if custom_wave else 2
+            inputs += ["-i", str(logo)]
+            box = max(2, round(min(width, height) * logo_size / 200) * 2)
+            x, y = LOGO_POSITIONS[logo_position]
+            if logo_position == "Trên phải" and channel_label.strip():
+                y = "H/10"
+            filters += [
+                f"[{logo_index}:v]format=rgba,scale={box}:{box}:force_original_aspect_ratio=decrease[logo]",
+                f"{picture}[logo]overlay=x={x}:y={y}[with_logo]",
+            ]
+            picture = "[with_logo]"
         if text.strip() or channel_label.strip():
             shutil.copyfile(font or font_path(style), root / "font.ttf")
             border = max(1, height // 300)
@@ -327,6 +360,9 @@ if __name__ == "__main__":
     parser.add_argument("--move-minutes", type=float, default=1)
     parser.add_argument("--channel-label", default="")
     parser.add_argument("--channel-color")
+    parser.add_argument("--logo", type=Path)
+    parser.add_argument("--logo-position", choices=LOGO_POSITIONS, default="Trên phải")
+    parser.add_argument("--logo-size", type=float, default=12)
     parser.add_argument("--balanced", action="store_false", dest="fast")
     parser.add_argument("--fps", type=int, choices=(15, FPS), default=FPS)
     options = vars(parser.parse_args())

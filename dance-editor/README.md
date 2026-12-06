@@ -17,7 +17,12 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 5. Nhập chữ chính và tùy chọn tên kênh cố định ở góc trên phải. Chữ chính bắt đầu giữa màn hình, phía trên sóng. Mỗi 1 phút, chữ chuyển lên góc trên trái hoặc quay về vị trí gần sóng. Đổi **Đổi vị trí mỗi (phút)** hoặc nhập 0 để cố định chữ ở vị trí gần sóng. **Màu tên bài / chữ chính** và **Màu tên kênh góc phải** chỉnh độc lập. Có thể chọn kiểu chữ và phông `.ttf` hay `.otf`.
 6. Chọn 16:9 hoặc 9:16, độ phân giải 720p, 1080p, 2K hoặc 4K, rồi bấm **Tự động edit và xuất MP4**. **Xuất nhanh** thử NVENC, Quick Sync hoặc AMF khi tìm thấy bộ mã hóa dùng được. Máy không dùng được GPU sẽ chọn x264 ultrafast. Để giảm thời gian và dung lượng tạm, có thể chọn 720p, 15 fps và tắt lưu lớp sóng riêng. 15 fps làm chuyển động kém mượt hơn 24 fps. Thời gian xuất còn phụ thuộc phần cứng và nguồn, đặc biệt ở 2K và 4K.
 
-Nếu gói riêng có thư mục `waves` kèm mẫu `mau-cua-ban.mov`, **Sóng nhạc của tôi** được chọn mặc định khi mở gói lần đầu. Giữ thư mục đó cạnh `app.py` khi giải nén. Chuyển động và màu gốc được giữ khi phát lặp; bật **Đổi màu lớp sóng trong suốt** nếu muốn đổi màu mẫu.
+## Mẫu sóng, logo và xem thử
+
+- **Mẫu sóng 1–5** là các ô lưu độc lập. Gói có `waves/mau-cua-ban.mov` đi kèm **Mẫu sóng 3**. Chọn một ô còn trống rồi bấm **Cắt và lưu mẫu từ clip…** để thêm clip nền đen vào đúng ô. Giữ thư mục `waves` cạnh `app.py` sau khi giải nén.
+- Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
+- Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
+- Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Chỉnh chữ, sóng hoặc logo ở cửa sổ chính rồi bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
 
 ### Xem video đã xuất
 
