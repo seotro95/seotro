@@ -24,7 +24,7 @@ def make_preview(options):
 
 
 class PreviewWindow(tk.Toplevel):
-    def __init__(self, parent, refresh, resize_wave):
+    def __init__(self, parent, refresh, place_wave):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -32,7 +32,7 @@ class PreviewWindow(tk.Toplevel):
         self.image = None
         self.bounds = None
         self.drag = None
-        self.resize_wave = resize_wave
+        self.place_wave = place_wave
         self.canvas = tk.Canvas(self, width=640, height=360, background="#10151C",
                                 borderwidth=0, highlightthickness=0)
         self.canvas.pack(padx=8, pady=8)
@@ -50,8 +50,8 @@ class PreviewWindow(tk.Toplevel):
         self.play = ttk.Button(controls, text="Phát", command=self.toggle)
         self.play.pack(side="left")
         ttk.Button(controls, text="Cập nhật xem thử", command=refresh).pack(side="left", padx=8)
-        ttk.Button(controls, text="Khôi phục cỡ sóng", command=lambda: resize_wave(0, 0)).pack(side="left")
-        ttk.Label(self, text="Kéo tay nắm hai bên hoặc phía trên của sóng · Đoạn thử tắt tiếng").pack(
+        ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
+        ttk.Label(self, text="Kéo trong khung để di chuyển · Kéo tay nắm để đổi kích thước").pack(
             anchor="w", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
 
@@ -101,32 +101,51 @@ class PreviewWindow(tk.Toplevel):
                 self.pause()
                 self.drag = (handle, event.x, event.y, self.bounds)
                 return
+        x, y, width, height = self.bounds
+        if x <= event.x <= x + width and y <= event.y <= y + height:
+            self.pause()
+            self.drag = ("move", event.x, event.y, self.bounds)
 
     def drag_resize(self, event):
         if not self.drag:
             return None
-        handle, start_x, start_y, (_, y, w, h) = self.drag
-        new_w, new_h = w, h
-        if "left" in handle:
-            new_w += 2 * (start_x - event.x)
-        if "right" in handle:
-            new_w += 2 * (event.x - start_x)
-        if "top" in handle:
-            new_h += start_y - event.y
-        new_w = max(8, min(self.image.width(), new_w))
-        new_h = max(4, min(self.image.height() * .6, new_h))
-        resized = ((self.image.width() - new_w) / 2, y + h - new_h, new_w, new_h)
-        self.draw_handles(resized)
-        return resized
+        handle, start_x, start_y, (x, y, width, height) = self.drag
+        dx, dy = event.x - start_x, event.y - start_y
+        frame_width, frame_height = self.image.width(), self.image.height()
+        if handle == "move":
+            x += dx
+            y += dy
+        else:
+            center_x = x + width / 2
+            bottom = y + height
+            if "left" in handle:
+                width -= 2 * dx
+            if "right" in handle:
+                width += 2 * dx
+            if "top" in handle:
+                height -= dy
+            width = max(8, min(frame_width, width))
+            height = max(4, min(frame_height * .6, height))
+            x = center_x - width / 2
+            y = bottom - height
+        x = max(0, min(frame_width - width, x))
+        y = max(0, min(frame_height - height, y))
+        moved = (x, y, width, height)
+        self.draw_handles(moved)
+        return moved
 
     def end_resize(self, event):
-        resized = self.drag_resize(event)
+        moved = self.drag_resize(event)
         self.drag = None
-        if resized and resized[2:] != self.bounds[2:]:
-            self.bounds = resized
-            _, _, width, height = resized
-            self.resize_wave(round(100 * width / self.image.width(), 2),
-                             round(100 * height / self.image.height(), 2))
+        if moved and moved != self.bounds:
+            self.bounds = moved
+            x, y, width, height = moved
+            frame_width, frame_height = self.image.width(), self.image.height()
+            self.place_wave(
+                round(100 * width / frame_width, 3), round(100 * height / frame_height, 3),
+                round(100 * (x + width / 2) / frame_width, 3),
+                round(100 * (y + height / 2) / frame_height, 3),
+            )
 
     def pause(self):
         if self.timer:

@@ -23,7 +23,7 @@ except ImportError:
     TkinterDnD = None
 
 SETTINGS = Path.home() / ".dance-editor" / "wave.json"
-WAVE_LIBRARY = "original-19" if ORIGINAL_WAVES else "references-19"
+WAVE_LIBRARY = "isolated-19" if ORIGINAL_WAVES else "references-19"
 DEFAULT_WAVE = {"wave": DEFAULT_WAVE_MODE, "wave_color": "#26CEFF", "custom_wave": "",
                 "save_wave": True, "tint_custom": False}
 
@@ -138,6 +138,8 @@ class MontageApp(ttk.Frame):
         self.preview_window = None
         self.wave_width_percent = 0
         self.wave_height_percent = 0
+        self.wave_center_x = None
+        self.wave_center_y = None
         self.batch_window = None
         self.pending_save = None
         try:
@@ -200,7 +202,6 @@ class MontageApp(ttk.Frame):
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
         self.title_text = tk.Text(text_panel, height=3, width=28, wrap="word")
         self.title_text.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 5))
-        self.title_text.insert("1.0", "Nhạc dân tộc remix")
         self.combo(text_panel, "Mẫu chữ", self.style, FONTS, 1)
         self.color(text_panel, "Màu tên bài / chữ chính", self.text_color, 2)
         ttk.Button(text_panel, text="Thêm phông chữ…",
@@ -292,9 +293,8 @@ class MontageApp(ttk.Frame):
         custom = self.custom_wave.get()
         if custom:
             note = f"{Path(custom).name} · phát lặp"
-        elif original := ORIGINAL_WAVES.get(self.wave.get()):
-            background = "nền đen được tách" if original[1] else "giữ nền vùng cắt"
-            note = f"Đoạn gốc phát lặp · {background}"
+        elif self.wave.get() in ORIGINAL_WAVES:
+            note = "Sóng gốc đã tách nền · phát lặp"
         else:
             note = "Bám nhạc đang ghép" if self.wave.get() != "Tắt" else ""
         self.wave_note.set(note)
@@ -418,11 +418,14 @@ class MontageApp(ttk.Frame):
                     channel_color=self.channel_color.get().strip(), tint_custom=self.tint_custom.get(),
                     logo=Path(logo) if logo else None, logo_position=self.logo_position.get(),
                     logo_size=logo_size, wave_width_percent=self.wave_width_percent,
-                    wave_height_percent=self.wave_height_percent)
+                    wave_height_percent=self.wave_height_percent,
+                    wave_center_x=self.wave_center_x, wave_center_y=self.wave_center_y)
 
-    def resize_wave_from_preview(self, width_percent, height_percent):
+    def place_wave_from_preview(self, width_percent, height_percent, center_x=None, center_y=None):
         self.wave_width_percent = width_percent
         self.wave_height_percent = height_percent
+        self.wave_center_x = center_x
+        self.wave_center_y = center_y
         self.refresh_preview()
 
     def refresh_preview(self):
@@ -434,7 +437,7 @@ class MontageApp(ttk.Frame):
             messagebox.showerror("Kiểm tra thiết lập", str(error), parent=self)
             return
         if not self.preview_window or not self.preview_window.winfo_exists():
-            self.preview_window = PreviewWindow(self, self.refresh_preview, self.resize_wave_from_preview)
+            self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview)
         else:
             self.preview_window.pause()
         self.begin_work("Đang tạo đoạn xem thử…")

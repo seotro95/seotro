@@ -194,7 +194,8 @@ def verify_mp4(path, threads=4):
              "-t", "0.25", "-f", "null", "-"])
 
 
-def wave_rectangle(width, height, height_ratio, native_size, width_percent, height_percent):
+def wave_rectangle(width, height, height_ratio, native_size, width_percent, height_percent,
+                   center_x=None, center_y=None):
     max_width = width * .92
     max_height = height * height_ratio
     default_width, default_height = max_width, max_height
@@ -206,8 +207,11 @@ def wave_rectangle(width, height, height_ratio, native_size, width_percent, heig
     wave_height = max(2, round((height * height_percent / 100 if height_percent else default_height) / 2) * 2)
     bottom = (height * 27 / 28 if native_size else
               min(height, height * .936 + default_height / 2))
-    return (int((width - wave_width) / 2), max(0, round(bottom) - wave_height),
-            wave_width, wave_height)
+    left = (width - wave_width) / 2 if center_x is None else width * center_x / 100 - wave_width / 2
+    top = bottom - wave_height if center_y is None else height * center_y / 100 - wave_height / 2
+    x = min(width - wave_width, max(0, round(left)))
+    y = min(height - wave_height, max(0, round(top)))
+    return x, y, wave_width, wave_height
 
 
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
@@ -215,11 +219,13 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    text="", text_color="#FFC24A", style="Đậm", font=None, move_minutes=1,
                    channel_label="", channel_color=None, fast=True, fps=FPS, tint_custom=False,
                    logo=None, logo_position="Trên phải", logo_size=12, preview_seconds=None, threads=4,
-                   wave_width_percent=0, wave_height_percent=0,
+                   wave_width_percent=0, wave_height_percent=0, wave_center_x=None, wave_center_y=None,
                    progress=lambda _: None):
     threads = max(1, int(threads))
     if not 0 <= wave_width_percent <= 100 or not 0 <= wave_height_percent <= 60:
         raise ValueError("Chiều ngang sóng phải từ 0–100%, chiều cao từ 0–60%.")
+    if any(value is not None and not 0 <= value <= 100 for value in (wave_center_x, wave_center_y)):
+        raise ValueError("Vị trí tâm sóng phải từ 0–100%.")
     if fps not in (15, FPS):
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
     if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
@@ -234,7 +240,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     style_preset = WAVES[wave]
     original = ORIGINAL_WAVES.get(wave) if not custom_wave else None
     if original:
-        custom_wave = original[0]
+        custom_wave = original
     elif custom_wave:
         custom_wave = custom_wave.resolve()
     if logo:
@@ -281,12 +287,11 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                     native_size = selected["width"], selected["height"]
                 inputs += ["-stream_loop", "-1", "-threads", str(threads), "-i", str(custom_wave)]
                 tint = ""
-                if tint_custom and (not original or original[1]):
+                if tint_custom:
                     hex_color(wave_color)
                     tint = tint_wave(wave_color)
                 if original:
-                    # A tighter key keeps dark areas of a colored scene from disappearing.
-                    shape = "colorkey=black:0.18:0.07" if original[1] else "colorkey=black:0.10:0.08"
+                    shape = "null"
                 else:
                     shape = ("scale=640:144:force_original_aspect_ratio=decrease,"
                              "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
@@ -304,7 +309,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 layer = "[visible]"
             height_ratio = .27 if original else .17 if custom_wave else style_preset.height
             wave_bounds = wave_rectangle(width, height, height_ratio, native_size,
-                                         wave_width_percent, wave_height_percent)
+                                         wave_width_percent, wave_height_percent,
+                                         wave_center_x, wave_center_y)
             x, y, wave_width, wave_height = wave_bounds
             filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
                         f"{picture}[w]overlay={x}:{y}[with_wave]"]
@@ -382,6 +388,8 @@ if __name__ == "__main__":
     parser.add_argument("--no-save-wave", action="store_false", dest="save_wave")
     parser.add_argument("--wave-width-percent", type=float, default=0)
     parser.add_argument("--wave-height-percent", type=float, default=0)
+    parser.add_argument("--wave-center-x", type=float)
+    parser.add_argument("--wave-center-y", type=float)
     parser.add_argument("--text", default="")
     parser.add_argument("--text-color", default="#FFC24A")
     parser.add_argument("--style", choices=FONTS, default="Đậm")

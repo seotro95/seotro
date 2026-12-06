@@ -36,11 +36,10 @@ STYLE_DATA = {
 
 # Native clips are optional so the source checkout can run without the media bundle.
 SOURCE_WAVE_DIR = Path(__file__).resolve().parent / "waves"
-BLACK_BACKGROUNDS = {1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 19}
 ORIGINAL_WAVES = {
-    f"{index:02} · Gốc · {title.split(' · ', 1)[1]}": (path, index in BLACK_BACKGROUNDS)
+    f"{index:02} · Gốc · {title.split(' · ', 1)[1]}": path
     for index, title in enumerate(STYLE_DATA, 1)
-    if (path := SOURCE_WAVE_DIR / f"{index:02}.mp4").is_file()
+    if (path := SOURCE_WAVE_DIR / f"{index:02}.mkv").is_file()
 }
 
 WAVE_WIDTH, WAVE_HEIGHT = 384, 64
