@@ -9,7 +9,7 @@ import sys
 import subprocess
 import tempfile
 
-from dance_edit import FFMPEG, FPS, probe
+from dance_edit import FFMPEG, FPS, HIDDEN_PROCESS, probe
 from wave_styles import (ORIGINAL_WAVES, STYLE_DATA, crop_wave_filter, live_wave,
                          tint_wave, write_texture)
 
@@ -29,7 +29,7 @@ RATE = 48000
 
 
 def command(args, **kwargs):
-    result = subprocess.run(FFMPEG + ["-y"] + args, stderr=subprocess.PIPE, **kwargs)
+    result = subprocess.run(FFMPEG + ["-y"] + args, stderr=subprocess.PIPE, **HIDDEN_PROCESS, **kwargs)
     if result.returncode:
         raise ValueError(result.stderr.decode("utf-8", errors="replace").strip()
                          or "FFmpeg không xử lý được tệp.")
@@ -57,7 +57,7 @@ def font_path(style):
         return windows
     if shutil.which("fc-match"):
         result = subprocess.run(["fc-match", "-f", "%{file}", family],
-                                capture_output=True, text=True)
+                                capture_output=True, text=True, **HIDDEN_PROCESS)
         match = Path(result.stdout)
         if match.is_file():
             return match

@@ -1,23 +1,12 @@
 @echo off
-setlocal
-cd /d "%~dp0"
-where py >nul 2>&1
-if errorlevel 1 (
-    set "DANCE_PYTHON=python"
-) else (
-    set "DANCE_PYTHON=py -3"
+where pyw.exe >nul 2>&1
+if not errorlevel 1 (
+    start "" pyw.exe -3 "%~dp0Mo-Dance-Editor.pyw"
+    exit /b
 )
-set "DANCE_DEPS=%LOCALAPPDATA%\DanceEditor\python"
-set "PYTHONPATH=%DANCE_DEPS%;%PYTHONPATH%"
-%DANCE_PYTHON% -c "import tkinter" >nul 2>&1
-if errorlevel 1 (
-    echo Can cai Python 3 co Tkinter de mo Dance Editor.
-    pause
-    exit /b 1
+where pythonw.exe >nul 2>&1
+if not errorlevel 1 (
+    start "" pythonw.exe "%~dp0Mo-Dance-Editor.pyw"
+    exit /b
 )
-%DANCE_PYTHON% -c "import tkinterdnd2" >nul 2>&1
-if errorlevel 1 (
-    %DANCE_PYTHON% -m pip install --disable-pip-version-check --retries 1 --timeout 10 --target "%DANCE_DEPS%" -r requirements.txt
-)
-%DANCE_PYTHON% app.py
-if errorlevel 1 pause
+start "" "%~dp0Mo-Dance-Editor.pyw"

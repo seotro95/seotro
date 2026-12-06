@@ -1,5 +1,6 @@
 """Giao diện ghép video theo danh sách nhạc."""
 import json
+import math
 import os
 from pathlib import Path
 from queue import Empty, Queue
@@ -11,6 +12,7 @@ from threading import Thread
 import tkinter as tk
 from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 
+from dance_edit import HIDDEN_PROCESS
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, WAVES,
                      hex_color, render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
@@ -42,7 +44,7 @@ def play_mp4(path):
                         return
     player = shutil.which("ffplay")
     if player:
-        subprocess.Popen([player, "-loglevel", "warning", "-autoexit", str(path)])
+        subprocess.Popen([player, "-loglevel", "warning", "-autoexit", str(path)], **HIDDEN_PROCESS)
     elif sys.platform == "win32":
         os.startfile(path)
     else:
@@ -142,6 +144,7 @@ class MontageApp(ttk.Frame):
         self.wave_center_y = None
         self.batch_window = None
         self.pending_save = None
+        self.pending_text_preview = None
         try:
             saved = json.loads(SETTINGS.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -166,6 +169,7 @@ class MontageApp(ttk.Frame):
         self.wave_note = tk.StringVar()
         self.move_minutes = tk.StringVar(value="1")
         self.channel_label = tk.StringVar()
+        self.title_value = tk.StringVar()
         self.fast = tk.BooleanVar(value=True)
         self.fps = tk.StringVar(value="24")
         self.style = tk.StringVar(value="Đậm")
@@ -200,21 +204,7 @@ class MontageApp(ttk.Frame):
 
         text_panel = ttk.LabelFrame(self, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
-        self.title_text = tk.Text(text_panel, height=3, width=28, wrap="word")
-        self.title_text.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 5))
-        self.combo(text_panel, "Mẫu chữ", self.style, FONTS, 1)
-        self.color(text_panel, "Màu tên bài / chữ chính", self.text_color, 2)
-        ttk.Button(text_panel, text="Thêm phông chữ…",
-                   command=lambda: self.pick(self.font, [("Phông chữ", "*.ttf *.otf")])).grid(row=3, column=0, sticky="w")
-        ttk.Button(text_panel, text="Dùng mẫu chữ", command=lambda: self.font.set("")).grid(row=3, column=1, sticky="w")
-        ttk.Label(text_panel, textvariable=self.font, wraplength=260).grid(row=4, column=0, columnspan=2, sticky="w")
-
-        ttk.Label(text_panel, text="Đổi vị trí mỗi (phút)").grid(row=5, column=0, sticky="w", pady=3)
-        ttk.Entry(text_panel, textvariable=self.move_minutes, width=8).grid(row=5, column=1, sticky="w")
-        ttk.Label(text_panel, text="Tên kênh góc phải").grid(row=6, column=0, sticky="w")
-        ttk.Entry(text_panel, textvariable=self.channel_label, width=18).grid(row=6, column=1, sticky="w")
-
-        self.color(text_panel, "Màu tên kênh góc phải", self.channel_color, 7)
+        self.title_text, _ = self.build_text_fields(text_panel)
 
         logo_panel = ttk.LabelFrame(self, text="Ảnh / logo kênh", padding=8)
         logo_panel.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(0, 6))
@@ -251,7 +241,48 @@ class MontageApp(ttk.Frame):
         for variable in (self.wave, self.custom_wave):
             variable.trace_add("write", self.describe_wave)
         self.describe_wave()
+        for variable in (self.title_value, self.channel_label, self.text_color, self.channel_color,
+                         self.style, self.font, self.move_minutes):
+            variable.trace_add("write", self.schedule_text_preview)
         root.protocol("WM_DELETE_WINDOW", self.close)
+
+    def build_text_fields(self, text_panel):
+        title_entry = tk.Text(text_panel, height=3, width=28, wrap="word")
+        title_entry.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 5))
+        self.combo(text_panel, "Mẫu chữ", self.style, FONTS, 1)
+        self.color(text_panel, "Màu tên bài / chữ chính", self.text_color, 2)
+        ttk.Button(text_panel, text="Thêm phông chữ…",
+                   command=lambda: self.pick(self.font, [("Phông chữ", "*.ttf *.otf")], text_panel)).grid(row=3, column=0, sticky="w")
+        ttk.Button(text_panel, text="Dùng mẫu chữ", command=lambda: self.font.set("")).grid(row=3, column=1, sticky="w")
+        ttk.Label(text_panel, textvariable=self.font, wraplength=260).grid(row=4, column=0, columnspan=2, sticky="w")
+
+        ttk.Label(text_panel, text="Đổi vị trí mỗi (phút)").grid(row=5, column=0, sticky="w", pady=3)
+        ttk.Entry(text_panel, textvariable=self.move_minutes, width=8).grid(row=5, column=1, sticky="w")
+        ttk.Label(text_panel, text="Tên kênh góc phải").grid(row=6, column=0, sticky="w")
+        channel_entry = ttk.Entry(text_panel, textvariable=self.channel_label, width=18)
+        channel_entry.grid(row=6, column=1, sticky="w")
+
+        self.color(text_panel, "Màu tên kênh góc phải", self.channel_color, 7)
+
+        def update_text(*_):
+            value = self.title_value.get()
+            if title_entry.get("1.0", "end-1c") != value:
+                title_entry.delete("1.0", "end")
+                title_entry.insert("1.0", value)
+                title_entry.edit_modified(False)
+
+        def edited(_):
+            if title_entry.edit_modified():
+                title_entry.edit_modified(False)
+                value = title_entry.get("1.0", "end-1c")
+                if value != self.title_value.get():
+                    self.title_value.set(value)
+
+        trace = self.title_value.trace_add("write", update_text)
+        title_entry.bind("<<Modified>>", edited)
+        title_entry.bind("<Destroy>", lambda _: self.title_value.trace_remove("write", trace), add="+")
+        update_text()
+        return title_entry, channel_entry
 
     def combo(self, parent, label, value, choices, row):
         ttk.Label(parent, text=label).grid(row=row, column=0, sticky="w", padx=(0, 8), pady=2)
@@ -261,7 +292,7 @@ class MontageApp(ttk.Frame):
         return menu
 
     def color(self, parent, label, variable, row):
-        ttk.Button(parent, text=label, command=lambda: self.choose_color(variable)).grid(
+        ttk.Button(parent, text=label, command=lambda: self.choose_color(variable, parent)).grid(
             row=row, column=0, sticky="w", pady=3)
         controls = ttk.Frame(parent)
         controls.grid(row=row, column=1, sticky="w")
@@ -276,16 +307,17 @@ class MontageApp(ttk.Frame):
             except ValueError:
                 swatch.configure(background="#777777")
 
-        variable.trace_add("write", update)
+        trace = variable.trace_add("write", update)
+        swatch.bind("<Destroy>", lambda _: variable.trace_remove("write", trace), add="+")
         update()
 
-    def choose_color(self, variable):
+    def choose_color(self, variable, parent=None):
         initial = variable.get().strip()
         try:
             hex_color(initial)
         except ValueError:
             initial = "#FFFFFF"
-        _, value = colorchooser.askcolor(color=initial, parent=self.winfo_toplevel())
+        _, value = colorchooser.askcolor(color=initial, parent=(parent or self).winfo_toplevel())
         if value:
             variable.set(value.upper())
 
@@ -299,8 +331,8 @@ class MontageApp(ttk.Frame):
             note = "Bám nhạc đang ghép" if self.wave.get() != "Tắt" else ""
         self.wave_note.set(note)
 
-    def pick(self, variable, filetypes):
-        value = filedialog.askopenfilename(filetypes=filetypes)
+    def pick(self, variable, filetypes, parent=None):
+        value = filedialog.askopenfilename(filetypes=filetypes, parent=parent or self)
         if value:
             variable.set(value)
 
@@ -428,6 +460,33 @@ class MontageApp(ttk.Frame):
         self.wave_center_y = center_y
         self.refresh_preview()
 
+    def schedule_text_preview(self, *_):
+        window = self.preview_window
+        if window and window.winfo_exists() and window.text_editor_visible:
+            if self.pending_text_preview:
+                self.after_cancel(self.pending_text_preview)
+            self.pending_text_preview = self.after(650, self.refresh_text_preview)
+
+    def refresh_text_preview(self):
+        self.pending_text_preview = None
+        window = self.preview_window
+        if not window or not window.winfo_exists() or not window.text_editor_visible:
+            return
+        if self.batch_window and self.batch_window.running:
+            return
+        if self.running:
+            self.pending_text_preview = self.after(250, self.refresh_text_preview)
+            return
+        try:
+            minutes = float(self.move_minutes.get().replace(",", "."))
+            if not math.isfinite(minutes) or not 0 <= minutes <= 600:
+                return
+            hex_color(self.text_color.get().strip())
+            hex_color(self.channel_color.get().strip())
+        except ValueError:
+            return
+        self.refresh_preview()
+
     def refresh_preview(self):
         if self.running or (self.batch_window and self.batch_window.running):
             return
@@ -437,9 +496,13 @@ class MontageApp(ttk.Frame):
             messagebox.showerror("Kiểm tra thiết lập", str(error), parent=self)
             return
         if not self.preview_window or not self.preview_window.winfo_exists():
-            self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview)
+            self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview,
+                                                self.build_text_fields)
         else:
             self.preview_window.pause()
+        if self.pending_text_preview:
+            self.after_cancel(self.pending_text_preview)
+            self.pending_text_preview = None
         self.begin_work("Đang tạo đoạn xem thử…")
 
         def worker():
@@ -531,7 +594,7 @@ class MontageApp(ttk.Frame):
         self.winfo_toplevel().destroy()
 
 
-if __name__ == "__main__":
+def main():
     try:
         root = TkinterDnD.Tk() if TkinterDnD else tk.Tk()
         drag = bool(TkinterDnD)
@@ -541,3 +604,7 @@ if __name__ == "__main__":
     root.title("Dance Editor")
     MontageApp(root, drag)
     root.mainloop()
+
+
+if __name__ == "__main__":
+    main()

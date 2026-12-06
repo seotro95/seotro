@@ -4,7 +4,7 @@ Tự ghép video nhảy theo danh sách nhạc và xuất MP4 H.264 ở 24 hoặ
 
 ## Mở ứng dụng
 
-Cài Python 3.10 trở lên có Tkinter và FFmpeg có `libx264` và `drawtext`. Cả `ffmpeg` và `ffprobe` cần có trong PATH. Trên Windows, giải nén rồi mở `Khoi-dong.cmd`. Lần đầu, trình khởi động thử cài gói kéo thả vào thư mục riêng của Dance Editor. Nếu cài gói kéo thả không thành công, vẫn có thể dùng nút **Thêm tệp**.
+Cài Python 3.10 trở lên có Tkinter và FFmpeg có `libx264` và `drawtext`. Cả `ffmpeg` và `ffprobe` cần có trong PATH. Trên Windows, giải nén rồi mở `Mo-Dance-Editor.pyw` bằng Python windowed. Cách này không mở cửa sổ CMD. Khi cần, trình khởi động thử cài gói kéo thả ở chế độ ẩn vào thư mục riêng của Dance Editor. Vẫn có thể dùng nút **Thêm tệp** nếu không cài được. `Khoi-dong.cmd` là lối mở dự phòng và có thể lóe cửa sổ lệnh lúc khởi động.
 
 Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desktop và gói tùy chọn `tkinterdnd2` (cài bằng `python3 -m pip install -r requirements.txt` trong môi trường Python phù hợp). Các mẫu chữ trên Linux sử dụng `fc-match`. Nếu máy thiếu mẫu phù hợp, chọn tệp phông chữ riêng.
 
@@ -21,7 +21,7 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 - Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
 - Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
-- Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Kéo phía trong khung để di chuyển cả sóng. Kéo tay nắm hai bên để đổi chiều ngang, kéo tay nắm phía trên để đổi chiều cao, hoặc kéo góc để đổi cả hai. Khung điều chỉnh di chuyển theo chuột và hình xem thử được tạo lại khi thả. Kích thước và vị trí đã chọn được áp dụng cho lần xuất tiếp theo. Dùng **Khôi phục khung sóng** để quay lại bố cục mặc định. Sau khi chỉnh chữ, màu hoặc logo ở cửa sổ chính, bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
+- Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Kéo phía trong khung để di chuyển cả sóng. Kéo tay nắm hai bên để đổi chiều ngang, kéo tay nắm phía trên để đổi chiều cao, hoặc kéo góc để đổi cả hai. Khung điều chỉnh di chuyển theo chuột và hình xem thử được tạo lại khi thả. Kích thước và vị trí đã chọn được áp dụng cho lần xuất tiếp theo. Dùng **Khôi phục khung sóng** để quay lại bố cục mặc định. Bấm **Sửa chữ** hoặc nhấp đúp vào vùng chữ trên video để mở bảng văn bản ngay bên cạnh. Có thể sửa nội dung, tên kênh, mẫu chữ, phông chữ, màu riêng và số phút đổi vị trí. Video thử tự cập nhật sau khi dừng nhập. Khi chỉnh logo ở cửa sổ chính, bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
 
 ## Xếp hàng tối đa 10 video
 

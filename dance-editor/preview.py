@@ -24,7 +24,7 @@ def make_preview(options):
 
 
 class PreviewWindow(tk.Toplevel):
-    def __init__(self, parent, refresh, place_wave):
+    def __init__(self, parent, refresh, place_wave, build_text_fields):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -33,7 +33,14 @@ class PreviewWindow(tk.Toplevel):
         self.bounds = None
         self.drag = None
         self.place_wave = place_wave
-        self.canvas = tk.Canvas(self, width=640, height=360, background="#10151C",
+        self.text_editor_visible = False
+        content = ttk.Frame(self)
+        content.pack(fill="both", expand=True)
+        picture = ttk.Frame(content)
+        picture.pack(side="left", fill="both", expand=True)
+        self.text_editor = ttk.LabelFrame(content, text="Sửa chữ trên bản xem thử", padding=8)
+        self.title_entry, self.channel_entry = build_text_fields(self.text_editor)
+        self.canvas = tk.Canvas(picture, width=640, height=360, background="#10151C",
                                 borderwidth=0, highlightthickness=0)
         self.canvas.pack(padx=8, pady=8)
         self.canvas.create_text(12, 12, anchor="nw", text="Đang tạo đoạn xem thử…", fill="white",
@@ -42,18 +49,43 @@ class PreviewWindow(tk.Toplevel):
         self.canvas.bind("<ButtonPress-1>", self.start_resize)
         self.canvas.bind("<B1-Motion>", self.drag_resize)
         self.canvas.bind("<ButtonRelease-1>", self.end_resize)
-        self.seek = tk.Scale(self, orient="horizontal", from_=0, to=0, showvalue=False,
+        self.canvas.bind("<Double-Button-1>", self.focus_preview_text)
+        self.seek = tk.Scale(picture, orient="horizontal", from_=0, to=0, showvalue=False,
                              command=self.show_frame)
         self.seek.pack(fill="x", padx=8)
-        controls = ttk.Frame(self)
+        controls = ttk.Frame(picture)
         controls.pack(fill="x", padx=8, pady=(4, 8))
         self.play = ttk.Button(controls, text="Phát", command=self.toggle)
         self.play.pack(side="left")
         ttk.Button(controls, text="Cập nhật xem thử", command=refresh).pack(side="left", padx=8)
+        self.text_button = ttk.Button(controls, text="Sửa chữ", command=self.toggle_text_editor)
+        self.text_button.pack(side="left", padx=(0, 6))
         ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
-        ttk.Label(self, text="Kéo trong khung để di chuyển · Kéo tay nắm để đổi kích thước").pack(
+        ttk.Label(picture, text="Kéo trong khung để di chuyển · Kéo tay nắm để đổi kích thước").pack(
             anchor="w", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
+
+    def toggle_text_editor(self):
+        if self.text_editor_visible:
+            self.text_editor.pack_forget()
+            self.text_button.configure(text="Sửa chữ")
+            self.text_editor_visible = False
+        else:
+            self.open_text_editor(self.title_entry)
+
+    def open_text_editor(self, field):
+        self.pause()
+        if not self.text_editor_visible:
+            self.text_editor.pack(side="right", fill="y", anchor="n", padx=(0, 8), pady=8)
+            self.text_editor_visible = True
+            self.text_button.configure(text="Ẩn phần chữ")
+        field.focus_set()
+
+    def focus_preview_text(self, event):
+        self.drag = None
+        if self.image:
+            is_channel = event.x >= self.image.width() * .55 and event.y < self.image.height() * .25
+            self.open_text_editor(self.channel_entry if is_channel else self.title_entry)
 
     def close(self):
         self.pause()

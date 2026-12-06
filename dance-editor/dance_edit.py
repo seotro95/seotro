@@ -13,10 +13,11 @@ import tempfile
 FFMPEG = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin"]
 SIZES = {"16:9": (1920, 1080), "9:16": (1080, 1920)}
 FPS = 24
+HIDDEN_PROCESS = {"creationflags": subprocess.CREATE_NO_WINDOW} if sys.platform == "win32" else {}
 
 
 def run(command):
-    result = subprocess.run(command, capture_output=True)
+    result = subprocess.run(command, capture_output=True, **HIDDEN_PROCESS)
     if result.returncode:
         raise ValueError(result.stderr.decode("utf-8", errors="replace").strip()
                          or "Không đọc hoặc xử lý được tệp.")
