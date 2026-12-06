@@ -18,10 +18,11 @@ RESOLUTIONS = {"720p": (1280, 720), "1080p": (1920, 1080),
                "2K": (2560, 1440), "4K": (3840, 2160)}
 WAVES = {NEON: "cline", BARS: "cline", "Tắt": None, "Sóng nét": "cline", "Sóng điểm": "point",
          "Sóng cột": "p2p", "Sóng hai phía": "line"}
+TRO_SLOTS = ("tro1", "tro2", "tro3")
 WAVE_SLOTS = {f"Mẫu sóng {i}": i for i in range(1, 6)}
 BUNDLED_WAVE = "Mẫu sóng 3"
 BUNDLED_WAVE_FILE = Path(__file__).resolve().parent / "waves" / "mau-cua-ban.mov"
-WAVES = {**dict.fromkeys(WAVE_SLOTS, "sample"), **WAVES}
+WAVES = {**dict.fromkeys(TRO_SLOTS + tuple(WAVE_SLOTS), "sample"), **WAVES}
 DEFAULT_WAVE_MODE = BUNDLED_WAVE if BUNDLED_WAVE_FILE.is_file() else NEON
 BUNDLED_STYLES = {
     1: ("Xanh ngọc · thấp", "#41E8CF", .12, False),
@@ -236,7 +237,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     elif bundled := bundled_wave_file(wave):
         custom_wave = bundled
         preset = BUNDLED_STYLES[WAVE_SLOTS[wave]]
-    elif wave in WAVE_SLOTS:
+    elif wave in (*TRO_SLOTS, *WAVE_SLOTS):
         raise ValueError(f"{wave} chưa có tệp. Hãy cắt và lưu clip vào ô mẫu này.")
     if logo:
         logo = logo.resolve()

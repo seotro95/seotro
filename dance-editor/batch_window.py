@@ -4,23 +4,23 @@ from threading import Thread
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-from batch import MAX_LANES, check_jobs, render_jobs
+from batch import MAX_JOBS, MAX_LANES, check_jobs, render_jobs
 
 
 class BatchWindow(tk.Toplevel):
     def __init__(self, editor):
         super().__init__(editor)
         self.editor = editor
-        self.title("Hàng đợi xuất video")
+        self.title("Hàng đợi xuất video · tối đa 10")
         self.jobs = {}
         self.states = {}
         self.details = {}
         self.count = 0
         self.running = False
         self.events = Queue()
-        self.lanes = tk.IntVar(value=MAX_LANES)
+        self.lanes = tk.IntVar(value=1)
         self.tree = ttk.Treeview(self, columns=("file", "resolution", "state"), show="headings",
-                                 selectmode="browse", height=8)
+                                 selectmode="browse", height=MAX_JOBS)
         for column, text, width in (("file", "Tên MP4", 250), ("resolution", "Độ phân giải", 95),
                                     ("state", "Trạng thái", 200)):
             self.tree.heading(column, text=text)
@@ -44,6 +44,9 @@ class BatchWindow(tk.Toplevel):
 
     def add(self):
         if self.running or self.editor.running:
+            return
+        if len(self.jobs) >= MAX_JOBS:
+            self.summary.set("Đã đủ 10 video. Xóa một mục trước khi thêm.")
             return
         job = self.editor.export_options(parent=self)
         if not job:
@@ -105,7 +108,7 @@ class BatchWindow(tk.Toplevel):
     def set_controls(self, enabled):
         for widget in (self.add_button, self.remove_button, self.start_button,
                        self.editor.button, self.editor.preview_button,
-                       self.editor.import_button, self.editor.import_set_button):
+                       self.editor.import_button, self.editor.import_set_button, self.editor.import_tro_button):
             widget.state(["!disabled" if enabled else "disabled"])
 
     def poll(self):

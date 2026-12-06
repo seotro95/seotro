@@ -19,15 +19,15 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 ## Mẫu sóng, logo và xem thử
 
-- Bấm trực tiếp **1–5** ở dòng **Mẫu sóng có sẵn** để chọn một mẫu. Gói có sẵn 5 kiểu từ `waves/mau-cua-ban.mov`. **Mẫu sóng 3** giữ nguyên hình và màu của sóng tách từ clip (3). Các mẫu 1, 2, 4, 5 thay đổi màu, chiều cao hoặc hướng của cùng mẫu. Chọn một ô rồi bấm **Cắt và lưu mẫu từ clip…** để dùng clip nền đen của bạn cho ô đó. Giữ thư mục `waves` cạnh `app.py` sau khi giải nén.
+- Bấm **tro1**, **tro2** hoặc **tro3** trong phần **Sóng nhạc** để dùng mẫu đã lưu. Dùng **Nạp tro1–3…** để lần lượt chọn ba clip rồi cắt và lưu vào thư viện. Sau lần nạp đầu tiên, mẫu đầu tiên đã lưu được chọn tự động. Các mẫu 1–5 vẫn có trong danh sách **Chọn sóng**. Gói có sẵn 5 kiểu từ `waves/mau-cua-ban.mov`. **Mẫu sóng 3** giữ nguyên hình và màu của sóng tách từ clip (3). Các mẫu 1, 2, 4, 5 thay đổi màu, chiều cao hoặc hướng của cùng mẫu. Chọn một ô rồi bấm **Cắt và lưu mẫu từ clip…** để dùng clip nền đen của bạn cho ô đó. Giữ thư mục `waves` cạnh `app.py` sau khi giải nén.
 - Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
 - Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
 - Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Chỉnh chữ, sóng hoặc logo ở cửa sổ chính rồi bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
 
-## Nạp bộ sóng và xuất bằng 5 luồng
+## Nạp bộ sóng và xếp hàng tối đa 10 video
 
 - **Nạp bộ mẫu 1–5…** nhận một hoặc nhiều clip nền đen, cắt theo vùng bạn chọn và lưu từng mẫu trong thư viện. Tên kết thúc bằng `(1)` đến `(5)` hoặc số 1–5 sau dấu cách, gạch ngang hay gạch dưới sẽ vào đúng ô. Clip không có số được xếp vào ô 5. Các ô đã nạp xuất hiện ở mọi dự án sau khi mở lại ứng dụng.
-- Mở **Hàng đợi · 5 luồng**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Chọn số luồng từ 1 đến 5 và bấm **Chạy hàng đợi** một lần. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
+- Mở **Hàng đợi · 10 video**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Bấm **Chạy hàng đợi** một lần. Mặc định là **1 luồng**: video tiếp theo tự bắt đầu sau khi mục trước kết thúc. Nếu cần xuất nhiều video cùng lúc, bạn vẫn có thể chọn 2–5 luồng. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
 - Mỗi luồng xử lý một video riêng. Chạy 5 luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
 
 ### Xem video đã xuất

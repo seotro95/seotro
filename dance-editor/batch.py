@@ -1,14 +1,17 @@
 """Xuất nhiều dự án độc lập với giới hạn luồng theo CPU."""
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor
 import os
 from pathlib import Path
 
 from montage import DEFAULT_WAVE_MODE, WAVES, bundled_wave_file, render_montage
 
 MAX_LANES = 5
+MAX_JOBS = 10
 
 
 def check_jobs(jobs):
+    if len(jobs) > MAX_JOBS:
+        raise ValueError(f"Hàng đợi chứa tối đa {MAX_JOBS} video.")
     outputs = set()
     inputs = set()
     for job in jobs:
@@ -52,16 +55,15 @@ def render_jobs(jobs, lanes, notify):
 
     def execute(index, options):
         notify(index, "running", "Đang chuẩn bị…")
-        return render_montage(**options, threads=threads,
-                              progress=lambda text: notify(index, "running", text))
+        try:
+            result = render_montage(**options, threads=threads,
+                                    progress=lambda text: notify(index, "running", text))
+        except Exception as error:
+            notify(index, "error", str(error))
+        else:
+            notify(index, "done", f"Đã xuất {result['seconds']:.2f} giây")
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        pending = {pool.submit(execute, index, options): index for index, options in tasks}
-        for future in as_completed(pending):
-            index = pending[future]
-            try:
-                result = future.result()
-            except Exception as error:
-                notify(index, "error", str(error))
-            else:
-                notify(index, "done", f"Đã xuất {result['seconds']:.2f} giây")
+        futures = [pool.submit(execute, index, options) for index, options in tasks]
+        for future in futures:
+            future.result()

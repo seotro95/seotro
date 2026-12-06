@@ -13,7 +13,7 @@ import tkinter as tk
 from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 
 from montage import (BUNDLED_STYLES, BUNDLED_WAVE_FILE, DEFAULT_WAVE_MODE, FONTS,
-                     LOGO_POSITIONS, RESOLUTIONS, WAVES, WAVE_SLOTS, bundled_wave_file, hex_color,
+                     LOGO_POSITIONS, RESOLUTIONS, TRO_SLOTS, WAVES, WAVE_SLOTS, bundled_wave_file, hex_color,
                      render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
 from batch_window import BatchWindow
@@ -184,9 +184,11 @@ class MontageApp(ttk.Frame):
         presets = ttk.Frame(wave_panel)
         presets.grid(row=0, column=0, columnspan=2, sticky="w", pady=(0, 6))
         ttk.Label(presets, text="Mẫu sóng có sẵn").pack(side="left", padx=(0, 6))
-        for wave, number in WAVE_SLOTS.items():
-            ttk.Radiobutton(presets, text=str(number), value=wave, variable=self.quick_wave,
+        for wave in TRO_SLOTS:
+            ttk.Radiobutton(presets, text=wave, value=wave, variable=self.quick_wave,
                             command=self.select_quick_wave).pack(side="left", padx=2)
+        self.import_tro_button = ttk.Button(presets, text="Nạp tro1–3…", command=self.import_tro)
+        self.import_tro_button.pack(side="left", padx=(8, 0))
         wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 1)
         wave_selector.bind("<<ComboboxSelected>>", lambda _event: self.custom_wave.set(""))
         self.color(wave_panel, "Màu sóng", self.wave_color, 2)
@@ -249,7 +251,7 @@ class MontageApp(ttk.Frame):
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
         self.preview_button = ttk.Button(export, text="Xem thử trong tool", command=self.refresh_preview)
         self.preview_button.grid(row=1, column=3)
-        ttk.Button(export, text="Hàng đợi · 5 luồng", command=self.open_batch).grid(
+        ttk.Button(export, text="Hàng đợi · 10 video", command=self.open_batch).grid(
             row=2, column=2, columnspan=2, sticky="ew", padx=10)
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
         for key in (*DEFAULT_WAVE, "text_color", "channel_color"):
@@ -295,13 +297,17 @@ class MontageApp(ttk.Frame):
         if value:
             variable.set(value.upper())
 
-    def slot_file(self, wave):
-        slot = WAVE_SLOTS.get(wave)
-        if slot is not None:
-            path = SETTINGS.parent / "waves" / f"mau-{slot}.mov"
-            if path.is_file():
-                return path
+    def slot_destination(self, wave):
+        folder = SETTINGS.parent / "waves"
+        if wave in TRO_SLOTS:
+            return folder / f"{wave}.mov"
+        if wave in WAVE_SLOTS:
+            return folder / f"mau-{WAVE_SLOTS[wave]}.mov"
         return None
+
+    def slot_file(self, wave):
+        target = self.slot_destination(wave)
+        return target if target and target.is_file() else None
 
     def select_quick_wave(self):
         selected = self.quick_wave.get()
@@ -311,10 +317,10 @@ class MontageApp(ttk.Frame):
     def describe_wave(self, *_):
         custom = self.custom_wave.get()
         wave = self.wave.get()
-        self.quick_wave.set(wave if not custom and wave in WAVE_SLOTS else "")
+        self.quick_wave.set(wave if not custom and wave in TRO_SLOTS else "")
         if custom:
             note = Path(custom).name
-        elif wave in WAVE_SLOTS:
+        elif self.slot_destination(wave):
             local = self.slot_file(wave)
             if local:
                 note = f"Mẫu đã nạp · {local.name}"
@@ -356,11 +362,12 @@ class MontageApp(ttk.Frame):
         except OSError as error:
             messagebox.showerror("Không tạo được thư viện mẫu", str(error), parent=self)
             return
-        slot = WAVE_SLOTS.get(self.wave.get())
+        wave = self.wave.get()
+        destination = self.slot_destination(wave)
+        slot = wave if destination else None
         if slot:
-            destination = library / f"mau-{slot}.mov"
             if destination.exists() and not messagebox.askyesno(
-                    "Thay mẫu", f"Thay mẫu sóng {slot} đã lưu?", parent=self):
+                    "Thay mẫu", f"Thay {slot} đã lưu?", parent=self):
                 return
         else:
             picked = filedialog.asksaveasfilename(
@@ -398,26 +405,39 @@ class MontageApp(ttk.Frame):
                                      parent=self)
                 return
             slots[number] = source
+        self.import_slots({f"Mẫu sóng {number}": source for number, source in sorted(slots.items())})
+
+    def import_tro(self):
+        clips = {}
+        for name in TRO_SLOTS:
+            value = filedialog.askopenfilename(
+                parent=self, title=f"Chọn clip cho {name}",
+                filetypes=[("Clip sóng nền đen", "*.mp4 *.mov *.webm *.mkv")])
+            if not value:
+                return
+            clips[name] = Path(value)
+        self.import_slots(clips)
+
+    def import_slots(self, slots):
         settings = CropDialog(self, title="Vùng cắt dùng chung cho bộ sóng").result
         if settings is None:
             return
         start, length, *crop = settings
-        library = SETTINGS.parent / "waves"
-        if any((library / f"mau-{number}.mov").exists() for number in slots):
+        destinations = {wave: self.slot_destination(wave) for wave in slots}
+        if any(path.exists() for path in destinations.values()):
             if not messagebox.askyesno("Thay mẫu đã lưu", "Thay các mẫu đã lưu có cùng số?", parent=self):
                 return
         self.begin_work("Đang nạp bộ mẫu sóng…")
 
         def worker():
             saved, errors = [], []
-            for number, source in sorted(slots.items()):
-                self.events.put(("progress", f"Đang tách mẫu {number}…"))
+            for wave, source in slots.items():
+                self.events.put(("progress", f"Đang tách {wave}…"))
                 try:
-                    destination = library / f"mau-{number}.mov"
-                    save_wave_sample(source, destination, start=start, length=length, crop=crop)
-                    saved.append(number)
+                    save_wave_sample(source, destinations[wave], start=start, length=length, crop=crop)
+                    saved.append(wave)
                 except (OSError, ValueError) as error:
-                    errors.append(f"Mẫu {number}: {error}")
+                    errors.append(f"{wave}: {error}")
             self.events.put(("wave_set", (saved, errors)))
 
         Thread(target=worker, daemon=True).start()
@@ -433,6 +453,7 @@ class MontageApp(ttk.Frame):
         self.button.state(["disabled"])
         self.import_button.state(["disabled"])
         self.import_set_button.state(["disabled"])
+        self.import_tro_button.state(["disabled"])
         self.preview_button.state(["disabled"])
         self.running = True
         self.status.set(status)
@@ -568,11 +589,12 @@ class MontageApp(ttk.Frame):
                 self.button.state(["!disabled"])
                 self.import_button.state(["!disabled"])
                 self.import_set_button.state(["!disabled"])
+                self.import_tro_button.state(["!disabled"])
                 self.preview_button.state(["!disabled"])
                 if kind == "sample":
                     path, slot = value
                     if slot:
-                        self.wave.set(f"Mẫu sóng {slot}")
+                        self.wave.set(slot)
                     self.custom_wave.set("" if slot else str(path))
                     self.tint_custom.set(False)
                     self.describe_wave()
@@ -580,7 +602,7 @@ class MontageApp(ttk.Frame):
                 elif kind == "wave_set":
                     saved, errors = value
                     if saved:
-                        self.wave.set(f"Mẫu sóng {3 if 3 in saved else saved[0]}")
+                        self.wave.set(saved[0])
                         self.custom_wave.set("")
                         self.tint_custom.set(False)
                     self.describe_wave()
