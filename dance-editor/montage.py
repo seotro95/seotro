@@ -5,15 +5,18 @@ import math
 from pathlib import Path
 import re
 import shutil
+import sys
 import subprocess
 import tempfile
 
 from dance_edit import FFMPEG, FPS, probe
+from wave_styles import (BARS, NEON, crop_wave_filter,
+                         live_wave, tint_wave, write_gradient)
 
 
 RESOLUTIONS = {"720p": (1280, 720), "1080p": (1920, 1080),
                "2K": (2560, 1440), "4K": (3840, 2160)}
-WAVES = {"Tắt": None, "Sóng nét": "cline", "Sóng điểm": "point",
+WAVES = {NEON: "cline", BARS: "cline", "Tắt": None, "Sóng nét": "cline", "Sóng điểm": "point",
          "Sóng cột": "p2p", "Sóng hai phía": "line"}
 FONTS = {"Đậm": ("DejaVu Sans:bold", "arialbd.ttf"),
          "Thanh lịch": ("DejaVu Serif", "georgia.ttf"),
@@ -70,10 +73,10 @@ def join_music(tracks, target, progress):
     return target.stat().st_size / (4 * RATE)
 
 
-def prepare_videos(videos, root, width, height, length, progress):
-    filters = (f"fps={FPS},scale={width}:{height}:force_original_aspect_ratio=decrease:"
+def prepare_videos(videos, root, width, height, length, fps, progress):
+    filters = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
                f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1")
-    budget = math.floor(length * FPS)
+    budget = math.floor(length * fps)
     if budget < len(videos):
         raise ValueError("Nhạc quá ngắn để hiển thị tất cả video.")
     inputs = []
@@ -83,7 +86,7 @@ def prepare_videos(videos, root, width, height, length, progress):
         seconds = selected.get("duration")
         if seconds in (None, "N/A"):
             seconds = info["format"].get("duration", 0)
-        frames = math.floor((float(seconds) - 1) * FPS + .0001)
+        frames = math.floor((float(seconds) - 1) * fps + .0001)
         if frames < 1:
             raise ValueError(f"Video phải còn ít nhất một khung hình sau khi cắt: {video.name}")
         inputs.append((video, selected["index"], frames))
@@ -112,21 +115,61 @@ def prepare_videos(videos, root, width, height, length, progress):
                                          encoding="utf-8")
 
 
-def waveform(root, length, mode, color, custom):
-    output = str(root / "waves.mov")
-    if custom:
-        index = stream(probe(custom), custom, "video")["index"]
-        args = ["-stream_loop", "-1", "-i", str(custom), "-map", f"0:{index}", "-an",
-                "-vf", f"fps={FPS},format=rgba,scale=640:144:force_original_aspect_ratio=decrease,"
-                       "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0"]
-    else:
-        wave = (f"aformat=channel_layouts=mono,showwaves=s=640x144:mode={mode}:"
-                f"r={FPS}:scale=sqrt:draw=full:colors={hex_color(color)},format=rgba")
-        args = ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", str(root / "music.pcm"),
-                "-filter_complex_threads", "2",
-                "-filter_complex", f"[0:a]apad=pad_dur=0.1,{wave}[wave]", "-map", "[wave]"]
-    command(args + ["-filter_threads", "2", "-t", str(length), "-c:v", "qtrle",
-                    "-pix_fmt", "argb", output])
+def save_wave_sample(source, destination, *, start=2, length=8, crop=(22, 56, 58, 23)):
+    if (len(crop) != 4 or not all(math.isfinite(v) for v in (*crop, start, length))
+            or not 0 <= start or not 0 < length <= 30):
+        raise ValueError("Chọn đoạn mẫu từ 0 đến 30 giây, với mốc bắt đầu không âm.")
+    x, y, width, height = crop
+    if min(x, y) < 0 or min(width, height) <= 0 or x + width > 100 or y + height > 100:
+        raise ValueError("Vùng cắt phải nằm trong khung hình (0–100%).")
+    source, destination = source.resolve(), destination.resolve()
+    if source == destination:
+        raise ValueError("Chọn tệp mẫu khác tệp nguồn.")
+    index = stream(probe(source), source, "video")["index"]
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
+        sample = Path(temp) / "sample.mov"
+        command(["-ss", str(start), "-i", str(source), "-map", f"0:{index}", "-an",
+                 "-filter_threads", "2", "-vf", crop_wave_filter(crop, FPS), "-t", str(length),
+                 "-c:v", "qtrle", "-pix_fmt", "argb", str(sample)])
+        stream(probe(sample), sample, "video")
+        sample.replace(destination)
+
+
+def encoder_options(fast, width, height, fps, progress):
+    if not fast:
+        return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19"]
+    if sys.platform == "win32" or Path("/dev/dri").exists() or Path("/dev/nvidia0").exists():
+        candidates = {
+            "h264_nvenc": ["-preset", "p1", "-rc", "constqp", "-qp", "24"],
+            "h264_qsv": ["-preset", "veryfast", "-global_quality", "24"],
+            "h264_amf": ["-quality", "speed", "-qp_i", "24", "-qp_p", "24"],
+        }
+        for encoder, options in candidates.items():
+            flags = ["-c:v", encoder, *options]
+            try:
+                command(["-f", "lavfi", "-i", f"color=s={width}x{height}:r={fps}",
+                         "-pix_fmt", "yuv420p", "-frames:v", "1", *flags, "-f", "null", "-"],
+                        timeout=10)
+            except (ValueError, subprocess.TimeoutExpired):
+                continue
+            progress(f"Mã hóa nhanh bằng GPU · {encoder}")
+            return flags
+    progress("Mã hóa nhanh bằng CPU · x264 ultrafast")
+    return ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "24"]
+
+
+def moving_text(period):
+    if period == 0:
+        return "(w-tw)/2", "h*0.76-th/2"
+    # Each boundary starts a smooth move toward the next position.
+    travel = min(.7, period / 3)
+    fraction = f"clip(mod(t,{period:.6f})/{travel:.6f},0,1)"
+    smooth = f"({fraction})*({fraction})*(3-2*({fraction}))"
+    position = (f"if(lt(t,{period:.6f}),0,"
+                f"if(mod(floor(t/{period:.6f}),2),{smooth},1-({smooth})))")
+    return (f"(w-tw)/2+(w*0.045-(w-tw)/2)*({position})",
+            f"h*0.76-th/2+(h*0.055-(h*0.76-th/2))*({position})")
 
 
 def verify_mp4(path):
@@ -141,8 +184,13 @@ def verify_mp4(path):
 
 
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
-                   wave="Sóng nét", wave_color="#26E6CF", custom_wave=None, save_wave=True,
-                   text="", text_color="#FFFFFF", style="Đậm", font=None, progress=lambda _: None):
+                   wave=NEON, wave_color="#26CEFF", custom_wave=None, save_wave=True,
+                   text="", text_color="#FFC24A", style="Đậm", font=None, move_minutes=1,
+                   channel_label="", fast=True, fps=FPS, tint_custom=False, progress=lambda _: None):
+    if fps not in (15, FPS):
+        raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
+    if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
+        raise ValueError("Số phút đổi vị trí chữ phải từ 0 đến 600.")
     if not videos or not tracks:
         raise ValueError("Hãy thêm ít nhất một video và một bài hát.")
     for executable in ("ffmpeg", "ffprobe"):
@@ -166,39 +214,81 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         root = Path(temp)
         music = root / "music.pcm"
         length = join_music(tracks, music, progress)
-        if length < 1 / FPS:
+        if length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
-        prepare_videos(videos, root, width, height, length, progress)
+        prepare_videos(videos, root, width, height, length, fps, progress)
         inputs = ["-stream_loop", "-1", "-f", "concat", "-safe", "1", "-i", "video-list.txt",
                   "-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
-        filters = [f"[0:v]trim=end_frame={math.floor(length * FPS)}[base]"]
+        filters = [f"[0:v]trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]"]
         picture = "[base]"
+        audio = "1:a:0"
         if wave_enabled:
-            progress("Đang tạo lớp sóng nhạc…")
-            waveform(root, length, WAVES[wave], wave_color, custom_wave)
-            inputs += ["-i", "waves.mov"]
-            wave_width = round(width * .68 / 2) * 2
-            filters += [f"[2:v]scale={wave_width}:-2[w]",
-                        f"{picture}[w]overlay=(W-w)/2:H-h-H/18[with_wave]"]
+            progress("Đang ghép lớp sóng nhạc…")
+            if custom_wave:
+                index = stream(probe(custom_wave), custom_wave, "video")["index"]
+                inputs += ["-stream_loop", "-1", "-i", str(custom_wave)]
+                tint = ""
+                if tint_custom:
+                    hex_color(wave_color)
+                    tint = tint_wave(wave_color)
+                filters.append(f"[2:{index}]fps={fps},format=rgba,"
+                               "scale=640:144:force_original_aspect_ratio=decrease,"
+                               f"pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0{tint}[wave]")
+            else:
+                hex_color(wave_color)
+                bass = wave in (NEON, BARS)
+                if bass:
+                    write_gradient(root / "neon-gradient.ppm", wave_color, wave == BARS)
+                filters.append("[1:a]asplit[musicviz][soundtrack]")
+                audio = "[soundtrack]"
+                filters += live_wave(bass, wave == BARS, WAVES[wave], wave_color, fps)
+            layer = "[wave]"
+            if save_wave:
+                filters.append("[wave]split[visible][saved]")
+                layer = "[visible]"
+            wave_width = round(width * .92 / 2) * 2
+            wave_height = round(height * (.125 if wave == NEON and not custom_wave else .17) / 2) * 2
+            filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
+                        f"{picture}[w]overlay=(W-w)/2:H*0.936-h/2[with_wave]"]
             picture = "[with_wave]"
-        if text.strip():
-            (root / "title.txt").write_text(text, encoding="utf-8")
+        if text.strip() or channel_label.strip():
             shutil.copyfile(font or font_path(style), root / "font.ttf")
-            border = max(1, height // 540)
-            filters.append(
-                f"{picture}drawtext=fontfile=font.ttf:textfile=title.txt:expansion=none:"
-                f"fontcolor={hex_color(text_color)}:fontsize={round(min(width, height) * .05)}:"
-                f"borderw={border}:bordercolor=black@0.7:x=(w-tw)/2:y=h/18[with_text]"
-            )
-            picture = "[with_text]"
+            color = hex_color(text_color)
+            border = max(1, height // 300)
+            if text.strip():
+                (root / "title.txt").write_text(text, encoding="utf-8")
+                x, y = moving_text(move_minutes * 60)
+                filters.append(
+                    f"{picture}drawtext=fontfile=font.ttf:textfile=title.txt:expansion=none:"
+                    f"fontcolor={color}:fontsize={round(min(width, height) * .055)}:"
+                    f"borderw={border}:bordercolor=0x1E215C:x='{x}':y='{y}'[with_text]"
+                )
+                picture = "[with_text]"
+            if channel_label.strip():
+                (root / "channel.txt").write_text(channel_label, encoding="utf-8")
+                filters.append(
+                    f"{picture}drawtext=fontfile=font.ttf:textfile=channel.txt:expansion=none:"
+                    f"fontcolor={color}:fontsize={round(min(width, height) * .034)}:"
+                    f"borderw={border}:bordercolor=0x1E215C:x=w-tw-w/34:y=h/32[with_channel]"
+                )
+                picture = "[with_channel]"
+        encoder = encoder_options(fast, width, height, fps, progress)
         progress(f"Đang xuất MP4 {resolution}…")
         graph = ["-filter_complex_threads", "2", "-filter_complex", ";".join(filters)]
-        command(inputs + graph + ["-map", picture, "-map", "1:a:0", "-t", f"{length:.9f}",
-                                   "-c:v", "libx264", "-threads", "4", "-preset", "veryfast",
-                                   "-crf", "19", "-pix_fmt", "yuv420p", "-tag:v", "avc1",
-                                   "-profile:v", "high" if resolution == "4K" else "main",
-                                   "-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k",
-                                   "-movflags", "+faststart", "-f", "mp4", "result.mp4"], cwd=root)
+        output_args = ["-map", picture, "-map", audio, "-t", f"{length:.9f}"]
+        format_args = ["-threads", "4", "-pix_fmt", "yuv420p", "-tag:v", "avc1",
+                       "-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k",
+                       "-movflags", "+faststart", "-f", "mp4", "result.mp4"]
+        sidecar = (["-map", "[saved]", "-t", f"{length:.9f}", "-c:v", "qtrle",
+                    "-pix_fmt", "argb", "waves.mov"] if wave_enabled and save_wave else [])
+        try:
+            command(inputs + graph + output_args + encoder + format_args + sidecar, cwd=root)
+        except ValueError:
+            if encoder[1] == "libx264":
+                raise
+            progress("GPU không hoàn tất xuất. Đang thử lại bằng CPU…")
+            command(inputs + graph + output_args + ["-c:v", "libx264", "-preset", "ultrafast",
+                      "-crf", "24"] + format_args + sidecar, cwd=root)
         progress("Đang kiểm tra khả năng phát MP4…")
         result = root / "result.mp4"
         verify_mp4(result)
@@ -216,14 +306,19 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--resolution", choices=RESOLUTIONS, default="1080p")
     parser.add_argument("--portrait", action="store_true")
-    parser.add_argument("--wave", choices=WAVES, default="Sóng nét")
-    parser.add_argument("--wave-color", default="#26E6CF")
+    parser.add_argument("--wave", choices=WAVES, default=NEON)
+    parser.add_argument("--wave-color", default="#26CEFF")
     parser.add_argument("--custom-wave", type=Path)
+    parser.add_argument("--tint-custom", action="store_true")
     parser.add_argument("--no-save-wave", action="store_false", dest="save_wave")
     parser.add_argument("--text", default="")
-    parser.add_argument("--text-color", default="#FFFFFF")
+    parser.add_argument("--text-color", default="#FFC24A")
     parser.add_argument("--style", choices=FONTS, default="Đậm")
     parser.add_argument("--font", type=Path)
+    parser.add_argument("--move-minutes", type=float, default=1)
+    parser.add_argument("--channel-label", default="")
+    parser.add_argument("--balanced", action="store_false", dest="fast")
+    parser.add_argument("--fps", type=int, choices=(15, FPS), default=FPS)
     options = vars(parser.parse_args())
     try:
         print(json.dumps(render_montage(**options), ensure_ascii=False))

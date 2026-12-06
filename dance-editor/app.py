@@ -9,9 +9,10 @@ import sys
 from tempfile import TemporaryDirectory
 from threading import Thread
 import tkinter as tk
-from tkinter import colorchooser, filedialog, messagebox, ttk
+from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 
-from montage import FONTS, RESOLUTIONS, WAVES, render_montage
+from montage import FONTS, RESOLUTIONS, WAVES, render_montage, save_wave_sample
+from wave_styles import NEON
 
 try:
     from tkinterdnd2 import DND_FILES, TkinterDnD
@@ -19,7 +20,8 @@ except ImportError:
     TkinterDnD = None
 
 SETTINGS = Path.home() / ".dance-editor" / "wave.json"
-DEFAULT_WAVE = {"wave": "Sóng nét", "wave_color": "#26E6CF", "custom_wave": "", "save_wave": True}
+DEFAULT_WAVE = {"wave": NEON, "wave_color": "#26CEFF", "custom_wave": "",
+                "save_wave": True, "tint_custom": False}
 
 
 def play_mp4(path):
@@ -42,6 +44,31 @@ def play_mp4(path):
     else:
         launcher = "open" if sys.platform == "darwin" else "xdg-open"
         subprocess.Popen([launcher, str(path)])
+
+
+class CropDialog(simpledialog.Dialog):
+    def body(self, parent):
+        choices = (("Bắt đầu (giây)", "2"), ("Độ dài (giây)", "8"),
+                   ("Trái (%)", "22"), ("Trên (%)", "56"),
+                   ("Rộng (%)", "58"), ("Cao (%)", "23"))
+        self.entries = []
+        ttk.Label(parent, text="Chọn vùng chứa sóng trên nền đen.").grid(
+            row=0, column=0, columnspan=2, pady=(0, 8))
+        for row, (label, value) in enumerate(choices, 1):
+            ttk.Label(parent, text=label).grid(row=row, column=0, sticky="w", padx=(0, 8))
+            entry = ttk.Entry(parent, width=10)
+            entry.insert(0, value)
+            entry.grid(row=row, column=1, sticky="w", pady=2)
+            self.entries.append(entry)
+        return self.entries[0]
+
+    def validate(self):
+        try:
+            self.result = [float(entry.get().replace(",", ".")) for entry in self.entries]
+        except ValueError:
+            messagebox.showerror("Thông số", "Hãy nhập số cho vùng và thời gian cắt.", parent=self)
+            return False
+        return True
 
 
 class MediaList(ttk.Frame):
@@ -117,7 +144,12 @@ class MontageApp(ttk.Frame):
         self.wave_color = tk.StringVar(value=saved.get("wave_color", DEFAULT_WAVE["wave_color"]))
         self.custom_wave = tk.StringVar(value=saved.get("custom_wave", ""))
         self.save_wave = tk.BooleanVar(value=saved.get("save_wave") is not False)
-        self.text_color = tk.StringVar(value="#FFFFFF")
+        self.tint_custom = tk.BooleanVar(value=saved.get("tint_custom") is True)
+        self.text_color = tk.StringVar(value="#FFC24A")
+        self.move_minutes = tk.StringVar(value="1")
+        self.channel_label = tk.StringVar()
+        self.fast = tk.BooleanVar(value=True)
+        self.fps = tk.StringVar(value="24")
         self.style = tk.StringVar(value="Đậm")
         self.font = tk.StringVar()
         self.resolution = tk.StringVar(value="1080p")
@@ -133,13 +165,18 @@ class MontageApp(ttk.Frame):
 
         wave_panel = ttk.LabelFrame(self, text="Sóng nhạc", padding=8)
         wave_panel.grid(row=2, column=0, sticky="nsew", padx=(0, 5), pady=6)
-        self.combo(wave_panel, "Kiểu sóng", self.wave, WAVES, 0)
+        wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 0)
+        wave_selector.bind("<<ComboboxSelected>>", lambda _event: self.custom_wave.set(""))
         self.color(wave_panel, "Màu sóng", self.wave_color, 1)
-        ttk.Button(wave_panel, text="Thêm lớp sóng video…",
-                   command=lambda: self.pick(self.custom_wave, [("Video lớp sóng", "*.mov *.webm *.mp4")])).grid(row=2, column=0, sticky="w", pady=3)
-        ttk.Button(wave_panel, text="Bỏ lớp thêm", command=lambda: self.custom_wave.set("")).grid(row=2, column=1, sticky="w")
-        ttk.Label(wave_panel, textvariable=self.custom_wave, wraplength=280).grid(row=3, column=0, columnspan=2, sticky="w")
-        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(row=4, column=0, columnspan=2, sticky="w")
+        ttk.Button(wave_panel, text="Chọn lớp sóng…", command=self.pick_wave).grid(row=2, column=0, sticky="w")
+        ttk.Button(wave_panel, text="Dùng kiểu ở trên", command=lambda: self.custom_wave.set("")).grid(row=2, column=1, sticky="w")
+        self.import_button = ttk.Button(wave_panel, text="Cắt và lưu mẫu từ clip…", command=self.import_sample)
+        self.import_button.grid(row=3, column=0, columnspan=2, sticky="w", pady=3)
+        ttk.Label(wave_panel, textvariable=self.custom_wave, wraplength=280).grid(row=4, column=0, columnspan=2, sticky="w")
+        ttk.Checkbutton(wave_panel, text="Đổi màu lớp sóng trong suốt", variable=self.tint_custom).grid(
+            row=5, column=0, columnspan=2, sticky="w")
+        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(
+            row=6, column=0, columnspan=2, sticky="w")
 
         text_panel = ttk.LabelFrame(self, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
@@ -152,22 +189,32 @@ class MontageApp(ttk.Frame):
         ttk.Button(text_panel, text="Dùng mẫu chữ", command=lambda: self.font.set("")).grid(row=3, column=1, sticky="w")
         ttk.Label(text_panel, textvariable=self.font, wraplength=260).grid(row=4, column=0, columnspan=2, sticky="w")
 
+        ttk.Label(text_panel, text="Đổi vị trí mỗi (phút)").grid(row=5, column=0, sticky="w", pady=3)
+        ttk.Entry(text_panel, textvariable=self.move_minutes, width=8).grid(row=5, column=1, sticky="w")
+        ttk.Label(text_panel, text="Tên kênh góc phải").grid(row=6, column=0, sticky="w")
+        ttk.Entry(text_panel, textvariable=self.channel_label, width=18).grid(row=6, column=1, sticky="w")
+
         export = ttk.Frame(self)
         export.grid(row=3, column=0, columnspan=2, sticky="ew", pady=6)
         self.combo(export, "Độ phân giải", self.resolution, RESOLUTIONS, 0)
         self.combo(export, "Khung hình", self.aspect, ("16:9", "9:16"), 1)
+        self.combo(export, "Khung hình/giây", self.fps, ("24", "15"), 2)
+        ttk.Checkbutton(export, text="Xuất nhanh (ưu tiên GPU)", variable=self.fast).grid(
+            row=3, column=0, columnspan=3, sticky="w", pady=4)
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3, rowspan=2)
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=4, column=0, columnspan=2, sticky="w")
-        for variable in (self.wave, self.wave_color, self.custom_wave, self.save_wave):
-            variable.trace_add("write", self.schedule_settings_save)
+        for key in DEFAULT_WAVE:
+            getattr(self, key).trace_add("write", self.schedule_settings_save)
         root.protocol("WM_DELETE_WINDOW", self.close)
 
     def combo(self, parent, label, value, choices, row):
         ttk.Label(parent, text=label).grid(row=row, column=0, sticky="w", padx=(0, 8), pady=2)
-        ttk.Combobox(parent, textvariable=value, values=list(choices), state="readonly",
-                     width=14).grid(row=row, column=1, sticky="w")
+        menu = ttk.Combobox(parent, textvariable=value, values=list(choices), state="readonly",
+                            width=max(14, min(25, max(map(len, choices)) + 2)))
+        menu.grid(row=row, column=1, sticky="w")
+        return menu
 
     def color(self, parent, label, variable, row):
         ttk.Button(parent, text=label, command=lambda: self.choose_color(variable)).grid(row=row, column=0, sticky="w", pady=3)
@@ -182,6 +229,58 @@ class MontageApp(ttk.Frame):
         value = filedialog.askopenfilename(filetypes=filetypes)
         if value:
             variable.set(value)
+
+    def pick_wave(self):
+        library = SETTINGS.parent / "waves"
+        options = {"initialdir": library} if library.is_dir() else {}
+        value = filedialog.askopenfilename(filetypes=[("Video lớp sóng", "*.mov *.webm *.mp4")],
+                                           parent=self, **options)
+        if value:
+            self.custom_wave.set(value)
+            self.tint_custom.set(Path(value).parent == library)
+
+    def import_sample(self):
+        types = [("Video sóng nền đen", "*.mp4 *.mov *.webm *.mkv")]
+        value = filedialog.askopenfilename(filetypes=types, parent=self)
+        if not value:
+            return
+        settings = CropDialog(self, title="Cắt mẫu sóng").result
+        if settings is None:
+            return
+        start, length, *crop = settings
+        source = Path(value)
+        library = SETTINGS.parent / "waves"
+        try:
+            library.mkdir(parents=True, exist_ok=True)
+        except OSError as error:
+            messagebox.showerror("Không tạo được thư viện mẫu", str(error), parent=self)
+            return
+        picked = filedialog.asksaveasfilename(
+            parent=self, initialdir=library, initialfile=source.stem + "-song.mov",
+            defaultextension=".mov", filetypes=[("Lớp sóng trong suốt", "*.mov")])
+        if not picked:
+            return
+        destination = Path(picked)
+        if destination.suffix.lower() != ".mov":
+            messagebox.showerror("Chọn định dạng MOV", "Hãy lưu mẫu với đuôi .mov.", parent=self)
+            return
+        self.begin_work("Đang cắt và lưu mẫu sóng…")
+
+        def worker():
+            try:
+                save_wave_sample(source, destination, start=start, length=length, crop=crop)
+                self.events.put(("sample", destination))
+            except (OSError, ValueError) as error:
+                self.events.put(("error", str(error)))
+
+        Thread(target=worker, daemon=True).start()
+
+    def begin_work(self, status):
+        self.button.state(["disabled"])
+        self.import_button.state(["disabled"])
+        self.running = True
+        self.status.set(status)
+        self.after(100, self.check_export)
 
     def schedule_settings_save(self, *_):
         if self.pending_save:
@@ -221,6 +320,11 @@ class MontageApp(ttk.Frame):
         if not self.videos.paths or not self.tracks.paths:
             messagebox.showerror("Thiếu tệp", "Hãy thêm video và bài hát.", parent=self)
             return
+        try:
+            minutes = float(self.move_minutes.get().replace(",", "."))
+        except ValueError:
+            messagebox.showerror("Số phút", "Hãy nhập số phút đổi vị trí. Nhập 0 để giữ nguyên.", parent=self)
+            return
         value = filedialog.asksaveasfilename(defaultextension=".mp4", filetypes=[("Video MP4", "*.mp4")])
         if not value:
             return
@@ -235,10 +339,10 @@ class MontageApp(ttk.Frame):
                       wave=self.wave.get(), wave_color=self.wave_color.get(), save_wave=save_wave,
                       custom_wave=Path(custom) if custom else None,
                       text=self.title_text.get("1.0", "end-1c"), text_color=self.text_color.get(),
-                      style=self.style.get(), font=Path(self.font.get()) if self.font.get() else None)
-        self.button.state(["disabled"])
-        self.running = True
-        self.status.set("Đang chuẩn bị…")
+                      style=self.style.get(), font=Path(self.font.get()) if self.font.get() else None,
+                      move_minutes=minutes, channel_label=self.channel_label.get(),
+                      fast=self.fast.get(), fps=int(self.fps.get()), tint_custom=self.tint_custom.get())
+        self.begin_work("Đang chuẩn bị…")
 
         def worker():
             try:
@@ -251,7 +355,6 @@ class MontageApp(ttk.Frame):
                 self.events.put(("error", str(error)))
 
         Thread(target=worker, daemon=True).start()
-        self.after(100, self.check_export)
 
     def check_export(self):
         try:
@@ -262,7 +365,12 @@ class MontageApp(ttk.Frame):
                     continue
                 self.running = False
                 self.button.state(["!disabled"])
-                if kind == "done":
+                self.import_button.state(["!disabled"])
+                if kind == "sample":
+                    self.custom_wave.set(str(value))
+                    self.tint_custom.set(True)
+                    self.status.set(f"Đã lưu mẫu sóng: {value}")
+                elif kind == "done":
                     self.last_mp4, note = value
                     self.status.set(note)
                 else:

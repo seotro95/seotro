@@ -1,6 +1,6 @@
 # Dance Editor
 
-Tự ghép video nhảy theo danh sách nhạc và xuất MP4 H.264 ở 24 fps.
+Tự ghép video nhảy theo danh sách nhạc và xuất MP4 H.264 ở 24 hoặc 15 fps.
 
 ## Mở ứng dụng
 
@@ -12,9 +12,10 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Dùng ↑ và ↓ để chỉnh thứ tự. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
 2. Các bài hát nối liền theo thứ tự. Nếu hình ít hơn nhạc, ứng dụng lặp cả danh sách hình. Nếu hình dài hơn nhạc, ứng dụng rút ngắn các đoạn theo tỷ lệ để vẫn giữ từng video trong bản xuất.
-3. Chọn kiểu và màu sóng do ứng dụng tạo, hoặc thêm lớp sóng MOV, WebM hoặc MP4 đã có. Lớp thêm giữ màu và độ trong suốt sẵn có của nó. Thiết lập sóng được lưu tự động cho lần mở sau. Mặc định, ứng dụng cũng lưu riêng lớp sóng thành `<tên-video>-song-nhac.mov` cạnh MP4 để dùng lại. Lớp sóng tạo sẵn có nền trong suốt.
-4. Nhập văn bản hoặc tên kênh tùy chọn. Chọn màu chữ và mẫu chữ riêng, hoặc chọn phông `.ttf` hay `.otf`.
-5. Chọn khung ngang 16:9 hoặc dọc 9:16 và độ phân giải 720p, 1080p, 2K (2560×1440) hoặc 4K (3840×2160). Bấm **Tự động edit và xuất MP4** và chọn nơi lưu. Ứng dụng giữ đủ hình bằng cách thêm viền đen nếu tỷ lệ nguồn khác khung xuất.
+3. Trong **Chọn sóng**, chọn **Neon theo bass** để có sóng xanh tím gần mép dưới, hoặc **Cột xanh theo bass** để có sóng gồm các cột rời. Cả hai đọc dải 30–175 Hz của các bài hát đang ghép. **Màu sóng** đổi màu chính. Mẫu Các lớp mẫu phát lặp; chọn một kiểu theo bass nếu muốn bám bài hát mới.
+4. **Cắt và lưu mẫu từ clip** tách vùng sóng từ video nền đen. Chọn mốc, độ dài và vùng cắt theo phần trăm khung. Dùng **Chọn lớp sóng** để mở lại một mẫu trong thư viện hoặc một lớp MOV, WebM hoặc MP4 đã có. Bật **Đổi màu lớp sóng trong suốt** để đổi màu các mẫu đã tách. Thiết lập sóng được lưu tự động. Tùy chọn lưu lớp sóng riêng tạo `<tên-video>-song-nhac.mov` cạnh MP4.
+5. Nhập chữ chính và tùy chọn tên kênh cố định ở góc trên phải. Chữ chính bắt đầu giữa màn hình, phía trên sóng. Mỗi 1 phút, chữ chuyển lên góc trên trái hoặc quay về vị trí gần sóng. Đổi **Đổi vị trí mỗi (phút)** hoặc nhập 0 để cố định chữ ở vị trí gần sóng. Có thể chọn kiểu chữ, màu riêng và phông `.ttf` hay `.otf`.
+6. Chọn 16:9 hoặc 9:16, độ phân giải 720p, 1080p, 2K hoặc 4K, rồi bấm **Tự động edit và xuất MP4**. **Xuất nhanh** thử NVENC, Quick Sync hoặc AMF khi tìm thấy bộ mã hóa dùng được. Máy không dùng được GPU sẽ chọn x264 ultrafast. Để giảm thời gian và dung lượng tạm, có thể chọn 720p, 15 fps và tắt lưu lớp sóng riêng. 15 fps làm chuyển động kém mượt hơn 24 fps. Thời gian xuất còn phụ thuộc phần cứng và nguồn, đặc biệt ở 2K và 4K.
 
 ### Xem video đã xuất
 
