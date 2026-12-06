@@ -10,7 +10,7 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 ## Dựng và xuất
 
-1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Dùng ↑ và ↓ để chỉnh thứ tự. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
+1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Trong danh sách **Nhạc**, kéo một bài đến dòng mong muốn hoặc chọn bài rồi dùng ↑ và ↓. Danh sách tự đánh lại số **Bài 1, Bài 2, Bài 3…**. Nhạc được nối theo số thứ tự hiển thị khi xuất hoặc thêm vào hàng đợi. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
 2. Các bài hát nối liền theo thứ tự. Nếu hình ít hơn nhạc, ứng dụng lặp cả danh sách hình. Nếu hình dài hơn nhạc, ứng dụng rút ngắn các đoạn theo tỷ lệ để vẫn giữ từng video trong bản xuất.
 3. Trong **Chọn sóng**, gói đầy đủ có 19 mục **Gốc**, theo thứ tự video bạn đã gửi. Mỗi mục phát lặp đoạn hình cắt trực tiếp từ nguồn dài khoảng 4,5 giây, đã bỏ tiếng nguồn và nén lại khi đóng gói. Các mẫu có alpha trong suốt. Những cảnh nền, chữ và họa tiết tĩnh có thể nhận diện đã được tách khỏi đường sóng. Vì hình sóng và nền từng nằm chung trong một lớp, các điểm trùng màu có thể mất một phần ánh sáng viền khi tách. Chuyển động được giữ từ clip gốc nên không tự căn với nhịp của bài nhạc mới. Giữ cả thư mục `waves` cạnh `app.py` sau khi giải nén.
 4. Muốn dùng lớp sóng video riêng, bấm **Chọn lớp sóng** hoặc **Cắt và lưu mẫu từ clip…**. Lớp video tự nhập phát lặp theo chuyển động gốc. Tùy chọn **Lưu lớp sóng để dựng lại** tạo `<tên-video>-song-nhac.mov` cạnh MP4.

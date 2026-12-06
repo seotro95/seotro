@@ -78,13 +78,26 @@ class CropDialog(simpledialog.Dialog):
 
 
 class MediaList(ttk.Frame):
-    def __init__(self, parent, title, extensions, drag):
+    def __init__(self, parent, title, extensions, drag, *, playlist=False):
         super().__init__(parent, padding=8)
         self.extensions = extensions
         self.paths = []
+        self.playlist = playlist
+        self.dragged_row = None
+        self.drag_start_y = 0
+        self.reordering = False
         ttk.Label(self, text=title).pack(anchor="w", pady=(0, 4))
-        self.list = tk.Listbox(self, height=6, exportselection=False, selectmode="extended")
-        self.list.pack(fill="both", expand=True)
+        rows = ttk.Frame(self)
+        rows.pack(fill="both", expand=True)
+        self.list = tk.Listbox(rows, height=6, exportselection=False, selectmode="extended")
+        self.list.pack(side="left", fill="both", expand=True)
+        if playlist:
+            scrollbar = ttk.Scrollbar(rows, orient="vertical", command=self.list.yview)
+            scrollbar.pack(side="right", fill="y")
+            self.list.configure(yscrollcommand=scrollbar.set)
+            self.list.bind("<ButtonPress-1>", self.start_reorder)
+            self.list.bind("<B1-Motion>", self.reorder)
+            self.list.bind("<ButtonRelease-1>", self.finish_reorder)
         if drag:
             self.list.drop_target_register(DND_FILES)
             self.list.dnd_bind("<<Drop>>", lambda event: self.add(self.tk.splitlist(event.data)))
@@ -107,9 +120,12 @@ class MediaList(ttk.Frame):
         self.redraw()
 
     def redraw(self):
+        first = self.list.nearest(0)
         self.list.delete(0, "end")
-        for path in self.paths:
-            self.list.insert("end", path.name)
+        for index, path in enumerate(self.paths, 1):
+            label = f"Bài {index}.  {path.name}" if self.playlist else path.name
+            self.list.insert("end", label)
+        self.list.yview(first)
 
     def remove(self):
         for index in reversed(self.list.curselection()):
@@ -118,15 +134,48 @@ class MediaList(ttk.Frame):
 
     def move(self, delta):
         selection = self.list.curselection()
-        if len(selection) != 1:
-            return
-        old = selection[0]
-        new = old + delta
-        if 0 <= new < len(self.paths):
+        if len(selection) == 1:
+            self.move_row(selection[0], selection[0] + delta)
+
+    def move_row(self, old, new):
+        if old != new and 0 <= new < len(self.paths):
             self.paths.insert(new, self.paths.pop(old))
             self.redraw()
             self.list.selection_set(new)
+            self.list.selection_anchor(new)
+            self.list.activate(new)
             self.list.see(new)
+
+    def start_reorder(self, event):
+        self.dragged_row = None
+        self.reordering = False
+        if not self.paths or event.state & 0x0005:
+            return
+        index = self.list.nearest(event.y)
+        box = self.list.bbox(index)
+        if box and box[1] <= event.y < box[1] + box[3]:
+            self.dragged_row = index
+            self.drag_start_y = event.y
+
+    def reorder(self, event):
+        if self.dragged_row is None or (not self.reordering and abs(event.y - self.drag_start_y) < 5):
+            return
+        self.reordering = True
+        if event.y < 4:
+            self.list.yview_scroll(-1, "units")
+        elif event.y > self.list.winfo_height() - 4:
+            self.list.yview_scroll(1, "units")
+        target = self.list.nearest(event.y)
+        self.move_row(self.dragged_row, target)
+        self.dragged_row = target
+        return "break"
+
+    def finish_reorder(self, _event):
+        active = self.reordering
+        self.dragged_row = None
+        self.reordering = False
+        if active:
+            return "break"
 
 
 class MontageApp(ttk.Frame):
@@ -185,7 +234,9 @@ class MontageApp(ttk.Frame):
         ttk.Label(self, text="Dance Editor", font=("TkDefaultFont", 19, "bold")).grid(
             row=0, column=0, columnspan=2, sticky="w")
         self.videos = MediaList(self, "Video · bỏ âm gốc và giây đầu", {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag)
-        self.tracks = MediaList(self, "Nhạc · ghép theo thứ tự", {"*.mp3", "*.wav", "*.m4a", "*.aac", "*.flac", "*.ogg"}, drag)
+        self.tracks = MediaList(self, "Nhạc · kéo để xếp thứ tự",
+                                {"*.mp3", "*.wav", "*.m4a", "*.aac", "*.flac", "*.ogg"},
+                                drag, playlist=True)
         self.videos.grid(row=1, column=0, sticky="nsew")
         self.tracks.grid(row=1, column=1, sticky="nsew")
 
