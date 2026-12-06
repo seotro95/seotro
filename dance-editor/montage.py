@@ -39,6 +39,31 @@ def command(args, **kwargs):
     return result.stderr
 
 
+def encode_progress(args, cwd, duration, resolution, progress):
+    prefix = f"Đang xuất MP4 {resolution}"
+    progress(f"{prefix} · 0%")
+    last = 0
+    with tempfile.TemporaryFile() as errors, subprocess.Popen(
+        FFMPEG + ["-y", "-nostats", "-progress", "pipe:1", *args],
+        cwd=cwd, stderr=errors, stdout=subprocess.PIPE, text=True, encoding="utf-8",
+        errors="replace", **HIDDEN_PROCESS,
+    ) as process:
+        for line in process.stdout:
+            key, _, value = line.strip().partition("=")
+            if key in ("out_time_us", "out_time_ms") and value.isdigit():
+                percentage = min(99, int(int(value) / (duration * 10000)))
+                if percentage > last:
+                    progress(f"{prefix} · {percentage}%")
+                    last = percentage
+        status = process.wait()
+        errors.seek(0)
+        log = errors.read()
+    if status:
+        raise ValueError(log.decode("utf-8", errors="replace").strip()
+                         or "FFmpeg không xử lý được tệp.")
+    return log
+
+
 def stream(info, path, kind):
     streams = info["streams"]
     selected = next((s for s in streams if s["codec_type"] == kind
@@ -87,9 +112,9 @@ def join_music(tracks, target, progress, limit=None):
     return target.stat().st_size / (4 * RATE)
 
 
-def prepare_videos(videos, root, width, height, length, fps, threads, progress):
-    filters = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
-               f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1")
+def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast):
+    normalize = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
+                 f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p")
     budget = math.floor(length * fps)
     if budget < len(videos):
         raise ValueError("Nhạc quá ngắn để hiển thị tất cả video.")
@@ -98,27 +123,47 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress):
         info = probe(video)
         selected = stream(info, video, "video")
         seconds = selected.get("duration")
-        if seconds in (None, "N/A"):
+        precise = seconds not in (None, "N/A")
+        if not precise:
             seconds = info["format"].get("duration", 0)
         frames = math.floor((float(seconds) - 1) * fps + .0001)
         if frames < 1:
             raise ValueError(f"Video phải còn ít nhất một khung hình sau khi cắt: {video.name}")
-        inputs.append((video, selected["index"], frames))
-    source_frames = sum(frames for _, _, frames in inputs)
+        inputs.append((video, selected["index"], frames, precise))
+    source_frames = sum(frames for _, _, frames, _ in inputs)
     # Reserve a frame for each clip, then split any remaining time proportionally.
     target_extra = max(0, min(budget, source_frames) - len(inputs))
     source_extra = max(1, source_frames - len(inputs))
-    names = []
     consumed = 0
-    for i, (video, index, available) in enumerate(inputs, 1):
+    planned = []
+    for video, index, available, precise in inputs:
         previous = consumed * target_extra // source_extra
         consumed += available - 1
         frames = 1 + consumed * target_extra // source_extra - previous
+        planned.append((video, index, frames, precise and frames < available))
+
+    # Read a small, sufficiently long group directly to avoid temporary encodes.
+    if fast and len(planned) <= 4 and all(precise for _, _, _, precise in planned):
+        progress("Đang cắt và ghép trực tiếp, bỏ bước mã hóa trung gian…")
+        arguments, filters, streams = [], [], []
+        decode_threads = max(1, threads // len(planned))
+        for i, (video, index, frames, _) in enumerate(planned):
+            arguments += ["-ss", "1", "-threads", str(decode_threads), "-i", str(video)]
+            label = f"[input_clip_{i}]"
+            filters.append(f"[{i}:{index}]{normalize},trim=end_frame={frames},setpts=PTS-STARTPTS{label}")
+            streams.append(label)
+        if len(streams) > 1:
+            filters.append("".join(streams) + f"concat=n={len(streams)}:v=1:a=0[sequence]")
+        sequence = "[sequence]" if len(streams) > 1 else streams[0]
+        return arguments, filters, sequence, len(planned)
+
+    names = []
+    for i, (video, index, frames, _) in enumerate(planned, 1):
         progress(f"Đang cắt giây đầu video {i}/{len(videos)}…")
         segment = root / f"clip-{i:04d}.mp4"
         command(["-ss", "1", "-threads", str(threads), "-i", str(video),
                  "-map", f"0:{index}", "-an", "-filter_threads", str(min(2, threads)),
-                 "-vf", filters, "-frames:v", str(frames),
+                 "-vf", normalize, "-frames:v", str(frames),
                  "-c:v", "libx264", "-threads", str(threads), "-preset", "ultrafast", "-crf", "17",
                  "-pix_fmt", "yuv420p", str(segment)])
         info = probe(segment)
@@ -128,6 +173,8 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress):
         names.append(segment.name)
     (root / "video-list.txt").write_text("".join(f"file '{name}'\n" for name in names),
                                          encoding="utf-8")
+    return (["-stream_loop", "-1", "-f", "concat", "-safe", "1", "-threads", str(threads),
+             "-i", "video-list.txt"], [], "[0:v]", 1)
 
 
 def save_wave_sample(source, destination, *, start=2, length=8, crop=(22, 56, 58, 23)):
@@ -309,13 +356,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                      "-t", str(length), "-f", "s16le", str(music)])
         if length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
-        prepare_videos(videos, root, width, height, length, fps, threads, progress)
-        inputs = ["-stream_loop", "-1", "-f", "concat", "-safe", "1",
-                  "-threads", str(threads), "-i", "video-list.txt",
-                  "-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
-        filters = [f"[0:v]trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]"]
+        inputs, filters, sequence, audio_index = prepare_videos(
+            videos, root, width, height, length, fps, threads, progress, fast)
+        inputs += ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
+        filters.append(f"{sequence}trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]")
         picture = "[base]"
-        audio = "1:a:0"
+        audio = f"{audio_index}:a:0"
         if wave_enabled:
             progress("Đang ghép lớp sóng nhạc…")
             native_size = None
@@ -334,12 +380,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 else:
                     shape = ("scale=640:144:force_original_aspect_ratio=decrease,"
                              "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
-                filters.append(f"[2:{index}]fps={fps},format=rgba,{shape}{tint}[wave]")
+                filters.append(f"[{audio_index + 1}:{index}]fps={fps},format=rgba,{shape}{tint}[wave]")
             else:
                 if tint_custom:
                     hex_color(wave_color)
                 write_texture(root, style_preset, wave_color if tint_custom else None)
-                filters.append("[1:a]asplit[musicviz][soundtrack]")
+                filters.append(f"[{audio}]asplit[musicviz][soundtrack]")
                 audio = "[soundtrack]"
                 filters += live_wave(style_preset, fps)
             layer = "[wave]"
@@ -355,7 +401,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                         f"{picture}[w]overlay={x}:{y}[with_wave]"]
             picture = "[with_wave]"
         if logo:
-            logo_index = 3 if custom_wave else 2
+            logo_index = audio_index + 1 + bool(custom_wave)
             inputs += ["-i", str(logo)]
             box = max(2, round(min(width, height) * logo_size / 200) * 2)
             x, y = LOGO_POSITIONS[logo_position]
@@ -388,7 +434,6 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 )
                 picture = label
         encoder = encoder_options(fast, width, height, fps, progress)
-        progress(f"Đang xuất MP4 {resolution}…")
         graph = ["-filter_complex_threads", str(min(2, threads)), "-filter_complex", ";".join(filters)]
         output_args = ["-map", picture, "-map", audio, "-t", f"{length:.9f}"]
         format_args = ["-threads", str(threads), "-pix_fmt", "yuv420p", "-tag:v", "avc1",
@@ -398,19 +443,22 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                     "-pix_fmt", "argb", "waves.mov"] if wave_enabled and save_wave else [])
         metadata = ["-loglevel", "repeat+info", "-nostats"] if preview_seconds and titles else []
         try:
-            log = command(metadata + inputs + graph + output_args + encoder + format_args + sidecar, cwd=root)
+            log = encode_progress(metadata + inputs + graph + output_args + encoder + format_args + sidecar,
+                                  root, length, resolution, progress)
         except ValueError:
             if encoder[1] == "libx264":
                 raise
             progress("GPU không hoàn tất xuất. Đang thử lại bằng CPU…")
-            log = command(metadata + inputs + graph + output_args + ["-c:v", "libx264", "-preset",
-                          "ultrafast", "-crf", "24"] + format_args + sidecar, cwd=root)
-        progress("Đang kiểm tra khả năng phát MP4…")
+            log = encode_progress(metadata + inputs + graph + output_args + ["-c:v", "libx264", "-preset",
+                                  "ultrafast", "-crf", "24"] + format_args + sidecar,
+                                  root, length, resolution, progress)
+        progress("Đang kiểm tra khả năng phát MP4 · 99%")
         result = root / "result.mp4"
         verify_mp4(result, threads)
         if wave_enabled and save_wave:
             (root / "waves.mov").replace(wave_file)
         result.replace(output)
+    progress("Đã xuất MP4 · 100%")
     return {"seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
             "wave_file": str(wave_file) if wave_enabled and save_wave else None,
             "text_frames": read_text_metrics(log) if metadata else {},

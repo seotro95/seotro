@@ -62,7 +62,7 @@ def render_jobs(jobs, lanes, notify):
         except Exception as error:
             notify(index, "error", str(error))
         else:
-            notify(index, "done", f"Đã xuất {result['seconds']:.2f} giây")
+            notify(index, "done", f"100% · Đã xuất {result['seconds']:.2f} giây")
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = [pool.submit(execute, index, options) for index, options in tasks]

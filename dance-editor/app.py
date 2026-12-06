@@ -78,28 +78,35 @@ class CropDialog(simpledialog.Dialog):
 
 
 class MediaList(ttk.Frame):
-    def __init__(self, parent, title, extensions, drag, *, playlist=False):
+    def __init__(self, parent, title, extensions, drag, *, entry_label):
         super().__init__(parent, padding=8)
         self.extensions = extensions
         self.paths = []
-        self.playlist = playlist
+        self.entry_label = entry_label
+        self.position_label = f"Đổi số {entry_label.lower()}"
         self.dragged_row = None
         self.drag_start_y = 0
         self.reordering = False
+        self.drag_scroll = None
+        self.drag_pointer_y = 0
         ttk.Label(self, text=title).pack(anchor="w", pady=(0, 4))
         rows = ttk.Frame(self)
         rows.pack(fill="both", expand=True)
-        self.list = tk.Listbox(rows, height=6, exportselection=False, selectmode="extended")
-        self.list.pack(side="left", fill="both", expand=True)
-        if playlist:
-            scrollbar = ttk.Scrollbar(rows, orient="vertical", command=self.list.yview)
-            scrollbar.pack(side="right", fill="y")
-            self.list.configure(yscrollcommand=scrollbar.set)
-            self.list.bind("<ButtonPress-1>", self.start_reorder)
-            self.list.bind("<B1-Motion>", self.reorder)
-            self.list.bind("<ButtonRelease-1>", self.finish_reorder)
-            self.list.bind("<Double-Button-1>", self.edit_clicked_position)
-            self.list.bind("<Return>", self.edit_selected_position)
+        rows.columnconfigure(0, weight=1)
+        rows.rowconfigure(0, weight=1)
+        self.list = tk.Listbox(rows, width=43, height=8, exportselection=False, selectmode="extended")
+        self.list.grid(row=0, column=0, sticky="nsew")
+        vertical = ttk.Scrollbar(rows, orient="vertical", command=self.list.yview)
+        vertical.grid(row=0, column=1, sticky="ns")
+        horizontal = ttk.Scrollbar(rows, orient="horizontal", command=self.list.xview)
+        horizontal.grid(row=1, column=0, sticky="ew")
+        self.list.configure(yscrollcommand=vertical.set, xscrollcommand=horizontal.set)
+        self.list.bind("<ButtonPress-1>", self.start_reorder)
+        self.list.bind("<B1-Motion>", self.reorder)
+        self.list.bind("<ButtonRelease-1>", self.finish_reorder)
+        self.list.bind("<Double-Button-1>", self.edit_clicked_position)
+        self.list.bind("<Return>", self.edit_selected_position)
+        self.list.bind("<Destroy>", self.stop_scroll, add="+")
         if drag:
             self.list.drop_target_register(DND_FILES)
             self.list.dnd_bind("<<Drop>>", lambda event: self.add(self.tk.splitlist(event.data)))
@@ -109,9 +116,8 @@ class MediaList(ttk.Frame):
         ttk.Button(actions, text="Xóa mục", command=self.remove).pack(side="left", padx=4)
         ttk.Button(actions, text="↑", width=3, command=lambda: self.move(-1)).pack(side="left")
         ttk.Button(actions, text="↓", width=3, command=lambda: self.move(1)).pack(side="left")
-        if playlist:
-            ttk.Button(actions, text="Đổi số bài…", command=self.edit_selected_position).pack(
-                side="left", padx=(6, 0))
+        ttk.Button(actions, text=self.position_label + "…", command=self.edit_selected_position).pack(
+            side="left", padx=(6, 0))
 
     def browse(self):
         self.add(filedialog.askopenfilenames(filetypes=[("Tệp phù hợp", " ".join(sorted(self.extensions))),
@@ -126,11 +132,13 @@ class MediaList(ttk.Frame):
 
     def redraw(self):
         first = self.list.nearest(0)
+        left = self.list.xview()[0]
         self.list.delete(0, "end")
         for index, path in enumerate(self.paths, 1):
-            label = f"Bài {index}.  {path.name}" if self.playlist else path.name
+            label = f"{self.entry_label} {index}.  {path.name}"
             self.list.insert("end", label)
         self.list.yview(first)
+        self.list.xview_moveto(left)
 
     def remove(self):
         for index in reversed(self.list.curselection()):
@@ -164,7 +172,7 @@ class MediaList(ttk.Frame):
         if len(selection) == 1:
             self.edit_position(selection[0])
         else:
-            messagebox.showinfo("Đổi số bài", "Chọn một bài hát trong danh sách Nhạc.",
+            messagebox.showinfo(self.position_label, "Chọn một mục trong danh sách.",
                                 parent=self.winfo_toplevel())
         return "break"
 
@@ -175,19 +183,18 @@ class MediaList(ttk.Frame):
         return "break"
 
     def edit_position(self, old):
-        self.dragged_row = None
-        self.reordering = False
+        self.finish_reorder()
         name = self.paths[old].name
         position = simpledialog.askinteger(
-            "Đổi số bài", f"Bài {old + 1} · {name}\n\nNhập vị trí mới từ 1 đến {len(self.paths)}.",
+            self.position_label,
+            f"{self.entry_label} {old + 1} · {name}\n\nNhập vị trí mới từ 1 đến {len(self.paths)}.",
             initialvalue=old + 1, minvalue=1, maxvalue=len(self.paths), parent=self.winfo_toplevel())
         if position is not None:
             self.move_row(old, position - 1)
         self.list.focus_set()
 
     def start_reorder(self, event):
-        self.dragged_row = None
-        self.reordering = False
+        self.finish_reorder()
         if event.state & 0x0005:
             return
         self.dragged_row = self.row_at(event.y)
@@ -196,21 +203,54 @@ class MediaList(ttk.Frame):
     def reorder(self, event):
         if self.dragged_row is None or (not self.reordering and abs(event.y - self.drag_start_y) < 5):
             return
+        if not self.reordering:
+            self.list.configure(cursor="fleur")
         self.reordering = True
-        if event.y < 4:
-            self.list.yview_scroll(-1, "units")
-        elif event.y > self.list.winfo_height() - 4:
-            self.list.yview_scroll(1, "units")
-        target = self.list.nearest(event.y)
-        self.move_row(self.dragged_row, target)
-        self.dragged_row = target
+        self.drag_pointer_y = event.y
+        self.move_dragged_row()
+        if self.scroll_direction():
+            self.schedule_scroll()
+        else:
+            self.stop_scroll()
         return "break"
 
-    def finish_reorder(self, _event):
+    def move_dragged_row(self):
+        target = self.list.nearest(self.drag_pointer_y)
+        self.move_row(self.dragged_row, target)
+        self.dragged_row = target
+
+    def scroll_direction(self):
+        top, bottom = self.list.yview()
+        if self.drag_pointer_y < 11 and top > 0:
+            return -1
+        if self.drag_pointer_y > self.list.winfo_height() - 11 and bottom < 1:
+            return 1
+        return 0
+
+    def schedule_scroll(self):
+        if self.drag_scroll is None:
+            self.drag_scroll = self.after(115, self.scroll_while_dragging)
+
+    def scroll_while_dragging(self):
+        self.drag_scroll = None
+        direction = self.scroll_direction()
+        if self.reordering and direction:
+            self.list.yview_scroll(direction, "units")
+            self.move_dragged_row()
+            self.schedule_scroll()
+
+    def stop_scroll(self, _event=None):
+        if self.drag_scroll is not None:
+            self.after_cancel(self.drag_scroll)
+            self.drag_scroll = None
+
+    def finish_reorder(self, _event=None):
+        self.stop_scroll()
         active = self.reordering
         self.dragged_row = None
         self.reordering = False
         if active:
+            self.list.configure(cursor="")
             return "break"
 
 
@@ -219,6 +259,8 @@ class MontageApp(ttk.Frame):
         super().__init__(root, padding=16)
         self.pack(fill="both", expand=True)
         self.columnconfigure((0, 1), weight=1)
+        self.rowconfigure(1, weight=1, minsize=155)
+        self.rowconfigure(2, weight=2, minsize=170)
         self.events = Queue()
         self.running = False
         self.last_mp4 = None
@@ -269,15 +311,36 @@ class MontageApp(ttk.Frame):
                                    if drag else "Dùng Thêm tệp để chọn video và nhạc.")
         ttk.Label(self, text="Dance Editor", font=("TkDefaultFont", 19, "bold")).grid(
             row=0, column=0, columnspan=2, sticky="w")
-        self.videos = MediaList(self, "Video · bỏ âm gốc và giây đầu", {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag)
-        self.tracks = MediaList(self, "Nhạc · kéo để xếp thứ tự",
+        media = ttk.Panedwindow(self, orient="horizontal")
+        media.grid(row=1, column=0, columnspan=2, sticky="nsew")
+        self.videos = MediaList(media, "Video · kéo để xếp thứ tự",
+                                {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag, entry_label="Video")
+        self.tracks = MediaList(media, "Nhạc · kéo để xếp thứ tự",
                                 {"*.mp3", "*.wav", "*.m4a", "*.aac", "*.flac", "*.ogg"},
-                                drag, playlist=True)
-        self.videos.grid(row=1, column=0, sticky="nsew")
-        self.tracks.grid(row=1, column=1, sticky="nsew")
+                                drag, entry_label="Bài")
+        media.add(self.videos, weight=1)
+        media.add(self.tracks, weight=1)
 
-        wave_panel = ttk.LabelFrame(self, text="Sóng nhạc", padding=8)
-        wave_panel.grid(row=2, column=0, sticky="nsew", padx=(0, 5), pady=6)
+        settings_area = ttk.Frame(self)
+        settings_area.grid(row=2, column=0, columnspan=2, sticky="nsew", pady=6)
+        settings_area.columnconfigure(0, weight=1)
+        settings_area.rowconfigure(0, weight=1)
+        background = ttk.Style(self).lookup("TFrame", "background") or root.cget("background")
+        settings_canvas = tk.Canvas(settings_area, height=385, highlightthickness=0, background=background)
+        settings_canvas.grid(row=0, column=0, sticky="nsew")
+        settings_scroll = ttk.Scrollbar(settings_area, orient="vertical", command=settings_canvas.yview)
+        settings_scroll.grid(row=0, column=1, sticky="ns")
+        settings_canvas.configure(yscrollcommand=settings_scroll.set)
+        settings = ttk.Frame(settings_canvas)
+        settings.columnconfigure((0, 1), weight=1)
+        settings_window = settings_canvas.create_window(0, 0, window=settings, anchor="nw")
+        settings.bind("<Configure>", lambda _: settings_canvas.configure(
+            scrollregion=settings_canvas.bbox("all")))
+        settings_canvas.bind("<Configure>", lambda event: settings_canvas.itemconfigure(
+            settings_window, width=event.width))
+
+        wave_panel = ttk.LabelFrame(settings, text="Sóng nhạc", padding=8)
+        wave_panel.grid(row=0, column=0, sticky="nsew", padx=(0, 5), pady=6)
         wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 0)
         wave_selector.bind("<<ComboboxSelected>>", lambda _event: self.custom_wave.set(""))
         self.color(wave_panel, "Màu sóng", self.wave_color, 1)
@@ -293,12 +356,12 @@ class MontageApp(ttk.Frame):
         ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(
             row=6, column=0, columnspan=2, sticky="w")
 
-        text_panel = ttk.LabelFrame(self, text="Văn bản / tên kênh", padding=8)
-        text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
+        text_panel = ttk.LabelFrame(settings, text="Văn bản / tên kênh", padding=8)
+        text_panel.grid(row=0, column=1, sticky="nsew", padx=(5, 0), pady=6)
         self.title_text, _ = self.build_text_fields(text_panel)
 
-        logo_panel = ttk.LabelFrame(self, text="Ảnh / logo kênh", padding=8)
-        logo_panel.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(0, 6))
+        logo_panel = ttk.LabelFrame(settings, text="Ảnh / logo kênh", padding=8)
+        logo_panel.grid(row=1, column=0, columnspan=2, sticky="ew", pady=(0, 6))
         ttk.Button(logo_panel, text="Chọn ảnh hoặc logo…",
                    command=lambda: self.pick(self.logo, [("Ảnh", "*.png *.jpg *.jpeg *.webp *.bmp")])
                    ).grid(row=0, column=0, sticky="w")
@@ -667,7 +730,7 @@ class MontageApp(ttk.Frame):
         def worker():
             try:
                 result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)))
-                note = f"MP4 hoàn chỉnh: {output} · {result['seconds']:.2f} giây. Bấm Xem MP4 để phát."
+                note = f"100% · MP4 hoàn chỉnh: {output} · {result['seconds']:.2f} giây. Bấm Xem MP4 để phát."
                 if result["wave_file"]:
                     note += f"\nLớp sóng dùng để dựng lại: {result['wave_file']}"
                 self.events.put(("done", (output.resolve(), note)))
@@ -724,6 +787,10 @@ def main():
         drag = False
     root.title("Dance Editor")
     MontageApp(root, drag)
+    root.update_idletasks()
+    width = min(1380, root.winfo_screenwidth() - 36)
+    height = min(root.winfo_reqheight(), root.winfo_screenheight() - 70)
+    root.geometry(f"{width}x{height}")
     root.mainloop()
 
 
