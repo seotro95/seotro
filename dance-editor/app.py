@@ -98,6 +98,8 @@ class MediaList(ttk.Frame):
             self.list.bind("<ButtonPress-1>", self.start_reorder)
             self.list.bind("<B1-Motion>", self.reorder)
             self.list.bind("<ButtonRelease-1>", self.finish_reorder)
+            self.list.bind("<Double-Button-1>", self.edit_clicked_position)
+            self.list.bind("<Return>", self.edit_selected_position)
         if drag:
             self.list.drop_target_register(DND_FILES)
             self.list.dnd_bind("<<Drop>>", lambda event: self.add(self.tk.splitlist(event.data)))
@@ -107,6 +109,9 @@ class MediaList(ttk.Frame):
         ttk.Button(actions, text="Xóa mục", command=self.remove).pack(side="left", padx=4)
         ttk.Button(actions, text="↑", width=3, command=lambda: self.move(-1)).pack(side="left")
         ttk.Button(actions, text="↓", width=3, command=lambda: self.move(1)).pack(side="left")
+        if playlist:
+            ttk.Button(actions, text="Đổi số bài…", command=self.edit_selected_position).pack(
+                side="left", padx=(6, 0))
 
     def browse(self):
         self.add(filedialog.askopenfilenames(filetypes=[("Tệp phù hợp", " ".join(sorted(self.extensions))),
@@ -146,16 +151,47 @@ class MediaList(ttk.Frame):
             self.list.activate(new)
             self.list.see(new)
 
+    def row_at(self, y):
+        if self.paths:
+            index = self.list.nearest(y)
+            box = self.list.bbox(index)
+            if box and box[1] <= y < box[1] + box[3]:
+                return index
+        return None
+
+    def edit_selected_position(self, _event=None):
+        selection = self.list.curselection()
+        if len(selection) == 1:
+            self.edit_position(selection[0])
+        else:
+            messagebox.showinfo("Đổi số bài", "Chọn một bài hát trong danh sách Nhạc.",
+                                parent=self.winfo_toplevel())
+        return "break"
+
+    def edit_clicked_position(self, event):
+        index = self.row_at(event.y)
+        if index is not None:
+            self.edit_position(index)
+        return "break"
+
+    def edit_position(self, old):
+        self.dragged_row = None
+        self.reordering = False
+        name = self.paths[old].name
+        position = simpledialog.askinteger(
+            "Đổi số bài", f"Bài {old + 1} · {name}\n\nNhập vị trí mới từ 1 đến {len(self.paths)}.",
+            initialvalue=old + 1, minvalue=1, maxvalue=len(self.paths), parent=self.winfo_toplevel())
+        if position is not None:
+            self.move_row(old, position - 1)
+        self.list.focus_set()
+
     def start_reorder(self, event):
         self.dragged_row = None
         self.reordering = False
-        if not self.paths or event.state & 0x0005:
+        if event.state & 0x0005:
             return
-        index = self.list.nearest(event.y)
-        box = self.list.bbox(index)
-        if box and box[1] <= event.y < box[1] + box[3]:
-            self.dragged_row = index
-            self.drag_start_y = event.y
+        self.dragged_row = self.row_at(event.y)
+        self.drag_start_y = event.y
 
     def reorder(self, event):
         if self.dragged_row is None or (not self.reordering and abs(event.y - self.drag_start_y) < 5):
