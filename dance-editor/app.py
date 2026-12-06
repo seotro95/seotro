@@ -12,8 +12,8 @@ from threading import Thread
 import tkinter as tk
 from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 
-from montage import (BUNDLED_WAVE, BUNDLED_WAVE_FILE, DEFAULT_WAVE_MODE, FONTS,
-                     LOGO_POSITIONS, RESOLUTIONS, WAVES, WAVE_SLOTS, hex_color,
+from montage import (BUNDLED_STYLES, BUNDLED_WAVE_FILE, DEFAULT_WAVE_MODE, FONTS,
+                     LOGO_POSITIONS, RESOLUTIONS, WAVES, WAVE_SLOTS, bundled_wave_file, hex_color,
                      render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
 from batch_window import BatchWindow
@@ -294,8 +294,6 @@ class MontageApp(ttk.Frame):
             path = SETTINGS.parent / "waves" / f"mau-{slot}.mov"
             if path.is_file():
                 return path
-            if wave == BUNDLED_WAVE and BUNDLED_WAVE_FILE.is_file():
-                return BUNDLED_WAVE_FILE
         return None
 
     def describe_wave(self, *_):
@@ -304,7 +302,13 @@ class MontageApp(ttk.Frame):
         if custom:
             note = Path(custom).name
         elif wave in WAVE_SLOTS:
-            note = "Đã có mẫu · " + self.slot_file(wave).name if self.slot_file(wave) else "Ô trống · bấm Cắt và lưu mẫu từ clip"
+            local = self.slot_file(wave)
+            if local:
+                note = f"Mẫu đã nạp · {local.name}"
+            elif bundled_wave_file(wave):
+                note = "Mặc định · " + BUNDLED_STYLES[WAVE_SLOTS[wave]][0]
+            else:
+                note = "Ô trống · bấm Cắt và lưu mẫu từ clip"
         else:
             note = ""
         self.wave_note.set(note)

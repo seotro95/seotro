@@ -23,6 +23,13 @@ BUNDLED_WAVE = "Mẫu sóng 3"
 BUNDLED_WAVE_FILE = Path(__file__).resolve().parent / "waves" / "mau-cua-ban.mov"
 WAVES = {**dict.fromkeys(WAVE_SLOTS, "sample"), **WAVES}
 DEFAULT_WAVE_MODE = BUNDLED_WAVE if BUNDLED_WAVE_FILE.is_file() else NEON
+BUNDLED_STYLES = {
+    1: ("Xanh ngọc · thấp", "#41E8CF", .12, False),
+    2: ("Tím · cao", "#BC7BFF", .21, False),
+    3: ("Xanh gốc từ clip (3)", None, .17, False),
+    4: ("Cam vàng · đảo chiều", "#FFC148", .17, True),
+    5: ("Hồng · thấp, đảo chiều", "#FF70B7", .13, True),
+}
 LOGO_POSITIONS = {"Trên phải": ("W-w-W/34", "H/28"), "Trên trái": ("W/34", "H/28"),
                   "Dưới phải": ("W-w-W/34", "H-h-H/9"),
                   "Dưới trái": ("W/34", "H-h-H/9")}
@@ -31,6 +38,12 @@ FONTS = {"Đậm": ("DejaVu Sans:bold", "arialbd.ttf"),
          "Thanh lịch": ("DejaVu Serif", "georgia.ttf"),
          "Đơn cách": ("DejaVu Sans Mono", "consola.ttf")}
 RATE = 48000
+
+
+def bundled_wave_file(wave):
+    if wave in WAVE_SLOTS and BUNDLED_WAVE_FILE.is_file():
+        return BUNDLED_WAVE_FILE
+    return None
 
 
 def command(args, **kwargs):
@@ -217,10 +230,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             raise ValueError(f"Cần cài {executable} và thêm vào PATH.")
     videos = [path.resolve() for path in videos]
     tracks = [path.resolve() for path in tracks]
+    preset = None
     if custom_wave:
         custom_wave = custom_wave.resolve()
-    elif wave == BUNDLED_WAVE and BUNDLED_WAVE_FILE.is_file():
-        custom_wave = BUNDLED_WAVE_FILE
+    elif bundled := bundled_wave_file(wave):
+        custom_wave = bundled
+        preset = BUNDLED_STYLES[WAVE_SLOTS[wave]]
     elif wave in WAVE_SLOTS:
         raise ValueError(f"{wave} chưa có tệp. Hãy cắt và lưu clip vào ô mẫu này.")
     if logo:
@@ -262,10 +277,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 index = stream(probe(custom_wave), custom_wave, "video")["index"]
                 inputs += ["-stream_loop", "-1", "-threads", str(threads), "-i", str(custom_wave)]
                 tint = ""
-                if tint_custom:
-                    hex_color(wave_color)
-                    tint = tint_wave(wave_color)
-                filters.append(f"[2:{index}]fps={fps},format=rgba,"
+                color = wave_color if tint_custom else preset[1] if preset else None
+                if color:
+                    hex_color(color)
+                    tint = tint_wave(color)
+                flip = ",hflip" if preset and preset[3] else ""
+                filters.append(f"[2:{index}]fps={fps},format=rgba{flip},"
                                "scale=640:144:force_original_aspect_ratio=decrease,"
                                f"pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0{tint}[wave]")
             else:
@@ -281,7 +298,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 filters.append("[wave]split[visible][saved]")
                 layer = "[visible]"
             wave_width = round(width * .92 / 2) * 2
-            wave_height = round(height * (.125 if wave == NEON and not custom_wave else .17) / 2) * 2
+            height_ratio = .125 if wave == NEON and not custom_wave else .17
+            if preset:
+                height_ratio = preset[2]
+            wave_height = round(height * height_ratio / 2) * 2
             filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
                         f"{picture}[w]overlay=(W-w)/2:H*0.936-h/2[with_wave]"]
             picture = "[with_wave]"

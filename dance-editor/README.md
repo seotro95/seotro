@@ -19,7 +19,7 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 ## Mẫu sóng, logo và xem thử
 
-- **Mẫu sóng 1–5** là các ô lưu độc lập. Gói có `waves/mau-cua-ban.mov` đi kèm **Mẫu sóng 3**. Chọn một ô còn trống rồi bấm **Cắt và lưu mẫu từ clip…** để thêm clip nền đen vào đúng ô. Giữ thư mục `waves` cạnh `app.py` sau khi giải nén.
+- **Mẫu sóng 1–5** là các ô lưu độc lập. Gói có sẵn 5 kiểu từ `waves/mau-cua-ban.mov`. **Mẫu sóng 3** giữ nguyên hình và màu của sóng tách từ clip (3). Các mẫu 1, 2, 4, 5 thay đổi màu, chiều cao hoặc hướng của cùng mẫu. Chọn một ô rồi bấm **Cắt và lưu mẫu từ clip…** để dùng clip nền đen của bạn cho ô đó. Giữ thư mục `waves` cạnh `app.py` sau khi giải nén.
 - Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
 - Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
 - Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Chỉnh chữ, sóng hoặc logo ở cửa sổ chính rồi bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
