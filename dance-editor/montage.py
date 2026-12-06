@@ -194,13 +194,32 @@ def verify_mp4(path, threads=4):
              "-t", "0.25", "-f", "null", "-"])
 
 
+def wave_rectangle(width, height, height_ratio, native_size, width_percent, height_percent):
+    max_width = width * .92
+    max_height = height * height_ratio
+    default_width, default_height = max_width, max_height
+    if native_size:
+        source_width, source_height = native_size
+        fit = min(max_width / source_width, max_height / source_height)
+        default_width, default_height = source_width * fit, source_height * fit
+    wave_width = max(2, round((width * width_percent / 100 if width_percent else default_width) / 2) * 2)
+    wave_height = max(2, round((height * height_percent / 100 if height_percent else default_height) / 2) * 2)
+    bottom = (height * 27 / 28 if native_size else
+              min(height, height * .936 + default_height / 2))
+    return (int((width - wave_width) / 2), max(0, round(bottom) - wave_height),
+            wave_width, wave_height)
+
+
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
                    wave=DEFAULT_WAVE_MODE, wave_color="#26CEFF", custom_wave=None, save_wave=True,
                    text="", text_color="#FFC24A", style="Đậm", font=None, move_minutes=1,
                    channel_label="", channel_color=None, fast=True, fps=FPS, tint_custom=False,
                    logo=None, logo_position="Trên phải", logo_size=12, preview_seconds=None, threads=4,
+                   wave_width_percent=0, wave_height_percent=0,
                    progress=lambda _: None):
     threads = max(1, int(threads))
+    if not 0 <= wave_width_percent <= 100 or not 0 <= wave_height_percent <= 60:
+        raise ValueError("Chiều ngang sóng phải từ 0–100%, chiều cao từ 0–60%.")
     if fps not in (15, FPS):
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
     if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
@@ -233,6 +252,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     width, height = (640, 360) if preview_seconds else RESOLUTIONS[resolution]
     if portrait:
         width, height = height, width
+    wave_bounds = None
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".dance-") as temp:
         root = Path(temp)
         music = root / "music.pcm"
@@ -253,16 +273,23 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         audio = "1:a:0"
         if wave_enabled:
             progress("Đang ghép lớp sóng nhạc…")
+            native_size = None
             if custom_wave:
-                index = stream(probe(custom_wave), custom_wave, "video")["index"]
+                selected = stream(probe(custom_wave), custom_wave, "video")
+                index = selected["index"]
+                if original:
+                    native_size = selected["width"], selected["height"]
                 inputs += ["-stream_loop", "-1", "-threads", str(threads), "-i", str(custom_wave)]
                 tint = ""
                 if tint_custom and (not original or original[1]):
                     hex_color(wave_color)
                     tint = tint_wave(wave_color)
-                shape = ("colorkey=black:0.11:0.12" if original[1] else "null") if original else (
-                    "scale=640:144:force_original_aspect_ratio=decrease,"
-                    "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
+                if original:
+                    # A tighter key keeps dark areas of a colored scene from disappearing.
+                    shape = "colorkey=black:0.18:0.07" if original[1] else "colorkey=black:0.10:0.08"
+                else:
+                    shape = ("scale=640:144:force_original_aspect_ratio=decrease,"
+                             "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
                 filters.append(f"[2:{index}]fps={fps},format=rgba,{shape}{tint}[wave]")
             else:
                 if tint_custom:
@@ -275,13 +302,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             if save_wave:
                 filters.append("[wave]split[visible][saved]")
                 layer = "[visible]"
-            wave_width = round(width * .92 / 2) * 2
             height_ratio = .27 if original else .17 if custom_wave else style_preset.height
-            wave_height = round(height * height_ratio / 2) * 2
-            fit = ":force_original_aspect_ratio=decrease:force_divisible_by=2" if original else ""
-            y = "H-h-H/28" if original else "H*0.936-h/2"
-            filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear{fit}[w]",
-                        f"{picture}[w]overlay=(W-w)/2:{y}[with_wave]"]
+            wave_bounds = wave_rectangle(width, height, height_ratio, native_size,
+                                         wave_width_percent, wave_height_percent)
+            x, y, wave_width, wave_height = wave_bounds
+            filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
+                        f"{picture}[w]overlay={x}:{y}[with_wave]"]
             picture = "[with_wave]"
         if logo:
             logo_index = 3 if custom_wave else 2
@@ -338,7 +364,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         if wave_enabled and save_wave:
             (root / "waves.mov").replace(wave_file)
         result.replace(output)
-    return {"seconds": length, "width": width, "height": height,
+    return {"seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
             "wave_file": str(wave_file) if wave_enabled and save_wave else None}
 
 
@@ -354,6 +380,8 @@ if __name__ == "__main__":
     parser.add_argument("--custom-wave", type=Path)
     parser.add_argument("--tint-custom", action="store_true")
     parser.add_argument("--no-save-wave", action="store_false", dest="save_wave")
+    parser.add_argument("--wave-width-percent", type=float, default=0)
+    parser.add_argument("--wave-height-percent", type=float, default=0)
     parser.add_argument("--text", default="")
     parser.add_argument("--text-color", default="#FFC24A")
     parser.add_argument("--style", choices=FONTS, default="Đậm")

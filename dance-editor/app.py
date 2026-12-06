@@ -136,6 +136,8 @@ class MontageApp(ttk.Frame):
         self.running = False
         self.last_mp4 = None
         self.preview_window = None
+        self.wave_width_percent = 0
+        self.wave_height_percent = 0
         self.batch_window = None
         self.pending_save = None
         try:
@@ -415,7 +417,13 @@ class MontageApp(ttk.Frame):
                     move_minutes=minutes, channel_label=self.channel_label.get(),
                     channel_color=self.channel_color.get().strip(), tint_custom=self.tint_custom.get(),
                     logo=Path(logo) if logo else None, logo_position=self.logo_position.get(),
-                    logo_size=logo_size)
+                    logo_size=logo_size, wave_width_percent=self.wave_width_percent,
+                    wave_height_percent=self.wave_height_percent)
+
+    def resize_wave_from_preview(self, width_percent, height_percent):
+        self.wave_width_percent = width_percent
+        self.wave_height_percent = height_percent
+        self.refresh_preview()
 
     def refresh_preview(self):
         if self.running or (self.batch_window and self.batch_window.running):
@@ -426,7 +434,7 @@ class MontageApp(ttk.Frame):
             messagebox.showerror("Kiểm tra thiết lập", str(error), parent=self)
             return
         if not self.preview_window or not self.preview_window.winfo_exists():
-            self.preview_window = PreviewWindow(self, self.refresh_preview)
+            self.preview_window = PreviewWindow(self, self.refresh_preview, self.resize_wave_from_preview)
         else:
             self.preview_window.pause()
         self.begin_work("Đang tạo đoạn xem thử…")
