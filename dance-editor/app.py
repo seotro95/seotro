@@ -14,6 +14,7 @@ from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, WAVES,
                      hex_color, render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
+from wave_styles import ORIGINAL_WAVES
 from batch_window import BatchWindow
 
 try:
@@ -22,6 +23,7 @@ except ImportError:
     TkinterDnD = None
 
 SETTINGS = Path.home() / ".dance-editor" / "wave.json"
+WAVE_LIBRARY = "original-19" if ORIGINAL_WAVES else "references-19"
 DEFAULT_WAVE = {"wave": DEFAULT_WAVE_MODE, "wave_color": "#26CEFF", "custom_wave": "",
                 "save_wave": True, "tint_custom": False}
 
@@ -142,7 +144,7 @@ class MontageApp(ttk.Frame):
             saved = {}
         if not isinstance(saved, dict):
             saved = {}
-        if saved.get("wave_library") != "references-19":
+        if saved.get("wave_library") != WAVE_LIBRARY:
             for key in DEFAULT_WAVE:
                 if key != "save_wave":
                     saved.pop(key, None)
@@ -288,6 +290,9 @@ class MontageApp(ttk.Frame):
         custom = self.custom_wave.get()
         if custom:
             note = f"{Path(custom).name} · phát lặp"
+        elif original := ORIGINAL_WAVES.get(self.wave.get()):
+            background = "nền đen được tách" if original[1] else "giữ nền vùng cắt"
+            note = f"Đoạn gốc phát lặp · {background}"
         else:
             note = "Bám nhạc đang ghép" if self.wave.get() != "Tắt" else ""
         self.wave_note.set(note)
@@ -365,7 +370,7 @@ class MontageApp(ttk.Frame):
     def save_settings(self):
         self.pending_save = None
         data = {key: getattr(self, key).get() for key in (*DEFAULT_WAVE, "text_color", "channel_color")}
-        data["wave_library"] = "references-19"
+        data["wave_library"] = WAVE_LIBRARY
         try:
             SETTINGS.parent.mkdir(parents=True, exist_ok=True)
             with TemporaryDirectory(dir=SETTINGS.parent) as temp:
@@ -449,7 +454,7 @@ class MontageApp(ttk.Frame):
             return
         output = Path(value)
         save_wave = self.save_wave.get()
-        if save_wave and (params["custom_wave"] or WAVES[params["wave"]]) and output.with_name(output.stem + "-song-nhac.mov").exists():
+        if save_wave and (params["custom_wave"] or WAVES[params["wave"]] or params["wave"] in ORIGINAL_WAVES) and output.with_name(output.stem + "-song-nhac.mov").exists():
             if not messagebox.askyesno("Ghi đè", "Ghi đè lớp sóng nhạc đã có?", parent=parent):
                 return
         params.update(output=output, save_wave=save_wave, fast=self.fast.get(), fps=int(self.fps.get()))

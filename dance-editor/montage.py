@@ -10,13 +10,14 @@ import subprocess
 import tempfile
 
 from dance_edit import FFMPEG, FPS, probe
-from wave_styles import STYLE_DATA, crop_wave_filter, live_wave, tint_wave, write_texture
+from wave_styles import (ORIGINAL_WAVES, STYLE_DATA, crop_wave_filter, live_wave,
+                         tint_wave, write_texture)
 
 
 RESOLUTIONS = {"720p": (1280, 720), "1080p": (1920, 1080),
                "2K": (2560, 1440), "4K": (3840, 2160)}
-DEFAULT_WAVE_MODE = next(iter(STYLE_DATA))
-WAVES = {**STYLE_DATA, "Tắt": None}
+WAVES = {**(dict.fromkeys(ORIGINAL_WAVES, None) if ORIGINAL_WAVES else STYLE_DATA), "Tắt": None}
+DEFAULT_WAVE_MODE = next(iter(WAVES))
 LOGO_POSITIONS = {"Trên phải": ("W-w-W/34", "H/28"), "Trên trái": ("W/34", "H/28"),
                   "Dưới phải": ("W-w-W/34", "H-h-H/9"),
                   "Dưới trái": ("W/34", "H-h-H/9")}
@@ -212,7 +213,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     videos = [path.resolve() for path in videos]
     tracks = [path.resolve() for path in tracks]
     style_preset = WAVES[wave]
-    if custom_wave:
+    original = ORIGINAL_WAVES.get(wave) if not custom_wave else None
+    if original:
+        custom_wave = original[0]
+    elif custom_wave:
         custom_wave = custom_wave.resolve()
     if logo:
         logo = logo.resolve()
@@ -253,12 +257,13 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 index = stream(probe(custom_wave), custom_wave, "video")["index"]
                 inputs += ["-stream_loop", "-1", "-threads", str(threads), "-i", str(custom_wave)]
                 tint = ""
-                if tint_custom:
+                if tint_custom and (not original or original[1]):
                     hex_color(wave_color)
                     tint = tint_wave(wave_color)
-                filters.append(f"[2:{index}]fps={fps},format=rgba,"
-                               "scale=640:144:force_original_aspect_ratio=decrease,"
-                               f"pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0{tint}[wave]")
+                shape = ("colorkey=black:0.11:0.12" if original[1] else "null") if original else (
+                    "scale=640:144:force_original_aspect_ratio=decrease,"
+                    "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
+                filters.append(f"[2:{index}]fps={fps},format=rgba,{shape}{tint}[wave]")
             else:
                 if tint_custom:
                     hex_color(wave_color)
@@ -271,10 +276,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 filters.append("[wave]split[visible][saved]")
                 layer = "[visible]"
             wave_width = round(width * .92 / 2) * 2
-            height_ratio = .17 if custom_wave else style_preset.height
+            height_ratio = .27 if original else .17 if custom_wave else style_preset.height
             wave_height = round(height * height_ratio / 2) * 2
-            filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
-                        f"{picture}[w]overlay=(W-w)/2:H*0.936-h/2[with_wave]"]
+            fit = ":force_original_aspect_ratio=decrease:force_divisible_by=2" if original else ""
+            y = "H-h-H/28" if original else "H*0.936-h/2"
+            filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear{fit}[w]",
+                        f"{picture}[w]overlay=(W-w)/2:{y}[with_wave]"]
             picture = "[with_wave]"
         if logo:
             logo_index = 3 if custom_wave else 2

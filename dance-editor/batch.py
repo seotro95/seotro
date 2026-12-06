@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 
 from montage import DEFAULT_WAVE_MODE, WAVES, render_montage
+from wave_styles import ORIGINAL_WAVES
 
 MAX_LANES = 5
 MAX_JOBS = 10
@@ -17,7 +18,7 @@ def check_jobs(jobs):
     for job in jobs:
         output = job["output"].resolve()
         wave = job.get("wave", DEFAULT_WAVE_MODE)
-        sample = job.get("custom_wave")
+        sample = job.get("custom_wave") or ORIGINAL_WAVES.get(wave, (None, False))[0]
         files = {output}
         if job.get("save_wave", True) and (sample or WAVES[wave]):
             files.add(output.with_name(output.stem + "-song-nhac.mov").resolve())

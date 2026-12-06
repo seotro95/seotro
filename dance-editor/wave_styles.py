@@ -1,5 +1,6 @@
 """Mẫu sóng dựng lại theo thứ tự 19 clip tham chiếu."""
 from dataclasses import dataclass
+from pathlib import Path
 import math
 
 
@@ -31,6 +32,15 @@ STYLE_DATA = {
     "17 · Cột trắng giữa đĩa": WaveStyle(("ABB5C7", "FFFFFF", "ABB5C7"), "bars", "disc", .16),
     "18 · Cụm thoi trắng": WaveStyle(("948DEB", "FFFFFF", "948DEB"), "diamond", "ring", .19),
     "19 · Dải xanh mở đuôi": WaveStyle(("2CC375", "B2FFE0", "50F99A"), "right", "", .17),
+}
+
+# Native clips are optional so the source checkout can run without the media bundle.
+SOURCE_WAVE_DIR = Path(__file__).resolve().parent / "waves"
+BLACK_BACKGROUNDS = {1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 19}
+ORIGINAL_WAVES = {
+    f"{index:02} · Gốc · {title.split(' · ', 1)[1]}": (path, index in BLACK_BACKGROUNDS)
+    for index, title in enumerate(STYLE_DATA, 1)
+    if (path := SOURCE_WAVE_DIR / f"{index:02}.mp4").is_file()
 }
 
 WAVE_WIDTH, WAVE_HEIGHT = 384, 64
