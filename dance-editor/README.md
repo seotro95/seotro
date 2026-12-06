@@ -12,21 +12,19 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Dùng ↑ và ↓ để chỉnh thứ tự. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
 2. Các bài hát nối liền theo thứ tự. Nếu hình ít hơn nhạc, ứng dụng lặp cả danh sách hình. Nếu hình dài hơn nhạc, ứng dụng rút ngắn các đoạn theo tỷ lệ để vẫn giữ từng video trong bản xuất.
-3. Trong **Chọn sóng**, chọn **Neon theo bass** để có sóng xanh tím gần mép dưới, hoặc **Cột xanh theo bass** để có sóng gồm các cột rời. Cả hai đọc dải 30–175 Hz của các bài hát đang ghép. **Màu sóng** đổi màu chính. Mẫu Các lớp mẫu phát lặp; chọn một kiểu theo bass nếu muốn bám bài hát mới.
-4. **Cắt và lưu mẫu từ clip** tách vùng sóng từ video nền đen. Chọn mốc, độ dài và vùng cắt theo phần trăm khung. Dùng **Chọn lớp sóng** để mở lại một mẫu trong thư viện hoặc một lớp MOV, WebM hoặc MP4 đã có. Bật **Đổi màu lớp sóng trong suốt** để đổi màu các mẫu đã tách. Thiết lập sóng được lưu tự động. Tùy chọn lưu lớp sóng riêng tạo `<tên-video>-song-nhac.mov` cạnh MP4.
+3. Trong **Chọn sóng**, chọn một trong 19 mẫu theo thứ tự video tham chiếu. Các mẫu dựng lại màu, hình và bố cục của sóng, rồi tạo chuyển động từ dải bass 28–185 Hz của bài nhạc đang ghép. Mẫu **01 · Vòng cam tím** là mặc định khi mở bản này lần đầu. Bật **Dùng màu tùy chỉnh** để dùng màu do bạn chọn.
+4. Muốn dùng lớp sóng video riêng, bấm **Chọn lớp sóng** hoặc **Cắt và lưu mẫu từ clip…**. Lớp video tự nhập phát lặp theo chuyển động gốc. Tùy chọn **Lưu lớp sóng để dựng lại** tạo `<tên-video>-song-nhac.mov` cạnh MP4.
 5. Nhập chữ chính và tùy chọn tên kênh cố định ở góc trên phải. Chữ chính bắt đầu giữa màn hình, phía trên sóng. Mỗi 1 phút, chữ chuyển lên góc trên trái hoặc quay về vị trí gần sóng. Đổi **Đổi vị trí mỗi (phút)** hoặc nhập 0 để cố định chữ ở vị trí gần sóng. **Màu tên bài / chữ chính** và **Màu tên kênh góc phải** chỉnh độc lập. Có thể chọn kiểu chữ và phông `.ttf` hay `.otf`.
 6. Chọn 16:9 hoặc 9:16, độ phân giải 720p, 1080p, 2K hoặc 4K, rồi bấm **Tự động edit và xuất MP4**. **Xuất nhanh** thử NVENC, Quick Sync hoặc AMF khi tìm thấy bộ mã hóa dùng được. Máy không dùng được GPU sẽ chọn x264 ultrafast. Để giảm thời gian và dung lượng tạm, có thể chọn 720p, 15 fps và tắt lưu lớp sóng riêng. 15 fps làm chuyển động kém mượt hơn 24 fps. Thời gian xuất còn phụ thuộc phần cứng và nguồn, đặc biệt ở 2K và 4K.
 
 ## Mẫu sóng, logo và xem thử
 
-- Bấm **tro1**, **tro2** hoặc **tro3** trong phần **Sóng nhạc** để dùng mẫu đã lưu. Dùng **Nạp tro1–3…** để lần lượt chọn ba clip rồi cắt và lưu vào thư viện. Sau lần nạp đầu tiên, mẫu đầu tiên đã lưu được chọn tự động. Các mẫu 1–5 vẫn có trong danh sách **Chọn sóng**. Gói có sẵn 5 kiểu từ `waves/mau-cua-ban.mov`. **Mẫu sóng 3** giữ nguyên hình và màu của sóng tách từ clip (3). Các mẫu 1, 2, 4, 5 thay đổi màu, chiều cao hoặc hướng của cùng mẫu. Chọn một ô rồi bấm **Cắt và lưu mẫu từ clip…** để dùng clip nền đen của bạn cho ô đó. Giữ thư mục `waves` cạnh `app.py` sau khi giải nén.
 - Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
 - Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
 - Bấm **Xem thử trong tool** để xem đoạn dựng thử tối đa 6 giây, tắt tiếng. Bạn có thể phát, tạm dừng hoặc kéo thanh vị trí. Chỉnh chữ, sóng hoặc logo ở cửa sổ chính rồi bấm **Cập nhật xem thử**. Đoạn thử dùng bố cục của bản xuất, với chất lượng thấp hơn để mở nhanh.
 
-## Nạp bộ sóng và xếp hàng tối đa 10 video
+## Xếp hàng tối đa 10 video
 
-- **Nạp bộ mẫu 1–5…** nhận một hoặc nhiều clip nền đen, cắt theo vùng bạn chọn và lưu từng mẫu trong thư viện. Tên kết thúc bằng `(1)` đến `(5)` hoặc số 1–5 sau dấu cách, gạch ngang hay gạch dưới sẽ vào đúng ô. Clip không có số được xếp vào ô 5. Các ô đã nạp xuất hiện ở mọi dự án sau khi mở lại ứng dụng.
 - Mở **Hàng đợi · 10 video**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Bấm **Chạy hàng đợi** một lần. Mặc định là **1 luồng**: video tiếp theo tự bắt đầu sau khi mục trước kết thúc. Nếu cần xuất nhiều video cùng lúc, bạn vẫn có thể chọn 2–5 luồng. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
 - Mỗi luồng xử lý một video riêng. Chạy 5 luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
 

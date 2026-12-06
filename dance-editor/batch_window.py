@@ -108,7 +108,7 @@ class BatchWindow(tk.Toplevel):
     def set_controls(self, enabled):
         for widget in (self.add_button, self.remove_button, self.start_button,
                        self.editor.button, self.editor.preview_button,
-                       self.editor.import_button, self.editor.import_set_button, self.editor.import_tro_button):
+                       self.editor.import_button):
             widget.state(["!disabled" if enabled else "disabled"])
 
     def poll(self):

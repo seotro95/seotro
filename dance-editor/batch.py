@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 import os
 from pathlib import Path
 
-from montage import DEFAULT_WAVE_MODE, WAVES, bundled_wave_file, render_montage
+from montage import DEFAULT_WAVE_MODE, WAVES, render_montage
 
 MAX_LANES = 5
 MAX_JOBS = 10
@@ -17,7 +17,7 @@ def check_jobs(jobs):
     for job in jobs:
         output = job["output"].resolve()
         wave = job.get("wave", DEFAULT_WAVE_MODE)
-        sample = job.get("custom_wave") or bundled_wave_file(wave)
+        sample = job.get("custom_wave")
         files = {output}
         if job.get("save_wave", True) and (sample or WAVES[wave]):
             files.add(output.with_name(output.stem + "-song-nhac.mov").resolve())
