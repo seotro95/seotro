@@ -26,6 +26,9 @@ FONTS = {"Đậm": ("DejaVu Sans:bold", "arialbd.ttf"),
          "Thanh lịch": ("DejaVu Serif", "georgia.ttf"),
          "Đơn cách": ("DejaVu Sans Mono", "consola.ttf")}
 RATE = 48000
+TEXT_SIZES = {"title": 5.5, "channel": 3.4}
+TEXT_LOG_IDS = {"title": 760, "channel": 761}
+
 
 
 def command(args, **kwargs):
@@ -33,6 +36,7 @@ def command(args, **kwargs):
     if result.returncode:
         raise ValueError(result.stderr.decode("utf-8", errors="replace").strip()
                          or "FFmpeg không xử lý được tệp.")
+    return result.stderr
 
 
 def stream(info, path, kind):
@@ -170,17 +174,45 @@ def encoder_options(fast, width, height, fps, progress):
     return ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "24"]
 
 
-def moving_text(period):
-    if period == 0:
-        return "(w-tw)/2", "h*0.76-th/2"
-    # Each boundary starts a smooth move toward the next position.
+def text_position(position, default):
+    if position is None:
+        return default
+    x, y = position
+    return (f"clip(w*{x/100:.6f}-tw/2,0,max(w-tw,0))",
+            f"clip(h*{y/100:.6f}-th/2,0,max(h-th,0))")
+
+
+def moving_text(period, start=None):
+    x, y = text_position(start, ("(w-tw)/2", "h*0.76-th/2"))
+    if not period:
+        return x, y
     travel = min(.7, period / 3)
     fraction = f"clip(mod(t,{period:.6f})/{travel:.6f},0,1)"
     smooth = f"({fraction})*({fraction})*(3-2*({fraction}))"
     position = (f"if(lt(t,{period:.6f}),0,"
                 f"if(mod(floor(t/{period:.6f}),2),{smooth},1-({smooth})))")
-    return (f"(w-tw)/2+(w*0.045-(w-tw)/2)*({position})",
-            f"h*0.76-th/2+(h*0.055-(h*0.76-th/2))*({position})")
+    return (f"({x})+(w*0.045-({x}))*({position})",
+            f"({y})+(h*0.055-({y}))*({position})")
+
+
+def preview_text_metrics(kind, x, y):
+    # drawtext evaluates y once per frame, with actual dimensions from the chosen font.
+    base = TEXT_LOG_IDS[kind] * 10000
+    fields = (f"clip({x},0,w)", f"clip({y},0,h)", "min(tw,w)", "min(th,h)")
+    return f"({y})" + "".join(f"+0*print({base}+{offset}+({field}),32)"
+                             for offset, field in zip((0, 1000, 2000, 3000), fields))
+
+
+def read_text_metrics(log):
+    fields = {key: [[], [], [], []] for key in TEXT_LOG_IDS}
+    keys = {value: key for key, value in TEXT_LOG_IDS.items()}
+    for match in re.finditer(rb"(?m)^([0-9]{7}(?:\.[0-9]+)?)\s*$", log):
+        value = float(match[1])
+        table, payload = divmod(value, 10000)
+        column, coord = divmod(payload, 1000)
+        if table in keys and column < 4:
+            fields[keys[table]][int(column)].append(round(coord))
+    return {name: list(zip(*columns)) for name, columns in fields.items() if all(columns)}
 
 
 def verify_mp4(path, threads=4):
@@ -220,12 +252,19 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    channel_label="", channel_color=None, fast=True, fps=FPS, tint_custom=False,
                    logo=None, logo_position="Trên phải", logo_size=12, preview_seconds=None, threads=4,
                    wave_width_percent=0, wave_height_percent=0, wave_center_x=None, wave_center_y=None,
+                   title_position=None, channel_position=None, title_size=5.5, channel_size=3.4,
                    progress=lambda _: None):
     threads = max(1, int(threads))
     if not 0 <= wave_width_percent <= 100 or not 0 <= wave_height_percent <= 60:
         raise ValueError("Chiều ngang sóng phải từ 0–100%, chiều cao từ 0–60%.")
     if any(value is not None and not 0 <= value <= 100 for value in (wave_center_x, wave_center_y)):
         raise ValueError("Vị trí tâm sóng phải từ 0–100%.")
+    if any(not 1 <= size <= 25 for size in (title_size, channel_size)):
+        raise ValueError("Cỡ chữ phải từ 1% đến 25% cạnh ngắn.")
+    if any(position is not None and
+           (len(position) != 2 or not all(0 <= value <= 100 for value in position))
+           for position in (title_position, channel_position)):
+        raise ValueError("Tâm khung chữ phải nằm trong khung hình.")
     if fps not in (15, FPS):
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
     if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
@@ -327,26 +366,27 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 f"{picture}[logo]overlay=x={x}:y={y}[with_logo]",
             ]
             picture = "[with_logo]"
-        if text.strip() or channel_label.strip():
+        titles = {}
+        if text.strip():
+            titles["title"] = (text, text_color, title_size, moving_text(move_minutes * 60, title_position))
+        if channel_label.strip():
+            titles["channel"] = (channel_label, channel_color or text_color, channel_size,
+                                 text_position(channel_position, ("w-tw-w/34", "h/32")))
+        if titles:
             shutil.copyfile(font or font_path(style), root / "font.ttf")
-            border = max(1, height // 300)
-            if text.strip():
-                (root / "title.txt").write_text(text, encoding="utf-8")
-                x, y = moving_text(move_minutes * 60)
+            for kind, (content, color, size, (x, y)) in titles.items():
+                (root / f"{kind}.txt").write_text(content, encoding="utf-8")
+                if preview_seconds:
+                    y = preview_text_metrics(kind, x, y)
+                label = f"[with_{kind}]"
+                fontsize = max(1, round(min(width, height) * size / 100))
+                border = max(1, height // 300)
                 filters.append(
-                    f"{picture}drawtext=fontfile=font.ttf:textfile=title.txt:expansion=none:"
-                    f"fontcolor={hex_color(text_color)}:fontsize={round(min(width, height) * .055)}:"
-                    f"borderw={border}:bordercolor=0x1E215C:x='{x}':y='{y}'[with_text]"
+                    f"{picture}drawtext=fontfile=font.ttf:textfile={kind}.txt:expansion=none:"
+                    f"fontcolor={hex_color(color)}:fontsize={fontsize}:"
+                    f"borderw={border}:bordercolor=0x1E215C:x='{x}':y='{y}'{label}"
                 )
-                picture = "[with_text]"
-            if channel_label.strip():
-                (root / "channel.txt").write_text(channel_label, encoding="utf-8")
-                filters.append(
-                    f"{picture}drawtext=fontfile=font.ttf:textfile=channel.txt:expansion=none:"
-                    f"fontcolor={hex_color(channel_color or text_color)}:fontsize={round(min(width, height) * .034)}:"
-                    f"borderw={border}:bordercolor=0x1E215C:x=w-tw-w/34:y=h/32[with_channel]"
-                )
-                picture = "[with_channel]"
+                picture = label
         encoder = encoder_options(fast, width, height, fps, progress)
         progress(f"Đang xuất MP4 {resolution}…")
         graph = ["-filter_complex_threads", str(min(2, threads)), "-filter_complex", ";".join(filters)]
@@ -356,14 +396,15 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                        "-movflags", "+faststart", "-f", "mp4", "result.mp4"]
         sidecar = (["-map", "[saved]", "-t", f"{length:.9f}", "-c:v", "qtrle",
                     "-pix_fmt", "argb", "waves.mov"] if wave_enabled and save_wave else [])
+        metadata = ["-loglevel", "repeat+info", "-nostats"] if preview_seconds and titles else []
         try:
-            command(inputs + graph + output_args + encoder + format_args + sidecar, cwd=root)
+            log = command(metadata + inputs + graph + output_args + encoder + format_args + sidecar, cwd=root)
         except ValueError:
             if encoder[1] == "libx264":
                 raise
             progress("GPU không hoàn tất xuất. Đang thử lại bằng CPU…")
-            command(inputs + graph + output_args + ["-c:v", "libx264", "-preset", "ultrafast",
-                      "-crf", "24"] + format_args + sidecar, cwd=root)
+            log = command(metadata + inputs + graph + output_args + ["-c:v", "libx264", "-preset",
+                          "ultrafast", "-crf", "24"] + format_args + sidecar, cwd=root)
         progress("Đang kiểm tra khả năng phát MP4…")
         result = root / "result.mp4"
         verify_mp4(result, threads)
@@ -371,7 +412,9 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             (root / "waves.mov").replace(wave_file)
         result.replace(output)
     return {"seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
-            "wave_file": str(wave_file) if wave_enabled and save_wave else None}
+            "wave_file": str(wave_file) if wave_enabled and save_wave else None,
+            "text_frames": read_text_metrics(log) if metadata else {},
+            "text_sizes": {kind: item[2] for kind, item in titles.items()}}
 
 
 if __name__ == "__main__":
@@ -397,6 +440,10 @@ if __name__ == "__main__":
     parser.add_argument("--move-minutes", type=float, default=1)
     parser.add_argument("--channel-label", default="")
     parser.add_argument("--channel-color")
+    parser.add_argument("--title-size", type=float, default=TEXT_SIZES["title"])
+    parser.add_argument("--channel-size", type=float, default=TEXT_SIZES["channel"])
+    parser.add_argument("--title-position", nargs=2, type=float)
+    parser.add_argument("--channel-position", nargs=2, type=float)
     parser.add_argument("--logo", type=Path)
     parser.add_argument("--logo-position", choices=LOGO_POSITIONS, default="Trên phải")
     parser.add_argument("--logo-size", type=float, default=12)

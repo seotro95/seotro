@@ -13,7 +13,7 @@ import tkinter as tk
 from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 
 from dance_edit import HIDDEN_PROCESS
-from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, WAVES,
+from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, TEXT_SIZES, WAVES,
                      hex_color, render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
 from wave_styles import ORIGINAL_WAVES
@@ -163,6 +163,10 @@ class MontageApp(ttk.Frame):
         self.tint_custom = tk.BooleanVar(value=saved.get("tint_custom") is True)
         self.text_color = tk.StringVar(value=saved.get("text_color", "#FFFF00"))
         self.channel_color = tk.StringVar(value=saved.get("channel_color", "#FFC24A"))
+        self.title_size = tk.StringVar(value=str(TEXT_SIZES["title"]))
+        self.channel_size = tk.StringVar(value=str(TEXT_SIZES["channel"]))
+        self.title_position = None
+        self.channel_position = None
         self.logo = tk.StringVar()
         self.logo_position = tk.StringVar(value="Trên phải")
         self.logo_size = tk.StringVar(value="12")
@@ -242,7 +246,7 @@ class MontageApp(ttk.Frame):
             variable.trace_add("write", self.describe_wave)
         self.describe_wave()
         for variable in (self.title_value, self.channel_label, self.text_color, self.channel_color,
-                         self.style, self.font, self.move_minutes):
+                         self.style, self.font, self.move_minutes, self.title_size, self.channel_size):
             variable.trace_add("write", self.schedule_text_preview)
         root.protocol("WM_DELETE_WINDOW", self.close)
 
@@ -263,6 +267,13 @@ class MontageApp(ttk.Frame):
         channel_entry.grid(row=6, column=1, sticky="w")
 
         self.color(text_panel, "Màu tên kênh góc phải", self.channel_color, 7)
+
+        ttk.Label(text_panel, text="Cỡ chữ chính (%)").grid(row=8, column=0, sticky="w", pady=2)
+        ttk.Entry(text_panel, textvariable=self.title_size, width=8).grid(row=8, column=1, sticky="w")
+        ttk.Label(text_panel, text="Cỡ tên kênh (%)").grid(row=9, column=0, sticky="w", pady=2)
+        ttk.Entry(text_panel, textvariable=self.channel_size, width=8).grid(row=9, column=1, sticky="w")
+        ttk.Button(text_panel, text="Khôi phục khung chữ", command=self.reset_text_frames).grid(
+            row=10, column=0, columnspan=2, sticky="w", pady=(5, 0))
 
         def update_text(*_):
             value = self.title_value.get()
@@ -438,8 +449,10 @@ class MontageApp(ttk.Frame):
         try:
             minutes = float(self.move_minutes.get().replace(",", "."))
             logo_size = float(self.logo_size.get().replace(",", ".")) if logo else 12
+            title_size = float(self.title_size.get().replace(",", "."))
+            channel_size = float(self.channel_size.get().replace(",", "."))
         except ValueError:
-            raise ValueError("Nhập số hợp lệ cho thời gian đổi vị trí và kích thước logo.") from None
+            raise ValueError("Nhập số hợp lệ cho thời gian đổi vị trí, cỡ chữ và kích thước logo.") from None
         return dict(videos=list(self.videos.paths), tracks=list(self.tracks.paths),
                     resolution=self.resolution.get(), portrait=self.aspect.get() == "9:16",
                     wave=wave, wave_color=self.wave_color.get().strip(),
@@ -451,7 +464,9 @@ class MontageApp(ttk.Frame):
                     logo=Path(logo) if logo else None, logo_position=self.logo_position.get(),
                     logo_size=logo_size, wave_width_percent=self.wave_width_percent,
                     wave_height_percent=self.wave_height_percent,
-                    wave_center_x=self.wave_center_x, wave_center_y=self.wave_center_y)
+                    wave_center_x=self.wave_center_x, wave_center_y=self.wave_center_y,
+                    title_position=self.title_position, channel_position=self.channel_position,
+                    title_size=title_size, channel_size=channel_size)
 
     def place_wave_from_preview(self, width_percent, height_percent, center_x=None, center_y=None):
         self.wave_width_percent = width_percent
@@ -459,6 +474,22 @@ class MontageApp(ttk.Frame):
         self.wave_center_x = center_x
         self.wave_center_y = center_y
         self.refresh_preview()
+
+    def place_text_from_preview(self, kind, x, y, size):
+        if kind == "title":
+            self.title_position = (x, y)
+            self.title_size.set(str(size))
+        else:
+            self.channel_position = (x, y)
+            self.channel_size.set(str(size))
+        self.refresh_preview()
+
+    def reset_text_frames(self):
+        self.title_position = self.channel_position = None
+        self.title_size.set(str(TEXT_SIZES["title"]))
+        self.channel_size.set(str(TEXT_SIZES["channel"]))
+        if self.preview_window and self.preview_window.winfo_exists():
+            self.refresh_preview()
 
     def schedule_text_preview(self, *_):
         window = self.preview_window
@@ -483,6 +514,9 @@ class MontageApp(ttk.Frame):
                 return
             hex_color(self.text_color.get().strip())
             hex_color(self.channel_color.get().strip())
+            if not all(1 <= float(var.get().replace(",", ".")) <= 25
+                       for var in (self.title_size, self.channel_size)):
+                return
         except ValueError:
             return
         self.refresh_preview()
@@ -497,7 +531,7 @@ class MontageApp(ttk.Frame):
             return
         if not self.preview_window or not self.preview_window.winfo_exists():
             self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview,
-                                                self.build_text_fields)
+                                                self.build_text_fields, self.place_text_from_preview)
         else:
             self.preview_window.pause()
         if self.pending_text_preview:

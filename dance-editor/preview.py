@@ -6,7 +6,7 @@ from tkinter import ttk
 
 from montage import command, render_montage
 
-PREVIEW_FPS = 10
+PREVIEW_FPS = 15
 
 
 def make_preview(options):
@@ -14,17 +14,17 @@ def make_preview(options):
         root = Path(directory)
         video = root / "preview.mp4"
         info = render_montage(**options, output=video, preview_seconds=6, save_wave=False,
-                              fps=15, fast=True)
+                              fps=PREVIEW_FPS, fast=True)
         command(["-i", str(video), "-an", "-vf", f"fps={PREVIEW_FPS}", "-threads", "1",
                  str(root / "%03d.png")])
         frames = [file.read_bytes() for file in sorted(root.glob("*.png"))]
         if not frames:
             raise ValueError("Không đọc được hình xem thử.")
-        return frames, info["wave_bounds"]
+        return frames, info["wave_bounds"], info["text_frames"], info["text_sizes"]
 
 
 class PreviewWindow(tk.Toplevel):
-    def __init__(self, parent, refresh, place_wave, build_text_fields):
+    def __init__(self, parent, refresh, place_wave, build_text_fields, place_text):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -33,6 +33,11 @@ class PreviewWindow(tk.Toplevel):
         self.bounds = None
         self.drag = None
         self.place_wave = place_wave
+        self.place_text = place_text
+        self.text_frames = {}
+        self.text_sizes = {}
+        self.text_bounds = {}
+        self.text_drag = None
         self.text_editor_visible = False
         content = ttk.Frame(self)
         content.pack(fill="both", expand=True)
@@ -61,7 +66,7 @@ class PreviewWindow(tk.Toplevel):
         self.text_button = ttk.Button(controls, text="Sửa chữ", command=self.toggle_text_editor)
         self.text_button.pack(side="left", padx=(0, 6))
         ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
-        ttk.Label(picture, text="Kéo trong khung để di chuyển · Kéo tay nắm để đổi kích thước").pack(
+        ttk.Label(picture, text="Kéo khung chữ hoặc sóng để di chuyển · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
 
@@ -83,9 +88,12 @@ class PreviewWindow(tk.Toplevel):
 
     def focus_preview_text(self, event):
         self.drag = None
+        self.text_drag = None
         if self.image:
-            is_channel = event.x >= self.image.width() * .55 and event.y < self.image.height() * .25
-            self.open_text_editor(self.channel_entry if is_channel else self.title_entry)
+            channel = self.text_bounds.get("channel")
+            on_channel = channel and self.contains(channel, event, 6)
+            fallback = not self.text_bounds and event.x >= self.image.width() * .55 and event.y < self.image.height() * .25
+            self.open_text_editor(self.channel_entry if on_channel or fallback else self.title_entry)
 
     def close(self):
         self.pause()
@@ -93,7 +101,7 @@ class PreviewWindow(tk.Toplevel):
 
     def set_frames(self, result):
         self.pause()
-        frames, self.bounds = result
+        frames, self.bounds, self.text_frames, self.text_sizes = result
         self.frames = frames
         position = min(self.seek.get(), len(frames) - 1)
         self.seek.configure(to=len(frames) - 1)
@@ -108,6 +116,70 @@ class PreviewWindow(tk.Toplevel):
             self.canvas.itemconfigure(self.image_id, image=self.image)
             self.canvas.delete("waiting")
             self.draw_handles(self.bounds)
+            self.text_bounds = {
+                name: rectangles[min(index, len(rectangles) - 1)]
+                for name, rectangles in self.text_frames.items() if rectangles
+            }
+            self.draw_text_handles()
+
+    @staticmethod
+    def contains(bounds, event, padding=0):
+        x, y, width, height = bounds
+        return (x-padding <= event.x <= x+width+padding
+                and y-padding <= event.y <= y+height+padding)
+
+    def draw_text_handles(self, draft=None):
+        self.canvas.delete("text_handles")
+        for kind, rect in self.text_bounds.items():
+            if draft and draft[0] == kind:
+                rect = draft[1]
+            x, y, w, h = rect
+            color = "#FFC568" if kind == "title" else "#99F3AA"
+            self.canvas.create_rectangle(x-2, y-2, x+w+2, y+h+2, outline=color,
+                                         dash=(3, 2), tags="text_handles")
+            self.canvas.create_rectangle(x+w-4, y+h-4, x+w+5, y+h+5, fill=color,
+                                         outline="#183555", tags="text_handles")
+
+    def start_text_drag(self, event):
+        for kind, rect in reversed(tuple(self.text_bounds.items())):
+            x, y, w, h = rect
+            corner = abs(event.x-(x+w)) <= 10 and abs(event.y-(y+h)) <= 10
+            if corner or self.contains(rect, event, 4):
+                self.pause()
+                self.text_drag = (kind, corner, event.x, event.y, rect)
+                return True
+        return False
+
+    def text_drag_geometry(self, event):
+        kind, corner, start_x, start_y, (x, y, width, height) = self.text_drag
+        dx, dy = event.x-start_x, event.y-start_y
+        frame_width, frame_height = self.image.width(), self.image.height()
+        size = self.text_sizes[kind]
+        if corner:
+            width, height = max(1, width), max(1, height)
+            growth = dx / width if abs(dx / width) >= abs(dy / height) else dy / height
+            new_size = max(1, min(25, size * (1 + growth),
+                                  size * min(frame_width / width, frame_height / height)))
+            scale = new_size / size
+            width, height = width*scale, height*scale
+        else:
+            x, y = x+dx, y+dy
+            new_size = size
+        x = max(0, min(frame_width-width, x))
+        y = max(0, min(frame_height-height, y))
+        return kind, (x, y, width, height), new_size
+
+    def finish_text_drag(self, event):
+        kind, box, size = self.text_drag_geometry(event)
+        self.text_drag = None
+        if box == self.text_bounds[kind] and size == self.text_sizes[kind]:
+            return
+        x, y, w, h = box
+        self.draw_text_handles((kind, box))
+        # Show the edited resting point, before the title's timed move.
+        self.seek.set(0)
+        self.place_text(kind, round(100*(x+w/2)/self.image.width(), 3),
+                        round(100*(y+h/2)/self.image.height(), 3), round(size, 2))
 
     def draw_handles(self, bounds):
         self.canvas.delete("wave_handles")
@@ -126,6 +198,8 @@ class PreviewWindow(tk.Toplevel):
                 "top_left": (x, y), "top_right": (x+w, y)}
 
     def start_resize(self, event):
+        if self.start_text_drag(event):
+            return
         if not self.bounds:
             return
         for handle, (x, y) in self.handle_points(self.bounds).items():
@@ -139,6 +213,10 @@ class PreviewWindow(tk.Toplevel):
             self.drag = ("move", event.x, event.y, self.bounds)
 
     def drag_resize(self, event):
+        if self.text_drag:
+            kind, box, _ = self.text_drag_geometry(event)
+            self.draw_text_handles((kind, box))
+            return None
         if not self.drag:
             return None
         handle, start_x, start_y, (x, y, width, height) = self.drag
@@ -167,6 +245,9 @@ class PreviewWindow(tk.Toplevel):
         return moved
 
     def end_resize(self, event):
+        if self.text_drag:
+            self.finish_text_drag(event)
+            return
         moved = self.drag_resize(event)
         self.drag = None
         if moved and moved != self.bounds:
