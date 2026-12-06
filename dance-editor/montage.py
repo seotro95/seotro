@@ -129,6 +129,17 @@ def waveform(root, length, mode, color, custom):
                     "-pix_fmt", "argb", output])
 
 
+def verify_mp4(path):
+    info = probe(path)
+    video = stream(info, path, "video")
+    audio = stream(info, path, "audio")
+    if (video.get("codec_tag_string"), video.get("pix_fmt"),
+        audio.get("codec_name"), audio.get("profile")) != ("avc1", "yuv420p", "aac", "LC"):
+        raise ValueError("MP4 xuất ra không đúng định dạng phát H.264 / AAC-LC.")
+    command(["-xerror", "-i", str(path), "-map", "0:v:0", "-map", "0:a:0",
+             "-t", "0.25", "-f", "null", "-"])
+
+
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
                    wave="Sóng nét", wave_color="#26E6CF", custom_wave=None, save_wave=True,
                    text="", text_color="#FFFFFF", style="Đậm", font=None, progress=lambda _: None):
@@ -184,11 +195,16 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         graph = ["-filter_complex_threads", "2", "-filter_complex", ";".join(filters)]
         command(inputs + graph + ["-map", picture, "-map", "1:a:0", "-t", f"{length:.9f}",
                                    "-c:v", "libx264", "-threads", "4", "-preset", "veryfast",
-                                   "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac",
-                                   "-b:a", "192k", "-movflags", "+faststart", "result.mp4"], cwd=root)
+                                   "-crf", "19", "-pix_fmt", "yuv420p", "-tag:v", "avc1",
+                                   "-profile:v", "high" if resolution == "4K" else "main",
+                                   "-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k",
+                                   "-movflags", "+faststart", "-f", "mp4", "result.mp4"], cwd=root)
+        progress("Đang kiểm tra khả năng phát MP4…")
+        result = root / "result.mp4"
+        verify_mp4(result)
         if wave_enabled and save_wave:
             (root / "waves.mov").replace(wave_file)
-        (root / "result.mp4").replace(output)
+        result.replace(output)
     return {"seconds": length, "width": width, "height": height,
             "wave_file": str(wave_file) if wave_enabled and save_wave else None}
 

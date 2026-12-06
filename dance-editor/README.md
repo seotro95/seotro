@@ -16,6 +16,10 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 4. Nhập văn bản hoặc tên kênh tùy chọn. Chọn màu chữ và mẫu chữ riêng, hoặc chọn phông `.ttf` hay `.otf`.
 5. Chọn khung ngang 16:9 hoặc dọc 9:16 và độ phân giải 720p, 1080p, 2K (2560×1440) hoặc 4K (3840×2160). Bấm **Tự động edit và xuất MP4** và chọn nơi lưu. Ứng dụng giữ đủ hình bằng cách thêm viền đen nếu tỷ lệ nguồn khác khung xuất.
 
+### Xem video đã xuất
+
+Bấm **Xem MP4** sau khi xuất. Trên Windows, nút này ưu tiên phát bằng Edge hoặc Chrome nếu có. Tệp `.mp4` chứa video hoàn chỉnh và nhạc. Tệp `-song-nhac.mov` chỉ chứa lớp sóng trong suốt để dựng lại. Một số trình phát, trong đó có các phiên bản MPC-HC tùy bộ giải mã, có thể không mở được lớp sóng.
+
 Công cụ dòng lệnh dùng thư viện chuẩn Python:
 
 ```sh

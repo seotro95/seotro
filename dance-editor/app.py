@@ -1,7 +1,11 @@
 """Giao diện ghép video theo danh sách nhạc."""
 import json
+import os
 from pathlib import Path
 from queue import Empty, Queue
+import shutil
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 from threading import Thread
 import tkinter as tk
@@ -16,6 +20,28 @@ except ImportError:
 
 SETTINGS = Path.home() / ".dance-editor" / "wave.json"
 DEFAULT_WAVE = {"wave": "Sóng nét", "wave_color": "#26E6CF", "custom_wave": "", "save_wave": True}
+
+
+def play_mp4(path):
+    if sys.platform == "win32":
+        # Open explicitly in a browser to bypass the default media-player association.
+        for variable in ("ProgramFiles(x86)", "ProgramFiles", "LOCALAPPDATA"):
+            directory = os.environ.get(variable)
+            if directory:
+                for executable in ("Microsoft/Edge/Application/msedge.exe",
+                                   "Google/Chrome/Application/chrome.exe"):
+                    browser = Path(directory) / executable
+                    if browser.is_file():
+                        subprocess.Popen([str(browser), path.as_uri()])
+                        return
+    player = shutil.which("ffplay")
+    if player:
+        subprocess.Popen([player, "-loglevel", "warning", "-autoexit", str(path)])
+    elif sys.platform == "win32":
+        os.startfile(path)
+    else:
+        launcher = "open" if sys.platform == "darwin" else "xdg-open"
+        subprocess.Popen([launcher, str(path)])
 
 
 class MediaList(ttk.Frame):
@@ -77,6 +103,7 @@ class MontageApp(ttk.Frame):
         self.columnconfigure((0, 1), weight=1)
         self.events = Queue()
         self.running = False
+        self.last_mp4 = None
         self.pending_save = None
         try:
             saved = json.loads(SETTINGS.read_text(encoding="utf-8"))
@@ -112,7 +139,7 @@ class MontageApp(ttk.Frame):
                    command=lambda: self.pick(self.custom_wave, [("Video lớp sóng", "*.mov *.webm *.mp4")])).grid(row=2, column=0, sticky="w", pady=3)
         ttk.Button(wave_panel, text="Bỏ lớp thêm", command=lambda: self.custom_wave.set("")).grid(row=2, column=1, sticky="w")
         ttk.Label(wave_panel, textvariable=self.custom_wave, wraplength=280).grid(row=3, column=0, columnspan=2, sticky="w")
-        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng riêng (.mov)", variable=self.save_wave).grid(row=4, column=0, columnspan=2, sticky="w")
+        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(row=4, column=0, columnspan=2, sticky="w")
 
         text_panel = ttk.LabelFrame(self, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
@@ -130,7 +157,8 @@ class MontageApp(ttk.Frame):
         self.combo(export, "Độ phân giải", self.resolution, RESOLUTIONS, 0)
         self.combo(export, "Khung hình", self.aspect, ("16:9", "9:16"), 1)
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
-        self.button.grid(row=0, column=2, rowspan=2, padx=14)
+        self.button.grid(row=0, column=2, rowspan=2, padx=10)
+        ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3, rowspan=2)
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=4, column=0, columnspan=2, sticky="w")
         for variable in (self.wave, self.wave_color, self.custom_wave, self.save_wave):
             variable.trace_add("write", self.schedule_settings_save)
@@ -172,6 +200,23 @@ class MontageApp(ttk.Frame):
         except OSError as error:
             self.status.set(f"Không lưu được thiết lập sóng: {error}")
 
+    def preview(self):
+        path = self.last_mp4
+        if path is None or not path.is_file():
+            selected = filedialog.askopenfilename(filetypes=[("Video hoàn chỉnh MP4", "*.mp4")],
+                                                  parent=self)
+            if not selected:
+                return
+            path = Path(selected).resolve()
+        if path.suffix.lower() != ".mp4":
+            messagebox.showinfo("Chọn MP4", "Hãy chọn bản hoàn chỉnh .mp4. Lớp sóng .mov dùng để dựng lại.",
+                                parent=self)
+            return
+        try:
+            play_mp4(path)
+        except OSError as error:
+            messagebox.showerror("Không mở được video", f"{path}\n{error}", parent=self)
+
     def export(self):
         if not self.videos.paths or not self.tracks.paths:
             messagebox.showerror("Thiếu tệp", "Hãy thêm video và bài hát.", parent=self)
@@ -198,10 +243,10 @@ class MontageApp(ttk.Frame):
         def worker():
             try:
                 result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)))
-                note = f"Đã lưu {output} · {result['seconds']:.2f} giây"
+                note = f"MP4 hoàn chỉnh: {output} · {result['seconds']:.2f} giây. Bấm Xem MP4 để phát."
                 if result["wave_file"]:
-                    note += f"\nLớp sóng đã lưu tại {result['wave_file']}"
-                self.events.put(("done", note))
+                    note += f"\nLớp sóng dùng để dựng lại: {result['wave_file']}"
+                self.events.put(("done", (output.resolve(), note)))
             except Exception as error:
                 self.events.put(("error", str(error)))
 
@@ -211,15 +256,18 @@ class MontageApp(ttk.Frame):
     def check_export(self):
         try:
             while True:
-                kind, text = self.events.get_nowait()
+                kind, value = self.events.get_nowait()
                 if kind == "progress":
-                    self.status.set(text)
+                    self.status.set(value)
                     continue
                 self.running = False
                 self.button.state(["!disabled"])
-                self.status.set(text if kind == "done" else "Xuất thất bại.")
-                if kind == "error":
-                    messagebox.showerror("Lỗi xuất", text, parent=self)
+                if kind == "done":
+                    self.last_mp4, note = value
+                    self.status.set(note)
+                else:
+                    self.status.set("Xuất thất bại.")
+                    messagebox.showerror("Lỗi xuất", value, parent=self)
                 return
         except Empty:
             self.after(100, self.check_export)
