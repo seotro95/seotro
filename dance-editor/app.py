@@ -11,8 +11,8 @@ from threading import Thread
 import tkinter as tk
 from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
 
-from montage import FONTS, RESOLUTIONS, WAVES, render_montage, save_wave_sample
-from wave_styles import NEON
+from montage import (BUNDLED_WAVE, DEFAULT_WAVE_MODE, FONTS, RESOLUTIONS, WAVES,
+                     render_montage, save_wave_sample)
 
 try:
     from tkinterdnd2 import DND_FILES, TkinterDnD
@@ -20,7 +20,7 @@ except ImportError:
     TkinterDnD = None
 
 SETTINGS = Path.home() / ".dance-editor" / "wave.json"
-DEFAULT_WAVE = {"wave": NEON, "wave_color": "#26CEFF", "custom_wave": "",
+DEFAULT_WAVE = {"wave": DEFAULT_WAVE_MODE, "wave_color": "#26CEFF", "custom_wave": "",
                 "save_wave": True, "tint_custom": False}
 
 
@@ -138,14 +138,17 @@ class MontageApp(ttk.Frame):
             saved = {}
         if not isinstance(saved, dict):
             saved = {}
-        self.wave = tk.StringVar(value=saved.get("wave", DEFAULT_WAVE["wave"]))
+        first_bundled_run = BUNDLED_WAVE in WAVES and not saved.get("bundled_wave_available")
+        prior_wave = DEFAULT_WAVE_MODE if first_bundled_run else saved.get("wave", DEFAULT_WAVE_MODE)
+        self.wave = tk.StringVar(value=prior_wave)
         if self.wave.get() not in WAVES:
             self.wave.set(DEFAULT_WAVE["wave"])
         self.wave_color = tk.StringVar(value=saved.get("wave_color", DEFAULT_WAVE["wave_color"]))
-        self.custom_wave = tk.StringVar(value=saved.get("custom_wave", ""))
+        self.custom_wave = tk.StringVar(value="" if first_bundled_run else saved.get("custom_wave", ""))
         self.save_wave = tk.BooleanVar(value=saved.get("save_wave") is not False)
-        self.tint_custom = tk.BooleanVar(value=saved.get("tint_custom") is True)
-        self.text_color = tk.StringVar(value="#FFC24A")
+        self.tint_custom = tk.BooleanVar(value=not first_bundled_run and saved.get("tint_custom") is True)
+        self.text_color = tk.StringVar(value="#FFFF00")
+        self.channel_color = tk.StringVar(value="#FFC24A")
         self.move_minutes = tk.StringVar(value="1")
         self.channel_label = tk.StringVar()
         self.fast = tk.BooleanVar(value=True)
@@ -182,8 +185,10 @@ class MontageApp(ttk.Frame):
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
         self.title_text = tk.Text(text_panel, height=3, width=28, wrap="word")
         self.title_text.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 5))
+        if BUNDLED_WAVE in WAVES:
+            self.title_text.insert("1.0", "Nhạc dân tộc remix")
         self.combo(text_panel, "Mẫu chữ", self.style, FONTS, 1)
-        self.color(text_panel, "Màu chữ", self.text_color, 2)
+        self.color(text_panel, "Màu tên bài / chữ chính", self.text_color, 2)
         ttk.Button(text_panel, text="Thêm phông chữ…",
                    command=lambda: self.pick(self.font, [("Phông chữ", "*.ttf *.otf")])).grid(row=3, column=0, sticky="w")
         ttk.Button(text_panel, text="Dùng mẫu chữ", command=lambda: self.font.set("")).grid(row=3, column=1, sticky="w")
@@ -193,6 +198,8 @@ class MontageApp(ttk.Frame):
         ttk.Entry(text_panel, textvariable=self.move_minutes, width=8).grid(row=5, column=1, sticky="w")
         ttk.Label(text_panel, text="Tên kênh góc phải").grid(row=6, column=0, sticky="w")
         ttk.Entry(text_panel, textvariable=self.channel_label, width=18).grid(row=6, column=1, sticky="w")
+
+        self.color(text_panel, "Màu tên kênh góc phải", self.channel_color, 7)
 
         export = ttk.Frame(self)
         export.grid(row=3, column=0, columnspan=2, sticky="ew", pady=6)
@@ -290,6 +297,7 @@ class MontageApp(ttk.Frame):
     def save_settings(self):
         self.pending_save = None
         data = {key: getattr(self, key).get() for key in DEFAULT_WAVE}
+        data["bundled_wave_available"] = BUNDLED_WAVE in WAVES
         try:
             SETTINGS.parent.mkdir(parents=True, exist_ok=True)
             with TemporaryDirectory(dir=SETTINGS.parent) as temp:
@@ -341,6 +349,7 @@ class MontageApp(ttk.Frame):
                       text=self.title_text.get("1.0", "end-1c"), text_color=self.text_color.get(),
                       style=self.style.get(), font=Path(self.font.get()) if self.font.get() else None,
                       move_minutes=minutes, channel_label=self.channel_label.get(),
+                      channel_color=self.channel_color.get(),
                       fast=self.fast.get(), fps=int(self.fps.get()), tint_custom=self.tint_custom.get())
         self.begin_work("Đang chuẩn bị…")
 

@@ -18,6 +18,12 @@ RESOLUTIONS = {"720p": (1280, 720), "1080p": (1920, 1080),
                "2K": (2560, 1440), "4K": (3840, 2160)}
 WAVES = {NEON: "cline", BARS: "cline", "Tắt": None, "Sóng nét": "cline", "Sóng điểm": "point",
          "Sóng cột": "p2p", "Sóng hai phía": "line"}
+BUNDLED_WAVE = "Sóng nhạc của tôi"
+BUNDLED_WAVE_FILE = Path(__file__).resolve().parent / "waves" / "mau-cua-ban.mov"
+if BUNDLED_WAVE_FILE.is_file():
+    WAVES = {BUNDLED_WAVE: "sample", **WAVES}
+DEFAULT_WAVE_MODE = BUNDLED_WAVE if BUNDLED_WAVE in WAVES else NEON
+
 FONTS = {"Đậm": ("DejaVu Sans:bold", "arialbd.ttf"),
          "Thanh lịch": ("DejaVu Serif", "georgia.ttf"),
          "Đơn cách": ("DejaVu Sans Mono", "consola.ttf")}
@@ -184,9 +190,10 @@ def verify_mp4(path):
 
 
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
-                   wave=NEON, wave_color="#26CEFF", custom_wave=None, save_wave=True,
+                   wave=DEFAULT_WAVE_MODE, wave_color="#26CEFF", custom_wave=None, save_wave=True,
                    text="", text_color="#FFC24A", style="Đậm", font=None, move_minutes=1,
-                   channel_label="", fast=True, fps=FPS, tint_custom=False, progress=lambda _: None):
+                   channel_label="", channel_color=None, fast=True, fps=FPS, tint_custom=False,
+                   progress=lambda _: None):
     if fps not in (15, FPS):
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
     if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
@@ -198,7 +205,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             raise ValueError(f"Cần cài {executable} và thêm vào PATH.")
     videos = [path.resolve() for path in videos]
     tracks = [path.resolve() for path in tracks]
-    custom_wave = custom_wave.resolve() if custom_wave else None
+    if custom_wave:
+        custom_wave = custom_wave.resolve()
+    elif wave == BUNDLED_WAVE:
+        custom_wave = BUNDLED_WAVE_FILE
     output = output.resolve()
     if output.suffix.lower() != ".mp4" or not output.parent.is_dir():
         raise ValueError("Chọn thư mục có sẵn và tên tệp .mp4.")
@@ -253,14 +263,13 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             picture = "[with_wave]"
         if text.strip() or channel_label.strip():
             shutil.copyfile(font or font_path(style), root / "font.ttf")
-            color = hex_color(text_color)
             border = max(1, height // 300)
             if text.strip():
                 (root / "title.txt").write_text(text, encoding="utf-8")
                 x, y = moving_text(move_minutes * 60)
                 filters.append(
                     f"{picture}drawtext=fontfile=font.ttf:textfile=title.txt:expansion=none:"
-                    f"fontcolor={color}:fontsize={round(min(width, height) * .055)}:"
+                    f"fontcolor={hex_color(text_color)}:fontsize={round(min(width, height) * .055)}:"
                     f"borderw={border}:bordercolor=0x1E215C:x='{x}':y='{y}'[with_text]"
                 )
                 picture = "[with_text]"
@@ -268,7 +277,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 (root / "channel.txt").write_text(channel_label, encoding="utf-8")
                 filters.append(
                     f"{picture}drawtext=fontfile=font.ttf:textfile=channel.txt:expansion=none:"
-                    f"fontcolor={color}:fontsize={round(min(width, height) * .034)}:"
+                    f"fontcolor={hex_color(channel_color or text_color)}:fontsize={round(min(width, height) * .034)}:"
                     f"borderw={border}:bordercolor=0x1E215C:x=w-tw-w/34:y=h/32[with_channel]"
                 )
                 picture = "[with_channel]"
@@ -306,7 +315,7 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--resolution", choices=RESOLUTIONS, default="1080p")
     parser.add_argument("--portrait", action="store_true")
-    parser.add_argument("--wave", choices=WAVES, default=NEON)
+    parser.add_argument("--wave", choices=WAVES, default=DEFAULT_WAVE_MODE)
     parser.add_argument("--wave-color", default="#26CEFF")
     parser.add_argument("--custom-wave", type=Path)
     parser.add_argument("--tint-custom", action="store_true")
@@ -317,6 +326,7 @@ if __name__ == "__main__":
     parser.add_argument("--font", type=Path)
     parser.add_argument("--move-minutes", type=float, default=1)
     parser.add_argument("--channel-label", default="")
+    parser.add_argument("--channel-color")
     parser.add_argument("--balanced", action="store_false", dest="fast")
     parser.add_argument("--fps", type=int, choices=(15, FPS), default=FPS)
     options = vars(parser.parse_args())
