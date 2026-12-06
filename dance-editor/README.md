@@ -1,23 +1,28 @@
 # Dance Editor
 
-Dựng một đoạn video nhảy theo bố cục **góc rộng → góc cận**, đổi góc bằng một nhát cắt và giữ nhạc chạy liên tục. Công cụ chạy trên máy và xuất MP4 H.264 ở 24 fps.
+Tự ghép video nhảy theo danh sách nhạc và xuất MP4 H.264 ở 24 fps.
 
-## Mở công cụ
+## Mở ứng dụng
 
-Cài Python 3.10 trở lên có Tkinter và FFmpeg có bộ mã hóa libx264. Đảm bảo cả `ffmpeg` và `ffprobe` có trong PATH. Trên Windows, giải nén ZIP rồi mở `Khoi-dong.cmd`. Trên Linux hoặc macOS, chạy `python3 app.py` từ thư mục này.
+Cài Python 3.10 trở lên có Tkinter và FFmpeg có `libx264` và `drawtext`. Cả `ffmpeg` và `ffprobe` cần có trong PATH. Trên Windows, giải nén rồi mở `Khoi-dong.cmd`. Lần đầu, trình khởi động thử cài gói kéo thả vào thư mục riêng của Dance Editor. Nếu cài gói kéo thả không thành công, vẫn có thể dùng nút **Thêm tệp**.
 
-1. Chọn video nguồn, nơi lưu và nhạc thay thế nếu cần.
-2. Chỉnh mốc bắt đầu, độ dài và điểm đổi góc. Điểm đổi góc tính từ **đầu đoạn xuất**. Để trống điểm này để đổi góc ở khoảng 54,6% đoạn. Để trống độ dài để lấy phần video còn lại, tối đa 300 giây mỗi lần xuất.
-3. Dùng khung ngang để giữ đội hình, hoặc khung dọc để ưu tiên người ở giữa. Chỉnh zoom từ 1× đến 2×. Góc cận luôn crop giữa khung.
-4. Bật căn theo nhạc nếu muốn dời điểm cắt đến nhịp gần nhất. Công cụ ước lượng BPM từ dải trầm, nên có thể chọn sai nhịp hoặc nhầm nhịp đôi. Nhập BPM và mốc nhịp đầu trong đoạn xuất để chỉnh tay.
-5. Bấm **Xuất video**. Nếu có nhạc thay thế, nhạc được phát từ đầu và lặp khi cần.
+Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desktop và gói tùy chọn `tkinterdnd2` (cài bằng `python3 -m pip install -r requirements.txt` trong môi trường Python phù hợp). Các mẫu chữ trên Linux sử dụng `fc-match`. Nếu máy thiếu mẫu phù hợp, chọn tệp phông chữ riêng.
 
-Có thể chạy không cần giao diện hoặc Tkinter:
+## Dựng và xuất
+
+1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Dùng ↑ và ↓ để chỉnh thứ tự. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
+2. Các bài hát nối liền theo thứ tự. Nếu hình ít hơn nhạc, ứng dụng lặp cả danh sách hình. Nếu hình dài hơn nhạc, ứng dụng rút ngắn các đoạn theo tỷ lệ để vẫn giữ từng video trong bản xuất.
+3. Chọn kiểu và màu sóng do ứng dụng tạo, hoặc thêm lớp sóng MOV, WebM hoặc MP4 đã có. Lớp thêm giữ màu và độ trong suốt sẵn có của nó. Thiết lập sóng được lưu tự động cho lần mở sau. Mặc định, ứng dụng cũng lưu riêng lớp sóng thành `<tên-video>-song-nhac.mov` cạnh MP4 để dùng lại. Lớp sóng tạo sẵn có nền trong suốt.
+4. Nhập văn bản hoặc tên kênh tùy chọn. Chọn màu chữ và mẫu chữ riêng, hoặc chọn phông `.ttf` hay `.otf`.
+5. Chọn khung ngang 16:9 hoặc dọc 9:16 và độ phân giải 720p, 1080p, 2K (2560×1440) hoặc 4K (3840×2160). Bấm **Tự động edit và xuất MP4** và chọn nơi lưu. Ứng dụng giữ đủ hình bằng cách thêm viền đen nếu tỷ lệ nguồn khác khung xuất.
+
+Công cụ dòng lệnh dùng thư viện chuẩn Python:
 
 ```sh
-python3 dance_edit.py "video.mp4" "dance.mp4" --length 10 --cut 5.458 --zoom 1.18
-python3 dance_edit.py "video.mp4" "dance-doc.mp4" --music "nhac.mp3" --length 10 --aspect 9:16 --snap --bpm 136
+python3 montage.py --video "video-1.mp4" --video "video-2.mp4" --music "bai-1.mp3" --music "bai-2.mp3" --output "video-ghep.mp4" --resolution 1080p --text "Tên kênh"
 ```
+
+Chế độ cũ đổi góc rộng sang góc cận vẫn có ở `python3 single_app.py` hoặc `python3 dance_edit.py --help`.
 
 ## Phân tích clip tham chiếu
 
