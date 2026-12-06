@@ -161,6 +161,7 @@ class MontageApp(ttk.Frame):
         self.logo_position = tk.StringVar(value="Trên phải")
         self.logo_size = tk.StringVar(value="12")
         self.wave_note = tk.StringVar()
+        self.quick_wave = tk.StringVar()
         self.move_minutes = tk.StringVar(value="1")
         self.channel_label = tk.StringVar()
         self.fast = tk.BooleanVar(value=True)
@@ -180,20 +181,26 @@ class MontageApp(ttk.Frame):
 
         wave_panel = ttk.LabelFrame(self, text="Sóng nhạc", padding=8)
         wave_panel.grid(row=2, column=0, sticky="nsew", padx=(0, 5), pady=6)
-        wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 0)
+        presets = ttk.Frame(wave_panel)
+        presets.grid(row=0, column=0, columnspan=2, sticky="w", pady=(0, 6))
+        ttk.Label(presets, text="Mẫu sóng có sẵn").pack(side="left", padx=(0, 6))
+        for wave, number in WAVE_SLOTS.items():
+            ttk.Radiobutton(presets, text=str(number), value=wave, variable=self.quick_wave,
+                            command=self.select_quick_wave).pack(side="left", padx=2)
+        wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 1)
         wave_selector.bind("<<ComboboxSelected>>", lambda _event: self.custom_wave.set(""))
-        self.color(wave_panel, "Màu sóng", self.wave_color, 1)
-        ttk.Button(wave_panel, text="Chọn lớp sóng…", command=self.pick_wave).grid(row=2, column=0, sticky="w")
-        ttk.Button(wave_panel, text="Dùng kiểu ở trên", command=lambda: self.custom_wave.set("")).grid(row=2, column=1, sticky="w")
+        self.color(wave_panel, "Màu sóng", self.wave_color, 2)
+        ttk.Button(wave_panel, text="Chọn lớp sóng…", command=self.pick_wave).grid(row=3, column=0, sticky="w")
+        ttk.Button(wave_panel, text="Dùng kiểu ở trên", command=lambda: self.custom_wave.set("")).grid(row=3, column=1, sticky="w")
         self.import_button = ttk.Button(wave_panel, text="Cắt và lưu mẫu từ clip…", command=self.import_sample)
-        self.import_button.grid(row=3, column=0, columnspan=2, sticky="w", pady=3)
-        ttk.Label(wave_panel, textvariable=self.wave_note, wraplength=280).grid(row=4, column=0, columnspan=2, sticky="w")
+        self.import_button.grid(row=4, column=0, columnspan=2, sticky="w", pady=3)
+        ttk.Label(wave_panel, textvariable=self.wave_note, wraplength=280).grid(row=5, column=0, columnspan=2, sticky="w")
         ttk.Checkbutton(wave_panel, text="Đổi màu lớp sóng trong suốt", variable=self.tint_custom).grid(
-            row=5, column=0, columnspan=2, sticky="w")
-        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(
             row=6, column=0, columnspan=2, sticky="w")
+        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(
+            row=7, column=0, columnspan=2, sticky="w")
         self.import_set_button = ttk.Button(wave_panel, text="Nạp bộ mẫu 1–5…", command=self.import_wave_set)
-        self.import_set_button.grid(row=7, column=0, columnspan=2, sticky="w", pady=3)
+        self.import_set_button.grid(row=8, column=0, columnspan=2, sticky="w", pady=3)
 
         text_panel = ttk.LabelFrame(self, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=2, column=1, sticky="nsew", padx=(5, 0), pady=6)
@@ -296,9 +303,15 @@ class MontageApp(ttk.Frame):
                 return path
         return None
 
+    def select_quick_wave(self):
+        selected = self.quick_wave.get()
+        self.custom_wave.set("")
+        self.wave.set(selected)
+
     def describe_wave(self, *_):
         custom = self.custom_wave.get()
         wave = self.wave.get()
+        self.quick_wave.set(wave if not custom and wave in WAVE_SLOTS else "")
         if custom:
             note = Path(custom).name
         elif wave in WAVE_SLOTS:
