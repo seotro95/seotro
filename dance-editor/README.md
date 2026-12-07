@@ -10,6 +10,8 @@ Trên Linux/macOS, chạy `python3 app.py`. Kéo thả cần môi trường desk
 
 ## Dựng và xuất
 
+Danh sách **Video** hiện ảnh thu nhỏ và thời lượng của từng clip. Dưới danh sách có tổng thời lượng video nguồn trước khi cắt. Danh sách **Nhạc** hiện thời lượng từng bài và tổng thời lượng MP4 dự kiến theo nhạc, theo dạng giờ:phút:giây.
+
 1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Trong cả hai danh sách, nhấc một mục rồi kéo thả đến dòng mong muốn hoặc dùng ↑ và ↓. Bạn cũng có thể nhấp đúp vào mục hoặc bấm **Đổi số video…** / **Đổi số bài…** để nhập vị trí mới. Tool tự đánh lại số và dùng thứ tự hiển thị khi ghép. Giữ mục đang kéo ở mép trên hoặc dưới để danh sách tự cuộn. Kéo vạch ngăn giữa hai khung để đổi độ rộng và dùng thanh cuộn ngang để xem tên tệp dài. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
 2. Các bài hát nối liền theo thứ tự. Nếu hình ít hơn nhạc, ứng dụng lặp cả danh sách hình. Nếu hình dài hơn nhạc, ứng dụng rút ngắn các đoạn theo tỷ lệ để vẫn giữ từng video trong bản xuất.
 3. Trong **Chọn sóng**, gói đầy đủ có 19 mục **Gốc**, theo thứ tự video bạn đã gửi. Mỗi mục phát lặp đoạn hình cắt trực tiếp từ nguồn dài khoảng 4,5 giây, đã bỏ tiếng nguồn và nén lại khi đóng gói. Các mẫu có alpha trong suốt. Những cảnh nền, chữ và họa tiết tĩnh có thể nhận diện đã được tách khỏi đường sóng. Vì hình sóng và nền từng nằm chung trong một lớp, các điểm trùng màu có thể mất một phần ánh sáng viền khi tách. Chuyển động được giữ từ clip gốc nên không tự căn với nhịp của bài nhạc mới. Giữ cả thư mục `waves` cạnh `app.py` sau khi giải nén.

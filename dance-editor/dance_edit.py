@@ -16,19 +16,19 @@ FPS = 24
 HIDDEN_PROCESS = {"creationflags": subprocess.CREATE_NO_WINDOW} if sys.platform == "win32" else {}
 
 
-def run(command):
-    result = subprocess.run(command, capture_output=True, **HIDDEN_PROCESS)
+def run(command, *, timeout=None):
+    result = subprocess.run(command, capture_output=True, timeout=timeout, **HIDDEN_PROCESS)
     if result.returncode:
         raise ValueError(result.stderr.decode("utf-8", errors="replace").strip()
                          or "Không đọc hoặc xử lý được tệp.")
     return result.stdout
 
 
-def probe(path):
+def probe(path, *, timeout=None):
     if not path.is_file():
         raise ValueError(f"Không tìm thấy tệp {path}")
     output = run(["ffprobe", "-v", "error", "-show_streams", "-show_format",
-                  "-of", "json", str(path)])
+                  "-of", "json", str(path)], timeout=timeout)
     return json.loads(output)
 
 

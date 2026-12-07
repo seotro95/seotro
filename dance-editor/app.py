@@ -10,11 +10,11 @@ import sys
 from tempfile import TemporaryDirectory
 from threading import Thread
 import tkinter as tk
-from tkinter import colorchooser, filedialog, messagebox, simpledialog, ttk
+from tkinter import colorchooser, filedialog, font, messagebox, simpledialog, ttk
 
-from dance_edit import HIDDEN_PROCESS
+from dance_edit import FFMPEG, HIDDEN_PROCESS, probe
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, TEXT_SIZES, WAVES,
-                     hex_color, render_montage, save_wave_sample)
+                     hex_color, render_montage, save_wave_sample, stream)
 from preview import PreviewWindow, make_preview
 from presets import clean_name, load_preset, preset_file, preset_names, save_preset
 from wave_styles import ORIGINAL_WAVES
@@ -78,11 +78,60 @@ class CropDialog(simpledialog.Dialog):
         return True
 
 
+def media_time(seconds):
+    minutes, seconds = divmod(round(seconds), 60)
+    hours, minutes = divmod(minutes, 60)
+    return f"{hours:02d}:{minutes:02d}:{seconds:02d}"
+
+
+def inspect_media(path, video):
+    info = probe(path, timeout=8)
+    selected = stream(info, path, "video" if video else "audio")
+    seconds = None
+    for value in (selected.get("duration"), info.get("format", {}).get("duration")):
+        try:
+            value = float(value)
+        except (TypeError, ValueError):
+            continue
+        if math.isfinite(value) and value > 0:
+            seconds = value
+            break
+    thumbnail = b""
+    if video:
+        # Use a frame that survives the automatic one-second trim when available.
+        starts = (1.0, 0) if seconds is not None and seconds > 1.15 else (0,)
+        for start in starts:
+            try:
+                result = subprocess.run(
+                    FFMPEG + ["-ss", str(start), "-threads", "1", "-i", str(path),
+                              "-map", f"0:{selected['index']}", "-frames:v", "1",
+                              "-filter_threads", "1", "-vf",
+                              "scale=72:40:force_original_aspect_ratio=decrease,"
+                              "pad=72:40:(ow-iw)/2:(oh-ih)/2,setsar=1",
+                              "-c:v", "png", "-threads", "1", "-f", "image2pipe", "pipe:1"],
+                    capture_output=True, timeout=8, **HIDDEN_PROCESS)
+            except (OSError, subprocess.TimeoutExpired):
+                break
+            if result.returncode == 0 and result.stdout:
+                thumbnail = result.stdout
+                break
+    return seconds, thumbnail
+
+
 class MediaList(ttk.Frame):
-    def __init__(self, parent, title, extensions, drag, *, entry_label):
+    def __init__(self, parent, title, extensions, drag, *, entry_label, video=False):
         super().__init__(parent, padding=8)
         self.extensions = extensions
         self.paths = []
+        self.video = video
+        self.items = {}
+        self.seconds = {}
+        self.thumbnails = {}
+        self.scan_jobs = Queue()
+        self.scan_results = Queue()
+        self.scan_worker = None
+        self.scan_timer = None
+        self.pending_scans = 0
         self.entry_label = entry_label
         self.position_label = f"Đổi số {entry_label.lower()}"
         self.dragged_row = None
@@ -95,7 +144,19 @@ class MediaList(ttk.Frame):
         rows.pack(fill="both", expand=True)
         rows.columnconfigure(0, weight=1)
         rows.rowconfigure(0, weight=1)
-        self.list = tk.Listbox(rows, width=43, height=8, exportselection=False, selectmode="extended")
+        self.list = ttk.Treeview(rows, columns=("duration", "name"), height=4 if video else 8,
+                                 selectmode="extended", show="tree headings" if video else "headings")
+        if video:
+            style = ttk.Style(self)
+            style.configure("Video.Treeview", rowheight=46)
+            self.list.configure(style="Video.Treeview")
+            self.list.heading("#0", text="Hình")
+            self.list.column("#0", width=92, minwidth=92, stretch=False)
+        self.list.heading("name", text="Tên video" if video else "Tên bài hát", anchor="w")
+        self.list.column("name", width=315, minwidth=180)
+        self.list.heading("duration", text="Thời lượng")
+        self.list.column("duration", width=95, minwidth=95, stretch=False, anchor="center")
+        self.row_font = font.Font(root=self, font=ttk.Style(self).lookup("Treeview", "font") or "TkDefaultFont")
         self.list.grid(row=0, column=0, sticky="nsew")
         vertical = ttk.Scrollbar(rows, orient="vertical", command=self.list.yview)
         vertical.grid(row=0, column=1, sticky="ns")
@@ -108,9 +169,13 @@ class MediaList(ttk.Frame):
         self.list.bind("<Double-Button-1>", self.edit_clicked_position)
         self.list.bind("<Return>", self.edit_selected_position)
         self.list.bind("<Destroy>", self.stop_scroll, add="+")
+        self.bind("<Destroy>", self.stop_inspection, add="+")
         if drag:
             self.list.drop_target_register(DND_FILES)
             self.list.dnd_bind("<<Drop>>", lambda event: self.add(self.tk.splitlist(event.data)))
+        self.timing = ttk.Label(self)
+        self.timing.pack(anchor="w", pady=(5, 0))
+        self.update_timing()
         actions = ttk.Frame(self)
         actions.pack(anchor="w", pady=(5, 0))
         ttk.Button(actions, text="Thêm tệp…", command=self.browse).pack(side="left")
@@ -125,51 +190,126 @@ class MediaList(ttk.Frame):
                                                        ("Tất cả", "*")]))
 
     def add(self, values):
+        previous_count = len(self.paths)
         for value in values:
             path = Path(value)
             if path.is_file() and path not in self.paths:
                 self.paths.append(path)
-        self.redraw()
+                label = f"{self.entry_label} {len(self.paths)}.  {path.name}"
+                item = self.list.insert("", "end", values=("…", label))
+                self.items[path] = item
+                self.scan_jobs.put((path, item))
+                self.pending_scans += 1
+        if self.pending_scans and self.scan_timer is None:
+            if self.scan_worker is None:
+                self.scan_worker = Thread(target=self.inspect_queue, daemon=True)
+                self.scan_worker.start()
+            self.scan_timer = self.after(60, self.receive_inspections)
+        if len(self.paths) != previous_count:
+            self.resize_names()
+            self.update_timing()
 
-    def redraw(self):
-        first = self.list.nearest(0)
-        left = self.list.xview()[0]
-        self.list.delete(0, "end")
-        for index, path in enumerate(self.paths, 1):
-            label = f"{self.entry_label} {index}.  {path.name}"
-            self.list.insert("end", label)
-        self.list.yview(first)
-        self.list.xview_moveto(left)
+    def inspect_queue(self):
+        while (job := self.scan_jobs.get()) is not None:
+            path, item = job
+            try:
+                seconds, thumbnail = inspect_media(path, self.video)
+            except (OSError, ValueError, KeyError, subprocess.TimeoutExpired):
+                seconds, thumbnail = None, b""
+            self.scan_results.put((path, item, seconds, thumbnail))
+
+    def receive_inspections(self):
+        for _ in range(12):
+            try:
+                path, item, seconds, thumbnail = self.scan_results.get_nowait()
+            except Empty:
+                break
+            self.pending_scans -= 1
+            if self.items.get(path) == item:
+                self.seconds[path] = seconds
+                self.list.set(item, "duration", media_time(seconds) if seconds is not None else "—")
+                if thumbnail:
+                    try:
+                        self.thumbnails[path] = tk.PhotoImage(master=self, data=thumbnail, format="png")
+                    except tk.TclError:
+                        continue
+                    self.list.item(item, image=self.thumbnails[path])
+        self.update_timing()
+        self.scan_timer = self.after(60, self.receive_inspections) if self.pending_scans else None
+
+    def stop_inspection(self, _event):
+        if self.scan_timer is not None:
+            self.after_cancel(self.scan_timer)
+        if self.scan_worker is not None:
+            while True:
+                try:
+                    self.scan_jobs.get_nowait()
+                except Empty:
+                    break
+            self.scan_jobs.put(None)
+
+    def update_timing(self):
+        if not self.paths:
+            label = "Tổng video nguồn: 00:00:00" if self.video else "MP4 dự kiến: chờ thêm nhạc"
+        else:
+            heading = "Tổng video nguồn" if self.video else "MP4 dự kiến theo nhạc"
+            if len(self.seconds) < len(self.paths):
+                label = f"{heading}: đang đọc…"
+            elif any(value is None for value in self.seconds.values()):
+                label = f"{heading}: chưa đủ thông tin"
+            else:
+                label = f"{heading}: {media_time(sum(self.seconds.values()))}"
+        self.timing.configure(text=label)
+
+    def renumber(self, first, last):
+        for index in range(first, last):
+            path = self.paths[index]
+            self.list.set(self.items[path], "name", f"{self.entry_label} {index + 1}.  {path.name}")
+
+    def resize_names(self):
+        number = "9" * len(str(len(self.paths)))
+        width = max((self.row_font.measure(f"{self.entry_label} {number}.  {path.name}")
+                     for path in self.paths), default=0) + 14
+        self.list.column("name", width=max(315, width), minwidth=max(180, width))
+
+    def selection(self):
+        return sorted(self.list.index(item) for item in self.list.selection())
 
     def remove(self):
-        for index in reversed(self.list.curselection()):
-            del self.paths[index]
-        self.redraw()
+        selection = self.selection()
+        for index in reversed(selection):
+            path = self.paths.pop(index)
+            self.list.delete(self.items.pop(path))
+            self.seconds.pop(path, None)
+            self.thumbnails.pop(path, None)
+        if selection:
+            self.renumber(selection[0], len(self.paths))
+            self.resize_names()
+            self.update_timing()
 
     def move(self, delta):
-        selection = self.list.curselection()
+        selection = self.selection()
         if len(selection) == 1:
             self.move_row(selection[0], selection[0] + delta)
 
     def move_row(self, old, new):
         if old != new and 0 <= new < len(self.paths):
-            self.paths.insert(new, self.paths.pop(old))
-            self.redraw()
-            self.list.selection_set(new)
-            self.list.selection_anchor(new)
-            self.list.activate(new)
-            self.list.see(new)
+            path = self.paths.pop(old)
+            self.paths.insert(new, path)
+            item = self.items[path]
+            self.list.move(item, "", new)
+            self.renumber(min(old, new), max(old, new) + 1)
+            self.list.selection_set(item)
+            self.list.focus(item)
+            if not self.reordering:
+                self.list.see(item)
 
     def row_at(self, y):
-        if self.paths:
-            index = self.list.nearest(y)
-            box = self.list.bbox(index)
-            if box and box[1] <= y < box[1] + box[3]:
-                return index
-        return None
+        item = self.list.identify_row(y)
+        return self.list.index(item) if item else None
 
     def edit_selected_position(self, _event=None):
-        selection = self.list.curselection()
+        selection = self.selection()
         if len(selection) == 1:
             self.edit_position(selection[0])
         else:
@@ -216,13 +356,18 @@ class MediaList(ttk.Frame):
         return "break"
 
     def move_dragged_row(self):
-        target = self.list.nearest(self.drag_pointer_y)
+        target = self.row_at(self.drag_pointer_y)
+        if target is None:
+            top, bottom = self.list.yview()
+            count = len(self.paths)
+            target = round(top * count) if self.drag_pointer_y < 26 else round(bottom * count) - 1
+            target = max(0, min(count - 1, target))
         self.move_row(self.dragged_row, target)
         self.dragged_row = target
 
     def scroll_direction(self):
         top, bottom = self.list.yview()
-        if self.drag_pointer_y < 11 and top > 0:
+        if self.drag_pointer_y < 32 and top > 0:
             return -1
         if self.drag_pointer_y > self.list.winfo_height() - 11 and bottom < 1:
             return 1
@@ -321,7 +466,7 @@ class MontageApp(ttk.Frame):
         media = ttk.Panedwindow(self, orient="horizontal")
         media.grid(row=1, column=0, columnspan=2, sticky="nsew")
         self.videos = MediaList(media, "Video · kéo để xếp thứ tự",
-                                {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag, entry_label="Video")
+                                {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag, entry_label="Video", video=True)
         self.tracks = MediaList(media, "Nhạc · kéo để xếp thứ tự",
                                 {"*.mp3", "*.wav", "*.m4a", "*.aac", "*.flac", "*.ogg"},
                                 drag, entry_label="Bài")
