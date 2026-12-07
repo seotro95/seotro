@@ -27,7 +27,7 @@ def make_preview(options, text_phase="start"):
         root = Path(directory)
         video = root / "preview.mp4"
         info = render_montage(**options, output=video, preview_seconds=6, save_wave=False,
-                              fps=PREVIEW_FPS, fast=True, preview_text_phase=text_phase)
+                              fps=PREVIEW_FPS, fast=True, preview_text_phase=text_phase, threads=2)
         frames = read_preview_frames(video, info["width"], info["height"])
         return frames, info, options, text_phase
 
@@ -55,7 +55,8 @@ def read_preview_frames(video, width, height):
 
 
 class PreviewWindow(tk.Toplevel):
-    def __init__(self, parent, refresh, place_wave, build_text_fields, place_text, build_presets):
+    def __init__(self, parent, refresh, place_wave, build_text_fields, place_text, build_presets,
+                 choose_wave_color):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -91,6 +92,7 @@ class PreviewWindow(tk.Toplevel):
         self.canvas.bind("<B1-Motion>", self.drag_resize)
         self.canvas.bind("<ButtonRelease-1>", self.end_resize)
         self.canvas.bind("<Double-Button-1>", self.focus_preview_text)
+        self.canvas.bind("<Button-3>", lambda event: self.pick_wave_color(event, choose_wave_color))
         self.seek = tk.Scale(picture, orient="horizontal", from_=0, to=0, showvalue=False,
                              command=self.show_frame)
         self.seek.pack(fill="x", padx=8)
@@ -102,6 +104,7 @@ class PreviewWindow(tk.Toplevel):
         self.text_button = ttk.Button(controls, text="Sửa chữ", command=self.toggle_text_editor)
         self.text_button.pack(side="left", padx=(0, 6))
         ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
+        ttk.Button(controls, text="Màu sóng…", command=lambda: choose_wave_color(self)).pack(side="left", padx=6)
         ttk.Label(picture, text="Viền vàng: chữ chính · Viền xanh lá: tên kênh · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
         placement = ttk.Frame(picture)
@@ -113,6 +116,8 @@ class PreviewWindow(tk.Toplevel):
         ttk.Button(placement, text="Đặt chữ trên hình", command=self.arm_place).pack(side="left", padx=6)
         self.placement_note = ttk.Label(placement)
         self.placement_note.pack(side="left")
+        self.render_status = tk.StringVar()
+        ttk.Label(picture, textvariable=self.render_status, wraplength=570).pack(anchor="w", padx=8)
         build_presets(picture).pack(fill="x", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
 
@@ -330,22 +335,37 @@ class PreviewWindow(tk.Toplevel):
                 self.canvas.create_rectangle(hx-4, hy-4, hx+4, hy+4, fill="#A5E7FF",
                                              outline="#183555", tags="wave_handles")
 
-    @staticmethod
-    def handle_points(bounds):
+    def pick_wave_color(self, event, choose_wave_color):
+        if self.bounds and self.contains(self.bounds, event, 4):
+            choose_wave_color(self)
+
+    def handle_points(self, bounds):
         x, y, w, h = bounds
-        return {"left": (x, y+h/2), "right": (x+w, y+h/2), "top": (x+w/2, y),
-                "top_left": (x, y), "top_right": (x+w, y)}
+        frame_width, frame_height = self.image.width(), self.image.height()
+
+        def pin(px, py):
+            return max(6, min(frame_width - 6, px)), max(6, min(frame_height - 6, py))
+
+        if x >= frame_width or y >= frame_height or x+w <= 0 or y+h <= 0:
+            return {"move": pin(x + w/2, y + h/2)}
+        return {"left": pin(x, y+h/2), "right": pin(x+w, y+h/2),
+                "top": pin(x+w/2, y), "bottom": pin(x+w/2, y+h),
+                "top_left": pin(x, y), "top_right": pin(x+w, y),
+                "bottom_left": pin(x, y+h), "bottom_right": pin(x+w, y+h)}
 
     def start_resize(self, event):
         if self.position_clicked(event) or self.start_text_drag(event):
             return
         if EDIT_TARGETS[self.edit_target.get()] not in ("auto", "wave") or not self.bounds:
             return
-        for handle, (x, y) in self.handle_points(self.bounds).items():
-            if abs(event.x-x) <= 11 and abs(event.y-y) <= 11:
-                self.pause()
-                self.drag = (handle, event.x, event.y, self.bounds)
-                return
+        handles = self.handle_points(self.bounds)
+        handle, distance = min(
+            ((key, (event.x-x)**2 + (event.y-y)**2) for key, (x, y) in handles.items()),
+            key=lambda item: item[1])
+        if distance <= 11**2:
+            self.pause()
+            self.drag = (handle, event.x, event.y, self.bounds)
+            return
         x, y, width, height = self.bounds
         if x <= event.x <= x + width and y <= event.y <= y + height:
             self.pause()
@@ -360,25 +380,22 @@ class PreviewWindow(tk.Toplevel):
             return None
         handle, start_x, start_y, (x, y, width, height) = self.drag
         dx, dy = event.x - start_x, event.y - start_y
-        frame_width, frame_height = self.image.width(), self.image.height()
         if handle == "move":
             x += dx
             y += dy
         else:
-            center_x = x + width / 2
-            bottom = y + height
             if "left" in handle:
-                width -= 2 * dx
+                shift = min(dx, width - 2)
+                x += shift
+                width -= shift
             if "right" in handle:
-                width += 2 * dx
+                width = max(2, width + dx)
             if "top" in handle:
-                height -= dy
-            width = max(8, min(frame_width, width))
-            height = max(4, min(frame_height * .6, height))
-            x = center_x - width / 2
-            y = bottom - height
-        x = max(0, min(frame_width - width, x))
-        y = max(0, min(frame_height - height, y))
+                shift = min(dy, height - 2)
+                y += shift
+                height -= shift
+            if "bottom" in handle:
+                height = max(2, height + dy)
         moved = (x, y, width, height)
         self.draw_handles(moved)
         return moved

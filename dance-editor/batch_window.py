@@ -43,7 +43,7 @@ class BatchWindow(tk.Toplevel):
         self.protocol("WM_DELETE_WINDOW", self.withdraw)
 
     def add(self):
-        if self.running or self.editor.running:
+        if self.running:
             return
         if len(self.jobs) >= MAX_JOBS:
             self.summary.set("Đã đủ 10 video. Xóa một mục trước khi thêm.")
@@ -83,7 +83,7 @@ class BatchWindow(tk.Toplevel):
                                 parent=self)
 
     def start(self):
-        if self.running or self.editor.running:
+        if self.running or self.editor.export_running:
             return
         pending = [(index, job) for index, job in self.jobs.items() if self.states[index] != "done"]
         if not pending:
@@ -106,10 +106,9 @@ class BatchWindow(tk.Toplevel):
         self.after(100, self.poll)
 
     def set_controls(self, enabled):
-        for widget in (self.add_button, self.remove_button, self.start_button,
-                       self.editor.button, self.editor.preview_button,
-                       self.editor.import_button):
+        for widget in (self.add_button, self.remove_button, self.start_button):
             widget.state(["!disabled" if enabled else "disabled"])
+        self.editor.update_export_button()
 
     def poll(self):
         try:

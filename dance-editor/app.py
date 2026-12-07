@@ -169,13 +169,20 @@ class MediaList(ttk.Frame):
         self.list.bind("<ButtonRelease-1>", self.finish_reorder)
         self.list.bind("<Double-Button-1>", self.edit_clicked_position)
         self.list.bind("<Return>", self.edit_selected_position)
+        self.list.bind("<Control-a>", self.select_all)
+        if sys.platform == "darwin":
+            self.list.bind("<Command-a>", self.select_all)
+        self.list.bind("<Delete>", self.delete_selected)
         self.list.bind("<Destroy>", self.stop_scroll, add="+")
         self.bind("<Destroy>", self.stop_inspection, add="+")
         if drag:
             self.list.drop_target_register(DND_FILES)
             self.list.dnd_bind("<<Drop>>", lambda event: self.add(self.tk.splitlist(event.data)))
-        self.timing = ttk.Label(self)
-        self.timing.pack(anchor="w", pady=(5, 0))
+        summary = ttk.Frame(self)
+        summary.pack(fill="x", pady=(5, 0))
+        self.timing = ttk.Label(summary)
+        self.timing.pack(side="left")
+        ttk.Button(summary, text="Chọn tất cả", command=self.select_all).pack(side="right")
         self.update_timing()
         actions = ttk.Frame(self)
         actions.pack(anchor="w", pady=(5, 0))
@@ -296,8 +303,9 @@ class MediaList(ttk.Frame):
     def selection(self):
         return sorted(self.list.index(item) for item in self.list.selection())
 
-    def remove(self):
-        selection = self.selection()
+    def remove(self, *, all_items=False):
+        self.finish_reorder()
+        selection = range(len(self.paths)) if all_items else self.selection()
         for index in reversed(selection):
             path = self.paths.pop(index)
             self.list.delete(self.items.pop(path))
@@ -307,6 +315,16 @@ class MediaList(ttk.Frame):
             self.renumber(selection[0], len(self.paths))
             self.resize_names()
             self.update_timing()
+
+    def select_all(self, _event=None):
+        self.finish_reorder()
+        self.list.selection_set(self.list.get_children())
+        self.list.focus_set()
+        return "break"
+
+    def delete_selected(self, _event):
+        self.remove()
+        return "break"
 
     def move(self, delta):
         selection = self.selection()
@@ -429,7 +447,10 @@ class MontageApp(ttk.Frame):
         self.rowconfigure(1, weight=1, minsize=155)
         self.rowconfigure(2, weight=2, minsize=170)
         self.events = Queue()
-        self.running = False
+        self.library_running = False
+        self.export_running = False
+        self.preview_running = False
+        self.event_timer = None
         self.last_mp4 = None
         self.preview_window = None
         self.preview_pending = False
@@ -443,7 +464,7 @@ class MontageApp(ttk.Frame):
         self.wave_center_y = None
         self.batch_window = None
         self.pending_save = None
-        self.pending_text_preview = None
+        self.preview_update_timer = None
         try:
             saved = json.loads(SETTINGS.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -483,7 +504,9 @@ class MontageApp(ttk.Frame):
         self.status = tk.StringVar(value="Thả tệp vào danh sách tương ứng hoặc dùng nút Thêm tệp."
                                    if drag else "Dùng Thêm tệp để chọn video và nhạc.")
         ttk.Label(self, text="Dance Editor", font=("TkDefaultFont", 19, "bold")).grid(
-            row=0, column=0, columnspan=2, sticky="w")
+            row=0, column=0, sticky="w")
+        ttk.Button(self, text="Xóa cả hai danh sách", command=self.clear_media).grid(
+            row=0, column=1, sticky="e")
         media = ttk.Panedwindow(self, orient="horizontal")
         media.grid(row=1, column=0, columnspan=2, sticky="nsew")
         self.videos = MediaList(media, "Video · kéo để xếp thứ tự",
@@ -558,21 +581,30 @@ class MontageApp(ttk.Frame):
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
-        self.preview_button = ttk.Button(export, text="Xem thử trong tool", command=self.refresh_preview)
+        self.preview_button = ttk.Button(export, text="Xem thử trong tool", command=self.show_preview)
         self.preview_button.grid(row=1, column=3)
         ttk.Button(export, text="Hàng đợi · 10 video", command=self.open_batch).grid(
             row=2, column=2, columnspan=2, sticky="ew", padx=10)
         self.build_preset_controls(export).grid(row=4, column=0, columnspan=4, sticky="ew", pady=(5, 0))
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
+        self.export_status = tk.StringVar()
+        self.export_note = ttk.Label(self, textvariable=self.export_status, wraplength=620)
+        self.export_note.grid(row=6, column=0, columnspan=2, sticky="w")
+        self.export_note.grid_remove()
         for key in (*DEFAULT_WAVE, "text_color", "channel_color"):
             getattr(self, key).trace_add("write", self.schedule_settings_save)
         for variable in (self.wave, self.custom_wave):
             variable.trace_add("write", self.describe_wave)
         self.describe_wave()
         for variable in (self.title_value, self.channel_label, self.text_color, self.channel_color,
-                         self.style, self.font, self.move_minutes, self.title_size, self.channel_size):
-            variable.trace_add("write", self.schedule_text_preview)
+                         self.style, self.font, self.move_minutes, self.title_size, self.channel_size,
+                         self.wave, self.wave_color, self.custom_wave, self.tint_custom):
+            variable.trace_add("write", self.schedule_preview_update)
         root.protocol("WM_DELETE_WINDOW", self.close)
+
+    def clear_media(self):
+        self.videos.remove(all_items=True)
+        self.tracks.remove(all_items=True)
 
     def build_preset_controls(self, parent):
         bar = ttk.Frame(parent)
@@ -597,8 +629,8 @@ class MontageApp(ttk.Frame):
         return bar
 
     def save_named_preset(self, parent):
-        if self.running or (self.batch_window and self.batch_window.running):
-            self.preset_notice.set("Đợi tác vụ hiện tại hoàn tất rồi lưu mẫu.")
+        if self.library_running:
+            self.preset_notice.set("Đợi thao tác lưu mẫu hiện tại hoàn tất.")
             return
         try:
             name = clean_name(self.preset_name.get())
@@ -732,6 +764,12 @@ class MontageApp(ttk.Frame):
         _, value = colorchooser.askcolor(color=initial, parent=(parent or self).winfo_toplevel())
         if value:
             variable.set(value.upper())
+        return value
+
+    def choose_preview_wave_color(self, parent):
+        if self.choose_color(self.wave_color, parent):
+            self.tint_custom.set(True)
+            self.refresh_preview()
 
     def describe_wave(self, *_):
         custom = self.custom_wave.get()
@@ -758,6 +796,8 @@ class MontageApp(ttk.Frame):
             self.tint_custom.set(Path(value).parent == library)
 
     def import_sample(self):
+        if self.library_running:
+            return
         types = [("Video sóng nền đen", "*.mp4 *.mov *.webm *.mkv")]
         value = filedialog.askopenfilename(filetypes=types, parent=self)
         if not value:
@@ -789,7 +829,7 @@ class MontageApp(ttk.Frame):
                 save_wave_sample(source, destination, start=start, length=length, crop=crop)
                 self.events.put(("sample", destination))
             except (OSError, ValueError) as error:
-                self.events.put(("error", str(error)))
+                self.events.put(("sample_error", str(error)))
 
         Thread(target=worker, daemon=True).start()
 
@@ -801,12 +841,18 @@ class MontageApp(ttk.Frame):
             self.batch_window.lift()
 
     def begin_work(self, status):
-        self.button.state(["disabled"])
         self.import_button.state(["disabled"])
-        self.preview_button.state(["disabled"])
-        self.running = True
+        self.library_running = True
         self.status.set(status)
-        self.after(100, self.check_export)
+        self.schedule_events()
+
+    def schedule_events(self):
+        if self.event_timer is None:
+            self.event_timer = self.after(80, self.check_events)
+
+    def update_export_button(self):
+        busy = self.export_running or (self.batch_window and self.batch_window.running)
+        self.button.state(["disabled" if busy else "!disabled"])
 
     def schedule_settings_save(self, *_):
         if self.pending_save:
@@ -896,22 +942,17 @@ class MontageApp(ttk.Frame):
         if self.preview_window and self.preview_window.winfo_exists():
             self.refresh_preview()
 
-    def schedule_text_preview(self, *_):
+    def schedule_preview_update(self, *_):
         window = self.preview_window
         if window and window.winfo_exists():
-            if self.pending_text_preview:
-                self.after_cancel(self.pending_text_preview)
-            self.pending_text_preview = self.after(650, self.refresh_text_preview)
+            if self.preview_update_timer:
+                self.after_cancel(self.preview_update_timer)
+            self.preview_update_timer = self.after(650, self.refresh_edited_preview)
 
-    def refresh_text_preview(self):
-        self.pending_text_preview = None
+    def refresh_edited_preview(self):
+        self.preview_update_timer = None
         window = self.preview_window
         if not window or not window.winfo_exists() or not self.videos.paths:
-            return
-        if self.batch_window and self.batch_window.running:
-            return
-        if self.running:
-            self.pending_text_preview = self.after(250, self.refresh_text_preview)
             return
         try:
             minutes = float(self.move_minutes.get().replace(",", "."))
@@ -919,6 +960,8 @@ class MontageApp(ttk.Frame):
                 return
             hex_color(self.text_color.get().strip())
             hex_color(self.channel_color.get().strip())
+            if self.tint_custom.get():
+                hex_color(self.wave_color.get().strip())
             if not all(1 <= float(var.get().replace(",", ".")) <= 25
                        for var in (self.title_size, self.channel_size)):
                 return
@@ -926,13 +969,15 @@ class MontageApp(ttk.Frame):
             return
         self.refresh_preview()
 
+    def show_preview(self):
+        self.refresh_preview()
+        if self.preview_window and self.preview_window.winfo_exists():
+            self.preview_window.lift()
+
     def refresh_preview(self):
-        if self.batch_window and self.batch_window.running:
+        if not self.videos.paths:
+            messagebox.showinfo("Xem thử", "Hãy thêm video vào danh sách.", parent=self)
             return
-        if self.running:
-            self.preview_pending = True
-            return
-        self.preview_pending = False
         try:
             options = self.options()
         except ValueError as error:
@@ -940,18 +985,27 @@ class MontageApp(ttk.Frame):
             return
         if not self.preview_window or not self.preview_window.winfo_exists():
             self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview,
-                                                self.build_text_fields, self.place_text_from_preview, self.build_preset_controls)
-        if self.pending_text_preview:
-            self.after_cancel(self.pending_text_preview)
-            self.pending_text_preview = None
-        text_phase = self.preview_window.text_phase()
-        self.begin_work("Đang tạo đoạn xem thử…")
+                                                self.build_text_fields, self.place_text_from_preview,
+                                                self.build_preset_controls, self.choose_preview_wave_color)
+        if self.preview_update_timer:
+            self.after_cancel(self.preview_update_timer)
+            self.preview_update_timer = None
+        window = self.preview_window
+        if self.preview_running:
+            self.preview_pending = True
+            return
+        text_phase = window.text_phase()
+        window_id = str(window)
+        self.preview_pending = False
+        self.preview_running = True
+        window.render_status.set("Đang cập nhật xem thử…")
+        self.schedule_events()
 
         def worker():
             try:
-                self.events.put(("preview", make_preview(options, text_phase)))
+                self.events.put(("preview", (window_id, make_preview(options, text_phase))))
             except Exception as error:
-                self.events.put(("error", str(error)))
+                self.events.put(("preview_error", (window_id, str(error))))
 
         Thread(target=worker, daemon=True).start()
 
@@ -977,13 +1031,17 @@ class MontageApp(ttk.Frame):
         return params
 
     def export(self):
-        if self.running or (self.batch_window and self.batch_window.running):
+        if self.export_running or (self.batch_window and self.batch_window.running):
             return
         params = self.export_options()
         if not params:
             return
         output = params["output"]
-        self.begin_work("Đang chuẩn bị…")
+        self.export_running = True
+        self.update_export_button()
+        self.export_status.set("Đang chuẩn bị xuất…")
+        self.export_note.grid()
+        self.schedule_events()
 
         def worker():
             try:
@@ -993,21 +1051,33 @@ class MontageApp(ttk.Frame):
                     note += f"\nLớp sóng dùng để dựng lại: {result['wave_file']}"
                 self.events.put(("done", (output.resolve(), note)))
             except Exception as error:
-                self.events.put(("error", str(error)))
+                self.events.put(("export_error", str(error)))
 
         Thread(target=worker, daemon=True).start()
 
-    def check_export(self):
-        try:
-            while True:
+    def check_events(self):
+        self.event_timer = None
+        while True:
+            try:
                 kind, value = self.events.get_nowait()
-                if kind == "progress":
-                    self.status.set(value)
-                    continue
-                self.running = False
-                self.button.state(["!disabled"])
+            except Empty:
+                break
+            if kind in ("preview", "preview_error"):
+                self.finish_preview(kind, value)
+            elif kind == "progress":
+                self.export_status.set(value)
+            elif kind in ("done", "export_error"):
+                self.export_running = False
+                self.update_export_button()
+                if kind == "done":
+                    self.last_mp4, note = value
+                    self.export_status.set(note)
+                else:
+                    self.export_status.set("Xuất thất bại.")
+                    messagebox.showerror("Lỗi xuất", value, parent=self)
+            else:
+                self.library_running = False
                 self.import_button.state(["!disabled"])
-                self.preview_button.state(["!disabled"])
                 if kind == "sample":
                     self.custom_wave.set(str(value))
                     self.tint_custom.set(False)
@@ -1020,27 +1090,39 @@ class MontageApp(ttk.Frame):
                     self.preset_notice.set("Lưu mẫu thất bại.")
                     self.status.set("Lưu mẫu thất bại.")
                     messagebox.showerror("Lưu mẫu", value, parent=self)
-                elif kind == "preview":
-                    if self.preview_window and self.preview_window.winfo_exists() and not self.preview_pending:
-                        self.preview_window.set_frames(value)
-                        self.preview_pending = self.preview_window.text_phase() != self.preview_window.active_phase
-                    self.status.set("Đã tạo đoạn xem thử. Kéo khung hoặc chọn vị trí chữ trên hình.")
-                elif kind == "done":
-                    self.last_mp4, note = value
-                    self.status.set(note)
                 else:
-                    self.status.set("Xuất thất bại.")
-                    messagebox.showerror("Lỗi xuất", value, parent=self)
-                if self.preview_pending and self.preview_window and self.preview_window.winfo_exists():
-                    self.after_idle(self.refresh_preview)
-                return
-        except Empty:
-            self.after(100, self.check_export)
+                    self.status.set("Cắt mẫu sóng thất bại.")
+                    messagebox.showerror("Lỗi cắt mẫu", value, parent=self)
+        if self.library_running or self.export_running or self.preview_running:
+            self.schedule_events()
+
+    def finish_preview(self, kind, value):
+        self.preview_running = False
+        window_id, result = value
+        window = self.preview_window
+        if not window or not window.winfo_exists():
+            self.preview_pending = False
+            return
+        if self.preview_pending:
+            self.preview_pending = False
+            if self.videos.paths:
+                self.refresh_preview()
+            else:
+                window.render_status.set("Hãy thêm video để cập nhật xem thử.")
+        elif str(window) == window_id:
+            if kind == "preview":
+                window.set_frames(result)
+                window.render_status.set("")
+            else:
+                window.render_status.set(result)
 
     def close(self):
-        if self.running or (self.batch_window and self.batch_window.running):
-            messagebox.showinfo("Đang xuất", "Hãy chờ xuất xong trước khi đóng.", parent=self)
+        if self.library_running or self.export_running or (self.batch_window and self.batch_window.running):
+            messagebox.showinfo("Đang xử lý", "Hãy chờ tác vụ hoàn tất trước khi đóng.", parent=self)
             return
+        for timer in (self.event_timer, self.preview_update_timer):
+            if timer is not None:
+                self.after_cancel(timer)
         if self.pending_save:
             self.after_cancel(self.pending_save)
             self.save_settings()

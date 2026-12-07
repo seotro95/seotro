@@ -289,9 +289,28 @@ def wave_rectangle(width, height, height_ratio, native_size, width_percent, heig
               min(height, height * .936 + default_height / 2))
     left = (width - wave_width) / 2 if center_x is None else width * center_x / 100 - wave_width / 2
     top = bottom - wave_height if center_y is None else height * center_y / 100 - wave_height / 2
-    x = min(width - wave_width, max(0, round(left)))
-    y = min(height - wave_height, max(0, round(top)))
-    return x, y, wave_width, wave_height
+    return round(left), round(top), wave_width, wave_height
+
+
+def overlay_wave(filters, picture, layer, bounds, width, height):
+    x, y, wave_width, wave_height = bounds
+    left, top = max(0, x), max(0, y)
+    right, bottom = min(width, x + wave_width), min(height, y + wave_height)
+    if wave_width > 2 * width or wave_height > 2 * height:
+        # Only allocate the visible part when the edit rectangle is much larger than the video.
+        sx, ex = (left - x) / wave_width, (right - x) / wave_width
+        sy, ey = (top - y) / wave_height, (bottom - y) / wave_height
+        crop_x, crop_y = f"min(iw-1,floor(iw*{sx}))", f"min(ih-1,floor(ih*{sy}))"
+        filters.append(
+            f"{layer}format=rgba,crop=w='max(1,ceil(iw*{ex})-{crop_x})':"
+            f"h='max(1,ceil(ih*{ey})-{crop_y})':x='{crop_x}':y='{crop_y}':exact=1[wave_crop]"
+        )
+        layer = "[wave_crop]"
+        x, y = left, top
+        wave_width, wave_height = right - left, bottom - top
+    filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
+                f"{picture}[w]overlay={x}:{y}[with_wave]"]
+    return "[with_wave]"
 
 
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
@@ -303,10 +322,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    title_position=None, channel_position=None, title_size=5.5, channel_size=3.4,
                    title_alternate_position=None, preview_text_phase=None, progress=lambda _: None):
     threads = max(1, int(threads))
-    if not 0 <= wave_width_percent <= 100 or not 0 <= wave_height_percent <= 60:
-        raise ValueError("Chiều ngang sóng phải từ 0–100%, chiều cao từ 0–60%.")
-    if any(value is not None and not 0 <= value <= 100 for value in (wave_center_x, wave_center_y)):
-        raise ValueError("Vị trí tâm sóng phải từ 0–100%.")
+    if not all(math.isfinite(size) and size >= 0 for size in (wave_width_percent, wave_height_percent)):
+        raise ValueError("Chiều ngang và chiều cao sóng phải là số không âm.")
+    if any(value is not None and not math.isfinite(value) for value in (wave_center_x, wave_center_y)):
+        raise ValueError("Vị trí tâm sóng phải là số hữu hạn.")
     if any(not 1 <= size <= 25 for size in (title_size, channel_size)):
         raise ValueError("Cỡ chữ phải từ 1% đến 25% cạnh ngắn.")
     if any(position is not None and
@@ -346,6 +365,18 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     if portrait:
         width, height = height, width
     wave_bounds = None
+    wave_visible = False
+    wave_export = wave_enabled and save_wave
+    if wave_enabled:
+        selected = stream(probe(custom_wave), custom_wave, "video") if custom_wave else None
+        native_size = (selected["width"], selected["height"]) if original else None
+        height_ratio = .27 if original else .17 if custom_wave else style_preset.height
+        wave_bounds = wave_rectangle(width, height, height_ratio, native_size,
+                                     wave_width_percent, wave_height_percent,
+                                     wave_center_x, wave_center_y)
+        x, y, wave_width, wave_height = wave_bounds
+        wave_visible = x < width and y < height and x + wave_width > 0 and y + wave_height > 0
+    wave_input = bool(custom_wave and (wave_visible or wave_export))
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".dance-") as temp:
         root = Path(temp)
         music = root / "music.pcm"
@@ -363,14 +394,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         filters.append(f"{sequence}trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]")
         picture = "[base]"
         audio = f"{audio_index}:a:0"
-        if wave_enabled:
+        if wave_visible or wave_export:
             progress("Đang ghép lớp sóng nhạc…")
-            native_size = None
-            if custom_wave:
-                selected = stream(probe(custom_wave), custom_wave, "video")
+            if wave_input:
                 index = selected["index"]
-                if original:
-                    native_size = selected["width"], selected["height"]
                 inputs += ["-stream_loop", "-1", "-threads", str(threads), "-i", str(custom_wave)]
                 tint = ""
                 if tint_custom:
@@ -390,19 +417,13 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 audio = "[soundtrack]"
                 filters += live_wave(style_preset, fps)
             layer = "[wave]"
-            if save_wave:
+            if wave_visible and wave_export:
                 filters.append("[wave]split[visible][saved]")
                 layer = "[visible]"
-            height_ratio = .27 if original else .17 if custom_wave else style_preset.height
-            wave_bounds = wave_rectangle(width, height, height_ratio, native_size,
-                                         wave_width_percent, wave_height_percent,
-                                         wave_center_x, wave_center_y)
-            x, y, wave_width, wave_height = wave_bounds
-            filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
-                        f"{picture}[w]overlay={x}:{y}[with_wave]"]
-            picture = "[with_wave]"
+            if wave_visible:
+                picture = overlay_wave(filters, picture, layer, wave_bounds, width, height)
         if logo:
-            logo_index = audio_index + 1 + bool(custom_wave)
+            logo_index = audio_index + 1 + wave_input
             inputs += ["-i", str(logo)]
             box = max(2, round(min(width, height) * logo_size / 200) * 2)
             x, y = LOGO_POSITIONS[logo_position]
@@ -450,8 +471,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         format_args = ["-threads", str(threads), "-pix_fmt", "yuv420p", "-tag:v", "avc1",
                        "-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k",
                        "-movflags", "+faststart", "-f", "mp4", "result.mp4"]
-        sidecar = (["-map", "[saved]", "-t", f"{length:.9f}", "-c:v", "qtrle",
-                    "-pix_fmt", "argb", "waves.mov"] if wave_enabled and save_wave else [])
+        sidecar = (["-map", "[saved]" if wave_visible else "[wave]", "-t", f"{length:.9f}", "-c:v", "qtrle",
+                    "-pix_fmt", "argb", "waves.mov"] if wave_export else [])
         metadata = ["-loglevel", "repeat+info", "-nostats"] if preview_seconds and titles else []
         try:
             log = encode_progress(metadata + inputs + graph + output_args + encoder + format_args + sidecar,
@@ -467,12 +488,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         result = root / "result.mp4"
         if not preview_seconds:
             verify_mp4(result, threads)
-        if wave_enabled and save_wave:
+        if wave_export:
             (root / "waves.mov").replace(wave_file)
         result.replace(output)
     progress("Đã xuất MP4 · 100%")
     return {"seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
-            "wave_file": str(wave_file) if wave_enabled and save_wave else None,
+            "wave_file": str(wave_file) if wave_export else None,
             "text_frames": read_text_metrics(log) if metadata else {},
             "text_sizes": {kind: item[2] for kind, item in titles.items()}}
 

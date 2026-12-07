@@ -14,6 +14,10 @@ Danh sách **Video** hiện ảnh thu nhỏ và thời lượng của từng cli
 
 Bấm **Thêm thư mục…** trong mục **Video** để nạp các tệp MP4, MOV, MKV và WebM nằm trực tiếp trong thư mục. Tool sắp theo tên và phần số trong tên tệp, ví dụ `Clip 2.mp4` trước `Clip 10.mp4`.
 
+Trong mỗi danh sách, giữ Ctrl để chọn từng mục hoặc Shift để chọn một dải. Dùng **Chọn tất cả** hoặc Ctrl+A, rồi bấm **Xóa mục** hoặc phím Delete. Nút **Xóa cả hai danh sách** gỡ tất cả video và nhạc khỏi giao diện. Tệp nguồn vẫn nằm trên máy.
+
+Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nhạc, chỉnh bố cục và mở bản xem thử. Mỗi tác vụ xuất dùng danh sách và bố cục vào lúc bấm xuất hoặc lúc thêm dự án vào hàng đợi.
+
 1. Thả từ một video và một bài hát trở lên vào hai danh sách tương ứng. Trong cả hai danh sách, nhấc một mục rồi kéo thả đến dòng mong muốn hoặc dùng ↑ và ↓. Bạn cũng có thể nhấp đúp vào mục hoặc bấm **Đổi số video…** / **Đổi số bài…** để nhập vị trí mới. Tool tự đánh lại số và dùng thứ tự hiển thị khi ghép. Giữ mục đang kéo ở mép trên hoặc dưới để danh sách tự cuộn. Kéo vạch ngăn giữa hai khung để đổi độ rộng và dùng thanh cuộn ngang để xem tên tệp dài. Ứng dụng bỏ toàn bộ âm gốc và cắt giây đầu của từng video.
 2. Các bài hát nối liền theo thứ tự. Nếu hình ít hơn nhạc, ứng dụng lặp cả danh sách hình. Nếu hình dài hơn nhạc, ứng dụng rút ngắn các đoạn theo tỷ lệ để vẫn giữ từng video trong bản xuất.
 3. Trong **Chọn sóng**, gói đầy đủ có 19 mục **Gốc**, theo thứ tự video bạn đã gửi. Mỗi mục phát lặp đoạn hình cắt trực tiếp từ nguồn dài khoảng 4,5 giây, đã bỏ tiếng nguồn và nén lại khi đóng gói. Các mẫu có alpha trong suốt. Những cảnh nền, chữ và họa tiết tĩnh có thể nhận diện đã được tách khỏi đường sóng. Vì hình sóng và nền từng nằm chung trong một lớp, các điểm trùng màu có thể mất một phần ánh sáng viền khi tách. Chuyển động được giữ từ clip gốc nên không tự căn với nhịp của bài nhạc mới. Giữ cả thư mục `waves` cạnh `app.py` sau khi giải nén.
@@ -23,6 +27,7 @@ Bấm **Thêm thư mục…** trong mục **Video** để nạp các tệp MP4, 
 
 ## Mẫu sóng, logo và xem thử
 
+- Bấm **Màu sóng…** ngay trong bản xem thử hoặc nhấp chuột phải lên vùng sóng. Kéo các tay nắm ở cạnh hoặc góc để đổi kích thước và kéo trong khung để đổi vị trí. Khung sóng có thể vượt mọi mép video. Khi sóng nằm hẳn bên ngoài, dùng tay nắm ở mép để kéo vào hoặc bấm **Khôi phục khung sóng**.
 - Bản xem thử cập nhật chữ khi bạn sửa ở cửa sổ chính hoặc ngay cạnh video. Chọn **Tên kênh · cố định** để chỉnh khung tên kênh trong khi vẫn xem vị trí hiện tại của chữ chính.
 - Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
 - Dùng **Chọn ảnh hoặc logo…**, chọn một góc và chỉnh kích thước theo phần trăm cạnh ngắn của khung. PNG trong suốt giữ phần nền trong suốt. Logo ở góc trên phải nằm dưới tên kênh nếu có.
