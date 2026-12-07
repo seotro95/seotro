@@ -293,6 +293,7 @@ class MontageApp(ttk.Frame):
         self.title_size = tk.StringVar(value=str(TEXT_SIZES["title"]))
         self.channel_size = tk.StringVar(value=str(TEXT_SIZES["channel"]))
         self.title_position = None
+        self.title_alternate_position = None
         self.channel_position = None
         self.logo = tk.StringVar()
         self.logo_position = tk.StringVar(value="Trên phải")
@@ -410,13 +411,13 @@ class MontageApp(ttk.Frame):
         ttk.Button(text_panel, text="Dùng mẫu chữ", command=lambda: self.font.set("")).grid(row=3, column=1, sticky="w")
         ttk.Label(text_panel, textvariable=self.font, wraplength=260).grid(row=4, column=0, columnspan=2, sticky="w")
 
-        ttk.Label(text_panel, text="Đổi vị trí mỗi (phút)").grid(row=5, column=0, sticky="w", pady=3)
+        ttk.Label(text_panel, text="Chữ chính đổi mỗi (phút)").grid(row=5, column=0, sticky="w", pady=3)
         ttk.Entry(text_panel, textvariable=self.move_minutes, width=8).grid(row=5, column=1, sticky="w")
-        ttk.Label(text_panel, text="Tên kênh góc phải").grid(row=6, column=0, sticky="w")
+        ttk.Label(text_panel, text="Tên kênh cố định").grid(row=6, column=0, sticky="w")
         channel_entry = ttk.Entry(text_panel, textvariable=self.channel_label, width=18)
         channel_entry.grid(row=6, column=1, sticky="w")
 
-        self.color(text_panel, "Màu tên kênh góc phải", self.channel_color, 7)
+        self.color(text_panel, "Màu tên kênh", self.channel_color, 7)
 
         ttk.Label(text_panel, text="Cỡ chữ chính (%)").grid(row=8, column=0, sticky="w", pady=2)
         ttk.Entry(text_panel, textvariable=self.title_size, width=8).grid(row=8, column=1, sticky="w")
@@ -615,7 +616,8 @@ class MontageApp(ttk.Frame):
                     logo_size=logo_size, wave_width_percent=self.wave_width_percent,
                     wave_height_percent=self.wave_height_percent,
                     wave_center_x=self.wave_center_x, wave_center_y=self.wave_center_y,
-                    title_position=self.title_position, channel_position=self.channel_position,
+                    title_position=self.title_position, title_alternate_position=self.title_alternate_position,
+                    channel_position=self.channel_position,
                     title_size=title_size, channel_size=channel_size)
 
     def place_wave_from_preview(self, width_percent, height_percent, center_x=None, center_y=None):
@@ -629,13 +631,16 @@ class MontageApp(ttk.Frame):
         if kind == "title":
             self.title_position = (x, y)
             self.title_size.set(str(size))
+        elif kind == "alternate":
+            self.title_alternate_position = (x, y)
+            self.title_size.set(str(size))
         else:
             self.channel_position = (x, y)
             self.channel_size.set(str(size))
         self.refresh_preview()
 
     def reset_text_frames(self):
-        self.title_position = self.channel_position = None
+        self.title_position = self.title_alternate_position = self.channel_position = None
         self.title_size.set(str(TEXT_SIZES["title"]))
         self.channel_size.set(str(TEXT_SIZES["channel"]))
         if self.preview_window and self.preview_window.winfo_exists():
@@ -687,11 +692,12 @@ class MontageApp(ttk.Frame):
         if self.pending_text_preview:
             self.after_cancel(self.pending_text_preview)
             self.pending_text_preview = None
+        text_phase = self.preview_window.text_phase()
         self.begin_work("Đang tạo đoạn xem thử…")
 
         def worker():
             try:
-                self.events.put(("preview", make_preview(options)))
+                self.events.put(("preview", make_preview(options, text_phase)))
             except Exception as error:
                 self.events.put(("error", str(error)))
 
@@ -757,7 +763,9 @@ class MontageApp(ttk.Frame):
                 elif kind == "preview":
                     if self.preview_window and self.preview_window.winfo_exists():
                         self.preview_window.set_frames(value)
-                    self.status.set("Đã tạo đoạn xem thử. Sau khi chỉnh, bấm Cập nhật xem thử.")
+                        if self.preview_window.text_phase() != self.preview_window.active_phase:
+                            self.after_idle(self.refresh_preview)
+                    self.status.set("Đã tạo đoạn xem thử. Kéo khung hoặc chọn vị trí chữ trên hình.")
                 elif kind == "done":
                     self.last_mp4, note = value
                     self.status.set(note)

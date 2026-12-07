@@ -2,25 +2,35 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import tkinter as tk
-from tkinter import ttk
+from tkinter import font as tkfont, ttk
 
 from montage import command, render_montage
 
 PREVIEW_FPS = 15
+EDIT_TARGETS = {
+    "Tự chọn khung": "auto",
+    "Chữ chính · vị trí đầu": "title",
+    "Chữ chính · vị trí đổi": "alternate",
+    "Tên kênh": "channel",
+    "Sóng nhạc": "wave",
+}
+FONT_FAMILIES = {"Đậm": ("Arial", "bold"), "Thanh lịch": ("Georgia", "normal"),
+                 "Đơn cách": ("Consolas", "normal")}
 
 
-def make_preview(options):
+
+def make_preview(options, text_phase="start"):
     with TemporaryDirectory(prefix="dance-preview-") as directory:
         root = Path(directory)
         video = root / "preview.mp4"
         info = render_montage(**options, output=video, preview_seconds=6, save_wave=False,
-                              fps=PREVIEW_FPS, fast=True)
+                              fps=PREVIEW_FPS, fast=True, preview_text_phase=text_phase)
         command(["-i", str(video), "-an", "-vf", f"fps={PREVIEW_FPS}", "-threads", "1",
                  str(root / "%03d.png")])
         frames = [file.read_bytes() for file in sorted(root.glob("*.png"))]
         if not frames:
             raise ValueError("Không đọc được hình xem thử.")
-        return frames, info["wave_bounds"], info["text_frames"], info["text_sizes"]
+        return frames, info, options, text_phase
 
 
 class PreviewWindow(tk.Toplevel):
@@ -38,6 +48,9 @@ class PreviewWindow(tk.Toplevel):
         self.text_sizes = {}
         self.text_bounds = {}
         self.text_drag = None
+        self.active_phase = "start"
+        self.placing = False
+        self.edit_target = tk.StringVar(value=next(iter(EDIT_TARGETS)))
         self.text_editor_visible = False
         content = ttk.Frame(self)
         content.pack(fill="both", expand=True)
@@ -68,7 +81,48 @@ class PreviewWindow(tk.Toplevel):
         ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
         ttk.Label(picture, text="Kéo khung chữ hoặc sóng để di chuyển · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
+        placement = ttk.Frame(picture)
+        placement.pack(fill="x", padx=8, pady=(0, 8))
+        target_menu = ttk.Combobox(placement, values=list(EDIT_TARGETS), textvariable=self.edit_target,
+                                   width=21, state="readonly")
+        target_menu.pack(side="left")
+        target_menu.bind("<<ComboboxSelected>>", lambda _: self.target_changed(refresh))
+        ttk.Button(placement, text="Đặt chữ trên hình", command=self.arm_place).pack(side="left", padx=6)
+        self.placement_note = ttk.Label(placement)
+        self.placement_note.pack(side="left")
         self.protocol("WM_DELETE_WINDOW", self.close)
+
+    def text_phase(self):
+        return "alternate" if EDIT_TARGETS[self.edit_target.get()] == "alternate" else "start"
+
+    def target_changed(self, refresh):
+        self.placing = False
+        self.placement_note.configure(text="")
+        if self.text_phase() != self.active_phase:
+            refresh()
+        else:
+            self.draw_text_handles()
+
+    def arm_place(self):
+        target = EDIT_TARGETS[self.edit_target.get()]
+        if target not in ("title", "alternate", "channel"):
+            self.placement_note.configure(text="Chọn chữ chính hoặc tên kênh trước.")
+            return
+        self.pause()
+        self.placing = True
+        self.placement_note.configure(text="Bấm vào vị trí muốn đặt tâm chữ.")
+
+    def position_clicked(self, event):
+        if not self.placing or not self.image or self.active_phase != self.text_phase():
+            return False
+        target = EDIT_TARGETS[self.edit_target.get()]
+        item = "channel" if target == "channel" else "title"
+        self.placing = False
+        self.placement_note.configure(text="")
+        x = max(0, min(100, 100 * event.x / self.image.width()))
+        y = max(0, min(100, 100 * event.y / self.image.height()))
+        self.place_text(target, round(x, 3), round(y, 3), self.text_sizes[item])
+        return True
 
     def toggle_text_editor(self):
         if self.text_editor_visible:
@@ -101,12 +155,48 @@ class PreviewWindow(tk.Toplevel):
 
     def set_frames(self, result):
         self.pause()
-        frames, self.bounds, self.text_frames, self.text_sizes = result
+        frames, info, options, self.active_phase = result
+        self.bounds = info["wave_bounds"]
+        self.text_sizes = {"title": options.get("title_size", 5.5), "channel": options.get("channel_size", 3.4)}
+        self.text_frames = dict(info["text_frames"])
+        for kind, rect in self.estimate_text_bounds(options, info["width"], info["height"]).items():
+            if not self.text_frames.get(kind):
+                self.text_frames[kind] = [rect]
         self.frames = frames
         position = min(self.seek.get(), len(frames) - 1)
         self.seek.configure(to=len(frames) - 1)
         self.seek.set(position)
         self.show_frame(position)
+
+    def estimate_text_bounds(self, options, frame_width, frame_height):
+        """Fallback for FFmpeg builds that suppress the expression logs."""
+        family, weight = FONT_FAMILIES.get(options.get("style"), FONT_FAMILIES["Đậm"])
+        boxes = {}
+        for kind, content, default in (
+            ("title", options.get("text", ""), (None, .76)),
+            ("channel", options.get("channel_label", ""), (.97, .03125)),
+        ):
+            if self.text_frames.get(kind) or not content.strip():
+                continue
+            size = max(1, round(min(frame_width, frame_height) * self.text_sizes[kind] / 100))
+            face = tkfont.Font(root=self, family=family, size=-size, weight=weight)
+            lines = content.splitlines() or [content]
+            w = min(frame_width, max(1, max(map(face.measure, lines))))
+            h = min(frame_height, max(1, len(lines) * face.metrics("linespace")))
+            position = options.get(f"{kind}_position")
+            if kind == "title" and self.active_phase == "alternate":
+                position = options.get("title_alternate_position")
+                x, y = frame_width * .045, frame_height * .055
+            elif kind == "title":
+                x, y = (frame_width-w)/2, frame_height*default[1]-h/2
+            else:
+                x, y = frame_width*default[0]-w, frame_height*default[1]
+            if position is not None:
+                x = frame_width * position[0] / 100 - w / 2
+                y = frame_height * position[1] / 100 - h / 2
+            boxes[kind] = (round(max(0, min(frame_width-w, x))),
+                           round(max(0, min(frame_height-h, y))), w, h)
+        return boxes
 
     def show_frame(self, value):
         if self.frames:
@@ -141,10 +231,16 @@ class PreviewWindow(tk.Toplevel):
                                          outline="#183555", tags="text_handles")
 
     def start_text_drag(self, event):
+        target = EDIT_TARGETS[self.edit_target.get()]
+        if target == "wave" or self.active_phase != self.text_phase():
+            return False
+        target = "title" if target == "alternate" else target
         for kind, rect in reversed(tuple(self.text_bounds.items())):
+            if target not in ("auto", kind):
+                continue
             x, y, w, h = rect
             corner = abs(event.x-(x+w)) <= 10 and abs(event.y-(y+h)) <= 10
-            if corner or self.contains(rect, event, 4):
+            if corner or self.contains(rect, event, 10):
                 self.pause()
                 self.text_drag = (kind, corner, event.x, event.y, rect)
                 return True
@@ -178,7 +274,8 @@ class PreviewWindow(tk.Toplevel):
         self.draw_text_handles((kind, box))
         # Show the edited resting point, before the title's timed move.
         self.seek.set(0)
-        self.place_text(kind, round(100*(x+w/2)/self.image.width(), 3),
+        edited = "alternate" if kind == "title" and self.active_phase == "alternate" else kind
+        self.place_text(edited, round(100*(x+w/2)/self.image.width(), 3),
                         round(100*(y+h/2)/self.image.height(), 3), round(size, 2))
 
     def draw_handles(self, bounds):
@@ -198,9 +295,9 @@ class PreviewWindow(tk.Toplevel):
                 "top_left": (x, y), "top_right": (x+w, y)}
 
     def start_resize(self, event):
-        if self.start_text_drag(event):
+        if self.position_clicked(event) or self.start_text_drag(event):
             return
-        if not self.bounds:
+        if EDIT_TARGETS[self.edit_target.get()] not in ("auto", "wave") or not self.bounds:
             return
         for handle, (x, y) in self.handle_points(self.bounds).items():
             if abs(event.x-x) <= 11 and abs(event.y-y) <= 11:

@@ -229,7 +229,7 @@ def text_position(position, default):
             f"clip(h*{y/100:.6f}-th/2,0,max(h-th,0))")
 
 
-def moving_text(period, start=None):
+def moving_text(period, start=None, alternate=None):
     x, y = text_position(start, ("(w-tw)/2", "h*0.76-th/2"))
     if not period:
         return x, y
@@ -238,8 +238,9 @@ def moving_text(period, start=None):
     smooth = f"({fraction})*({fraction})*(3-2*({fraction}))"
     position = (f"if(lt(t,{period:.6f}),0,"
                 f"if(mod(floor(t/{period:.6f}),2),{smooth},1-({smooth})))")
-    return (f"({x})+(w*0.045-({x}))*({position})",
-            f"({y})+(h*0.055-({y}))*({position})")
+    alternate_x, alternate_y = text_position(alternate, ("w*0.045", "h*0.055"))
+    return (f"({x})+(({alternate_x})-({x}))*({position})",
+            f"({y})+(({alternate_y})-({y}))*({position})")
 
 
 def preview_text_metrics(kind, x, y):
@@ -253,7 +254,7 @@ def preview_text_metrics(kind, x, y):
 def read_text_metrics(log):
     fields = {key: [[], [], [], []] for key in TEXT_LOG_IDS}
     keys = {value: key for key, value in TEXT_LOG_IDS.items()}
-    for match in re.finditer(rb"(?m)^([0-9]{7}(?:\.[0-9]+)?)\s*$", log):
+    for match in re.finditer(rb"(?m)(?:^|\]\s+)(76[01][0-9]{4}(?:\.[0-9]+)?)\s*$", log):
         value = float(match[1])
         table, payload = divmod(value, 10000)
         column, coord = divmod(payload, 1000)
@@ -300,7 +301,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    logo=None, logo_position="Trên phải", logo_size=12, preview_seconds=None, threads=4,
                    wave_width_percent=0, wave_height_percent=0, wave_center_x=None, wave_center_y=None,
                    title_position=None, channel_position=None, title_size=5.5, channel_size=3.4,
-                   progress=lambda _: None):
+                   title_alternate_position=None, preview_text_phase=None, progress=lambda _: None):
     threads = max(1, int(threads))
     if not 0 <= wave_width_percent <= 100 or not 0 <= wave_height_percent <= 60:
         raise ValueError("Chiều ngang sóng phải từ 0–100%, chiều cao từ 0–60%.")
@@ -310,7 +311,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         raise ValueError("Cỡ chữ phải từ 1% đến 25% cạnh ngắn.")
     if any(position is not None and
            (len(position) != 2 or not all(0 <= value <= 100 for value in position))
-           for position in (title_position, channel_position)):
+           for position in (title_position, title_alternate_position, channel_position)):
         raise ValueError("Tâm khung chữ phải nằm trong khung hình.")
     if fps not in (15, FPS):
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
@@ -414,7 +415,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             picture = "[with_logo]"
         titles = {}
         if text.strip():
-            titles["title"] = (text, text_color, title_size, moving_text(move_minutes * 60, title_position))
+            if preview_seconds and preview_text_phase == "alternate":
+                title_xy = text_position(title_alternate_position, ("w*0.045", "h*0.055"))
+            else:
+                period = 0 if preview_seconds and preview_text_phase == "start" else move_minutes * 60
+                title_xy = moving_text(period, title_position, title_alternate_position)
+            titles["title"] = (text, text_color, title_size, title_xy)
         if channel_label.strip():
             titles["channel"] = (channel_label, channel_color or text_color, channel_size,
                                  text_position(channel_position, ("w-tw-w/34", "h/32")))
@@ -491,6 +497,7 @@ if __name__ == "__main__":
     parser.add_argument("--title-size", type=float, default=TEXT_SIZES["title"])
     parser.add_argument("--channel-size", type=float, default=TEXT_SIZES["channel"])
     parser.add_argument("--title-position", nargs=2, type=float)
+    parser.add_argument("--title-alternate-position", nargs=2, type=float)
     parser.add_argument("--channel-position", nargs=2, type=float)
     parser.add_argument("--logo", type=Path)
     parser.add_argument("--logo-position", choices=LOGO_POSITIONS, default="Trên phải")
