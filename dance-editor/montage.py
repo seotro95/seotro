@@ -439,7 +439,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                     f"borderw={border}:bordercolor=0x1E215C:x='{x}':y='{y}'{label}"
                 )
                 picture = label
-        encoder = encoder_options(fast, width, height, fps, progress)
+        if preview_seconds:
+            encoder = ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "26"]
+        else:
+            encoder = encoder_options(fast, width, height, fps, progress)
         graph = ["-filter_complex_threads", str(min(2, threads)), "-filter_complex", ";".join(filters)]
         output_args = ["-map", picture, "-map", audio, "-t", f"{length:.9f}"]
         format_args = ["-threads", str(threads), "-pix_fmt", "yuv420p", "-tag:v", "avc1",
@@ -460,7 +463,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                                   root, length, resolution, progress)
         progress("Đang kiểm tra khả năng phát MP4 · 99%")
         result = root / "result.mp4"
-        verify_mp4(result, threads)
+        if not preview_seconds:
+            verify_mp4(result, threads)
         if wave_enabled and save_wave:
             (root / "waves.mov").replace(wave_file)
         result.replace(output)

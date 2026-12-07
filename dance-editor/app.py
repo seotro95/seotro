@@ -16,6 +16,7 @@ from dance_edit import HIDDEN_PROCESS
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, TEXT_SIZES, WAVES,
                      hex_color, render_montage, save_wave_sample)
 from preview import PreviewWindow, make_preview
+from presets import clean_name, load_preset, preset_file, preset_names, save_preset
 from wave_styles import ORIGINAL_WAVES
 from batch_window import BatchWindow
 
@@ -265,6 +266,11 @@ class MontageApp(ttk.Frame):
         self.running = False
         self.last_mp4 = None
         self.preview_window = None
+        self.preview_pending = False
+        self.preset_name = tk.StringVar()
+        self.selected_preset = tk.StringVar()
+        self.preset_notice = tk.StringVar()
+        self.preset_folder = SETTINGS.parent / "presets"
         self.wave_width_percent = 0
         self.wave_height_percent = 0
         self.wave_center_x = None
@@ -390,6 +396,7 @@ class MontageApp(ttk.Frame):
         self.preview_button.grid(row=1, column=3)
         ttk.Button(export, text="Hàng đợi · 10 video", command=self.open_batch).grid(
             row=2, column=2, columnspan=2, sticky="ew", padx=10)
+        self.build_preset_controls(export).grid(row=4, column=0, columnspan=4, sticky="ew", pady=(5, 0))
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
         for key in (*DEFAULT_WAVE, "text_color", "channel_color"):
             getattr(self, key).trace_add("write", self.schedule_settings_save)
@@ -400,6 +407,83 @@ class MontageApp(ttk.Frame):
                          self.style, self.font, self.move_minutes, self.title_size, self.channel_size):
             variable.trace_add("write", self.schedule_text_preview)
         root.protocol("WM_DELETE_WINDOW", self.close)
+
+    def build_preset_controls(self, parent):
+        bar = ttk.Frame(parent)
+        ttk.Label(bar, text="Tên mẫu").grid(row=0, column=0, sticky="w", padx=(0, 5))
+        entry = ttk.Entry(bar, textvariable=self.preset_name, width=20)
+        entry.grid(row=0, column=1, sticky="ew")
+        entry.bind("<Return>", lambda _: self.save_named_preset(parent))
+        ttk.Button(bar, text="Lưu mẫu", command=lambda: self.save_named_preset(parent)).grid(
+            row=0, column=2, padx=(4, 12))
+        ttk.Label(bar, text="Mẫu đã lưu").grid(row=0, column=3, padx=(0, 5))
+        chooser = ttk.Combobox(bar, textvariable=self.selected_preset, state="readonly", width=20,
+                               values=preset_names(self.preset_folder))
+        chooser.configure(postcommand=lambda: chooser.configure(values=preset_names(self.preset_folder)))
+        chooser.grid(row=0, column=4, sticky="ew")
+        chooser.bind("<<ComboboxSelected>>", lambda _: self.load_named_preset(parent))
+        ttk.Button(bar, text="Áp dụng", command=lambda: self.load_named_preset(parent)).grid(
+            row=0, column=5, padx=(4, 0))
+        ttk.Label(bar, textvariable=self.preset_notice, wraplength=580).grid(
+            row=1, column=0, columnspan=6, sticky="w")
+        bar.columnconfigure(1, weight=1)
+        bar.columnconfigure(4, weight=1)
+        return bar
+
+    def save_named_preset(self, parent):
+        if self.running or (self.batch_window and self.batch_window.running):
+            self.preset_notice.set("Đợi tác vụ hiện tại hoàn tất rồi lưu mẫu.")
+            return
+        try:
+            name = clean_name(self.preset_name.get())
+            options = self.options()
+            options.update(fps=int(self.fps.get()), fast=self.fast.get(), save_wave=self.save_wave.get())
+            replace = preset_file(self.preset_folder, name).exists()
+        except (OSError, ValueError) as error:
+            messagebox.showerror("Lưu mẫu", str(error), parent=parent)
+            return
+        if replace and not messagebox.askyesno("Lưu mẫu", f"Thay nội dung mẫu “{name}”?", parent=parent):
+            return
+        self.preset_notice.set("Đang lưu mẫu…")
+        self.begin_work("Đang lưu mẫu bố cục…")
+
+        def worker():
+            try:
+                saved = save_preset(self.preset_folder, name, options, replace=replace)
+                self.events.put(("preset_saved", saved))
+            except (OSError, ValueError, TypeError) as error:
+                self.events.put(("preset_error", str(error)))
+
+        Thread(target=worker, daemon=True).start()
+
+    def load_named_preset(self, parent):
+        name = self.selected_preset.get()
+        if not name:
+            self.preset_notice.set("Chọn một mẫu đã lưu.")
+            return
+        try:
+            options = load_preset(self.preset_folder, name)
+            if (options["wave"] not in WAVES or options["resolution"] not in RESOLUTIONS
+                    or options["style"] not in FONTS or options["logo_position"] not in LOGO_POSITIONS):
+                raise ValueError("Một thiết lập của mẫu chưa có trong bản Dance Editor này.")
+        except (OSError, ValueError, TypeError) as error:
+            messagebox.showerror("Mở mẫu", str(error), parent=parent)
+            return
+        for key in ("resolution", "fps", "fast", "save_wave", "wave", "wave_color", "tint_custom",
+                    "text_color", "style", "move_minutes", "title_size", "channel_label",
+                    "channel_color", "channel_size", "logo_position", "logo_size"):
+            getattr(self, key).set(options[key])
+        for key in ("custom_wave", "font", "logo"):
+            getattr(self, key).set(str(options[key]) if options[key] else "")
+        for key in ("wave_width_percent", "wave_height_percent", "wave_center_x", "wave_center_y",
+                    "title_position", "title_alternate_position", "channel_position"):
+            setattr(self, key, options[key])
+        self.aspect.set("9:16" if options["portrait"] else "16:9")
+        self.title_value.set(options["text"])
+        self.preset_name.set(name)
+        self.preset_notice.set(f"Đã áp dụng mẫu “{name}”.")
+        if self.videos.paths and self.preview_window and self.preview_window.winfo_exists():
+            self.refresh_preview()
 
     def build_text_fields(self, text_panel):
         title_entry = tk.Text(text_panel, height=3, width=28, wrap="word")
@@ -677,8 +761,12 @@ class MontageApp(ttk.Frame):
         self.refresh_preview()
 
     def refresh_preview(self):
-        if self.running or (self.batch_window and self.batch_window.running):
+        if self.batch_window and self.batch_window.running:
             return
+        if self.running:
+            self.preview_pending = True
+            return
+        self.preview_pending = False
         try:
             options = self.options()
         except ValueError as error:
@@ -686,9 +774,7 @@ class MontageApp(ttk.Frame):
             return
         if not self.preview_window or not self.preview_window.winfo_exists():
             self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview,
-                                                self.build_text_fields, self.place_text_from_preview)
-        else:
-            self.preview_window.pause()
+                                                self.build_text_fields, self.place_text_from_preview, self.build_preset_controls)
         if self.pending_text_preview:
             self.after_cancel(self.pending_text_preview)
             self.pending_text_preview = None
@@ -760,11 +846,18 @@ class MontageApp(ttk.Frame):
                     self.custom_wave.set(str(value))
                     self.tint_custom.set(False)
                     self.status.set(f"Đã lưu mẫu sóng: {value}")
+                elif kind == "preset_saved":
+                    self.selected_preset.set(value)
+                    self.preset_notice.set(f"Đã lưu mẫu “{value}”.")
+                    self.status.set("Mẫu bố cục đã lưu.")
+                elif kind == "preset_error":
+                    self.preset_notice.set("Lưu mẫu thất bại.")
+                    self.status.set("Lưu mẫu thất bại.")
+                    messagebox.showerror("Lưu mẫu", value, parent=self)
                 elif kind == "preview":
-                    if self.preview_window and self.preview_window.winfo_exists():
+                    if self.preview_window and self.preview_window.winfo_exists() and not self.preview_pending:
                         self.preview_window.set_frames(value)
-                        if self.preview_window.text_phase() != self.preview_window.active_phase:
-                            self.after_idle(self.refresh_preview)
+                        self.preview_pending = self.preview_window.text_phase() != self.preview_window.active_phase
                     self.status.set("Đã tạo đoạn xem thử. Kéo khung hoặc chọn vị trí chữ trên hình.")
                 elif kind == "done":
                     self.last_mp4, note = value
@@ -772,6 +865,8 @@ class MontageApp(ttk.Frame):
                 else:
                     self.status.set("Xuất thất bại.")
                     messagebox.showerror("Lỗi xuất", value, parent=self)
+                if self.preview_pending and self.preview_window and self.preview_window.winfo_exists():
+                    self.after_idle(self.refresh_preview)
                 return
         except Empty:
             self.after(100, self.check_export)

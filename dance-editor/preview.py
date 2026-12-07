@@ -1,10 +1,13 @@
 """Xem đoạn dựng thử trong Tk, dùng khung hình do FFmpeg xuất."""
 from pathlib import Path
-from tempfile import TemporaryDirectory
+import subprocess
+from tempfile import TemporaryDirectory, TemporaryFile
+from time import monotonic
 import tkinter as tk
 from tkinter import font as tkfont, ttk
 
-from montage import command, render_montage
+from dance_edit import FFMPEG, HIDDEN_PROCESS
+from montage import render_montage
 
 PREVIEW_FPS = 15
 EDIT_TARGETS = {
@@ -25,21 +28,40 @@ def make_preview(options, text_phase="start"):
         video = root / "preview.mp4"
         info = render_montage(**options, output=video, preview_seconds=6, save_wave=False,
                               fps=PREVIEW_FPS, fast=True, preview_text_phase=text_phase)
-        command(["-i", str(video), "-an", "-vf", f"fps={PREVIEW_FPS}", "-threads", "1",
-                 str(root / "%03d.png")])
-        frames = [file.read_bytes() for file in sorted(root.glob("*.png"))]
-        if not frames:
-            raise ValueError("Không đọc được hình xem thử.")
+        frames = read_preview_frames(video, info["width"], info["height"])
         return frames, info, options, text_phase
 
 
+def read_preview_frames(video, width, height):
+    header = f"P6\n{width} {height}\n255\n".encode("ascii")
+    length = width * height * 3
+    frames = []
+    # Stream RGB frames, avoiding PNG compression and one disk file per preview frame.
+    with TemporaryFile() as errors, subprocess.Popen(
+        FFMPEG + ["-threads", "2", "-i", str(video), "-an", "-pix_fmt", "rgb24",
+                  "-threads", "1", "-f", "rawvideo", "pipe:1"],
+        stdout=subprocess.PIPE, stderr=errors, **HIDDEN_PROCESS,
+    ) as process:
+        while frame := process.stdout.read(length):
+            if len(frame) != length:
+                break
+            frames.append(header + frame)
+        status = process.wait()
+        if status or not frames or frame:
+            errors.seek(0)
+            raise ValueError(errors.read().decode("utf-8", "replace").strip()
+                             or "Không đọc được hình xem thử.")
+    return frames
+
+
 class PreviewWindow(tk.Toplevel):
-    def __init__(self, parent, refresh, place_wave, build_text_fields, place_text):
+    def __init__(self, parent, refresh, place_wave, build_text_fields, place_text, build_presets):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
         self.timer = None
         self.image = None
+        self.shown_frame = None
         self.bounds = None
         self.drag = None
         self.place_wave = place_wave
@@ -90,6 +112,7 @@ class PreviewWindow(tk.Toplevel):
         ttk.Button(placement, text="Đặt chữ trên hình", command=self.arm_place).pack(side="left", padx=6)
         self.placement_note = ttk.Label(placement)
         self.placement_note.pack(side="left")
+        build_presets(picture).pack(fill="x", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
 
     def text_phase(self):
@@ -154,7 +177,9 @@ class PreviewWindow(tk.Toplevel):
         self.destroy()
 
     def set_frames(self, result):
+        resume = self.timer is not None
         self.pause()
+        self.shown_frame = None
         frames, info, options, self.active_phase = result
         self.bounds = info["wave_bounds"]
         self.text_sizes = {"title": options.get("title_size", 5.5), "channel": options.get("channel_size", 3.4)}
@@ -167,6 +192,8 @@ class PreviewWindow(tk.Toplevel):
         self.seek.configure(to=len(frames) - 1)
         self.seek.set(position)
         self.show_frame(position)
+        if resume:
+            self.toggle()
 
     def estimate_text_bounds(self, options, frame_width, frame_height):
         """Fallback for FFmpeg builds that suppress the expression logs."""
@@ -199,17 +226,28 @@ class PreviewWindow(tk.Toplevel):
         return boxes
 
     def show_frame(self, value):
-        if self.frames:
-            index = min(len(self.frames) - 1, int(float(value)))
-            self.image = tk.PhotoImage(master=self, data=self.frames[index], format="png")
-            self.canvas.configure(width=self.image.width(), height=self.image.height())
+        if not self.frames:
+            return
+        index = min(len(self.frames) - 1, int(float(value)))
+        if self.shown_frame == index:
+            return
+        first = self.shown_frame is None
+        self.shown_frame = index
+        if self.image is None:
+            self.image = tk.PhotoImage(master=self, format="ppm", data=self.frames[index])
             self.canvas.itemconfigure(self.image_id, image=self.image)
+        else:
+            self.image.configure(format="ppm", data=self.frames[index])
+        if first:
+            self.canvas.configure(width=self.image.width(), height=self.image.height())
             self.canvas.delete("waiting")
             self.draw_handles(self.bounds)
-            self.text_bounds = {
-                name: rectangles[min(index, len(rectangles) - 1)]
-                for name, rectangles in self.text_frames.items() if rectangles
-            }
+        bounds = {
+            name: rectangles[min(index, len(rectangles) - 1)]
+            for name, rectangles in self.text_frames.items() if rectangles
+        }
+        if first or bounds != self.text_bounds:
+            self.text_bounds = bounds
             self.draw_text_handles()
 
     @staticmethod
@@ -368,8 +406,14 @@ class PreviewWindow(tk.Toplevel):
             self.pause()
         elif self.frames:
             self.play.configure(text="Tạm dừng")
+            self.play_anchor = self.seek.get()
+            self.play_started = monotonic()
             self.advance()
 
     def advance(self):
-        self.seek.set((self.seek.get() + 1) % len(self.frames))
-        self.timer = self.after(1000 // PREVIEW_FPS, self.advance)
+        elapsed = monotonic() - self.play_started
+        played = int(elapsed * PREVIEW_FPS)
+        next_frame = (self.play_anchor + played) % len(self.frames)
+        self.seek.set(next_frame)
+        delay = max(1, round(1000 * ((played + 1) / PREVIEW_FPS - elapsed)))
+        self.timer = self.after(delay, self.advance)
