@@ -433,6 +433,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 label = f"[with_{kind}]"
                 fontsize = max(1, round(min(width, height) * size / 100))
                 border = max(1, height // 300)
+                if kind == "channel":
+                    border = max(border, round(fontsize * .15), 2)
                 filters.append(
                     f"{picture}drawtext=fontfile=font.ttf:textfile={kind}.txt:expansion=none:"
                     f"fontcolor={hex_color(color)}:fontsize={fontsize}:"

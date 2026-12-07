@@ -4,6 +4,7 @@ import math
 import os
 from pathlib import Path
 from queue import Empty, Queue
+import re
 import shutil
 import subprocess
 import sys
@@ -179,6 +180,8 @@ class MediaList(ttk.Frame):
         actions = ttk.Frame(self)
         actions.pack(anchor="w", pady=(5, 0))
         ttk.Button(actions, text="Thêm tệp…", command=self.browse).pack(side="left")
+        if self.video:
+            ttk.Button(actions, text="Thêm thư mục…", command=self.browse_folder).pack(side="left", padx=(4, 0))
         ttk.Button(actions, text="Xóa mục", command=self.remove).pack(side="left", padx=4)
         ttk.Button(actions, text="↑", width=3, command=lambda: self.move(-1)).pack(side="left")
         ttk.Button(actions, text="↓", width=3, command=lambda: self.move(1)).pack(side="left")
@@ -188,6 +191,24 @@ class MediaList(ttk.Frame):
     def browse(self):
         self.add(filedialog.askopenfilenames(filetypes=[("Tệp phù hợp", " ".join(sorted(self.extensions))),
                                                        ("Tất cả", "*")]))
+
+    def browse_folder(self):
+        parent = self.winfo_toplevel()
+        folder = filedialog.askdirectory(parent=parent, title="Chọn thư mục video", mustexist=True)
+        if not folder:
+            return
+        try:
+            paths = [path for path in Path(folder).iterdir()
+                     if f"*{path.suffix.lower()}" in self.extensions and path.is_file()]
+        except OSError as error:
+            messagebox.showerror("Thêm thư mục video", str(error), parent=parent)
+            return
+        if not paths:
+            messagebox.showinfo("Thêm thư mục video", "Thư mục này không có video được hỗ trợ.", parent=parent)
+            return
+        self.add(sorted(paths, key=lambda path: (
+            [int(part) if part.isdecimal() else part for part in re.split(r"(\d+)", path.name.casefold())],
+            path.name)))
 
     def add(self, values):
         previous_count = len(self.paths)
@@ -877,7 +898,7 @@ class MontageApp(ttk.Frame):
 
     def schedule_text_preview(self, *_):
         window = self.preview_window
-        if window and window.winfo_exists() and window.text_editor_visible:
+        if window and window.winfo_exists():
             if self.pending_text_preview:
                 self.after_cancel(self.pending_text_preview)
             self.pending_text_preview = self.after(650, self.refresh_text_preview)
@@ -885,7 +906,7 @@ class MontageApp(ttk.Frame):
     def refresh_text_preview(self):
         self.pending_text_preview = None
         window = self.preview_window
-        if not window or not window.winfo_exists() or not window.text_editor_visible:
+        if not window or not window.winfo_exists() or not self.videos.paths:
             return
         if self.batch_window and self.batch_window.running:
             return

@@ -14,7 +14,7 @@ EDIT_TARGETS = {
     "Tự chọn khung": "auto",
     "Chữ chính · vị trí đầu": "title",
     "Chữ chính · vị trí đổi": "alternate",
-    "Tên kênh": "channel",
+    "Tên kênh · cố định": "channel",
     "Sóng nhạc": "wave",
 }
 FONT_FAMILIES = {"Đậm": ("Arial", "bold"), "Thanh lịch": ("Georgia", "normal"),
@@ -71,6 +71,7 @@ class PreviewWindow(tk.Toplevel):
         self.text_bounds = {}
         self.text_drag = None
         self.active_phase = "start"
+        self.requested_phase = "start"
         self.placing = False
         self.edit_target = tk.StringVar(value=next(iter(EDIT_TARGETS)))
         self.text_editor_visible = False
@@ -101,7 +102,7 @@ class PreviewWindow(tk.Toplevel):
         self.text_button = ttk.Button(controls, text="Sửa chữ", command=self.toggle_text_editor)
         self.text_button.pack(side="left", padx=(0, 6))
         ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
-        ttk.Label(picture, text="Kéo khung chữ hoặc sóng để di chuyển · Kéo tay nắm để đổi cỡ").pack(
+        ttk.Label(picture, text="Viền vàng: chữ chính · Viền xanh lá: tên kênh · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
         placement = ttk.Frame(picture)
         placement.pack(fill="x", padx=8, pady=(0, 8))
@@ -116,11 +117,14 @@ class PreviewWindow(tk.Toplevel):
         self.protocol("WM_DELETE_WINDOW", self.close)
 
     def text_phase(self):
-        return "alternate" if EDIT_TARGETS[self.edit_target.get()] == "alternate" else "start"
+        return self.requested_phase
 
     def target_changed(self, refresh):
         self.placing = False
         self.placement_note.configure(text="")
+        target = EDIT_TARGETS[self.edit_target.get()]
+        if target in ("title", "alternate"):
+            self.requested_phase = "alternate" if target == "alternate" else "start"
         if self.text_phase() != self.active_phase:
             refresh()
         else:
