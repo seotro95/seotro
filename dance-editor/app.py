@@ -15,7 +15,8 @@ from tkinter import colorchooser, filedialog, font, messagebox, simpledialog, tt
 
 from dance_edit import ExportCancellation, ExportStopped, FFMPEG, HIDDEN_PROCESS, probe
 from batch import check_jobs
-from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, TEXT_SIZES, WAVES,
+from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, NO_TRANSITION, RESOLUTIONS, TEXT_SIZES,
+                     TRANSITIONS, WAVES,
                      hex_color, render_montage, save_wave_sample, stream)
 from preview import PreviewWindow, make_preview
 from presets import clean_name, load_preset, preset_file, preset_names, save_preset
@@ -523,6 +524,10 @@ class MontageApp(ttk.Frame):
         self.style = tk.StringVar(value="Đậm")
         self.font = tk.StringVar()
         self.resolution = tk.StringVar(value="1080p")
+        prior_transition = saved.get("transition")
+        if not isinstance(prior_transition, str) or prior_transition not in TRANSITIONS:
+            prior_transition = NO_TRANSITION
+        self.transition = tk.StringVar(value=prior_transition)
         self.aspect = tk.StringVar(value="16:9")
         self.status = tk.StringVar(value="Thả tệp vào danh sách tương ứng hoặc dùng nút Thêm tệp."
                                    if drag else "Dùng Thêm tệp để chọn video và nhạc.")
@@ -612,20 +617,21 @@ class MontageApp(ttk.Frame):
             row=3, column=2, sticky="ew", padx=10)
         self.stop_button = ttk.Button(export, text="Dừng xuất", command=self.stop_export, state="disabled")
         self.stop_button.grid(row=3, column=3, sticky="ew")
-        self.build_preset_controls(export).grid(row=4, column=0, columnspan=4, sticky="ew", pady=(5, 0))
+        self.combo(export, "Chuyển cảnh", self.transition, TRANSITIONS, 4)
+        self.build_preset_controls(export).grid(row=5, column=0, columnspan=4, sticky="ew", pady=(5, 0))
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
         self.export_status = tk.StringVar()
         self.export_note = ttk.Label(self, textvariable=self.export_status, wraplength=620)
         self.export_note.grid(row=6, column=0, columnspan=2, sticky="w")
         self.export_note.grid_remove()
-        for key in (*DEFAULT_WAVE, "text_color", "channel_color"):
+        for key in (*DEFAULT_WAVE, "text_color", "channel_color", "transition"):
             getattr(self, key).trace_add("write", self.schedule_settings_save)
         for variable in (self.wave, self.custom_wave):
             variable.trace_add("write", self.describe_wave)
         self.describe_wave()
         for variable in (self.title_value, self.channel_label, self.text_color, self.channel_color,
                          self.style, self.font, self.move_minutes, self.title_size, self.channel_size,
-                         self.wave, self.wave_color, self.custom_wave, self.tint_custom):
+                         self.wave, self.wave_color, self.custom_wave, self.tint_custom, self.transition):
             variable.trace_add("write", self.schedule_preview_update)
         root.protocol("WM_DELETE_WINDOW", self.close)
 
@@ -689,12 +695,13 @@ class MontageApp(ttk.Frame):
         try:
             options = load_preset(self.preset_folder, name)
             if (options["wave"] not in WAVES or options["resolution"] not in RESOLUTIONS
-                    or options["style"] not in FONTS or options["logo_position"] not in LOGO_POSITIONS):
+                    or options["style"] not in FONTS or options["logo_position"] not in LOGO_POSITIONS
+                    or options["transition"] not in TRANSITIONS):
                 raise ValueError("Một thiết lập của mẫu chưa có trong bản Dance Editor này.")
         except (OSError, ValueError, TypeError) as error:
             messagebox.showerror("Mở mẫu", str(error), parent=parent)
             return
-        for key in ("resolution", "fps", "fast", "save_wave", "wave", "wave_color", "tint_custom",
+        for key in ("resolution", "fps", "fast", "transition", "save_wave", "wave", "wave_color", "tint_custom",
                     "text_color", "style", "move_minutes", "title_size", "channel_label",
                     "channel_color", "channel_size", "logo_position", "logo_size"):
             getattr(self, key).set(options[key])
@@ -907,7 +914,7 @@ class MontageApp(ttk.Frame):
 
     def save_settings(self):
         self.pending_save = None
-        data = {key: getattr(self, key).get() for key in (*DEFAULT_WAVE, "text_color", "channel_color")}
+        data = {key: getattr(self, key).get() for key in (*DEFAULT_WAVE, "text_color", "channel_color", "transition")}
         data["wave_library"] = WAVE_LIBRARY
         try:
             SETTINGS.parent.mkdir(parents=True, exist_ok=True)
@@ -948,6 +955,7 @@ class MontageApp(ttk.Frame):
             raise ValueError("Nhập số hợp lệ cho thời gian đổi vị trí, cỡ chữ và kích thước logo.") from None
         return dict(videos=list(self.videos.paths), tracks=list(self.tracks.paths),
                     resolution=self.resolution.get(), portrait=self.aspect.get() == "9:16",
+                    transition=self.transition.get(),
                     wave=wave, wave_color=self.wave_color.get().strip(),
                     custom_wave=Path(custom) if custom else None,
                     text=self.title_text.get("1.0", "end-1c"), text_color=self.text_color.get().strip(),

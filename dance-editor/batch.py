@@ -7,7 +7,7 @@ from dance_edit import ExportStopped
 from montage import DEFAULT_WAVE_MODE, WAVES, render_montage
 from wave_styles import ORIGINAL_WAVES
 
-MAX_LANES = 5
+MAX_LANES = 10
 MAX_JOBS = 10
 
 
@@ -50,7 +50,7 @@ def render_jobs(jobs, lanes, notify, *, cancel=None):
     """Run the snapshot; one job failure does not interrupt other jobs."""
     tasks = list(jobs)
     if not tasks or not 1 <= lanes <= MAX_LANES:
-        raise ValueError("Hàng đợi phải có dự án và số luồng phải từ 1 đến 5.")
+        raise ValueError(f"Hàng đợi phải có dự án và số luồng phải từ 1 đến {MAX_LANES}.")
     check_jobs([options for _, options in tasks])
     workers = min(lanes, len(tasks))
     threads = max(1, min(4, cpu_budget() // workers))

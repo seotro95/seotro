@@ -27,6 +27,7 @@ Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nh�
 
 ## Mẫu sóng, logo và xem thử
 
+- Chọn **Chuyển cảnh** ở khu vực xuất video. Có 10 hiệu ứng gồm Hòa tan, Qua nền đen, Qua nền trắng, Quét sang trái, Quét sang phải, Quét lên trên, Trượt sang trái, Mở vòng tròn, Tỏa theo vòng và Vỡ điểm ảnh. Chọn **Cắt thẳng** để ghép như cũ. Chuyển cảnh áp dụng giữa các clip liên tiếp trong danh sách và kéo dài tối đa khoảng nửa giây, tùy độ dài clip. Khi lặp danh sách, từ clip cuối về clip đầu dùng cắt thẳng. Lựa chọn được áp dụng trong bản xem thử, bản xuất và mẫu bố cục đã lưu.
 - Bấm **Màu sóng…** ngay trong bản xem thử hoặc nhấp chuột phải lên vùng sóng. Kéo các tay nắm ở cạnh hoặc góc để đổi kích thước và kéo trong khung để đổi vị trí. Khung sóng có thể vượt mọi mép video. Khi sóng nằm hẳn bên ngoài, dùng tay nắm ở mép để kéo vào hoặc bấm **Khôi phục khung sóng**.
 - Bản xem thử cập nhật chữ khi bạn sửa ở cửa sổ chính hoặc ngay cạnh video. Chọn **Tên kênh · cố định** để chỉnh khung tên kênh trong khi vẫn xem vị trí hiện tại của chữ chính.
 - Chỉnh mã màu `#RRGGBB` trực tiếp hoặc bấm nút màu để mở bảng chọn. Ô cạnh mã hiển thị màu đang chọn.
@@ -43,8 +44,8 @@ Lần sau, chọn mẫu trong **Mẫu đã lưu**, rồi thêm video và nhạc 
 
 - Bấm **Thêm vào hàng chờ…** ở màn hình chính và chọn tên MP4. Nếu đang xuất, dự án mới sẽ chờ và tự xuất tiếp. Khi dùng **1 luồng**, các mục chạy lần lượt theo thứ tự thêm.
 - Bấm **Dừng xuất** để dừng tác vụ xuất đang chạy và tạm ngưng hàng chờ. Các mục chưa chạy vẫn còn trong hàng đợi. Để chạy lại, mở **Hàng đợi · 10 video** và bấm **Chạy hàng đợi**. Mục đã dừng trong hàng đợi sẽ xuất lại từ đầu.
-- Mở **Hàng đợi · 10 video**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Bấm **Chạy hàng đợi** một lần. Mặc định là **1 luồng**: video tiếp theo tự bắt đầu sau khi mục trước kết thúc. Nếu cần xuất nhiều video cùng lúc, bạn vẫn có thể chọn 2–5 luồng. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
-- Mỗi luồng xử lý một video riêng. Chạy 5 luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
+- Mở **Hàng đợi · 10 video**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Bấm **Chạy hàng đợi** một lần. Mặc định là **1 luồng**, các video xuất lần lượt. Chọn từ **2 đến 10 luồng** để xuất đồng thời. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
+- Mỗi luồng xử lý một video riêng. Các luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
 
 ### Xem video đã xuất
 

@@ -29,6 +29,20 @@ FONTS = {"Đậm": ("DejaVu Sans:bold", "arialbd.ttf"),
 RATE = 48000
 TEXT_SIZES = {"title": 5.5, "channel": 3.4}
 TEXT_LOG_IDS = {"title": 760, "channel": 761}
+NO_TRANSITION = "Cắt thẳng"
+TRANSITIONS = {
+    NO_TRANSITION: None,
+    "Hòa tan": "fade",
+    "Qua nền đen": "fadeblack",
+    "Qua nền trắng": "fadewhite",
+    "Quét sang trái": "wipeleft",
+    "Quét sang phải": "wiperight",
+    "Quét lên trên": "wipeup",
+    "Trượt sang trái": "slideleft",
+    "Mở vòng tròn": "circleopen",
+    "Tỏa theo vòng": "radial",
+    "Vỡ điểm ảnh": "pixelize",
+}
 
 
 
@@ -113,7 +127,24 @@ def join_music(tracks, target, progress, limit=None, cancel=None):
     return target.stat().st_size / (4 * RATE)
 
 
-def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast, cancel=None):
+def transition_filters(effect, normalize, fps, index, frames, incoming, outgoing, next_index):
+    # The final fps filter advertises a constant rate after resetting the timestamps.
+    timing = f"settb=1/{fps},setpts=N,fps={fps}"
+    main = (f"[0:{index}]{normalize},trim=start_frame={incoming}:end_frame={frames},"
+            f"{timing}")
+    if not outgoing:
+        return f"{main}[sequence]"
+    return (
+        f"{main}[left];"
+        f"[1:{next_index}]{normalize},trim=end_frame={outgoing + 1},"
+        f"{timing}[right];"
+        f"[left][right]xfade=transition={effect}:duration={outgoing/fps:.9f}:"
+        f"offset={(frames-incoming-outgoing)/fps:.9f},format=yuv420p[sequence]"
+    )
+
+
+def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast,
+                   cancel=None, transition=None):
     normalize = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
                  f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p")
     budget = math.floor(length * fps)
@@ -143,8 +174,21 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         frames = 1 + consumed * target_extra // source_extra - previous
         planned.append((video, index, frames, precise and frames < available))
 
+    overlaps = [0] * len(planned)
+    if transition:
+        for i, (_, _, frames, _) in enumerate(planned[:-1]):
+            following = planned[i + 1][2]
+            overlaps[i] = min(round(fps / 2), (frames - 1) // 2, (following - 1) // 2)
+        # Spend spare source frames on the overlaps before the sequence needs to repeat.
+        extra = sum(overlaps)
+        for i, (video, index, frames, precise) in enumerate(planned):
+            available = inputs[i][2]
+            additional = min(extra, available - frames)
+            planned[i] = (video, index, frames + additional, precise)
+            extra -= additional
+
     # Read a small, sufficiently long group directly to avoid temporary encodes.
-    if fast and len(planned) <= 4 and all(precise for _, _, _, precise in planned):
+    if not any(overlaps) and fast and len(planned) <= 4 and all(precise for _, _, _, precise in planned):
         progress("Đang cắt và ghép trực tiếp, bỏ bước mã hóa trung gian…")
         arguments, filters, streams = [], [], []
         decode_threads = max(1, threads // len(planned))
@@ -160,11 +204,23 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
 
     names = []
     for i, (video, index, frames, _) in enumerate(planned, 1):
-        progress(f"Đang cắt giây đầu video {i}/{len(videos)}…")
+        incoming = overlaps[i - 2] if i > 1 else 0
+        outgoing = overlaps[i - 1]
+        progress(f"Đang {'tạo chuyển cảnh' if outgoing else 'cắt giây đầu'} video {i}/{len(videos)}…")
         segment = root / f"clip-{i:04d}.mp4"
-        command(["-ss", "1", "-threads", str(threads), "-i", str(video),
-                 "-map", f"0:{index}", "-an", "-filter_threads", str(min(2, threads)),
-                 "-vf", normalize, "-frames:v", str(frames),
+        args = ["-ss", "1", "-threads", str(threads), "-i", str(video)]
+        if outgoing or incoming:
+            next_index = None
+            if outgoing:
+                next_video, next_index, _, _ = planned[i]
+                args += ["-ss", "1", "-threads", "1", "-i", str(next_video)]
+            graph = transition_filters(transition, normalize, fps, index, frames,
+                                       incoming, outgoing, next_index)
+            args += ["-filter_complex_threads", str(min(2, threads)),
+                     "-filter_complex", graph, "-map", "[sequence]"]
+        else:
+            args += ["-map", f"0:{index}", "-filter_threads", str(min(2, threads)), "-vf", normalize]
+        command([*args, "-an", "-frames:v", str(frames - incoming),
                  "-c:v", "libx264", "-threads", str(threads), "-preset", "ultrafast", "-crf", "17",
                  "-pix_fmt", "yuv420p", str(segment)], cancel=cancel)
         info = probe(segment, cancel=cancel)
@@ -322,9 +378,11 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    wave_width_percent=0, wave_height_percent=0, wave_center_x=None, wave_center_y=None,
                    title_position=None, channel_position=None, title_size=5.5, channel_size=3.4,
                    title_alternate_position=None, preview_text_phase=None, progress=lambda _: None,
-                   cancel=None):
+                   cancel=None, transition=NO_TRANSITION):
     if cancel is not None:
         cancel.check()
+    if transition not in TRANSITIONS:
+        raise ValueError("Chọn hiệu ứng chuyển cảnh trong danh sách.")
     threads = max(1, int(threads))
     if not all(math.isfinite(size) and size >= 0 for size in (wave_width_percent, wave_height_percent)):
         raise ValueError("Chiều ngang và chiều cao sóng phải là số không âm.")
@@ -393,7 +451,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         if length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
         inputs, filters, sequence, audio_index = prepare_videos(
-            videos, root, width, height, length, fps, threads, progress, fast, cancel)
+            videos, root, width, height, length, fps, threads, progress, fast, cancel,
+            TRANSITIONS[transition])
         inputs += ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
         filters.append(f"{sequence}trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]")
         picture = "[base]"
@@ -511,6 +570,7 @@ if __name__ == "__main__":
     parser.add_argument("--music", action="append", type=Path, required=True, dest="tracks")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--resolution", choices=RESOLUTIONS, default="1080p")
+    parser.add_argument("--transition", choices=TRANSITIONS, default=NO_TRANSITION)
     parser.add_argument("--portrait", action="store_true")
     parser.add_argument("--wave", choices=WAVES, default=DEFAULT_WAVE_MODE)
     parser.add_argument("--wave-color", default="#26CEFF")

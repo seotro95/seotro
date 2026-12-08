@@ -6,6 +6,8 @@ import shutil
 from tempfile import TemporaryDirectory
 from uuid import uuid4
 
+from montage import NO_TRANSITION
+
 ASSET_KEYS = ("custom_wave", "font", "logo")
 LAYOUT_KEYS = (
     "resolution", "portrait", "fps", "fast", "save_wave",
@@ -50,6 +52,7 @@ def save_preset(folder, name, options, *, replace=False):
     assets = folder / "assets"
     assets.mkdir(parents=True, exist_ok=True)
     data = {key: options[key] for key in LAYOUT_KEYS}
+    data["transition"] = options.get("transition", NO_TRANSITION)
     registered = []
     try:
         with TemporaryDirectory(dir=folder) as temporary:
@@ -90,6 +93,7 @@ def load_preset(folder, name):
     if not isinstance(layout, dict) or not all(key in layout for key in LAYOUT_KEYS):
         raise ValueError("Mẫu đã lưu bị thiếu thiết lập.")
     data = {key: layout[key] for key in LAYOUT_KEYS}
+    data["transition"] = layout.get("transition", NO_TRANSITION)
     assets = (folder / "assets").resolve()
     for key in ASSET_KEYS:
         if data[key] is not None:
