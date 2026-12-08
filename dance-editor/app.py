@@ -13,7 +13,8 @@ from threading import Thread
 import tkinter as tk
 from tkinter import colorchooser, filedialog, font, messagebox, simpledialog, ttk
 
-from dance_edit import FFMPEG, HIDDEN_PROCESS, probe
+from dance_edit import ExportCancellation, ExportStopped, FFMPEG, HIDDEN_PROCESS, probe
+from batch import check_jobs
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, RESOLUTIONS, TEXT_SIZES, WAVES,
                      hex_color, render_montage, save_wave_sample, stream)
 from preview import PreviewWindow, make_preview
@@ -136,6 +137,7 @@ class MediaList(ttk.Frame):
         self.entry_label = entry_label
         self.position_label = f"Đổi số {entry_label.lower()}"
         self.dragged_row = None
+        self.drag_select = False
         self.drag_start_y = 0
         self.reordering = False
         self.drag_scroll = None
@@ -145,7 +147,7 @@ class MediaList(ttk.Frame):
         rows.pack(fill="both", expand=True)
         rows.columnconfigure(0, weight=1)
         rows.rowconfigure(0, weight=1)
-        self.list = ttk.Treeview(rows, columns=("duration", "name"), height=4 if video else 8,
+        self.list = ttk.Treeview(rows, columns=("move", "duration", "name"), height=4 if video else 8,
                                  selectmode="extended", show="tree headings" if video else "headings")
         if video:
             style = ttk.Style(self)
@@ -153,6 +155,8 @@ class MediaList(ttk.Frame):
             self.list.configure(style="Video.Treeview")
             self.list.heading("#0", text="Hình")
             self.list.column("#0", width=92, minwidth=92, stretch=False)
+        self.list.heading("move", text="↕")
+        self.list.column("move", width=32, minwidth=32, stretch=False, anchor="center")
         self.list.heading("name", text="Tên video" if video else "Tên bài hát", anchor="w")
         self.list.column("name", width=315, minwidth=180)
         self.list.heading("duration", text="Thời lượng")
@@ -224,7 +228,7 @@ class MediaList(ttk.Frame):
             if path.is_file() and path not in self.paths:
                 self.paths.append(path)
                 label = f"{self.entry_label} {len(self.paths)}.  {path.name}"
-                item = self.list.insert("", "end", values=("…", label))
+                item = self.list.insert("", "end", values=("↕", "…", label))
                 self.items[path] = item
                 self.scan_jobs.put((path, item))
                 self.pending_scans += 1
@@ -375,34 +379,51 @@ class MediaList(ttk.Frame):
 
     def start_reorder(self, event):
         self.finish_reorder()
-        if event.state & 0x0005:
+        if event.state & 0x0005 or not self.paths:
+            return
+        region = self.list.identify_region(event.x, event.y)
+        if region in ("heading", "separator"):
             return
         self.dragged_row = self.row_at(event.y)
+        column = self.list.identify_column(event.x)
+        self.drag_select = (self.dragged_row is None or
+                            column not in (("#0", "#1") if self.video else ("#1",)))
+        if self.dragged_row is None:
+            self.dragged_row = self.drag_row_at(event.y)
         self.drag_start_y = event.y
 
     def reorder(self, event):
         if self.dragged_row is None or (not self.reordering and abs(event.y - self.drag_start_y) < 5):
             return
         if not self.reordering:
-            self.list.configure(cursor="fleur")
+            if not self.drag_select:
+                self.list.configure(cursor="fleur")
         self.reordering = True
         self.drag_pointer_y = event.y
-        self.move_dragged_row()
+        self.update_drag_rows()
         if self.scroll_direction():
             self.schedule_scroll()
         else:
             self.stop_scroll()
         return "break"
 
-    def move_dragged_row(self):
-        target = self.row_at(self.drag_pointer_y)
+    def drag_row_at(self, y):
+        target = self.row_at(y)
         if target is None:
             top, bottom = self.list.yview()
             count = len(self.paths)
-            target = round(top * count) if self.drag_pointer_y < 26 else round(bottom * count) - 1
+            target = round(top * count) if y < 26 else round(bottom * count) - 1
             target = max(0, min(count - 1, target))
-        self.move_row(self.dragged_row, target)
-        self.dragged_row = target
+        return target
+
+    def update_drag_rows(self):
+        target = self.drag_row_at(self.drag_pointer_y)
+        if self.drag_select:
+            first, last = sorted((self.dragged_row, target))
+            self.list.selection_set(self.list.get_children()[first:last + 1])
+        else:
+            self.move_row(self.dragged_row, target)
+            self.dragged_row = target
 
     def scroll_direction(self):
         top, bottom = self.list.yview()
@@ -421,7 +442,7 @@ class MediaList(ttk.Frame):
         direction = self.scroll_direction()
         if self.reordering and direction:
             self.list.yview_scroll(direction, "units")
-            self.move_dragged_row()
+            self.update_drag_rows()
             self.schedule_scroll()
 
     def stop_scroll(self, _event=None):
@@ -449,6 +470,8 @@ class MontageApp(ttk.Frame):
         self.events = Queue()
         self.library_running = False
         self.export_running = False
+        self.active_export = None
+        self.export_cancel = None
         self.preview_running = False
         self.event_timer = None
         self.last_mp4 = None
@@ -577,7 +600,7 @@ class MontageApp(ttk.Frame):
         self.combo(export, "Khung hình", self.aspect, ("16:9", "9:16"), 1)
         self.combo(export, "Khung hình/giây", self.fps, ("24", "15"), 2)
         ttk.Checkbutton(export, text="Xuất nhanh (ưu tiên GPU)", variable=self.fast).grid(
-            row=3, column=0, columnspan=3, sticky="w", pady=4)
+            row=3, column=0, columnspan=2, sticky="w", pady=4)
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
@@ -585,6 +608,10 @@ class MontageApp(ttk.Frame):
         self.preview_button.grid(row=1, column=3)
         ttk.Button(export, text="Hàng đợi · 10 video", command=self.open_batch).grid(
             row=2, column=2, columnspan=2, sticky="ew", padx=10)
+        ttk.Button(export, text="Thêm vào hàng chờ…", command=self.queue_current).grid(
+            row=3, column=2, sticky="ew", padx=10)
+        self.stop_button = ttk.Button(export, text="Dừng xuất", command=self.stop_export, state="disabled")
+        self.stop_button.grid(row=3, column=3, sticky="ew")
         self.build_preset_controls(export).grid(row=4, column=0, columnspan=4, sticky="ew", pady=(5, 0))
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
         self.export_status = tk.StringVar()
@@ -834,11 +861,19 @@ class MontageApp(ttk.Frame):
         Thread(target=worker, daemon=True).start()
 
     def open_batch(self):
+        self.get_batch().deiconify()
+        self.batch_window.lift()
+
+    def get_batch(self):
         if self.batch_window is None or not self.batch_window.winfo_exists():
             self.batch_window = BatchWindow(self)
-        else:
-            self.batch_window.deiconify()
-            self.batch_window.lift()
+            self.batch_window.withdraw()
+        return self.batch_window
+
+    def queue_current(self):
+        job = self.get_batch().add(parent=self, auto_continue=True)
+        if job:
+            self.status.set(f"Đã thêm vào hàng chờ · {job['output'].name}")
 
     def begin_work(self, status):
         self.import_button.state(["disabled"])
@@ -851,8 +886,19 @@ class MontageApp(ttk.Frame):
             self.event_timer = self.after(80, self.check_events)
 
     def update_export_button(self):
-        busy = self.export_running or (self.batch_window and self.batch_window.running)
+        batch = self.batch_window
+        busy = self.export_running or (batch and batch.running)
         self.button.state(["disabled" if busy else "!disabled"])
+        cancel = self.export_cancel if self.export_running else batch.cancel if batch and batch.running else None
+        self.stop_button.state(["!disabled" if cancel and not cancel.stopped.is_set() else "disabled"])
+
+    def stop_export(self):
+        if self.batch_window:
+            self.batch_window.stop()
+        if self.export_running:
+            self.export_status.set("Đang dừng xuất MP4…")
+            self.export_cancel.stop()
+        self.update_export_button()
 
     def schedule_settings_save(self, *_):
         if self.pending_save:
@@ -1036,7 +1082,16 @@ class MontageApp(ttk.Frame):
         params = self.export_options()
         if not params:
             return
+        try:
+            batch = self.batch_window
+            queued = [job for index, job in batch.jobs.items() if batch.states[index] != "done"] if batch else []
+            check_jobs(queued, active=params)
+        except ValueError as error:
+            messagebox.showerror("Lỗi xuất", str(error), parent=self)
+            return
         output = params["output"]
+        cancel = self.export_cancel = ExportCancellation()
+        self.active_export = params
         self.export_running = True
         self.update_export_button()
         self.export_status.set("Đang chuẩn bị xuất…")
@@ -1045,11 +1100,14 @@ class MontageApp(ttk.Frame):
 
         def worker():
             try:
-                result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)))
+                result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)),
+                                        cancel=cancel)
                 note = f"100% · MP4 hoàn chỉnh: {output} · {result['seconds']:.2f} giây. Bấm Xem MP4 để phát."
                 if result["wave_file"]:
                     note += f"\nLớp sóng dùng để dựng lại: {result['wave_file']}"
                 self.events.put(("done", (output.resolve(), note)))
+            except ExportStopped:
+                self.events.put(("export_stopped", None))
             except Exception as error:
                 self.events.put(("export_error", str(error)))
 
@@ -1065,16 +1123,22 @@ class MontageApp(ttk.Frame):
             if kind in ("preview", "preview_error"):
                 self.finish_preview(kind, value)
             elif kind == "progress":
-                self.export_status.set(value)
-            elif kind in ("done", "export_error"):
+                if not self.export_cancel.stopped.is_set():
+                    self.export_status.set(value)
+            elif kind in ("done", "export_error", "export_stopped"):
                 self.export_running = False
+                self.active_export = None
+                self.export_cancel = None
                 self.update_export_button()
                 if kind == "done":
                     self.last_mp4, note = value
                     self.export_status.set(note)
+                elif kind == "export_stopped":
+                    self.export_status.set("Đã dừng xuất MP4.")
                 else:
-                    self.export_status.set("Xuất thất bại.")
-                    messagebox.showerror("Lỗi xuất", value, parent=self)
+                    self.export_status.set(f"Xuất thất bại. {value.splitlines()[-1] if value else ''}")
+                if self.batch_window:
+                    self.batch_window.start_next()
             else:
                 self.library_running = False
                 self.import_button.state(["!disabled"])

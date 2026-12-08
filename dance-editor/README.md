@@ -14,7 +14,7 @@ Danh sách **Video** hiện ảnh thu nhỏ và thời lượng của từng cli
 
 Bấm **Thêm thư mục…** trong mục **Video** để nạp các tệp MP4, MOV, MKV và WebM nằm trực tiếp trong thư mục. Tool sắp theo tên và phần số trong tên tệp, ví dụ `Clip 2.mp4` trước `Clip 10.mp4`.
 
-Trong mỗi danh sách, giữ Ctrl để chọn từng mục hoặc Shift để chọn một dải. Dùng **Chọn tất cả** hoặc Ctrl+A, rồi bấm **Xóa mục** hoặc phím Delete. Nút **Xóa cả hai danh sách** gỡ tất cả video và nhạc khỏi giao diện. Tệp nguồn vẫn nằm trên máy.
+Trong mỗi danh sách, giữ chuột trái và kéo qua tên tệp hoặc thời lượng để chọn một dải. Dùng cột **↕** để kéo đổi thứ tự. Giữ Ctrl để chọn từng mục hoặc dùng **Chọn tất cả** / Ctrl+A, rồi bấm **Xóa mục** hoặc phím Delete. Nút **Xóa cả hai danh sách** gỡ tất cả video và nhạc khỏi giao diện. Tệp nguồn vẫn nằm trên máy.
 
 Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nhạc, chỉnh bố cục và mở bản xem thử. Mỗi tác vụ xuất dùng danh sách và bố cục vào lúc bấm xuất hoặc lúc thêm dự án vào hàng đợi.
 
@@ -41,6 +41,8 @@ Lần sau, chọn mẫu trong **Mẫu đã lưu**, rồi thêm video và nhạc 
 
 ## Xếp hàng tối đa 10 video
 
+- Bấm **Thêm vào hàng chờ…** ở màn hình chính và chọn tên MP4. Nếu đang xuất, dự án mới sẽ chờ và tự xuất tiếp. Khi dùng **1 luồng**, các mục chạy lần lượt theo thứ tự thêm.
+- Bấm **Dừng xuất** để dừng tác vụ xuất đang chạy và tạm ngưng hàng chờ. Các mục chưa chạy vẫn còn trong hàng đợi. Để chạy lại, mở **Hàng đợi · 10 video** và bấm **Chạy hàng đợi**. Mục đã dừng trong hàng đợi sẽ xuất lại từ đầu.
 - Mở **Hàng đợi · 10 video**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Bấm **Chạy hàng đợi** một lần. Mặc định là **1 luồng**: video tiếp theo tự bắt đầu sau khi mục trước kết thúc. Nếu cần xuất nhiều video cùng lúc, bạn vẫn có thể chọn 2–5 luồng. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
 - Mỗi luồng xử lý một video riêng. Chạy 5 luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
 

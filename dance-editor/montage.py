@@ -1,5 +1,6 @@
 """Ghép video đã bỏ âm gốc, nhạc, sóng âm và chữ."""
 import argparse
+from contextlib import nullcontext
 import json
 import math
 from pathlib import Path
@@ -9,7 +10,7 @@ import sys
 import subprocess
 import tempfile
 
-from dance_edit import FFMPEG, FPS, HIDDEN_PROCESS, probe
+from dance_edit import FFMPEG, FPS, HIDDEN_PROCESS, media_process, probe, process_result
 from wave_styles import (ORIGINAL_WAVES, STYLE_DATA, crop_wave_filter, live_wave,
                          tint_wave, write_texture)
 
@@ -32,21 +33,21 @@ TEXT_LOG_IDS = {"title": 760, "channel": 761}
 
 
 def command(args, **kwargs):
-    result = subprocess.run(FFMPEG + ["-y"] + args, stderr=subprocess.PIPE, **HIDDEN_PROCESS, **kwargs)
+    result = process_result(FFMPEG + ["-y"] + args, stderr=subprocess.PIPE, **kwargs)
     if result.returncode:
         raise ValueError(result.stderr.decode("utf-8", errors="replace").strip()
                          or "FFmpeg không xử lý được tệp.")
     return result.stderr
 
 
-def encode_progress(args, cwd, duration, resolution, progress):
+def encode_progress(args, cwd, duration, resolution, progress, cancel=None):
     prefix = f"Đang xuất MP4 {resolution}"
     progress(f"{prefix} · 0%")
     last = 0
-    with tempfile.TemporaryFile() as errors, subprocess.Popen(
+    with tempfile.TemporaryFile() as errors, media_process(
         FFMPEG + ["-y", "-nostats", "-progress", "pipe:1", *args],
         cwd=cwd, stderr=errors, stdout=subprocess.PIPE, text=True, encoding="utf-8",
-        errors="replace", **HIDDEN_PROCESS,
+        errors="replace", cancel=cancel,
     ) as process:
         for line in process.stdout:
             key, _, value = line.strip().partition("=")
@@ -93,11 +94,11 @@ def font_path(style):
     raise ValueError("Không tìm thấy phông chữ mẫu. Hãy chọn tệp phông .ttf hoặc .otf.")
 
 
-def join_music(tracks, target, progress, limit=None):
+def join_music(tracks, target, progress, limit=None, cancel=None):
     with target.open("wb") as pcm:
         for i, track in enumerate(tracks, 1):
             progress(f"Đang nối bài hát {i}/{len(tracks)}…")
-            index = stream(probe(track), track, "audio")["index"]
+            index = stream(probe(track, cancel=cancel), track, "audio")["index"]
             before = pcm.tell()
             cap = []
             if limit is not None:
@@ -106,13 +107,13 @@ def join_music(tracks, target, progress, limit=None):
                     break
                 cap = ["-t", str(remaining)]
             command(["-i", str(track), "-map", f"0:{index}", "-ac", "2", "-ar", str(RATE),
-                     *cap, "-f", "s16le", "pipe:1"], stdout=pcm)
+                     *cap, "-f", "s16le", "pipe:1"], stdout=pcm, cancel=cancel)
             if pcm.tell() == before:
                 raise ValueError(f"Bài hát không có mẫu âm thanh: {track.name}")
     return target.stat().st_size / (4 * RATE)
 
 
-def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast):
+def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast, cancel=None):
     normalize = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
                  f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p")
     budget = math.floor(length * fps)
@@ -120,7 +121,7 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         raise ValueError("Nhạc quá ngắn để hiển thị tất cả video.")
     inputs = []
     for video in videos:
-        info = probe(video)
+        info = probe(video, cancel=cancel)
         selected = stream(info, video, "video")
         seconds = selected.get("duration")
         precise = seconds not in (None, "N/A")
@@ -165,8 +166,8 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
                  "-map", f"0:{index}", "-an", "-filter_threads", str(min(2, threads)),
                  "-vf", normalize, "-frames:v", str(frames),
                  "-c:v", "libx264", "-threads", str(threads), "-preset", "ultrafast", "-crf", "17",
-                 "-pix_fmt", "yuv420p", str(segment)])
-        info = probe(segment)
+                 "-pix_fmt", "yuv420p", str(segment)], cancel=cancel)
+        info = probe(segment, cancel=cancel)
         clip_duration = float(info["format"].get("duration") or 0)
         if not clip_duration:
             raise ValueError(f"Video phải dài hơn một giây: {video.name}")
@@ -198,7 +199,7 @@ def save_wave_sample(source, destination, *, start=2, length=8, crop=(22, 56, 58
         sample.replace(destination)
 
 
-def encoder_options(fast, width, height, fps, progress):
+def encoder_options(fast, width, height, fps, progress, cancel=None):
     if not fast:
         return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19"]
     if sys.platform == "win32" or Path("/dev/dri").exists() or Path("/dev/nvidia0").exists():
@@ -212,7 +213,7 @@ def encoder_options(fast, width, height, fps, progress):
             try:
                 command(["-f", "lavfi", "-i", f"color=s={width}x{height}:r={fps}",
                          "-pix_fmt", "yuv420p", "-frames:v", "1", *flags, "-f", "null", "-"],
-                        timeout=10)
+                        timeout=10, cancel=cancel)
             except (ValueError, subprocess.TimeoutExpired):
                 continue
             progress(f"Mã hóa nhanh bằng GPU · {encoder}")
@@ -263,15 +264,15 @@ def read_text_metrics(log):
     return {name: list(zip(*columns)) for name, columns in fields.items() if all(columns)}
 
 
-def verify_mp4(path, threads=4):
-    info = probe(path)
+def verify_mp4(path, threads=4, cancel=None):
+    info = probe(path, cancel=cancel)
     video = stream(info, path, "video")
     audio = stream(info, path, "audio")
     if (video.get("codec_tag_string"), video.get("pix_fmt"),
         audio.get("codec_name"), audio.get("profile")) != ("avc1", "yuv420p", "aac", "LC"):
         raise ValueError("MP4 xuất ra không đúng định dạng phát H.264 / AAC-LC.")
     command(["-xerror", "-threads", str(threads), "-i", str(path), "-map", "0:v:0", "-map", "0:a:0",
-             "-t", "0.25", "-f", "null", "-"])
+             "-t", "0.25", "-f", "null", "-"], cancel=cancel)
 
 
 def wave_rectangle(width, height, height_ratio, native_size, width_percent, height_percent,
@@ -320,7 +321,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    logo=None, logo_position="Trên phải", logo_size=12, preview_seconds=None, threads=4,
                    wave_width_percent=0, wave_height_percent=0, wave_center_x=None, wave_center_y=None,
                    title_position=None, channel_position=None, title_size=5.5, channel_size=3.4,
-                   title_alternate_position=None, preview_text_phase=None, progress=lambda _: None):
+                   title_alternate_position=None, preview_text_phase=None, progress=lambda _: None,
+                   cancel=None):
+    if cancel is not None:
+        cancel.check()
     threads = max(1, int(threads))
     if not all(math.isfinite(size) and size >= 0 for size in (wave_width_percent, wave_height_percent)):
         raise ValueError("Chiều ngang và chiều cao sóng phải là số không âm.")
@@ -368,7 +372,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     wave_visible = False
     wave_export = wave_enabled and save_wave
     if wave_enabled:
-        selected = stream(probe(custom_wave), custom_wave, "video") if custom_wave else None
+        selected = stream(probe(custom_wave, cancel=cancel), custom_wave, "video") if custom_wave else None
         native_size = (selected["width"], selected["height"]) if original else None
         height_ratio = .27 if original else .17 if custom_wave else style_preset.height
         wave_bounds = wave_rectangle(width, height, height_ratio, native_size,
@@ -381,15 +385,15 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         root = Path(temp)
         music = root / "music.pcm"
         if tracks:
-            length = join_music(tracks, music, progress, preview_seconds)
+            length = join_music(tracks, music, progress, preview_seconds, cancel)
         else:
             length = preview_seconds
             command(["-f", "lavfi", "-i", f"anullsrc=r={RATE}:cl=stereo",
-                     "-t", str(length), "-f", "s16le", str(music)])
+                     "-t", str(length), "-f", "s16le", str(music)], cancel=cancel)
         if length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
         inputs, filters, sequence, audio_index = prepare_videos(
-            videos, root, width, height, length, fps, threads, progress, fast)
+            videos, root, width, height, length, fps, threads, progress, fast, cancel)
         inputs += ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
         filters.append(f"{sequence}trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]")
         picture = "[base]"
@@ -465,7 +469,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         if preview_seconds:
             encoder = ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "26"]
         else:
-            encoder = encoder_options(fast, width, height, fps, progress)
+            encoder = encoder_options(fast, width, height, fps, progress, cancel)
         graph = ["-filter_complex_threads", str(min(2, threads)), "-filter_complex", ";".join(filters)]
         output_args = ["-map", picture, "-map", audio, "-t", f"{length:.9f}"]
         format_args = ["-threads", str(threads), "-pix_fmt", "yuv420p", "-tag:v", "avc1",
@@ -476,21 +480,24 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         metadata = ["-loglevel", "repeat+info", "-nostats"] if preview_seconds and titles else []
         try:
             log = encode_progress(metadata + inputs + graph + output_args + encoder + format_args + sidecar,
-                                  root, length, resolution, progress)
+                                  root, length, resolution, progress, cancel)
         except ValueError:
             if encoder[1] == "libx264":
                 raise
             progress("GPU không hoàn tất xuất. Đang thử lại bằng CPU…")
             log = encode_progress(metadata + inputs + graph + output_args + ["-c:v", "libx264", "-preset",
                                   "ultrafast", "-crf", "24"] + format_args + sidecar,
-                                  root, length, resolution, progress)
+                                  root, length, resolution, progress, cancel)
         progress("Đang kiểm tra khả năng phát MP4 · 99%")
         result = root / "result.mp4"
         if not preview_seconds:
-            verify_mp4(result, threads)
-        if wave_export:
-            (root / "waves.mov").replace(wave_file)
-        result.replace(output)
+            verify_mp4(result, threads, cancel)
+        with cancel.lock if cancel is not None else nullcontext():
+            if cancel is not None:
+                cancel.check()
+            if wave_export:
+                (root / "waves.mov").replace(wave_file)
+            result.replace(output)
     progress("Đã xuất MP4 · 100%")
     return {"seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
             "wave_file": str(wave_file) if wave_export else None,

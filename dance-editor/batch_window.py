@@ -5,6 +5,7 @@ import tkinter as tk
 from tkinter import messagebox, ttk
 
 from batch import MAX_JOBS, MAX_LANES, check_jobs, render_jobs
+from dance_edit import ExportCancellation
 
 
 class BatchWindow(tk.Toplevel):
@@ -17,6 +18,8 @@ class BatchWindow(tk.Toplevel):
         self.details = {}
         self.count = 0
         self.running = False
+        self.cancel = None
+        self.auto_continue = False
         self.events = Queue()
         self.lanes = tk.IntVar(value=1)
         self.tree = ttk.Treeview(self, columns=("file", "resolution", "state"), show="headings",
@@ -42,19 +45,18 @@ class BatchWindow(tk.Toplevel):
         ttk.Label(self, textvariable=self.summary, wraplength=560).pack(anchor="w", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.withdraw)
 
-    def add(self):
-        if self.running:
-            return
+    def add(self, *, parent=None, auto_continue=False):
+        parent = parent or self
         if len(self.jobs) >= MAX_JOBS:
-            self.summary.set("Đã đủ 10 video. Xóa một mục trước khi thêm.")
+            messagebox.showinfo("Hàng đợi", "Đã đủ 10 video. Xóa một mục trước khi thêm.", parent=parent)
             return
-        job = self.editor.export_options(parent=self)
+        job = self.editor.export_options(parent=parent)
         if not job:
             return
         try:
-            check_jobs([*self.jobs.values(), job])
+            check_jobs([*self.jobs.values(), job], active=self.editor.active_export)
         except ValueError as error:
-            messagebox.showerror("Hàng đợi", str(error), parent=self)
+            messagebox.showerror("Hàng đợi", str(error), parent=parent)
             return
         index = self.count
         self.count += 1
@@ -63,6 +65,10 @@ class BatchWindow(tk.Toplevel):
         self.tree.insert("", "end", iid=str(index),
                          values=(job["output"].name, job["resolution"], "Đang chờ"))
         self.tree.selection_set(str(index))
+        if auto_continue:
+            self.auto_continue = True
+        self.start_next()
+        return job
 
     def selection(self):
         selected = self.tree.selection()
@@ -83,20 +89,34 @@ class BatchWindow(tk.Toplevel):
                                 parent=self)
 
     def start(self):
-        if self.running or self.editor.export_running:
+        if self.running:
             return
-        pending = [(index, job) for index, job in self.jobs.items() if self.states[index] != "done"]
+        for index, state in self.states.items():
+            if state in ("error", "stopped"):
+                self.states[index] = "pending"
+                self.tree.set(str(index), "state", "Đang chờ")
+        self.auto_continue = True
+        self.start_next()
+
+    def start_next(self):
+        if not self.auto_continue or self.running:
+            return
+        pending = [(index, job) for index, job in self.jobs.items() if self.states[index] == "pending"]
         if not pending:
-            self.summary.set("Thêm dự án mới để tiếp tục.")
+            self.auto_continue = False
+            return
+        if self.editor.export_running:
+            self.summary.set("Video trong hàng chờ sẽ xuất khi tác vụ hiện tại kết thúc.")
             return
         lanes = self.lanes.get()
+        cancel = self.cancel = ExportCancellation()
         self.running = True
         self.set_controls(False)
         self.summary.set(f"Đang chạy {len(pending)} dự án, tối đa {lanes} luồng…")
 
         def worker():
             try:
-                render_jobs(pending, lanes, lambda *event: self.events.put(event))
+                render_jobs(pending, lanes, lambda *event: self.events.put(event), cancel=cancel)
             except Exception as error:
                 self.events.put((None, "error", str(error)))
             finally:
@@ -105,8 +125,15 @@ class BatchWindow(tk.Toplevel):
         Thread(target=worker, daemon=True).start()
         self.after(100, self.poll)
 
+    def stop(self):
+        self.auto_continue = False
+        if self.running:
+            self.summary.set("Đang dừng hàng đợi…")
+            self.cancel.stop()
+            self.editor.update_export_button()
+
     def set_controls(self, enabled):
-        for widget in (self.add_button, self.remove_button, self.start_button):
+        for widget in (self.remove_button, self.start_button):
             widget.state(["!disabled" if enabled else "disabled"])
         self.editor.update_export_button()
 
@@ -115,13 +142,18 @@ class BatchWindow(tk.Toplevel):
             while True:
                 index, state, text = self.events.get_nowait()
                 if state == "finished":
+                    paused = self.cancel.stopped.is_set()
                     self.running = False
                     self.set_controls(True)
                     done = sum(state == "done" for state in self.states.values())
                     failed = sum(state == "error" for state in self.states.values())
-                    self.summary.set(f"Hoàn tất {done} · Lỗi {failed}")
+                    remaining = sum(state == "pending" for state in self.states.values())
+                    self.summary.set(f"Đã dừng · Còn chờ {remaining}" if paused else
+                                     f"Hoàn tất {done} · Lỗi {failed} · Đang chờ {remaining}")
+                    self.start_next()
                     return
                 if index is None:
+                    self.auto_continue = False
                     messagebox.showerror("Lỗi hàng đợi", text, parent=self)
                     continue
                 self.states[index] = state

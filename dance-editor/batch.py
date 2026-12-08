@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 import os
 from pathlib import Path
 
+from dance_edit import ExportStopped
 from montage import DEFAULT_WAVE_MODE, WAVES, render_montage
 from wave_styles import ORIGINAL_WAVES
 
@@ -10,12 +11,12 @@ MAX_LANES = 5
 MAX_JOBS = 10
 
 
-def check_jobs(jobs):
+def check_jobs(jobs, *, active=None):
     if len(jobs) > MAX_JOBS:
         raise ValueError(f"Hàng đợi chứa tối đa {MAX_JOBS} video.")
     outputs = set()
     inputs = set()
-    for job in jobs:
+    for job in [*jobs, *([active] if active is not None else [])]:
         output = job["output"].resolve()
         wave = job.get("wave", DEFAULT_WAVE_MODE)
         sample = job.get("custom_wave") or ORIGINAL_WAVES.get(wave)
@@ -45,7 +46,7 @@ def cpu_budget():
     return max(1, cores)
 
 
-def render_jobs(jobs, lanes, notify):
+def render_jobs(jobs, lanes, notify, *, cancel=None):
     """Run the snapshot; one job failure does not interrupt other jobs."""
     tasks = list(jobs)
     if not tasks or not 1 <= lanes <= MAX_LANES:
@@ -55,10 +56,14 @@ def render_jobs(jobs, lanes, notify):
     threads = max(1, min(4, cpu_budget() // workers))
 
     def execute(index, options):
+        if cancel is not None and cancel.stopped.is_set():
+            return
         notify(index, "running", "Đang chuẩn bị…")
         try:
             result = render_montage(**options, threads=threads,
-                                    progress=lambda text: notify(index, "running", text))
+                                    progress=lambda text: notify(index, "running", text), cancel=cancel)
+        except ExportStopped:
+            notify(index, "stopped", "Đã dừng · có thể chạy lại")
         except Exception as error:
             notify(index, "error", str(error))
         else:

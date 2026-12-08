@@ -1,6 +1,7 @@
 """Dựng clip nhảy hai góc bằng FFmpeg."""
 import argparse
 from array import array
+from contextlib import contextmanager
 import json
 import math
 from pathlib import Path
@@ -8,6 +9,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from threading import Event, Lock
 
 
 FFMPEG = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin"]
@@ -16,19 +18,79 @@ FPS = 24
 HIDDEN_PROCESS = {"creationflags": subprocess.CREATE_NO_WINDOW} if sys.platform == "win32" else {}
 
 
-def run(command, *, timeout=None):
-    result = subprocess.run(command, capture_output=True, timeout=timeout, **HIDDEN_PROCESS)
+class ExportStopped(Exception):
+    pass
+
+
+class ExportCancellation:
+    def __init__(self):
+        self.stopped = Event()
+        self.lock = Lock()
+        self.processes = set()
+
+    def check(self):
+        if self.stopped.is_set():
+            raise ExportStopped()
+
+    def stop(self):
+        with self.lock:
+            self.stopped.set()
+            for process in self.processes:
+                process.kill()
+
+    @contextmanager
+    def track(self, process):
+        with self.lock:
+            if self.stopped.is_set():
+                process.kill()
+            self.processes.add(process)
+        try:
+            yield process
+        finally:
+            with self.lock:
+                self.processes.remove(process)
+
+
+@contextmanager
+def media_process(command, *, cancel=None, **kwargs):
+    if cancel is not None:
+        cancel.check()
+    with subprocess.Popen(command, **HIDDEN_PROCESS, **kwargs) as process:
+        if cancel is None:
+            yield process
+        else:
+            with cancel.track(process):
+                yield process
+            cancel.check()
+
+
+def process_result(command, *, timeout=None, cancel=None, **kwargs):
+    with media_process(command, cancel=cancel, **kwargs) as process:
+        try:
+            stdout, stderr = process.communicate(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.communicate()
+            if cancel is not None:
+                cancel.check()
+            raise
+        return subprocess.CompletedProcess(command, process.returncode, stdout, stderr)
+
+
+def run(command, *, timeout=None, cancel=None):
+    result = process_result(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                            timeout=timeout, cancel=cancel)
     if result.returncode:
         raise ValueError(result.stderr.decode("utf-8", errors="replace").strip()
                          or "Không đọc hoặc xử lý được tệp.")
     return result.stdout
 
 
-def probe(path, *, timeout=None):
+def probe(path, *, timeout=None, cancel=None):
     if not path.is_file():
         raise ValueError(f"Không tìm thấy tệp {path}")
     output = run(["ffprobe", "-v", "error", "-show_streams", "-show_format",
-                  "-of", "json", str(path)], timeout=timeout)
+                  "-of", "json", str(path)], timeout=timeout, cancel=cancel)
     return json.loads(output)
 
 
