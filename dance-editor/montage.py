@@ -402,17 +402,24 @@ def wave_key_filters(source, color, similarity, blend):
         "[wave_color_pixels][combined_alpha]alphamerge[wave_keyed]",
     ]
 
-def save_keyed_wave(source, destination, color, similarity, blend):
+def save_keyed_wave(source, destination, color=None, similarity=.10, blend=.18, *, tint=None):
     source, destination = source.resolve(), destination.resolve()
     if source == destination:
         raise ValueError("Chọn tên khác cho sóng trong suốt.")
     index = stream(probe(source), source, "video")["index"]
-    filters = [f"[0:{index}]format=rgba[wave_rgba]",
-               *wave_key_filters("[wave_rgba]", color, similarity, blend)]
+    filters = [f"[0:{index}]format=rgba[wave_rgba]"]
+    layer = "[wave_rgba]"
+    if color is not None:
+        filters.extend(wave_key_filters(layer, color, similarity, blend))
+        layer = "[wave_keyed]"
+    if tint is not None:
+        hex_color(tint)
+        filters.append(f"{layer}{tint_wave(tint).removeprefix(',')}[wave_tinted]")
+        layer = "[wave_tinted]"
     with tempfile.TemporaryDirectory(dir=destination.parent) as temporary:
         sample = Path(temporary) / "wave.mov"
         command(["-i", str(source), "-filter_complex_threads", "2", "-filter_complex", ";".join(filters),
-                 "-map", "[wave_keyed]", "-an", "-c:v", "qtrle", "-pix_fmt", "argb", str(sample)])
+                 "-map", layer, "-an", "-c:v", "qtrle", "-pix_fmt", "argb", str(sample)])
         stream(probe(sample), sample, "video")
         sample.replace(destination)
 

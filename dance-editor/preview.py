@@ -56,7 +56,7 @@ def read_preview_frames(video, width, height):
 
 class PreviewWindow(tk.Toplevel):
     def __init__(self, parent, refresh, place_wave, build_text_fields, place_text, build_presets,
-                 choose_wave_color, build_wave_key_controls):
+                 choose_wave_color, build_wave_key_controls, build_wave_tools):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -103,12 +103,11 @@ class PreviewWindow(tk.Toplevel):
         ttk.Button(controls, text="Cập nhật xem thử", command=refresh).pack(side="left", padx=8)
         self.text_button = ttk.Button(controls, text="Sửa chữ", command=self.toggle_text_editor)
         self.text_button.pack(side="left", padx=(0, 6))
-        ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
-        ttk.Button(controls, text="Màu sóng…", command=lambda: choose_wave_color(self)).pack(side="left", padx=6)
         wave_editor = ttk.LabelFrame(content, text="Tách nền sóng", padding=8)
         build_wave_key_controls(wave_editor)
-        ttk.Button(controls, text="Tách nền sóng…", command=lambda: self.toggle_wave_editor(wave_editor)
-                   ).pack(side="left")
+        wave_tools = ttk.LabelFrame(picture, text="Sóng nhạc", padding=6)
+        wave_tools.pack(fill="x", padx=8, pady=(0, 8))
+        build_wave_tools(wave_tools, self.focus_wave, lambda: self.toggle_wave_editor(wave_editor))
         ttk.Label(picture, text="Viền vàng: chữ chính · Viền xanh lá: tên kênh · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
         placement = ttk.Frame(picture)
@@ -124,6 +123,11 @@ class PreviewWindow(tk.Toplevel):
         ttk.Label(picture, textvariable=self.render_status, wraplength=570).pack(anchor="w", padx=8)
         build_presets(picture).pack(fill="x", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
+
+    def focus_wave(self):
+        self.edit_target.set("Sóng nhạc")
+        self.placing = False
+        self.placement_note.configure(text="")
 
     def toggle_wave_editor(self, panel):
         if panel.winfo_manager():
