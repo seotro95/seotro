@@ -1,12 +1,10 @@
 """Xem đoạn dựng thử trong Tk, dùng khung hình do FFmpeg xuất."""
 from pathlib import Path
-import subprocess
-from tempfile import TemporaryDirectory, TemporaryFile
+from tempfile import TemporaryDirectory
 from time import monotonic
 import tkinter as tk
 from tkinter import font as tkfont, ttk
 
-from dance_edit import FFMPEG, HIDDEN_PROCESS
 from montage import render_montage
 
 PREVIEW_FPS = 15
@@ -25,9 +23,10 @@ FONT_FAMILIES = {"Đậm": ("Arial", "bold"), "Thanh lịch": ("Georgia", "norma
 def make_preview(options, text_phase="start"):
     with TemporaryDirectory(prefix="dance-preview-") as directory:
         root = Path(directory)
-        video = root / "preview.mp4"
+        video = root / "preview.rgb"
         info = render_montage(**options, output=video, preview_seconds=6, save_wave=False,
-                              fps=PREVIEW_FPS, fast=True, preview_text_phase=text_phase, threads=2)
+                              fps=PREVIEW_FPS, fast=True, preview_text_phase=text_phase, threads=2,
+                              preview_raw=True)
         frames = read_preview_frames(video, info["width"], info["height"])
         return frames, info, options, text_phase
 
@@ -36,21 +35,13 @@ def read_preview_frames(video, width, height):
     header = f"P6\n{width} {height}\n255\n".encode("ascii")
     length = width * height * 3
     frames = []
-    # Stream RGB frames, avoiding PNG compression and one disk file per preview frame.
-    with TemporaryFile() as errors, subprocess.Popen(
-        FFMPEG + ["-threads", "2", "-i", str(video), "-an", "-pix_fmt", "rgb24",
-                  "-threads", "1", "-f", "rawvideo", "pipe:1"],
-        stdout=subprocess.PIPE, stderr=errors, **HIDDEN_PROCESS,
-    ) as process:
-        while frame := process.stdout.read(length):
+    with video.open("rb") as source:
+        while frame := source.read(length):
             if len(frame) != length:
-                break
+                raise ValueError("Khung hình xem thử bị thiếu dữ liệu.")
             frames.append(header + frame)
-        status = process.wait()
-        if status or not frames or frame:
-            errors.seek(0)
-            raise ValueError(errors.read().decode("utf-8", "replace").strip()
-                             or "Không đọc được hình xem thử.")
+    if not frames:
+        raise ValueError("Không đọc được hình xem thử.")
     return frames
 
 
@@ -65,6 +56,8 @@ class PreviewWindow(tk.Toplevel):
         self.shown_frame = None
         self.bounds = None
         self.drag = None
+        self.wave_outline = None
+        self.wave_handles = {}
         self.place_wave = place_wave
         self.place_text = place_text
         self.text_frames = {}
@@ -342,14 +335,26 @@ class PreviewWindow(tk.Toplevel):
                         round(100*(y+h/2)/self.image.height(), 3), round(size, 2))
 
     def draw_handles(self, bounds):
-        self.canvas.delete("wave_handles")
-        if bounds:
-            x, y, w, h = bounds
-            self.canvas.create_rectangle(x, y, x+w, y+h, outline="#91DCFF", dash=(3, 3),
-                                         tags="wave_handles")
-            for hx, hy in self.handle_points(bounds).values():
-                self.canvas.create_rectangle(hx-4, hy-4, hx+4, hy+4, fill="#A5E7FF",
-                                             outline="#183555", tags="wave_handles")
+        if not bounds:
+            self.canvas.itemconfigure("wave_handles", state="hidden")
+            return
+        x, y, width, height = bounds
+        if self.wave_outline is None:
+            self.wave_outline = self.canvas.create_rectangle(0, 0, 0, 0, outline="#91DCFF",
+                                                             dash=(3, 3), tags="wave_handles")
+        self.canvas.coords(self.wave_outline, x, y, x + width, y + height)
+        self.canvas.itemconfigure(self.wave_outline, state="normal")
+        points = self.handle_points(bounds)
+        for name, handle in self.wave_handles.items():
+            if name not in points:
+                self.canvas.itemconfigure(handle, state="hidden")
+        for name, (hx, hy) in points.items():
+            if name not in self.wave_handles:
+                self.wave_handles[name] = self.canvas.create_rectangle(
+                    0, 0, 0, 0, fill="#A5E7FF", outline="#183555", tags="wave_handles")
+            handle = self.wave_handles[name]
+            self.canvas.coords(handle, hx-4, hy-4, hx+4, hy+4)
+            self.canvas.itemconfigure(handle, state="normal")
 
     def pick_wave_color(self, event, choose_wave_color):
         if self.bounds and self.contains(self.bounds, event, 4):
@@ -468,5 +473,6 @@ class PreviewWindow(tk.Toplevel):
         played = int(elapsed * PREVIEW_FPS)
         next_frame = (self.play_anchor + played) % len(self.frames)
         self.seek.set(next_frame)
+        self.show_frame(next_frame)
         delay = max(1, round(1000 * ((played + 1) / PREVIEW_FPS - elapsed)))
         self.timer = self.after(delay, self.advance)

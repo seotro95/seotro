@@ -1165,7 +1165,7 @@ class MontageApp(ttk.Frame):
         self.wave_height_percent = height_percent
         self.wave_center_x = center_x
         self.wave_center_y = center_y
-        self.refresh_preview()
+        self.schedule_layout_preview()
 
     def place_text_from_preview(self, kind, x, y, size):
         if kind == "title":
@@ -1177,7 +1177,7 @@ class MontageApp(ttk.Frame):
         else:
             self.channel_position = (x, y)
             self.channel_size.set(str(size))
-        self.refresh_preview()
+        self.schedule_layout_preview()
 
     def reset_text_frames(self):
         self.title_position = self.title_alternate_position = self.channel_position = None
@@ -1186,12 +1186,17 @@ class MontageApp(ttk.Frame):
         if self.preview_window and self.preview_window.winfo_exists():
             self.refresh_preview()
 
-    def schedule_preview_update(self, *_):
+    def schedule_layout_preview(self):
+        if self.preview_running:
+            self.preview_pending = True
+        self.schedule_preview_update(delay=120)
+
+    def schedule_preview_update(self, *_, delay=450):
         window = self.preview_window
         if window and window.winfo_exists():
             if self.preview_update_timer:
                 self.after_cancel(self.preview_update_timer)
-            self.preview_update_timer = self.after(650, self.refresh_edited_preview)
+            self.preview_update_timer = self.after(delay, self.refresh_edited_preview)
 
     def refresh_edited_preview(self):
         self.preview_update_timer = None

@@ -1,6 +1,7 @@
 """Ghép video đã bỏ âm gốc, nhạc, sóng âm và chữ."""
 import argparse
 from contextlib import nullcontext
+from fractions import Fraction
 import json
 import math
 from pathlib import Path
@@ -216,6 +217,7 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         return arguments, filters, sequence, len(planned), sum(item[2] for item in planned) / fps
 
     names = []
+    prepared_frames = 0
     for i, (video, index, frames, _) in enumerate(planned, 1):
         incoming = overlaps[i - 2] if i > 1 else 0
         outgoing = overlaps[i - 1]
@@ -251,9 +253,11 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         if not clip_duration:
             raise ValueError(f"Video phải dài hơn một giây: {video.name}")
         names.append(segment.name)
+        frames_reported = stream(info, segment, "video").get("nb_frames")
+        prepared_frames += int(frames_reported) if str(frames_reported).isdigit() else frames - incoming
     (root / "video-list.txt").write_text("".join(f"file '{name}'\n" for name in names),
                                          encoding="utf-8")
-    sequence_length = (sum(item[2] for item in planned) - sum(overlaps)) / fps
+    sequence_length = prepared_frames / fps
     return (["-stream_loop", "-1", "-f", "concat", "-safe", "1", "-threads", str(threads),
              "-i", "video-list.txt"], [], "[0:v]", 1, sequence_length)
 
@@ -425,6 +429,47 @@ def save_keyed_wave(source, destination, color=None, similarity=.10, blend=.05, 
         stream(probe(sample), sample, "video")
         sample.replace(destination)
 
+def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, resolution,
+                            threads, audio_format, progress, cancel):
+    progress("Đang dựng một vòng hình để dùng lại…")
+    frame_count = round(cycle * fps)
+    cycle_graph = [*graph[:-1], f"{graph[-1]};{picture}settb=1/{fps},setpts=N[cycle]"]
+    encode_progress(inputs + cycle_graph + [
+        "-map", "[cycle]", "-an", "-frames:v", str(frame_count), "-r", str(fps),
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-bf", "0", "-threads", str(threads),
+        "-pix_fmt", "yuv420p", "cycle.mp4",
+    ], root, cycle, resolution, lambda _: None, cancel)
+    video = stream(probe(root / "cycle.mp4", cancel=cancel), root / "cycle.mp4", "video")
+    try:
+        duration = int(video["duration_ts"]) * Fraction(video["time_base"])
+        if duration != Fraction(frame_count, fps) or int(video["nb_frames"]) != frame_count:
+            return False
+    except (KeyError, TypeError, ValueError):
+        return False
+    encode_progress([
+        "-stream_loop", "-1", "-i", "cycle.mp4",
+        "-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm",
+        "-map", "0:v:0", "-map", "1:a:0", "-t", f"{length:.9f}",
+        "-c:v", "copy", *audio_format,
+        "-movflags", "+faststart", "-f", "mp4", "result.mp4",
+    ], root, length, resolution, progress, cancel)
+    return True
+
+def repeated_picture_duration(sequence_length, length, fps, wave_visible, original_wave_info):
+    frames = round(sequence_length * fps)
+    if wave_visible:
+        if original_wave_info is None:
+            return None
+        try:
+            wave_frames = Fraction(original_wave_info["format"]["duration"]) * fps
+        except (KeyError, TypeError, ValueError):
+            return None
+        if wave_frames <= 0 or wave_frames.denominator > 2:
+            return None
+        frames = math.lcm(frames, wave_frames.numerator)
+    seconds = frames / fps
+    return seconds if seconds and seconds <= 90 and length >= 4 * seconds else None
+
 
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
                    wave=DEFAULT_WAVE_MODE, wave_color="#26CEFF", custom_wave=None, save_wave=True,
@@ -436,7 +481,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    title_alternate_position=None, preview_text_phase=None, progress=lambda _: None,
                    cancel=None, transition=NO_TRANSITION, original_audio=False,
                    wave_key=False, wave_key_color="#000000", wave_key_similarity=.10,
-                   wave_key_blend=.05, wave_sharpen=True):
+                   wave_key_blend=.05, wave_sharpen=True, preview_raw=False):
     if cancel is not None:
         cancel.check()
     if transition not in TRANSITIONS:
@@ -478,7 +523,9 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         if not logo.is_file() or logo_position not in LOGO_POSITIONS or not 3 <= logo_size <= 40:
             raise ValueError("Kiểm tra tệp logo, vị trí và kích thước từ 3% đến 40%.")
     output = output.resolve()
-    if output.suffix.lower() != ".mp4" or not output.parent.is_dir():
+    if preview_raw and not preview_seconds:
+        raise ValueError("Khung hình RGB chỉ dùng cho bản xem thử.")
+    if output.suffix.lower() != (".rgb" if preview_raw else ".mp4") or not output.parent.is_dir():
         raise ValueError("Chọn thư mục có sẵn và tên tệp .mp4.")
     wave_file = output.with_name(output.stem + "-song-nhac.mov")
     sources = {path.resolve() for path in [*videos, *tracks, custom_wave, font, logo] if path}
@@ -490,9 +537,11 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         width, height = height, width
     wave_bounds = None
     wave_visible = False
-    wave_export = wave_enabled and save_wave
+    wave_info = None
+    wave_export = wave_enabled and save_wave and not preview_raw
     if wave_enabled:
-        selected = stream(probe(custom_wave, cancel=cancel), custom_wave, "video") if custom_wave else None
+        wave_info = probe(custom_wave, cancel=cancel) if custom_wave else None
+        selected = stream(wave_info, custom_wave, "video") if wave_info else None
         native_size = (selected["width"], selected["height"]) if original else None
         height_ratio = .27 if original else .17 if custom_wave else style_preset.height
         wave_bounds = wave_rectangle(width, height, height_ratio, native_size,
@@ -602,30 +651,46 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                     f"borderw={border}:bordercolor=0x1E215C:x='{x}':y='{y}'{label}"
                 )
                 picture = label
-        if preview_seconds:
-            encoder = ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "26"]
-        else:
-            encoder = encoder_options(fast, width, height, fps, progress, cancel)
         graph = ["-filter_complex_threads", str(min(2, threads)), "-filter_complex", ";".join(filters)]
         output_args = ["-map", picture, "-map", audio, "-t", f"{length:.9f}"]
+        audio_format = ["-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k"]
         format_args = ["-threads", str(threads), "-pix_fmt", "yuv420p", "-tag:v", "avc1",
-                       "-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k",
-                       "-movflags", "+faststart", "-f", "mp4", "result.mp4"]
+                       *audio_format, "-movflags", "+faststart", "-f", "mp4", "result.mp4"]
         sidecar = (["-map", "[saved]" if wave_visible else "[wave]", "-t", f"{length:.9f}", "-c:v", "qtrle",
                     "-pix_fmt", "argb", "waves.mov"] if wave_export else [])
         metadata = ["-loglevel", "repeat+info", "-nostats"] if preview_seconds and titles else []
-        try:
-            log = encode_progress(metadata + inputs + graph + output_args + encoder + format_args + sidecar,
-                                  root, length, resolution, progress, cancel)
-        except ValueError:
-            if encoder[1] == "libx264":
-                raise
-            progress("GPU không hoàn tất xuất. Đang thử lại bằng CPU…")
-            log = encode_progress(metadata + inputs + graph + output_args + ["-c:v", "libx264", "-preset",
-                                  "ultrafast", "-crf", "24"] + format_args + sidecar,
-                                  root, length, resolution, progress, cancel)
-        progress("Đang kiểm tra khả năng phát MP4 · 99%")
         result = root / "result.mp4"
+        log = b""
+        cycle = None
+        if (fast and not preview_seconds and not (wave_export or original_audio)
+                and not (text.strip() and move_minutes)):
+            cycle = repeated_picture_duration(sequence_length, length, fps, wave_visible,
+                                              wave_info if original else None)
+        if preview_raw:
+            if audio.startswith("["):
+                filters.append(f"{audio}atrim=duration={length:.9f},anullsink")
+                graph[-1] = ";".join(filters)
+            result = root / "preview.rgb"
+            log = encode_progress(metadata + inputs + graph +
+                                  ["-map", picture, "-t", f"{length:.9f}", "-an",
+                                   "-c:v", "rawvideo", "-threads", "1", "-pix_fmt", "rgb24",
+                                   "-f", "rawvideo", result.name],
+                                  root, length, resolution, progress, cancel)
+        elif not (cycle and export_repeated_picture(inputs, graph, picture, cycle, length, fps, root,
+                                                    resolution, threads, audio_format, progress, cancel)):
+            encoder = (["-c:v", "libx264", "-preset", "ultrafast", "-crf", "26"] if preview_seconds else
+                       encoder_options(fast, width, height, fps, progress, cancel))
+            try:
+                log = encode_progress(metadata + inputs + graph + output_args + encoder + format_args + sidecar,
+                                      root, length, resolution, progress, cancel)
+            except ValueError:
+                if encoder[1] == "libx264":
+                    raise
+                progress("GPU không hoàn tất xuất. Đang thử lại bằng CPU…")
+                log = encode_progress(metadata + inputs + graph + output_args + ["-c:v", "libx264", "-preset",
+                                      "ultrafast", "-crf", "24"] + format_args + sidecar,
+                                      root, length, resolution, progress, cancel)
+        progress("Đang kiểm tra khả năng phát MP4 · 99%")
         if not preview_seconds:
             verify_mp4(result, threads, cancel)
         with cancel.lock if cancel is not None else nullcontext():

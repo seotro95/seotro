@@ -25,6 +25,8 @@ Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nh�
 5. Nhập chữ chính và tùy chọn tên kênh cố định ở góc trên phải. Chữ chính bắt đầu giữa màn hình, phía trên sóng. Mỗi 1 phút, chữ chuyển lên góc trên trái hoặc quay về vị trí gần sóng. Đổi **Đổi vị trí mỗi (phút)** hoặc nhập 0 để cố định chữ ở vị trí gần sóng. **Màu tên bài / chữ chính** và **Màu tên kênh góc phải** chỉnh độc lập. Có thể chọn kiểu chữ và phông `.ttf` hay `.otf`.
 6. Chọn 16:9 hoặc 9:16, độ phân giải 720p, 1080p, 2K hoặc 4K, rồi bấm **Tự động edit và xuất MP4**. **Xuất nhanh** thử NVENC, Quick Sync hoặc AMF khi tìm thấy bộ mã hóa dùng được. Máy không dùng được GPU sẽ chọn x264 ultrafast. Để giảm thời gian và dung lượng tạm, có thể chọn 720p, 15 fps và tắt lưu lớp sóng riêng. 15 fps làm chuyển động kém mượt hơn 24 fps. Thời gian xuất còn phụ thuộc phần cứng và nguồn, đặc biệt ở 2K và 4K. Khi cần, chế độ nhanh ghép trực tiếp tối đa bốn clip có đủ hình cho bản xuất để bỏ bước mã hóa trung gian. Với video phải lặp, ứng dụng vẫn chuẩn bị từng clip để giữ đúng điểm cắt và thứ tự. Phần trăm hiện theo thời lượng MP4 đã mã hóa; tool báo 100% sau khi kiểm tra và lưu tệp thành công.
 
+Với bản xuất lặp nhiều lần, **Xuất nhanh** có thể dựng một vòng hình rồi ghép lặp vòng đó với toàn bộ nhạc. Điều kiện là tắt tiếng gốc và tắt lưu lớp sóng riêng, chữ chính đứng yên, còn sóng được tắt hoặc dùng mẫu đi kèm có chu kỳ khớp với vòng hình. Các bố cục còn lại dùng đường xuất thông thường.
+
 ## Mẫu sóng, logo và xem thử
 
 - Trong mục **Sóng nhạc** ngay dưới hình xem thử, bấm **Nhập sóng…** để chọn tệp MOV, WebM, MP4 hoặc MKV. Kéo khung để đổi vị trí hoặc dùng **Phóng to** và **Thu nhỏ** để đổi kích thước theo tỷ lệ. **Xóa sóng** chỉ gỡ sóng khỏi video hiện tại. Trong **Tách nền…**, dùng **Tăng nét sóng** để làm rõ phần viền còn mờ sau khi bỏ nền.
@@ -48,7 +50,7 @@ Lần sau, chọn mẫu trong **Mẫu đã lưu**, rồi thêm video và nhạc 
 - Bấm **Thêm vào hàng chờ…** ở màn hình chính và chọn tên MP4. Nếu đang xuất, dự án mới sẽ chờ và tự xuất tiếp. Khi dùng **1 luồng**, các mục chạy lần lượt theo thứ tự thêm.
 - Bấm **Dừng xuất** để dừng tác vụ xuất đang chạy và tạm ngưng hàng chờ. Các mục chưa chạy vẫn còn trong hàng đợi. Để chạy lại, mở **Hàng đợi · 10 video** và bấm **Chạy hàng đợi**. Mục đã dừng trong hàng đợi sẽ xuất lại từ đầu.
 - Mở **Hàng đợi · 10 video**. Thiết lập từng dự án ở cửa sổ chính rồi bấm **Thêm dự án hiện tại** và chọn tên MP4 riêng. Bấm **Chạy hàng đợi** một lần. Mặc định là **1 luồng**, các video xuất lần lượt. Chọn từ **2 đến 10 luồng** để xuất đồng thời. Các dự án giữ nguyên video, nhạc, sóng, chữ, logo và thiết lập xuất tại thời điểm thêm. Dự án đã xuất thành công được bỏ qua khi chạy lại hàng đợi.
-- Mỗi luồng xử lý một video riêng. Các luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Mức 1 giờ trong 2 phút chưa được xác nhận. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
+- Mỗi luồng xử lý một video riêng. Các luồng chia sẻ CPU, GPU và tốc độ ổ đĩa, nên thời gian của từng video phụ thuộc vào phần cứng và khối lượng hiệu ứng. Nếu ưu tiên hoàn tất một video sớm, chọn 1 luồng, bật **Xuất nhanh**, và chọn độ phân giải, số khung hình phù hợp.
 
 ### Xem video đã xuất
 
