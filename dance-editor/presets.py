@@ -10,7 +10,8 @@ from montage import NO_TRANSITION
 
 ASSET_KEYS = ("custom_wave", "font", "logo")
 WAVE_KEY_DEFAULTS = {
-    "wave_key": False, "wave_key_color": "#000000", "wave_key_similarity": .10, "wave_key_blend": .18,
+    "wave_key": False, "wave_key_color": "#000000", "wave_key_similarity": .10, "wave_key_blend": .05,
+    "wave_sharpen": True,
 }
 OPTIONAL_LAYOUT = {"transition": NO_TRANSITION, "original_audio": False, **WAVE_KEY_DEFAULTS}
 LAYOUT_KEYS = (

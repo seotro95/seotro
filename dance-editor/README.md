@@ -27,7 +27,8 @@ Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nh�
 
 ## Mẫu sóng, logo và xem thử
 
-- Trong mục **Sóng nhạc** ngay dưới hình xem thử, bấm **Nhập sóng…** để chọn tệp MOV, WebM, MP4 hoặc MKV. Kéo khung trên hình để chỉnh vị trí và kích thước. Dùng **Màu sóng…** để đổi màu hoặc **Tách nền…** để chọn màu nền cần bỏ, chỉnh ngưỡng và độ mềm viền. Bấm **Lưu sóng…** để lưu tệp MOV có alpha với màu và nền đã chỉnh. Khi lưu trong thư mục mặc định, tệp xuất hiện ở **Sóng đã lưu** ngay tại đây. Dùng **Lưu mẫu** bên dưới để lưu cả vị trí và kích thước.
+- Trong mục **Sóng nhạc** ngay dưới hình xem thử, bấm **Nhập sóng…** để chọn tệp MOV, WebM, MP4 hoặc MKV. Kéo khung để đổi vị trí hoặc dùng **Phóng to** và **Thu nhỏ** để đổi kích thước theo tỷ lệ. **Xóa sóng** chỉ gỡ sóng khỏi video hiện tại. Trong **Tách nền…**, dùng **Tăng nét sóng** để làm rõ phần viền còn mờ sau khi bỏ nền.
+- Nhập **Tên sóng** rồi bấm **Lưu sóng** để lưu tệp MOV có alpha với màu và nền đã chỉnh. Tệp hiện ngay trong **Sóng đã lưu**. Dùng **Lưu ở…** để chọn thư mục khác hoặc **Lưu mẫu** để lưu cả vị trí và kích thước trong bố cục.
 
 - Chọn **Chuyển cảnh** ở khu vực xuất video. Có 10 hiệu ứng gồm Hòa tan, Qua nền đen, Qua nền trắng, Quét sang trái, Quét sang phải, Quét lên trên, Trượt sang trái, Mở vòng tròn, Tỏa theo vòng và Vỡ điểm ảnh. Chọn **Cắt thẳng** để ghép như cũ. Chuyển cảnh áp dụng giữa các clip liên tiếp trong danh sách và kéo dài tối đa khoảng nửa giây, tùy độ dài clip. Khi lặp danh sách, từ clip cuối về clip đầu dùng cắt thẳng. Lựa chọn được áp dụng trong bản xem thử, bản xuất và mẫu bố cục đã lưu.
 - Bấm **Màu sóng…** ngay trong bản xem thử hoặc nhấp chuột phải lên vùng sóng. Kéo các tay nắm ở cạnh hoặc góc để đổi kích thước và kéo trong khung để đổi vị trí. Khung sóng có thể vượt mọi mép video. Khi sóng nằm hẳn bên ngoài, dùng tay nắm ở mép để kéo vào hoặc bấm **Khôi phục khung sóng**.

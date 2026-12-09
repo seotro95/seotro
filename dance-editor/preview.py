@@ -107,7 +107,8 @@ class PreviewWindow(tk.Toplevel):
         build_wave_key_controls(wave_editor)
         wave_tools = ttk.LabelFrame(picture, text="Sóng nhạc", padding=6)
         wave_tools.pack(fill="x", padx=8, pady=(0, 8))
-        build_wave_tools(wave_tools, self.focus_wave, lambda: self.toggle_wave_editor(wave_editor))
+        build_wave_tools(wave_tools, self.focus_wave, lambda: self.toggle_wave_editor(wave_editor),
+                         self.zoom_wave)
         ttk.Label(picture, text="Viền vàng: chữ chính · Viền xanh lá: tên kênh · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
         placement = ttk.Frame(picture)
@@ -421,15 +422,31 @@ class PreviewWindow(tk.Toplevel):
             return
         moved = self.drag_resize(event)
         self.drag = None
-        if moved and moved != self.bounds:
-            self.bounds = moved
-            x, y, width, height = moved
-            frame_width, frame_height = self.image.width(), self.image.height()
-            self.place_wave(
-                round(100 * width / frame_width, 3), round(100 * height / frame_height, 3),
-                round(100 * (x + width / 2) / frame_width, 3),
-                round(100 * (y + height / 2) / frame_height, 3),
-            )
+        if moved:
+            self.apply_wave_bounds(moved)
+
+    def zoom_wave(self, factor):
+        if not self.bounds:
+            return
+        self.pause()
+        self.focus_wave()
+        x, y, width, height = self.bounds
+        scale = max(factor, 2 / min(width, height))
+        new_width, new_height = width * scale, height * scale
+        self.apply_wave_bounds((x + (width-new_width)/2, y + (height-new_height)/2, new_width, new_height))
+
+    def apply_wave_bounds(self, bounds):
+        if bounds == self.bounds:
+            return
+        self.bounds = bounds
+        self.draw_handles(bounds)
+        x, y, width, height = bounds
+        frame_width, frame_height = self.image.width(), self.image.height()
+        self.place_wave(
+            round(100 * width / frame_width, 3), round(100 * height / frame_height, 3),
+            round(100 * (x + width / 2) / frame_width, 3),
+            round(100 * (y + height / 2) / frame_height, 3),
+        )
 
     def pause(self):
         if self.timer:

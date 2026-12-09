@@ -373,7 +373,7 @@ def wave_rectangle(width, height, height_ratio, native_size, width_percent, heig
     return round(left), round(top), wave_width, wave_height
 
 
-def overlay_wave(filters, picture, layer, bounds, width, height):
+def overlay_wave(filters, picture, layer, bounds, width, height, sharp=False):
     x, y, wave_width, wave_height = bounds
     left, top = max(0, x), max(0, y)
     right, bottom = min(width, x + wave_width), min(height, y + wave_height)
@@ -389,20 +389,22 @@ def overlay_wave(filters, picture, layer, bounds, width, height):
         layer = "[wave_crop]"
         x, y = left, top
         wave_width, wave_height = right - left, bottom - top
-    filters += [f"{layer}scale={wave_width}:{wave_height}:flags=fast_bilinear[w]",
+    scaling = "lanczos" if sharp else "fast_bilinear"
+    filters += [f"{layer}scale={wave_width}:{wave_height}:flags={scaling}[w]",
                 f"{picture}[w]overlay={x}:{y}[with_wave]"]
     return "[with_wave]"
 
-def wave_key_filters(source, color, similarity, blend):
+def wave_key_filters(source, color, similarity, blend, sharpen=False):
+    alpha = "alphaextract,lut=y='255*pow(val/255,0.55)'" if sharpen else "alphaextract"
     return [
         f"{source}split=3[wave_color_pixels][wave_alpha][wave_key]",
         "[wave_alpha]alphaextract[old_alpha]",
-        f"[wave_key]colorkey={hex_color(color)}:{similarity}:{blend},alphaextract[new_alpha]",
+        f"[wave_key]colorkey={hex_color(color)}:{similarity}:{blend},{alpha}[new_alpha]",
         "[old_alpha][new_alpha]blend=all_mode=multiply:shortest=1[combined_alpha]",
         "[wave_color_pixels][combined_alpha]alphamerge[wave_keyed]",
     ]
 
-def save_keyed_wave(source, destination, color=None, similarity=.10, blend=.18, *, tint=None):
+def save_keyed_wave(source, destination, color=None, similarity=.10, blend=.05, *, tint=None, sharpen=False):
     source, destination = source.resolve(), destination.resolve()
     if source == destination:
         raise ValueError("Chọn tên khác cho sóng trong suốt.")
@@ -410,7 +412,7 @@ def save_keyed_wave(source, destination, color=None, similarity=.10, blend=.18, 
     filters = [f"[0:{index}]format=rgba[wave_rgba]"]
     layer = "[wave_rgba]"
     if color is not None:
-        filters.extend(wave_key_filters(layer, color, similarity, blend))
+        filters.extend(wave_key_filters(layer, color, similarity, blend, sharpen))
         layer = "[wave_keyed]"
     if tint is not None:
         hex_color(tint)
@@ -434,7 +436,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    title_alternate_position=None, preview_text_phase=None, progress=lambda _: None,
                    cancel=None, transition=NO_TRANSITION, original_audio=False,
                    wave_key=False, wave_key_color="#000000", wave_key_similarity=.10,
-                   wave_key_blend=.18):
+                   wave_key_blend=.05, wave_sharpen=True):
     if cancel is not None:
         cancel.check()
     if transition not in TRANSITIONS:
@@ -535,14 +537,14 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 if original:
                     shape = "null"
                 else:
-                    shape = ("scale=640:144:force_original_aspect_ratio=decrease,"
+                    shape = ("scale=640:144:force_original_aspect_ratio=decrease:flags=lanczos,"
                              "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
                 source = f"[{next_input}:{index}]"
                 next_input += 1
                 if wave_key and not original:
                     filters.append(f"{source}fps={fps},format=rgba[wave_rgba]")
                     filters.extend(wave_key_filters("[wave_rgba]", wave_key_color,
-                                                   wave_key_similarity, wave_key_blend))
+                                                   wave_key_similarity, wave_key_blend, wave_sharpen))
                     source = "[wave_keyed]"
                 else:
                     shape = f"fps={fps},format=rgba,{shape}"
@@ -559,7 +561,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 filters.append("[wave]split[visible][saved]")
                 layer = "[visible]"
             if wave_visible:
-                picture = overlay_wave(filters, picture, layer, wave_bounds, width, height)
+                picture = overlay_wave(filters, picture, layer, wave_bounds, width, height, sharp=wave_input)
         if logo:
             logo_index = next_input
             inputs += ["-i", str(logo)]
