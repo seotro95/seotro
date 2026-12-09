@@ -56,7 +56,7 @@ def read_preview_frames(video, width, height):
 
 class PreviewWindow(tk.Toplevel):
     def __init__(self, parent, refresh, place_wave, build_text_fields, place_text, build_presets,
-                 choose_wave_color):
+                 choose_wave_color, build_wave_key_controls):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -105,6 +105,10 @@ class PreviewWindow(tk.Toplevel):
         self.text_button.pack(side="left", padx=(0, 6))
         ttk.Button(controls, text="Khôi phục khung sóng", command=lambda: place_wave(0, 0)).pack(side="left")
         ttk.Button(controls, text="Màu sóng…", command=lambda: choose_wave_color(self)).pack(side="left", padx=6)
+        wave_editor = ttk.LabelFrame(content, text="Tách nền sóng", padding=8)
+        build_wave_key_controls(wave_editor)
+        ttk.Button(controls, text="Tách nền sóng…", command=lambda: self.toggle_wave_editor(wave_editor)
+                   ).pack(side="left")
         ttk.Label(picture, text="Viền vàng: chữ chính · Viền xanh lá: tên kênh · Kéo tay nắm để đổi cỡ").pack(
             anchor="w", padx=8, pady=(0, 8))
         placement = ttk.Frame(picture)
@@ -120,6 +124,13 @@ class PreviewWindow(tk.Toplevel):
         ttk.Label(picture, textvariable=self.render_status, wraplength=570).pack(anchor="w", padx=8)
         build_presets(picture).pack(fill="x", padx=8, pady=(0, 8))
         self.protocol("WM_DELETE_WINDOW", self.close)
+
+    def toggle_wave_editor(self, panel):
+        if panel.winfo_manager():
+            panel.pack_forget()
+        else:
+            self.pause()
+            panel.pack(side="right", fill="y", anchor="n", padx=(0, 8), pady=8)
 
     def text_phase(self):
         return self.requested_phase

@@ -142,15 +142,21 @@ def transition_filters(effect, normalize, fps, index, frames, incoming, outgoing
         f"offset={(frames-incoming-outgoing)/fps:.9f},format=yuv420p[sequence]"
     )
 
+def segment_audio(index, source, start, end):
+    if source is None:
+        chain = f"anullsrc=r={RATE}:cl=stereo"
+    else:
+        chain = (f"[{index}:{source}]aresample={RATE}:async=1:first_pts=0,"
+                 f"aformat=channel_layouts=stereo,apad=whole_len={end}")
+    return f"{chain},atrim=start_sample={start}:end_sample={end},asetpts=N/SR/TB"
+
 
 def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast,
-                   cancel=None, transition=None):
+                   cancel=None, transition=None, original_audio=False):
     normalize = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
                  f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p")
-    budget = math.floor(length * fps)
-    if budget < len(videos):
-        raise ValueError("Nhạc quá ngắn để hiển thị tất cả video.")
     inputs = []
+    audio_streams = []
     for video in videos:
         info = probe(video, cancel=cancel)
         selected = stream(info, video, "video")
@@ -162,7 +168,13 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         if frames < 1:
             raise ValueError(f"Video phải còn ít nhất một khung hình sau khi cắt: {video.name}")
         inputs.append((video, selected["index"], frames, precise))
+        if original_audio:
+            audio_streams.append(next((item["index"] for item in info["streams"]
+                                       if item["codec_type"] == "audio"), None))
     source_frames = sum(frames for _, _, frames, _ in inputs)
+    budget = source_frames if length is None else math.floor(length * fps)
+    if budget < len(videos):
+        raise ValueError("Thời lượng quá ngắn để hiển thị tất cả video.")
     # Reserve a frame for each clip, then split any remaining time proportionally.
     target_extra = max(0, min(budget, source_frames) - len(inputs))
     source_extra = max(1, source_frames - len(inputs))
@@ -188,7 +200,8 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
             extra -= additional
 
     # Read a small, sufficiently long group directly to avoid temporary encodes.
-    if not any(overlaps) and fast and len(planned) <= 4 and all(precise for _, _, _, precise in planned):
+    if (not original_audio and not any(overlaps) and fast and len(planned) <= 4
+            and all(precise for _, _, _, precise in planned)):
         progress("Đang cắt và ghép trực tiếp, bỏ bước mã hóa trung gian…")
         arguments, filters, streams = [], [], []
         decode_threads = max(1, threads // len(planned))
@@ -200,27 +213,37 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         if len(streams) > 1:
             filters.append("".join(streams) + f"concat=n={len(streams)}:v=1:a=0[sequence]")
         sequence = "[sequence]" if len(streams) > 1 else streams[0]
-        return arguments, filters, sequence, len(planned)
+        return arguments, filters, sequence, len(planned), sum(item[2] for item in planned) / fps
 
     names = []
     for i, (video, index, frames, _) in enumerate(planned, 1):
         incoming = overlaps[i - 2] if i > 1 else 0
         outgoing = overlaps[i - 1]
         progress(f"Đang {'tạo chuyển cảnh' if outgoing else 'cắt giây đầu'} video {i}/{len(videos)}…")
-        segment = root / f"clip-{i:04d}.mp4"
+        segment = root / f"clip-{i:04d}.{'mkv' if original_audio else 'mp4'}"
         args = ["-ss", "1", "-threads", str(threads), "-i", str(video)]
-        if outgoing or incoming:
+        if outgoing or incoming or original_audio:
             next_index = None
             if outgoing:
                 next_video, next_index, _, _ = planned[i]
                 args += ["-ss", "1", "-threads", "1", "-i", str(next_video)]
             graph = transition_filters(transition, normalize, fps, index, frames,
                                        incoming, outgoing, next_index)
+            if original_audio:
+                samples = RATE // fps
+                left = segment_audio(0, audio_streams[i - 1], incoming*samples, frames*samples)
+                if outgoing:
+                    right = segment_audio(1, audio_streams[i], 0, outgoing*samples)
+                    graph += (f";{left}[a1];{right}[a2];[a1][a2]acrossfade=ns={outgoing*samples}[original]")
+                else:
+                    graph += f";{left}[original]"
             args += ["-filter_complex_threads", str(min(2, threads)),
                      "-filter_complex", graph, "-map", "[sequence]"]
         else:
             args += ["-map", f"0:{index}", "-filter_threads", str(min(2, threads)), "-vf", normalize]
-        command([*args, "-an", "-frames:v", str(frames - incoming),
+        audio_args = (["-map", "[original]", "-c:a", "pcm_s16le", "-t", f"{(frames-incoming)/fps:.9f}"]
+                      if original_audio else ["-an", "-frames:v", str(frames - incoming)])
+        command([*args, *audio_args,
                  "-c:v", "libx264", "-threads", str(threads), "-preset", "ultrafast", "-crf", "17",
                  "-pix_fmt", "yuv420p", str(segment)], cancel=cancel)
         info = probe(segment, cancel=cancel)
@@ -230,8 +253,9 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         names.append(segment.name)
     (root / "video-list.txt").write_text("".join(f"file '{name}'\n" for name in names),
                                          encoding="utf-8")
+    sequence_length = (sum(item[2] for item in planned) - sum(overlaps)) / fps
     return (["-stream_loop", "-1", "-f", "concat", "-safe", "1", "-threads", str(threads),
-             "-i", "video-list.txt"], [], "[0:v]", 1)
+             "-i", "video-list.txt"], [], "[0:v]", 1, sequence_length)
 
 
 def save_wave_sample(source, destination, *, start=2, length=8, crop=(22, 56, 58, 23)):
@@ -369,6 +393,29 @@ def overlay_wave(filters, picture, layer, bounds, width, height):
                 f"{picture}[w]overlay={x}:{y}[with_wave]"]
     return "[with_wave]"
 
+def wave_key_filters(source, color, similarity, blend):
+    return [
+        f"{source}split=3[wave_color_pixels][wave_alpha][wave_key]",
+        "[wave_alpha]alphaextract[old_alpha]",
+        f"[wave_key]colorkey={hex_color(color)}:{similarity}:{blend},alphaextract[new_alpha]",
+        "[old_alpha][new_alpha]blend=all_mode=multiply:shortest=1[combined_alpha]",
+        "[wave_color_pixels][combined_alpha]alphamerge[wave_keyed]",
+    ]
+
+def save_keyed_wave(source, destination, color, similarity, blend):
+    source, destination = source.resolve(), destination.resolve()
+    if source == destination:
+        raise ValueError("Chọn tên khác cho sóng trong suốt.")
+    index = stream(probe(source), source, "video")["index"]
+    filters = [f"[0:{index}]format=rgba[wave_rgba]",
+               *wave_key_filters("[wave_rgba]", color, similarity, blend)]
+    with tempfile.TemporaryDirectory(dir=destination.parent) as temporary:
+        sample = Path(temporary) / "wave.mov"
+        command(["-i", str(source), "-filter_complex_threads", "2", "-filter_complex", ";".join(filters),
+                 "-map", "[wave_keyed]", "-an", "-c:v", "qtrle", "-pix_fmt", "argb", str(sample)])
+        stream(probe(sample), sample, "video")
+        sample.replace(destination)
+
 
 def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False,
                    wave=DEFAULT_WAVE_MODE, wave_color="#26CEFF", custom_wave=None, save_wave=True,
@@ -378,7 +425,9 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    wave_width_percent=0, wave_height_percent=0, wave_center_x=None, wave_center_y=None,
                    title_position=None, channel_position=None, title_size=5.5, channel_size=3.4,
                    title_alternate_position=None, preview_text_phase=None, progress=lambda _: None,
-                   cancel=None, transition=NO_TRANSITION):
+                   cancel=None, transition=NO_TRANSITION, original_audio=False,
+                   wave_key=False, wave_key_color="#000000", wave_key_similarity=.10,
+                   wave_key_blend=.18):
     if cancel is not None:
         cancel.check()
     if transition not in TRANSITIONS:
@@ -398,8 +447,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         raise ValueError("Chọn tốc độ khung hình 15 hoặc 24 fps.")
     if not math.isfinite(move_minutes) or not 0 <= move_minutes <= 600:
         raise ValueError("Số phút đổi vị trí chữ phải từ 0 đến 600.")
-    if not videos or (not tracks and preview_seconds is None):
-        raise ValueError("Hãy thêm ít nhất một video và một bài hát.")
+    if not videos or (not tracks and preview_seconds is None and not original_audio):
+        raise ValueError("Hãy thêm video và bài hát, hoặc bật âm thanh video gốc.")
+    if wave_key and custom_wave:
+        hex_color(wave_key_color)
+        if not .01 <= wave_key_similarity <= 1 or not 0 <= wave_key_blend <= 1:
+            raise ValueError("Ngưỡng tách nền từ 1–100%, độ mềm viền từ 0–100%.")
     for executable in ("ffmpeg", "ffprobe"):
         if not shutil.which(executable):
             raise ValueError(f"Cần cài {executable} và thêm vào PATH.")
@@ -442,21 +495,27 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".dance-") as temp:
         root = Path(temp)
         music = root / "music.pcm"
-        if tracks:
-            length = join_music(tracks, music, progress, preview_seconds, cancel)
-        else:
-            length = preview_seconds
+        length = join_music(tracks, music, progress, preview_seconds, cancel) if tracks else preview_seconds
+        if not tracks and not original_audio:
             command(["-f", "lavfi", "-i", f"anullsrc=r={RATE}:cl=stereo",
                      "-t", str(length), "-f", "s16le", str(music)], cancel=cancel)
-        if length < 1 / fps:
+        if length is not None and length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
-        inputs, filters, sequence, audio_index = prepare_videos(
+        inputs, filters, sequence, next_input, sequence_length = prepare_videos(
             videos, root, width, height, length, fps, threads, progress, fast, cancel,
-            TRANSITIONS[transition])
-        inputs += ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
+            TRANSITIONS[transition], original_audio)
+        if not tracks and original_audio:
+            length = min(length, sequence_length) if length is not None else sequence_length
+        audio = "0:a:0" if original_audio else f"{next_input}:a:0"
+        if tracks or not original_audio:
+            inputs += ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"]
+            if original_audio:
+                filters.append(f"[{next_input}:a:0][0:a:0]amix=inputs=2:duration=first:"
+                               "weights='1 0.65':normalize=1[mixed]")
+                audio = "[mixed]"
+            next_input += 1
         filters.append(f"{sequence}trim=end_frame={math.floor(length * fps)},setpts=N/({fps}*TB)[base]")
         picture = "[base]"
-        audio = f"{audio_index}:a:0"
         if wave_visible or wave_export:
             progress("Đang ghép lớp sóng nhạc…")
             if wave_input:
@@ -471,7 +530,16 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 else:
                     shape = ("scale=640:144:force_original_aspect_ratio=decrease,"
                              "pad=640:144:(ow-iw)/2:(oh-ih)/2:color=black@0")
-                filters.append(f"[{audio_index + 1}:{index}]fps={fps},format=rgba,{shape}{tint}[wave]")
+                source = f"[{next_input}:{index}]"
+                next_input += 1
+                if wave_key and not original:
+                    filters.append(f"{source}fps={fps},format=rgba[wave_rgba]")
+                    filters.extend(wave_key_filters("[wave_rgba]", wave_key_color,
+                                                   wave_key_similarity, wave_key_blend))
+                    source = "[wave_keyed]"
+                else:
+                    shape = f"fps={fps},format=rgba,{shape}"
+                filters.append(f"{source}{shape}{tint}[wave]")
             else:
                 if tint_custom:
                     hex_color(wave_color)
@@ -486,7 +554,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             if wave_visible:
                 picture = overlay_wave(filters, picture, layer, wave_bounds, width, height)
         if logo:
-            logo_index = audio_index + 1 + wave_input
+            logo_index = next_input
             inputs += ["-i", str(logo)]
             box = max(2, round(min(width, height) * logo_size / 200) * 2)
             x, y = LOGO_POSITIONS[logo_position]
@@ -567,7 +635,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--video", action="append", type=Path, required=True, dest="videos")
-    parser.add_argument("--music", action="append", type=Path, required=True, dest="tracks")
+    parser.add_argument("--music", action="append", type=Path, default=[], dest="tracks")
+    parser.add_argument("--original-audio", action="store_true")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--resolution", choices=RESOLUTIONS, default="1080p")
     parser.add_argument("--transition", choices=TRANSITIONS, default=NO_TRANSITION)

@@ -17,9 +17,9 @@ from dance_edit import ExportCancellation, ExportStopped, FFMPEG, HIDDEN_PROCESS
 from batch import check_jobs
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, NO_TRANSITION, RESOLUTIONS, TEXT_SIZES,
                      TRANSITIONS, WAVES,
-                     hex_color, render_montage, save_wave_sample, stream)
+                     hex_color, render_montage, save_keyed_wave, save_wave_sample, stream)
 from preview import PreviewWindow, make_preview
-from presets import clean_name, load_preset, preset_file, preset_names, save_preset
+from presets import WAVE_KEY_DEFAULTS, clean_name, load_preset, preset_file, preset_names, save_preset
 from wave_styles import ORIGINAL_WAVES
 from batch_window import BatchWindow
 
@@ -32,6 +32,8 @@ SETTINGS = Path.home() / ".dance-editor" / "wave.json"
 WAVE_LIBRARY = "isolated-19" if ORIGINAL_WAVES else "references-19"
 DEFAULT_WAVE = {"wave": DEFAULT_WAVE_MODE, "wave_color": "#26CEFF", "custom_wave": "",
                 "save_wave": True, "tint_custom": False}
+SAVED_SETTINGS = (*DEFAULT_WAVE, "text_color", "channel_color", "transition",
+                  "original_audio", *WAVE_KEY_DEFAULTS)
 
 
 def play_mp4(path):
@@ -127,6 +129,7 @@ class MediaList(ttk.Frame):
         self.extensions = extensions
         self.paths = []
         self.video = video
+        self.empty_timing = "Tổng video nguồn: 00:00:00" if video else "MP4 dự kiến: chờ thêm nhạc"
         self.items = {}
         self.seconds = {}
         self.thumbnails = {}
@@ -283,7 +286,7 @@ class MediaList(ttk.Frame):
 
     def update_timing(self):
         if not self.paths:
-            label = "Tổng video nguồn: 00:00:00" if self.video else "MP4 dự kiến: chờ thêm nhạc"
+            label = self.empty_timing
         else:
             heading = "Tổng video nguồn" if self.video else "MP4 dự kiến theo nhạc"
             if len(self.seconds) < len(self.paths):
@@ -380,15 +383,13 @@ class MediaList(ttk.Frame):
 
     def start_reorder(self, event):
         self.finish_reorder()
-        if event.state & 0x0005 or not self.paths:
+        if event.state & 0x0004 or not self.paths:
             return
         region = self.list.identify_region(event.x, event.y)
         if region in ("heading", "separator"):
             return
         self.dragged_row = self.row_at(event.y)
-        column = self.list.identify_column(event.x)
-        self.drag_select = (self.dragged_row is None or
-                            column not in (("#0", "#1") if self.video else ("#1",)))
+        self.drag_select = self.dragged_row is None or bool(event.state & 0x0001)
         if self.dragged_row is None:
             self.dragged_row = self.drag_row_at(event.y)
         self.drag_start_y = event.y
@@ -505,6 +506,11 @@ class MontageApp(ttk.Frame):
         self.custom_wave = tk.StringVar(value=saved.get("custom_wave", ""))
         self.save_wave = tk.BooleanVar(value=saved.get("save_wave") is not False)
         self.tint_custom = tk.BooleanVar(value=saved.get("tint_custom") is True)
+        self.original_audio = tk.BooleanVar(value=saved.get("original_audio") is True)
+        self.wave_key = tk.BooleanVar(value=saved.get("wave_key") is True)
+        self.wave_key_color = tk.StringVar(value=saved.get("wave_key_color", "#000000"))
+        self.wave_key_similarity = tk.StringVar(value=saved.get("wave_key_similarity", .10))
+        self.wave_key_blend = tk.StringVar(value=saved.get("wave_key_blend", .18))
         self.text_color = tk.StringVar(value=saved.get("text_color", "#FFFF00"))
         self.channel_color = tk.StringVar(value=saved.get("channel_color", "#FFC24A"))
         self.title_size = tk.StringVar(value=str(TEXT_SIZES["title"]))
@@ -618,22 +624,33 @@ class MontageApp(ttk.Frame):
         self.stop_button = ttk.Button(export, text="Dừng xuất", command=self.stop_export, state="disabled")
         self.stop_button.grid(row=3, column=3, sticky="ew")
         self.combo(export, "Chuyển cảnh", self.transition, TRANSITIONS, 4)
+        ttk.Checkbutton(export, text="Giữ âm thanh video gốc", variable=self.original_audio).grid(
+            row=4, column=2, columnspan=2, sticky="w", padx=10)
         self.build_preset_controls(export).grid(row=5, column=0, columnspan=4, sticky="ew", pady=(5, 0))
         ttk.Label(self, textvariable=self.status, wraplength=620).grid(row=5, column=0, columnspan=2, sticky="w")
         self.export_status = tk.StringVar()
         self.export_note = ttk.Label(self, textvariable=self.export_status, wraplength=620)
         self.export_note.grid(row=6, column=0, columnspan=2, sticky="w")
         self.export_note.grid_remove()
-        for key in (*DEFAULT_WAVE, "text_color", "channel_color", "transition"):
+        for key in SAVED_SETTINGS:
             getattr(self, key).trace_add("write", self.schedule_settings_save)
         for variable in (self.wave, self.custom_wave):
             variable.trace_add("write", self.describe_wave)
         self.describe_wave()
         for variable in (self.title_value, self.channel_label, self.text_color, self.channel_color,
                          self.style, self.font, self.move_minutes, self.title_size, self.channel_size,
-                         self.wave, self.wave_color, self.custom_wave, self.tint_custom, self.transition):
+                         self.wave, self.wave_color, self.custom_wave, self.tint_custom, self.transition,
+                         self.original_audio,
+                         *(getattr(self, key) for key in WAVE_KEY_DEFAULTS)):
             variable.trace_add("write", self.schedule_preview_update)
+        self.original_audio.trace_add("write", self.update_audio_timing)
+        self.update_audio_timing()
         root.protocol("WM_DELETE_WINDOW", self.close)
+
+    def update_audio_timing(self, *_):
+        self.tracks.empty_timing = ("MP4 dự kiến theo thời lượng video" if self.original_audio.get()
+                                    else "MP4 dự kiến: chờ thêm nhạc")
+        self.tracks.update_timing()
 
     def clear_media(self):
         self.videos.remove(all_items=True)
@@ -703,7 +720,8 @@ class MontageApp(ttk.Frame):
             return
         for key in ("resolution", "fps", "fast", "transition", "save_wave", "wave", "wave_color", "tint_custom",
                     "text_color", "style", "move_minutes", "title_size", "channel_label",
-                    "channel_color", "channel_size", "logo_position", "logo_size"):
+                    "channel_color", "channel_size", "logo_position", "logo_size", "original_audio",
+                    *WAVE_KEY_DEFAULTS):
             getattr(self, key).set(options[key])
         for key in ("custom_wave", "font", "logo"):
             getattr(self, key).set(str(options[key]) if options[key] else "")
@@ -820,14 +838,75 @@ class MontageApp(ttk.Frame):
         if value:
             variable.set(value)
 
-    def pick_wave(self):
+    def pick_wave(self, parent=None):
         library = SETTINGS.parent / "waves"
         options = {"initialdir": library} if library.is_dir() else {}
-        value = filedialog.askopenfilename(filetypes=[("Video lớp sóng", "*.mov *.webm *.mp4")],
-                                           parent=self, **options)
+        value = filedialog.askopenfilename(filetypes=[("Video lớp sóng", "*.mov *.webm *.mp4 *.mkv")],
+                                           parent=parent or self, **options)
         if value:
             self.custom_wave.set(value)
             self.tint_custom.set(Path(value).parent == library)
+
+    def build_wave_key_controls(self, panel):
+        ttk.Button(panel, text="Chọn lớp sóng…", command=lambda: self.pick_wave(panel)).grid(
+            row=0, column=0, columnspan=2, sticky="w")
+        ttk.Label(panel, textvariable=self.custom_wave, wraplength=245).grid(
+            row=1, column=0, columnspan=2, sticky="w", pady=4)
+        ttk.Checkbutton(panel, text="Tách nền lớp sóng đã thêm", variable=self.wave_key).grid(
+            row=2, column=0, columnspan=2, sticky="w")
+        self.color(panel, "Màu nền cần bỏ", self.wave_key_color, 3)
+        for row, label, variable, minimum in (
+            (4, "Ngưỡng (0,01–1)", self.wave_key_similarity, .01),
+            (5, "Mềm viền (0–1)", self.wave_key_blend, 0),
+        ):
+            ttk.Label(panel, text=label).grid(row=row, column=0, sticky="w", pady=3)
+            ttk.Spinbox(panel, from_=minimum, to=1, increment=.01, width=7, textvariable=variable).grid(
+                row=row, column=1, sticky="w")
+        ttk.Button(panel, text="Lưu sóng trong suốt…", command=lambda: self.export_keyed_wave(panel)).grid(
+            row=6, column=0, columnspan=2, sticky="w", pady=(6, 0))
+
+    def wave_key_values(self):
+        color = self.wave_key_color.get().strip()
+        hex_color(color)
+        similarity = float(self.wave_key_similarity.get().replace(",", "."))
+        blend = float(self.wave_key_blend.get().replace(",", "."))
+        if not .01 <= similarity <= 1 or not 0 <= blend <= 1:
+            raise ValueError("Ngưỡng tách nền từ 0,01 đến 1. Độ mềm viền từ 0 đến 1.")
+        return color, similarity, blend
+
+    def export_keyed_wave(self, parent):
+        if self.library_running:
+            return
+        if not self.custom_wave.get():
+            messagebox.showinfo("Tách nền sóng", "Hãy chọn một lớp sóng.", parent=parent)
+            return
+        source = Path(self.custom_wave.get())
+        try:
+            settings = self.wave_key_values()
+            library = SETTINGS.parent / "waves"
+            library.mkdir(parents=True, exist_ok=True)
+        except (ValueError, OSError) as error:
+            messagebox.showerror("Tách nền sóng", str(error), parent=parent)
+            return
+        value = filedialog.asksaveasfilename(parent=parent, initialdir=library,
+                                             initialfile=source.stem + "-trong-suot.mov",
+                                             defaultextension=".mov", filetypes=[("Lớp sóng trong suốt", "*.mov")])
+        if not value:
+            return
+        destination = Path(value)
+        if destination.suffix.lower() != ".mov":
+            messagebox.showerror("Tách nền sóng", "Hãy lưu với đuôi .mov.", parent=parent)
+            return
+        self.begin_work("Đang lưu sóng trong suốt…")
+
+        def worker():
+            try:
+                save_keyed_wave(source, destination, *settings)
+                self.events.put(("keyed_wave", (source, destination)))
+            except (OSError, ValueError) as error:
+                self.events.put(("sample_error", str(error)))
+
+        Thread(target=worker, daemon=True).start()
 
     def import_sample(self):
         if self.library_running:
@@ -914,7 +993,7 @@ class MontageApp(ttk.Frame):
 
     def save_settings(self):
         self.pending_save = None
-        data = {key: getattr(self, key).get() for key in (*DEFAULT_WAVE, "text_color", "channel_color", "transition")}
+        data = {key: getattr(self, key).get() for key in SAVED_SETTINGS}
         data["wave_library"] = WAVE_LIBRARY
         try:
             SETTINGS.parent.mkdir(parents=True, exist_ok=True)
@@ -953,9 +1032,18 @@ class MontageApp(ttk.Frame):
             channel_size = float(self.channel_size.get().replace(",", "."))
         except ValueError:
             raise ValueError("Nhập số hợp lệ cho thời gian đổi vị trí, cỡ chữ và kích thước logo.") from None
+        try:
+            color, similarity, blend = self.wave_key_values()
+        except ValueError:
+            if custom and self.wave_key.get():
+                raise
+            color, similarity, blend = (WAVE_KEY_DEFAULTS[key] for key in
+                                        ("wave_key_color", "wave_key_similarity", "wave_key_blend"))
         return dict(videos=list(self.videos.paths), tracks=list(self.tracks.paths),
                     resolution=self.resolution.get(), portrait=self.aspect.get() == "9:16",
                     transition=self.transition.get(),
+                    original_audio=self.original_audio.get(), wave_key=self.wave_key.get(),
+                    wave_key_color=color, wave_key_similarity=similarity, wave_key_blend=blend,
                     wave=wave, wave_color=self.wave_color.get().strip(),
                     custom_wave=Path(custom) if custom else None,
                     text=self.title_text.get("1.0", "end-1c"), text_color=self.text_color.get().strip(),
@@ -1016,6 +1104,8 @@ class MontageApp(ttk.Frame):
             hex_color(self.channel_color.get().strip())
             if self.tint_custom.get():
                 hex_color(self.wave_color.get().strip())
+            if self.wave_key.get() and self.custom_wave.get():
+                self.wave_key_values()
             if not all(1 <= float(var.get().replace(",", ".")) <= 25
                        for var in (self.title_size, self.channel_size)):
                 return
@@ -1040,7 +1130,8 @@ class MontageApp(ttk.Frame):
         if not self.preview_window or not self.preview_window.winfo_exists():
             self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview,
                                                 self.build_text_fields, self.place_text_from_preview,
-                                                self.build_preset_controls, self.choose_preview_wave_color)
+                                                self.build_preset_controls, self.choose_preview_wave_color,
+                                                self.build_wave_key_controls)
         if self.preview_update_timer:
             self.after_cancel(self.preview_update_timer)
             self.preview_update_timer = None
@@ -1065,8 +1156,8 @@ class MontageApp(ttk.Frame):
 
     def export_options(self, parent=None):
         parent = parent or self
-        if not self.videos.paths or not self.tracks.paths:
-            messagebox.showerror("Thiếu tệp", "Hãy thêm video và bài hát.", parent=parent)
+        if not self.videos.paths or (not self.tracks.paths and not self.original_audio.get()):
+            messagebox.showerror("Thiếu tệp", "Hãy thêm video và bài hát, hoặc bật âm thanh video gốc.", parent=parent)
             return
         try:
             params = self.options()
@@ -1152,8 +1243,15 @@ class MontageApp(ttk.Frame):
                 self.import_button.state(["!disabled"])
                 if kind == "sample":
                     self.custom_wave.set(str(value))
+                    self.wave_key.set(False)
                     self.tint_custom.set(False)
                     self.status.set(f"Đã lưu mẫu sóng: {value}")
+                elif kind == "keyed_wave":
+                    source, destination = value
+                    if Path(self.custom_wave.get()) == source:
+                        self.wave_key.set(False)
+                        self.custom_wave.set(str(destination))
+                    self.status.set(f"Đã lưu sóng trong suốt: {destination}")
                 elif kind == "preset_saved":
                     self.selected_preset.set(value)
                     self.preset_notice.set(f"Đã lưu mẫu “{value}”.")
