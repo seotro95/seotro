@@ -5,8 +5,9 @@ import { MuseBrowser } from './muse-browser.mjs';
 
 const fail = (code, message, status = 409) => Object.assign(new Error(`${code}: ${message}`), { status });
 export class MuseAccounts {
-  constructor({ profileRoot, accountProfile, createDriver, preferredConcurrency = 6, onSelect = () => {}, proxyStatus, configureProxy, checkProxyIP, persistenceStatus,saveSessions }) {
+  constructor({ profileRoot, accountProfile, createDriver, slotDriver, preferredConcurrency = 6, onSelect = () => {}, proxyStatus, configureProxy, checkProxyIP, persistenceStatus,saveSessions }) {
     this.profileRoot = profileRoot; this.preferredConcurrency=preferredConcurrency;this.concurrencyWarning='';
+    this.slotDriver=slotDriver;this.runningSlots=new Map();
     this.createDriver = createDriver || (id => new MuseBrowser({ profileRoot, ...(id === 1 ? {accountProfile} : { accountProfile: path.join(profileRoot, `slot-${String(id).padStart(2,'0')}`) }) }));
     this.shutdown=new AbortController();this.waiters=new Map();this.fallbacks=new Map();this.fallbackRequested=new Map();
     this.onSelect = onSelect; this.selectedId = 1; this.singleId = 1; this.drivers = new Map(); this.usage = new Map(); this.labels = [];
@@ -27,10 +28,10 @@ export class MuseAccounts {
     this.restoring=true;let next=0;
     try{await Promise.all(Array.from({length:Math.min(3,ids.length)},async()=>{while(next<ids.length){const id=ids[next++];try{await this.connect(id,{show:false})}catch{this.driver(id).account(1).state='check_failed'}}}))}finally{this.restoring=false}
   }
-  async setProxy(id,data){this.validateId(id);if(!this.configureProxy)throw fail('MUSE_PROXY_UNSUPPORTED','Proxy từng tài khoản chỉ có trong bản desktop.',409);if(this.usage.size)throw fail('MUSE_CHAT_BUSY','Đợi hoặc dừng tác vụ trước khi đổi proxy.');return this.configureProxy(id,data)}
+  async setProxy(id,data,scene){this.validateId(id);if(!this.configureProxy)throw fail('MUSE_PROXY_UNSUPPORTED','Proxy từng tài khoản chỉ có trong bản desktop.',409);if(this.usage.size)throw fail('MUSE_CHAT_BUSY','Đợi hoặc dừng tác vụ trước khi đổi proxy.');return this.configureProxy(id,data,scene)}
   get maxConcurrency() { return this.driver(this.singleId).maxConcurrency; }
   get queue() { return [...this.drivers.values()].flatMap(driver=>driver.queue).concat([...this.waiters.values()].flat()); }
-  progress() { return [...this.drivers].flatMap(([accountId,driver])=>driver.progress().map(stage=>({...stage,accountId}))).concat([...this.waiters].flatMap(([accountId,rows])=>rows.map(row=>({accountId,batchId:row.data.batchId||null,sceneId:row.data.sceneId||null,phase:this.fallbacks.has(accountId)?'waiting-serial':'waiting-slot',active:true,submitted:false,startedAt:row.createdAt})))); }
+  progress() { return [...this.drivers,...this.runningSlots.values()].flatMap(([accountId,driver])=>driver.progress().map(stage=>({...stage,accountId}))).concat([...this.waiters].flatMap(([accountId,rows])=>rows.map(row=>({accountId,batchId:row.data.batchId||null,sceneId:row.data.sceneId||null,phase:this.fallbacks.has(accountId)?'waiting-serial':'waiting-slot',active:true,submitted:false,startedAt:row.createdAt})))); }
   async refreshActive(options) { await this.drivers.get(this.selectedId)?.refreshActive(options); }
   async select(id) { this.driver(id); this.selectedId=id; await this.onSelect(id); }
   async connect(id=1,options={}) {
@@ -106,6 +107,15 @@ export class MuseAccounts {
     while(rows?.length&&!this.usage.get(id)?.exclusive&&(this.usage.get(id)?.count||0)<capacity){if(rows[0].data.exclusive&&this.usage.has(id))break;const row=rows.shift();this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(row.data.exclusive)});row.start();if(row.data.exclusive)break;}
     if(!rows?.length)this.waiters.delete(id);
   }
+  async runSlot(driver,method,data,signal){
+    this.runningSlots.set(driver,[data.accountId,driver]);
+    try{
+      return await driver[method]({...data,accountId:1,singleLane:true,submissionGroup:undefined},signal);
+    }finally{
+      this.runningSlots.delete(driver);
+      await driver.close();
+    }
+  }
   async generate(method,data,signal) {
     signal=AbortSignal.any([signal,this.shutdown.signal]);signal.throwIfAborted();
     const id=data.accountId;this.validateId(id);let retried=false;const request={...data,exclusive:method==='generateText'&&this.driver(id).parallelStrategy==='shared-conversation'};let lease=this.acquire(id,request,signal);
@@ -114,7 +124,8 @@ export class MuseAccounts {
       try{
         const serial=this.fallbacks.has(id)||this.driver(id).maxConcurrency===1;
         if(this.fallbacks.has(id))await this.driver(id).closePreparedPages?.();
-        const result=await this.driver(id)[method]({...data,accountId:1,singleLane:serial||this.driver(id).parallelStrategy==='shared-conversation',submissionGroup:serial?undefined:data.submissionGroup},signal);
+        const slot=this.slotDriver?.(id,data.sceneId);
+        const result=slot?await this.runSlot(slot,method,data,signal):await this.driver(id)[method]({...data,accountId:1,singleLane:serial||this.driver(id).parallelStrategy==='shared-conversation',submissionGroup:serial?undefined:data.submissionGroup},signal);
         if(method==='generateImage')this.rememberImage(data,result);
         return result;
       }catch(error){
@@ -133,6 +144,9 @@ export class MuseAccounts {
   async recoverMedia(data,signal){
     signal=AbortSignal.any([signal,this.shutdown.signal]);signal.throwIfAborted();this.validateId(data.accountId);
     const release=await this.acquire(data.accountId,{...data,exclusive:true},signal);
-    try{return await this.driver(data.accountId).recoverMedia({...data,accountId:1},signal)}finally{release()}
+    try{
+      const slot=this.slotDriver?.(data.accountId,data.sceneId);
+      if(slot)return await this.runSlot(slot,'recoverMedia',data,signal);
+      return await this.driver(data.accountId).recoverMedia({...data,accountId:1},signal)}finally{release()}
   }
 }

@@ -51,6 +51,25 @@ export function extractScriptEntry(block: string): ScriptEntry {
   }
   return { prompt: body.join('\n').trim(), ...(outputName ? { outputName } : {}) };
 }
+// A numbered inline prompt is one job even when its text wraps onto more lines.
+function numberedPrompts(text:string):ScriptEntry[]|undefined {
+  const markers=[...text.matchAll(/^[ \t]*#?(\d{1,12})[.):\-][ \t]+(?=\S)/gm)];
+  if(!markers.length||markers[0].index!==0)return;
+  if(!markers.some(m=>/^0\d|^\d{3,}/.test(m[1]))&&text.includes('\n\n')&&text.split(/\n\s*\n/).length!==markers.length)return;
+  const blocks=markers.map((marker,i)=>text.slice(marker.index!+marker[0].length,markers[i+1]?.index??text.length).trim());
+  // Preserve legacy unpadded title + body sections and nested character dossiers.
+  if(!markers.some(m=>/^0\d|^\d{3,}/.test(m[1]))&&blocks.every(block=>block.includes('\n'))&&headingEntries(text))return;
+  if(blocks.some(block=>/\n\s*\n/.test(block))&&markers.length===1)return;
+  const used=new Set<string>();
+  return blocks.map((block,i)=>{
+    const entry=extractScriptEntry(block);
+    const base=entry.outputName||markers[i][1];
+    let name=base;
+    for(let n=2;used.has(name.toLowerCase());n++)name=base+' ('+n+')';
+    used.add(name.toLowerCase());
+    return {...entry,outputName:name};
+  }).filter(entry=>entry.prompt);
+}
 export function parseScriptEntries(text: string): ScriptEntry[] {
   const normalized = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trim();
   if (!normalized) return [];
@@ -66,7 +85,7 @@ export function parseScriptEntries(text: string): ScriptEntry[] {
     flush();
     return blocks.flatMap(block=>headingEntries(block)||[extractScriptEntry(block)]).map(entry => ({...entry, prompt: entry.prompt.replace(/\n+/g, ' ')})).filter(entry => entry.prompt);
   }
-  const named=headingEntries(normalized);if(named)return named;
+  const named=numberedPrompts(normalized)||headingEntries(normalized);if(named)return named;
   const paragraphs = normalized.split(/\n\s*\n/);
   const hasMetadata = normalized.split('\n').some(line => nameLabel.test(line.replace(/^\s*\d+[.)]\s+/, '')));
   const blocks = paragraphs.length > 1 ? paragraphs : hasMetadata

@@ -99,3 +99,23 @@ test('automatic serial fallback completes all ten named prompts and exports ever
  expect(peak).toBe(1);expect(calls.map(call=>call.sceneId)).toEqual(Array.from({length:10},(_,i)=>i+1));expect(calls.every(call=>!call.submissionGroup)).toBe(true);await expect(page.locator('.scene-card')).toHaveCount(10);
  await page.getByRole('button',{name:'Tải tất cả (10/10)',exact:true}).click();await expect.poll(async()=>(await exportedFolders(page))[0]?.files.map(f=>f.name)).toEqual(names.map(name=>name+'.png'));
 });
+
+test('numbered TXT keeps the exact file stems for images and videos',async({page})=>{
+ await mockFolderPicker(page.context());
+ await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'adapter',accounts:[],maxConcurrency:400}}));
+ await page.route('**/api/image',route=>route.fulfill({json:{base64:image,mimeType:'image/png'}}));
+ await page.route('**/api/video',route=>route.fulfill({json:{base64:video,mimeType:'video/mp4'}}));
+ await page.goto('/');
+ for(const photo of [true,false]){
+   await page.getByRole('button',{name:photo?'Tạo ảnh hàng loạt':'Tạo video',exact:true}).click();
+   await page.getByRole('button',{name:'Nhập TXT / SRT',exact:true}).click();
+   await page.locator('input[type=file][accept=".txt,.srt"]').setInputFiles({name:'PROMPT_01_001-010.txt',mimeType:'text/plain',buffer:Buffer.from('001. One continuous shot.\nKeep the opening.\n\n002. Second shot.')});
+   await expect(page.locator('.script-entry-name')).toHaveText(['001','002']);
+   await page.getByRole('button',{name:'Nạp vào Studio',exact:true}).click();
+   await page.getByLabel('Số ô',{exact:true}).selectOption('2');
+   await page.getByRole('button',{name:photo?'TẠO 2 ẢNH':'TẠO 2 VIDEO',exact:true}).click();
+   await expect(page.locator(photo?'.generated-image':'.scene-card video')).toHaveCount(2);
+   await page.getByRole('button',{name:'Tải tất cả (2/2)',exact:true}).click();
+   await expect.poll(async()=>(await exportedFolders(page)).flatMap(folder=>folder.files.map(f=>f.name))).toEqual(expect.arrayContaining(['001','002'].map(name=>name+(photo?'.png':'.mp4'))));
+ }
+});

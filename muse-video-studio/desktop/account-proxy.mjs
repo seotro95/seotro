@@ -1,8 +1,9 @@
+import {isSlotCount} from '../limits.mjs';
 const fail=message=>Object.assign(new Error('MUSE_PROXY_INVALID: '+message),{status:400});
 export function normalizeProxy(data,previous){
   if(data?.enabled===false)return null;
   if(data?.enabled!==true||typeof data.server!=='string'||data.server.length>512)throw fail('Nhập địa chỉ proxy hợp lệ hoặc tắt proxy.');
-  let url;try{url=new URL(data.server)}catch{throw fail('Dùng dạng http://host:port, https://host:port hoặc socks5://host:port.')}
+  let url;try{url=new URL(data.server.includes('://')?data.server.trim():'http://'+data.server.trim())}catch{throw fail('Dùng dạng http://host:port, https://host:port hoặc socks5://host:port.')}
   if(!['http:','https:','socks5:'].includes(url.protocol)||!url.hostname||url.username||url.password||!['','/'].includes(url.pathname)||url.search||url.hash)throw fail('Địa chỉ proxy không được chứa tài khoản, đường dẫn hoặc tham số.');
   const server=url.origin==='null'?`${url.protocol}//${url.host}`:url.origin;
   const same=previous?.server===server;
@@ -14,7 +15,30 @@ export function normalizeProxy(data,previous){
 }
 export class AccountProxies {
   constructor({storage,inheritedProxy,sessionForAccount,lookupIP}){this.storage=storage;this.inheritedProxy=inheritedProxy;this.sessionForAccount=sessionForAccount;this.lookupIP=lookupIP;this.configs=new Map();this.sessions=new Map();this.ipStatus=new Map();this.checks=new Map()}
-  async load(){for(let id=1;id<=40;id++){const data=await this.storage.read(id,'proxy');if(data?.server){try{this.configs.set(id,normalizeProxy({enabled:true,...data}))}catch{}}}return this}
+  async load(){
+    for(let id=1;id<=40;id++){
+      const data=await this.storage.read(id,'proxy');
+      if(data?.server)this.configs.set(id,normalizeProxy({...data,enabled:true}));
+      for(const [scene,value] of Object.entries(data?.slots||{})){
+        if(isSlotCount(Number(scene)))this.configs.set(this.key(id,Number(scene)),normalizeProxy({...value,enabled:true}));
+      }
+    }
+    return this;
+  }
+  key(id,scene){
+    if(scene===undefined)return id;
+    if(!isSlotCount(scene))throw fail('Số ô không hợp lệ.');
+    return id+':'+scene;
+  }
+  slots(id,map,serialize){
+    const entries={};
+    for(const [key,value] of map)if(typeof key==='string'&&key.startsWith(id+':'))
+      entries[key.split(':')[1]]=serialize(key,value);
+    return entries;
+  }
+  accountStatus(id){
+    return {...this.snapshot(id),slots:this.slots(id,this.configs,key=>this.snapshot(key))};
+  }
   snapshot(id){const config=this.configs.get(id);return {supported:true,enabled:Boolean(config),server:config?.server||'',hasUsername:Boolean(config?.username),hasPassword:Boolean(config?.password),...this.ipStatus.get(id)}}
   async checkIP(id,signal){
     if(!this.configs.has(id))throw fail('Bật và lưu proxy của tài khoản trước khi kiểm tra IP.');
@@ -36,13 +60,20 @@ export class AccountProxies {
     })().finally(()=>this.checks.delete(id));this.checks.set(id,task);return task;
   }
   async apply(id,session){
-    this.sessions.set(id,session);const server=this.configs.get(id)?.server||this.inheritedProxy;
+    const server=this.configs.get(id)?.server||this.inheritedProxy;
     await session.setProxy(server?{mode:'fixed_servers',proxyRules:server,proxyBypassRules:'localhost;127.0.0.1'}:{mode:'direct'});
     await session.closeAllConnections();
+    this.sessions.set(id,session);
   }
   async configure(id,data){
+    await this.checks.get(id);
     const config=normalizeProxy(data,this.configs.get(id));
-    await this.storage.write(id,'proxy',config||{enabled:false});
+    const account=Number(String(id).split(':')[0]);
+    const next=new Map(this.configs);
+    if(config)next.set(id,config);else next.delete(id);
+    const slots=this.slots(account,next,(_,value)=>value);
+    await this.storage.write(account,'proxy',{...(next.get(account)||{enabled:false}),slots});
+    await this.sessions.get(id)?.clearAuthCache?.();
     if(config)this.configs.set(id,config);else this.configs.delete(id);
     this.ipStatus.delete(id);
     if(this.sessions.has(id))await this.apply(id,this.sessions.get(id));

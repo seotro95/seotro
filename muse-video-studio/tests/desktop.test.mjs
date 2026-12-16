@@ -89,6 +89,18 @@ test('desktop embeds login and runs ten real Electron workers with one fixture s
       assert.match(await studio.locator('.composer-feedback').innerText(), /Chưa gửi prompt/);
     });
     await desktop.evaluate(()=>{const original=globalThis.fetch;globalThis.fetch=(input,...args)=>{const url=typeof input==='string'?input:input?.url;if(/^http:\/\/127\.0\.0\.1:\d+\/api\/(image|video|text)$/.test(url||''))return Promise.reject(Object.assign(new TypeError('fetch failed'),{cause:{code:'UND_ERR_HEADERS_TIMEOUT'}}));return original(input,...args)}});
+    if(process.env.MUSE_TEST_SLOT_PROXY==='1'){
+      // A closed proxy must fail the IP probe. The local Muse fixture is
+      // loopback, so its requests still exercise login transfer and rendering.
+      await studio.getByLabel('Proxy cảnh 1',{exact:true}).click();
+      await studio.getByLabel('Bật proxy',{exact:true}).check();
+      await studio.getByLabel('Địa chỉ proxy',{exact:true}).fill('127.0.0.1:19999');
+      await studio.getByRole('button',{name:'Lưu proxy',exact:true}).click();
+      await studio.getByRole('button',{name:'Đóng',exact:true}).click();
+      await studio.locator('.proxy-error[aria-label="Proxy cảnh 1"]').waitFor();
+      assert.match(await desktop.evaluate(({session})=>session.fromPartition('muse-slot-1-1').resolveProxy('https://muse.ai/')),/127.0.0.1:19999/);
+      assert.doesNotMatch(await desktop.evaluate(({session})=>session.fromPartition('persist:muse').resolveProxy('https://muse.ai/')),/127.0.0.1:19999/);
+    }
     let imagesReady = false;
     await t.test('ten image jobs overlap before any response, share login, and keep scene outputs separate', async () => {
       fixture.state.behavior = 'image'; fixture.state.hold = true; fixture.state.uniqueImages = true;
@@ -106,7 +118,8 @@ test('desktop embeds login and runs ten real Electron workers with one fixture s
       assert.ok(fixture.state.submitted.every(request => request.path === '/composer-frame'));
       assert.ok(fixture.state.submitted.every(request => request.authenticated));
       assert.ok(fixture.state.submitted.every(request => request.visibility==='visible'), 'Every worker reports an active document to Muse');
-      assert.ok(fixture.state.submitted.every(request => request.viewport.width > 0 && request.viewport.height > 0 && request.prehydrationValue === 'U'));
+      assert.ok(fixture.state.submitted.every(request => request.viewport.width > 0 && request.viewport.height > 0 && request.prehydrationValue ===
+        (process.env.MUSE_TEST_SLOT_PROXY==='1'&&request.prompt.endsWith('Scene:\nDesktop image 1')?'[':'U')));
       assert.ok(fixture.state.submitted.every(request => request.prehydrationInputEvents === 1 && request.initialMode === 'input'));
       assert.equal(await studio.locator('.status-badge.running').count(), 10);
       assert.equal(await studio.locator('.generated-image').count(), 0);
@@ -119,7 +132,7 @@ test('desktop embeds login and runs ten real Electron workers with one fixture s
         console.error('Results diagnostic',JSON.stringify({images:await studio.locator('.generated-image').count(),history:await studio.locator('.history-entry').count(),errors:await studio.locator('.scene-error pre').allTextContents(),badges:await studio.locator('.status-badge').allTextContents(),status:await studio.evaluate(async()=>(await fetch('/api/status')).json())}));throw error;
       }
       for (let i = 1; i <= 10; i++) {
-        const request = fixture.state.submitted.find(request => request.prompt.includes(`Scene:\nDesktop image ${i}\n`));
+        const request = fixture.state.submitted.find(request => (request.prompt+'\n').includes(`Scene:\nDesktop image ${i}\n`));
         assert.ok(request);
         const actual = await studio.getByTestId(`scene-${i}`).locator('.generated-image').evaluate(async image => {
           const blob = await (await fetch(image.src)).blob();

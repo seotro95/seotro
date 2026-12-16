@@ -14,7 +14,7 @@ test('per-slot accounts and corresponding proxies persist without replacing work
  await page.getByLabel('Bật proxy',{exact:true}).check();
  await page.getByLabel('Địa chỉ proxy',{exact:true}).fill('http://127.0.0.1:8080');
  await page.getByRole('button',{name:'Lưu proxy',exact:true}).click();
- await expect.poll(()=>proxies.length).toBe(1);expect(proxies[0].accountId).toBe(27);
+ await expect.poll(()=>proxies.length).toBe(1);expect(proxies[0].accountId).toBe(27);expect(proxies[0].proxyScene).toBe(1);
  await page.getByRole('button',{name:'Đóng',exact:true}).click();
  await page.reload();await expect(page.getByLabel('Tài khoản cảnh 1',{exact:true})).toHaveValue('27');await expect(page.getByLabel('Tài khoản cảnh 2',{exact:true})).toHaveValue('27');
  // Sharing an account queues the second slot instead of submitting two conflicting requests.

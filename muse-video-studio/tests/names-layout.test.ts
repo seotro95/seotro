@@ -46,3 +46,13 @@ test('all ten compact or spaced bracket headings keep names and prompt order in 
  const srt=sections.map((section,i)=>`${i+1}\n00:00:${String(i).padStart(2,'0')},000 --> 00:00:${String(i+1).padStart(2,'0')},000\n${section}`).join('\n\n');
  assert.deepEqual(parseScriptEntries(srt),expected.map(entry=>({...entry,prompt:entry.prompt.replaceAll('\n',' ')})));
 });
+
+test('numbered TXT keeps zeroes, multiline prompts and unique output names',()=>{
+ const text='\uFEFF001. One continuous 10-second shot.\r\nAll people remain visible.\r\n\r\n002. '+ 'Long shot. '.repeat(35)+'\n002. Third\n003. Name: Sunset | Prompt: Last';
+ assert.deepEqual(parseScriptEntries(text),[
+  {outputName:'001',prompt:'One continuous 10-second shot.\nAll people remain visible.'},
+  {outputName:'002',prompt:'Long shot. '.repeat(35).trim()},
+  {outputName:'002 (2)',prompt:'Third'},
+  {outputName:'Sunset',prompt:'Last'}
+ ]);
+});

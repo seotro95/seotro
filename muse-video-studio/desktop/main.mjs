@@ -42,7 +42,8 @@ let automation; let window; let runtime; let host; let emailWindow; let emailNav
 const requests = new Map();
 const hosts = new Map(); const loginLogs = new Map();
 const saveTimers=new Map();const saves=new Set();const savingSessions=new Map();const dirtySessions=new Set();let accountStorage;let muse;let museConnection;
-const partitionFor = id => id === 1 ? 'persist:muse' : `persist:muse-${String(id).padStart(2,'0')}`;
+async function restoreTabStorage(page,storage,serviceURL){if(!Object.keys(storage).length)return;const changed=await page.evaluate(({origin,storage})=>{if(location.origin!==origin||sessionStorage.length)return false;for(const [key,value]of Object.entries(storage))if(typeof value==='string')sessionStorage.setItem(key,value);return true},{origin:new URL(serviceURL).origin,storage});if(changed)await page.reload({waitUntil:'domcontentloaded',timeout:45000})}
+const partitionFor = id => typeof id==='string' ? 'muse-slot-'+id.replace(':','-') : id === 1 ? 'persist:muse' : `persist:muse-${String(id).padStart(2,'0')}`;
 
 if (!app.requestSingleInstanceLock()) app.quit();
 else {
@@ -84,7 +85,40 @@ async function start() {
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   muse = await new MuseAccounts({profileRoot:userData,preferredConcurrency:fixture&&process.env.MUSE_TEST_PARALLEL==='1'?10:2,
     persistenceStatus:id=>accountStorage.metadata(id),saveSessions:async()=>{const ids=[...new Set([...await accountStorage.savedIds(),...muse.drivers.keys()])];await Promise.all(ids.map(id=>saveSession(id)));return {accounts:muse.snapshot(),saved:ids.filter(id=>accountStorage.metadata(id).hasSession).length};},
-    proxyStatus:id=>proxies.snapshot(id),checkProxyIP:(id,signal)=>proxies.checkIP(id,signal),configureProxy:async(id,data)=>{await saveSession(id);await muse.closeAccount(id);return proxies.configure(id,data)},
+    proxyStatus:id=>proxies.accountStatus(id),
+    checkProxyIP:(id,signal,scene)=>proxies.checkIP(proxies.key(id,scene),signal),
+    configureProxy:async(id,data,scene)=>{
+      const key=proxies.key(id,scene);
+      if(key===id){await saveSession(id);await muse.closeAccount(id)}
+      return proxies.configure(key,data);
+    },
+    slotDriver:(id,scene)=>{
+      if(!scene)return;
+      const key=proxies.key(id,scene);
+      if(!proxies.configs.has(key))return;
+      // Never switch the account partition while other slots are submitting.
+      const partition=partitionFor(key);
+      const scoped=session.fromPartition(partition);
+      const slotHost=new EmbeddedMuseHost({window,userData,serviceURL,partition,connection:museConnection});
+      return new MuseBrowser({profileRoot:userData,accountProfile:path.join(userData,partition),serviceURL,
+        sessionFactory:async()=>{
+          scoped.setPermissionRequestHandler((_contents,_permission,callback)=>callback(false));
+          await scoped.clearStorageData();
+          await proxies.apply(key,scoped);
+          const source=muse.driver(id);
+          const parent=source.active?.page;
+          if(!parent||parent.isClosed())throw new Error('Kiểm tra lại phiên Muse trước khi chạy ô riêng.');
+          await accountStorage.capture(id,session.fromPartition(partitionFor(id)),parent);
+          const storage=await accountStorage.restore(id,scoped);
+          const owned=await slotHost.openSession();
+          await owned.page.addInitScript(({origin,storage})=>{
+            if(location.origin===origin)for(const [key,value] of Object.entries(storage))
+              if(typeof value==='string'&&sessionStorage.getItem(key)===null)sessionStorage.setItem(key,value);
+          },{origin:new URL(serviceURL).origin,storage});
+          return {...owned,initialURL:source.workerURL(),
+            close:async()=>{await owned.close();await scoped.clearStorageData()}};
+        }});
+    },
     createDriver: id => {
       const partition=partitionFor(id); const museSession=session.fromPartition(partition);
       const log=loginRecorder(serviceURL); loginLogs.set(id,log);
@@ -100,7 +134,7 @@ async function start() {
           await configured;const storage=await accountStorage.restore(id,museSession);
           if(!museSession.studioSaveAttached){museSession.studioSaveAttached=true;museSession.cookies.on('changed',()=>{if(closing)return;clearTimeout(saveTimers.get(id));saveTimers.set(id,setTimeout(()=>{saveTimers.delete(id);void saveSession(id,true)},500))})}
           const owned=await ownedHost.openSession();
-          return {...owned,initialURL:accountStorage.workspaceURL(id)||serviceURL,restoreStorage:async()=>{if(!Object.keys(storage).length)return;const changed=await owned.page.evaluate(({origin,storage})=>{if(location.origin!==origin||sessionStorage.length)return false;for(const [key,value]of Object.entries(storage))if(typeof value==='string')sessionStorage.setItem(key,value);return true},{origin:new URL(serviceURL).origin,storage});if(changed)await owned.page.reload({waitUntil:'domcontentloaded',timeout:45000})}};
+          return {...owned,initialURL:accountStorage.workspaceURL(id)||serviceURL,restoreStorage:()=>restoreTabStorage(owned.page,storage,serviceURL)};
         }});
     },
     onSelect: id=>{for(const owned of hosts.values())owned.hideLogin();host=hosts.get(id);window.webContents.send('studio:account',id);}
@@ -295,7 +329,18 @@ async function start() {
   startup.loading();
   await resetStudioCodeCache();
   await studio.webContents.loadURL(studioURL()).catch(()=>startup.fail('STUDIO_LOAD_FAILED'));
-  void muse.restoreSessions(savedAccountIds).catch(()=>{});
+  async function checkSavedProxies(){
+    const keys=[...proxies.configs.keys()];
+    async function worker(){
+      while(keys.length&&!closing){
+        const key=keys.shift();
+        if(proxies.configs.has(key))await proxies.checkIP(key).catch(()=>{});
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(3,keys.length)},worker));
+    if(!closing)setTimeout(checkSavedProxies,300000).unref();
+  }
+  void muse.restoreSessions(savedAccountIds).catch(()=>{}).then(checkSavedProxies);
   window.on('close', event => { if (!closing) { event.preventDefault(); void shutdown(); } });
   console.log('Muse desktop ready: dang nhap trong tool, toi da 400 o, mot hoac nhieu tai khoan, hang doi an toan.');
 }
