@@ -124,11 +124,13 @@ def inspect_media(path, video):
 
 
 class MediaList(ttk.Frame):
-    def __init__(self, parent, title, extensions, drag, *, entry_label, video=False):
+    def __init__(self, parent, title, extensions, drag, *, entry_label, video=False, on_change=None):
         super().__init__(parent, padding=8)
         self.extensions = extensions
         self.paths = []
         self.video = video
+        self.on_change = on_change
+        self.plays = {}
         self.empty_timing = "Tổng video nguồn: 00:00:00" if video else "MP4 dự kiến: chờ thêm nhạc"
         self.items = {}
         self.seconds = {}
@@ -202,6 +204,8 @@ class MediaList(ttk.Frame):
         ttk.Button(actions, text="↓", width=3, command=lambda: self.move(1)).pack(side="left")
         ttk.Button(actions, text=self.position_label + "…", command=self.edit_selected_position).pack(
             side="left", padx=(6, 0))
+        if video:
+            ttk.Button(actions, text="Lượt phát…", command=self.edit_plays).pack(side="left", padx=(5, 0))
 
     def browse(self):
         self.add(filedialog.askopenfilenames(filetypes=[("Tệp phù hợp", " ".join(sorted(self.extensions))),
@@ -244,6 +248,8 @@ class MediaList(ttk.Frame):
         if len(self.paths) != previous_count:
             self.resize_names()
             self.update_timing()
+            if self.on_change:
+                self.on_change()
 
     def inspect_queue(self):
         while (job := self.scan_jobs.get()) is not None:
@@ -300,11 +306,14 @@ class MediaList(ttk.Frame):
     def renumber(self, first, last):
         for index in range(first, last):
             path = self.paths[index]
-            self.list.set(self.items[path], "name", f"{self.entry_label} {index + 1}.  {path.name}")
+            plays = self.plays.get(path, 1)
+            prefix = f"{self.entry_label} {index + 1} ×{plays}" if plays > 1 else f"{self.entry_label} {index + 1}"
+            self.list.set(self.items[path], "name", f"{prefix}.  {path.name}")
 
     def resize_names(self):
         number = "9" * len(str(len(self.paths)))
-        width = max((self.row_font.measure(f"{self.entry_label} {number}.  {path.name}")
+        width = max((self.row_font.measure(f"{self.entry_label} {number}"
+                                           f"{' ×20' if path in self.plays else ''}.  {path.name}")
                      for path in self.paths), default=0) + 14
         self.list.column("name", width=max(315, width), minwidth=max(180, width))
 
@@ -319,10 +328,13 @@ class MediaList(ttk.Frame):
             self.list.delete(self.items.pop(path))
             self.seconds.pop(path, None)
             self.thumbnails.pop(path, None)
+            self.plays.pop(path, None)
         if selection:
             self.renumber(selection[0], len(self.paths))
             self.resize_names()
             self.update_timing()
+            if self.on_change:
+                self.on_change()
 
     def select_all(self, _event=None):
         self.finish_reorder()
@@ -350,6 +362,30 @@ class MediaList(ttk.Frame):
             self.list.focus(item)
             if not self.reordering:
                 self.list.see(item)
+                if self.on_change:
+                    self.on_change()
+
+    def edit_plays(self):
+        rows = self.selection()
+        parent = self.winfo_toplevel()
+        if not rows:
+            messagebox.showinfo("Lượt phát", "Chọn video cần lặp trong danh sách.", parent=parent)
+            return
+        count = simpledialog.askinteger(
+            "Lượt phát", "Nhập tổng số lượt phát cho video đã chọn. 1 là phát một lần.",
+            initialvalue=self.plays.get(self.paths[rows[0]], 1), minvalue=1, maxvalue=20, parent=parent)
+        if count is None:
+            return
+        for row in rows:
+            path = self.paths[row]
+            if count > 1:
+                self.plays[path] = count
+            else:
+                self.plays.pop(path, None)
+        self.renumber(rows[0], rows[-1] + 1)
+        self.resize_names()
+        if self.on_change:
+            self.on_change()
 
     def row_at(self, y):
         item = self.list.identify_row(y)
@@ -459,6 +495,8 @@ class MediaList(ttk.Frame):
         self.reordering = False
         if active:
             self.list.configure(cursor="")
+            if self.on_change and not self.drag_select:
+                self.on_change()
             return "break"
 
 
@@ -538,6 +576,9 @@ class MontageApp(ttk.Frame):
         if not isinstance(prior_transition, str) or prior_transition not in TRANSITIONS:
             prior_transition = NO_TRANSITION
         self.transition = tk.StringVar(value=prior_transition)
+        self.trim_start = tk.StringVar(value="1")
+        self.trim_end = tk.StringVar(value="0")
+        self.repeat_video = None
         self.aspect = tk.StringVar(value="16:9")
         self.status = tk.StringVar(value="Thả tệp vào danh sách tương ứng hoặc dùng nút Thêm tệp."
                                    if drag else "Dùng Thêm tệp để chọn video và nhạc.")
@@ -548,7 +589,8 @@ class MontageApp(ttk.Frame):
         media = ttk.Panedwindow(self, orient="horizontal")
         media.grid(row=1, column=0, columnspan=2, sticky="nsew")
         self.videos = MediaList(media, "Video · kéo để xếp thứ tự",
-                                {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag, entry_label="Video", video=True)
+                                {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag, entry_label="Video",
+                                video=True, on_change=self.update_repeat_choices)
         self.tracks = MediaList(media, "Nhạc · kéo để xếp thứ tự",
                                 {"*.mp3", "*.wav", "*.m4a", "*.aac", "*.flac", "*.ogg"},
                                 drag, entry_label="Bài")
@@ -574,7 +616,7 @@ class MontageApp(ttk.Frame):
             settings_window, width=event.width))
 
         wave_panel = ttk.LabelFrame(settings, text="Sóng nhạc", padding=8)
-        wave_panel.grid(row=0, column=0, sticky="nsew", padx=(0, 5), pady=6)
+        wave_panel.grid(row=1, column=0, sticky="nsew", padx=(0, 5), pady=6)
         wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 0)
         wave_selector.bind("<<ComboboxSelected>>", lambda _event: self.custom_wave.set(""))
         self.color(wave_panel, "Màu sóng", self.wave_color, 1)
@@ -591,11 +633,11 @@ class MontageApp(ttk.Frame):
             row=6, column=0, columnspan=2, sticky="w")
 
         text_panel = ttk.LabelFrame(settings, text="Văn bản / tên kênh", padding=8)
-        text_panel.grid(row=0, column=1, sticky="nsew", padx=(5, 0), pady=6)
+        text_panel.grid(row=1, column=1, sticky="nsew", padx=(5, 0), pady=6)
         self.title_text, _ = self.build_text_fields(text_panel)
 
         logo_panel = ttk.LabelFrame(settings, text="Ảnh / logo kênh", padding=8)
-        logo_panel.grid(row=1, column=0, columnspan=2, sticky="ew", pady=(0, 6))
+        logo_panel.grid(row=2, column=0, columnspan=2, sticky="ew", pady=(0, 6))
         ttk.Button(logo_panel, text="Chọn ảnh hoặc logo…",
                    command=lambda: self.pick(self.logo, [("Ảnh", "*.png *.jpg *.jpeg *.webp *.bmp")])
                    ).grid(row=0, column=0, sticky="w")
@@ -608,6 +650,18 @@ class MontageApp(ttk.Frame):
                      state="readonly", width=12).grid(row=1, column=1, sticky="w")
         ttk.Label(logo_panel, text="Kích thước (%)").grid(row=1, column=2, padx=6)
         ttk.Entry(logo_panel, textvariable=self.logo_size, width=6).grid(row=1, column=3, sticky="w")
+
+        video_settings = ttk.LabelFrame(settings, text="Cắt và lặp video", padding=8)
+        video_settings.grid(row=0, column=0, columnspan=2, sticky="ew")
+        for col, label, variable in ((0, "Cắt đầu (giây)", self.trim_start), (2, "Cắt cuối (giây)", self.trim_end)):
+            ttk.Label(video_settings, text=label).grid(row=0, column=col, padx=(0, 5), sticky="w")
+            ttk.Combobox(video_settings, textvariable=variable, values=(0, 1, 2),
+                         state="readonly", width=4).grid(row=0, column=col+1, padx=(0, 12), sticky="w")
+        ttk.Label(video_settings, text="Lặp khi còn nhạc").grid(row=0, column=4, padx=(0, 5), sticky="w")
+        self.repeat_picker = ttk.Combobox(video_settings, state="readonly", width=26)
+        self.repeat_picker.grid(row=0, column=5, sticky="w")
+        self.repeat_picker.bind("<<ComboboxSelected>>", self.choose_repeat_video)
+        self.update_repeat_choices()
 
         export = ttk.Frame(self)
         export.grid(row=4, column=0, columnspan=2, sticky="ew", pady=6)
@@ -647,7 +701,7 @@ class MontageApp(ttk.Frame):
         for variable in (self.title_value, self.channel_label, self.text_color, self.channel_color,
                          self.style, self.font, self.move_minutes, self.title_size, self.channel_size,
                          self.wave, self.wave_color, self.custom_wave, self.tint_custom, self.transition,
-                         self.original_audio,
+                         self.original_audio, self.trim_start, self.trim_end,
                          *(getattr(self, key) for key in WAVE_KEY_DEFAULTS)):
             variable.trace_add("write", self.schedule_preview_update)
         self.original_audio.trace_add("write", self.update_audio_timing)
@@ -665,27 +719,62 @@ class MontageApp(ttk.Frame):
         self.videos.remove(all_items=True)
         self.tracks.remove(all_items=True)
 
+    def update_repeat_choices(self):
+        self.repeat_picker.configure(values=["Cả danh sách", *(
+            f"Video {i} · {path.name}" for i, path in enumerate(self.videos.paths, 1))])
+        if self.repeat_video not in self.videos.paths:
+            self.repeat_video = None
+        self.repeat_picker.current(self.videos.paths.index(self.repeat_video) + 1 if self.repeat_video else 0)
+        self.schedule_preview_update()
+
+    def choose_repeat_video(self, _event):
+        selection = self.repeat_picker.current()
+        self.repeat_video = self.videos.paths[selection - 1] if selection > 0 else None
+        self.schedule_preview_update()
+
     def build_preset_controls(self, parent):
         bar = ttk.Frame(parent)
         ttk.Label(bar, text="Tên mẫu").grid(row=0, column=0, sticky="w", padx=(0, 5))
-        entry = ttk.Entry(bar, textvariable=self.preset_name, width=20)
+        entry = ttk.Entry(bar, textvariable=self.preset_name, width=16)
         entry.grid(row=0, column=1, sticky="ew")
         entry.bind("<Return>", lambda _: self.save_named_preset(parent))
         ttk.Button(bar, text="Lưu mẫu", command=lambda: self.save_named_preset(parent)).grid(
             row=0, column=2, padx=(4, 12))
         ttk.Label(bar, text="Mẫu đã lưu").grid(row=0, column=3, padx=(0, 5))
-        chooser = ttk.Combobox(bar, textvariable=self.selected_preset, state="readonly", width=20,
+        chooser = ttk.Combobox(bar, textvariable=self.selected_preset, state="readonly", width=16,
                                values=preset_names(self.preset_folder))
         chooser.configure(postcommand=lambda: chooser.configure(values=preset_names(self.preset_folder)))
         chooser.grid(row=0, column=4, sticky="ew")
         chooser.bind("<<ComboboxSelected>>", lambda _: self.load_named_preset(parent))
         ttk.Button(bar, text="Áp dụng", command=lambda: self.load_named_preset(parent)).grid(
             row=0, column=5, padx=(4, 0))
+        ttk.Button(bar, text="Xóa mẫu", command=lambda: self.delete_named_preset(parent)).grid(
+            row=0, column=6, padx=(4, 0))
         ttk.Label(bar, textvariable=self.preset_notice, wraplength=580).grid(
-            row=1, column=0, columnspan=6, sticky="w")
+            row=1, column=0, columnspan=7, sticky="w")
         bar.columnconfigure(1, weight=1)
         bar.columnconfigure(4, weight=1)
         return bar
+
+    def delete_named_preset(self, parent):
+        if self.library_running:
+            self.preset_notice.set("Đợi thao tác lưu mẫu hiện tại hoàn tất.")
+            return
+        name = self.selected_preset.get()
+        if not name:
+            self.preset_notice.set("Chọn mẫu đã lưu cần xóa.")
+            return
+        if not messagebox.askyesno("Xóa mẫu", f"Xóa mẫu “{name}” khỏi danh sách đã lưu?", parent=parent):
+            return
+        try:
+            preset_file(self.preset_folder, name).unlink(missing_ok=True)
+        except (OSError, ValueError) as error:
+            messagebox.showerror("Xóa mẫu", str(error), parent=parent)
+            return
+        self.selected_preset.set("")
+        if self.preset_name.get().casefold() == name.casefold():
+            self.preset_name.set("")
+        self.preset_notice.set(f"Đã xóa mẫu “{name}”.")
 
     def save_named_preset(self, parent):
         if self.library_running:
@@ -730,7 +819,7 @@ class MontageApp(ttk.Frame):
         for key in ("resolution", "fps", "fast", "transition", "save_wave", "wave", "wave_color", "tint_custom",
                     "text_color", "style", "move_minutes", "title_size", "channel_label",
                     "channel_color", "channel_size", "logo_position", "logo_size", "original_audio",
-                    *WAVE_KEY_DEFAULTS):
+                    "trim_start", "trim_end", *WAVE_KEY_DEFAULTS):
             getattr(self, key).set(options[key])
         for key in ("custom_wave", "font", "logo"):
             getattr(self, key).set(str(options[key]) if options[key] else "")
@@ -1140,7 +1229,9 @@ class MontageApp(ttk.Frame):
                 raise
             color, similarity, blend = (WAVE_KEY_DEFAULTS[key] for key in
                                         ("wave_key_color", "wave_key_similarity", "wave_key_blend"))
-        return dict(videos=list(self.videos.paths), tracks=list(self.tracks.paths),
+        return dict(videos=[path for path in self.videos.paths for _ in range(self.videos.plays.get(path, 1))],
+                    tracks=list(self.tracks.paths), repeat_video=self.repeat_video,
+                    trim_start=int(self.trim_start.get()), trim_end=int(self.trim_end.get()),
                     resolution=self.resolution.get(), portrait=self.aspect.get() == "9:16",
                     transition=self.transition.get(),
                     original_audio=self.original_audio.get(), wave_key=self.wave_key.get(),
