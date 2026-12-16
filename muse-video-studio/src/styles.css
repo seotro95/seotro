@@ -90,3 +90,4 @@
 .proxy-list th,.proxy-list td{padding:10px;border-bottom:1px solid #27344a;overflow-wrap:anywhere}
 .proxy-list th{position:sticky;top:0;background:#1c2941}
 .proxy-list small{display:block;color:#ffc67a}
+.script-file-queue[data-collapsed="true"]{padding:8px 18px}.script-file-queue>.preset-row{margin:0}.script-file-queue>.preset-row .micro-button{min-height:28px}

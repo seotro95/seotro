@@ -79,6 +79,32 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
     return /\bdownload\b|\bsave (?:image|video|file)\b|tải (?:xuống|về|ảnh|video|tệp|file)/i.test(name)&&!/\b(?:all|zip|generate|create)\b|tất cả|tạo (?:ảnh|video)/i.test(name);
   };
 
+  // A collapsed Muse video is a poster-sized action, with no URL or player
+  // until it opens. Never count the poster itself as a downloaded video.
+  const thumbnails=new Map();
+  const previewControls=reply=>{
+    const controls=[];
+    const duration=/(?:^|[^\d:])(?:\d{1,2}:)?\d{1,2}:[0-5]\d(?:$|[^\d:])/;
+    const candidates=reply.querySelectorAll('button,[role="button"],[tabindex="0"],[data-testid*="video" i],img,canvas,[style*="background-image"]');
+    for(const element of candidates){
+      const control=element.closest('button,[role="button"],[tabindex="0"]')||element;
+      if(control===reply||!reply.contains(control)||control.closest('a[href],form,[aria-disabled="true"],[disabled]')||
+         controls.some(node=>node.contains(control)||control.contains(node)))continue;
+      const name=[control.getAttribute('aria-label'),control.title,control.dataset.testid,control.textContent].filter(Boolean).join(' ');
+      if(/(?:share|more actions|options|copy|react|report|delete|edit|generate(?!d)|retry|create|send|download|chia sẻ|tạo lại|xóa|sao chép|tải xuống)/i.test(name))continue;
+      const rect=control.getBoundingClientRect();
+      const large=rect.width>=90&&rect.height>=62;
+      const visual=control.matches('img,canvas,[style*="background-image"]')||control.querySelector('img,canvas,picture,[style*="background-image"]')||
+        (large&&getComputedStyle(control).backgroundImage!=='none');
+      const movie=/\b(?:play|open|view|watch|preview|phát|xem)\b.{0,25}\b(?:video|clip)\b|(?:video|clip)[-_ ](?:thumbnail|preview|player|poster)|\.mp4\b/i.test(name);
+      const clickable=control.matches('button,[role="button"],[tabindex="0"]')||getComputedStyle(control).cursor==='pointer';
+      if(!clickable||(!movie&&!(large&&(visual||duration.test(name)))&&!(visual&&duration.test(name))))continue;
+      if(!movie&&!duration.test(name)&&!duration.test(reply.textContent||'')&&
+        (name.trim().length>90||/avatar|profile|emoji|sticker/i.test(name)))continue;
+      controls.push(control);
+    }
+    return controls;
+  };
   for(const reply of replies){
     for(const player of reply.querySelectorAll('video')){
       const source=player.querySelector('source[src],source[data-src]');
@@ -115,6 +141,19 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
       const kind=/\bvideo\b|video/i.test(name)?'video':/\bimage\b|ảnh/i.test(name)?'image':output;
       assets.set(id,{key:id,src:id,kind,rank:20,uncertain:true,nativeDownload:true,nativeControl:true,nativeButton:true,nativeId:button.dataset.museStudioFileId,owner:elementOwner(button)});
       sources.push({key:id,kind,reply});
+    }
+    if(output==='video'&&!sources.some(source=>source.reply===reply&&source.kind==='video')){
+      const controls=previewControls(reply);
+      thumbnails.set(reply,controls.length);
+      for(const element of controls){
+        if(!captureOnly&&foreign(element))continue;
+        element.dataset.museStudioPreviewId||=crypto.randomUUID();
+        const previewId=element.dataset.museStudioPreviewId;
+        const id='muse-video-preview:'+previewId;
+        if(!captureOnly&&seen.has(id))continue;
+        assets.set(id,{key:id,src:id,kind:'video',rank:30,previewId,owner:elementOwner(element)});
+        sources.push({key:id,kind:'video',reply});
+      }
     }
   }
   const previousTexts=new Set(baselineTexts);
@@ -210,11 +249,12 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   const rowErrors={};for(const reply of freshReplies)for(const notice of reply.querySelectorAll('[data-testid="assistant-response-error-notice"]')){const owner=elementOwner(notice);if(owner)rowErrors[owner]=notice.innerText}
   const completedRows=new Set([...freshReplies.flatMap(node=>[...(captions.get(node)?.completed||[])]),...media.map(item=>item.owner).filter(Boolean)]).size;
   const sceneId=token=>Number(rows.find(row=>row.fileToken===token)?.label?.match(/CLIP[ _-]*(\d{3})/i)?.[1])||null;
-  const replyLayout=all.slice(Math.max(anchor+1,all.length-24)).map((node,index)=>({index:Math.max(anchor+1,all.length-24)+index,role:node.getAttribute('data-message-role')||'unknown',mediaSources:cardKeys(node).length,players:node.querySelectorAll('video').length,links:node.querySelectorAll('a[href]').length,controls:node.querySelectorAll('button,[role="button"]').length,completedScenes:[...(captions.get(node)?.completed||[])].map(sceneId).filter(Boolean),headingScenes:[...(captions.get(node)?.declared||[])].map(sceneId).filter(Boolean),pendingHeading:Boolean(captions.get(node)?.pendingHeading),foreignCompletion:Boolean(captions.get(node)?.foreignCompleted),progress:/still (?:running|processing)|as (?:soon as|it finishes)|I[’']ll send|đang (?:tạo|chạy)|còn .*đang/i.test(node.innerText||'')}));
+  const replyLayout=all.slice(Math.max(anchor+1,all.length-24)).map((node,index)=>({index:Math.max(anchor+1,all.length-24)+index,role:node.getAttribute('data-message-role')||'unknown',mediaSources:cardKeys(node).length,videoPreviews:thumbnails.get(node)||0,players:node.querySelectorAll('video').length,links:node.querySelectorAll('a[href]').length,controls:node.querySelectorAll('button,[role="button"]').length,completedScenes:[...(captions.get(node)?.completed||[])].map(sceneId).filter(Boolean),headingScenes:[...(captions.get(node)?.declared||[])].map(sceneId).filter(Boolean),pendingHeading:Boolean(captions.get(node)?.pendingHeading),foreignCompletion:Boolean(captions.get(node)?.foreignCompleted),progress:/still (?:running|processing)|as (?:soon as|it finishes)|I[’']ll send|đang (?:tạo|chạy)|còn .*đang/i.test(node.innerText||'')}));
   const deliveryConfirmed=output==='video'&&rows.length>0&&anchor>=0&&(
     new RegExp('\\bbatch\\s+'+(marker?.match(/^studio-batch-([a-f0-9]{8})/i)?.[1]||'missing')+'\\s+(?:is\\s+)?complete[d]?\\b[^\\n]{0,60}\\b'+rows.length+'\\s+(?:clips?|videos?)\\s+delivered','i').test(text)||
     (!all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')&&
-      /\bverified the delivered file has video\b/i.test(text)&&
+      (/\bverified the delivered file has video\b/i.test(text)||
+        new RegExp('\\ball\\s+'+rows.length+'\\s+(?:clips?|videos?)\\s+(?:are\\s+)?(?:done|complete|ready|finished)\\b','i').test(text))&&
       rows.every(row=>freshReplies.some(node=>captions.get(node)?.declared.has(row.fileToken)))));
   return {deliveryConfirmed,anchored:anchor>=0,text,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming:Boolean(document.querySelector('[data-testid="hatch-composer-stop-button"]')?.getClientRects().length),matches,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')};
 }

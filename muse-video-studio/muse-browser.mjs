@@ -1,3 +1,4 @@
+import {readVideoPreview} from './muse-video-preview.mjs';
 import {MAX_SLOTS,MAX_ACCOUNT_LANES,isLaneCount,RENDER_TIMEOUT_MS} from './limits.mjs';
 import {SubmitGroups} from './submit-groups.mjs';
 import { chromium } from 'playwright-core';
@@ -687,7 +688,7 @@ export class MuseBrowser {
         const unique=new Set(state.media.filter(item=>!item.uncertain||item.owner).map(item=>item.owner||item.key)).size;
         for(const row of rows){
           if(row.done)continue;
-          row.onObservation?.({checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:state.replyCount,visibleVideos:output==='video'?unique:0,visibleImages:output==='image'?unique:0,matchedMedia:Boolean(state.matches[row.fileToken]),matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,mediaActions:state.media.map(item=>({kind:item.kind,action:item.nativeButton?'download-button':item.nativeDownload?'native-link':'direct-file',protocol:(()=>{try{return new URL(item.src,page.url()).protocol}catch{return 'invalid'}})(),sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),clipLabels:rows.map(item=>({sceneId:item.sceneId,label:item.label,sourceClip:item.sourceClip||null})),unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'batch',reply:replyPreview(state.text),batchSize:rows.length,messagesSent:1,waitLimitSeconds:250});
+          row.onObservation?.({checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:state.replyCount,visibleVideos:output==='video'?unique:0,visibleImages:output==='image'?unique:0,matchedMedia:Boolean(state.matches[row.fileToken]),matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,mediaActions:state.media.map(item=>({kind:item.kind,action:item.previewId?'video-preview':item.nativeButton?'download-button':item.nativeDownload?'native-link':'direct-file',protocol:(()=>{try{return new URL(item.src,page.url()).protocol}catch{return 'invalid'}})(),sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),clipLabels:rows.map(item=>({sceneId:item.sceneId,label:item.label,sourceClip:item.sourceClip||null})),unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'batch',reply:replyPreview(state.text),batchSize:rows.length,messagesSent:1,waitLimitSeconds:250});
           if(row.signal.aborted)row.onStage('cancelled-provider');else if(state.text&&!state.matches[row.fileToken])row.onStage('reply-received');
           const candidates=[state.matches[row.fileToken],...state.media.filter(item=>item.owner===row.fileToken)].filter(Boolean).filter((item,index,all)=>all.findIndex(value=>value.key===item.key)===index);candidatesFor.set(row,candidates);
           let media=candidates.find(item=>!failedSources.get(row)?.has(item.key));
@@ -822,6 +823,11 @@ export class MuseBrowser {
           return {unsupportedMediaLinks,contextText,replyCount:freshReplies.length,ownedText,namedMedia,anchored: anchor >= 0, shared, interrupted: nextUser >= 0, text: replies.map(node => node.innerText).join('\n\n').trim(), videos, images,
             streaming: visible(document.querySelector(stop)), error: error?.innerText || '' };
         }, { messages: MESSAGES, stop: STOP, notice: NOTICE, marker, otherMarkers: [...this.inFlightMarkers].filter(other => other !== marker),sharedConversation,fileToken,output,acknowledged,earlierAssistantIds });
+        if(output==='video'&&!sharedConversation&&result.anchored&&!result.interrupted&&!result.shared&&!result.videos.length){
+          const scan=await page.evaluate(inspectBatchDOM,{marker,output,turnOnly:true});
+          const posters=scan.media.filter(item=>item.previewId);
+          if(posters.length===1&&scan.media.length===1)result.videos.push(posters[0]);
+        }
         if (!sharedConversation&&(result.shared || (result.interrupted && !result.images.length && !result.videos.length && !result.text))) {
           for (const active of this.inFlightMarkers) this.unsafeMarkers.add(active);
           this.maxConcurrency = 1;
@@ -875,6 +881,15 @@ export class MuseBrowser {
     }
   }
   async downloadMedia(page,media,output,signal){
+    if(output==='video'&&media.previewId){
+      return this.nativeFileQueue.run(()=>readVideoPreview(page,media,signal,async(context,item)=>{
+        const transfer=value=>mediaQueue.run(()=>this.downloadMediaNow(context,value,output,signal),signal);
+        try{return await transfer(item)}catch(error){
+          if(!item.nativeControl||item.nativeDownload||signal.aborted)throw error;
+          return transfer({...item,nativeDownload:true});
+        }
+      }),signal);
+    }
     if(output==='image'&&media.kind!=='image')media={...media,kind:'image'};
     const work=value=>mediaQueue.run(()=>this.downloadMediaNow(page,value,output,signal),signal);
     if(media.nativeDownload)return this.nativeFileQueue.run(()=>work(media),signal);
