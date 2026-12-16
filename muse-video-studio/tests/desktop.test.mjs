@@ -175,6 +175,8 @@ test('desktop embeds login and runs ten real Electron workers with one fixture s
       await waitFor(async () => await studio.locator('.status-badge.cancelled').count() === 10, 'all ten client requests cancelled');
       await waitFor(() => fixture.state.stops === 10, 'Stop reached each Muse conversation');
       await waitFor(() => desktop.context().pages().length === 3, 'cancelled workers disposed');
+      // The slot partition finishes clearing its cookies after the view closes.
+      await waitFor(async()=>await studio.evaluate(async()=>(await (await fetch('/api/status')).json()).activeRequests===0),'slot cleanup completed');
       const status = await studio.evaluate(async () => (await fetch('/api/status')).json());
       assert.equal(status.activeRequests, 0);
     });

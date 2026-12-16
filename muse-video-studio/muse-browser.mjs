@@ -338,6 +338,17 @@ export class MuseBrowser {
     await page.addInitScript(({origin,storage})=>{if(location.origin===origin)for(const [key,value]of Object.entries(storage))if(typeof value==='string'&&sessionStorage.getItem(key)===null)sessionStorage.setItem(key,value)},{origin,storage});
     return page;
   }
+  async releaseSlotPage(){
+    // The isolated driver replaces one prepared view in this account.
+    // Reserve that view synchronously so another job cannot claim it.
+    const lane=this.parallelRoutes.findLast(item=>!item.busy&&item.page);
+    if(!lane)return;
+    const page=lane.page;
+    lane.busy=true;lane.page=null;
+    try{
+      if(!page.isClosed())await (this.active?.destroyWorkerPage?this.active.destroyWorkerPage(page):page.close());
+    }finally{lane.busy=false}
+  }
   async closePreparedPages(){
     const owned=this.active;const lanes=this.parallelRoutes;this.parallelRoutes=[];
     await Promise.allSettled(lanes.filter(lane=>lane.page&&!lane.page.isClosed()).map(lane=>owned?.destroyWorkerPage?owned.destroyWorkerPage(lane.page):lane.page.close()));

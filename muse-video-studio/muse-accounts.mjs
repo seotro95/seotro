@@ -110,6 +110,7 @@ export class MuseAccounts {
   async runSlot(driver,method,data,signal){
     this.runningSlots.set(driver,[data.accountId,driver]);
     try{
+      await this.driver(data.accountId).releaseSlotPage?.();
       return await driver[method]({...data,accountId:1,singleLane:true,submissionGroup:undefined},signal);
     }finally{
       this.runningSlots.delete(driver);
