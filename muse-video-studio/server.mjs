@@ -96,7 +96,7 @@ async function api(req, res, pathname) {
   if (req.method !== 'POST') return json(res, 405, { error: 'Method not allowed' });
   if (req.headers.origin && req.headers.origin !== `http://${req.headers.host}`) return json(res, 403, { error: 'Origin không được phép.' });
   if (!req.headers['content-type']?.startsWith('application/json')) return json(res, 415, { error: 'Cần Content-Type application/json.' });
-  const accountRoute = pathname.match(/^\/api\/account\/(connect|check|close|composer|concurrency|prepare|import|select|proxy|proxy-ip|save)$/);
+  const accountRoute = pathname.match(/^\/api\/account\/(connect|check|close|composer|concurrency|prepare|import|select|proxy|proxy-ip|proxy-import|save)$/);
   const legacyAccountRoute = pathname.match(/^\/api\/accounts\/(\d+)\/(connect|check|close)$/);
   if (!['/api/video', '/api/image', '/api/text','/api/media/recover'].includes(pathname) && !accountRoute && !legacyAccountRoute) return json(res, 404, { error: 'API không tồn tại.' });
   let acquired = false;
@@ -119,6 +119,12 @@ async function api(req, res, pathname) {
       const preparing=action==='prepare';
       if((preparing?(activeAccountRequests.get(accountId)||0)>0:activeRequests>0)||accountBusy||muse.restoring||(!preparing&&preparingAccounts.size)||preparingAccounts.has(accountId))return json(res,409,{error:'Đang có tác vụ hoặc chuẩn bị phiên. Đợi hoàn tất trước khi thay đổi tài khoản.'});
       if(preparing&&preparingAccounts.size>=3)return json(res,429,{error:'ACCOUNT_PREPARE_BUSY: Đang chuẩn bị ba tài khoản. Đợi một phiên hoàn tất.'});
+      if(action==='proxy-import'){
+        if(!muse.importProxies)return json(res,409,{error:'Nhập proxy cần bản desktop.'});
+        accountBusy=accountAcquired=true;
+        await muse.importProxies(data.rows);
+        return json(res,200,{accounts:muse.snapshot()});
+      }
       muse.account(accountId);
       if(preparing){preparingAccounts.add(accountId);preparingAccountId=accountId}else accountBusy=accountAcquired=true;
       if(action==='proxy-ip'){if(!muse.checkProxyIP)return json(res,409,{error:'Kiểm tra IP proxy cần bản desktop.'});const proxy=await muse.checkProxyIP(accountId,abort.signal,data.proxyScene);return json(res,200,{proxy,accounts:muse.snapshot()})}

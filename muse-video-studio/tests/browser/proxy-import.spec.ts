@@ -1,0 +1,32 @@
+import {test,expect} from '@playwright/test';
+test('preview and assign TXT by slot, split inline authentication and keep passwords out of workspace data',async({page})=>{
+ const accounts=Array.from({length:40},(_,i)=>({id:i+1,label:'Muse '+(i+1),state:'ready',authenticated:true,sessionAuthenticated:true,active:true,proxy:{supported:true,enabled:false,server:''}}));
+ await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'browser',embeddedLogin:true,multiAccount:true,accounts}}));
+ const calls:any[]=[];
+ await page.route('**/api/account/proxy-import',route=>{calls.push(route.request().postDataJSON());return route.fulfill({json:{accounts}})});
+ await page.goto('/');
+ await page.getByRole('button',{name:'Nhập proxy TXT'}).click();
+ const file=page.getByLabel('Tệp proxy TXT',{exact:true});
+ const load=(text:string)=>file.setInputFiles({name:'proxy.txt',mimeType:'text/plain',buffer:Buffer.from(text)});
+ await load('bad:0:example:hidden-pass\nserver:8080');
+ await expect(page.getByRole('alert')).toContainText('Dòng 1');
+ await expect(page.getByRole('button',{name:"Áp dụng cho 1 ô",exact:true})).toBeDisabled();
+ await load('server:8080:example:hidden-pass\nhttps://second:9000');
+ await expect(page.locator('.proxy-list tbody tr')).toHaveCount(2);
+ await expect(page.locator('.proxy-import')).not.toContainText('hidden-pass');
+ await page.getByRole('button',{name:'Áp dụng cho 2 ô'}).click();
+ await expect.poll(()=>calls.length).toBe(1);
+ expect(calls[0].rows.map((r:any)=>r.proxyScene)).toEqual([1,2]);
+ expect(calls[0].rows[0].proxy.password).toBe('hidden-pass');
+ await page.getByLabel('Proxy cảnh 1',{exact:true}).click();
+ await page.getByLabel('Bật proxy',{exact:true}).check();
+ const server=page.getByLabel('Địa chỉ proxy',{exact:true});
+ await server.evaluate(el=>{
+  const data=new DataTransfer();data.setData('text/plain','server:8080:guest:hidden-pass');
+  el.dispatchEvent(new ClipboardEvent('paste',{clipboardData:data,bubbles:true,cancelable:true}));
+ });
+ await expect(server).toHaveValue('http://server:8080');
+ await expect(page.getByLabel('Tên đăng nhập proxy')).toHaveValue('guest');
+ await expect(page.getByLabel('Mật khẩu proxy')).toHaveAttribute('type','password');
+ expect(await page.evaluate(()=>JSON.stringify(localStorage))).not.toContain('hidden-pass');
+});

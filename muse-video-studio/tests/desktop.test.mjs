@@ -92,11 +92,16 @@ test('desktop embeds login and runs ten real Electron workers with one fixture s
     if(process.env.MUSE_TEST_SLOT_PROXY==='1'){
       // A closed proxy must fail the IP probe. The local Muse fixture is
       // loopback, so its requests still exercise login transfer and rendering.
-      await studio.getByLabel('Proxy cảnh 1',{exact:true}).click();
-      await studio.getByLabel('Bật proxy',{exact:true}).check();
-      await studio.getByLabel('Địa chỉ proxy',{exact:true}).fill('127.0.0.1:19999');
-      await studio.getByRole('button',{name:'Lưu proxy',exact:true}).click();
-      await studio.getByRole('button',{name:'Đóng',exact:true}).click();
+      await studio.getByRole('button',{name:'Nhập proxy TXT'}).click();
+      await studio.getByLabel('Tệp proxy TXT').setInputFiles({name:'test.txt',mimeType:'text/plain',
+        buffer:Buffer.from('127.0.0.1:19999:fixture:dummy')});
+      await studio.getByRole('button',{name:'Áp dụng cho 1 ô',exact:true}).click();
+      await studio.locator('.proxy-import').waitFor({state:'hidden'});
+      const imported=await studio.evaluate(async()=>(await (await fetch('/api/status')).json()).accounts[0].proxy);
+      assert.equal(imported.slots[1].hasUsername,true);
+      assert.equal(imported.slots[1].hasPassword,true);
+      assert.equal(imported.slots[2],undefined);
+      assert.equal(JSON.stringify(imported).includes('dummy'),false);
       await studio.locator('.proxy-error[aria-label="Proxy cảnh 1"]').waitFor();
       assert.match(await desktop.evaluate(({session})=>session.fromPartition('muse-slot-1-1').resolveProxy('https://muse.ai/')),/127.0.0.1:19999/);
       assert.doesNotMatch(await desktop.evaluate(({session})=>session.fromPartition('persist:muse').resolveProxy('https://muse.ai/')),/127.0.0.1:19999/);

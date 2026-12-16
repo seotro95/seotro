@@ -139,6 +139,10 @@ async function start() {
     },
     onSelect: id=>{for(const owned of hosts.values())owned.hideLogin();host=hosts.get(id);window.webContents.send('studio:account',id);}
   }).load();
+  muse.importProxies=async rows=>{
+    const keys=await proxies.importSlots(rows);
+    void checkProxyKeys(keys);
+  };
   const rememberPort = app.isPackaged && !process.env.PORT;
   runtime = await startStudioServer({ museDriver: muse, embeddedLogin: true, ...(rememberPort ? { port: savedStudioPort() } : {}) });
   // Keep the localStorage origin stable on later launches of a portable app.
@@ -329,8 +333,7 @@ async function start() {
   startup.loading();
   await resetStudioCodeCache();
   await studio.webContents.loadURL(studioURL()).catch(()=>startup.fail('STUDIO_LOAD_FAILED'));
-  async function checkSavedProxies(){
-    const keys=[...proxies.configs.keys()];
+  async function checkProxyKeys(keys){
     async function worker(){
       while(keys.length&&!closing){
         const key=keys.shift();
@@ -338,6 +341,9 @@ async function start() {
       }
     }
     await Promise.all(Array.from({length:Math.min(3,keys.length)},worker));
+  }
+  async function checkSavedProxies(){
+    await checkProxyKeys([...proxies.configs.keys()]);
     if(!closing)setTimeout(checkSavedProxies,300000).unref();
   }
   void muse.restoreSessions(savedAccountIds).catch(()=>{}).then(checkSavedProxies);

@@ -1,4 +1,4 @@
-import {isSlotCount} from '../limits.mjs';
+import {isSlotCount,isAccountId,MAX_SLOTS} from '../limits.mjs';
 const fail=message=>Object.assign(new Error('MUSE_PROXY_INVALID: '+message),{status:400});
 export function normalizeProxy(data,previous){
   if(data?.enabled===false)return null;
@@ -66,18 +66,41 @@ export class AccountProxies {
     this.sessions.set(id,session);
   }
   async configure(id,data){
-    await this.checks.get(id);
-    const config=normalizeProxy(data,this.configs.get(id));
-    const account=Number(String(id).split(':')[0]);
+    await this.commitChanges(Number(String(id).split(':')[0]),new Map([[id,normalizeProxy(data,this.configs.get(id))]]));
+    return this.snapshot(id);
+  }
+  async importSlots(rows){
+    if(!Array.isArray(rows)||!isSlotCount(rows.length))throw fail('Chọn từ 1 đến '+MAX_SLOTS+' ô.');
+    const groups=new Map(),seen=new Set();
+    // Validate every destination and credential before writing the first vault.
+    for(const row of rows){
+      if(!isAccountId(row?.accountId)||!isSlotCount(row.proxyScene)||seen.has(row.proxyScene))
+        throw fail('Ô trùng hoặc tài khoản không hợp lệ.');
+      seen.add(row.proxyScene);
+      const key=this.key(row.accountId,row.proxyScene);
+      if(!groups.has(row.accountId))groups.set(row.accountId,new Map());
+      groups.get(row.accountId).set(key,normalizeProxy({...row.proxy,enabled:true}));
+    }
+    for(const [id,changes] of groups)await this.commitChanges(id,changes);
+    return [...groups.values()].flatMap(group=>[...group.keys()]);
+  }
+  async commitChanges(account,changes){
+    await Promise.all([...changes.keys()].map(key=>this.checks.get(key)));
     const next=new Map(this.configs);
-    if(config)next.set(id,config);else next.delete(id);
+    for(const [key,config] of changes){
+      if(config)next.set(key,config);else next.delete(key);
+    }
     const slots=this.slots(account,next,(_,value)=>value);
     await this.storage.write(account,'proxy',{...(next.get(account)||{enabled:false}),slots});
-    await this.sessions.get(id)?.clearAuthCache?.();
-    if(config)this.configs.set(id,config);else this.configs.delete(id);
-    this.ipStatus.delete(id);
-    if(this.sessions.has(id))await this.apply(id,this.sessions.get(id));
-    return this.snapshot(id);
+    this.configs=next;
+    for(const key of changes.keys()){
+      this.ipStatus.delete(key);
+      const session=this.sessions.get(key);
+      if(session){
+        await session.clearAuthCache?.();
+        await this.apply(key,session);
+      }
+    }
   }
   credentials(contents,info){
     if(!info.isProxy)return null;

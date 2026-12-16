@@ -83,3 +83,10 @@
 .proxy-error{color:#ff9399;background:#421e2c;border-color:#8a3542}
 .proxy-checking,.proxy-unknown{color:#f2c46c}
 .proxy-form{background:#121b2e;display:grid;gap:10px}
+.proxy-import pre,.proxy-list{background:#0c1321;border:1px solid #33445f;border-radius:8px;overflow:auto}
+.proxy-import pre{line-height:1.7;padding:12px;color:#c7d6ee}
+.proxy-list{max-height:36vh;margin:14px 0}
+.proxy-list table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}
+.proxy-list th,.proxy-list td{padding:10px;border-bottom:1px solid #27344a;overflow-wrap:anywhere}
+.proxy-list th{position:sticky;top:0;background:#1c2941}
+.proxy-list small{display:block;color:#ffc67a}
