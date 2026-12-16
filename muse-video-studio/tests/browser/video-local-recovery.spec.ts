@@ -1,0 +1,24 @@
+import {test,expect} from '@playwright/test';
+import {readFile} from 'node:fs/promises';
+test('an already downloaded video goes to the chosen failed slot, keeps its output name and survives reload',async({page})=>{
+  let requests=0;
+  await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'adapter',accounts:[],maxConcurrency:10}}));
+  await page.route('**/api/video',route=>{requests++;return route.fulfill({status:409,json:{error:'MUSE_VIDEO_NOT_ATTACHED: missing attachment'}})});
+  await page.goto('/');
+  await page.getByLabel('Kịch bản cảnh 1',{exact:true}).fill('Recovered landscape.');
+  await page.getByLabel('Tên tệp cảnh 1',{exact:true}).fill('021');
+  const slot=page.getByTestId('scene-1');
+  await slot.getByRole('button',{name:'Tạo cảnh này'}).click();
+  const picker=slot.getByLabel('Chọn video đã tải cho ô 1',{exact:true});
+  const buffer=await readFile(new URL('../../public/demo.mp4',import.meta.url));
+  await picker.setInputFiles({name:'CLIP_002_abc12345.mp4',mimeType:'video/mp4',buffer});
+  await expect(slot.locator('video')).toHaveCount(0);
+  await picker.setInputFiles({name:'video.mp4',mimeType:'video/mp4',buffer});
+  await expect(slot.locator('video')).toHaveCount(1);
+  await page.reload();
+  await expect(slot.locator('video')).toHaveCount(1);
+  const download=page.waitForEvent('download');
+  await slot.getByLabel('Tải cảnh 1',{exact:true}).click();
+  expect((await download).suggestedFilename()).toBe('021.mp4');
+  expect(requests).toBe(1);
+});

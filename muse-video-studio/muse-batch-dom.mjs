@@ -1,6 +1,6 @@
 // Self-contained function evaluated inside the owned Muse frame. Stable media
 // keys, rather than identities of transient React nodes, exclude old history.
-export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],captureOnly=false,beforeMarker=false,acknowledged=false,allowSingle=false,bindings={},output='video',allowScopedLabels=false,turnOnly=false}){
+export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],captureOnly=false,beforeMarker=false,acknowledged=false,allowSingle=false,bindings={},output='video',allowScopedLabels=false,turnOnly=false,revealToken}){
   const compact=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]/g,'');
   const hash=value=>{let n=2166136261;for(let i=0;i<value.length;i++)n=Math.imul(n^value.charCodeAt(i),16777619);return (n>>>0).toString(16)+':'+value.length};
   const key=value=>{try{const url=new URL(value,location.href);if(url.protocol==='data:')return 'data:'+hash(url.href);url.hash='';for(const name of [...url.searchParams.keys()])if(/^(?:x-amz-.+|signature|expires|key-pair-id|policy|width|height|dpr|quality)$/i.test(name))url.searchParams.delete(name);url.searchParams.sort();return url.href}catch{return value}};
@@ -29,8 +29,13 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   // Some generated images are exposed only as an extensionless file action.
   // Keep those candidates for the same unique-label attribution used by native
   // image cards; an ordinary citation or an unbound control is never a result.
+  const videoLinkIntent=node=>output==='video'&&(
+    native(node.href)||node.hasAttribute('download')||
+    /^(?:download|tải xuống|tải về)$/i.test((node.getAttribute('aria-label')||node.getAttribute('title')||node.textContent||'').trim())||
+    /\b(?:view|open|download|save|play)\s+(?:(?:the|generated|original|full[ -]?size|this|your)\s+)*(?:video|clip|mp4)\b|(?:xem|mở|tải|lưu)\s+(?:video|clip)|\.(?:mp4|webm|mov)\b/i.test(
+      [node.textContent,node.getAttribute('aria-label'),node.getAttribute('title')].filter(Boolean).join(' ')));
   const imageLinkIntent=node=>output==='image'&&(native(node.href)||/\b(?:view|open|download|save)\s+(?:(?:the|generated|original|full[ -]?size|this|your)\s+)*(?:image|photo|picture)\b|(?:xem|mở|tải|lưu)\s+(?:hình\s+)?ảnh/i.test([node.textContent,node.getAttribute('aria-label'),node.getAttribute('title')].filter(Boolean).join(' ')));
-  const mediaLink=node=>node.matches('a[href]')&&(/\.(?:mp4|webm|mov|png|jpe?g|webp|avif|gif)(?:$|[?#])/i.test(node.href)||Boolean(node.getAttribute('download'))||/^(?:video|image)\//i.test(node.type||'')||/download|tải về/i.test(node.textContent||'')||imageLinkIntent(node));
+  const mediaLink=node=>node.matches('a[href]')&&(/\.(?:mp4|webm|mov|png|jpe?g|webp|avif|gif)(?:$|[?#])/i.test(node.href)||Boolean(node.getAttribute('download'))||/^(?:video|image)\//i.test(node.type||'')||/download|tải về/i.test(node.textContent||'')||imageLinkIntent(node)||videoLinkIntent(node));
   const smallScope=node=>node.querySelectorAll(output==='video'?'video':'img').length<=1&&[...node.querySelectorAll('a[href]')].filter(mediaLink).length<=1;
   const elementOwner=element=>{
     let node=element;let own=owners(evidence(element));
@@ -54,8 +59,11 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
     if(!src||(!captureOnly&&foreign(element)))return;
     let id=key(src);const anchor=element.matches('a[href]'),nativeControl=anchor&&clickSafe(src),url=(()=>{try{return new URL(src,location.href)}catch{return null}})();
     const placeholder=nativeControl&&(url?.protocol==='about:'||(url?.origin===location.origin&&url?.pathname===location.pathname&&url?.search===location.search));
-    const explicit=placeholder?strongOwner(element):null;if(placeholder&&!explicit){unsupported.push({owner:elementOwner(element),kind,scheme:url?.protocol||'invalid',locationClass:'unbound-download-control',element:element.tagName.toLowerCase()});return;}
-    if(placeholder)id='muse-file-action:'+explicit;
+    const explicit=placeholder?strongOwner(element):null;if(placeholder&&!explicit&&!(videoLinkIntent(element)&&downloadControl(element))){unsupported.push({owner:elementOwner(element),kind,scheme:url?.protocol||'invalid',locationClass:'unbound-download-control',element:element.tagName.toLowerCase()});return;}
+    if(placeholder){
+      element.dataset.museStudioFileId||=crypto.randomUUID();
+      id='muse-file-action:'+(explicit||element.dataset.museStudioFileId);
+    }
     const nativeDownload=anchor&&(placeholder||native(src)||(!valid(src)&&nativeControl));
     if(!valid(src)&&!nativeDownload){const url=(()=>{try{return new URL(src,location.href)}catch{return null}})();unsupported.push({owner:elementOwner(element),kind,scheme:url?.protocol||'invalid',locationClass:url?url.hostname?'authority':url.pathname.startsWith('/')?'absolute':'opaque':'invalid',element:element.tagName.toLowerCase()});return;}
     if(!captureOnly&&seen.has(id))return;
@@ -72,7 +80,19 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   };
 
   for(const reply of replies){
-    for(const player of reply.querySelectorAll('video'))add(player,player.currentSrc||player.getAttribute('src')||player.querySelector('source[src]')?.src,'video',2);
+    for(const player of reply.querySelectorAll('video')){
+      const source=player.querySelector('source[src],source[data-src]');
+      const src=player.currentSrc||player.getAttribute('src')||player.getAttribute('data-src')||
+        player.getAttribute('data-video-url')||source?.getAttribute('src')||source?.getAttribute('data-src');
+      add(player,src,'video',2);
+    }
+    if(output==='video')for(const card of reply.querySelectorAll('[data-video-url]:not(video),[data-video-src],[data-download-url]')){
+      if(card.matches('a[href]')||card.querySelector('video'))continue;
+      const src=card.getAttribute('data-video-url')||card.getAttribute('data-video-src');
+      const file=card.getAttribute('data-download-url');
+      if(src)add(card,src,'video',1);
+      else if(file&&/\.(?:mp4|webm|mov)(?:$|[?#])/i.test(file))add(card,file,'video',1);
+    }
     if(output==='image'||captureOnly)for(const image of reply.querySelectorAll('img')){
       const lazy=image.getAttribute('data-src')||image.getAttribute('data-original');
       const loaded=image.complete&&image.naturalWidth>=128&&image.naturalHeight>=128;
@@ -82,14 +102,15 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
     for(const link of reply.querySelectorAll('a[href]')){
       const name=[link.href,link.download||'',link.type||'',...(output==='image'?[link.textContent||'']:[])].join(' ');let kind=/\.(mp4|webm|mov)(?:$|[?#\s])|video\//i.test(name)?'video':/\.(png|jpe?g|webp|avif|gif)(?:$|[?#\s])|image\//i.test(name)?'image':null;
       const uncertain=!kind;const direct=owners([link.textContent,link.download,link.href].join(' ')).length===1;const downloadable=Boolean(link.getAttribute('download'))||/download|tải(?:\s+(?:về|video|ảnh|file|tệp))?/i.test(link.textContent||'');
-      if(!kind&&(captureOnly||direct||(downloadable&&elementOwner(link))||imageLinkIntent(link)))kind=output;if(kind)add(link,link.href,kind,uncertain?3:0,uncertain);
+      if(!kind&&(captureOnly||direct||(downloadable&&elementOwner(link))||imageLinkIntent(link)||videoLinkIntent(link)))kind=output;if(kind)add(link,link.href,kind,uncertain?3:0,uncertain);
     }
     for(const button of reply.querySelectorAll('button,[role="button"]'))if(downloadControl(button)&&(!foreign(button)||captureOnly)){
+      if(output==='video'&&button.closest('a[href]'))continue;
       button.dataset.museStudioFileId||=crypto.randomUUID();const id='muse-file-control:'+button.dataset.museStudioFileId;
-      // An image download button can be in its own native card, with the CLIP
+      // A download button can be in its own native card, with the CLIP
       // caption in a neighbouring assistant message. Collect it without an
       // owner and let the bounded one-to-one graph below establish ownership.
-      if(!captureOnly&&(seen.has(id)||(output!=='image'&&!elementOwner(button))))continue;
+      if(!captureOnly&&seen.has(id))continue;
       const name=[button.getAttribute('aria-label'),button.getAttribute('title'),button.innerText].join(' ');
       const kind=/\bvideo\b|video/i.test(name)?'video':/\bimage\b|ảnh/i.test(name)?'image':output;
       assets.set(id,{key:id,src:id,kind,rank:20,uncertain:true,nativeDownload:true,nativeControl:true,nativeButton:true,nativeId:button.dataset.museStudioFileId,owner:elementOwner(button)});
@@ -116,6 +137,17 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   };
   const captions=new Map(all.filter(node=>node.getAttribute('data-message-role')==='assistant').map(node=>[node,captionInfo(node)]));
   const messageKeys=new Map();for(const source of sources)if(source.kind===output){if(!messageKeys.has(source.reply))messageKeys.set(source.reply,new Set());messageKeys.get(source.reply).add(source.key);}
+  // A video and its own download action may share a single result card.
+  // Never collapse multiple players or multiple unrelated links to one result.
+  const aliases=new Map();
+  if(output==='video')for(const ids of messageKeys.values()){
+    if(ids.size!==2)continue;
+    const pair=[...ids].map(id=>assets.get(id));
+    const file=pair.find(item=>item?.rank===2);
+    const action=pair.find(item=>item?.nativeButton);
+    if(!file||!action||file.owner||action.owner||file.ambiguous||action.ambiguous)continue;
+    aliases.set(file.key,action);ids.delete(action.key);
+  }
   const cardKeys=node=>[...(messageKeys.get(node)||[])];
   const linked=new Set();
   if(!captureOnly)for(const [owner,id]of Object.entries(bindings)){
@@ -127,7 +159,7 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   // the two neighbouring sections, bounded by another label or a user turn.
   // Only a one-to-one assignment forced in every maximum matching is accepted.
   const candidates=new Map();
-  const rawForeignMedia=node=>[...node.querySelectorAll(output==='image'?'video,img,a[href],button,[role="button"]':'video,img,a[href]')].some(element=>foreign(element));
+  const rawForeignMedia=node=>[...node.querySelectorAll('video,img,a[href],button,[role="button"],[data-video-url],[data-video-src]')].some(element=>foreign(element));
   if(!captureOnly)for(const reply of replies){
     if(previousTexts.has(hash(reply.textContent||'')))continue;
     const info=captions.get(reply),labels=[...(info?.declared||[]),...(info?.foreignDeclared||[])];
@@ -156,11 +188,21 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
     const asset=assets.get(id);if(owner.startsWith('foreign:')){assets.delete(id);continue;}
     asset.owner=owner;asset.attribution='unique-label-scope';linked.add(id);
   }
+  for(const [key,action]of aliases){
+    const file=assets.get(key);
+    if(file?.owner&&!file.ambiguous&&!action.owner)action.owner=file.owner;
+  }
+  // Trigger lazy rendering by revealing the labelled section, without
+  // activating a player, navigating to a different chat or submitting a prompt.
+  if(revealToken&&anchor>=0&&output==='video'){
+    const caption=replies.find(node=>captions.get(node)?.declared.has(revealToken));
+    if(caption)caption.scrollIntoView({block:'center',behavior:'instant'});
+  }
   const captionLinked=linked.size;
   const media=[...assets.values()];if(captureOnly)return {keys:media.map(item=>item.key),texts:replies.map(node=>hash(node.textContent||''))};
   const matches={};for(const row of rows){const owned=media.filter(item=>item.kind===output&&item.owner===row.fileToken).sort((a,b)=>a.rank-b.rank);if(owned[0])matches[row.fileToken]=owned[0]}
   const unclaimed=media.filter(item=>item.kind===output&&!item.owner);
-  if(allowSingle&&rows.length===1&&!matches[rows[0].fileToken]&&unclaimed.length===1)matches[rows[0].fileToken]=unclaimed[0];
+  if(allowSingle&&rows.length===1&&(output!=='video'||!unclaimed.some(item=>item.ambiguous||item.nativeButton||item.uncertain))&&!matches[rows[0].fileToken]&&unclaimed.length===1)matches[rows[0].fileToken]=unclaimed[0];
   const freshReplies=replies.filter(node=>!previousTexts.has(hash(node.textContent||''))&&(!foreign(node)||captions.get(node)?.declared.size));
   const text=freshReplies.map(node=>node.innerText).join('\n\n').trim();
   const rowTexts={},general=[];
@@ -168,6 +210,11 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   const rowErrors={};for(const reply of freshReplies)for(const notice of reply.querySelectorAll('[data-testid="assistant-response-error-notice"]')){const owner=elementOwner(notice);if(owner)rowErrors[owner]=notice.innerText}
   const completedRows=new Set([...freshReplies.flatMap(node=>[...(captions.get(node)?.completed||[])]),...media.map(item=>item.owner).filter(Boolean)]).size;
   const sceneId=token=>Number(rows.find(row=>row.fileToken===token)?.label?.match(/CLIP[ _-]*(\d{3})/i)?.[1])||null;
-  const replyLayout=all.slice(Math.max(anchor+1,all.length-24)).map((node,index)=>({index:Math.max(anchor+1,all.length-24)+index,role:node.getAttribute('data-message-role')||'unknown',mediaSources:cardKeys(node).length,completedScenes:[...(captions.get(node)?.completed||[])].map(sceneId).filter(Boolean),headingScenes:[...(captions.get(node)?.declared||[])].map(sceneId).filter(Boolean),pendingHeading:Boolean(captions.get(node)?.pendingHeading),foreignCompletion:Boolean(captions.get(node)?.foreignCompleted),progress:/still (?:running|processing)|as (?:soon as|it finishes)|I[’']ll send|đang (?:tạo|chạy)|còn .*đang/i.test(node.innerText||'')}));
-  return {anchored:anchor>=0,text,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming:Boolean(document.querySelector('[data-testid="hatch-composer-stop-button"]')?.getClientRects().length),matches,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')};
+  const replyLayout=all.slice(Math.max(anchor+1,all.length-24)).map((node,index)=>({index:Math.max(anchor+1,all.length-24)+index,role:node.getAttribute('data-message-role')||'unknown',mediaSources:cardKeys(node).length,players:node.querySelectorAll('video').length,links:node.querySelectorAll('a[href]').length,controls:node.querySelectorAll('button,[role="button"]').length,completedScenes:[...(captions.get(node)?.completed||[])].map(sceneId).filter(Boolean),headingScenes:[...(captions.get(node)?.declared||[])].map(sceneId).filter(Boolean),pendingHeading:Boolean(captions.get(node)?.pendingHeading),foreignCompletion:Boolean(captions.get(node)?.foreignCompleted),progress:/still (?:running|processing)|as (?:soon as|it finishes)|I[’']ll send|đang (?:tạo|chạy)|còn .*đang/i.test(node.innerText||'')}));
+  const deliveryConfirmed=output==='video'&&rows.length>0&&anchor>=0&&(
+    new RegExp('\\bbatch\\s+'+(marker?.match(/^studio-batch-([a-f0-9]{8})/i)?.[1]||'missing')+'\\s+(?:is\\s+)?complete[d]?\\b[^\\n]{0,60}\\b'+rows.length+'\\s+(?:clips?|videos?)\\s+delivered','i').test(text)||
+    (!all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')&&
+      /\bverified the delivered file has video\b/i.test(text)&&
+      rows.every(row=>freshReplies.some(node=>captions.get(node)?.declared.has(row.fileToken)))));
+  return {deliveryConfirmed,anchored:anchor>=0,text,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming:Boolean(document.querySelector('[data-testid="hatch-composer-stop-button"]')?.getClientRects().length),matches,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')};
 }

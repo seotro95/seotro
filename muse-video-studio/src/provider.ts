@@ -197,3 +197,33 @@ export async function downloadMediaBatch(items: { media: MediaResult; id: number
 }
 export const providerStatus = () => api('/api/status');
 export const accountAction = (action: 'connect' | 'check' | 'close' | 'composer' | 'concurrency' | 'import' | 'select' | 'prepare' | 'proxy' | 'proxy-ip' | 'proxy-import' | 'save', data: Record<string, unknown> = {},signal?:AbortSignal) => api(`/api/account/${action}`, data,signal);
+
+// A local fallback for a completed Muse reply that exposes no file control.
+export async function readSavedVideo(file:File,settings:Settings):Promise<MediaResult>{
+  const ext=file.name.split('.').pop()?.toLowerCase();
+  const mimeType=ext==='mp4'?'video/mp4':ext==='mov'?'video/quicktime':ext==='webm'?'video/webm':'';
+  if(!mimeType||!file.size||file.size>128*1024*1024)throw Error('Chọn tệp MP4, MOV hoặc WebM tối đa 128 MB.');
+  const url=URL.createObjectURL(file);
+  const player=document.createElement('video');
+  try{
+    const metadata=await new Promise<{width:number;height:number;duration:number}>((resolve,reject)=>{
+      const fail=()=>reject(Error('Không mở được video. Hãy kiểm tra tệp hoặc chọn bản MP4 khác.'));
+      const timer=setTimeout(fail,15000);
+      player.onerror=()=>{clearTimeout(timer);fail()};
+      player.onloadedmetadata=()=>{
+        clearTimeout(timer);
+        if(!player.videoWidth||!player.videoHeight||!Number.isFinite(player.duration)||player.duration<=0)return fail();
+        resolve({width:player.videoWidth,height:player.videoHeight,duration:player.duration});
+      };
+      player.preload='metadata';player.src=url;
+    });
+    const base64=await new Promise<string>((resolve,reject)=>{
+      const reader=new FileReader();
+      reader.onerror=()=>reject(Error('Không đọc được tệp video.'));
+      reader.onload=()=>resolve(String(reader.result).split(',')[1]);
+      reader.readAsDataURL(file);
+    });
+    return {kind:'video',base64,mimeType,url,demo:false,metadata,requestedResolution:settings.resolution,aspectRatio:settings.aspectRatio};
+  }catch(error){URL.revokeObjectURL(url);throw error}
+  finally{player.removeAttribute('src');player.load()}
+}

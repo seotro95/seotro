@@ -656,12 +656,13 @@ export class MuseBrowser {
       const common=prefixes.every(value=>value&&value.head===prefixes[0]?.head)?prefixes[0].head:'';
       rows.forEach((row,index)=>{row.sourceClip=Number((prefixes[index]?.scene||row.prompt).trim().match(/^CLIP[ _-]*(\d{1,4})\b/i)?.[1])||undefined});
       const tasks=rows.map((row,index)=>`[BEGIN_CLIP ${row.label} ${row.fileToken}]\n${common?prefixes[index].scene:row.prompt}\n[END_CLIP ${row.fileToken}]`).join('\n\n');
-      const message=`[${marker}]\nCreate ${rows.length} independent ${output==='video'?'video':'image'} file${rows.length===1?'':'s'} now in this ONE request. Each task below is a separate output; use the available generation tool for every task. ${output==='video'?'Keep the requested duration for EACH video; do not stitch the tasks into one long film.':''} Do not just write a plan or ask whether to start.\nFor each result, put its CLIP label in the same list item or heading as its native attachment or real download link. Preserve the real working URL; never invent file paths or rename files just for tracking. If a task cannot be generated, give its label and concrete reason.\n\n${common?'Apply these instructions to EACH task:\n'+common+'\n\n':''}${tasks}`;
+      const message=`[${marker}]\nCreate ${rows.length} independent ${output==='video'?'video':'image'} file${rows.length===1?'':'s'} now in this ONE request. Each task below is a separate output; use the available generation tool for every task. ${output==='video'?'Keep the requested duration for EACH video; do not stitch the tasks into one long film. Include a final list with one real downloadable video attachment or working download link per completed clip, labelled with the exact CLIP code. Keep links and labels together even if previews were sent earlier.':''} Do not just write a plan or ask whether to start.\nFor each result, put its CLIP label in the same list item or heading as its native attachment or real download link. Preserve the real working URL; never invent file paths or rename files just for tracking. If a task cannot be generated, give its label and concrete reason.\n\n${common?'Apply these instructions to EACH task:\n'+common+'\n\n':''}${tasks}`;
       const maxLength=Number(await editor.getAttribute('maxlength'));if(maxLength>0&&message.length>maxLength)throw fail('MUSE_BATCH_TOO_LONG','Yêu cầu gộp vượt độ dài Muse cho phép. Chưa gửi prompt; chuyển sang từng ô và giữ đủ nội dung.',409);
       if(rows[0].image)await this.attach(page,rows[0].image);
       editor=await this.writeMessage(page,message,group.control.signal);group.control.signal.throwIfAborted();
       for(const row of rows){row.onSubmit();this.sharedSignals.set(row.fileToken,row.signal)}sent=true;
       await editor.press('Enter');
+      let revealToken,nextRevealAt=0,revealIndex=0,deliveryConfirmed=false;
       let acknowledged=false,lastSignature='',stableSince=Date.now();const ackDeadline=Date.now()+Math.min(this.submitTimeoutMs,this.timeoutMs);
       while(Date.now()<budget&&!group.cancelled){
         if(this.sharedSignals.size>rows.length)overlapped=true;
@@ -670,11 +671,20 @@ export class MuseBrowser {
           if(!this.sharedStopPromise)this.sharedStopPromise=(async()=>{await page.locator(STOP).first().evaluate(button=>button.click(),undefined,{timeout:3000}).catch(()=>{});await pause(200)})();
           await this.sharedStopPromise;for(const row of rows)if(!row.done)row.reject(row.signal.reason||fail('ABORTED','Đã dừng lượt tạo.'));return;
         }
-        const state=await page.evaluate(inspectBatchDOM,{marker,rows:rows.map(row=>({fileToken:row.fileToken,label:row.label,sourceClip:row.sourceClip})),baseline,baselineTexts:snapshot.texts,acknowledged,bindings,output,allowScopedLabels:!overlapped,allowSingle:!overlapped&&rows.length===1&&this.sharedSignals.size===1});
+        const state=await page.evaluate(inspectBatchDOM,{marker,rows:rows.map(row=>({fileToken:row.fileToken,label:row.label,sourceClip:row.sourceClip})),baseline,baselineTexts:snapshot.texts,acknowledged,bindings,output,revealToken,allowScopedLabels:!overlapped,allowSingle:!overlapped&&rows.length===1&&this.sharedSignals.size===1});
+        revealToken=undefined;
+        deliveryConfirmed||=state.deliveryConfirmed;
+        if(deliveryConfirmed&&state.anchored&&!state.otherUserAfterAnchor&&!state.streaming&&!overlapped&&Date.now()>=nextRevealAt){
+          const missing=rows.filter(row=>!row.done&&!state.matches[row.fileToken]);
+          if(missing.length&&revealIndex<rows.length*2){
+            revealToken=missing[revealIndex++%missing.length].fileToken;
+            nextRevealAt=Date.now()+900;
+          }
+        }
         if(state.anchored&&!acknowledged){acknowledged=true;for(const row of rows)if(!row.done)row.onStage('submitted')}
         if(!acknowledged&&Date.now()>=ackDeadline)throw fail('MUSE_SUBMIT_NOT_ACKNOWLEDGED','Muse chưa xác nhận đã nhận yêu cầu gộp. Tool không tự gửi trùng.',504);
         const signature=JSON.stringify([state.text,state.media.map(item=>item.key)]);if(signature!==lastSignature){lastSignature=signature;stableSince=Date.now()}
-        const unique=new Set(state.media.filter(item=>!item.uncertain).map(item=>item.owner||item.key)).size;
+        const unique=new Set(state.media.filter(item=>!item.uncertain||item.owner).map(item=>item.owner||item.key)).size;
         for(const row of rows){
           if(row.done)continue;
           row.onObservation?.({checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:state.replyCount,visibleVideos:output==='video'?unique:0,visibleImages:output==='image'?unique:0,matchedMedia:Boolean(state.matches[row.fileToken]),matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,mediaActions:state.media.map(item=>({kind:item.kind,action:item.nativeButton?'download-button':item.nativeDownload?'native-link':'direct-file',protocol:(()=>{try{return new URL(item.src,page.url()).protocol}catch{return 'invalid'}})(),sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),clipLabels:rows.map(item=>({sceneId:item.sceneId,label:item.label,sourceClip:item.sourceClip||null})),unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'batch',reply:replyPreview(state.text),batchSize:rows.length,messagesSent:1,waitLimitSeconds:250});
@@ -698,12 +708,15 @@ export class MuseBrowser {
         // An explicit started-generation reply also frees the composer for an
         // additional card; it never marks the current result as completed.
         if(release&&!state.streaming&&(Object.keys(state.matches).length||replyStarted(state.text))){release();release=null}
-        if(!state.streaming&&!state.media.length&&state.text&&Date.now()-stableSince>=this.replyQuietMs){
+        if(deliveryConfirmed&&!state.streaming&&!downloads.size&&!state.media.length&&Date.now()-stableSince>=30000)
+          throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo đã giao video nhưng không thấy tệp tải trong cuộc trò chuyện. Không gửi lại prompt.',409);
+        if(!deliveryConfirmed&&!state.streaming&&!state.media.length&&state.text&&Date.now()-stableSince>=this.replyQuietMs){
           const problem=replyProblem(state.generalText);if(problem){const error=fail(problem,`Muse chưa tạo ${output==='video'?'video':'ảnh'} cho lượt gộp: ${replyPreview(state.generalText)}`,422);if(problem==='MUSE_PARALLEL_LIMIT'&&/no (?:videos?|images?|generations?) (?:were|was|have been|has been) (?:created|started)|did not start any|chưa tạo.*(?:video|ảnh) nào|không tạo được.*(?:video|ảnh) nào/i.test(state.generalText))error.safeSerialRetry=true;throw error;}
         }
         if(!state.streaming&&state.unclaimed&&state.completedRows>=rows.length&&this.sharedSignals.size<=rows.filter(row=>!row.done).length&&Date.now()-stableSince>=Math.max(8000,this.replyQuietMs))throw fail('MUSE_BATCH_UNMATCHED',`Đã thấy ${unique} nguồn media và nhãn hoàn thành nhưng chỉ ghép được ${Object.keys(state.matches).length}/${rows.length} ô. Dùng Nhận lại từ Muse để chỉ lấy tệp đã tạo, không gửi lại prompt.`,409);
         await pause(this.pollMs);
       }
+      if(deliveryConfirmed)throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo đã giao video nhưng chưa tìm thấy tệp khớp với ô này. Mở đúng cuộc trò chuyện và bấm Nhận lại từ Muse.',409);
       throw fail('MUSE_TIMEOUT','Đã hết thời gian của lượt tạo, trước giới hạn 250 giây. Tool không tự tạo lại yêu cầu đã gửi.',504);
     }catch(error){rejectPending(error)}finally{
       release?.();
@@ -726,10 +739,11 @@ export class MuseBrowser {
       }
       if(!saved)throw fail('MUSE_RECOVER_HISTORY_MISSING','Chưa thấy lượt gộp có đúng số ô và toàn bộ prompt này. Mở đúng cuộc trò chuyện trong Đăng nhập Muse trong tool, mở rộng tin nhắn prompt nếu đang thu gọn rồi Nhận lại. Chưa gửi lệnh tạo mới.',404);
       const baseline=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,captureOnly:true,beforeMarker:true,output:data.output});
-      const deadline=Date.now()+Math.min(15000,this.timeoutMs);let state;
+      const deadline=Date.now()+Math.min(25000,this.timeoutMs);let state,revealed=false;
       do{
         signal.throwIfAborted();
-        state=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:true});
+        state=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:true,revealToken:revealed?undefined:saved.fileToken});
+        revealed=true;
         progress.observation={checkedAt:new Date().toISOString(),messageAcknowledged:true,assistantReplies:state.replyCount,visibleVideos:data.output==='video'?state.media.length:0,visibleImages:data.output==='image'?state.media.length:0,matchedMedia:Boolean(state.matches[saved.fileToken]),matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'saved-batch',reply:replyPreview(state.text),batchSize:saved.rows.length,messagesSent:0,recoveryOnly:true,waitLimitSeconds:250};
         if(!state.matches[saved.fileToken]){const withinTurn=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:true,turnOnly:true});if(withinTurn.matches[saved.fileToken])state=withinTurn;}
         const media=state.matches[saved.fileToken];
@@ -737,6 +751,7 @@ export class MuseBrowser {
         if(media){progress.phase='downloading';let lastError;const candidates=[media,...state.media.filter(item=>item.owner===saved.fileToken&&item.key!==media.key)];for(const candidate of candidates){try{const result=await this.downloadMedia(frame,{...candidate,tryMissingControl:true},data.output,signal);progress.phase='done';return result}catch(error){if(signal.aborted)throw error;lastError=error}}throw lastError;}
         await pause(Math.min(300,this.pollMs),signal);
       }while(Date.now()<deadline);
+      if(state?.deliveryConfirmed)throw fail('MUSE_VIDEO_NOT_ATTACHED',`Muse báo đã giao video. Chưa thấy tệp khớp với ô ${data.sceneId}. Không gửi lại prompt.`,409);
       throw fail('MUSE_RECOVER_NO_MATCH',`Lượt đã tạo có ${state?.media.length||0} nguồn media, chưa đối chiếu được tệp cho ô ${data.sceneId}. Chưa gửi prompt hoặc tạo thêm tệp.`,409);
     }catch(error){progress.phase=signal.aborted?'cancelled':'error';throw error}
     finally{progress.active=false;release?.();}

@@ -13,6 +13,21 @@ test('five native cards with thirteen replies and delayed interleaved captions c
   for(const release of [...fixture.state.pending.values()].reverse())release();const results=await all;assert.equal(results.length,5);assert.equal(driver.maxConcurrency,5,'Attribution must not lower working concurrency to one');
   const editor=driver.active.page.locator('#fixture-editor');await editor.fill('Keep this unrelated unsent draft');
   const before={messages:fixture.state.chatMessages.length,submitted:fixture.state.submitted.length,pages:driver.active.page.context().pages().length};
+  // Re-render history as separate, lazy players with no src, plus a model
+  // disclaimer. The output must still be the exact original file for each slot.
+  await driver.active.page.evaluate(()=>{
+    const videos=[...document.querySelectorAll('[data-message-role="assistant"] video')].filter(v=>v.src.includes('/generated-'));
+    if(videos.length!==5)throw Error('missing fixture videos');
+    for(const video of videos){
+      const placeholder=document.createElement('video');
+      placeholder.dataset.src=video.src;
+      video.replaceWith(placeholder);
+    }
+    const heading=document.querySelector('[data-message-role="assistant"] h3');
+    const notice=document.createElement('p');
+    notice.textContent="I can't confirm the requested Omni 1.1 Flash model, as the video tool doesn't expose model selection. I verified the delivered file has video only.";
+    heading.parentNode.appendChild(notice);
+  });
   const recovered=await Promise.all(requests.map(data=>pool.recoverMedia({...data,output:'video'},control.signal)));
   for(let i=0;i<5;i++)assert.equal(recovered[i].base64,results[i].base64,'Exact original file must return to its original scene');
   assert.equal(fixture.state.chatMessages.length,before.messages);assert.equal(fixture.state.submitted.length,before.submitted);assert.equal(driver.active.page.context().pages().length,before.pages);assert.equal(await editor.inputValue(),'Keep this unrelated unsent draft');assert.equal(pool.usage.size,0);

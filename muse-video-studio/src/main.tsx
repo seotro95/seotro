@@ -7,7 +7,7 @@ import { createRoot } from 'react-dom/client';
 import { Play, Download, FileText, Users, ShieldPlus, ImagePlus, ScanFace, WandSparkles, Clapperboard, X, Check, ChevronDown, RefreshCw, Square, Settings2, Activity, ArrowRight, Copy, Upload, FolderOpen, CircleAlert, Video, Link2, Trash2, Film, FlaskConical, CheckCheck, LoaderCircle } from 'lucide-react';
 import { ADVENTURE, RUNWAY, MUSE_MODELS, visibleSlotIds, visibleWorkspace, normalizeSlotIds, accountForScene, normalizeSettings, restoreWorkspace, createScenes, parseScriptEntries, accountLayout, accountPool, normalizeAccountIds, normalizeLaneOverrides, lanesForAccount, errorInfo, meetsResolution, RENDER_KEYS,renderingSettings,sceneSettings } from './core.ts';
 import type { Scene, Settings, Reference, Status, Mode, Output, MediaResult } from './core.ts';
-import { generateVideo, generateImage, recoverGeneratedMedia, enhancePrompt, readImage, downloadVideo, downloadMediaBatch, chooseExportDirectory, releaseVideo, providerStatus, accountAction } from './provider.ts';
+import { generateVideo, generateImage, recoverGeneratedMedia, readSavedVideo, enhancePrompt, readImage, downloadVideo, downloadMediaBatch, chooseExportDirectory, releaseVideo, providerStatus, accountAction } from './provider.ts';
 import { loadMedia, saveMedia, deleteMedia, clearMedia, deleteVideoMedia } from './media-library.ts';
 import type { SavedMedia } from './media-library.ts';
 import {parseAutomationBatch,apiError} from './automation.ts';
@@ -786,6 +786,28 @@ function App() {
     pumpRenders();
     return {batchId:startedBatch.batchId,sceneIds:targets.map(scene=>scene.id),executionConcurrency:config.mode==='demo'||!usingBrowser?targets.length:[...new Set(targets.map(scene=>accountForScene(scene,config)))].reduce((sum,id)=>sum+Math.min(requiredConcurrency??lanesForAccount(config,id),accountLanes.current.get(id)??1),0),requestedConcurrency:desired??museLanes.current};
   }
+  async function attachLocalVideo(scene:Scene,file:File){
+    if(locked||busy||scene.video)return;
+    const label=file.name.match(/\bCLIP[ _-]*(\d{3})[ _-][a-f0-9]{8}\b/i);
+    if(label&&Number(label[1])!==scene.id){
+      setNotice('Tệp có nhãn ô '+Number(label[1])+', không gán vào ô '+scene.id+'.');return;
+    }
+    const settings=sceneSettings(settingsRef.current,scene);
+    if(settings.output!=='video')return;
+    setDataBusy(true);
+    try{
+      const media=await readSavedVideo(file,settings);
+      const id=crypto.randomUUID();
+      const entry:SavedMedia={id,batchId:crypto.randomUUID(),sceneId:scene.id,prompt:scene.prompt,
+        createdAt:new Date().toISOString(),persisted:true,settings,referenceId:referenceKey(scene,settings),
+        media:{...media,outputName:scene.outputName,savedId:id}};
+      try{await saveMedia(entry)}catch(error){releaseVideo(media);throw error}
+      updateLibrary(all=>[entry,...all]);
+      updateScenes(all=>all.map(current=>current.id===scene.id&&!current.video&&matchesRequest(entry,current,settingsRef.current)
+        ?{...current,video:entry.media,status:'done',error:undefined}:current));
+      setNotice('Đã lưu video của ô '+scene.id+' vào thư viện. Không gửi yêu cầu tạo mới.');
+    }catch(error){setNotice(errorInfo(error).raw)}finally{setDataBusy(false)}
+  }
   function recoverExisting(ids?:number[]){
     if(clearingAll.current||renderLocked||!usingBrowser||!status?.canRecoverMedia||settingsRef.current.mode!=='muse')return;
     const config={...settingsRef.current};
@@ -982,7 +1004,7 @@ function App() {
         const sceneBusy = scene.status === 'running' || scene.status === 'queued';
         const needsSource = settings.output === 'video' && currentSettings.videoInput === 'image' && !scene.reference && !scene.image;
         const quality = media ? meetsResolution(media) : null;
-        const preferRecovery=usingBrowser&&status?.canRecoverMedia&&Boolean(scene.error&&/MUSE_BATCH_UNMATCHED|MUSE_MEDIA_UNREADABLE|MUSE_TIMEOUT|MUSE_WAIT_LIMIT|MUSE_RECOVER_/.test(scene.error));
+        const preferRecovery=usingBrowser&&status?.canRecoverMedia&&Boolean(scene.error&&/MUSE_VIDEO_NOT_ATTACHED|MUSE_BATCH_UNMATCHED|MUSE_MEDIA_UNREADABLE|MUSE_TIMEOUT|MUSE_WAIT_LIMIT|MUSE_RECOVER_/.test(scene.error));
         return <article key={scene.id} className={`scene-card ${!scene.enabled ? 'disabled-card' : ''} status-${scene.status}`} data-testid={`scene-${scene.id}`}>
           <header className="scene-header"><span className="scene-number">#{String(scene.id).padStart(2, '0')}</span><span className={`status-badge ${scene.status}`}>{scene.status === 'running' && <LoaderCircle className="spin" size={10}/>}{statusNames[scene.status]}</span><label className="scene-enable"><input type="checkbox" aria-label={`Bật cảnh ${scene.id}`} checked={scene.enabled} disabled={locked} onChange={e => changeScene(scene.id, { enabled: e.target.checked }, false)}/>Bật</label><span className="same-account-tag" title={status?.accounts?.find(account=>account.id===accountFor(scene.id))?.label}>{`Muse ${String(accountFor(scene.id)).padStart(2,'0')}`}</span></header>
           <div className="card-content">{scene.outputName&&<h3 className="scene-title" title={scene.outputName}>[{scene.id}] {scene.outputName}</h3>}<div className="scene-sync"><label><input type="checkbox" aria-label={`Chọn đồng bộ cảnh ${scene.id}`} checked={scene.syncSelected!==false} disabled={locked} onChange={e=>changeScene(scene.id,{syncSelected:e.target.checked},false)}/>Đồng bộ</label><button className="micro-button" aria-label={`Chỉnh cài đặt ô ${scene.id}`} aria-pressed={editingScene.id===scene.id} onClick={()=>setFocusedScene(scene.id)}>Chỉnh ô</button></div><p className="scene-config">{currentSettings.aspectRatio} · {settings.output==='image'?currentSettings.imageResolution.toUpperCase():`${currentSettings.resolution.toUpperCase()} · ${currentSettings.duration}s`}</p>{multipleAccounts&&status?.multiAccount&&<label className="scene-account-selector">Tài khoản Muse <select aria-label={`Tài khoản cảnh ${scene.id}`} value={accountFor(scene.id)} disabled={connectionLocked} onChange={e=>changeScene(scene.id,{accountId:Number(e.target.value)},false)}>{status.accounts?.map(account=><option key={account.id} value={account.id}>{String(account.id).padStart(2,'0')} · {account.label} · {accountStateName(account)}</option>)}</select></label>}{embeddedLogin&&proxyButton(accountFor(scene.id),scene.id)}{multipleAccounts && settings.mode==='muse' && !accountReady(scene) && <p className="source-note red">Chưa xác minh Muse {String(accountFor(scene.id)).padStart(2,'0')}. <button className="micro-button" disabled={connectionLocked} onClick={()=>void connectAccount(false,accountFor(scene.id))}>Đăng nhập</button></p>}
@@ -1014,7 +1036,10 @@ function App() {
                 const entries=parseScriptEntries(value);
                 if(entries.length===1&&entries[0].outputName)changeScene(scene.id,entries[0]);
               }} placeholder="Nhập mô tả phân cảnh…"/>
-            {scene.error && <div className="scene-error"><span><CircleAlert size={13}/>{errorInfo(scene.error).hint}</span><details><summary>Mã lỗi gốc</summary><pre tabIndex={0}>{scene.error}</pre></details><div className="error-actions"><button className="micro-button" aria-label={`Sao chép lỗi cảnh ${scene.id}`} onClick={()=>void copySceneError(scene)}><Copy size={13}/>Sao chép lỗi</button><button className="micro-button" aria-label={`Tải lỗi TXT cảnh ${scene.id}`} onClick={()=>downloadSceneError(scene)}><Download size={13}/>Tải lỗi TXT</button>{usingBrowser&&status?.canRecoverMedia&&<button className="micro-button" disabled={renderLocked} aria-label={`Nhận lại cảnh ${scene.id} từ Muse`} onClick={()=>recoverExisting([scene.id])}>Nhận lại từ Muse · không tạo mới</button>}{usingBrowser&&status?.canRecoverMedia&&<button className="micro-button" disabled={renderLocked} aria-label={`Tạo mới cảnh ${scene.id}`} onClick={()=>void run([scene.id])}>Tạo mới cảnh này</button>}</div></div>}
+            {scene.error && <div className="scene-error"><span><CircleAlert size={13}/>{errorInfo(scene.error).hint}</span><details><summary>Mã lỗi gốc</summary><pre tabIndex={0}>{scene.error}</pre></details><div className="error-actions"><button className="micro-button" aria-label={`Sao chép lỗi cảnh ${scene.id}`} onClick={()=>void copySceneError(scene)}><Copy size={13}/>Sao chép lỗi</button><button className="micro-button" aria-label={`Tải lỗi TXT cảnh ${scene.id}`} onClick={()=>downloadSceneError(scene)}><Download size={13}/>Tải lỗi TXT</button>{usingBrowser&&status?.canRecoverMedia&&<button className="micro-button" disabled={renderLocked} aria-label={`Nhận lại cảnh ${scene.id} từ Muse`} onClick={()=>recoverExisting([scene.id])}>Nhận lại từ Muse · không tạo mới</button>}{settings.output==='video'&&!scene.video&&<label className="micro-button upload-project">Chọn video đã tải cho ô {scene.id}
+              <input type="file" hidden aria-label={`Chọn video đã tải cho ô ${scene.id}`} accept=".mp4,.webm,.mov" disabled={locked||busy}
+                onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void attachLocalVideo(scene,file)}}/>
+            </label>}{usingBrowser&&status?.canRecoverMedia&&<button className="micro-button" disabled={renderLocked} aria-label={`Tạo mới cảnh ${scene.id}`} onClick={()=>void run([scene.id])}>Tạo mới cảnh này</button>}</div></div>}
           </div>
           <footer className="card-footer">{scene.status === 'running' || scene.status === 'queued' ? <button className="scene-run scene-stop" disabled={scene.stopping || cancelling} aria-label={`Dừng cảnh ${scene.id}`} onClick={() => cancelScene(scene.id)}>{scene.stopping ? <LoaderCircle className="spin" size={15}/> : <Square size={15}/>} {scene.stopping ? 'Đang dừng…' : scene.status === 'queued' ? 'Hủy cảnh chờ' : 'Dừng cảnh này'}</button> : <button className={`scene-run ${media ? 'has-result' : ''}`} disabled={renderLocked || (scriptSlots.current.has(scene.id)&&!renderJobs.current.has(scene.id)) || !accountReady(scene) || !scene.enabled || !scene.prompt.trim() || needsSource} onClick={() => preferRecovery?recoverExisting([scene.id]):void run([scene.id])}>{media || scene.status === 'error' ? <RefreshCw size={15}/> : <Play size={15}/>} {preferRecovery ? 'Nhận lại từ Muse' : media ? 'Tạo lại cảnh' : scene.status === 'error' ? 'Thử lại cảnh này' : 'Tạo cảnh này'}</button>}{media && <button className="download-one" title={`Tải cảnh ${scene.id}`} aria-label={`Tải cảnh ${scene.id}`} disabled={deletingMedia!==null} onClick={() => void downloadOneResult({...media,outputName:scene.outputName},scene.id,'Tải tệp')}><Download size={16}/></button>}</footer>
         </article>;
