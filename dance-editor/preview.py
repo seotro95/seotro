@@ -47,7 +47,7 @@ def read_preview_frames(video, width, height):
 
 class PreviewWindow(tk.Toplevel):
     def __init__(self, parent, refresh, place_wave, build_text_fields, place_text, build_presets,
-                 choose_wave_color, build_wave_key_controls, build_wave_tools):
+                 choose_wave_color, build_wave_key_controls, build_wave_tools, ping_pong):
         super().__init__(parent)
         self.title("Xem và chỉnh bố cục")
         self.frames = []
@@ -96,6 +96,7 @@ class PreviewWindow(tk.Toplevel):
         ttk.Button(controls, text="Cập nhật xem thử", command=refresh).pack(side="left", padx=8)
         self.text_button = ttk.Button(controls, text="Sửa chữ", command=self.toggle_text_editor)
         self.text_button.pack(side="left", padx=(0, 6))
+        ttk.Checkbutton(controls, text="Lặp xuôi–ngược", variable=ping_pong).pack(side="left", padx=6)
         wave_editor = ttk.LabelFrame(content, text="Tách nền sóng", padding=8)
         build_wave_key_controls(wave_editor)
         wave_tools = ttk.LabelFrame(picture, text="Sóng nhạc", padding=6)

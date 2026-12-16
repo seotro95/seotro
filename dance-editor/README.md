@@ -29,6 +29,7 @@ Với bản xuất lặp nhiều lần, **Xuất nhanh** có thể dựng một 
 
 ## Mẫu sóng, logo và xem thử
 
+- Bật **Lặp xuôi–ngược** ngay dưới hình xem thử hoặc trong **Cắt và lặp video**. Danh sách chạy xuôi rồi phát ngược cả hình lẫn thứ tự clip. Tool bỏ khung hình trùng ở hai đầu vòng lặp. Với lựa chọn **Cắt thẳng**, chế độ này dùng hòa tan ngắn giữa các clip nếu chúng đủ dài. Nhạc tiếp tục chạy xuôi và tiếng gốc tạm tắt trong lượt ngược. Mẫu bố cục có thể lưu tùy chọn này.
 - Trong mục **Sóng nhạc** ngay dưới hình xem thử, bấm **Nhập sóng…** để chọn tệp MOV, WebM, MP4 hoặc MKV. Kéo khung để đổi vị trí hoặc dùng **Phóng to** và **Thu nhỏ** để đổi kích thước theo tỷ lệ. **Xóa sóng** chỉ gỡ sóng khỏi video hiện tại. Trong **Tách nền…**, dùng **Tăng nét sóng** để làm rõ phần viền còn mờ sau khi bỏ nền.
 - Nhập **Tên sóng** rồi bấm **Lưu sóng** để lưu tệp MOV có alpha với màu và nền đã chỉnh. Tệp hiện ngay trong **Sóng đã lưu**. Dùng **Lưu ở…** để chọn thư mục khác hoặc **Lưu mẫu** để lưu cả vị trí và kích thước trong bố cục.
 

@@ -152,9 +152,39 @@ def segment_audio(index, source, start, end):
     return f"{chain},atrim=start_sample={start}:end_sample={end},asetpts=N/SR/TB"
 
 
+def reverse_segments(root, segments, width, height, fps, threads, original_audio, progress, cancel):
+    # FFmpeg buffers the entire reversed interval. Bound each interval by its decoded size.
+    chunk_frames = max(1, 160 * 1024**2 // (width * height * 2))
+    backwards = []
+    for index in range(len(segments) - 1, -1, -1):
+        name, frames = segments[index]
+        end = frames - int(index == len(segments) - 1)
+        first = int(index == 0)
+        progress(f"Đang dựng chiều ngược cho video {index + 1}/{len(segments)}…")
+        while end > first:
+            start = max(first, end - chunk_frames)
+            count = end - start
+            duration = f"{count / fps:.9f}"
+            args = ["-ss", f"{max(0, start - .5) / fps:.9f}", "-threads", str(threads),
+                    "-i", str(root / name)]
+            if original_audio:
+                args += ["-f", "lavfi", "-i", f"anullsrc=r={RATE}:cl=stereo",
+                         "-map", "0:v:0", "-map", "1:a:0", "-c:a", "pcm_s16le"]
+            else:
+                args += ["-map", "0:v:0", "-an"]
+            target = f"reverse-{len(backwards):05d}{Path(name).suffix}"
+            command([*args, "-vf", f"trim=end_frame={count},reverse,settb=1/{fps},setpts=N",
+                     "-t", duration, "-r", str(fps), "-c:v", "libx264", "-preset", "ultrafast",
+                     "-crf", "17", "-threads", str(threads), "-pix_fmt", "yuv420p",
+                     str(root / target)], cancel=cancel)
+            backwards.append((target, count))
+            end = start
+    return backwards
+
+
 def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast,
                    cancel=None, transition=None, original_audio=False, trim_start=1, trim_end=0,
-                   repeat_video=None):
+                   repeat_video=None, ping_pong=False):
     normalize = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
                  f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p")
     inputs = []
@@ -177,6 +207,8 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
     budget = source_frames if length is None else math.floor(length * fps)
     if budget < len(videos):
         raise ValueError("Thời lượng quá ngắn để hiển thị tất cả video.")
+    if ping_pong and length is not None:
+        budget = max(len(videos), (budget + 2) // 2)
     # Reserve a frame for each clip, then split any remaining time proportionally.
     target_extra = max(0, min(budget, source_frames) - len(inputs))
     source_extra = max(1, source_frames - len(inputs))
@@ -203,7 +235,7 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
 
     seek = ["-ss", str(trim_start)] if trim_start else []
     # Read a small, sufficiently long group directly to avoid temporary encodes.
-    if (not original_audio and not any(overlaps) and fast and len(planned) <= 4
+    if (not ping_pong and not original_audio and not any(overlaps) and fast and len(planned) <= 4
             and all(precise for _, _, _, precise in planned)):
         progress("Đang cắt và ghép trực tiếp, bỏ bước mã hóa trung gian…")
         arguments, filters, streams = [], [], []
@@ -218,7 +250,7 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         sequence = "[sequence]" if len(streams) > 1 else streams[0]
         return arguments, filters, sequence, len(planned), sum(item[2] for item in planned) / fps
 
-    names = []
+    segments = []
     prepared_frames = 0
     for i, (video, index, frames, _) in enumerate(planned, 1):
         incoming = overlaps[i - 2] if i > 1 else 0
@@ -254,10 +286,16 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         clip_duration = float(info["format"].get("duration") or 0)
         if not clip_duration:
             raise ValueError(f"Video không có khung hình sau khi cắt: {video.name}")
-        names.append(segment.name)
         frames_reported = stream(info, segment, "video").get("nb_frames")
-        prepared_frames += int(frames_reported) if str(frames_reported).isdigit() else frames - incoming
-    playlist = "".join(f"file '{name}'\n" for name in names)
+        actual_frames = int(frames_reported) if str(frames_reported).isdigit() else frames - incoming
+        segments.append((segment.name, actual_frames))
+        prepared_frames += actual_frames
+    if ping_pong and prepared_frames > 2:
+        backwards = reverse_segments(root, segments, width, height, fps, threads, original_audio,
+                                     progress, cancel)
+        segments.extend(backwards)
+        prepared_frames += sum(frames for _, frames in backwards)
+    playlist = "".join(f"file '{name}'\n" for name, _ in segments)
     if repeat_video is not None and length is not None and prepared_frames < budget:
         repeat_dir = root / "repeat"
         repeat_dir.mkdir()
@@ -494,7 +532,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    cancel=None, transition=NO_TRANSITION, original_audio=False,
                    wave_key=False, wave_key_color="#000000", wave_key_similarity=.10,
                    wave_key_blend=.05, wave_sharpen=True, preview_raw=False,
-                   trim_start=1, trim_end=0, repeat_video=None):
+                   trim_start=1, trim_end=0, repeat_video=None, ping_pong=False):
     if cancel is not None:
         cancel.check()
     if transition not in TRANSITIONS:
@@ -526,6 +564,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         if not shutil.which(executable):
             raise ValueError(f"Cần cài {executable} và thêm vào PATH.")
     videos = [path.resolve() for path in videos]
+    if ping_pong:
+        repeat_video = None
     if repeat_video is not None:
         repeat_video = repeat_video.resolve()
         if repeat_video not in videos:
@@ -580,9 +620,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                      "-t", str(length), "-f", "s16le", str(music)], cancel=cancel)
         if length is not None and length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
+        effect = TRANSITIONS[transition] or ("fade" if ping_pong else None)
         inputs, filters, sequence, next_input, sequence_length = prepare_videos(
             videos, root, width, height, length, fps, threads, progress, fast, cancel,
-            TRANSITIONS[transition], original_audio, trim_start, trim_end, repeat_video)
+            effect, original_audio, trim_start, trim_end, repeat_video, ping_pong)
         if not tracks and original_audio:
             length = min(length, sequence_length) if length is not None else sequence_length
         audio = "0:a:0" if original_audio else f"{next_input}:a:0"
@@ -738,6 +779,7 @@ if __name__ == "__main__":
     parser.add_argument("--trim-start", type=int, choices=(0, 1, 2), default=1)
     parser.add_argument("--trim-end", type=int, choices=(0, 1, 2), default=0)
     parser.add_argument("--repeat-video", type=Path)
+    parser.add_argument("--ping-pong", action="store_true")
     parser.add_argument("--portrait", action="store_true")
     parser.add_argument("--wave", choices=WAVES, default=DEFAULT_WAVE_MODE)
     parser.add_argument("--wave-color", default="#26CEFF")

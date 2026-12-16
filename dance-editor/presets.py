@@ -14,7 +14,7 @@ WAVE_KEY_DEFAULTS = {
     "wave_sharpen": True,
 }
 OPTIONAL_LAYOUT = {"transition": NO_TRANSITION, "original_audio": False, "trim_start": 1, "trim_end": 0,
-                   **WAVE_KEY_DEFAULTS}
+                   "ping_pong": False, **WAVE_KEY_DEFAULTS}
 LAYOUT_KEYS = (
     "resolution", "portrait", "fps", "fast", "save_wave",
     "wave", "wave_color", "tint_custom", "wave_width_percent", "wave_height_percent",

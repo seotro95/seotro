@@ -578,6 +578,7 @@ class MontageApp(ttk.Frame):
         self.transition = tk.StringVar(value=prior_transition)
         self.trim_start = tk.StringVar(value="1")
         self.trim_end = tk.StringVar(value="0")
+        self.ping_pong = tk.BooleanVar(value=False)
         self.repeat_video = None
         self.aspect = tk.StringVar(value="16:9")
         self.status = tk.StringVar(value="Thả tệp vào danh sách tương ứng hoặc dùng nút Thêm tệp."
@@ -661,6 +662,8 @@ class MontageApp(ttk.Frame):
         self.repeat_picker = ttk.Combobox(video_settings, state="readonly", width=26)
         self.repeat_picker.grid(row=0, column=5, sticky="w")
         self.repeat_picker.bind("<<ComboboxSelected>>", self.choose_repeat_video)
+        ttk.Checkbutton(video_settings, text="Lặp xuôi–ngược", variable=self.ping_pong).grid(
+            row=0, column=6, padx=(12, 0), sticky="w")
         self.update_repeat_choices()
 
         export = ttk.Frame(self)
@@ -705,6 +708,7 @@ class MontageApp(ttk.Frame):
                          *(getattr(self, key) for key in WAVE_KEY_DEFAULTS)):
             variable.trace_add("write", self.schedule_preview_update)
         self.original_audio.trace_add("write", self.update_audio_timing)
+        self.ping_pong.trace_add("write", self.update_ping_pong)
         self.update_audio_timing()
         root.protocol("WM_DELETE_WINDOW", self.close)
 
@@ -731,6 +735,10 @@ class MontageApp(ttk.Frame):
         selection = self.repeat_picker.current()
         self.repeat_video = self.videos.paths[selection - 1] if selection > 0 else None
         self.schedule_preview_update()
+
+    def update_ping_pong(self, *_):
+        self.repeat_picker.configure(state="disabled" if self.ping_pong.get() else "readonly")
+        self.schedule_layout_preview()
 
     def build_preset_controls(self, parent):
         bar = ttk.Frame(parent)
@@ -819,7 +827,7 @@ class MontageApp(ttk.Frame):
         for key in ("resolution", "fps", "fast", "transition", "save_wave", "wave", "wave_color", "tint_custom",
                     "text_color", "style", "move_minutes", "title_size", "channel_label",
                     "channel_color", "channel_size", "logo_position", "logo_size", "original_audio",
-                    "trim_start", "trim_end", *WAVE_KEY_DEFAULTS):
+                    "trim_start", "trim_end", "ping_pong", *WAVE_KEY_DEFAULTS):
             getattr(self, key).set(options[key])
         for key in ("custom_wave", "font", "logo"):
             getattr(self, key).set(str(options[key]) if options[key] else "")
@@ -1232,6 +1240,7 @@ class MontageApp(ttk.Frame):
         return dict(videos=[path for path in self.videos.paths for _ in range(self.videos.plays.get(path, 1))],
                     tracks=list(self.tracks.paths), repeat_video=self.repeat_video,
                     trim_start=int(self.trim_start.get()), trim_end=int(self.trim_end.get()),
+                    ping_pong=self.ping_pong.get(),
                     resolution=self.resolution.get(), portrait=self.aspect.get() == "9:16",
                     transition=self.transition.get(),
                     original_audio=self.original_audio.get(), wave_key=self.wave_key.get(),
@@ -1329,7 +1338,8 @@ class MontageApp(ttk.Frame):
             self.preview_window = PreviewWindow(self, self.refresh_preview, self.place_wave_from_preview,
                                                 self.build_text_fields, self.place_text_from_preview,
                                                 self.build_preset_controls, self.choose_preview_wave_color,
-                                                self.build_wave_key_controls, self.build_preview_wave_tools)
+                                                self.build_wave_key_controls, self.build_preview_wave_tools,
+                                                self.ping_pong)
         if self.preview_update_timer:
             self.after_cancel(self.preview_update_timer)
             self.preview_update_timer = None
