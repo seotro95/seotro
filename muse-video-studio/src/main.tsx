@@ -122,6 +122,7 @@ function App() {
   const importReadId=useRef(0);
   const [status, setStatus] = useState<ProviderStatus | null>(null);
   const [connectingId, setConnectingId] = useState<number | null>(null);
+  const [sessionRefreshPending,setSessionRefreshPending] = useState(false);
   const [statusLoading, setStatusLoading] = useState(true);
   const [statusError, setStatusError] = useState('');
   const [connectionError, setConnectionError] = useState('');
@@ -640,9 +641,12 @@ function App() {
     }).catch(e => { if (mounted) setNotice(`Chưa đọc được kho kết quả: ${errorInfo(e).raw}`); }).finally(() => { if (mounted) {setLibraryLoading(false);window.museTransport?.rendererStage?.('ready');} });
     return () => { mounted = false; libraryRef.current.forEach(entry => URL.revokeObjectURL(entry.media.url)); };
   }, []);
-  useEffect(() => window.museTransport?.onSessionRefresh?.(() => {
-    if (usingBrowser && !locked) void connectAccount(true);
-  }), [usingBrowser, locked, selectedAccount]);
+  useEffect(()=>window.museTransport?.onSessionRefresh?.(()=>setSessionRefreshPending(true)),[]);
+  useEffect(()=>{
+    if(!sessionRefreshPending||!usingBrowser||connectionLocked)return;
+    setSessionRefreshPending(false);
+    void connectAccount(true);
+  },[sessionRefreshPending,usingBrowser,connectionLocked,selectedAccount]);
   useEffect(() => {
     if (!usingBrowser || busy || diagnosticBusy || connectingId !== null || (sessionVerified && !status?.restoringSessions && !['accounts', 'diagnostics'].includes(modal || ''))) return;
     const timer = setInterval(() => { void refreshStatus(false); }, 3000);

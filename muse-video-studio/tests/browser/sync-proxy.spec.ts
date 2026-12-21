@@ -81,3 +81,32 @@ test('character sync copies and updates prompt and photo only on selected cards'
   await page.getByLabel('Kịch bản cảnh 3',{exact:true}).fill('Only scene three.');
   await expect(page.getByLabel('Kịch bản cảnh 1',{exact:true})).toHaveValue('Actor close-up.');
 });
+
+test('returning from the Muse tab rechecks the session after an in-progress connection settles',async({page})=>{
+  await page.addInitScript(()=>{
+    (window as any).museTransport={onSessionRefresh:(callback:()=>void)=>{(window as any).returnToStudio=callback;}};
+  });
+  const pending={id:1,authenticated:false,sessionAuthenticated:false,state:'login_open'};
+  const connected={...pending,authenticated:true,sessionAuthenticated:true,state:'ready'};
+  await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'browser',embeddedLogin:true,accounts:[pending]}}));
+  let finishConnect!:()=>void;
+  const connectGate=new Promise<void>(resolve=>finishConnect=resolve);
+  await page.route('**/api/account/connect',async route=>{
+    await connectGate;
+    await route.fulfill({json:{accounts:[pending]}});
+  });
+  const checks:number[]=[];
+  await page.route('**/api/account/check',route=>{
+    checks.push(route.request().postDataJSON().accountId);
+    return route.fulfill({json:{accounts:[connected]}});
+  });
+  await page.goto('/');
+  const connecting=page.waitForRequest('**/api/account/connect');
+  await page.getByRole('button',{name:'Đăng nhập Muse trong tool',exact:true}).click();
+  await connecting;
+  try{
+    await page.evaluate(()=>(window as any).returnToStudio());
+    expect(checks).toHaveLength(0);
+  }finally{finishConnect();}
+  await expect.poll(()=>checks).toEqual([1]);
+});

@@ -4,6 +4,7 @@ import {stripTypeScriptTypes} from 'node:module';
 
 const source=await readFile(new URL('../../src/media-library.ts',import.meta.url),'utf8');
 const moduleSource=stripTypeScriptTypes(source,{mode:'strip'});
+const bytesModule=stripTypeScriptTypes(await readFile(new URL('../../src/media-bytes.ts',import.meta.url),'utf8'),{mode:'strip'});
 const media=(id:string,kind:'image'|'video',batchId:string,sceneId:number)=>({
  id,batchId,sceneId,prompt:'Keep the complete prompt '+id,createdAt:'2026-11-21T00:00:00.000Z',persisted:true,
  media:{kind,base64:'AQID',mimeType:kind==='image'?'image/png':'video/mp4',url:'blob:temporary-'+id,demo:false,outputName:'Tên gốc '+id},
@@ -14,6 +15,7 @@ const entries=[media('image-one','image','batch-a',1),media('video-old','video',
 async function setup(page:any){
  await page.route('**/storage-delete-fixture',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Isolated media storage test</title>'}));
  await page.route('**/media-library-under-test.mjs',route=>route.fulfill({contentType:'text/javascript',body:moduleSource}));
+ await page.route('**/media-bytes.ts',route=>route.fulfill({contentType:'text/javascript',body:bytesModule}));
  await page.goto('/storage-delete-fixture');
  await page.evaluate(async values=>{
   const {saveMedia}=await import('/media-library-under-test.mjs');
