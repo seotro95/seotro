@@ -29,6 +29,7 @@ test('compact account rows select across pages and map proxy TXT to the checked 
   await expect(rows.first()).toHaveAttribute('data-selected','true');
   await page.getByRole('button',{name:'Trang tài khoản sau',exact:true}).click();
   await expect(page.getByLabel('Chọn hồ sơ Muse 45',{exact:true})).toBeChecked();
+  await expect(rows.getByText('Account 45',{exact:true})).toBeVisible();
   await page.getByRole('button',{name:'Bỏ chọn hồ sơ',exact:true}).click();
   await page.getByRole('button',{name:'Trang tài khoản trước',exact:true}).click();
   await page.getByLabel('Chọn hồ sơ Muse 7',{exact:true}).check();

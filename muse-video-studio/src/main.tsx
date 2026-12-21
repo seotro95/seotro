@@ -1401,7 +1401,7 @@ function App() {
                 <input type="checkbox" aria-label={`Chọn hồ sơ Muse ${account.id}`} checked={markedAccounts.has(account.id)}
                   disabled={connectionLocked} onChange={event=>markAccount(account.id,event.target.checked)}/>
                 <strong className="profile-label" title={account.label}>
-                  <span className="muted">#{String(account.id).padStart(2,'0')}</span> {account.label}
+                  <span className="muted">#{String(account.id).padStart(2,'0')}</span> <span>{account.label}</span>
                 </strong>
                 <small className={hasVerifiedSession(account)?'mint':'muted'}>{accountStateName(account)}</small>
                 {proxyButton(account.id)}
