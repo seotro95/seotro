@@ -550,6 +550,12 @@ function App() {
     commitSettings({ ...settingsRef.current, output: 'video', videoInput: 'image' });
     setNotice('Đã dùng ảnh đã tạo làm đầu vào video. Prompt và ảnh được giữ nguyên.');
   }
+  function useReferenceAsFirstFrame(scene:Scene){
+    if(locked||!scene.reference)return;
+    const config=sceneSettings(settingsRef.current,scene);
+    changeScene(scene.id,{renderSettings:{...renderingSettings(config),videoInput:'image'}},true,'video');
+    setFocusedScene(scene.id);
+  }
   function logError(error: unknown, scene: string) {
     const info = errorInfo(error);
     setLogs(all => [{ ...info, scene, time: new Date().toLocaleTimeString('vi-VN') }, ...all].slice(0, 30));
@@ -1097,6 +1103,8 @@ function App() {
               {needsSource && <p className="source-note red">Cần ảnh đầu vào để tạo video từ ảnh.</p>}
               {!currentSettings.r2v && settings.output === 'image' && <p className="source-note">Theo prompt độc lập · không gửi ảnh nhân vật.</p>}
               {settings.output==='video'&&scene.reference&&<p className="source-note">{currentSettings.videoInput==='image'?'Dùng ảnh này làm khung đầu.':'Gửi ảnh này làm tham chiếu nhân vật.'}</p>}
+              {settings.output==='video'&&scene.reference&&currentSettings.videoInput==='text'&&
+                <button className="micro-button" disabled={locked||sceneBusy} onClick={()=>useReferenceAsFirstFrame(scene)}>Dùng làm khung hình đầu</button>}
             </div>
             <div className="prompt-label"><label htmlFor={`prompt-${scene.id}`}>Kịch bản Prompt:</label><button disabled={renderLocked || sceneBusy || !accountReady(scene) || settings.mode === 'demo' || !scene.prompt.trim() || !scene.enabled} onClick={() => void enhance(scene)} title="Dịch và trau chuốt prompt bằng AI">{scene.enhancing ? <LoaderCircle size={18} className="spin"/> : <WandSparkles size={19}/>}AI Enhance</button></div>
             <label className="scene-output-name">Tên tệp ảnh/video<input aria-label={`Tên tệp cảnh ${scene.id}`} value={scene.outputName||''} maxLength={160} disabled={locked} onChange={e=>changeScene(scene.id,{outputName:e.target.value},false)} placeholder="Để trống: tự đánh số khi tải"/></label>

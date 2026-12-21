@@ -5,7 +5,7 @@ import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import {readSessionMedia} from './media-download.mjs';
 import{captureSessionAttachment}from'./attachment-download.mjs';
-import{clickNativeAttachment}from'../muse-attachment.mjs';
+import{clickNativeAttachment,readPageAttachment}from'../muse-attachment.mjs';
 
 export const remotePreferences = { partition: 'persist:muse', sandbox: true, contextIsolation: true, nodeIntegration: false, webSecurity: true, backgroundThrottling: false };
 
@@ -118,7 +118,12 @@ export class EmbeddedMuseHost {
       context: login.page.context(), page: login.page,
       showLogin: () => this.showLogin(),
       isLoginVisible: () => this.loginVisible,
-      readAttachment:(frame,media,signal)=>captureSessionAttachment((this.views.get(frame.page?frame.page():frame)||login.view).webContents,onTrigger=>clickNativeAttachment(frame,media,signal,{onTrigger}),signal,{kind:media.kind}),
+      readAttachment:(frame,media,signal)=>{
+        const owner=this.views.get(frame.page?frame.page():frame);
+        return owner
+          ?captureSessionAttachment(owner.webContents,onTrigger=>clickNativeAttachment(frame,media,signal,{onTrigger}),signal,{kind:media.kind})
+          :readPageAttachment(frame,media,signal);
+      },
       readMedia: (src,signal) => readSessionMedia(login.view.webContents.session,src,{signal,serviceURL:this.serviceURL}),
       createWorkerPage: async () => (await this.createView({ worker: true })).page,
       destroyWorkerPage: page => this.removePage(page),

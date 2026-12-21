@@ -492,10 +492,14 @@ export class MuseBrowser {
     const area = await hatch.count() ? hatch : form;
     const input = area.locator('input[type="file"]').first();
     if (!await input.count()) throw fail('MUSE_ATTACHMENT_UNAVAILABLE', 'Không tìm thấy ô tải ảnh trong Muse. Chưa gửi prompt. Mở cửa sổ Muse kiểm tra giao diện hoặc bỏ ảnh tham chiếu trước khi thử lại.');
+    const previousImages=await area.locator('img').evaluateAll(images=>images.map(img=>img.currentSrc||img.getAttribute('src')));
     await input.setInputFiles({ name: `reference.${image.mimeType === 'image/jpeg' ? 'jpg' : image.mimeType.split('/')[1]}`, mimeType: image.mimeType, buffer: Buffer.from(image.base64, 'base64') });
     const areaHandle = await area.elementHandle();
     try {
-      await page.waitForFunction(root => root && Array.from(root.querySelectorAll('img')).some(img => !img.closest('[data-message-item]') && img.complete && img.naturalWidth > 0), areaHandle, { timeout: 30000 });
+      await page.waitForFunction(({root,previous}) => root?.isConnected&&Array.from(root.querySelectorAll('img')).some(img => {
+        const src=img.currentSrc||img.getAttribute('src');
+        return src&&!previous.includes(src)&&!img.closest('[data-message-item]')&&img.complete&&img.naturalWidth>0;
+      }), {root:areaHandle,previous:previousImages}, {timeout:30000});
     } catch { throw fail('MUSE_UPLOAD_NOT_READY', 'Ảnh chưa xuất hiện trong ô soạn Muse. Chưa gửi prompt; kiểm tra cửa sổ Muse rồi thử lại.'); }
     finally { await areaHandle?.dispose(); }
   }
@@ -751,7 +755,8 @@ export class MuseBrowser {
       }
       if(!saved)throw fail('MUSE_RECOVER_HISTORY_MISSING','Chưa tìm được lượt có đúng prompt và số ô trong cuộc trò chuyện đang mở. Mở đúng cuộc trò chuyện trong Đăng nhập Muse trong tool, mở rộng tin nhắn prompt rồi bấm Nhận lại.',404);
       const baseline=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,captureOnly:true,beforeMarker:true,output:data.output});
-      const deadline=Date.now()+Math.min(25000,this.timeoutMs);let state,revealed=false;
+      const deadline=Date.now()+Math.min(30000,this.timeoutMs);let state,revealed=false;
+      let pendingPreview;
       do{
         signal.throwIfAborted();
         const options={marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:!saved.single};
@@ -771,15 +776,18 @@ export class MuseBrowser {
           const reportedVideo=saved.single&&data.output==='video'?actualVideoDetails(state.text):undefined;
           for(const candidate of candidates){
             try{
-              const result=await this.downloadMedia(frame,{...candidate,tryMissingControl:true,reportedVideo},data.output,signal);
+              const result=await this.downloadMedia(frame,{...candidate,tryMissingControl:true,reportedVideo,
+                previewWaitMs:Math.max(500,Math.min(16000,deadline-Date.now()))},data.output,signal);
               progress.phase='done';
               return result;
             }catch(error){if(signal.aborted)throw error;lastError=error}
           }
-          throw lastError;
+          if(!saved.single||!media.previewId||!lastError?.message.includes('NO_VIDEO_SOURCE'))throw lastError;
+          pendingPreview=lastError;
         }
         await pause(Math.min(300,this.pollMs),signal);
       }while(Date.now()<deadline);
+      if(pendingPreview)throw pendingPreview;
       if(state?.deliveryConfirmed||(saved.single&&data.output==='video'&&videoReady(state?.text)))throw fail('MUSE_VIDEO_NOT_ATTACHED',`Muse báo đã giao video. Chưa thấy tệp khớp với ô ${data.sceneId}. Không gửi lại prompt.`,409);
       throw fail('MUSE_RECOVER_NO_MATCH',`Lượt đã tạo có ${state?.media.length||0} nguồn media, chưa đối chiếu được tệp cho ô ${data.sceneId}. Chưa gửi prompt hoặc tạo thêm tệp.`,409);
     }catch(error){progress.phase=signal.aborted?'cancelled':'error';throw error}
@@ -813,7 +821,9 @@ export class MuseBrowser {
     let acknowledged = false;
     let delivered = false;
     let invalidVideo;
+    let pendingPreview;
     const unusableSources=new Set();
+    const previewRetries=new Map();
     try {
       await editor.press('Enter');
       while (Date.now() < deadline) {
@@ -874,15 +884,25 @@ export class MuseBrowser {
         if (result.text !== lastText) { lastText = result.text; stableSince = Date.now(); }
         if(output==='video'&&!sharedConversation&&videoReady(result.contextText))delivered=true;
         if (output === 'text' && result.anchored && result.text && !result.streaming && Date.now() - stableSince >= this.quietMs) return { text: result.text };
-        const media = sharedConversation?result.namedMedia:output === 'video' ? result.videos.find(item=>!unusableSources.has(item.src)) : output === 'image' ? result.images[0] : null;
+        const media = sharedConversation?result.namedMedia:output === 'video'
+          ? result.videos.find(item=>!unusableSources.has(item.src)&&(previewRetries.get(item.src)?.at||0)<=Date.now())
+          : output === 'image' ? result.images[0] : null;
         if (media && (sharedConversation||!result.streaming||output==='video')) {
           onStage('downloading');
           const reportedVideo=output==='video'&&!sharedConversation?actualVideoDetails(result.contextText):undefined;
-          try{return {...await this.downloadMedia(page,{...media,reportedVideo},output,signal),captionPending:!sharedConversation&&output==='video'&&result.streaming}}
+          const previewWaitMs=Math.max(500,Math.min(16000,deadline-Date.now()));
+          try{return {...await this.downloadMedia(page,{...media,reportedVideo,previewWaitMs},output,signal),captionPending:!sharedConversation&&output==='video'&&result.streaming}}
           catch(error){
-            if(sharedConversation||signal.aborted||!error.message.includes('MUSE_VIDEO_MISMATCH'))throw error;
-            invalidVideo=error;
-            unusableSources.add(media.src);
+            if(sharedConversation||signal.aborted)throw error;
+            if(error.message.includes('MUSE_VIDEO_MISMATCH')){
+              invalidVideo=error;
+              unusableSources.add(media.src);
+            }else if(media.previewId&&error.message.includes('MUSE_VIDEO_PREVIEW: NO_VIDEO_SOURCE')){
+              pendingPreview=error;
+              const retries=previewRetries.get(media.src)?.count||0;
+              if(retries>=1)unusableSources.add(media.src);
+              else previewRetries.set(media.src,{at:Date.now()+1200,count:retries+1});
+            }else throw error;
             continue;
           }
         }
@@ -896,6 +916,7 @@ export class MuseBrowser {
         if (!sharedConversation&&output === 'image' && result.text && !media && !result.streaming && Date.now() - stableSince > 20000) throw fail('MUSE_NO_IMAGE', `Muse chưa trả ảnh cho yêu cầu này. Phản hồi: ${replyPreview(result.text)}`);
       }
       if(invalidVideo)throw invalidVideo;
+      if(pendingPreview)throw pendingPreview;
       if(delivered)throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo video đã sẵn sàng. Mở đúng cuộc trò chuyện và bấm Nhận lại từ Muse.',409);
       throw fail('MUSE_TIMEOUT', 'Hết thời gian chờ Muse. Kiểm tra cửa sổ Muse trước khi thử lại để tránh tạo trùng hoặc tính phí hai lần.', 504);
     } catch (error) {
@@ -934,7 +955,7 @@ export class MuseBrowser {
           if(!item.nativeControl||item.nativeDownload||signal.aborted)throw error;
           return transfer({...item,nativeDownload:true});
         }
-      }),signal);
+      },{waitMs:media.previewWaitMs??16000}),signal);
     }
     if(output==='image'&&media.kind!=='image')media={...media,kind:'image'};
     const work=value=>mediaQueue.run(async()=>{

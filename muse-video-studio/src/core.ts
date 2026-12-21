@@ -63,7 +63,8 @@ export function errorInfo(error: unknown): { raw: string; hint: string } {
   const raw = error instanceof Error ? error.message : String(error);
   let hint = 'Thử lại sau hoặc mở Chẩn đoán API để kiểm tra kết nối.';
   if (/MUSE_WAIT_LIMIT|MUSE_TIMEOUT/i.test(raw)) hint = 'Đã chạm giới hạn chờ tối đa 250 giây. Kiểm tra phản hồi và kết quả trong Muse; yêu cầu đã gửi không được tự tạo lại.';
-  else if (/MUSE_VIDEO_PREVIEW/i.test(raw)) hint = 'Đã thấy hình thu nhỏ. Hãy đóng cửa sổ xem trước đang mở trong Muse rồi bấm Nhận lại từ Muse. Không cần tạo mới.';
+  else if (/MUSE_VIDEO_PREVIEW: CLOSE_EXISTING_VIEWER/i.test(raw)) hint = 'Đóng trình xem đang mở trong Muse rồi bấm Nhận lại từ Muse.';
+  else if (/MUSE_VIDEO_PREVIEW/i.test(raw)) hint = 'Studio đã tìm thấy thẻ video nhưng chưa tải được tệp. Bạn có thể tải bằng nút của Muse rồi dùng Chọn video đã tải cho ô.';
   else if (/MUSE_VIDEO_MISMATCH/i.test(raw)) hint = 'Tệp tải về khác thời lượng hoặc kích thước Muse báo. Mở đúng video trong cuộc trò chuyện rồi bấm Nhận lại từ Muse.';
   else if (/MUSE_VIDEO_NOT_ATTACHED/i.test(raw)) hint = 'Muse báo đã giao video. Mở đúng cuộc trò chuyện, chờ hiện tệp rồi bấm Nhận lại từ Muse. Không cần tạo mới.';
   else if (/MUSE_NO_VIDEO/i.test(raw)) hint = 'Mở cuộc trò chuyện Muse của tài khoản đã chạy ô này. Khi thẻ video xuất hiện, bấm Nhận lại từ Muse.';

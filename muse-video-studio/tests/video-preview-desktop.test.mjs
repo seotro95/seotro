@@ -7,6 +7,22 @@ test('packaged Studio routes batched posters and a delayed single video to the c
   await studio.getByRole('button',{name:'Đăng nhập Muse trong tool',exact:true}).click();await until(()=>{login=desktop.context().pages().find(page=>page.url()===service);return login});await login.getByRole('button',{name:'Fixture login',exact:true}).click();const checked=studio.waitForResponse(r=>r.url().endsWith('/api/account/check'));await shell.getByRole('button',{name:'← Về Studio',exact:true}).click();assert.equal((await(await checked).json()).accounts[0].authenticated,true);
   const prepared=await studio.evaluate(()=>fetch('/api/account/prepare',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accountId:1,concurrency:5})}).then(async response=>({ok:response.ok,body:await response.json()})));assert.ok(prepared.ok,JSON.stringify(prepared));assert.equal(prepared.body.executionConcurrency,5);
   const batchId=crypto.randomUUID(),submissionGroup={id:crypto.randomUUID(),size:5};
+  await login.route('**/test-video-viewer',route=>route.fulfill({contentType:'text/html',body:`<!doctype html>
+    <button id="play" aria-label="Play video">▶</button><script>
+    document.querySelector('#play').onclick=event=>{
+      if(!event.isTrusted)return;
+      const button=document.createElement('button');
+      button.dataset.testid='download-video';
+      button.textContent='↓';
+      button.onclick=event=>{
+        if(!event.isTrusted)return;
+        const link=document.createElement('a');
+        link.href='/generated-7.mp4';link.download='completed-clip.mp4';
+        document.body.append(link);link.click();link.remove();
+      };
+      document.body.append(button);event.currentTarget.remove();
+    };
+    </script>`}));
   await login.evaluate(()=>{
     window.opened=[];window.wrongClicks=0;
     function tools(node){
@@ -39,8 +55,26 @@ test('packaged Studio routes batched posters and a delayed single video to the c
         card.style.cssText='width:280px;height:157px;cursor:pointer;background-image:linear-gradient(red,blue)';
         if(id!==2)card.textContent='0:04';else card.setAttribute('aria-label','View generated video');
         card.onclick=async event=>{
-          if(!event.isTrusted||document.querySelector('dialog')){window.wrongClicks++;return}
+          if(!event.isTrusted||document.querySelector('dialog,[data-test-player]')){window.wrongClicks++;return}
           window.opened.push(id);
+          if(id===7){
+            const overlay=document.createElement('section');
+            overlay.dataset.testPlayer='true';
+            overlay.style.cssText='position:fixed;inset:20px;background:white;z-index:100';
+            const close=document.createElement('button');
+            close.setAttribute('aria-label','Close video');
+            close.textContent='×';close.onclick=()=>overlay.remove();
+            const child=document.createElement('iframe');
+            child.src='/test-video-viewer';
+            child.style.cssText='width:480px;height:270px';
+            // An unrelated but readable video becomes visible at the same
+            // time. It must never be returned for the selected card.
+            const outside=document.createElement('video');
+            outside.src='/old.mp4';outside.preload='none';
+            document.body.append(outside);
+            overlay.append(close,child);document.body.append(overlay);
+            return;
+          }
           const dialog=document.createElement('dialog');
           const close=document.createElement('button');close.textContent='Close';close.onclick=()=>dialog.remove();
           dialog.append(close);document.body.append(dialog);dialog.showModal();
@@ -174,6 +208,29 @@ test('packaged Studio routes batched posters and a delayed single video to the c
   assert.deepEqual(await login.evaluate(()=>window.opened.slice(-3)),[6,6,6]);
   assert.equal(fixture.state.submitted.length,6);
   assert.equal(fixture.state.chatMessages.length,2);
+
+  fixture.state.hold=false;
+  const fromImage=studio.getByTestId('scene-8');
+  await fromImage.getByLabel('Kịch bản cảnh 8',{exact:true}).fill('Animate the image with a slow pan.');
+  const chooser=studio.waitForEvent('filechooser');
+  await fromImage.getByRole('button',{name:'+ Chọn ảnh nhân vật',exact:true}).click();
+  await (await chooser).setFiles({name:'starting-frame.png',mimeType:'image/png',buffer:image});
+  await fromImage.getByRole('button',{name:'Dùng làm khung hình đầu',exact:true}).click();
+  await fromImage.getByRole('button',{name:'Tạo cảnh này',exact:true}).click();
+  await until(async()=>fixture.state.submitted.length===7);
+  const submitted=fixture.state.submitted[6];
+  assert.equal(submitted.attached,1);
+  assert.match(submitted.prompt,/Animate the attached image as the starting frame/);
+  await until(async()=>await fromImage.locator('.video-preview video,.scene-error').count()>0);
+  const fromImageError=fromImage.locator('.scene-error pre');
+  if(await fromImageError.count())assert.fail(await fromImageError.textContent());
+  const fromImageBytes=await fromImage.locator('.video-preview video').evaluate(async video=>{
+    const bytes=await(await fetch(video.src)).arrayBuffer();
+    return new DataView(bytes).getUint32(bytes.byteLength-4);
+  });
+  assert.equal(fromImageBytes,7,'The original media from the exact viewer is rendered in scene 8');
+  assert.equal(await login.locator('[data-test-player]').count(),0);
+  assert.equal(fixture.state.chatMessages.length,3);
 
   await studio.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();
   const manager=studio.getByRole('dialog',{name:'Quản lý tài khoản Muse',exact:true});
