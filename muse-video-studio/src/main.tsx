@@ -650,7 +650,7 @@ function App() {
       setNotice(settings.autoSync ? 'Đã gán ảnh theo lựa chọn đồng bộ hiện tại.' : 'Đã chọn ảnh chung. Bấm Áp dụng để gán cho các ô đang chọn.');
     } else applyReference(image,target);
   }
-  function applyReference(image:Reference|null,target?:number){if(!visibleSlotIds(settingsRef.current).length)return;if(target!==undefined){editCharacter(target,{reference:image});return;}const ids=settingsRef.current.syncOperations||settingsRef.current.syncCharacter?syncIds:[editingScene.id];updateScenes(all=>all.map(scene=>ids.includes(scene.id)?{...invalidate(scene),reference:image}:scene))}
+  function applyReference(image:Reference|null,target?:number){if(!visibleSlotIds(settingsRef.current).length)return;if(target!==undefined){editCharacter(target,{reference:image});return;}const ids=settingsRef.current.syncOperations?syncIds:[editingScene.id];updateScenes(all=>all.map(scene=>ids.includes(scene.id)?{...invalidate(scene),reference:image}:scene))}
   function synchronizeNow(){if(locked||!settingsRef.current.syncOperations)return;const config=renderingSettings(editingSettings);updateScenes(all=>all.map(scene=>syncIds.includes(scene.id)?{...invalidate(scene),renderSettings:config,reference:editingScene.reference,...(settingsRef.current.syncCharacter?{prompt:editingScene.prompt}:{})}:scene));setNotice(`Đã đồng bộ cài đặt và ảnh của ô ${editingScene.id} cho ${syncIds.length} ô đã chọn.`)}
   async function chooseImage(target: number | 'global') {
     if (locked) return;
