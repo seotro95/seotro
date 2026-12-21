@@ -1,4 +1,5 @@
 export const MAX_ACCOUNTS = 500;
+export const MAX_LOGIN_WINDOWS = 5;
 export const MAX_ACCOUNT_LANES = 10;
 export const MAX_SLOTS = 500;
 export const DEFAULT_SLOTS = 10;

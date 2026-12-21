@@ -1,5 +1,5 @@
-import {MAX_SLOTS} from '../limits.mjs';
-import { app, BrowserWindow, WebContentsView, ipcMain, dialog, session, clipboard, shell, safeStorage, net } from 'electron';
+import {MAX_SLOTS,MAX_LOGIN_WINDOWS,isAccountId} from '../limits.mjs';
+import { app, BrowserWindow, WebContentsView, ipcMain, dialog, session, clipboard, shell, safeStorage, net, screen } from 'electron';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -18,6 +18,7 @@ import {AccountProxies} from './account-proxy.mjs';
 import {storageCodec} from './storage-codec.mjs';
 import {dataLocation,importData} from './data-location.mjs';
 import {StudioStartup} from './studio-startup.mjs';
+import {loginWindowBounds,watchLoginWindow} from './login-windows.mjs';
 import os from 'node:os';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -204,6 +205,42 @@ async function start() {
       setTimeout(()=>{app.relaunch();void shutdown()},300);return {restarting:true};
     }
     throw new Error('Unknown data action');
+  });
+  let openingLoginWindows=false;
+  ipcMain.handle('studio:open-login-windows',async(event,ids)=>{
+    if(event.sender!==studio.webContents)throw new Error('Untrusted login window sender');
+    if(!Array.isArray(ids)||!ids.length||ids.length>MAX_LOGIN_WINDOWS||!ids.every(isAccountId)||new Set(ids).size!==ids.length){
+      throw new Error(`Chọn từ 1 đến ${MAX_LOGIN_WINDOWS} hồ sơ cần đăng nhập.`);
+    }
+    if(closing||openingLoginWindows||requests.size||muse.usage.size||muse.restoring){
+      throw new Error('Đợi tác vụ hoặc phiên đang mở hoàn tất rồi thử lại.');
+    }
+    const accounts=new Map(muse.snapshot().map(account=>[account.id,account]));
+    const targets=ids.filter(id=>!accounts.get(id)?.sessionAuthenticated);
+    const arranged=[...new Set([...targets,...[...hosts].filter(([,owned])=>owned.loginWindow).map(([id])=>id)])].sort((a,b)=>a-b);
+    if(arranged.length>MAX_LOGIN_WINDOWS)throw new Error(`Có thể mở cùng lúc tối đa ${MAX_LOGIN_WINDOWS} cửa sổ đăng nhập.`);
+    const area=screen.getDisplayMatching(window.getBounds()).workArea;
+    const bounds=loginWindowBounds(area,arranged.length);
+    const refresh=()=>{if(!closing&&!studio.webContents.isDestroyed())studio.webContents.send('studio:session-refresh');};
+    openingLoginWindows=true;
+    try{
+      const results=await Promise.allSettled(arranged.map(async(id,index)=>{
+        const driver=muse.driver(id);
+        const owned=hosts.get(id);
+        const label=accounts.get(id).label;
+        const title=`Muse #${String(id).padStart(2,'0')} · ${label}`;
+        const previous=owned.loginWindow;
+        if(!previous)await driver.open(1);
+        if(closing)throw new Error('Studio đang đóng.');
+        const popup=owned.showLoginWindow(bounds[index],title);
+        if(!popup)throw new Error('Không mở được cửa sổ Muse.');
+        if(!previous)watchLoginWindow({popup,driver,serviceURL,onVerified:()=>saveSession(id),onStateChanged:refresh});
+      }));
+      return {
+        opened:targets.filter(id=>results[arranged.indexOf(id)].status==='fulfilled'),
+        failed:targets.filter(id=>results[arranged.indexOf(id)].status==='rejected')
+      };
+    }finally{openingLoginWindows=false;refresh();}
   });
   studio.webContents.setWindowOpenHandler(({ url }) => url.startsWith(`blob:${runtime.url}/`) ? {
     action: 'allow', overrideBrowserWindowOptions: { parent: window, width: 1000, height: 750, autoHideMenuBar: true,

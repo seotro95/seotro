@@ -2,7 +2,7 @@ import {accountLabelsFromText,parseAccountList} from './account-import.ts';
 import {ProxyImport} from './ProxyImport.tsx';
 import {parseProxyLine} from './proxy-import.ts';
 import {outputStem} from '../output-names.mjs';
-import {MAX_SLOTS,MAX_ACCOUNTS,MAX_ACCOUNT_LANES,UI_WAIT_LIMIT_MS,STREAM_OPTIONS,isSlotCount,isLaneCount} from '../limits.mjs';
+import {MAX_SLOTS,MAX_ACCOUNTS,MAX_ACCOUNT_LANES,MAX_LOGIN_WINDOWS,UI_WAIT_LIMIT_MS,STREAM_OPTIONS,isSlotCount,isLaneCount} from '../limits.mjs';
 import React, { useEffect, useRef, useState,useMemo } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Play, Download, FileText, Users, ShieldPlus, ImagePlus, ScanFace, WandSparkles, Clapperboard, X, Check, ChevronDown, RefreshCw, Square, Settings2, Activity, ArrowRight, Copy, Upload, FolderOpen, CircleAlert, Video, Link2, Trash2, Film, FlaskConical, CheckCheck, LoaderCircle } from 'lucide-react';
@@ -170,8 +170,9 @@ function App() {
   const markedProfiles=(status?.accounts||[]).filter(account=>markedAccounts.has(account.id));
   const allMatchesMarked=filteredAccounts.length>0&&filteredAccounts.every(account=>markedAccounts.has(account.id));
   const someMatchesMarked=filteredAccounts.some(account=>markedAccounts.has(account.id));
-  const nextLogin=markedProfiles.find(account=>!hasVerifiedSession(account)&&
+  const pendingLogins=markedProfiles.filter(account=>!hasVerifiedSession(account)&&
     (!account.persistence?.hasSession||['login_open','awaiting_code','check_failed'].includes(account.state)));
+  const openLoginWindows=window.museTransport?.openLoginWindows;
   const accountPages=Math.max(1,Math.ceil(filteredAccounts.length/40));
   const currentAccountPage=Math.min(accountPage,accountPages-1);
   const editingScene=visibleScenes.find(scene=>scene.id===focusedScene)||visibleScenes[0]||scenes[0];
@@ -304,6 +305,28 @@ function App() {
       setAccountCheckMessage(`Đã xác minh ${result.verified}/${result.checked} phiên. ${result.skipped} hồ sơ cần mở đăng nhập.`);
     }catch(error){setAccountCheckMessage(logError(error,'Kiểm tra phiên đã chọn').raw);}
     finally{setConnectingId(null);}
+  }
+  async function openMarkedLogins(){
+    if(connectionLocked||!pendingLogins.length)return;
+    if(!openLoginWindows){
+      void connectAccount(false,pendingLogins[0].id,true);
+      return;
+    }
+    if(pendingLogins.length>MAX_LOGIN_WINDOWS){
+      setAccountCheckMessage(`Chọn tối đa ${MAX_LOGIN_WINDOWS} hồ sơ cần đăng nhập cùng lúc.`);
+      return;
+    }
+    setConnectingId(selectedAccount);
+    setAccountCheckMessage('Đang mở các cửa sổ đăng nhập Muse…');
+    try{
+      const {opened,failed}=await openLoginWindows(pendingLogins.map(account=>account.id));
+      const messages=[];
+      if(opened.length)messages.push(`Đã mở ${opened.length} cửa sổ. Đăng nhập trực tiếp trên từng trang Muse.`);
+      if(failed.length)messages.push(`Chưa mở được hồ sơ ${failed.join(', ')}. Kiểm tra mạng hoặc proxy rồi thử lại.`);
+      setAccountCheckMessage(messages.join(' ')||'Các hồ sơ đã có phiên Muse.');
+    }catch(error){
+      setAccountCheckMessage(errorInfo(error).raw.replace(/^Error invoking remote method '[^']+': Error: /,''));
+    }finally{setConnectingId(null);void refreshStatus(false);}
   }
   async function readAccountList(file:File){
     setAccountImportError('');
@@ -1403,7 +1426,7 @@ function App() {
             <button className="micro-button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>setMarkedAccounts(new Set())}>Bỏ chọn hồ sơ</button>
             <span>{markedProfiles.length} hồ sơ đã chọn</span>
             <button className="button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>void checkMarkedAccounts()}>Kiểm tra phiên đã chọn</button>
-            <button className="button" disabled={!nextLogin||connectionLocked} onClick={()=>{if(nextLogin)void connectAccount(false,nextLogin.id,true);}}>Mở hồ sơ cần đăng nhập</button>
+            <button className="button" disabled={!pendingLogins.length||connectionLocked} onClick={()=>void openMarkedLogins()}>{openLoginWindows?'Đăng nhập hồ sơ đã chọn':'Mở hồ sơ cần đăng nhập'}</button>
             {embeddedLogin&&<button className="button" disabled={!markedProfiles.length||connectionLocked}
               onClick={()=>setModal('account-proxy-import')}>Nhập proxy TXT cho hồ sơ đã chọn</button>}
           </div>

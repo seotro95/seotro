@@ -1,4 +1,4 @@
-import { WebContentsView } from 'electron';
+import { BrowserWindow, WebContentsView } from 'electron';
 import { chromium } from 'playwright-core';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -31,6 +31,7 @@ export class EmbeddedMuseHost {
     this.preferences = {...remotePreferences, partition};
     this.views = new Map();
     this.login = null;
+    this.loginWindow = null;
     this.browser = null;
     this.loginVisible = false;
     this.loginPresentation = 'page';
@@ -46,7 +47,11 @@ export class EmbeddedMuseHost {
   }
   secure(contents) {
     contents.on('will-navigate', (event, url) => { if (!this.allowNavigation(url)) event.preventDefault(); });
-    contents.setWindowOpenHandler(({ url }) => this.allowNavigation(url) ? { action: 'allow', overrideBrowserWindowOptions: { parent: this.window, width: 760, height: 800, autoHideMenuBar: true, webPreferences: this.preferences } } : { action: 'deny' });
+    contents.setWindowOpenHandler(({ url }) => {
+      if(!this.allowNavigation(url))return {action:'deny'};
+      const parent=contents===this.login?.view.webContents&&this.loginWindow?this.loginWindow:this.window;
+      return {action:'allow',overrideBrowserWindowOptions:{parent,width:760,height:800,autoHideMenuBar:true,webPreferences:this.preferences}};
+    });
     contents.on('did-create-window', child => this.secure(child.webContents));
     contents.setAudioMuted(true);
   }
@@ -90,14 +95,17 @@ export class EmbeddedMuseHost {
     const viewHeight=Math.max(1,height-54);
     const panel=this.panelWidth(width);
     for(const view of this.views.values()){
+      if(view===this.login?.view&&this.loginWindow)continue;
       const docked=view===this.login?.view&&panel>0;
       view.setBounds({x:docked?width-panel:0,y:54,width:docked?panel:width,height:viewHeight});
     }
     const viewport={width:panel||width,height:viewHeight};
-    if(this.login&&(this.login.viewport.width!==viewport.width||this.login.viewport.height!==viewport.height)){
-      this.login.viewport=viewport;
-      void this.login.page.setViewportSize(viewport).catch(()=>{});
-    }
+    if(this.login&&!this.loginWindow)this.resizeLoginPage(viewport);
+  }
+  resizeLoginPage(viewport) {
+    if(this.login.viewport.width===viewport.width&&this.login.viewport.height===viewport.height)return;
+    this.login.viewport=viewport;
+    void this.login.page.setViewportSize(viewport).catch(()=>{});
   }
   publishLoginOrigin() {
     if(!this.loginVisible||!this.login||this.window.isDestroyed()||this.login.view.webContents.isDestroyed())return;
@@ -107,6 +115,11 @@ export class EmbeddedMuseHost {
   }
   showLogin(presentation=this.loginPresentation) {
     if(!this.login||this.window.isDestroyed())return;
+    if(this.loginWindow){
+      this.loginWindow.show();
+      this.login.view.webContents.focus();
+      return;
+    }
     this.loginPresentation=presentation==='panel'?'panel':'page';
     this.loginVisible=true;
     this.window.contentView.addChildView(this.login.view);
@@ -117,10 +130,46 @@ export class EmbeddedMuseHost {
     this.window.webContents.send('studio:view-changed',this.loginPresentation==='panel'?'muse-panel':'muse');
     this.publishLoginOrigin();
   }
+  showLoginWindow(bounds,title) {
+    if(this.loginWindow){
+      this.loginWindow.setBounds(bounds);
+      if(this.loginWindow.isMinimized())this.loginWindow.restore();
+      return this.loginWindow;
+    }
+    const login=this.login;
+    if(!login||login.page.isClosed()||this.window.isDestroyed())return null;
+    this.hideLogin();
+    const popup=new BrowserWindow({
+      ...bounds,title,parent:this.window,show:false,autoHideMenuBar:true,
+      webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,webSecurity:true}
+    });
+    popup.removeMenu();
+    this.loginWindow=popup;
+    this.window.contentView.removeChildView(login.view);
+    popup.contentView.addChildView(login.view);
+    const layout=()=>{
+      const [width,height]=popup.getContentSize();
+      login.view.setBounds({x:0,y:0,width,height});
+      this.resizeLoginPage({width:Math.max(1,width),height:Math.max(1,height)});
+    };
+    popup.on('resize',layout);
+    popup.once('close',()=>{
+      this.loginWindow=null;
+      if(login.view.webContents.isDestroyed()||this.window.isDestroyed())return;
+      login.view.setVisible(false);
+      popup.contentView.removeChildView(login.view);
+      this.window.contentView.addChildView(login.view);
+      this.layout();
+    });
+    layout();
+    login.view.setVisible(true);
+    popup.showInactive();
+    return popup;
+  }
   hideLogin() {
     const wasVisible=this.loginVisible;
     this.loginVisible=false;
-    this.login?.view.setVisible(false);
+    if(!this.loginWindow)this.login?.view.setVisible(false);
     if(wasVisible&&!this.window.isDestroyed()){
       this.onLoginLayout();
       this.window.webContents.send('studio:view-changed','studio');
@@ -128,6 +177,7 @@ export class EmbeddedMuseHost {
   }
   async removePage(page) {
     const view = this.views.get(page);
+    if(view&&view===this.login?.view)this.loginWindow?.close();
     this.views.delete(page);
     if (view && !view.webContents.isDestroyed()) {
       if (!this.window.isDestroyed()) this.window.contentView.removeChildView(view);
@@ -143,7 +193,7 @@ export class EmbeddedMuseHost {
     return {
       context: login.page.context(), page: login.page,
       showLogin: presentation => this.showLogin(presentation),
-      isLoginVisible: () => this.loginVisible,
+      isLoginVisible: () => this.loginVisible||Boolean(this.loginWindow),
       readAttachment:(frame,media,signal)=>{
         const owner=this.views.get(frame.page?frame.page():frame);
         return owner
