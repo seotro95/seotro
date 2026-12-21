@@ -1,6 +1,24 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
 import {mkdtemp,rm,writeFile} from 'node:fs/promises';import path from 'node:path';import os from 'node:os';
 import {MuseAccounts} from '../muse-accounts.mjs';
+test('assigning labels updates only the target profiles and persists across reloads',async()=>{
+ const root=await mkdtemp(path.join(os.tmpdir(),'muse-selected-labels-'));
+ const pool=new MuseAccounts({profileRoot:root});
+ try{
+  await pool.importLabels(['First profile','Old label','Third profile']);
+  await pool.importLabels(['first@example.invalid','second@other.example.invalid'],[2,500]);
+  for(const ids of [[1,1],[0,2],[1],null]){
+   await assert.rejects(pool.importLabels(['New label','Another label'],ids),/ACCOUNT_(LIST_)?INVALID/);
+  }
+  await assert.rejects(pool.importLabels(['Third profile'],[2]),/ACCOUNT_LIST_INVALID/);
+  await assert.rejects(pool.importLabels(['first@example.invalid|discard'],[2]),/ACCOUNT_LIST_INVALID/);
+  const reloaded=await new MuseAccounts({profileRoot:root}).load();
+  for(const accounts of [pool.snapshot(),reloaded.snapshot()]){
+   assert.deepEqual(accounts.slice(0,4).map(account=>account.label),['First profile','first@example.invalid','Third profile','Muse 04']);
+   assert.equal(accounts[499].label,'second@other.example.invalid');
+  }
+ }finally{await rm(root,{recursive:true,force:true});}
+});
 test('ten accounts admit sixty simultaneous jobs, enforce six per account and release a cancelled slot independently',async()=>{
  const root=await mkdtemp(path.join(os.tmpdir(),'muse-pool-'));const pending=new Map();const calls=[];
  const pool=await new MuseAccounts({profileRoot:root,createDriver:id=>({account:()=>({authenticated:true}),maxConcurrency:6,queue:[],progress:()=>[],generateVideo:(data,signal)=>new Promise((resolve,reject)=>{calls.push({id,...data});pending.set(data.sceneId,resolve);signal.addEventListener('abort',()=>reject(signal.reason),{once:true})})})}).load();

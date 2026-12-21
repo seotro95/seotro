@@ -93,6 +93,27 @@ test('the account table docks the official Muse form and reports OTP on the corr
     assert.equal(fixture.state.submitted.length,0);
     assert.equal(await shell.locator('#login-origin').isVisible(),false);
     assert.equal(await manager.isVisible(),true);
+
+    await manager.getByLabel('Chọn hồ sơ Muse 3',{exact:true}).check();
+    await manager.getByLabel('Chọn hồ sơ Muse 2',{exact:true}).check();
+    await manager.getByLabel('Tệp tài khoản TXT',{exact:true}).setInputFiles({
+      name:'profiles.txt',mimeType:'text/plain',
+      buffer:Buffer.from('fixture-two@example.invalid|discard-one|\r\nfixture-three@example.invalid |discard-two|')
+    });
+    const preview=manager.getByLabel('Danh sách tài khoản',{exact:true});
+    await until(async()=>await preview.inputValue()==='fixture-two@example.invalid\nfixture-three@example.invalid',
+      'Imported TXT did not preview only the emails');
+    await manager.getByRole('button',{name:'Gán tên vào hồ sơ đã chọn',exact:true}).click();
+    const assigned=await until(async()=>{
+      const result=await getStatus();
+      return result.accounts[2].label==='fixture-three@example.invalid'&&result;
+    },'Imported labels did not reach the selected profiles');
+    assert.equal(assigned.accounts[0].label,'Muse 01');
+    assert.equal(assigned.accounts[1].label,'fixture-two@example.invalid');
+    assert.equal(assigned.accounts[1].authenticated,true);
+    assert.equal(assigned.accounts[2].authenticated,false);
+    assert.equal(await shell.locator('#login-origin').isVisible(),false);
+    assert.equal(fixture.state.otpRequests,1);
   }finally{
     await desktop?.close();
     fixture.server.closeAllConnections();

@@ -1,4 +1,4 @@
-import {parseAccountList} from './account-import.ts';
+import {accountLabelsFromText,parseAccountList} from './account-import.ts';
 import {ProxyImport} from './ProxyImport.tsx';
 import {parseProxyLine} from './proxy-import.ts';
 import {outputStem} from '../output-names.mjs';
@@ -311,11 +311,22 @@ function App() {
     try{
       if(file.size>256*1024)throw new Error('Danh sách tài khoản tối đa 256 KB.');
       const text=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer());
-      const plan=parseAccountList(text);
+      const plan=parseAccountList(accountLabelsFromText(text));
       setAccountList(plan.labels.map((label,index)=>plan.overrides[index+1]?`${label}\t${plan.overrides[index+1]}`:label).join('\n'));
     }catch(error){
       setAccountImportError(error instanceof TypeError?'Chọn tệp TXT mã hóa UTF-8.':errorInfo(error).raw);
     }finally{setAccountFileReading(false);}
+  }
+  function pasteAccountLabels(event:React.ClipboardEvent<HTMLTextAreaElement>){
+    const text=event.clipboardData.getData('text/plain');
+    if(!text.includes('|'))return;
+    event.preventDefault();
+    const {selectionStart,selectionEnd}=event.currentTarget;
+    try{
+      const labels=accountLabelsFromText(text);
+      setAccountList(current=>current.slice(0,selectionStart)+labels+current.slice(selectionEnd));
+      setAccountImportError('');
+    }catch(error){setAccountImportError(errorInfo(error).raw);}
   }
   function proxyFor(id:number,scene?:number){
     const account=status?.accounts?.find(row=>row.id===id)?.proxy;
@@ -386,9 +397,19 @@ function App() {
     setAccountImportError('');
     try{
       const plan=parseAccountList(accountList);
+      const accountIds=markedProfiles.map(account=>account.id).sort((first,second)=>first-second);
+      if(accountIds.length&&plan.labels.length>accountIds.length){
+        throw new Error(`Có ${plan.labels.length} dòng và ${accountIds.length} hồ sơ đã chọn. Chọn đủ hồ sơ để gán tên.`);
+      }
       setConnectingId(selectedAccount);
-      const result=await accountAction('import',{labels:plan.labels});
+      const result=await accountAction('import',{
+        labels:plan.labels,...(accountIds.length?{accountIds:accountIds.slice(0,plan.labels.length)}:{})
+      });
       setStatus(current=>current?{...current,accounts:result.accounts}:current);
+      if(accountIds.length){
+        setNotice(`Đã gán tên cho ${plan.labels.length} hồ sơ đã chọn.`);
+        return;
+      }
       applyAccountPlan(plan.labels.map((_,index)=>index+1),1,plan.overrides,'expanded');
       setMarkedAccounts(new Set(plan.labels.map((_,index)=>index+1)));
       setAccountQuery('');setAccountPage(0);setScenePage(0);
@@ -1362,16 +1383,16 @@ function App() {
         {status?.multiAccount&&<>
           <div className="account-import">
             <label className="field-label" htmlFor="account-list">Nhập danh sách tài khoản</label>
-            <p className="small muted">TXT gồm một email hoặc tên hồ sơ mỗi dòng. Có thể thêm số luồng sau phím Tab.</p>
+            <p className="small muted">Mỗi dòng một email hoặc tên hồ sơ. Dòng có dấu | chỉ lấy email ở cột đầu. Tích hồ sơ để gán tên theo số hồ sơ tăng dần. Khi tạo danh sách mới, có thể thêm số luồng sau phím Tab.</p>
             <textarea id="account-list" aria-label="Danh sách tài khoản" rows={2} disabled={connectionLocked}
-              value={accountList} onChange={event=>{setAccountList(event.target.value);setAccountImportError('');}}
+              value={accountList} onChange={event=>{setAccountList(event.target.value);setAccountImportError('');}} onPaste={pasteAccountLabels}
               placeholder={'taikhoan1@example.com\ntaikhoan2@example.com'}/>
             <div className="preset-row">
               <label className="button upload-project">Nhập TXT<input type="file" aria-label="Tệp tài khoản TXT" accept=".txt,.tsv" hidden
                 disabled={connectionLocked||accountFileReading} onChange={event=>{
                   const file=event.currentTarget.files?.[0];event.currentTarget.value='';if(file)void readAccountList(file);
                 }}/></label>
-              <button className="button" disabled={connectionLocked||accountFileReading||!accountList.trim()} onClick={()=>void importAccounts()}>Lưu danh sách</button>
+              <button className="button" disabled={connectionLocked||accountFileReading||!accountList.trim()} onClick={()=>void importAccounts()}>{markedProfiles.length?'Gán tên vào hồ sơ đã chọn':'Lưu danh sách'}</button>
             </div>
             {accountImportError&&<p role="alert" className="red">{accountImportError}</p>}
           </div>

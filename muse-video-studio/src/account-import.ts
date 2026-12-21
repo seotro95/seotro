@@ -1,5 +1,17 @@
 import {MAX_ACCOUNTS,MAX_SLOTS,isLaneCount} from '../limits.mjs';
 
+export function accountLabelsFromText(text:string){
+  return text.replace(/^\uFEFF/,'').split(/\r\n?|\n/).map((line,index)=>{
+    const delimiter=line.indexOf('|');
+    if(delimiter===-1)return line;
+    const email=line.slice(0,delimiter).trim();
+    if(email.length>120||!/^[^@\s,|;:\x00-\x1f]+@[a-z0-9.-]+$/i.test(email)){
+      throw new Error(`Dòng ${index+1} cần có email hợp lệ trước dấu |.`);
+    }
+    return email;
+  }).join('\n');
+}
+
 export function parseAccountList(text:string){
   const lines=text.replace(/^\uFEFF/,'').split(/\r\n?|\n/);
   const labels:string[]=[];

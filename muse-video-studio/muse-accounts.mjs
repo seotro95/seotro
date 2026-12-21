@@ -17,7 +17,7 @@ export class MuseAccounts {
     this.persistenceStatus=persistenceStatus;this.saveSessions=saveSessions;
   }
   async load() {
-    try { this.labels = this.validateLabels(JSON.parse(await readFile(path.join(this.profileRoot,'account-labels.json'),'utf8'))); } catch {}
+    try { this.labels = this.validateLabels(JSON.parse(await readFile(path.join(this.profileRoot,'account-labels.json'),'utf8')),{allowUnassigned:true}); } catch {}
     try {const count=JSON.parse(await readFile(path.join(this.profileRoot,'single-concurrency.json'),'utf8'));if(isSlotCount(count))this.preferredConcurrency=Math.min(MAX_ACCOUNT_LANES,count);}catch{}
     return this;
   }
@@ -129,14 +129,33 @@ export class MuseAccounts {
     }finally{this.restoring=false;}
     return {checked,verified,skipped:ids.length-checked};
   }
-  validateLabels(labels) {
-    if (!Array.isArray(labels) || !labels.length || labels.length>MAX_ACCOUNTS || labels.some(label=>typeof label!=='string' || !label.trim() || label.length>120 || (label.includes('@')&&!/^(?:[^@\s,]+\s+)*[^@\s,]+@[a-z0-9.-]+$/i.test(label.trim())) || /[\r\n\t|;:\x00-\x1f]/.test(label))) throw fail('ACCOUNT_LIST_INVALID','Nhập 1–500 email hoặc tên quản lý, mỗi dòng một tên; không nhập mật khẩu, mã hoặc token.',400);
-    const values=labels.map(label=>label.trim());
-    if (new Set(values.map(value=>value.toLowerCase())).size!==values.length) throw fail('ACCOUNT_LIST_INVALID','Danh sách có tên hoặc email trùng nhau.',400);
+  validateLabels(labels,{allowUnassigned=false}={}) {
+    if (!Array.isArray(labels) || !labels.length || labels.length>MAX_ACCOUNTS) throw fail('ACCOUNT_LIST_INVALID','Nhập 1–500 email hoặc tên quản lý, mỗi dòng một tên.',400);
+    const names=new Set();
+    const values=labels.map(label=>{
+      if(allowUnassigned&&label===null)return null;
+      if(typeof label!=='string' || !label.trim() || label.length>120 || (label.includes('@')&&!/^(?:[^@\s,]+\s+)*[^@\s,]+@[a-z0-9.-]+$/i.test(label.trim())) || /[\r\n\t|;:\x00-\x1f]/.test(label)){
+        throw fail('ACCOUNT_LIST_INVALID','Mỗi dòng cần một email hoặc tên quản lý.',400);
+      }
+      const value=label.trim();
+      const key=value.toLowerCase();
+      if(names.has(key))throw fail('ACCOUNT_LIST_INVALID','Danh sách có tên hoặc email trùng nhau.',400);
+      names.add(key);
+      return value;
+    });
     return values;
   }
-  async importLabels(labels) {
-    const values=this.validateLabels(labels);
+  async importLabels(labels,accountIds) {
+    let values=this.validateLabels(labels);
+    if(accountIds!==undefined){
+      if(!Array.isArray(accountIds)||accountIds.length!==values.length||new Set(accountIds).size!==accountIds.length){
+        throw fail('ACCOUNT_LIST_INVALID','Chọn một hồ sơ riêng cho mỗi tên cần gán.',400);
+      }
+      for(const id of accountIds)this.validateId(id);
+      const next=Array.from({length:Math.max(this.labels.length,...accountIds)},(_,index)=>this.labels[index]??null);
+      accountIds.forEach((id,index)=>{next[id-1]=values[index];});
+      values=this.validateLabels(next,{allowUnassigned:true});
+    }
     await mkdir(this.profileRoot,{recursive:true,mode:0o700});
     const file=path.join(this.profileRoot,'account-labels.json');
     await writeFile(file+'.tmp',JSON.stringify(values),{mode:0o600}); await rename(file+'.tmp',file);
