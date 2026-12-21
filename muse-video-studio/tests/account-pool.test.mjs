@@ -62,3 +62,32 @@ test('a weekly video limit stops queued requests for only the affected account a
     assert.deepEqual(calls,[[13,1],[14,3],[13,4]]);
   }finally{await pool.close();}
 });
+
+test('recovery overlaps other reads but waits for generation on the same account',async()=>{
+  const render=Promise.withResolvers();
+  const downloads=Promise.withResolvers(),downloadStarted=Promise.withResolvers();
+  const reads=[];
+  const signal=new AbortController().signal;
+  const pool=new MuseAccounts({createDriver:()=>({
+    maxConcurrency:1,
+    close:async()=>{},
+    generateVideo:()=>render.promise,
+    recoverMedia:async({sceneId})=>{
+      reads.push(sceneId);
+      if(reads.length===2)downloadStarted.resolve();
+      return downloads.promise;
+    }
+  })});
+  try{
+    const generating=pool.generateVideo({accountId:1,sceneId:1},signal);
+    const recovering=Promise.all([2,3].map(sceneId=>pool.recoverMedia({accountId:1,sceneId},signal)));
+    assert.equal(pool.waiters.get(1).length,2);
+    assert.deepEqual(reads,[]);
+    render.resolve('first clip');
+    assert.equal(await generating,'first clip');
+    await downloadStarted.promise;
+    assert.deepEqual(reads,[2,3]);
+    downloads.resolve('existing clip');
+    assert.deepEqual(await recovering,['existing clip','existing clip']);
+  }finally{render.resolve();downloads.resolve();await pool.close();}
+});

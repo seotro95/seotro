@@ -113,13 +113,22 @@ export class MuseAccounts {
     await writeFile(file+'.tmp',JSON.stringify(values),{mode:0o600}); await rename(file+'.tmp',file);
     this.labels=values; return this.snapshot();
   }
-  capacity(id,data){
-    return data.recovering?MAX_ACCOUNT_LANES:Math.min(MAX_ACCOUNT_LANES,this.driver(id).maxConcurrency||1);
+  canAcquire(id,data){
+    const usage=this.usage.get(id);
+    if(!usage)return true;
+    // Recovery shares a read-only session. Keep it separate from rendering
+    // on the same account, where a native viewer could obstruct the composer.
+    const recovering=Boolean(data.recovering);
+    const capacity=recovering?MAX_ACCOUNT_LANES:Math.min(MAX_ACCOUNT_LANES,this.driver(id).maxConcurrency||1);
+    return !usage.exclusive&&!data.exclusive&&usage.recovering===recovering&&usage.count<capacity;
+  }
+  reserve(id,data){
+    this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(data.exclusive),recovering:Boolean(data.recovering)});
   }
   acquire(id,data,signal){
     signal.throwIfAborted();
     const release=()=>{const current=this.usage.get(id);if(current?.count>1)current.count--;else this.usage.delete(id);this.pump(id)};
-    if(!(this.waiters.get(id)?.length)&&!this.usage.get(id)?.exclusive&&(!data.exclusive||!this.usage.has(id))&&(this.usage.get(id)?.count||0)<this.capacity(id,data)){this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(data.exclusive)});return release;}
+    if(!this.waiters.get(id)?.length&&this.canAcquire(id,data)){this.reserve(id,data);return release;}
     if((this.waiters.get(id)?.length||0)>=MAX_SLOTS)throw fail('MUSE_CONCURRENCY_LIMIT','Hàng chờ tài khoản đã có 500 ô.',429);
     return new Promise((resolve,reject)=>{
       const rows=this.waiters.get(id)||[];this.waiters.set(id,rows);
@@ -130,7 +139,11 @@ export class MuseAccounts {
   }
   pump(id){
     const rows=this.waiters.get(id);
-    while(rows?.length&&!this.usage.get(id)?.exclusive&&(this.usage.get(id)?.count||0)<this.capacity(id,rows[0].data)){if(rows[0].data.exclusive&&this.usage.has(id))break;const row=rows.shift();this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(row.data.exclusive)});row.start();if(row.data.exclusive)break;}
+    while(rows?.length&&this.canAcquire(id,rows[0].data)){
+      const row=rows.shift();
+      this.reserve(id,row.data);
+      row.start();
+    }
     if(!rows?.length)this.waiters.delete(id);
   }
   async runSlot(driver,method,data,signal){

@@ -798,6 +798,7 @@ function App() {
       if(!ready(job))continue;
       const browser=job.settings.mode==='muse'&&usingBrowser;
       const accountActive=browser?active.filter(item=>item.settings.mode==='muse'&&item.accountId===job.accountId):[];
+      if(accountActive.some(item=>(item.action==='recover')!==(job.action==='recover')))continue;
       const lanes=job.action==='recover'?MAX_ACCOUNT_LANES:Math.min(lanesForAccount(job.settings,job.accountId),accountLanes.current.get(job.accountId)??1);
       const room=browser?lanes-accountActive.length:1;
       if(room<1)continue;
