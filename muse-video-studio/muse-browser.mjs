@@ -7,7 +7,7 @@ import { mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { readMuseBalance } from './muse-balance.mjs';
-import {replyProblem,replyPreview,replyStarted,videoReady} from './muse-reply.mjs';
+import {actualVideoDetails,replyProblem,replyPreview,replyStarted,videoReady} from './muse-reply.mjs';
 import{mediaQueue,MediaQueue}from'./media-queue.mjs';
 import{readPageAttachment}from'./muse-attachment.mjs';
 import{ChatBatches}from'./chat-batches.mjs';
@@ -38,6 +38,17 @@ const OTP_INPUT = [
 // Compare normalized layout whitespace; the original prompt is still entered.
 const comparableText = text => text.replace(/\r\n?/g, '\n').replace(/\u00a0/g, ' ').replace(/\n+/g, '\n').trim();
 const fail = (code, text, status = 502) => Object.assign(new Error(`${code}: ${text}`), { status });
+function verifyVideoResult(result,media){
+  const actual=result.metadata;
+  const expected=media.reportedVideo||{};
+  const duration=media.expectedDuration||expected.duration;
+  if((duration&&actual.duration&&Math.abs(duration-actual.duration)>1.25)||
+     (expected.width&&actual.width&&expected.width!==actual.width)||
+     (expected.height&&actual.height&&expected.height!==actual.height)){
+    throw fail('MUSE_VIDEO_MISMATCH','Tệp tải về có kích thước hoặc thời lượng khác video của Muse. Studio chưa lưu tệp này.',409);
+  }
+  return result;
+}
 const pause = (ms, signal) => new Promise((resolve, reject) => {
   if (signal?.aborted) return reject(signal.reason);
   const finish = () => { signal?.removeEventListener('abort', abort); resolve(); };
@@ -517,7 +528,7 @@ export class MuseBrowser {
   }
   async turn(data) {
     this.requireSingleAccount(data.accountId);
-    if (this.reserved >= MAX_SLOTS) throw fail('MUSE_CONCURRENCY_LIMIT', 'Đã có 400 cảnh đang xử lý hoặc chờ.', 429);
+    if (this.reserved >= MAX_SLOTS) throw fail('MUSE_CONCURRENCY_LIMIT', 'Đã có 500 cảnh đang xử lý hoặc chờ.', 429);
     if(data.submissionGroup?.size>this.maxConcurrency)throw fail('MUSE_PARALLEL_UNVERIFIED','Số ô cùng lượt vượt số trang Muse đã chuẩn bị. Chưa gửi prompt.',409);
     const submitBarrier=this.parallelStrategy==='shared-conversation'?null:this.submitGroups.register(data.submissionGroup,data.batchId,data.sceneId,data.signal);
     this.reserved++;
@@ -753,7 +764,20 @@ export class MuseBrowser {
         const media=saved.single?state.singleMedia:state.matches[saved.fileToken];
         progress.observation={checkedAt:new Date().toISOString(),messageAcknowledged:state.anchored,assistantReplies:state.replyCount,visibleVideos:data.output==='video'?state.media.length:0,visibleImages:data.output==='image'?state.media.length:0,matchedMedia:Boolean(media),matchedCount:saved.single?Number(Boolean(media)):Object.keys(state.matches).length,unmatchedCount:saved.single?state.media.length-Number(Boolean(media)):state.unclaimed,captionLinked:state.captionLinked,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:saved.single?'saved-turn':'saved-batch',reply:replyPreview(state.text),batchSize:saved.single?1:saved.rows.length,messagesSent:0,recoveryOnly:true,waitLimitSeconds:250};
         if(!media){const problem=replyProblem(state.rowTexts[saved.fileToken]);if(problem)throw fail(problem,replyPreview(state.rowTexts[saved.fileToken]),422);}
-        if(media){progress.phase='downloading';let lastError;const candidates=[media,...state.media.filter(item=>item.owner===saved.fileToken&&item.key!==media.key)];for(const candidate of candidates){try{const result=await this.downloadMedia(frame,{...candidate,tryMissingControl:true},data.output,signal);progress.phase='done';return result}catch(error){if(signal.aborted)throw error;lastError=error}}throw lastError;}
+        if(media){
+          progress.phase='downloading';
+          let lastError;
+          const candidates=saved.single?[media]:[media,...state.media.filter(item=>item.owner===saved.fileToken&&item.key!==media.key)];
+          const reportedVideo=saved.single&&data.output==='video'?actualVideoDetails(state.text):undefined;
+          for(const candidate of candidates){
+            try{
+              const result=await this.downloadMedia(frame,{...candidate,tryMissingControl:true,reportedVideo},data.output,signal);
+              progress.phase='done';
+              return result;
+            }catch(error){if(signal.aborted)throw error;lastError=error}
+          }
+          throw lastError;
+        }
         await pause(Math.min(300,this.pollMs),signal);
       }while(Date.now()<deadline);
       if(state?.deliveryConfirmed||(saved.single&&data.output==='video'&&videoReady(state?.text)))throw fail('MUSE_VIDEO_NOT_ATTACHED',`Muse báo đã giao video. Chưa thấy tệp khớp với ô ${data.sceneId}. Không gửi lại prompt.`,409);
@@ -788,6 +812,8 @@ export class MuseBrowser {
     let stableSince = Date.now();
     let acknowledged = false;
     let delivered = false;
+    let invalidVideo;
+    const unusableSources=new Set();
     try {
       await editor.press('Enter');
       while (Date.now() < deadline) {
@@ -830,9 +856,10 @@ export class MuseBrowser {
           return {unsupportedMediaLinks,contextText,latestReply,replyCount:freshReplies.length,ownedText,namedMedia,anchored: anchor >= 0, shared, interrupted: nextUser >= 0, text: replies.map(node => node.innerText).join('\n\n').trim(), videos, images,
             streaming: visible(document.querySelector(stop)), error: error?.innerText || '' };
         }, { messages: MESSAGES, stop: STOP, notice: NOTICE, marker, otherMarkers: [...this.inFlightMarkers].filter(other => other !== marker),sharedConversation,fileToken,output,acknowledged,earlierAssistantIds });
-        if(output==='video'&&!sharedConversation&&result.anchored&&!result.interrupted&&!result.shared&&!result.videos.length){
+        if(output==='video'&&!sharedConversation&&result.anchored&&!result.interrupted&&!result.shared){
           const scan=await page.evaluate(inspectBatchDOM,{marker,output,turnOnly:true});
-          if(scan.singleMedia)result.videos.push(scan.singleMedia);
+          if(scan.singleMedia)result.videos=[scan.singleMedia];
+          else if(scan.media.length>1)result.videos=[];
         }
         if (!sharedConversation&&(result.shared || (result.interrupted && !result.images.length && !result.videos.length && !result.text))) {
           for (const active of this.inFlightMarkers) this.unsafeMarkers.add(active);
@@ -847,10 +874,17 @@ export class MuseBrowser {
         if (result.text !== lastText) { lastText = result.text; stableSince = Date.now(); }
         if(output==='video'&&!sharedConversation&&videoReady(result.contextText))delivered=true;
         if (output === 'text' && result.anchored && result.text && !result.streaming && Date.now() - stableSince >= this.quietMs) return { text: result.text };
-        const media = sharedConversation?result.namedMedia:output === 'video' ? result.videos[0] : output === 'image' ? result.images[0] : null;
+        const media = sharedConversation?result.namedMedia:output === 'video' ? result.videos.find(item=>!unusableSources.has(item.src)) : output === 'image' ? result.images[0] : null;
         if (media && (sharedConversation||!result.streaming||output==='video')) {
           onStage('downloading');
-          return {...await this.downloadMedia(page,media,output,signal),captionPending:!sharedConversation&&output==='video'&&result.streaming};
+          const reportedVideo=output==='video'&&!sharedConversation?actualVideoDetails(result.contextText):undefined;
+          try{return {...await this.downloadMedia(page,{...media,reportedVideo},output,signal),captionPending:!sharedConversation&&output==='video'&&result.streaming}}
+          catch(error){
+            if(sharedConversation||signal.aborted||!error.message.includes('MUSE_VIDEO_MISMATCH'))throw error;
+            invalidVideo=error;
+            unusableSources.add(media.src);
+            continue;
+          }
         }
         if(sharedConversation&&!media&&!result.streaming&&result.unsupportedMediaLinks&&Date.now()-stableSince>=this.replyQuietMs)throw fail('MUSE_MEDIA_UNREADABLE','MEDIA_URL_UNSUPPORTED: Muse trả liên kết không tải trực tiếp được và chưa có ảnh/video thật thay thế. Xem phản hồi Muse; tool không tự tạo lại yêu cầu.',502);
         if(output!=='text'&&!result.streaming&&!media&&!result.videos.length&&!result.images.length&&Date.now()-stableSince>=this.replyQuietMs){
@@ -861,6 +895,7 @@ export class MuseBrowser {
         // A video can finish in a separate message after the composer stops streaming.
         if (!sharedConversation&&output === 'image' && result.text && !media && !result.streaming && Date.now() - stableSince > 20000) throw fail('MUSE_NO_IMAGE', `Muse chưa trả ảnh cho yêu cầu này. Phản hồi: ${replyPreview(result.text)}`);
       }
+      if(invalidVideo)throw invalidVideo;
       if(delivered)throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo video đã sẵn sàng. Mở đúng cuộc trò chuyện và bấm Nhận lại từ Muse.',409);
       throw fail('MUSE_TIMEOUT', 'Hết thời gian chờ Muse. Kiểm tra cửa sổ Muse trước khi thử lại để tránh tạo trùng hoặc tính phí hai lần.', 504);
     } catch (error) {
@@ -894,7 +929,7 @@ export class MuseBrowser {
   async downloadMedia(page,media,output,signal){
     if(output==='video'&&media.previewId){
       return this.nativeFileQueue.run(()=>readVideoPreview(page,media,signal,async(context,item)=>{
-        const transfer=value=>mediaQueue.run(()=>this.downloadMediaNow(context,value,output,signal),signal);
+        const transfer=value=>mediaQueue.run(async()=>verifyVideoResult(await this.downloadMediaNow(context,value,output,signal),media),signal);
         try{return await transfer(item)}catch(error){
           if(!item.nativeControl||item.nativeDownload||signal.aborted)throw error;
           return transfer({...item,nativeDownload:true});
@@ -902,10 +937,13 @@ export class MuseBrowser {
       }),signal);
     }
     if(output==='image'&&media.kind!=='image')media={...media,kind:'image'};
-    const work=value=>mediaQueue.run(()=>this.downloadMediaNow(page,value,output,signal),signal);
+    const work=value=>mediaQueue.run(async()=>{
+      const result=await this.downloadMediaNow(page,value,output,signal);
+      return output==='video'?verifyVideoResult(result,value):result;
+    },signal);
     if(media.nativeDownload)return this.nativeFileQueue.run(()=>work(media),signal);
     try{return await work(media)}catch(error){
-      const missing=/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message);if(signal.aborted||!media.nativeId||!media.nativeControl||(missing&&!media.tryMissingControl))throw error;
+      const missing=/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message);if(signal.aborted||error.message.includes('MUSE_VIDEO_MISMATCH')||!media.nativeId||!media.nativeControl||(missing&&!media.tryMissingControl))throw error;
       // Release the shared transfer slot before waiting for this account's
       // download control. Other accounts keep their own download capacity.
       try{return await this.nativeFileQueue.run(()=>work({...media,nativeDownload:true}),signal)}catch(nativeError){if(missing&&!signal.aborted)throw error;throw nativeError}
@@ -982,8 +1020,8 @@ export class MuseBrowser {
           }finally{signal.removeEventListener('abort',abortDownload);void page.evaluate(key=>{delete globalThis[key]},downloadKey).catch(()=>{})}
   }
   async generateVideo(data, signal) {
-    const referenceInstruction = data.sourceMode === 'image' ? 'Animate the attached image as the starting frame.' : data.referenceImage ? 'Use the attached image as a character reference, not as an unrelated example.' : 'Create the video from the text prompt.';
-    const prompt = `Use your video-generation tool to create exactly one new video, not a link to an existing example. Requested model: ${data.modelDisplayName}. Requested duration: ${data.durationSeconds} seconds, aspect ratio: ${data.aspectRatio}, resolution: ${data.resolution}. Start the available video-generation tool now. These are target settings: if an exact model name or parameter is unavailable, use supported generation settings and report the actual settings instead of stopping at a text-only explanation. Do not invent model options, return only a written plan, or ask for confirmation to start this requested generation. If no video generation is available, state the concrete reason. ${referenceInstruction} ${data.characterLock !== false ? 'Preserve the referenced character identity and appearance across scenes.' : 'Follow this scene prompt independently; character consistency is not requested.'}\nScene:\n${data.prompt}`;
+    const referenceInstruction = data.sourceMode === 'image' ? 'Animate the attached image as the starting frame.' : data.referenceImage ? 'Use the attached image as the visual reference for identity, face and appearance. Follow the scene prompt for action and camera.' : 'Create the video from the text prompt.';
+    const prompt = `Use your video-generation tool to create exactly one new video, not a link to an existing example. Requested model: ${data.modelDisplayName}. Requested duration: ${data.durationSeconds} seconds, aspect ratio: ${data.aspectRatio}, resolution: ${data.resolution}. Start the available video-generation tool now. These are target settings: if an exact model name or parameter is unavailable, use supported generation settings and report the actual settings instead of stopping at a text-only explanation. Do not invent model options, return only a written plan, or ask for confirmation to start this requested generation. If no video generation is available, state the concrete reason. ${referenceInstruction} ${data.referenceImage || data.characterLock !== false ? 'Keep the referenced subject recognizable and preserve their appearance.' : 'Follow this scene prompt independently; character consistency is not requested.'}\nScene:\n${data.prompt}`;
     return this.turn({ accountId: data.accountId, prompt, image: data.referenceImage, video: true, signal, batchId: data.batchId, sceneId: data.sceneId, submissionGroup:data.submissionGroup, singleLane: data.singleLane });
   }
   async generateImage(data, signal) {

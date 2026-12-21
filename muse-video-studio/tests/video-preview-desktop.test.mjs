@@ -32,12 +32,12 @@ test('packaged Studio routes batched posters and a delayed single video to the c
           const caption=document.createElement('div');
           caption.setAttribute('data-message-item','');
           caption.dataset.messageRole='assistant';
-          caption.textContent="Your video is ready — 10 seconds in 16:9 at 1280×720. The tool didn't offer the requested model.";
+          caption.textContent="Your new video is ready — 4 seconds in 16:9 at 640×360. The tool didn't offer the requested model.";
           reply.before(caption);
         }
         const card=document.createElement('button');card.dataset.card=String(id);
         card.style.cssText='width:280px;height:157px;cursor:pointer;background-image:linear-gradient(red,blue)';
-        if(id!==2)card.textContent='0:10';else card.setAttribute('aria-label','View generated video');
+        if(id!==2)card.textContent='0:04';else card.setAttribute('aria-label','View generated video');
         card.onclick=async event=>{
           if(!event.isTrusted||document.querySelector('dialog')){window.wrongClicks++;return}
           window.opened.push(id);
@@ -49,6 +49,25 @@ test('packaged Studio routes batched posters and a delayed single video to the c
             const link=document.createElement('a');link.download='clip.mp4';link.href=src;link.textContent='Download video';dialog.append(link);
           }else{
             const video=document.createElement('video');video.preload='none';video.width=360;video.height=180;
+            if(id===6){
+              // Simulate an interim preview from a different clip. The
+              // final player swaps to the full file with the card's duration.
+              const bytes=await(await fetch(src)).arrayBuffer();
+              const view=new DataView(bytes);
+              for(let offset=4;offset<view.byteLength-24;offset++){
+                if(view.getUint32(offset)===0x6d766864&&view.getUint8(offset+4)===0){
+                  view.setUint32(offset+20,view.getUint32(offset+16));
+                  break;
+                }
+              }
+              const stale=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+              video.src=stale;
+              dialog.append(video);
+              await new Promise(resolve=>setTimeout(resolve,1000));
+              video.src=src;
+              URL.revokeObjectURL(stale);
+              return;
+            }
             video.src=id===5?URL.createObjectURL(await (await fetch(src)).blob()):src;
             dialog.append(video);
           }
@@ -103,11 +122,15 @@ test('packaged Studio routes batched posters and a delayed single video to the c
     crypto.randomUUID(),'/api/media/recover',{...data,output:'video'}
   ),{...single,...overrides});
   fixture.state.hold=true;
-  const generation=studio.evaluate(data=>window.museTransport.request(crypto.randomUUID(),'/api/video',data),single);
+  const generation=studio.evaluate(data=>window.museTransport.request(crypto.randomUUID(),'/api/video',data),{
+    ...single,image:{imageBytes:image.toString('base64'),mimeType:'image/png'}
+  });
   // Attach rejection handling while driving the Muse side of the request.
   void generation.catch(()=>{});
   await until(()=>fixture.state.pending.has(6));
   assert.match(fixture.state.submitted[5].prompt,/Scene slot: 7/);
+  assert.match(fixture.state.submitted[5].prompt,/Use the attached image as the visual reference/);
+  assert.equal(fixture.state.submitted[5].attached,1);
   await login.evaluate(()=>{
     const ack=document.createElement('div');
     ack.setAttribute('data-message-item','');
@@ -121,6 +144,7 @@ test('packaged Studio routes batched posters and a delayed single video to the c
   const singleResult=await generation;
   assert.ok(singleResult.ok,singleResult.body.error);
   assert.equal(singleResult.body.mimeType,'video/mp4');
+  assert.ok(Math.abs(singleResult.body.metadata.duration-4)<0.1);
   const bytes=Buffer.from(singleResult.body.base64,'base64');
   assert.equal(bytes.readUInt32BE(bytes.length-4),6);
   assert.match((await recoverSingle({sceneId:8})).body.error,/MUSE_RECOVER_HISTORY_MISSING/);
@@ -150,5 +174,19 @@ test('packaged Studio routes batched posters and a delayed single video to the c
   assert.deepEqual(await login.evaluate(()=>window.opened.slice(-3)),[6,6,6]);
   assert.equal(fixture.state.submitted.length,6);
   assert.equal(fixture.state.chatMessages.length,2);
+
+  await studio.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();
+  const manager=studio.getByRole('dialog',{name:'Quản lý tài khoản Muse',exact:true});
+  const accountFile='\uFEFF'+Array.from({length:500},(_,index)=>`Profile ${index+1}\t1`).join('\r\n');
+  await manager.locator('input[type="file"][accept=".txt,.tsv"]').setInputFiles({
+    name:'profiles.tsv',mimeType:'text/tab-separated-values',buffer:Buffer.from(accountFile)
+  });
+  await manager.getByRole('button',{name:'Lưu danh sách',exact:true}).click();
+  await manager.getByLabel('Tìm tài khoản').fill('Profile 500');
+  await manager.getByText('Profile 500',{exact:true}).waitFor();
+  await manager.getByRole('button',{name:'Đóng',exact:true}).click();
+  assert.equal(await studio.getByLabel('Số tài khoản chạy').inputValue(),'500');
+  await studio.getByLabel('Ô đang chỉnh',{exact:true}).selectOption('500');
+  assert.equal(await studio.getByLabel('Tài khoản cảnh 500',{exact:true}).inputValue(),'500');
  }finally{fixture.releaseAll();await desktop?.close();fixture.server.closeAllConnections();await new Promise(r=>fixture.server.close(r));await rm(profile,{recursive:true,force:true})}
 });

@@ -5,8 +5,8 @@ test('ten accounts admit sixty simultaneous jobs, enforce six per account and re
  const root=await mkdtemp(path.join(os.tmpdir(),'muse-pool-'));const pending=new Map();const calls=[];
  const pool=await new MuseAccounts({profileRoot:root,createDriver:id=>({account:()=>({authenticated:true}),maxConcurrency:6,queue:[],progress:()=>[],generateVideo:(data,signal)=>new Promise((resolve,reject)=>{calls.push({id,...data});pending.set(data.sceneId,resolve);signal.addEventListener('abort',()=>reject(signal.reason),{once:true})})})}).load();
  try{
-  await pool.importLabels(Array.from({length:40},(_,i)=>`owner${i+1}@example.invalid`));assert.equal(pool.snapshot().length,40);
-  await assert.rejects(pool.importLabels(['same','SAME']),/ACCOUNT_LIST_INVALID/);await assert.rejects(pool.generateVideo({accountId:41},new AbortController().signal),/ACCOUNT_INVALID/);
+  await pool.importLabels(Array.from({length:40},(_,i)=>`owner${i+1}@example.invalid`));assert.equal(pool.snapshot().length,500);
+  await assert.rejects(pool.importLabels(['same','SAME']),/ACCOUNT_LIST_INVALID/);await assert.rejects(pool.generateVideo({accountId:501},new AbortController().signal),/ACCOUNT_INVALID/);
   const controls=Array.from({length:60},()=>new AbortController());
   const settled=Promise.allSettled(controls.map((control,i)=>pool.generateVideo({accountId:Math.floor(i/6)+1,accountMode:'multiple',sceneId:i+1,prompt:`video ${i+1}`},control.signal)));
   assert.equal(calls.length,60);assert.equal(pool.usage.size,10);assert.ok(pool.snapshot().slice(0,10).every(a=>a.running===6&&a.executionConcurrency===6));assert.ok(calls.every(c=>c.accountId===1&&!c.singleLane));

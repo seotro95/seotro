@@ -1,6 +1,19 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import {parseAccountList} from '../src/account-import.ts';
 import { parseScript, normalizeSettings, DEFAULT_SETTINGS, restoreWorkspace, createScenes, errorInfo, requestedDimensions, meetsResolution } from '../src/core.ts';
+
+test('imports 500 accounts and validates the total number of lanes before applying it',()=>{
+  const names=Array.from({length:500},(_,index)=>`Profile ${index+1}`);
+  const full=parseAccountList('\uFEFF'+names.join('\r\n'));
+  assert.deepEqual(full.labels,names);
+  assert.equal(full.total,500);
+  assert.deepEqual(parseAccountList('First\t10\nSecond').overrides,{'1':10});
+  assert.throws(()=>parseAccountList(names.join('\n')+'\nAnother'),/500 tài khoản/);
+  assert.throws(()=>parseAccountList(names.join('\n')+'\t2'),/501 luồng/);
+  assert.throws(()=>parseAccountList('First\t11'),/Dòng 1/);
+  assert.throws(()=>parseAccountList('First\nfirst\t2'),/trùng/);
+});
 
 test('SRT removes BOM, timestamps, indices and formatting while keeping multiline scene text', () => {
   assert.deepEqual(parseScript('\uFEFF1\r\n00:00:00,000 --> 00:00:04,000\r\n<b>Cảnh một</b>\r\nHàng hai\r\n\r\n2\r\n00:00:04,000 --> 00:00:08,000\r\nCảnh hai'), ['Cảnh một Hàng hai', 'Cảnh hai']);
@@ -61,8 +74,8 @@ test('dynamic layouts restore up to forty slots and preserve hidden prompts whil
   const all=createScenes(40).map(scene=>({...scene,prompt:`Scene ${scene.id}`}));
   const restored=restoreWorkspace(JSON.stringify({version:1,settings:{...DEFAULT_SETTINGS,slotCount:20,requestedConcurrency:30},scenes:all}));
   assert.equal(restored.settings.slotCount,20);assert.equal(restored.settings.requestedConcurrency,10);assert.equal(restored.scenes.length,40);assert.equal(restored.scenes[39].prompt,'Scene 40');
-  assert.equal(createScenes(30).length,30);assert.equal(createScenes(401).length,10);
-  assert.equal(restoreWorkspace(JSON.stringify({version:1,scenes:Array(401).fill({prompt:'invalid'})})).scenes.length,10);
+  assert.equal(createScenes(30).length,30);assert.equal(createScenes(501).length,10);
+  assert.equal(restoreWorkspace(JSON.stringify({version:1,scenes:Array(501).fill({prompt:'invalid'})})).scenes.length,10);
 });
 
 test('chosen shared account and per-slot assignments restore safely',()=>{

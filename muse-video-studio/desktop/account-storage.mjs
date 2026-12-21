@@ -1,4 +1,5 @@
 import {mkdir,readFile,writeFile,rename,readdir} from 'node:fs/promises';
+import {isAccountId} from '../limits.mjs';
 import path from 'node:path';
 
 // The codec is Electron safeStorage (DPAPI on Windows). Never fall back to JSON
@@ -10,7 +11,7 @@ export class AccountStorage {
     this.records=new Map();this.routes=new Map();
   }
   available(){return this.codec.isEncryptionAvailable()&&(this.allowBasic||this.codec.getSelectedStorageBackend?.()!=='basic_text')}
-  file(id,kind){if(!Number.isInteger(id)||id<1||id>40||!['session','proxy'].includes(kind))throw new Error('ACCOUNT_INVALID');return path.join(this.directory,`${kind}-${id}.bin`)}
+  file(id,kind){if(!isAccountId(id)||!['session','proxy'].includes(kind))throw new Error('ACCOUNT_INVALID');return path.join(this.directory,`${kind}-${id}.bin`)}
   safeWorkspace(raw){try{const url=new URL(raw);if(url.origin!==this.origin||url.username||url.password||url.search||/\/(?:auth|oauth|login|signin|callback)(?:\/|$)/i.test(url.pathname)||/[?&#](?:access_token|id_token|token|code|state)=/i.test(url.hash)||(url.pathname==='/'&&!url.hash))return null;return url.href}catch{return null}}
   workspaceURL(id){return this.routes.get(id)||null}
   remember(id,value){const route=this.safeWorkspace(value?.workspaceURL);if(route)this.routes.set(id,route);if(value?.origin===this.origin)this.records.set(id,{savedAt:value.savedAt||null,hasSession:Boolean(value.cookies?.length||Object.keys(value.storage||{}).length)})}
@@ -50,9 +51,9 @@ export class AccountStorage {
   async savedIds(){
     const ids=new Set();
     for(const name of await readdir(path.join(this.userData,'Partitions')).catch(()=>[])){
-      const match=/^muse(?:-(\d{2}))?$/.exec(name);if(match){const id=match[1]?Number(match[1]):1;if(id>=1&&id<=40)ids.add(id)}
+      const match=/^muse(?:-(\d{2,3}))?$/.exec(name);if(match){const id=match[1]?Number(match[1]):1;if(isAccountId(id))ids.add(id)}
     }
-    for(const name of await readdir(this.directory).catch(()=>[])){const match=/^session-(\d+)\.bin$/.exec(name);if(match&&Number(match[1])<=40)ids.add(Number(match[1]))}
+    for(const name of await readdir(this.directory).catch(()=>[])){const match=/^session-(\d+)\.bin$/.exec(name);if(match&&isAccountId(Number(match[1])))ids.add(Number(match[1]))}
     return [...ids].sort((a,b)=>a-b);
   }
 }

@@ -148,9 +148,9 @@ async function api(req, res, pathname) {
     const endpoint = `/${kind}`;
     if (!muse) adapterURL(endpoint);
     if (accountBusy||preparingAccounts.has(data.accountId??1)) return json(res, 409, { error: 'Đang kiểm tra tài khoản Muse. Vui lòng đợi.' });
-    if (activeRequests >= maxConcurrency) return json(res, 429, { error: 'MUSE_CONCURRENCY_LIMIT: Đã có 400 ô AI đang chạy. Đợi một luồng hoàn tất.' });
+    if (activeRequests >= maxConcurrency) return json(res, 429, { error: 'MUSE_CONCURRENCY_LIMIT: Đã có 500 ô AI đang chạy. Đợi một luồng hoàn tất.' });
     activeRequests++; acquired = true;renderingAccountId=data.accountId??1;activeAccountRequests.set(renderingAccountId,(activeAccountRequests.get(renderingAccountId)||0)+1);
-    const useImage = data.image && (data.characterLock !== false || (kind === 'video' && data.sourceMode === 'image'));
+    const useImage = data.image && (data.characterLock !== false || kind === 'video');
     const payload = { accountId: data.accountId, ...(muse ? {accountMode: data.accountMode || 'single'} : {}), prompt: data.prompt, ...(muse && (data.batchId||recovering) ? { batchId: data.batchId, sceneId: data.sceneId,submissionGroup:data.submissionGroup } : {}),
       ...(kind !== 'text' ? { aspectRatio: data.aspectRatio, resolution: data.resolution, characterLock: data.characterLock !== false,
         referenceImage: useImage ? { base64: data.image.imageBytes, mimeType: data.image.mimeType } : undefined } : {}),
@@ -204,7 +204,7 @@ return { server, url, muse, close: async () => {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   startStudioServer({ dev: process.argv.includes('--dev') }).then(runtime => {
     console.log('Giu cua so nay mo khi su dung. Ctrl+C chi dung khi muon tat tool.');
-    console.log('Muse Studio: toi da 400 canh, kiem tra hoi thoai rieng truoc khi bat song song. Dang nhap trong tool.');
+    console.log('Muse Studio: toi da 500 canh, kiem tra hoi thoai rieng truoc khi bat song song. Dang nhap trong tool.');
     if (process.argv.includes('--open')) openBrowser(runtime.url);
     let stopping = false;
     for (const name of ['SIGINT', 'SIGTERM']) process.on(name, async () => {

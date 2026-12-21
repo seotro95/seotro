@@ -84,12 +84,12 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   const thumbnails=new Map();
   const previewControls=reply=>{
     const controls=[];
-    const duration=/(?:^|[^\d:])(?:\d{1,2}:)?\d{1,2}:[0-5]\d(?:$|[^\d:])/;
+    const duration=/(?:^|[^\d:])((?:\d{1,2}:)?\d{1,2}:[0-5]\d)(?:$|[^\d:])/;
     const candidates=reply.querySelectorAll('button,[role="button"],[tabindex="0"],[data-testid*="video" i],img,canvas,[style*="background-image"]');
     for(const element of candidates){
       const control=element.closest('button,[role="button"],[tabindex="0"]')||element;
       if(control===reply||!reply.contains(control)||control.closest('a[href],form,[aria-disabled="true"],[disabled]')||
-         controls.some(node=>node.contains(control)||control.contains(node)))continue;
+         controls.some(({control:node})=>node.contains(control)||control.contains(node)))continue;
       const name=[control.getAttribute('aria-label'),control.title,control.dataset.testid,control.textContent].filter(Boolean).join(' ');
       if(/(?:share|more actions|options|copy|react|report|delete|edit|generate(?!d)|retry|create|send|download|chia sẻ|tạo lại|xóa|sao chép|tải xuống)/i.test(name))continue;
       const rect=control.getBoundingClientRect();
@@ -101,7 +101,8 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
       if(!clickable||(!movie&&!(large&&(visual||duration.test(name)))&&!(visual&&duration.test(name))))continue;
       if(!movie&&!duration.test(name)&&!duration.test(reply.textContent||'')&&
         (name.trim().length>90||/avatar|profile|emoji|sticker/i.test(name)))continue;
-      controls.push(control);
+      const time=name.match(duration)?.[1]||reply.textContent?.match(duration)?.[1];
+      controls.push({control,seconds:time?.split(':').reduce((sum,part)=>sum*60+Number(part),0)});
     }
     return controls;
   };
@@ -145,13 +146,13 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
     if(output==='video'&&!sources.some(source=>source.reply===reply&&source.kind==='video')){
       const controls=previewControls(reply);
       thumbnails.set(reply,controls.length);
-      for(const element of controls){
+      for(const {control:element,seconds} of controls){
         if(!captureOnly&&foreign(element))continue;
         element.dataset.museStudioPreviewId||=crypto.randomUUID();
         const previewId=element.dataset.museStudioPreviewId;
         const id='muse-video-preview:'+previewId;
         if(!captureOnly&&seen.has(id))continue;
-        assets.set(id,{key:id,src:id,kind:'video',rank:30,previewId,owner:elementOwner(element)});
+        assets.set(id,{key:id,src:id,kind:'video',rank:30,previewId,expectedDuration:seconds,owner:elementOwner(element)});
         sources.push({key:id,kind:'video',reply});
       }
     }

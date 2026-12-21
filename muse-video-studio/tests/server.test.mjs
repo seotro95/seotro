@@ -35,7 +35,7 @@ test('server adapter integration (local test server, not real Muse.ai)', async t
     await t.test('static app and honest status, no credential values', async () => {
       assert.equal((await fetch(base)).status, 200);
       const status = await (await fetch(base + '/api/status')).json();
-      assert.deepEqual(status, {version, museConfigured: true, transport: 'adapter', accounts: [], busy: false, activeRequests: 0, maxConcurrency: 400, embeddedLogin: false, credit: null, gpu: null });
+      assert.deepEqual(status, {version, museConfigured: true, transport: 'adapter', accounts: [], busy: false, activeRequests: 0, maxConcurrency: 500, embeddedLogin: false, credit: null, gpu: null });
       assert.equal(JSON.stringify(status).includes('test-bridge-secret'), false);
       assert.equal((await fetch(base + '/.env')).status, 404);
     });
@@ -82,20 +82,20 @@ test('server adapter integration (local test server, not real Muse.ai)', async t
       assert.match(error, /429 quota exhausted/); assert.equal(error.includes('test-bridge-secret'), false);
       adapterMode = 'ok';
     });
-    await t.test('admits four hundred parallel requests and keeps the remaining slots busy when one finishes', async () => {
+    await t.test('admit five hundred parallel requests and keeps the remaining slots busy when one finishes', async () => {
       adapterMode = 'wait';
-      const tasks = Array.from({ length: 400 }, (_, i) => post('/api/video', { ...payload, prompt: `Parallel scene ${i + 1}` }));
-      await waitFor(() => releases.length === 400);
+      const tasks = Array.from({ length: 500 }, (_, i) => post('/api/video', { ...payload, prompt: `Parallel scene ${i + 1}` }));
+      await waitFor(() => releases.length === 500);
       let status = await (await fetch(base + '/api/status')).json();
-      assert.equal(status.activeRequests, 400); assert.equal(status.busy, true);
+      assert.equal(status.activeRequests, 500); assert.equal(status.busy, true);
       assert.equal((await post('/api/video', payload)).status, 429);
       assert.equal((await post('/api/account/close', {})).status, 409);
       releases.shift()();
       assert.equal((await tasks[0]).status, 200);
       status = await (await fetch(base + '/api/status')).json();
-      assert.equal(status.activeRequests, 399); assert.equal(status.busy, true);
+      assert.equal(status.activeRequests, 499); assert.equal(status.busy, true);
       const replacement = post('/api/video', payload);
-      await waitFor(() => releases.length === 400);
+      await waitFor(() => releases.length === 500);
       assert.equal((await post('/api/video', payload)).status, 429);
       for (const release of releases.splice(0)) release();
       adapterMode = 'ok';

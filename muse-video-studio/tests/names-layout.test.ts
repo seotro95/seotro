@@ -22,7 +22,7 @@ test('Unicode names are Windows-safe and case-insensitive collisions receive det
 test('10×6 assigns sixty slots, 40×10 assigns four hundred, and hidden names survive restore',()=>{
  const layout=accountLayout(Array.from({length:10},(_,i)=>i+1),6);assert.equal(layout.length,60);assert.deepEqual(layout.slice(54).map(x=>x.accountId),[10,10,10,10,10,10]);assert.equal(accountLayout(Array.from({length:40},(_,i)=>i+1),10).length,400);
  assert.deepEqual(accountLayout([3,27],2),[{id:1,accountId:3},{id:2,accountId:3},{id:3,accountId:27},{id:4,accountId:27}]);assert.equal(accountForScene({id:60},{...DEFAULT_SETTINGS,accountMode:'multiple',requestedConcurrency:6}),10);
- for(const [ids,count] of [[[41],6],[[1],11],[[],1],[[1,1],1]] as [number[],number][])assert.throws(()=>accountLayout(ids,count));
+ for(const [ids,count] of [[[501],6],[[1],11],[[],1],[[1,1],1]] as [number[],number][])assert.throws(()=>accountLayout(ids,count));
  const scenes=createScenes(400).map(scene=>({...scene,outputName:`File ${scene.id}`}));const saved=restoreWorkspace(JSON.stringify({version:1,scenes,settings:{...DEFAULT_SETTINGS,slotCount:6}}));assert.equal(saved.scenes[399].outputName,'File 400');assert.equal(saved.settings.slotCount,6);
 });
 
@@ -34,7 +34,7 @@ test('expanded custom-account layouts do not acquire unrelated legacy accounts a
 
 test('individual account lane choices generate exact variable groups and survive restore',()=>{
  const rows=accountLayout([1,2,3],6,{'1':2,'3':10});assert.equal(rows.length,18);assert.equal(rows.filter(r=>r.accountId===1).length,2);assert.equal(rows.filter(r=>r.accountId===2).length,6);assert.equal(rows.filter(r=>r.accountId===3).length,10);
- const restored=restoreWorkspace(JSON.stringify({version:1,scenes:createScenes(40),settings:{...DEFAULT_SETTINGS,accountMode:'multiple',accountLaneOverrides:{'1':2,'2':11,'41':6}}}));assert.deepEqual(restored.settings.accountLaneOverrides,{'1':2});
+ const restored=restoreWorkspace(JSON.stringify({version:1,scenes:createScenes(40),settings:{...DEFAULT_SETTINGS,accountMode:'multiple',accountLaneOverrides:{'1':2,'2':11,'501':6}}}));assert.deepEqual(restored.settings.accountLaneOverrides,{'1':2});
 });
 
 

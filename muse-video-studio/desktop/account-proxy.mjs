@@ -1,4 +1,4 @@
-import {isSlotCount,isAccountId,MAX_SLOTS} from '../limits.mjs';
+import {isSlotCount,isAccountId,MAX_SLOTS,MAX_ACCOUNTS} from '../limits.mjs';
 const fail=message=>Object.assign(new Error('MUSE_PROXY_INVALID: '+message),{status:400});
 export function normalizeProxy(data,previous){
   if(data?.enabled===false)return null;
@@ -16,7 +16,7 @@ export function normalizeProxy(data,previous){
 export class AccountProxies {
   constructor({storage,inheritedProxy,sessionForAccount,lookupIP}){this.storage=storage;this.inheritedProxy=inheritedProxy;this.sessionForAccount=sessionForAccount;this.lookupIP=lookupIP;this.configs=new Map();this.sessions=new Map();this.ipStatus=new Map();this.checks=new Map()}
   async load(){
-    for(let id=1;id<=40;id++){
+    for(let id=1;id<=MAX_ACCOUNTS;id++){
       const data=await this.storage.read(id,'proxy');
       if(data?.server)this.configs.set(id,normalizeProxy({...data,enabled:true}));
       for(const [scene,value] of Object.entries(data?.slots||{})){

@@ -20,10 +20,26 @@ export class MuseAccounts {
     try {const count=JSON.parse(await readFile(path.join(this.profileRoot,'single-concurrency.json'),'utf8'));if(isSlotCount(count))this.preferredConcurrency=Math.min(MAX_ACCOUNT_LANES,count);}catch{}
     return this;
   }
-  validateId(id) { if (!Number.isInteger(id) || id < 1 || id > MAX_ACCOUNTS) throw fail('ACCOUNT_INVALID','Chọn tài khoản từ 1 đến 40.',400); }
+  validateId(id) { if (!Number.isInteger(id) || id < 1 || id > MAX_ACCOUNTS) throw fail('ACCOUNT_INVALID','Chọn tài khoản từ 1 đến 500.',400); }
   driver(id) { this.validateId(id); if (!this.drivers.has(id)) this.drivers.set(id,this.createDriver(id)); return this.drivers.get(id); }
   account(id) { return { ...this.driver(id).account(1), id, label: this.labels[id-1] || `Muse ${String(id).padStart(2,'0')}` }; }
-  snapshot() { return Array.from({length:MAX_ACCOUNTS},(_,i)=>{const id=i+1;const driver=this.drivers.get(id);return {...(driver?.snapshot?.()[0]||driver?.account(1)||{state:'disconnected',authenticated:false,sessionAuthenticated:false,checkedAt:null,balance:null}),id,label:this.labels[i]||`Muse ${String(id).padStart(2,'0')}`,executionConcurrency:driver?.maxConcurrency||1,concurrencyWarning:this.fallbacks.get(id)||'',queued:this.waiters.get(id)?.length||0,active:Boolean(driver?.active),running:this.usage.get(id)?.count||0,persistence:this.persistenceStatus?.(id),proxy:this.proxyStatus?.(id)||{supported:false}}}); }
+  snapshot() {
+    return Array.from({length:MAX_ACCOUNTS},(_,index)=>{
+      const id=index+1;
+      const driver=this.drivers.get(id);
+      const persistence=this.persistenceStatus?.(id);
+      const session=driver?.snapshot?.()[0]||driver?.account(1);
+      // A saved session is eligible for preparation. Only a successful Muse
+      // check marks it authenticated and permits generation.
+      const saved=Boolean(persistence?.hasSession&&!session?.checkedAt&&!driver?.active);
+      return {state:saved?'session_saved':'disconnected',authenticated:false,checkedAt:null,balance:null,
+        ...session,sessionAuthenticated:saved||Boolean(session?.sessionAuthenticated??session?.authenticated),
+        id,label:this.labels[index]||`Muse ${String(id).padStart(2,'0')}`,
+        executionConcurrency:driver?.maxConcurrency||1,concurrencyWarning:this.fallbacks.get(id)||'',
+        queued:this.waiters.get(id)?.length||0,active:Boolean(driver?.active),running:this.usage.get(id)?.count||0,
+        persistence,proxy:this.proxyStatus?.(id)||{supported:false}};
+    });
+  }
   async restoreSessions(ids){
     this.restoring=true;let next=0;
     try{await Promise.all(Array.from({length:Math.min(3,ids.length)},async()=>{while(next<ids.length){const id=ids[next++];try{await this.connect(id,{show:false})}catch{this.driver(id).account(1).state='check_failed'}}}))}finally{this.restoring=false}
@@ -77,7 +93,7 @@ export class MuseAccounts {
   async reopenLogin() { return this.driver(this.selectedId).reopenLogin(); }
   async openEmailLink(link) { return this.driver(this.selectedId).openEmailLink(link); }
   validateLabels(labels) {
-    if (!Array.isArray(labels) || !labels.length || labels.length>MAX_ACCOUNTS || labels.some(label=>typeof label!=='string' || !label.trim() || label.length>120 || /[\r\n\t|;:\x00-\x1f]/.test(label))) throw fail('ACCOUNT_LIST_INVALID','Nhập 1–40 email hoặc tên quản lý, mỗi dòng một tên; không nhập mật khẩu, mã hoặc token.',400);
+    if (!Array.isArray(labels) || !labels.length || labels.length>MAX_ACCOUNTS || labels.some(label=>typeof label!=='string' || !label.trim() || label.length>120 || /[\r\n\t|;:\x00-\x1f]/.test(label))) throw fail('ACCOUNT_LIST_INVALID','Nhập 1–500 email hoặc tên quản lý, mỗi dòng một tên; không nhập mật khẩu, mã hoặc token.',400);
     const values=labels.map(label=>label.trim());
     if (new Set(values.map(value=>value.toLowerCase())).size!==values.length) throw fail('ACCOUNT_LIST_INVALID','Danh sách có tên hoặc email trùng nhau.',400);
     return values;
@@ -94,7 +110,7 @@ export class MuseAccounts {
     const release=()=>{const current=this.usage.get(id);if(current?.count>1)current.count--;else this.usage.delete(id);this.pump(id)};
     const capacity=()=>this.usage.get(id)?.exclusive?0:Math.min(MAX_ACCOUNT_LANES,this.driver(id).maxConcurrency||1);
     if(!(this.waiters.get(id)?.length)&&(!data.exclusive||!this.usage.has(id))&&(this.usage.get(id)?.count||0)<capacity()){this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(data.exclusive)});return release;}
-    if((this.waiters.get(id)?.length||0)>=MAX_SLOTS)throw fail('MUSE_CONCURRENCY_LIMIT','Hàng chờ tài khoản đã có 400 ô.',429);
+    if((this.waiters.get(id)?.length||0)>=MAX_SLOTS)throw fail('MUSE_CONCURRENCY_LIMIT','Hàng chờ tài khoản đã có 500 ô.',429);
     return new Promise((resolve,reject)=>{
       const rows=this.waiters.get(id)||[];this.waiters.set(id,rows);
       const row={data,createdAt:Date.now(),start:()=>{signal.removeEventListener('abort',row.cancel);resolve(release)},cancel:()=>{const index=rows.indexOf(row);if(index>=0)rows.splice(index,1);signal.removeEventListener('abort',row.cancel);reject(signal.reason||fail('ABORTED','Đã đóng hàng chờ.'));if(!rows.length)this.waiters.delete(id)}};

@@ -80,7 +80,7 @@ async function start() {
     }while(dirtySessions.has(id))})();
     savingSessions.set(id,task);saves.add(task);void task.finally(()=>{savingSessions.delete(id);saves.delete(task)});return task;
   };
-  window = new BrowserWindow({ width: 1480, height: 1000, minWidth: 850, minHeight: 650, title: `Muse AI Studio ${version} · 1 hoặc nhiều tài khoản / tối đa 400 ô`, autoHideMenuBar: true,
+  window = new BrowserWindow({ width: 1480, height: 1000, minWidth: 850, minHeight: 650, title: `Muse AI Studio ${version} · 1 hoặc nhiều tài khoản / tối đa 500 ô`, autoHideMenuBar: true,
     webPreferences: { preload: path.join(directory, 'preload.cjs'), sandbox: true, contextIsolation: true, nodeIntegration: false } });
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   muse = await new MuseAccounts({profileRoot:userData,preferredConcurrency:fixture&&process.env.MUSE_TEST_PARALLEL==='1'?10:2,
@@ -260,7 +260,7 @@ async function start() {
   const localApi=new LocalApiClient();
   ipcMain.handle('studio:api', async (event, value) => {
     if (event.sender !== studio.webContents || !value || !/^[a-z0-9-]{36}$/i.test(value.id) || !['/api/image', '/api/video', '/api/text','/api/media/recover'].includes(value.endpoint)) throw new Error('Invalid Studio request');
-    if (requests.size >= MAX_SLOTS || requests.has(value.id)) return { ok: false, body: { error: 'MUSE_CONCURRENCY_LIMIT: Đã có 400 ô đang chạy.' } };
+    if (requests.size >= MAX_SLOTS || requests.has(value.id)) return { ok: false, body: { error: 'MUSE_CONCURRENCY_LIMIT: Đã có 500 ô đang chạy.' } };
     const body = JSON.stringify(value.data);
     if (Buffer.byteLength(body) > 12 * 1024 * 1024) return { ok: false, body: { error: 'Yêu cầu vượt giới hạn 12 MB.' } };
     const control = new AbortController(); requests.set(value.id, control);
@@ -346,9 +346,18 @@ async function start() {
     await checkProxyKeys([...proxies.configs.keys()]);
     if(!closing)setTimeout(checkSavedProxies,300000).unref();
   }
-  void muse.restoreSessions(savedAccountIds).catch(()=>{}).then(checkSavedProxies);
+  async function restoreSavedAccounts(){
+    if(savedAccountIds.length<=40)return muse.restoreSessions(savedAccountIds);
+    // Large profile lists start with saved metadata. Opening a profile or
+    // preparing its first job restores and verifies the actual session.
+    const pending=[...savedAccountIds];
+    await Promise.all(Array.from({length:8},async()=>{
+      while(pending.length&&!closing)await accountStorage.read(pending.shift(),'session');
+    }));
+  }
+  void restoreSavedAccounts().catch(()=>{}).then(checkSavedProxies);
   window.on('close', event => { if (!closing) { event.preventDefault(); void shutdown(); } });
-  console.log('Muse desktop ready: dang nhap trong tool, toi da 400 o, mot hoac nhieu tai khoan, hang doi an toan.');
+  console.log('Muse desktop ready: dang nhap trong tool, toi da 500 o, mot hoac nhieu tai khoan, hang doi an toan.');
 }
 
 async function shutdown() {

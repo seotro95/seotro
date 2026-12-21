@@ -66,7 +66,7 @@ test('desktop embeds login and runs ten real Electron workers with one fixture s
       assert.match(await studio.locator('.connection-feedback').innerText(), /đã được xác minh/);
       const status = await studio.evaluate(async () => (await fetch('/api/status')).json());
       assert.equal(status.embeddedLogin, true);
-      assert.equal(status.maxConcurrency, 400);
+      assert.equal(status.maxConcurrency, 500);
       assert.equal(status.accounts.length, 40);
       assert.equal(status.accounts[0].authenticated, true);
       assert.equal(status.accounts[0].composerReady, false);

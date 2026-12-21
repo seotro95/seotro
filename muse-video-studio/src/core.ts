@@ -64,6 +64,7 @@ export function errorInfo(error: unknown): { raw: string; hint: string } {
   let hint = 'Thử lại sau hoặc mở Chẩn đoán API để kiểm tra kết nối.';
   if (/MUSE_WAIT_LIMIT|MUSE_TIMEOUT/i.test(raw)) hint = 'Đã chạm giới hạn chờ tối đa 250 giây. Kiểm tra phản hồi và kết quả trong Muse; yêu cầu đã gửi không được tự tạo lại.';
   else if (/MUSE_VIDEO_PREVIEW/i.test(raw)) hint = 'Đã thấy hình thu nhỏ. Hãy đóng cửa sổ xem trước đang mở trong Muse rồi bấm Nhận lại từ Muse. Không cần tạo mới.';
+  else if (/MUSE_VIDEO_MISMATCH/i.test(raw)) hint = 'Tệp tải về khác thời lượng hoặc kích thước Muse báo. Mở đúng video trong cuộc trò chuyện rồi bấm Nhận lại từ Muse.';
   else if (/MUSE_VIDEO_NOT_ATTACHED/i.test(raw)) hint = 'Muse báo đã giao video. Mở đúng cuộc trò chuyện, chờ hiện tệp rồi bấm Nhận lại từ Muse. Không cần tạo mới.';
   else if (/MUSE_NO_VIDEO/i.test(raw)) hint = 'Mở cuộc trò chuyện Muse của tài khoản đã chạy ô này. Khi thẻ video xuất hiện, bấm Nhận lại từ Muse.';
   else if (/MUSE_BATCH_UNMATCHED/i.test(raw)) hint = 'Muse đã trả media nhưng tool chưa ghép được tệp với đúng ô. Bấm Nhận lại từ Muse để chỉ lấy kết quả đã tạo; chưa cần gửi lại prompt.';
@@ -162,7 +163,8 @@ export function normalizeAccountIds(value:unknown):number[]|undefined{
 }
 export function accountPool(settings:Settings):number[]{return settings.accountMode==='single'?[validAccountId(settings.singleAccountId)??1]:(normalizeAccountIds(settings.selectedAccountIds)?.length?normalizeAccountIds(settings.selectedAccountIds)!:Array.from({length:10},(_,i)=>i+1))}
 export function accountLayout(ids:number[],lanes:number,overrides?:Record<string,number>):{id:number;accountId:number}[]{
- if(!ids.length||ids.length>MAX_ACCOUNTS||new Set(ids).size!==ids.length||ids.some(id=>!isAccountId(id))||!isLaneCount(lanes))throw new Error('Chọn 1–40 tài khoản và 1–10 ô mỗi tài khoản.');
+ if(!ids.length||ids.length>MAX_ACCOUNTS||new Set(ids).size!==ids.length||ids.some(id=>!isAccountId(id))||!isLaneCount(lanes))throw new Error('Chọn 1–500 tài khoản và 1–10 ô mỗi tài khoản.');
+ if(ids.reduce((sum,id)=>sum+(isLaneCount(overrides?.[id])?overrides![id]:lanes),0)>MAX_SLOTS)throw new Error('Tổng số luồng đã vượt 500 ô.');
  let next=1;return ids.flatMap(accountId=>Array.from({length:isLaneCount(overrides?.[accountId])?overrides![accountId]:lanes},()=>({id:next++,accountId})));
 }
 

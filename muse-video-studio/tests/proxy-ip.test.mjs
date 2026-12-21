@@ -36,5 +36,5 @@ test('slot credentials, IP state and persistence are isolated by account and sce
  await loaded.configure('1:2',{enabled:false});
  assert.equal(loaded.accountStatus(1).slots[2],undefined);
  assert.ok(loaded.snapshot(1).enabled);
- assert.throws(()=>loaded.key(1,401));
+ assert.throws(()=>loaded.key(1,501));
 });

@@ -10,7 +10,7 @@ export function parseAutomationBatch(data: any,current: Settings) {
   if(data.prompts!==undefined&&data.script!==undefined)throw apiError(400,'Chỉ gửi prompts hoặc script.');
   const entries=typeof data.script==='string'?parseScriptEntries(data.script):undefined;
   const prompts=data.script!==undefined?entries?.map(entry=>entry.prompt):data.prompts;
-  if(!Array.isArray(prompts)||prompts.length<1||prompts.length>MAX_SLOTS||prompts.some(prompt=>typeof prompt!=='string'||!prompt.trim()||prompt.length>8000))throw apiError(400,'Gửi 1–400 prompt không rỗng, tối đa 8.000 ký tự mỗi cảnh.');
+  if(!Array.isArray(prompts)||prompts.length<1||prompts.length>MAX_SLOTS||prompts.some(prompt=>typeof prompt!=='string'||!prompt.trim()||prompt.length>8000))throw apiError(400,'Gửi 1–500 prompt không rỗng, tối đa 8.000 ký tự mỗi cảnh.');
   const patch=data.settings??{};
   if(!patch||typeof patch!=='object'||Array.isArray(patch))throw apiError(400,'settings không hợp lệ.');
   const choices: Record<string,readonly unknown[]>={accountMode:['single','multiple'],mode:['muse','demo'],model:['Omni 1.1 Flash','Veo 3.1 - Lite','Veo 3.1 - Fast'],aspectRatio:['16:9','9:16'],duration:[4,6,8,10],resolution:['360p','720p','1080p','2k','4k'],imageResolution:['2k','4k'],videoInput:['text','image'],r2v:[true,false],autoSync:[true,false]};

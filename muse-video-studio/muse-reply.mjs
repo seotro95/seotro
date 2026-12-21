@@ -1,5 +1,14 @@
 export const replyStarted=text=>/\b(?:started|begun) (?:generation|generating|creating|(?:both|all|the|\d+|two|three|four|five|six)(?: [a-z]+){0,3} (?:images?|videos?|clips?))|\bgeneration (?:has started|is (?:now )?in progress)|đã bắt đầu tạo (?:ảnh|video)/i.test(String(text||''));
-export const videoReady=text=>/(?:^|\n)\s*(?:your (?:generated )?(?:video|clip) is (?:ready|complete|done)\b|here(?: is|'s|’s) (?:your|the) (?:generated )?(?:video|clip)\b|video của bạn đã (?:sẵn sàng|hoàn tất))/i.test(String(text||''));
+export const videoReady=text=>/(?:^|\n)\s*(?:your (?:(?:new|generated) )?(?:video|clip) is (?:ready|complete|done)\b|here(?: is|'s|’s) (?:your|the) (?:(?:new|generated) )?(?:video|clip)\b|video của bạn đã (?:sẵn sàng|hoàn tất))/i.test(String(text||''));
+
+export function actualVideoDetails(text) {
+  const completion=String(text||'').split(/\n\s*\n/).filter(videoReady).at(-1);
+  if(!completion)return {};
+  const durations=new Set([...completion.matchAll(/\b(\d{1,3}(?:\.\d+)?)\s*(?:seconds?|secs?|giây)\b/gi)].map(match=>Number(match[1])));
+  const sizes=new Set([...completion.matchAll(/\b(\d{3,4})\s*[x×]\s*(\d{3,4})\b/gi)].map(match=>match[1]+'x'+match[2]));
+  const [width,height]=sizes.size===1?[...sizes][0].split('x').map(Number):[];
+  return {duration:durations.size===1?[...durations][0]:undefined,width,height};
+}
 // Only classify completed assistant replies, never the submitted scene prompt.
 // A visible user message acknowledges delivery; it is not a render/job receipt.
 export function replyProblem(text) {

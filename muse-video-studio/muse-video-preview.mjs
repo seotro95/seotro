@@ -17,7 +17,7 @@ function inspectViewer({id,phase}){
   if(phase==='before'){
     if(dialogs.length)return {blocked:true};
     if(message)message.dataset.museStudioOwner=id;
-    for(const node of elements)node.dataset.museStudioPrior=id;
+    for(const node of document.querySelectorAll('video,a[href],'+buttons))node.dataset.museStudioPrior=id;
     return {target:Boolean(message&&message.getAttribute('data-message-role')==='assistant'&&
       !target.closest('a[href],form,[disabled]')&&!/download|delete|share|generate(?!d)|retry|edit|copy|tạo lại|xóa/i.test(name(target)))};
   }
@@ -25,7 +25,7 @@ function inspectViewer({id,phase}){
   const allowed=node=>{
     const reply=node.closest('[data-message-item]');
     if(reply&&reply!==own)return false;
-    return node.dataset.museStudioPrior!==id;
+    return node.dataset.museStudioPrior!==id&&(reply===own&&own||dialogs.some(dialog=>dialog.contains(node)));
   };
   const newPlayers=elements.filter(node=>node.matches('video')&&allowed(node));
   const panel=dialogs.find(node=>node.contains(newPlayers[0]||null))||dialogs.at(-1);

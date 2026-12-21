@@ -1,6 +1,6 @@
 import type { MediaResult, Settings } from './core.ts';
 
-export type SavedMedia = { batchId?: string; id: string; sceneId: number; prompt: string; createdAt: string; persisted: boolean; media: MediaResult; settings?: Settings; referenceId?: string };
+export type SavedMedia = { batchId?: string; id: string; sceneId: number; accountId?: number; prompt: string; createdAt: string; persisted: boolean; media: MediaResult; settings?: Settings; referenceId?: string };
 type StoredMedia = Omit<SavedMedia, 'media'> & { media: Omit<MediaResult, 'url'> };
 
 async function database() {

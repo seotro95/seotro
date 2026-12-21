@@ -101,7 +101,7 @@ async function generate(kind: Settings['output'], prompt: string, reference: Ref
   const fullPrompt = [prompt.trim(), settings.modifier.trim()].filter(Boolean).join('\n\n');
   if (!prompt.trim()) throw new Error('Hãy nhập prompt cho cảnh trước khi tạo.');
   if (kind === 'video' && settings.videoInput === 'image' && !reference) throw new Error('SOURCE_IMAGE_REQUIRED: Chọn ảnh đầu vào hoặc dùng ảnh vừa tạo để làm video.');
-  const sendReference = reference && (settings.r2v || (kind === 'video' && settings.videoInput === 'image'));
+  const sendReference = reference && (settings.r2v || kind === 'video');
   if (sendReference && !reference.base64) throw new Error('Ảnh đầu vào chưa có dữ liệu để gửi đến Muse.');
   const prepared = sendReference && settings.mode !== 'demo' ? await referencePayload(reference, signal) : null;
   const result = settings.mode === 'demo' ? await demoMedia(kind, signal) : await api(`/api/${kind}`, {
