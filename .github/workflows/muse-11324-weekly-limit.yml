@@ -3,6 +3,9 @@ on:
   push:
     branches: [codex/muse-11324-weekly-limit]
     paths: ['muse-video-studio/**', '.github/workflows/muse-11324-weekly-limit.yml']
+concurrency:
+  group: muse-11324-windows-draft
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:

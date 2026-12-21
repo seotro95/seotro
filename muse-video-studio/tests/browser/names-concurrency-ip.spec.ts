@@ -56,7 +56,7 @@ test('different account limits submit exactly two and four simultaneous videos o
  await page.route('**/api/video',route=>{calls.push(route.request().postDataJSON());return new Promise<void>(resolve=>release.push(async()=>{await route.fulfill({json:{base64:video,mimeType:'video/mp4'}});resolve()}))});
  await page.goto('/');await page.getByLabel('Chế độ tài khoản',{exact:true}).selectOption('single');await page.getByLabel('Số tài khoản chạy',{exact:true}).fill('2');
  await page.getByLabel('Ô chạy tài khoản 1',{exact:true}).selectOption('2');await page.getByLabel('Ô chạy tài khoản 2',{exact:true}).selectOption('4');await expect(page.locator('.scene-card')).toHaveCount(6);
- await page.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();await expect.poll(()=>calls.length).toBe(6);expect(calls.filter(x=>x.accountId===1)).toHaveLength(2);expect(calls.filter(x=>x.accountId===2)).toHaveLength(4);expect(prepares).toEqual([{accountId:1,concurrency:2},{accountId:2,concurrency:4}]);
+ await page.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();await expect.poll(()=>calls.length).toBe(6);expect(calls.filter(x=>x.accountId===1)).toHaveLength(2);expect(calls.filter(x=>x.accountId===2)).toHaveLength(4);expect(prepares).toEqual([{accountId:1,concurrency:2,preferIndependent:true},{accountId:2,concurrency:4,preferIndependent:true}]);
  await Promise.all(release.map(fn=>fn()));await expect(page.locator('.scene-card video')).toHaveCount(6);
 });
 

@@ -32,3 +32,33 @@ test('concurrent account preparation returns each account own lane count, never 
  const root=await mkdtemp(path.join(os.tmpdir(),'muse-account-lanes-'));const release=new Map(),counts=new Map([[1,1],[2,6],[3,2]]);const pool=new MuseAccounts({profileRoot:root,createDriver:id=>({maxConcurrency:counts.get(id),queue:[],account:()=>({authenticated:true}),progress:()=>[],ensureComposerReady:async()=>new Promise(r=>release.set(id,r))})});
  try{const jobs=[1,2,3].map(id=>pool.prepareSingle(new AbortController().signal,counts.get(id),id));for(const id of [2,1,3])release.get(id)();const results=await Promise.all(jobs);assert.deepEqual(results.map(row=>row.executionConcurrency),[1,6,2]);}finally{await rm(root,{recursive:true,force:true})}
 });
+
+test('a weekly video limit stops queued requests for only the affected account and batch',async()=>{
+  const calls=[];
+  const signal=new AbortController().signal;
+  const batchId=crypto.randomUUID();
+  const pool=new MuseAccounts({createDriver:id=>({
+    maxConcurrency:1,
+    close:async()=>{},
+    generateVideo:async data=>{
+      calls.push([id,data.sceneId]);
+      if(data.sceneId===1)throw new Error('MUSE_VIDEO_WEEKLY_LIMIT: Your video limit for the last 7 days has been reached.');
+      return 'video';
+    },
+    generateImage:async()=> 'image',
+    recoverMedia:async()=> 'saved clip'
+  })});
+  try{
+    const first=pool.generateVideo({accountId:13,batchId,sceneId:1},signal);
+    const queued=pool.generateVideo({accountId:13,batchId,sceneId:2},signal);
+    await Promise.all([
+      assert.rejects(first,/^Error: MUSE_VIDEO_WEEKLY_LIMIT:/),
+      assert.rejects(queued,/^Error: MUSE_VIDEO_WEEKLY_LIMIT_QUEUED:/)
+    ]);
+    assert.equal(await pool.generateImage({accountId:13,batchId,sceneId:2},signal),'image');
+    assert.equal(await pool.recoverMedia({accountId:13,batchId,sceneId:2},signal),'saved clip');
+    assert.equal(await pool.generateVideo({accountId:14,batchId,sceneId:3},signal),'video');
+    assert.equal(await pool.generateVideo({accountId:13,batchId:crypto.randomUUID(),sceneId:4},signal),'video');
+    assert.deepEqual(calls,[[13,1],[14,3],[13,4]]);
+  }finally{await pool.close();}
+});
