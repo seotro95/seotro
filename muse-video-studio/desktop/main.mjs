@@ -140,7 +140,7 @@ async function start() {
     onSelect: id=>{for(const owned of hosts.values())owned.hideLogin();host=hosts.get(id);window.webContents.send('studio:account',id);}
   }).load();
   muse.importProxies=async rows=>{
-    const keys=await proxies.importSlots(rows);
+    const keys=await proxies.importBatch(rows);
     void checkProxyKeys(keys);
   };
   const rememberPort = app.isPackaged && !process.env.PORT;

@@ -3,11 +3,13 @@ import {planProxies,type ProxyTarget} from './proxy-import.ts';
 
 type Target=ProxyTarget & {label:string;previous?:string};
 type Plan=ReturnType<typeof planProxies>;
-export function ProxyImport({targets,disabled,apply}:{targets:Target[];disabled:boolean;apply:(rows:Plan['rows'])=>Promise<void>}){
+export function ProxyImport({targets,disabled,apply,scope='scene'}:{targets:Target[];disabled:boolean;scope?:'scene'|'account';apply:(rows:Plan['rows'])=>Promise<void>}){
   const [plan,setPlan]=useState<Plan>();
   const [error,setError]=useState('');
   const [reading,setReading]=useState(false);
-  const byId=new Map(targets.map(row=>[row.proxyScene,row]));
+  const accountScope=scope==='account';
+  const unit=accountScope?'hồ sơ':'ô';
+  const byId=new Map(targets.map(row=>[row.proxyScene??row.accountId,row]));
   async function read(file:File){
     setPlan(undefined);setError('');setReading(true);
     try{
@@ -18,31 +20,32 @@ export function ProxyImport({targets,disabled,apply}:{targets:Target[];disabled:
     finally{setReading(false)}
   }
   return <div className="modal-body proxy-import">
-    <p>Mỗi dòng một proxy, lần lượt theo số ô đang hiển thị từ nhỏ đến lớn. Bỏ qua dòng trống và dòng bắt đầu bằng # hoặc //.</p>
+    <p>Mỗi dòng một proxy, theo số {accountScope?'hồ sơ đã chọn':'ô đang hiển thị'} từ nhỏ đến lớn. Bỏ qua dòng trống và dòng bắt đầu bằng # hoặc //.</p>
     <pre>host:port:user:pass{'\n'}http://user:pass@host:port{'\n'}https://host:port{'\n'}socks5://host:port</pre>
-    <p className="small muted">Mặc định HTTP. SOCKS5 chỉ hỗ trợ kết nối không mật khẩu. Mỗi ô nhận cấu hình riêng, không đổi proxy mặc định của tài khoản.</p>
+    <p className="small muted">Mặc định HTTP. SOCKS5 chỉ hỗ trợ kết nối không mật khẩu. {accountScope?'Proxy mặc định áp dụng cho hồ sơ và các ô dùng proxy của hồ sơ.':'Mỗi ô nhận cấu hình proxy riêng.'}</p>
     <label className="button upload-project">Chọn tệp proxy TXT<input type="file" aria-label="Tệp proxy TXT" accept=".txt,text/plain" hidden disabled={disabled||reading}
       onChange={event=>{const file=event.target.files?.[0];event.target.value='';if(file)void read(file)}}/></label>
     {reading&&<p>Đang đọc tệp…</p>}
     {error&&<p role="alert" className="red">{error}</p>}
     {plan&&<>
-      <h3>{plan.count} dòng · {targets.length} ô hiển thị</h3>
-      {plan.count<targets.length&&<p>Giữ nguyên {targets.length-plan.count} ô cuối vì thiếu proxy.</p>}
+      <h3>{plan.count} dòng · {targets.length} {unit}</h3>
+      {plan.count<targets.length&&<p>Giữ nguyên {targets.length-plan.count} {unit} cuối vì thiếu proxy.</p>}
       {plan.count>targets.length&&<p>Bỏ qua {plan.count-targets.length} dòng dư cuối tệp.</p>}
-      {plan.errors.length>0&&<div role="alert" className="red">Sửa tệp rồi chọn lại. Chưa thay đổi ô nào.
+      {plan.errors.length>0&&<div role="alert" className="red">Sửa tệp rồi chọn lại. Chưa áp dụng danh sách.
         {plan.errors.slice(0,8).map(message=><div key={message}>{message}</div>)}</div>}
       <div className="proxy-list"><table>
-        <thead><tr><th>Dòng</th><th>Ô</th><th>Tài khoản</th><th>Proxy mới</th><th>Đăng nhập</th></tr></thead>
+        <thead><tr><th>Dòng</th><th>{accountScope?'Hồ sơ':'Ô'}</th><th>Tài khoản</th><th>Proxy mới</th><th>Đăng nhập</th></tr></thead>
         <tbody>{plan.rows.map(row=>{
-          const target=byId.get(row.proxyScene);
-          return <tr key={row.proxyScene}><td>{row.line}</td><td>{row.proxyScene}</td><td>{target?.label}</td>
+          const id=row.proxyScene??row.accountId;
+          const target=byId.get(id);
+          return <tr key={id}><td>{row.line}</td><td>{id}</td><td>{target?.label}</td>
             <td>{row.proxy.server}{target?.previous&&<small>Thay {target.previous}</small>}</td>
             <td>{row.proxy.username?'Có':'Không'}</td></tr>
         })}</tbody>
       </table></div>
-      <p className="small muted">Khi áp dụng, Studio thay cả thông tin đăng nhập ở các ô trên, lưu mã hóa trên máy và kiểm tra IP qua api.ipify.org.</p>
+      <p className="small muted">Khi áp dụng, Studio thay cả thông tin đăng nhập proxy ở các {unit} trên, lưu mã hóa trên máy và kiểm tra IP qua api.ipify.org.</p>
       <button className="button primary" disabled={disabled||!!plan.errors.length||!plan.rows.length}
-        onClick={async()=>{setError('');try{await apply(plan.rows)}catch{setError('Chưa lưu được toàn bộ danh sách. Kiểm tra trạng thái từng ô và kho mã hóa trên máy.')}}}>Áp dụng cho {plan.rows.length} ô</button>
+        onClick={async()=>{setError('');try{await apply(plan.rows)}catch{setError(`Chưa lưu được toàn bộ danh sách. Kiểm tra trạng thái từng ${unit} và kho mã hóa trên máy.`)}}}>Áp dụng cho {plan.rows.length} {unit}</button>
     </>}
   </div>;
 }

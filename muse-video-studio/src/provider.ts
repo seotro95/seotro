@@ -197,7 +197,7 @@ export async function downloadMediaBatch(items: { media: MediaResult; id: number
   } catch (error) { if (native&&session) await native('abort',session.id).catch(()=>{}); throw error; }
 }
 export const providerStatus = () => api('/api/status');
-export const accountAction = (action: 'connect' | 'check' | 'close' | 'composer' | 'concurrency' | 'import' | 'select' | 'prepare' | 'proxy' | 'proxy-ip' | 'proxy-import' | 'save', data: Record<string, unknown> = {},signal?:AbortSignal) => api(`/api/account/${action}`, data,signal);
+export const accountAction = (action: 'connect' | 'check' | 'close' | 'composer' | 'concurrency' | 'import' | 'select' | 'prepare' | 'proxy' | 'proxy-ip' | 'proxy-import' | 'check-saved' | 'save', data: Record<string, unknown> = {},signal?:AbortSignal) => api(`/api/account/${action}`, data,signal);
 
 // A local fallback for a completed Muse reply that exposes no file control.
 export async function readSavedVideo(file:File,settings:Settings):Promise<MediaResult>{

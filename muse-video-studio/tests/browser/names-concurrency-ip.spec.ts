@@ -46,7 +46,7 @@ test('each proxy has an independent read-only IP, check action and error state',
  const rows=accounts.map(account=>({...account,proxy:{supported:true,enabled:true,server:`http://proxy${account.id}.invalid:8000`,exitIP:'',ipState:'unchecked'}}));
  await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'browser',embeddedLogin:true,multiAccount:true,accounts:rows}}));
  const calls:number[]=[];await page.route('**/api/account/proxy-ip',route=>{const id=route.request().postDataJSON().accountId;calls.push(id);rows[id-1].proxy={...rows[id-1].proxy,exitIP:id===2?'203.0.113.2':'',ipState:id===2?'ready':'error'};return route.fulfill({json:{accounts:rows,proxy:{...rows[id-1].proxy,ipError:id===2?'':'Proxy connection failed'}}})});
- await page.goto('/');await page.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();await expect(page.getByLabel('IP proxy 2',{exact:true})).toHaveValue('Chưa kiểm tra');
+ await page.goto('/');await page.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();await page.getByLabel('Chi tiết Muse 2',{exact:true}).click();await page.getByLabel('Chi tiết Muse 1',{exact:true}).click();await expect(page.getByLabel('IP proxy 2',{exact:true})).toHaveValue('Chưa kiểm tra');
  await page.getByRole('button',{name:'Kiểm tra IP proxy 2',exact:true}).click();await expect(page.getByLabel('IP proxy 2',{exact:true})).toHaveValue('203.0.113.2');await expect(page.getByLabel('IP proxy 1',{exact:true})).toHaveValue('Chưa kiểm tra');expect(calls).toEqual([2]);
 });
 test('different account limits submit exactly two and four simultaneous videos on their assigned accounts',async({page})=>{

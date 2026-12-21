@@ -91,3 +91,27 @@
 .proxy-list th{position:sticky;top:0;background:#1c2941}
 .proxy-list small{display:block;color:#ffc67a}
 .script-file-queue[data-collapsed="true"]{padding:8px 18px}.script-file-queue>.preset-row{margin:0}.script-file-queue>.preset-row .micro-button{min-height:28px}
+
+.account-list-toolbar{align-items:center;margin:12px 0}
+.account-list-toolbar .button{min-height:31px;padding:0 9px}
+.account-import textarea#account-list{min-height:52px}
+.account-grid{display:block;margin:10px 0;border:1px solid #29384f;border-radius:8px}
+.account-grid .account-item{position:relative;display:block;padding:0;border:0;border-radius:0;background:transparent}
+.account-grid .account-item+.account-item{border-top:1px solid #263248}
+.account-grid .account-item[data-selected="true"]{background:#272044;box-shadow:inset 2px 0 #a28bff}
+.account-row{display:grid;grid-template-columns:18px minmax(115px,1.2fr) minmax(82px,.75fr) minmax(100px,1.35fr) max-content;align-items:center;gap:9px;min-height:42px;padding:5px 10px}
+.account-row-labels{min-height:32px;background:#192438;color:#aebbd1;font-size:11px;font-weight:700;border-radius:7px 7px 0 0;border-bottom:1px solid #29384f}
+.account-row .profile-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.profile-label .muted{font-size:10px;margin-right:3px}
+.account-row .proxy-badge{margin:0;min-width:0}
+.account-row-actions{display:flex;align-items:center;gap:5px;padding-right:57px}
+.account-row-details>summary{position:absolute;right:10px;top:12px;cursor:pointer;color:#b9a9f9;font-size:11px;white-space:nowrap}
+.account-detail-grid{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:6px 12px 10px 36px}
+.account-detail-grid .proxy-ip-field{display:flex;align-items:center;gap:6px;margin:0}
+.account-detail-grid .proxy-ip-field input{width:130px;padding:4px 6px}
+@media(max-width:700px){
+  .account-row{grid-template-columns:18px minmax(90px,1fr) minmax(78px,auto);padding-right:64px}
+  .account-row-labels{display:none}
+  .account-row .proxy-badge{grid-column:2}
+  .account-row-actions{grid-column:3;padding-right:0;flex-wrap:wrap}
+}

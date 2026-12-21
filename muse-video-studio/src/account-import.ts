@@ -11,7 +11,7 @@ export function parseAccountList(text:string){
     const [name,count,...extra]=line.split('\t');
     const label=name.trim();
     const lanes=count===undefined||!count.trim()?1:Number(count);
-    if(!label||label.length>120||/[|;:\x00-\x1f]/.test(label)||extra.length||
+    if(!label||(label.includes('@')&&!/^(?:[^@\s,]+\s+)*[^@\s,]+@[a-z0-9.-]+$/i.test(label))||label.length>120||/[|;:\x00-\x1f]/.test(label)||extra.length||
       (count?.trim()&&!/^\d+$/.test(count.trim()))||!isLaneCount(lanes)){
       throw new Error(`Dòng ${index+1} cần tên hoặc email, và có thể thêm số luồng 1–10 sau phím Tab.`);
     }

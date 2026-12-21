@@ -69,15 +69,16 @@ export class AccountProxies {
     await this.commitChanges(Number(String(id).split(':')[0]),new Map([[id,normalizeProxy(data,this.configs.get(id))]]));
     return this.snapshot(id);
   }
-  async importSlots(rows){
-    if(!Array.isArray(rows)||!isSlotCount(rows.length))throw fail('Chọn từ 1 đến '+MAX_SLOTS+' ô.');
+  async importBatch(rows){
+    if(!Array.isArray(rows)||!isSlotCount(rows.length))throw fail('Chọn từ 1 đến '+MAX_SLOTS+' hồ sơ hoặc ô.');
     const groups=new Map(),seen=new Set();
     // Validate every destination and credential before writing the first vault.
     for(const row of rows){
-      if(!isAccountId(row?.accountId)||!isSlotCount(row.proxyScene)||seen.has(row.proxyScene))
-        throw fail('Ô trùng hoặc tài khoản không hợp lệ.');
-      seen.add(row.proxyScene);
+      if(!isAccountId(row?.accountId))throw fail('Tài khoản không hợp lệ.');
       const key=this.key(row.accountId,row.proxyScene);
+      const destination=row.proxyScene===undefined?key:'slot:'+row.proxyScene;
+      if(seen.has(destination))throw fail('Hồ sơ hoặc ô bị trùng.');
+      seen.add(destination);
       if(!groups.has(row.accountId))groups.set(row.accountId,new Map());
       groups.get(row.accountId).set(key,normalizeProxy({...row.proxy,enabled:true}));
     }

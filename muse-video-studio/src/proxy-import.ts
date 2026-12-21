@@ -1,5 +1,5 @@
 export type ProxyEntry={server:string;username:string;password:string};
-export type ProxyTarget={accountId:number;proxyScene:number};
+export type ProxyTarget={accountId:number;proxyScene?:number};
 const invalid=()=>new Error('Cần host:port hoặc host:port:user:pass với cổng từ 1 đến 65535.');
 export function parseProxyLine(raw:string):ProxyEntry{
   let text=raw.trim().replace(/^(["'])(.*)\1$/,'$2').trim();
@@ -30,7 +30,7 @@ export function parseProxyLine(raw:string):ProxyEntry{
   return {server:scheme+'://'+url.hostname+':'+Number(endpoint[2]),username,password};
 }
 export function planProxies(text:string,targets:ProxyTarget[]){
-  const ordered=[...targets].sort((a,b)=>a.proxyScene-b.proxyScene);
+  const ordered=[...targets].sort((a,b)=>(a.proxyScene??a.accountId)-(b.proxyScene??b.accountId));
   const rows:Array<ProxyTarget & {line:number;proxy:ProxyEntry}>=[];
   const errors:string[]=[];
   let count=0;

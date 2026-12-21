@@ -24,7 +24,7 @@ const STORAGE = 'muse-workstation-v1';
 const statusNames: Record<Status, string> = { ready: 'Sẵn sàng', queued: 'Đang chờ', running: 'Đang tạo', done: 'Hoàn tất', error: 'Lỗi', cancelled: 'Đã dừng' };
 type WorkspaceScene = Pick<Scene,'prompt'|'outputName'|'enabled'|'syncSelected'|'renderSettings'|'accountId'>;
 type Log = { time: string; scene: string; raw: string; hint: string };
-type ModalName = 'proxy-import' | 'import' | 'accounts' | 'diagnostics' | 'api' | 'clear-media' | 'clear-videos' | null;
+type ModalName = 'account-proxy-import' | 'proxy-import' | 'import' | 'accounts' | 'diagnostics' | 'api' | 'clear-media' | 'clear-videos' | null;
 type Balance = { valueText: string; unit: 'token' | 'credit'; label: string; observedAt: string; source: string };
 type AccountSession = {parallelStrategy?:'workers'|'shared-conversation';concurrencyWarning?:string;queued?:number; persistence?:{savedAt:number|null;hasSession:boolean}; executionConcurrency?:number; proxy?:{slots?:Record<number,NonNullable<AccountSession['proxy']>>;exitIP?:string;ipState?:string;ipError?:string;ipCheckedAt?:string;supported:boolean;enabled:boolean;server:string;hasUsername:boolean;hasPassword:boolean};persistenceMessage?:string;label?: string; running?: number; balance?: Balance | null; id: number; state: string; authenticated: boolean; sessionAuthenticated?: boolean; composerReady?: boolean; connectionMessage?: string; checkedAt: string | null; active: boolean };
 type ProviderStatus = {canRecoverMedia?:boolean;version?:string;executionAccountId?:number;restoringSessions?:boolean; preferredConcurrency?: number; multiAccount?: boolean; museConfigured: boolean; busy: boolean; transport?: 'browser' | 'adapter'; accounts?: AccountSession[]; embeddedLogin?: boolean; activeRequests?: number; maxConcurrency?: number; executionConcurrency?: number; concurrencyWarning?: string; concurrencyProbe?: {requested:number;checked:number;state:string}; workerProgress?: { accountId?:number; submissionGroupId?:string; composerReleased?:boolean; previousPhase?:string; sentAt?:number; submittedAt?:number; batchId: string | null; sceneId: number | null; output: string; phase: string; submitted: boolean; active: boolean; startedAt?:number; observation?:{checkedAt:string;messageAcknowledged:boolean;assistantReplies:number;visibleVideos:number;visibleImages:number;matchedMedia:boolean;matchedCount?:number;unmatchedCount?:number;captionLinked?:number;recoveryOnly?:boolean;streaming:boolean;replyScope:string;reply:string;batchSize?:number;messagesSent?:number;waitLimitSeconds?:number} }[] };
@@ -136,6 +136,10 @@ function App() {
   const [scenePage,setScenePage]=useState(0);
   const [accountQuery,setAccountQuery]=useState('');
   const [accountPage,setAccountPage]=useState(0);
+  const [markedAccounts,setMarkedAccounts]=useState<Set<number>>(()=>new Set());
+  const [accountImportError,setAccountImportError]=useState('');
+  const [accountCheckMessage,setAccountCheckMessage]=useState('');
+  const [accountFileReading,setAccountFileReading]=useState(false);
   const [savingAccounts,setSavingAccounts]=useState(false);
   const [dataInfo,setDataInfo]=useState<{directory:string;stable:boolean;importSupported:boolean}|null>(null);
   const [dataBusy,setDataBusy]=useState(false);
@@ -163,6 +167,11 @@ function App() {
   const sceneCards=visibleScenes.slice(currentScenePage*scenePageSize,(currentScenePage+1)*scenePageSize);
   const filteredAccounts=(status?.accounts||[]).filter(account=>!accountQuery.trim()||
     `${account.id} ${account.label}`.toLowerCase().includes(accountQuery.trim().toLowerCase()));
+  const markedProfiles=(status?.accounts||[]).filter(account=>markedAccounts.has(account.id));
+  const allMatchesMarked=filteredAccounts.length>0&&filteredAccounts.every(account=>markedAccounts.has(account.id));
+  const someMatchesMarked=filteredAccounts.some(account=>markedAccounts.has(account.id));
+  const nextLogin=markedProfiles.find(account=>!hasVerifiedSession(account)&&
+    (!account.persistence?.hasSession||['login_open','awaiting_code','check_failed'].includes(account.state)));
   const accountPages=Math.max(1,Math.ceil(filteredAccounts.length/40));
   const currentAccountPage=Math.min(accountPage,accountPages-1);
   const editingScene=visibleScenes.find(scene=>scene.id===focusedScene)||visibleScenes[0]||scenes[0];
@@ -267,11 +276,46 @@ function App() {
   }
   useEffect(()=>{if(modal!=='accounts')return;if(!accountList.trim())setAccountList(status?.accounts?.slice(0,Math.max(0,...status.accounts.filter(account=>account.label&&!/^Muse \d{2,3}$/.test(account.label)).map(account=>account.id))).map(account=>{const lanes=lanesForAccount(settingsRef.current,account.id);return account.label+(lanes>1?'\t'+lanes:'');}).join('\n')||'');void window.museTransport?.dataControl?.('info').then(setDataInfo).catch(()=>{});},[modal]);
   async function importOldData(){if(!window.museTransport?.dataControl||dataBusy)return;setDataBusy(true);try{const result=await window.museTransport.dataControl('import');if(result.restarting)setNotice('Đã sao chép hồ sơ bản cũ. Tool đang mở lại với dữ liệu đã chuyển.')}catch(error){setNotice(logError(error,'Chuyển dữ liệu bản cũ').raw)}finally{setDataBusy(false)}}
-  async function checkAllAccounts() {
-    if(connectionLocked)return;
-    setConnectingId(selectedAccount);let failures=0;
-    const ids=[...new Set(visibleWorkspace(scenesRef.current,settingsRef.current).map(scene=>accountForScene(scene,{...settingsRef.current,accountMode:'multiple'})))];
-    try {for(const id of ids){try{const result=await accountAction('check',{accountId:id});setStatus(current=>current?{...current,accounts:result.accounts}:current)}catch{failures++}}setNotice(`Đã kiểm tra ${ids.length} phiên; ${failures} phiên không đọc được. Xem trạng thái từng tài khoản trong danh sách.`)}finally{setConnectingId(null)}
+  function toggleMatchingAccounts(){
+    setMarkedAccounts(current=>{
+      const next=new Set(current);
+      for(const account of filteredAccounts){
+        if(allMatchesMarked)next.delete(account.id);
+        else next.add(account.id);
+      }
+      return next;
+    });
+  }
+  function markAccount(id:number,checked:boolean){
+    setMarkedAccounts(current=>{
+      const next=new Set(current);
+      if(checked)next.add(id);
+      else next.delete(id);
+      return next;
+    });
+  }
+  async function checkMarkedAccounts(){
+    if(connectionLocked||!markedProfiles.length)return;
+    setConnectingId(selectedAccount);
+    setAccountCheckMessage('Đang kiểm tra các phiên đã lưu…');
+    try{
+      const result=await accountAction('check-saved',{accountIds:markedProfiles.map(account=>account.id)});
+      setStatus(current=>current?{...current,accounts:result.accounts}:current);
+      setAccountCheckMessage(`Đã xác minh ${result.verified}/${result.checked} phiên. ${result.skipped} hồ sơ cần mở đăng nhập.`);
+    }catch(error){setAccountCheckMessage(logError(error,'Kiểm tra phiên đã chọn').raw);}
+    finally{setConnectingId(null);}
+  }
+  async function readAccountList(file:File){
+    setAccountImportError('');
+    setAccountFileReading(true);
+    try{
+      if(file.size>256*1024)throw new Error('Danh sách tài khoản tối đa 256 KB.');
+      const text=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer());
+      const plan=parseAccountList(text);
+      setAccountList(plan.labels.map((label,index)=>plan.overrides[index+1]?`${label}\t${plan.overrides[index+1]}`:label).join('\n'));
+    }catch(error){
+      setAccountImportError(error instanceof TypeError?'Chọn tệp TXT mã hóa UTF-8.':errorInfo(error).raw);
+    }finally{setAccountFileReading(false);}
   }
   function proxyFor(id:number,scene?:number){
     const account=status?.accounts?.find(row=>row.id===id)?.proxy;
@@ -338,16 +382,18 @@ function App() {
     }catch(error){setProxyError(errorInfo(error).raw)}finally{setProxyBusy(false)}
   }
   async function importAccounts() {
-    if(connectionLocked)return;
+    if(connectionLocked||accountFileReading)return;
+    setAccountImportError('');
     try{
       const plan=parseAccountList(accountList);
       setConnectingId(selectedAccount);
       const result=await accountAction('import',{labels:plan.labels});
       setStatus(current=>current?{...current,accounts:result.accounts}:current);
       applyAccountPlan(plan.labels.map((_,index)=>index+1),1,plan.overrides,'expanded');
+      setMarkedAccounts(new Set(plan.labels.map((_,index)=>index+1)));
       setAccountQuery('');setAccountPage(0);setScenePage(0);
       setNotice(`Đã nhập ${plan.labels.length} hồ sơ và bố trí ${plan.total} ô. Đăng nhập hoặc kiểm tra phiên Muse trước khi chạy.`);
-    }catch(error){setNotice(logError(error,'Nhập tài khoản').raw)}
+    }catch(error){setAccountImportError(logError(error,'Nhập tài khoản').raw)}
     finally{setConnectingId(null)}
   }
 
@@ -1280,22 +1326,30 @@ function App() {
       <footer className="modal-footer"><span className="small muted">{viewer.media.metadata ? `${viewer.media.metadata.width}×${viewer.media.metadata.height}` : 'Ảnh đã tạo'}</span><button className="button" aria-pressed={viewerNatural} onClick={() => setViewerNatural(value => !value)}>{viewerNatural ? 'Vừa cửa sổ' : 'Kích thước gốc'}</button><button className="button primary" disabled={deletingMedia!==null} onClick={() => void downloadOneResult(viewer.media,viewer.id,'Tải ảnh đang xem')}><Download size={15}/>Tải ảnh đang xem</button></footer>
     </Modal>}
 
-    {modal==='proxy-import'&&<Modal title="Nhập proxy theo thứ tự ô" eyebrow="PROXY TXT" wide close={()=>{if(!proxyBusy)setModal(null)}}>
-      <ProxyImport disabled={connectionLocked||busy} targets={visibleScenes.map(scene=>{
-        const accountId=accountForScene(scene,settings);
-        return {accountId,proxyScene:scene.id,label:status?.accounts?.find(row=>row.id===accountId)?.label||'Muse '+accountId,
-          previous:proxyFor(accountId,scene.id)?.server};
-      })} apply={async rows=>{
+    {(modal==='proxy-import'||modal==='account-proxy-import')&&<Modal
+      title={modal==='account-proxy-import'?'Nhập proxy cho hồ sơ đã chọn':'Nhập proxy theo thứ tự ô'}
+      eyebrow="PROXY TXT" wide close={()=>{if(!proxyBusy)setModal(modal==='account-proxy-import'?'accounts':null)}}>
+      <ProxyImport disabled={connectionLocked||busy} scope={modal==='account-proxy-import'?'account':'scene'}
+        targets={modal==='account-proxy-import'
+          ?markedProfiles.map(account=>({accountId:account.id,label:account.label||'Muse '+account.id,previous:account.proxy?.server}))
+          :visibleScenes.map(scene=>{
+            const accountId=accountForScene(scene,settings);
+            return {accountId,proxyScene:scene.id,label:status?.accounts?.find(row=>row.id===accountId)?.label||'Muse '+accountId,
+              previous:proxyFor(accountId,scene.id)?.server};
+          })} apply={async rows=>{
         setProxyBusy(true);
+        const forAccounts=modal==='account-proxy-import';
         try{
           const result=await accountAction('proxy-import',{rows:rows.map(({accountId,proxyScene,proxy})=>({accountId,proxyScene,proxy}))});
           setStatus(current=>current?{...current,accounts:result.accounts}:current);
-          setNotice('Đã gán proxy cho '+rows.length+' ô. Đang kiểm tra IP từng ô.');
-          setModal(null);
+          const message=`Đã gán proxy cho ${rows.length} ${forAccounts?'hồ sơ':'ô'}. Đang kiểm tra IP.`;
+          setNotice(message);
+          if(forAccounts)setAccountCheckMessage(message);
+          setModal(forAccounts?'accounts':null);
         }finally{setProxyBusy(false)}
       }}/>
     </Modal>}
-    {modal === 'accounts' && <Modal title="Quản lý tài khoản Muse" eyebrow="MUSE ACCOUNTS / 500 SCENES" close={() => {setModal(null);setProxyAccount(null);setProxyDraft({enabled:false,server:'',username:'',password:'',replaceCredentials:false})}}>
+    {modal === 'accounts' && <Modal title="Quản lý tài khoản Muse" eyebrow="HỒ SƠ MUSE" wide close={() => {setModal(null);setProxyAccount(null);setProxyDraft({enabled:false,server:'',username:'',password:'',replaceCredentials:false})}}>
       <div className="modal-body">
         {proxyAccount!==null&&<section key={proxyAccount+'-'+proxyScene} ref={scrollProxyForm} className="proxy-form" aria-label={`Proxy tài khoản ${proxyAccount}`}><h3>Proxy Muse {String(proxyAccount).padStart(2,'0')} {proxyScene?'· Ô '+proxyScene:''}</h3>
         {editingProxy?.ipError&&<p className="red">{editingProxy.ipError}</p>}<label className="proxy-ip-field">IP đang dùng<input readOnly aria-label="IP proxy đang chọn" value={editingProxy?.exitIP||'Chưa kiểm tra'}/></label><button className="micro-button" disabled={connectionLocked||!editingProxy?.enabled} onClick={()=>void checkProxyIP(proxyAccount,proxyScene)}>Kiểm tra IP proxy đã lưu</button><p className="small muted">{proxyScene?'Chỉ áp dụng cho ô này của tài khoản đã chọn. Tắt để dùng proxy tài khoản: '+(proxyFor(proxyAccount)?.server||'chưa đặt'):'Áp dụng cho các ô chưa đặt proxy riêng. Khi lưu, Studio kiểm tra kết nối qua api.ipify.org.'}</p><label className="checkbox-label"><input type="checkbox" aria-label="Bật proxy" checked={proxyDraft.enabled} disabled={proxyBusy} onChange={e=>setProxyDraft({...proxyDraft,enabled:e.target.checked})}/>Bật proxy riêng</label><label className="field-label">Địa chỉ proxy<input aria-label="Địa chỉ proxy" disabled={proxyBusy||!proxyDraft.enabled} value={proxyDraft.server} onChange={e=>setProxyDraft({...proxyDraft,server:e.target.value})} autoComplete="off" spellCheck={false}
@@ -1305,8 +1359,78 @@ function App() {
 <div className="info-note"><Users size={18}/><span>Hỗ trợ 500 hồ sơ Muse và tối đa 500 ô trong một bố cục. Mỗi tài khoản đặt 1–10 luồng. Phiên đăng nhập được lưu riêng trên máy.</span></div>
         {embeddedLogin&&<section className="account-persistence"><strong>Hồ sơ đã lưu: {status?.accounts?.filter(account=>account.persistence?.hasSession).length||0}</strong><p className="small muted">Tự lưu tất cả hồ sơ sau đăng nhập và khôi phục khi mở lại. Email nhập trong danh sách là nhãn; mỗi tài khoản cần có phiên đăng nhập hợp lệ.</p><div className="preset-row"><button className="button primary" disabled={savingAccounts} onClick={()=>void saveAccounts()}>{savingAccounts?'Đang lưu…':'Lưu tất cả tài khoản'}</button>{dataInfo?.importSupported&&<button className="button" disabled={busy||dataBusy||Boolean(status?.restoringSessions)} onClick={()=>void importOldData()}>{dataBusy?'Đang chuyển dữ liệu…':'Chuyển dữ liệu bản cũ'}</button>}<button className="micro-button" onClick={()=>void window.museTransport?.dataControl?.('open')}>Mở nơi lưu tài khoản</button></div>{dataInfo&&<p className="small muted">Nơi lưu: {dataInfo.directory}{dataInfo.stable?' · Giữ nguyên khi đổi thư mục cài tool.':''}</p>}<p className="small muted">Để chuyển từ bản cũ: đóng bản cũ, bấm Chuyển dữ liệu bản cũ, chọn thư mục có EXE cũ. Bản mới tự mở lại; dữ liệu gốc được giữ.</p></section>}
         <div className="single-account-dialog"><strong className={providerReady ? 'mint' : 'muted'}>{usingBrowser ? accountStateName(museAccount) : connection}</strong><p className="muted">Đang chọn Muse {String(selectedAccount).padStart(2,'0')}. Đăng nhập trên trang Muse trong {loginPlace}, bấm Về Studio rồi Kiểm tra phiên. Muse có thể giới hạn số tác vụ đồng thời hoặc hạn mức của tài khoản.</p>{usingBrowser && <div className="preset-row"><button className="button primary" disabled={connectionLocked} onClick={() => void connectAccount()}><Link2 size={16}/>{embeddedLogin ? 'Đăng nhập Muse trong tool' : 'Mở cửa sổ Muse'}</button><button className="button" disabled={connectionLocked} onClick={() => void connectAccount(true)}>Kiểm tra phiên Muse</button><button className="button" disabled={connectionLocked || !sessionVerified} onClick={() => void checkComposer()}>Kiểm tra ô Message</button></div>}{composerFeedback}</div>
-        {status?.multiAccount && <><div className="account-import"><button className="button" disabled={connectionLocked} onClick={()=>void checkAllAccounts()}>Kiểm tra {selectedAccountIds.length} phiên</button><label className="field-label" htmlFor="account-list">Nhập danh sách tài khoản</label><p className="small muted">Mỗi dòng một email hoặc tên quản lý. Thêm số luồng sau phím Tab nếu cần. Danh sách gán theo thứ tự Muse 01–500. Đăng nhập từng hồ sơ trên Muse bằng phiên hợp lệ.</p><textarea id="account-list" aria-label="Danh sách tài khoản" disabled={connectionLocked} value={accountList} onChange={e=>setAccountList(e.target.value)} placeholder={'taikhoan1@example.com\ntaikhoan2@example.com'}/><div className="preset-row"><label className="button upload-project">Nhập TXT<input type="file" accept=".txt,.tsv" hidden disabled={connectionLocked} onChange={e=>{const file=e.target.files?.[0];if(file&&file.size<=256*1024)void file.text().then(setAccountList);else if(file)setNotice('Danh sách tài khoản tối đa 256 KB.');e.target.value=''}}/></label><button className="button" disabled={connectionLocked||!accountList.trim()} onClick={()=>void importAccounts()}>Lưu danh sách</button></div></div>
-        <div className="preset-row"><label>Tìm tài khoản <input aria-label="Tìm tài khoản" value={accountQuery} onChange={e=>{setAccountQuery(e.target.value);setAccountPage(0)}}/></label><button className="micro-button" disabled={currentAccountPage===0} onClick={()=>setAccountPage(currentAccountPage-1)}>Trang tài khoản trước</button><span>{filteredAccounts.length} hồ sơ · {currentAccountPage+1}/{accountPages}</span><button className="micro-button" disabled={currentAccountPage+1>=accountPages} onClick={()=>setAccountPage(currentAccountPage+1)}>Trang tài khoản sau</button></div><div className="account-grid">{filteredAccounts.slice(currentAccountPage*40,(currentAccountPage+1)*40).map(account=><article className="account-item" key={account.id}><strong>Muse {String(account.id).padStart(2,'0')}</strong><span title={account.label}>{account.label}</span><small className={hasVerifiedSession(account)?'mint':'muted'}>{accountStateName(account)}</small><small>{account.balance?`${account.balance.valueText} ${account.balance.unit}`:'Chưa đọc được số dư'}</small><small className={account.persistence?.hasSession?'mint':'muted'}>{account.persistence?.hasSession?`Đã lưu trên máy · ${new Date(account.persistence.savedAt||0).toLocaleString('vi-VN')}`:'Chưa có bản lưu phiên mã hóa'}</small>{account.concurrencyWarning&&<small className="mint">{account.concurrencyWarning}</small>}<small>{account.proxy?.enabled?`Proxy: ${account.proxy.server}`:'Proxy: không bắt buộc'}</small><label className="proxy-ip-field">IP proxy<input readOnly aria-label={`IP proxy ${account.id}`} value={account.proxy?.exitIP||(account.proxy?.ipState==='checking'?'Đang kiểm tra…':'Chưa kiểm tra')}/></label>{account.proxy?.ipCheckedAt&&<small>{new Date(account.proxy.ipCheckedAt).toLocaleString('vi-VN')}</small>}{account.proxy?.ipError&&<small className="red">{account.proxy.ipError}</small>}{account.persistenceMessage&&<small className="red">{account.persistenceMessage}</small>}<div><button className="button" aria-label={`Đăng nhập Muse ${account.id}`} disabled={connectionLocked} onClick={()=>void connectAccount(false,account.id)}>Đăng nhập</button><button className="micro-button" aria-label={`Kiểm tra Muse ${account.id}`} disabled={connectionLocked} onClick={()=>void connectAccount(true,account.id)}>Kiểm tra phiên</button>{proxyButton(account.id)}<button className="micro-button" aria-label={`Kiểm tra IP proxy ${account.id}`} disabled={connectionLocked||!account.proxy?.enabled} onClick={()=>void checkProxyIP(account.id)}>Kiểm tra IP</button></div></article>)}</div></>}
+        {status?.multiAccount&&<>
+          <div className="account-import">
+            <label className="field-label" htmlFor="account-list">Nhập danh sách tài khoản</label>
+            <p className="small muted">TXT gồm một email hoặc tên hồ sơ mỗi dòng. Có thể thêm số luồng sau phím Tab.</p>
+            <textarea id="account-list" aria-label="Danh sách tài khoản" rows={2} disabled={connectionLocked}
+              value={accountList} onChange={event=>{setAccountList(event.target.value);setAccountImportError('');}}
+              placeholder={'taikhoan1@example.com\ntaikhoan2@example.com'}/>
+            <div className="preset-row">
+              <label className="button upload-project">Nhập TXT<input type="file" aria-label="Tệp tài khoản TXT" accept=".txt,.tsv" hidden
+                disabled={connectionLocked||accountFileReading} onChange={event=>{
+                  const file=event.currentTarget.files?.[0];event.currentTarget.value='';if(file)void readAccountList(file);
+                }}/></label>
+              <button className="button" disabled={connectionLocked||accountFileReading||!accountList.trim()} onClick={()=>void importAccounts()}>Lưu danh sách</button>
+            </div>
+            {accountImportError&&<p role="alert" className="red">{accountImportError}</p>}
+          </div>
+          <div className="preset-row account-list-toolbar">
+            <label className="checkbox-label"><input type="checkbox" checked={allMatchesMarked}
+              ref={node=>{if(node)node.indeterminate=someMatchesMarked&&!allMatchesMarked;}}
+              disabled={!filteredAccounts.length||connectionLocked} onChange={toggleMatchingAccounts}/>Chọn tất cả kết quả</label>
+            <button className="micro-button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>setMarkedAccounts(new Set())}>Bỏ chọn hồ sơ</button>
+            <span>{markedProfiles.length} hồ sơ đã chọn</span>
+            <button className="button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>void checkMarkedAccounts()}>Kiểm tra phiên đã chọn</button>
+            <button className="button" disabled={!nextLogin||connectionLocked} onClick={()=>{if(nextLogin)void connectAccount(false,nextLogin.id);}}>Mở hồ sơ cần đăng nhập</button>
+            {embeddedLogin&&<button className="button" disabled={!markedProfiles.length||connectionLocked}
+              onClick={()=>setModal('account-proxy-import')}>Nhập proxy TXT cho hồ sơ đã chọn</button>}
+          </div>
+          {accountCheckMessage&&<p role="status" className="small muted">{accountCheckMessage}</p>}
+          <div className="preset-row">
+            <label>Tìm tài khoản <input aria-label="Tìm tài khoản" value={accountQuery} onChange={event=>{setAccountQuery(event.target.value);setAccountPage(0);}}/></label>
+            <button className="micro-button" disabled={currentAccountPage===0} onClick={()=>setAccountPage(currentAccountPage-1)}>Trang tài khoản trước</button>
+            <span>{filteredAccounts.length} hồ sơ · {currentAccountPage+1}/{accountPages}</span>
+            <button className="micro-button" disabled={currentAccountPage+1>=accountPages} onClick={()=>setAccountPage(currentAccountPage+1)}>Trang tài khoản sau</button>
+          </div>
+          <div className="account-grid">
+            <div className="account-row account-row-labels" aria-hidden="true"><span/><span>Hồ sơ</span><span>Phiên Muse</span><span>Proxy</span><span>Thao tác</span></div>
+            {filteredAccounts.slice(currentAccountPage*40,(currentAccountPage+1)*40).map(account=><article className="account-item"
+              data-selected={markedAccounts.has(account.id)} key={account.id}>
+              <div className="account-row">
+                <input type="checkbox" aria-label={`Chọn hồ sơ Muse ${account.id}`} checked={markedAccounts.has(account.id)}
+                  disabled={connectionLocked} onChange={event=>markAccount(account.id,event.target.checked)}/>
+                <strong className="profile-label" title={account.label}>
+                  <span className="muted">#{String(account.id).padStart(2,'0')}</span> {account.label}
+                </strong>
+                <small className={hasVerifiedSession(account)?'mint':'muted'}>{accountStateName(account)}</small>
+                {proxyButton(account.id)}
+                <div className="account-row-actions">
+                  <button className="micro-button" aria-label={`Đăng nhập Muse ${account.id}`} disabled={connectionLocked}
+                    onClick={()=>void connectAccount(false,account.id)}>Đăng nhập</button>
+                  <button className="micro-button" aria-label={`Kiểm tra Muse ${account.id}`} disabled={connectionLocked}
+                    onClick={()=>void connectAccount(true,account.id)}>Kiểm tra</button>
+                </div>
+              </div>
+              <details className="account-row-details">
+                <summary aria-label={`Chi tiết Muse ${account.id}`}>Chi tiết</summary>
+                <div className="account-detail-grid">
+                  <small>{account.balance?`${account.balance.valueText} ${account.balance.unit}`:'Chưa đọc được số dư'}</small>
+                  <small className={account.persistence?.hasSession?'mint':'muted'}>{account.persistence?.hasSession?
+                    (account.persistence.savedAt?`Đã lưu · ${new Date(account.persistence.savedAt).toLocaleString('vi-VN')}`:'Đã lưu trên máy'):'Chưa có bản lưu phiên mã hóa'}</small>
+                  <label className="proxy-ip-field">IP proxy<input readOnly aria-label={`IP proxy ${account.id}`}
+                    value={account.proxy?.exitIP||(account.proxy?.ipState==='checking'?'Đang kiểm tra…':'Chưa kiểm tra')}/></label>
+                  <button className="micro-button" aria-label={`Kiểm tra IP proxy ${account.id}`} disabled={connectionLocked||!account.proxy?.enabled}
+                    onClick={()=>void checkProxyIP(account.id)}>Kiểm tra IP</button>
+                  {account.proxy?.ipCheckedAt&&<small>{new Date(account.proxy.ipCheckedAt).toLocaleString('vi-VN')}</small>}
+                  {account.proxy?.ipError&&<small className="red">{account.proxy.ipError}</small>}
+                  {account.persistenceMessage&&<small className="red">{account.persistenceMessage}</small>}
+                  {account.concurrencyWarning&&<small className="mint">{account.concurrencyWarning}</small>}
+                </div>
+              </details>
+            </article>)}
+          </div>
+        </>}
 
         <label className="field-label" htmlFor="global-modifier">Chỉ thị chất lượng toàn cục <span className="tag">GLOBAL PROMPT MODIFIER</span></label><textarea id="global-modifier" className="bulk-text" disabled={locked} maxLength={2000} value={editingSettings.modifier} onChange={e => changeSettings({ modifier: e.target.value })} placeholder="cinematic lighting, photorealistic, professional 35mm lens…"/><p className="small muted">Nối vào cuối mọi prompt tạo ảnh/video. Thay đổi chỉ thị sẽ xóa kết quả cũ để tránh dùng video không còn khớp kịch bản.</p>
       </div><footer className="modal-footer"><span className="small muted">{enabled}/{slotCount} cảnh đang bật · Tự lưu</span><button className="button primary" onClick={() => setModal(null)}><Check size={16}/>Hoàn tất</button></footer>

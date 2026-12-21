@@ -91,3 +91,18 @@ test('recovery overlaps other reads but waits for generation on the same account
     assert.deepEqual(await recovering,['existing clip','existing clip']);
   }finally{render.resolve();downloads.resolve();await pool.close();}
 });
+
+test('the batch session check uses saved sessions and skips an unsigned profile',async()=>{
+  const opened=[],closed=[];
+  const pool=new MuseAccounts({persistenceStatus:id=>({hasSession:id!==2}),createDriver:id=>{
+    const state={authenticated:false};
+    return {maxConcurrency:1,account:()=>state,connect:async(_id,options)=>{
+      opened.push([id,options.show]);state.authenticated=id===1;
+    },close:async()=>{closed.push(id);}};
+  }});
+  const signal=new AbortController().signal;
+  await assert.rejects(pool.checkSavedSessions([1,1],signal),/ACCOUNT_LIST_INVALID/);
+  assert.deepEqual(await pool.checkSavedSessions([1,2,3],signal),{checked:2,verified:1,skipped:1});
+  assert.deepEqual(opened,[[1,false],[3,false]]);
+  assert.deepEqual(closed,[1,3]);
+});

@@ -100,8 +100,37 @@ export class MuseAccounts {
   async close() { this.shutdown.abort();for(const rows of this.waiters.values())for(const row of [...rows])row.cancel();await Promise.allSettled([...this.drivers.values()].map(driver=>driver.close())); }
   async reopenLogin() { return this.driver(this.selectedId).reopenLogin(); }
   async openEmailLink(link) { return this.driver(this.selectedId).openEmailLink(link); }
+  async checkSavedSessions(ids, signal) {
+    if(!Array.isArray(ids)||!ids.length||ids.length>MAX_ACCOUNTS||new Set(ids).size!==ids.length)throw fail('ACCOUNT_LIST_INVALID','Chọn các hồ sơ Muse cần kiểm tra.',400);
+    for(const id of ids)this.validateId(id);
+    const saved=ids.filter(id=>this.drivers.get(id)?.account(1).authenticated||this.persistenceStatus?.(id)?.hasSession);
+    let next=0,checked=0,verified=0;
+    this.restoring=true;
+    try{
+      await Promise.all(Array.from({length:Math.min(3,saved.length)},async()=>{
+        while(next<saved.length&&!signal.aborted){
+          const id=saved[next++],driver=this.driver(id),wasActive=Boolean(driver.active);
+          try{
+            await this.connect(id,{show:false});
+            if(driver.account(1).authenticated)verified++;
+          }catch{
+            Object.assign(driver.account(1),{authenticated:false,sessionAuthenticated:false,composerReady:false,state:'check_failed'});
+          }finally{
+            if(!wasActive){
+              const account=driver.account(1),state=account.state;
+              await driver.close();
+              if(!account.authenticated)account.state=state;
+            }
+            checked++;
+          }
+        }
+      }));
+      signal.throwIfAborted();
+    }finally{this.restoring=false;}
+    return {checked,verified,skipped:ids.length-checked};
+  }
   validateLabels(labels) {
-    if (!Array.isArray(labels) || !labels.length || labels.length>MAX_ACCOUNTS || labels.some(label=>typeof label!=='string' || !label.trim() || label.length>120 || /[\r\n\t|;:\x00-\x1f]/.test(label))) throw fail('ACCOUNT_LIST_INVALID','Nhập 1–500 email hoặc tên quản lý, mỗi dòng một tên; không nhập mật khẩu, mã hoặc token.',400);
+    if (!Array.isArray(labels) || !labels.length || labels.length>MAX_ACCOUNTS || labels.some(label=>typeof label!=='string' || !label.trim() || label.length>120 || (label.includes('@')&&!/^(?:[^@\s,]+\s+)*[^@\s,]+@[a-z0-9.-]+$/i.test(label.trim())) || /[\r\n\t|;:\x00-\x1f]/.test(label))) throw fail('ACCOUNT_LIST_INVALID','Nhập 1–500 email hoặc tên quản lý, mỗi dòng một tên; không nhập mật khẩu, mã hoặc token.',400);
     const values=labels.map(label=>label.trim());
     if (new Set(values.map(value=>value.toLowerCase())).size!==values.length) throw fail('ACCOUNT_LIST_INVALID','Danh sách có tên hoặc email trùng nhau.',400);
     return values;
