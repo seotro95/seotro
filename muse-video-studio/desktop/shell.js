@@ -1,5 +1,13 @@
 const message = document.querySelector('#message');
 let selectedView = 'studio';
+let loginAccount = 1;
+let loginOrigin = '';
+function renderLoginOrigin(){
+  const location=document.querySelector('#login-origin');
+  location.hidden=selectedView==='studio';
+  location.textContent=`Muse ${String(loginAccount).padStart(2,'0')} · ${loginOrigin||'Đang mở trang'}`;
+  location.title=location.textContent;
+}
 let startupState = {phase:'loading',message:'Đang tải giao diện trên máy này.',code:'loading'};
 function renderStartup(){
   document.querySelector('#startup').hidden=selectedView!=='studio'||startupState.phase==='ready';
@@ -23,8 +31,18 @@ for (const name of ['studio', 'muse', 'email-link', 'reload-muse', 'login-diagno
   catch (error) { message.textContent = error.message; message.title = error.message; }
 };
 window.studioDesktop.onViewChanged(name => {
-  selectedView=name;renderStartup();
-  for (const key of ['studio', 'muse']) document.getElementById(key).setAttribute('aria-pressed', String(key === name));
+  selectedView=name;
+  document.body.dataset.view=name;
+  if(name==='studio')loginOrigin='';
+  renderStartup();
+  renderLoginOrigin();
+  document.getElementById('studio').setAttribute('aria-pressed',String(name==='studio'));
+  document.getElementById('muse').setAttribute('aria-pressed',String(name!=='studio'));
 });
 
-window.studioDesktop.onAccount(id=>{document.querySelector('nav span').textContent=`Đăng nhập đang chọn: Muse ${String(id).padStart(2,'0')}`});
+window.studioDesktop.onLoginOrigin(origin=>{loginOrigin=origin;renderLoginOrigin();});
+window.studioDesktop.onAccount(id=>{
+  loginAccount=id;
+  document.querySelector('nav span').textContent=`Hồ sơ Muse ${String(id).padStart(2,'0')}`;
+  renderLoginOrigin();
+});

@@ -24,7 +24,7 @@ export class EmbeddedMuseConnection {
   async close(){await this.browser?.close();this.browser=null}
 }
 export class EmbeddedMuseHost {
-  constructor({ window, userData, serviceURL, partition = remotePreferences.partition, connection }) {
+  constructor({ window, userData, serviceURL, partition = remotePreferences.partition, connection, onLoginLayout = () => {} }) {
     this.window = window;
     this.userData = userData;
     this.serviceURL = serviceURL;
@@ -33,6 +33,8 @@ export class EmbeddedMuseHost {
     this.login = null;
     this.browser = null;
     this.loginVisible = false;
+    this.loginPresentation = 'page';
+    this.onLoginLayout = onLoginLayout;
     this.connection=connection||new EmbeddedMuseConnection(userData);this.ownsConnection=!connection;
   }
   allowNavigation(url) {
@@ -79,29 +81,50 @@ export class EmbeddedMuseHost {
       return { page, view, viewport };
     } catch (error) { this.window.contentView.removeChildView(view); view.webContents.close(); throw error; }
   }
+  panelWidth(width) {
+    return this.loginVisible&&this.loginPresentation==='panel' ? Math.max(400,Math.min(640,Math.round(width*.42))) : 0;
+  }
   layout() {
-    if (this.window.isDestroyed()) return;
-    const [width, height] = this.window.getContentSize();
-    for (const view of this.views.values()) view.setBounds({ x: 0, y: 54, width, height: Math.max(1, height - 54) });
-    const viewport = { width, height: Math.max(1, height - 54) };
-    if (this.login && (this.login.viewport.width !== viewport.width || this.login.viewport.height !== viewport.height)) {
-      this.login.viewport = viewport;
-      void this.login.page.setViewportSize(viewport).catch(() => {});
+    if(this.window.isDestroyed())return;
+    const [width,height]=this.window.getContentSize();
+    const viewHeight=Math.max(1,height-54);
+    const panel=this.panelWidth(width);
+    for(const view of this.views.values()){
+      const docked=view===this.login?.view&&panel>0;
+      view.setBounds({x:docked?width-panel:0,y:54,width:docked?panel:width,height:viewHeight});
+    }
+    const viewport={width:panel||width,height:viewHeight};
+    if(this.login&&(this.login.viewport.width!==viewport.width||this.login.viewport.height!==viewport.height)){
+      this.login.viewport=viewport;
+      void this.login.page.setViewportSize(viewport).catch(()=>{});
     }
   }
-  showLogin() {
-    if (!this.login) return;
-    this.loginVisible = true;
+  publishLoginOrigin() {
+    if(!this.loginVisible||!this.login||this.window.isDestroyed()||this.login.view.webContents.isDestroyed())return;
+    let origin='';
+    try{const target=new URL(this.login.view.webContents.getURL());if(this.allowNavigation(target.href)&&target.origin!=='null')origin=target.origin;}catch{/* The login page is loading. */}
+    this.window.webContents.send('studio:login-origin',origin);
+  }
+  showLogin(presentation=this.loginPresentation) {
+    if(!this.login||this.window.isDestroyed())return;
+    this.loginPresentation=presentation==='panel'?'panel':'page';
+    this.loginVisible=true;
     this.window.contentView.addChildView(this.login.view);
     this.login.view.setVisible(true);
     this.layout();
+    this.onLoginLayout();
     this.login.view.webContents.focus();
-    this.window.webContents.send('studio:view-changed', 'muse');
+    this.window.webContents.send('studio:view-changed',this.loginPresentation==='panel'?'muse-panel':'muse');
+    this.publishLoginOrigin();
   }
   hideLogin() {
-    this.loginVisible = false;
+    const wasVisible=this.loginVisible;
+    this.loginVisible=false;
     this.login?.view.setVisible(false);
-    this.window.webContents.send('studio:view-changed', 'studio');
+    if(wasVisible&&!this.window.isDestroyed()){
+      this.onLoginLayout();
+      this.window.webContents.send('studio:view-changed','studio');
+    }
   }
   async removePage(page) {
     const view = this.views.get(page);
@@ -114,9 +137,12 @@ export class EmbeddedMuseHost {
   async openSession() {
     this.login = await this.createView();
     const login = this.login;
+    const publish=()=>{if(this.login===login)this.publishLoginOrigin();};
+    login.view.webContents.on('did-navigate',publish);
+    login.view.webContents.on('did-navigate-in-page',publish);
     return {
       context: login.page.context(), page: login.page,
-      showLogin: () => this.showLogin(),
+      showLogin: presentation => this.showLogin(presentation),
       isLoginVisible: () => this.loginVisible,
       readAttachment:(frame,media,signal)=>{
         const owner=this.views.get(frame.page?frame.page():frame);

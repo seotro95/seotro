@@ -158,19 +158,19 @@ export class MuseBrowser {
       await (active.close ? active.close() : active.context.close()).catch(() => {});
     }
   }
-  async open(id = 1, { show = false } = {}) {
+  async open(id = 1, { show = false, presentation } = {}) {
     this.account(id);
     if (this.active?.id === id && !this.active.page.isClosed()) return this.active.page;
-    if (!this.opening) this.opening = this.openSession(id, { show }).finally(() => { this.opening = null; });
+    if (!this.opening) this.opening = this.openSession(id, { show, presentation }).finally(() => { this.opening = null; });
     return this.opening;
   }
-  async openSession(id, { show = false } = {}) {
+  async openSession(id, { show = false, presentation } = {}) {
     await this.close({preserveBatch:true});
     if (this.sessionFactory) {
       const owned = await this.sessionFactory();
       this.active = { id, ...owned };
       this.account(id).state = 'login_open';
-      if (show) owned.showLogin?.();
+      if (show) owned.showLogin?.(presentation);
       try { await owned.page.goto(owned.initialURL||this.serviceURL, { waitUntil: 'domcontentloaded', timeout: 45000 }); }
       catch { throw fail('MUSE_CONNECTION_FAILED', 'Không tải được trang Muse. Kiểm tra Internet rồi bấm Tải lại Muse; phiên cũ vẫn được giữ.', 503); }
       await owned.restoreStorage?.();
@@ -203,9 +203,9 @@ export class MuseBrowser {
     catch { throw fail('MUSE_CONNECTION_FAILED', 'Không mở được muse.ai trong cửa sổ đăng nhập. Kiểm tra mạng, proxy hoặc trang đăng nhập trên cửa sổ Muse.', 503); }
     return page;
   }
-  async connect(id = 1, { show = true } = {}) {
-    const page = await this.open(id, { show });
-    if (show) { if (this.active.showLogin) this.active.showLogin(); else await page.bringToFront(); }
+  async connect(id = 1, { show = true, presentation = 'page' } = {}) {
+    const page = await this.open(id, { show, presentation });
+    if (show) { if (this.active.showLogin) this.active.showLogin(presentation); else await page.bringToFront(); }
     await this.refreshActive();
     // The login page may be a dashboard or a stale OAuth landing page. Its
     // editor is not a prerequisite: every render opens and checks its own page.
@@ -250,8 +250,23 @@ export class MuseBrowser {
     }
     return false;
   }
+  async markAwaitingCode(active) {
+    if(!await this.pendingCode(active.page))return false;
+    if(this.active===active){
+      this.verifiedSession=undefined;
+      Object.assign(this.account(active.id),{authenticated:false,sessionAuthenticated:false,composerReady:false,state:'awaiting_code',balance:null,
+        connectionMessage:'Đang chờ xác nhận mã trên trang Muse. Nhập mã mới nhất trực tiếp trong trang Muse.'});
+    }
+    return true;
+  }
   async refreshActive({background=false,includeDetails=true,reuseVerified=false}={}){
-    if(background&&this.active?.isLoginVisible?.())return;
+    const active=this.active;
+    if(background&&active?.isLoginVisible?.()){
+      // Detect the presence of the official input. Never read its contents or
+      // send an auth request during a visible sign-in or verification challenge.
+      if(!active.page.isClosed()&&new URL(active.page.url()).origin===new URL(this.serviceURL).origin)await this.markAwaitingCode(active);
+      return;
+    }
     const page=this.active?.page;
     if(this.refreshing&&this.refreshingPage===page)return this.refreshing;
     const recent=this.verifiedSession;
@@ -273,12 +288,7 @@ export class MuseBrowser {
     if (new URL(active.page.url()).origin !== new URL(this.serviceURL).origin) {
       Object.assign(account, { authenticated: false, sessionAuthenticated: false, composerReady: false, state: 'login_open', balance: null, connectionMessage: 'Hoàn tất đăng nhập để tab xác thực quay về Muse, rồi bấm Kiểm tra phiên.' }); return;
     }
-    if (await this.pendingCode(active.page)) {
-      if (this.active !== active) return;
-      Object.assign(account, { authenticated: false, sessionAuthenticated: false, composerReady: false, state: 'awaiting_code', balance: null,
-        connectionMessage: 'Đang chờ xác nhận mã trên trang Muse. Tool giữ nguyên phiên và tạm ngừng kiểm tra ngầm. Nhập mã mới nhất, xác nhận xong rồi quay về Studio.' });
-      return;
-    }
+    if(await this.markAwaitingCode(active))return;
     account.checkedAt = new Date().toISOString();
     // Only the owned browser uses its session. No cookie/token export or passwords.
     const probe = await this.inspectAuthentication(active.page);

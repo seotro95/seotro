@@ -61,6 +61,7 @@ async function start() {
   const fixture = process.env.MUSE_DESKTOP_TEST === '1' ? process.env.MUSE_FIXTURE_URL : null;
   if (fixture && (new URL(fixture).protocol !== 'http:' || new URL(fixture).hostname !== '127.0.0.1')) throw new Error('Fixture must use local HTTP.');
   const serviceURL = fixture || 'https://muse.ai/';
+  let updateViewLayout=()=>{};
   museConnection=new EmbeddedMuseConnection(userData);
   // Use the asynchronous OS encryptor: opening a system keyring must never
   // block all account tabs on Electron's main thread. Basic storage is confined
@@ -126,7 +127,7 @@ async function start() {
       museSession.webRequest.onErrorOccurred(details=>log.failed(details));
       museSession.setPermissionRequestHandler((_contents,_permission,callback)=>callback(false));
       const configured=proxies.apply(id,museSession);
-      const ownedHost=new EmbeddedMuseHost({window,userData,serviceURL,partition,connection:museConnection});hosts.set(id,ownedHost);if(!host)host=ownedHost;
+      const ownedHost=new EmbeddedMuseHost({window,userData,serviceURL,partition,connection:museConnection,onLoginLayout:()=>updateViewLayout()});hosts.set(id,ownedHost);if(!host)host=ownedHost;
       return new MuseBrowser({profileRoot:userData,accountProfile:id===1?userData:path.join(userData,`account-${id}`),serviceURL,
         onVerified:()=>saveSession(id),
         maxConcurrency:fixture&&id===1&&process.env.MUSE_TEST_PARALLEL==='1'?10:1,
@@ -252,8 +253,15 @@ async function start() {
     if(action==='rotate')return automation.rotate();
     throw new Error('Unknown automation control');
   });
-  const layout = () => { const [width, height] = window.getContentSize(); studio.setBounds({ x: 0, y: 54, width, height: Math.max(1, height - 54) }); for (const owned of hosts.values()) owned.layout(); };
-  window.on('resize', layout);
+  const layout=()=>{
+    if(window.isDestroyed())return;
+    const [width,height]=window.getContentSize();
+    const panel=host?.panelWidth(width)||0;
+    studio.setBounds({x:0,y:54,width:width-panel,height:Math.max(1,height-54)});
+    for(const owned of hosts.values())owned.layout();
+  };
+  updateViewLayout=layout;
+  window.on('resize',layout);
   layout();
   // Main-process requests avoid Chromium's six-connection HTTP/1 limit to localhost.
   // Remote Muse views do not receive this preload or access to these handlers.

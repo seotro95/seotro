@@ -143,7 +143,8 @@ async function api(req, res, pathname) {
       if (action === 'concurrency') return json(res, 200, await muse.setConcurrency(data.concurrency, abort.signal,accountId));
       if (action === 'composer') { const composer = await muse.checkComposer(abort.signal,accountId); return json(res, 200, { accounts: muse.snapshot(), composer }); }
       if (action === 'close') { if (muse.closeAccount) await muse.closeAccount(accountId); else if (muse.active?.id === accountId) await muse.close(); }
-      else await muse.connect(accountId, { show: action === 'connect' });
+      else await muse.connect(accountId, { show: action === 'connect',
+        ...(embeddedLogin&&action==='connect'&&data.presentation==='panel'?{presentation:'panel'}:{}) });
       return json(res, 200, { accounts: muse.snapshot() });
     }
     const recovering=pathname==='/api/media/recover';
