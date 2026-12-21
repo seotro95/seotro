@@ -21,13 +21,13 @@ async function until(fn){
   }
 }
 
-test('six image-to-video slots submit before any result in shared and independent chats',{timeout:240000},async()=>{
+test('six image-to-video slots create and recover in parallel, with distinct and synchronized character inputs',{timeout:240000},async()=>{
   const profile=await mkdtemp(path.join(os.tmpdir(),'muse-attachment-batch-'));
   const fixture=createMuseFixture({image,clip});
   Object.assign(fixture.state,{
     behavior:'video',newChat:false,uniqueVideos:true,persistComposerAttachment:true,richComposer:true,reflowComposerText:true,
     omitAttribution:true,labelReplies:true,separateCaptions:true,labelOnly:true,
-    labelBeforeMedia:true,backgroundGeneration:true,omitBackgroundAcknowledgement:true
+    labelBeforeMedia:true,backgroundGeneration:true,omitBackgroundAcknowledgement:true,lazyVideo:true
   });
   await new Promise(resolve=>fixture.server.listen(0,'127.0.0.1',resolve));
   const service=`http://127.0.0.1:${fixture.server.address().port}/`;
@@ -132,7 +132,7 @@ test('six image-to-video slots submit before any result in shared and independen
     assert.equal(fixture.state.submitted.length,12);
     await composer.fill('');
     await studio.evaluate(()=>localStorage.setItem('muse-workstation-v1',JSON.stringify({
-      version:1,settings:{slotCount:6,requestedConcurrency:6,accountMode:'single',accountPlanMode:'expanded',videoInput:'image'},
+      version:1,settings:{slotCount:6,requestedConcurrency:1,accountMode:'single',accountPlanMode:'expanded',videoInput:'image'},
       scenes:Array.from({length:6},(_,index)=>({prompt:`Overlapping scene ${index+1}.\n\n“She dances.” Cáfé và 🌄.`,enabled:true}))
     })));
     await studio.reload();
@@ -166,6 +166,30 @@ test('six image-to-video slots submit before any result in shared and independen
       assert.equal(clipId,request?.id);
     }
     assert.equal(fixture.state.submitted.length,18);
+
+    await prepare(1);
+    const recoveryBatch=crypto.randomUUID();
+    const sourcePrompts=await Promise.all(scenes.map((scene,index)=>scene.getByLabel(`Kịch bản cảnh ${index+1}`,{exact:true}).inputValue()));
+    const reads=new Set();
+    let releaseTransfers;
+    const holdTransfers=new Promise(resolve=>releaseTransfers=resolve);
+    fixture.state.beforeVideoAsset=async url=>{
+      reads.add(url);
+      await holdTransfers;
+    };
+    const recovery=Promise.all(sourcePrompts.map((prompt,index)=>send('/api/media/recover',{
+      accountId:1,sceneId:index+1,batchId:recoveryBatch,prompt,output:'video',
+      model:'Omni 1.1 Flash',duration:4,aspectRatio:'16:9',resolution:'360p'
+    })));
+    recovery.catch(()=>{});
+    try{await until(()=>reads.size===6);}
+    finally{fixture.state.beforeVideoAsset=undefined;releaseTransfers();}
+    for(const [index,result] of (await recovery).entries()){
+      assert.equal(result.ok,true,JSON.stringify(result.body.error));
+      const bytes=Buffer.from(result.body.base64,'base64');
+      assert.equal(bytes.readUInt32BE(bytes.length-4),shared[index].id);
+    }
+    assert.equal(fixture.state.submitted.length,18,'Recovery sends zero prompts');
 
     // Move from a shared workspace to a provider that exposes independent
     // conversations. The next render must upgrade rather than retain the
@@ -212,6 +236,21 @@ test('six image-to-video slots submit before any result in shared and independen
       assert.equal(await scene.getByLabel(`Kịch bản cảnh ${index+2}`,{exact:true}).inputValue(),`Quota scene ${index+2}.`);
     }
     assert.equal(fixture.state.submitted.length,25);
+    Object.assign(fixture.state,{behavior:'video',backgroundGeneration:true,hold:true});
+    await login.reload();
+    await studio.getByLabel('Ô đang chỉnh',{exact:true}).selectOption('1');
+    await studio.getByRole('button',{name:'Đồng bộ prompt và ảnh: TẮT',exact:true}).click();
+    for(const [index,scene] of scenes.entries()){
+      assert.equal(await scene.getByLabel(`Kịch bản cảnh ${index+1}`,{exact:true}).inputValue(),'Quota scene 1.');
+      await scene.getByText('unique-frame-1.png',{exact:true}).waitFor();
+    }
+    const previousMessages=fixture.state.chatMessages.length;
+    await studio.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
+    await until(()=>fixture.state.pending.size===6);
+    assert.equal(fixture.state.chatMessages.length,previousMessages+1,'Six synchronized slots share one submitted message');
+    assert.ok(fixture.state.submitted.slice(25).every(request=>request.attachmentTag===31&&request.attached===1));
+    fixture.releaseAll();
+    for(const scene of scenes)await scene.locator('.video-preview video').waitFor();
   }finally{
     fixture.releaseAll();
     await desktop?.close();

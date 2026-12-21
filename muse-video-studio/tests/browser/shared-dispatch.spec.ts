@@ -7,6 +7,7 @@ const video=(await readFile(new URL('../../public/demo.mp4',import.meta.url))).t
 test('all six references enter the shared composer wave before the UI sees any progress',async({page})=>{
   const account={id:1,label:'Muse 01',authenticated:true,sessionAuthenticated:true,state:'ready',
     executionConcurrency:6,parallelStrategy:'shared-conversation'};
+  const preparation:number[]=[];
   const requests:{sceneId:number;batchId:string;waitBudgetMs:number;submissionGroup:{id:string;size:number}}[]=[];
   let finish!:()=>void;
   const holdResults=new Promise<void>(resolve=>finish=resolve);
@@ -17,9 +18,10 @@ test('all six references enter the shared composer wave before the UI sees any p
   await page.route('**/api/status',route=>route.fulfill({json:{
     museConfigured:true,transport:'browser',multiAccount:true,executionConcurrency:6,accounts:[account]
   }}));
-  await page.route('**/api/account/prepare',route=>route.fulfill({json:{
-    executionConcurrency:6,parallelStrategy:'shared-conversation',accounts:[account]
-  }}));
+  await page.route('**/api/account/prepare',route=>{
+    preparation.push(route.request().postDataJSON().concurrency);
+    return route.fulfill({json:{executionConcurrency:6,parallelStrategy:'shared-conversation',accounts:[account]}});
+  });
   await page.route('**/api/video',async route=>{
     requests.push(route.request().postDataJSON());
     await holdResults;
@@ -33,8 +35,9 @@ test('all six references enter the shared composer wave before the UI sees any p
       await page.getByTestId(`scene-${scene}`).getByRole('button',{name:'+ Chọn ảnh nhân vật',exact:true}).click();
       await (await chooser).setFiles({name:`frame-${scene}.png`,mimeType:'image/png',buffer:Buffer.concat([png,Buffer.from([scene])])});
     }
-    await page.getByRole('button',{name:'TẠO SONG SONG 6 Ô',exact:true}).click();
+    await page.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
     await expect.poll(()=>requests.map(request=>request.sceneId).sort((a,b)=>a-b)).toEqual([1,2,3,4,5,6]);
+    expect(preparation).toEqual([6]);
     expect(new Set(requests.map(request=>request.submissionGroup.id)).size).toBe(1);
     expect(requests.every(request=>request.submissionGroup.size===6&&request.waitBudgetMs>247000)).toBe(true);
     await expect(page.locator('.status-badge.running')).toHaveCount(6);

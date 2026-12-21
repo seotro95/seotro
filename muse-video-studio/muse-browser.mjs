@@ -920,9 +920,9 @@ export class MuseBrowser {
   async recoverMedia(data,signal){
     this.requireSingleAccount(data.accountId);signal.throwIfAborted();
     const key=randomUUID(),progress={batchId:data.batchId||null,sceneId:data.sceneId,output:data.output,phase:'recovering',submitted:false,active:true,startedAt:Date.now()};
-    this.workerStages.set(key,progress);let release;
+    this.workerStages.set(key,progress);
     try{
-      release=await this.acquireComposer(signal);await this.open(data.accountId);await this.refreshActive({includeDetails:false});signal.throwIfAborted();
+      await this.open(data.accountId);await this.refreshActive({includeDetails:false});signal.throwIfAborted();
       if(!this.account(data.accountId).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Đăng nhập đúng tài khoản Muse trước khi nhận lại tệp.',401);
       let saved,frame;
       for(const candidate of await this.composerFrames(this.active.page)){
@@ -936,13 +936,21 @@ export class MuseBrowser {
       do{
         signal.throwIfAborted();
         const options={marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:!saved.single};
-        state=await frame.evaluate(inspectBatchDOM,{...options,turnOnly:saved.single,revealTurn:saved.single&&!revealed,revealToken:revealed?undefined:saved.fileToken});
-        revealed=true;
+        state=await frame.evaluate(inspectBatchDOM,{...options,turnOnly:saved.single});
         if(!saved.single&&!state.matches[saved.fileToken]){
           const withinTurn=await frame.evaluate(inspectBatchDOM,{...options,turnOnly:true});
           if(withinTurn.matches[saved.fileToken])state=withinTurn;
         }
-        const media=saved.single?state.singleMedia:state.matches[saved.fileToken];
+        let media=saved.single?state.singleMedia:state.matches[saved.fileToken];
+        // Scan and transfer direct files concurrently. Only moving the shared
+        // view to reveal a lazy card or using its native viewer needs the lock.
+        if(!media&&!revealed){
+          revealed=true;
+          state=await this.nativeQueueFor(frame).run(()=>frame.evaluate(inspectBatchDOM,{
+            ...options,turnOnly:saved.single,revealTurn:saved.single,revealToken:saved.fileToken
+          }),signal);
+          media=saved.single?state.singleMedia:state.matches[saved.fileToken];
+        }
         progress.observation={checkedAt:new Date().toISOString(),messageAcknowledged:state.anchored,assistantReplies:state.replyCount,visibleVideos:data.output==='video'?state.media.length:0,visibleImages:data.output==='image'?state.media.length:0,matchedMedia:Boolean(media),matchedCount:saved.single?Number(Boolean(media)):Object.keys(state.matches).length,unmatchedCount:saved.single?state.media.length-Number(Boolean(media)):state.unclaimed,captionLinked:state.captionLinked,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:saved.single?'saved-turn':'saved-batch',reply:replyPreview(state.text),batchSize:saved.single?1:saved.rows.length,messagesSent:0,recoveryOnly:true,waitLimitSeconds:250};
         if(!media){const problem=replyProblem(state.rowTexts[saved.fileToken]);if(problem)throw fail(problem,replyPreview(state.rowTexts[saved.fileToken]),422);}
         if(media){
@@ -967,7 +975,7 @@ export class MuseBrowser {
       if(state?.deliveryConfirmed||(saved.single&&data.output==='video'&&videoReady(state?.text)))throw fail('MUSE_VIDEO_NOT_ATTACHED',`Muse báo đã giao video. Chưa thấy tệp khớp với ô ${data.sceneId}. Không gửi lại prompt.`,409);
       throw fail('MUSE_RECOVER_NO_MATCH',`Lượt đã tạo có ${state?.media.length||0} nguồn media, chưa đối chiếu được tệp cho ô ${data.sceneId}. Chưa gửi prompt hoặc tạo thêm tệp.`,409);
     }catch(error){progress.phase=signal.aborted?'cancelled':'error';throw error}
-    finally{progress.active=false;release?.();}
+    finally{progress.active=false;}
   }
   async sendOneTurn({ page, prompt, image, output, sceneId, signal, onSubmit, beforeSubmit, beforeCompose, onVideoQuota, onStage = () => {},onObservation=()=>{},sharedConversation=false,trackAtStart=false }) {
     let releaseComposer=sharedConversation?await this.acquireComposer(signal):null;

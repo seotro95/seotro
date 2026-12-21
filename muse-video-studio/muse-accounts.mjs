@@ -113,11 +113,13 @@ export class MuseAccounts {
     await writeFile(file+'.tmp',JSON.stringify(values),{mode:0o600}); await rename(file+'.tmp',file);
     this.labels=values; return this.snapshot();
   }
+  capacity(id,data){
+    return data.recovering?MAX_ACCOUNT_LANES:Math.min(MAX_ACCOUNT_LANES,this.driver(id).maxConcurrency||1);
+  }
   acquire(id,data,signal){
     signal.throwIfAborted();
     const release=()=>{const current=this.usage.get(id);if(current?.count>1)current.count--;else this.usage.delete(id);this.pump(id)};
-    const capacity=()=>this.usage.get(id)?.exclusive?0:Math.min(MAX_ACCOUNT_LANES,this.driver(id).maxConcurrency||1);
-    if(!(this.waiters.get(id)?.length)&&(!data.exclusive||!this.usage.has(id))&&(this.usage.get(id)?.count||0)<capacity()){this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(data.exclusive)});return release;}
+    if(!(this.waiters.get(id)?.length)&&!this.usage.get(id)?.exclusive&&(!data.exclusive||!this.usage.has(id))&&(this.usage.get(id)?.count||0)<this.capacity(id,data)){this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(data.exclusive)});return release;}
     if((this.waiters.get(id)?.length||0)>=MAX_SLOTS)throw fail('MUSE_CONCURRENCY_LIMIT','Hàng chờ tài khoản đã có 500 ô.',429);
     return new Promise((resolve,reject)=>{
       const rows=this.waiters.get(id)||[];this.waiters.set(id,rows);
@@ -127,14 +129,14 @@ export class MuseAccounts {
     });
   }
   pump(id){
-    const rows=this.waiters.get(id);const capacity=Math.min(MAX_ACCOUNT_LANES,this.driver(id).maxConcurrency||1);
-    while(rows?.length&&!this.usage.get(id)?.exclusive&&(this.usage.get(id)?.count||0)<capacity){if(rows[0].data.exclusive&&this.usage.has(id))break;const row=rows.shift();this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(row.data.exclusive)});row.start();if(row.data.exclusive)break;}
+    const rows=this.waiters.get(id);
+    while(rows?.length&&!this.usage.get(id)?.exclusive&&(this.usage.get(id)?.count||0)<this.capacity(id,rows[0].data)){if(rows[0].data.exclusive&&this.usage.has(id))break;const row=rows.shift();this.usage.set(id,{count:(this.usage.get(id)?.count||0)+1,exclusive:Boolean(row.data.exclusive)});row.start();if(row.data.exclusive)break;}
     if(!rows?.length)this.waiters.delete(id);
   }
   async runSlot(driver,method,data,signal){
     this.runningSlots.set(driver,[data.accountId,driver]);
     try{
-      await this.driver(data.accountId).releaseSlotPage?.();
+      if(method!=='recoverMedia')await this.driver(data.accountId).releaseSlotPage?.();
       return await driver[method]({...data,accountId:1,singleLane:true,submissionGroup:undefined},signal);
     }finally{
       this.runningSlots.delete(driver);
@@ -184,7 +186,7 @@ export class MuseAccounts {
   generateText(data,signal) { return this.generate('generateText',data,signal); }
   async recoverMedia(data,signal){
     signal=AbortSignal.any([signal,this.shutdown.signal]);signal.throwIfAborted();this.validateId(data.accountId);
-    const release=await this.acquire(data.accountId,{...data,exclusive:true},signal);
+    const release=await this.acquire(data.accountId,{...data,recovering:true},signal);
     try{
       const slot=this.slotDriver?.(data.accountId,data.sceneId);
       if(slot)return await this.runSlot(slot,'recoverMedia',data,signal);

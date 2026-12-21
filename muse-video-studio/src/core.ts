@@ -7,7 +7,7 @@ export type Mode = 'muse' | 'demo';
 export type Output = 'video' | 'image';
 export type Status = 'ready' | 'queued' | 'running' | 'done' | 'error' | 'cancelled';
 export type Reference = { id: string; name: string; url: string; base64?: string; mimeType?: string };
-export type Settings = { accountPlanMode?:'standard'|'expanded'; standardAccountIds?:number[]; expandedPlan?:{accountIds:number[];lanes:number;overrides?:Record<string,number>}; accountLaneOverrides?: Record<string,number>; selectedAccountIds?: number[]; slotCount: number; singleAccountId?: number; multipleSlotIds?: number[]; requestedConcurrency?: number; syncOperations: boolean; accountMode: 'single' | 'multiple'; model: Model; aspectRatio: '16:9' | '9:16'; duration: number; resolution: Resolution; imageResolution: '2k' | '4k'; output: Output; videoInput: 'text' | 'image'; autoSync: boolean; r2v: boolean; modifier: string; mode: Mode };
+export type Settings = { accountPlanMode?:'standard'|'expanded'; standardAccountIds?:number[]; expandedPlan?:{accountIds:number[];lanes:number;overrides?:Record<string,number>}; accountLaneOverrides?: Record<string,number>; selectedAccountIds?: number[]; slotCount: number; singleAccountId?: number; multipleSlotIds?: number[]; requestedConcurrency?: number; syncOperations: boolean; syncCharacter?: boolean; accountMode: 'single' | 'multiple'; model: Model; aspectRatio: '16:9' | '9:16'; duration: number; resolution: Resolution; imageResolution: '2k' | '4k'; output: Output; videoInput: 'text' | 'image'; autoSync: boolean; r2v: boolean; modifier: string; mode: Mode };
 export const RENDER_KEYS = ['model','aspectRatio','duration','resolution','imageResolution','videoInput','r2v','modifier'] as const;
 export type SceneSettings = Pick<Settings,typeof RENDER_KEYS[number]>;
 export function renderingSettings(settings:Settings):SceneSettings{return Object.fromEntries(RENDER_KEYS.map(key=>[key,settings[key]])) as SceneSettings}
@@ -118,7 +118,7 @@ export function restoreWorkspace(raw: string | null): { scenes: Scene[]; setting
     }));
     const s = data.settings ?? {};
     fallback.settings = normalizeSettings({ ...DEFAULT_SETTINGS,
-      slotCount: isSlotCount(s.slotCount)?s.slotCount:data.scenes.length, requestedConcurrency:isLaneCount(s.requestedConcurrency)?s.requestedConcurrency:(isSlotCount(s.requestedConcurrency)?MAX_ACCOUNT_LANES:DEFAULT_SETTINGS.requestedConcurrency),syncOperations:s.syncOperations!==false,
+      slotCount: isSlotCount(s.slotCount)?s.slotCount:data.scenes.length, requestedConcurrency:isLaneCount(s.requestedConcurrency)?s.requestedConcurrency:(isSlotCount(s.requestedConcurrency)?MAX_ACCOUNT_LANES:DEFAULT_SETTINGS.requestedConcurrency),syncOperations:s.syncOperations!==false,syncCharacter:s.syncCharacter===true,
       singleAccountId:validAccountId(s.singleAccountId) ?? 1,
       multipleSlotIds:normalizeSlotIds(s.multipleSlotIds), selectedAccountIds:normalizeAccountIds(s.selectedAccountIds), accountLaneOverrides:normalizeLaneOverrides(s.accountLaneOverrides),
       accountMode: s.accountMode === 'multiple' ? 'multiple' : 'single',

@@ -49,3 +49,35 @@ test('optional proxy form is scoped to one account and does not echo saved crede
  await expect(page.getByLabel('Địa chỉ proxy',{exact:true})).toHaveValue('http://127.0.0.1:8123');await expect(page.getByLabel('Tên đăng nhập proxy',{exact:true})).toHaveCount(0);await page.getByRole('button',{name:'Lưu proxy',exact:true}).click();await expect.poll(()=>calls.length).toBe(1);expect(calls[0]).toEqual({accountId:2,proxy:{enabled:true,server:'http://127.0.0.1:8123'}});
  await page.getByRole('button',{name:'Proxy Muse 3',exact:true}).click();await page.getByLabel('Bật proxy',{exact:true}).check();await page.getByLabel('Địa chỉ proxy',{exact:true}).fill('http://proxy.example.invalid:9000');await page.getByLabel('Thay tài khoản proxy',{exact:true}).check();await page.getByLabel('Tên đăng nhập proxy',{exact:true}).fill('proxy-user');await page.getByLabel('Mật khẩu proxy',{exact:true}).fill('fixture-password');await page.getByRole('button',{name:'Lưu proxy',exact:true}).click();await expect.poll(()=>calls.length).toBe(2);expect(calls[1].accountId).toBe(3);expect(calls[1].proxy.password).toBe('fixture-password');expect(await page.evaluate(()=>localStorage.getItem('muse-workstation-v1'))).not.toContain('fixture-password');
 });
+
+test('character sync copies and updates prompt and photo only on selected cards',async({page})=>{
+  await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'adapter',accounts:[]}}));
+  await page.goto('/');
+  await page.getByLabel('Số ô',{exact:true}).selectOption('3');
+  await page.getByLabel('Chọn đồng bộ cảnh 2',{exact:true}).uncheck();
+  await page.getByLabel('Ô đang chỉnh',{exact:true}).selectOption('1');
+  await page.getByLabel('Kịch bản cảnh 1',{exact:true}).fill('Portrait of the actor, in studio light.');
+  await page.getByLabel('Kịch bản cảnh 2',{exact:true}).fill('A separate scene.');
+  await page.getByLabel('Tên tệp cảnh 3',{exact:true}).fill('scene-three');
+  const choose=async(id:number,name:string)=>{
+    const event=page.waitForEvent('filechooser');
+    await page.getByTestId(`scene-${id}`).getByRole('button',{name:/Chọn ảnh nhân vật|Đổi ảnh cảnh/}).click();
+    await (await event).setFiles({name,mimeType:'image/png',buffer:image});
+  };
+  await choose(1,'actor.png');
+  await page.getByRole('button',{name:'Đồng bộ prompt và ảnh: TẮT',exact:true}).click();
+  await expect(page.getByLabel('Kịch bản cảnh 3',{exact:true})).toHaveValue('Portrait of the actor, in studio light.');
+  await expect(page.getByTestId('scene-3').getByText('actor.png',{exact:true})).toBeVisible();
+  await expect(page.getByLabel('Kịch bản cảnh 2',{exact:true})).toHaveValue('A separate scene.');
+  await expect(page.getByTestId('scene-2').locator('.scene-image')).toHaveCount(0);
+  await expect(page.getByLabel('Tên tệp cảnh 3',{exact:true})).toHaveValue('scene-three');
+  await choose(3,'new-actor.png');
+  await expect(page.getByTestId('scene-1').getByText('new-actor.png',{exact:true})).toBeVisible();
+  await page.getByLabel('Kịch bản cảnh 3',{exact:true}).fill('Actor close-up.');
+  await expect(page.getByLabel('Kịch bản cảnh 1',{exact:true})).toHaveValue('Actor close-up.');
+  await page.reload();
+  await expect(page.getByRole('button',{name:'Đồng bộ prompt và ảnh: BẬT',exact:true})).toHaveAttribute('aria-pressed','true');
+  await page.getByRole('button',{name:'Đồng bộ prompt và ảnh: BẬT',exact:true}).click();
+  await page.getByLabel('Kịch bản cảnh 3',{exact:true}).fill('Only scene three.');
+  await expect(page.getByLabel('Kịch bản cảnh 1',{exact:true})).toHaveValue('Actor close-up.');
+});

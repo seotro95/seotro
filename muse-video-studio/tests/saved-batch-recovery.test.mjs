@@ -28,7 +28,24 @@ test('five native cards with thirteen replies and delayed interleaved captions c
     notice.textContent="I can't confirm the requested Omni 1.1 Flash model, as the video tool doesn't expose model selection. I verified the delivered file has video only.";
     heading.parentNode.appendChild(notice);
   });
-  const recovered=await Promise.all(requests.map(data=>pool.recoverMedia({...data,output:'video'},control.signal)));
+  // Video generation is restricted to one slot here. Recovery only reads the
+  // existing chat and all five transfer attempts must start independently.
+  driver.maxConcurrency=1;
+  const download=driver.downloadMedia.bind(driver);
+  const pendingTransfers=new Set();
+  let openTransfers;
+  const holdTransfers=new Promise(resolve=>openTransfers=resolve);
+  driver.downloadMedia=async(frame,media,output,signal)=>{
+    pendingTransfers.add(media.key);
+    await holdTransfers;
+    return download(frame,media,output,signal);
+  };
+  const recovery=Promise.all(requests.map(data=>pool.recoverMedia({...data,output:'video'},control.signal)));
+  recovery.catch(()=>{});
+  try{await until(()=>pendingTransfers.size===5);}
+  finally{openTransfers();}
+  const recovered=await recovery;
+  driver.downloadMedia=download;
   for(let i=0;i<5;i++)assert.equal(recovered[i].base64,results[i].base64,'Exact original file must return to its original scene');
   assert.equal(fixture.state.chatMessages.length,before.messages);assert.equal(fixture.state.submitted.length,before.submitted);assert.equal(driver.active.page.context().pages().length,before.pages);assert.equal(await editor.inputValue(),'Keep this unrelated unsent draft');assert.equal(pool.usage.size,0);
   const observations=driver.progress().filter(x=>x.observation?.recoveryOnly).map(x=>x.observation);assert.equal(observations.length,5);assert.ok(observations.every(x=>x.assistantReplies===13&&x.matchedCount===5&&x.captionLinked===5&&x.replyLayout.some(item=>item.progress)));
