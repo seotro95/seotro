@@ -1,7 +1,7 @@
-import{test}from'node:test';import{createHash}from'node:crypto';import assert from'node:assert/strict';import{createRequire}from'node:module';import{readFile,mkdtemp,rm,mkdir,readdir}from'node:fs/promises';import{fileURLToPath}from'node:url';import path from'node:path';import os from'node:os';import{_electron}from'playwright-core';import{createMuseFixture}from'./fixtures/muse.mjs';
+import{test}from'node:test';import{setTimeout as delay}from'node:timers/promises';import assert from'node:assert/strict';import{createRequire}from'node:module';import{readFile,mkdtemp,rm}from'node:fs/promises';import{fileURLToPath}from'node:url';import path from'node:path';import os from'node:os';import{_electron}from'playwright-core';import{createMuseFixture}from'./fixtures/muse.mjs';
 const require=createRequire(import.meta.url),root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));const image=await readFile(path.join(root,'public/demo-image.png')),clip=await readFile(path.join(root,'public/demo.mp4'));
 async function until(fn){const end=Date.now()+30000;while(!await fn()){if(Date.now()>end)throw Error('Media recovery state timed out');await new Promise(r=>setTimeout(r,30))}}
-test('poster-only video bubbles open one viewer at a time, return five exact files and recover without generating',{timeout:90000},async()=>{
+test('packaged Studio routes batched posters and a delayed single video to the correct slot, including recovery',{timeout:120000},async()=>{
  const profile=await mkdtemp(path.join(os.tmpdir(),'muse-media-recovery-'));const fixture=createMuseFixture({image,clip});Object.assign(fixture.state,{behavior:'video',newChat:false,uniqueVideos:true,omitAttribution:true,labelReplies:true,separateCaptions:true,labelBeforeMedia:true,labelOnly:true});await new Promise(r=>fixture.server.listen(0,'127.0.0.1',r));const service=`http://127.0.0.1:${fixture.server.address().port}/`;let desktop;
  try{const portable=process.env.MUSE_PORTABLE_EXECUTABLE;desktop=await _electron.launch({executablePath:portable||require('electron'),args:[...(process.env.MUSE_ELECTRON_HEADLESS==='1'?['--ozone-platform=headless','--disable-gpu']:[]),...(process.env.MUSE_ELECTRON_TEST_NO_SANDBOX==='1'?['--no-sandbox']:[]),...(portable?[]:[path.join(root,'desktop/main.mjs')])],env:{...process.env,MUSE_DESKTOP_TEST:'1',MUSE_FIXTURE_URL:service,MUSE_DESKTOP_DATA:profile,MUSE_TRANSPORT:'browser',PORT:'0'},timeout:30000});await desktop.firstWindow();let studio,shell,login;await until(()=>{studio=desktop.context().pages().find(page=>page.url().startsWith('http://127.0.0.1:')&&!page.url().startsWith(service));shell=desktop.context().pages().find(page=>page.url().endsWith('/desktop/shell.html'));return studio&&shell});
   await studio.getByRole('button',{name:'Đăng nhập Muse trong tool',exact:true}).click();await until(()=>{login=desktop.context().pages().find(page=>page.url()===service);return login});await login.getByRole('button',{name:'Fixture login',exact:true}).click();const checked=studio.waitForResponse(r=>r.url().endsWith('/api/account/check'));await shell.getByRole('button',{name:'← Về Studio',exact:true}).click();assert.equal((await(await checked).json()).accounts[0].authenticated,true);
@@ -18,14 +18,23 @@ test('poster-only video bubbles open one viewer at a time, return five exact fil
     new MutationObserver(()=>{
       for(const player of document.querySelectorAll('[data-message-item] video[src*="/generated-"]')){
         const reply=player.closest('[data-message-item]');
-        const header=reply.previousElementSibling;
         const src=player.src;
-        const code=header.innerText.match(/CLIP_\d{3}_\w+/)?.[0];
-        if(!code)continue;
-        const id=Number(code.slice(5,8));
-        header.textContent='';
-        if(!document.querySelector('[data-card]'))header.append('All 5 clips are done at the supported settings: 10s, 16:9, 1280x720, 24 fps.');
-        const title=document.createElement('p');title.textContent=code;header.append(title);tools(header);
+        const header=reply.previousElementSibling;
+        const code=header?.innerText.match(/CLIP_\d{3}_\w+/)?.[0];
+        let id;
+        if(code){
+          id=Number(code.slice(5,8));
+          header.textContent='';
+          if(!document.querySelector('[data-card]'))header.append('All 5 clips are done at the supported settings: 10s, 16:9, 1280x720, 24 fps.');
+          const title=document.createElement('p');title.textContent=code;header.append(title);tools(header);
+        }else{
+          id=Number(src.match(/generated-(\d+)\.mp4/)?.[1]);
+          const caption=document.createElement('div');
+          caption.setAttribute('data-message-item','');
+          caption.dataset.messageRole='assistant';
+          caption.textContent="Your video is ready — 10 seconds in 16:9 at 1280×720. The tool didn't offer the requested model.";
+          reply.before(caption);
+        }
         const card=document.createElement('button');card.dataset.card=String(id);
         card.style.cssText='width:280px;height:157px;cursor:pointer;background-image:linear-gradient(red,blue)';
         if(id!==2)card.textContent='0:10';else card.setAttribute('aria-label','View generated video');
@@ -84,5 +93,62 @@ test('poster-only video bubbles open one viewer at a time, return five exact fil
   await queue.getByRole('button',{name:'Hiện hàng chờ'}).click();
   assert.equal(await file.isVisible(),true);
   assert.equal(await file.isChecked(),selected);
+
+  const serialPrepared=await studio.evaluate(()=>fetch('/api/account/prepare',{
+    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({accountId:1,concurrency:1})
+  }).then(response=>response.json()));
+  assert.equal(serialPrepared.executionConcurrency,1);
+  const single={accountId:1,accountMode:'single',sceneId:7,batchId:crypto.randomUUID(),prompt:'A DJ mixing music under violet lighting.',model:'Omni 1.1 Flash',resolution:'1080p',duration:10,aspectRatio:'16:9',characterLock:false};
+  const recoverSingle=(overrides={})=>studio.evaluate(data=>window.museTransport.request(
+    crypto.randomUUID(),'/api/media/recover',{...data,output:'video'}
+  ),{...single,...overrides});
+  fixture.state.hold=true;
+  const generation=studio.evaluate(data=>window.museTransport.request(crypto.randomUUID(),'/api/video',data),single);
+  // Attach rejection handling while driving the Muse side of the request.
+  void generation.catch(()=>{});
+  await until(()=>fixture.state.pending.has(6));
+  assert.match(fixture.state.submitted[5].prompt,/Scene slot: 7/);
+  await login.evaluate(()=>{
+    const ack=document.createElement('div');
+    ack.setAttribute('data-message-item','');
+    ack.dataset.messageRole='assistant';
+    ack.textContent="Started generating your 10-second, 16:9 video. I'll share it here as soon as it's ready.";
+    document.querySelector('#history').append(ack);
+    document.querySelector('[data-testid="hatch-composer-stop-button"]').style.display='none';
+  });
+  await delay(21500);
+  fixture.releaseAll();
+  const singleResult=await generation;
+  assert.ok(singleResult.ok,singleResult.body.error);
+  assert.equal(singleResult.body.mimeType,'video/mp4');
+  const bytes=Buffer.from(singleResult.body.base64,'base64');
+  assert.equal(bytes.readUInt32BE(bytes.length-4),6);
+  assert.match((await recoverSingle({sceneId:8})).body.error,/MUSE_RECOVER_HISTORY_MISSING/);
+  assert.equal((await recoverSingle()).body.base64,singleResult.body.base64);
+
+  // Recover a pre-upgrade turn that had no slot tag, with unrelated media
+  // before and after it. No new prompt or download from another turn.
+  await login.evaluate(()=>{
+    const user=[...document.querySelectorAll('[data-message-role="user"]')].at(-1);
+    user.textContent=user.textContent.replace('; Scene slot: 7','');
+    const laterUser=document.createElement('div');
+    laterUser.setAttribute('data-message-item','');
+    laterUser.dataset.messageRole='user';
+    laterUser.textContent='A later, unrelated request';
+    const laterReply=document.createElement('div');
+    laterReply.setAttribute('data-message-item','');
+    laterReply.dataset.messageRole='assistant';
+    const unrelated=document.createElement('video');
+    unrelated.src='/old.mp4';
+    laterReply.append(unrelated);
+    document.querySelector('#history').append(laterUser,laterReply);
+  });
+  const legacyResult=await recoverSingle();
+  assert.ok(legacyResult.ok,legacyResult.body.error);
+  assert.equal(legacyResult.body.base64,singleResult.body.base64);
+  assert.match((await recoverSingle({prompt:single.prompt+' Different ending.'})).body.error,/MUSE_RECOVER_HISTORY_MISSING/);
+  assert.deepEqual(await login.evaluate(()=>window.opened.slice(-3)),[6,6,6]);
+  assert.equal(fixture.state.submitted.length,6);
+  assert.equal(fixture.state.chatMessages.length,2);
  }finally{fixture.releaseAll();await desktop?.close();fixture.server.closeAllConnections();await new Promise(r=>fixture.server.close(r));await rm(profile,{recursive:true,force:true})}
 });

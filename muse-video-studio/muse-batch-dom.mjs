@@ -1,6 +1,6 @@
 // Self-contained function evaluated inside the owned Muse frame. Stable media
 // keys, rather than identities of transient React nodes, exclude old history.
-export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],captureOnly=false,beforeMarker=false,acknowledged=false,allowSingle=false,bindings={},output='video',allowScopedLabels=false,turnOnly=false,revealToken}){
+export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],captureOnly=false,beforeMarker=false,acknowledged=false,allowSingle=false,bindings={},output='video',allowScopedLabels=false,turnOnly=false,revealToken,revealTurn=false}){
   const compact=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]/g,'');
   const hash=value=>{let n=2166136261;for(let i=0;i<value.length;i++)n=Math.imul(n^value.charCodeAt(i),16777619);return (n>>>0).toString(16)+':'+value.length};
   const key=value=>{try{const url=new URL(value,location.href);if(url.protocol==='data:')return 'data:'+hash(url.href);url.hash='';for(const name of [...url.searchParams.keys()])if(/^(?:x-amz-.+|signature|expires|key-pair-id|policy|width|height|dpr|quality)$/i.test(name))url.searchParams.delete(name);url.searchParams.sort();return url.href}catch{return value}};
@@ -233,7 +233,9 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   }
   // Trigger lazy rendering by revealing the labelled section, without
   // activating a player, navigating to a different chat or submitting a prompt.
-  if(revealToken&&anchor>=0&&output==='video'){
+  if(revealTurn&&anchor>=0&&turnOnly){
+    replies.at(-1)?.scrollIntoView({block:'center',behavior:'instant'});
+  }else if(revealToken&&anchor>=0&&output==='video'){
     const caption=replies.find(node=>captions.get(node)?.declared.has(revealToken));
     if(caption)caption.scrollIntoView({block:'center',behavior:'instant'});
   }
@@ -241,6 +243,12 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   const media=[...assets.values()];if(captureOnly)return {keys:media.map(item=>item.key),texts:replies.map(node=>hash(node.textContent||''))};
   const matches={};for(const row of rows){const owned=media.filter(item=>item.kind===output&&item.owner===row.fileToken).sort((a,b)=>a.rank-b.rank);if(owned[0])matches[row.fileToken]=owned[0]}
   const unclaimed=media.filter(item=>item.kind===output&&!item.owner);
+  let singleMedia=null;
+  if(turnOnly&&anchor>=0&&!rows.length){
+    const downloadAliases=new Set(aliases.values());
+    const candidates=media.filter(item=>item.kind===output&&!downloadAliases.has(item));
+    if(candidates.length===1&&!candidates[0].ambiguous&&!candidates[0].uncertain)singleMedia=candidates[0];
+  }
   if(allowSingle&&rows.length===1&&(output!=='video'||!unclaimed.some(item=>item.ambiguous||item.nativeButton||item.uncertain))&&!matches[rows[0].fileToken]&&unclaimed.length===1)matches[rows[0].fileToken]=unclaimed[0];
   const freshReplies=replies.filter(node=>!previousTexts.has(hash(node.textContent||''))&&(!foreign(node)||captions.get(node)?.declared.size));
   const text=freshReplies.map(node=>node.innerText).join('\n\n').trim();
@@ -256,5 +264,5 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
       (/\bverified the delivered file has video\b/i.test(text)||
         new RegExp('\\ball\\s+'+rows.length+'\\s+(?:clips?|videos?)\\s+(?:are\\s+)?(?:done|complete|ready|finished)\\b','i').test(text))&&
       rows.every(row=>freshReplies.some(node=>captions.get(node)?.declared.has(row.fileToken)))));
-  return {deliveryConfirmed,anchored:anchor>=0,text,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming:Boolean(document.querySelector('[data-testid="hatch-composer-stop-button"]')?.getClientRects().length),matches,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')};
+  return {deliveryConfirmed,anchored:anchor>=0,text,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming:Boolean(document.querySelector('[data-testid="hatch-composer-stop-button"]')?.getClientRects().length),matches,singleMedia,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')};
 }

@@ -1,4 +1,5 @@
 export const replyStarted=text=>/\b(?:started|begun) (?:generation|generating|creating|(?:both|all|the|\d+|two|three|four|five|six)(?: [a-z]+){0,3} (?:images?|videos?|clips?))|\bgeneration (?:has started|is (?:now )?in progress)|đã bắt đầu tạo (?:ảnh|video)/i.test(String(text||''));
+export const videoReady=text=>/(?:^|\n)\s*(?:your (?:generated )?(?:video|clip) is (?:ready|complete|done)\b|here(?: is|'s|’s) (?:your|the) (?:generated )?(?:video|clip)\b|video của bạn đã (?:sẵn sàng|hoàn tất))/i.test(String(text||''));
 // Only classify completed assistant replies, never the submitted scene prompt.
 // A visible user message acknowledges delivery; it is not a render/job receipt.
 export function replyProblem(text) {

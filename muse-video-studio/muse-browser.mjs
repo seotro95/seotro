@@ -7,12 +7,12 @@ import { mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { readMuseBalance } from './muse-balance.mjs';
-import {replyProblem,replyPreview,replyStarted} from './muse-reply.mjs';
+import {replyProblem,replyPreview,replyStarted,videoReady} from './muse-reply.mjs';
 import{mediaQueue,MediaQueue}from'./media-queue.mjs';
 import{readPageAttachment}from'./muse-attachment.mjs';
 import{ChatBatches}from'./chat-batches.mjs';
 import{inspectBatchDOM}from'./muse-batch-dom.mjs';
-import{findSavedBatch}from'./muse-batch-history.mjs';
+import{findSavedRequest}from'./muse-batch-history.mjs';
 
 // Public UI selectors observed in community Muse clients, not an official SDK.
 // Muse retains a prehydration textarea before its hydrated rich editor. It may
@@ -735,29 +735,33 @@ export class MuseBrowser {
       if(!this.account(data.accountId).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Đăng nhập đúng tài khoản Muse trước khi nhận lại tệp.',401);
       let saved,frame;
       for(const candidate of await this.composerFrames(this.active.page)){
-        const found=await candidate.evaluate(findSavedBatch,{sceneId:data.sceneId,prompt:data.prompt,output:data.output});
+        const found=await candidate.evaluate(findSavedRequest,{sceneId:data.sceneId,prompt:data.prompt,output:data.output});
         if(found){saved=found;frame=candidate;break}
       }
-      if(!saved)throw fail('MUSE_RECOVER_HISTORY_MISSING','Chưa thấy lượt gộp có đúng số ô và toàn bộ prompt này. Mở đúng cuộc trò chuyện trong Đăng nhập Muse trong tool, mở rộng tin nhắn prompt nếu đang thu gọn rồi Nhận lại. Chưa gửi lệnh tạo mới.',404);
+      if(!saved)throw fail('MUSE_RECOVER_HISTORY_MISSING','Chưa tìm được lượt có đúng prompt và số ô trong cuộc trò chuyện đang mở. Mở đúng cuộc trò chuyện trong Đăng nhập Muse trong tool, mở rộng tin nhắn prompt rồi bấm Nhận lại.',404);
       const baseline=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,captureOnly:true,beforeMarker:true,output:data.output});
       const deadline=Date.now()+Math.min(25000,this.timeoutMs);let state,revealed=false;
       do{
         signal.throwIfAborted();
-        state=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:true,revealToken:revealed?undefined:saved.fileToken});
+        const options={marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:!saved.single};
+        state=await frame.evaluate(inspectBatchDOM,{...options,turnOnly:saved.single,revealTurn:saved.single&&!revealed,revealToken:revealed?undefined:saved.fileToken});
         revealed=true;
-        progress.observation={checkedAt:new Date().toISOString(),messageAcknowledged:true,assistantReplies:state.replyCount,visibleVideos:data.output==='video'?state.media.length:0,visibleImages:data.output==='image'?state.media.length:0,matchedMedia:Boolean(state.matches[saved.fileToken]),matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'saved-batch',reply:replyPreview(state.text),batchSize:saved.rows.length,messagesSent:0,recoveryOnly:true,waitLimitSeconds:250};
-        if(!state.matches[saved.fileToken]){const withinTurn=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:true,turnOnly:true});if(withinTurn.matches[saved.fileToken])state=withinTurn;}
-        const media=state.matches[saved.fileToken];
+        if(!saved.single&&!state.matches[saved.fileToken]){
+          const withinTurn=await frame.evaluate(inspectBatchDOM,{...options,turnOnly:true});
+          if(withinTurn.matches[saved.fileToken])state=withinTurn;
+        }
+        const media=saved.single?state.singleMedia:state.matches[saved.fileToken];
+        progress.observation={checkedAt:new Date().toISOString(),messageAcknowledged:state.anchored,assistantReplies:state.replyCount,visibleVideos:data.output==='video'?state.media.length:0,visibleImages:data.output==='image'?state.media.length:0,matchedMedia:Boolean(media),matchedCount:saved.single?Number(Boolean(media)):Object.keys(state.matches).length,unmatchedCount:saved.single?state.media.length-Number(Boolean(media)):state.unclaimed,captionLinked:state.captionLinked,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:saved.single?'saved-turn':'saved-batch',reply:replyPreview(state.text),batchSize:saved.single?1:saved.rows.length,messagesSent:0,recoveryOnly:true,waitLimitSeconds:250};
         if(!media){const problem=replyProblem(state.rowTexts[saved.fileToken]);if(problem)throw fail(problem,replyPreview(state.rowTexts[saved.fileToken]),422);}
         if(media){progress.phase='downloading';let lastError;const candidates=[media,...state.media.filter(item=>item.owner===saved.fileToken&&item.key!==media.key)];for(const candidate of candidates){try{const result=await this.downloadMedia(frame,{...candidate,tryMissingControl:true},data.output,signal);progress.phase='done';return result}catch(error){if(signal.aborted)throw error;lastError=error}}throw lastError;}
         await pause(Math.min(300,this.pollMs),signal);
       }while(Date.now()<deadline);
-      if(state?.deliveryConfirmed)throw fail('MUSE_VIDEO_NOT_ATTACHED',`Muse báo đã giao video. Chưa thấy tệp khớp với ô ${data.sceneId}. Không gửi lại prompt.`,409);
+      if(state?.deliveryConfirmed||(saved.single&&data.output==='video'&&videoReady(state?.text)))throw fail('MUSE_VIDEO_NOT_ATTACHED',`Muse báo đã giao video. Chưa thấy tệp khớp với ô ${data.sceneId}. Không gửi lại prompt.`,409);
       throw fail('MUSE_RECOVER_NO_MATCH',`Lượt đã tạo có ${state?.media.length||0} nguồn media, chưa đối chiếu được tệp cho ô ${data.sceneId}. Chưa gửi prompt hoặc tạo thêm tệp.`,409);
     }catch(error){progress.phase=signal.aborted?'cancelled':'error';throw error}
     finally{progress.active=false;release?.();}
   }
-  async sendOneTurn({ page, prompt, image, output, signal, onSubmit, beforeSubmit, onStage = () => {},onObservation=()=>{},sharedConversation=false,trackAtStart=false }) {
+  async sendOneTurn({ page, prompt, image, output, sceneId, signal, onSubmit, beforeSubmit, onStage = () => {},onObservation=()=>{},sharedConversation=false,trackAtStart=false }) {
     let releaseComposer=sharedConversation?await this.acquireComposer(signal):null;
     try{
     if(sharedConversation&&this.parallelStrategy!=='shared-conversation')throw fail('MUSE_PARALLEL_UNVERIFIED','Đã chuyển về tuần tự trước khi gửi ô này.',409);
@@ -769,7 +773,8 @@ export class MuseBrowser {
     const marker = `studio-request-${randomUUID()}`;
     const fileToken='MUSE_'+marker.slice('studio-request-'.length).replaceAll('-','');
     const delivery=sharedConversation?`\nTracking label for this task: ${fileToken}. Generate the media now and return the native image/video attachment. Include this label in the same reply as its result. If the service provides a real download link, label that link ${fileToken} while preserving its actual working URL and filename. Do not invent file paths or delay generation to rename a file. Prefix any error for this task with ${fileToken}. Other requests are independent; start this task without waiting for their results.`:'';
-    const requestTag=`[Request marker: ${marker}. Do not include this marker in your reply.]`;
+    const slot=Number.isInteger(sceneId)&&sceneId>0?`; Scene slot: ${sceneId}`:'';
+    const requestTag=`[Request marker: ${marker}${slot}. Do not include this marker in your reply.]`;
     const message=sharedConversation?`[${fileToken}]\n${requestTag}\n${prompt}${delivery}`:trackAtStart?`${requestTag}\n${prompt}`:`${prompt}\n\n${requestTag}`;
     const earlierAssistantIds=await page.evaluate(()=>[...document.querySelectorAll('[data-message-item][data-message-role="assistant"]')].map(node=>{node.dataset.museStudioObservationId||=crypto.randomUUID();return node.dataset.museStudioObservationId}));
     editor = await this.writeMessage(page, message, signal);
@@ -782,6 +787,7 @@ export class MuseBrowser {
     let lastText = '';
     let stableSince = Date.now();
     let acknowledged = false;
+    let delivered = false;
     try {
       await editor.press('Enter');
       while (Date.now() < deadline) {
@@ -820,13 +826,13 @@ export class MuseBrowser {
           const ownedText=sharedConversation?replies.filter(node=>{const tokens=new Set(node.textContent.match(/\bMUSE_[a-f0-9]{32}\b/g)||[]);return tokens.size===1&&tokens.has(fileToken)}).map(node=>node.innerText).join('\n\n'):'';
           const freshReplies=replies.filter(isNew);
           const contextText=freshReplies.filter(node=>!Array.from(node.textContent.matchAll(/\bMUSE_[a-f0-9]{32}\b/g)).some(match=>match[0]!==fileToken)).map(node=>node.innerText).join('\n\n').trim();
-          return {unsupportedMediaLinks,contextText,replyCount:freshReplies.length,ownedText,namedMedia,anchored: anchor >= 0, shared, interrupted: nextUser >= 0, text: replies.map(node => node.innerText).join('\n\n').trim(), videos, images,
+          const latestReply=freshReplies.findLast(node=>node.innerText.trim())?.innerText||'';
+          return {unsupportedMediaLinks,contextText,latestReply,replyCount:freshReplies.length,ownedText,namedMedia,anchored: anchor >= 0, shared, interrupted: nextUser >= 0, text: replies.map(node => node.innerText).join('\n\n').trim(), videos, images,
             streaming: visible(document.querySelector(stop)), error: error?.innerText || '' };
         }, { messages: MESSAGES, stop: STOP, notice: NOTICE, marker, otherMarkers: [...this.inFlightMarkers].filter(other => other !== marker),sharedConversation,fileToken,output,acknowledged,earlierAssistantIds });
         if(output==='video'&&!sharedConversation&&result.anchored&&!result.interrupted&&!result.shared&&!result.videos.length){
           const scan=await page.evaluate(inspectBatchDOM,{marker,output,turnOnly:true});
-          const posters=scan.media.filter(item=>item.previewId);
-          if(posters.length===1&&scan.media.length===1)result.videos.push(posters[0]);
+          if(scan.singleMedia)result.videos.push(scan.singleMedia);
         }
         if (!sharedConversation&&(result.shared || (result.interrupted && !result.images.length && !result.videos.length && !result.text))) {
           for (const active of this.inFlightMarkers) this.unsafeMarkers.add(active);
@@ -839,6 +845,7 @@ export class MuseBrowser {
         onObservation({checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:result.replyCount,visibleVideos:result.videos.length,visibleImages:result.images.length,matchedMedia:sharedConversation?Boolean(result.namedMedia):output==='video'?result.videos.length>0:output==='image'?result.images.length>0:false,streaming:result.streaming,replyScope:result.ownedText?'scene':'conversation',reply:replyPreview(result.ownedText||result.contextText)});
         if(acknowledged&&result.contextText&&!result.namedMedia)onStage('reply-received');
         if (result.text !== lastText) { lastText = result.text; stableSince = Date.now(); }
+        if(output==='video'&&!sharedConversation&&videoReady(result.contextText))delivered=true;
         if (output === 'text' && result.anchored && result.text && !result.streaming && Date.now() - stableSince >= this.quietMs) return { text: result.text };
         const media = sharedConversation?result.namedMedia:output === 'video' ? result.videos[0] : output === 'image' ? result.images[0] : null;
         if (media && (sharedConversation||!result.streaming||output==='video')) {
@@ -847,14 +854,18 @@ export class MuseBrowser {
         }
         if(sharedConversation&&!media&&!result.streaming&&result.unsupportedMediaLinks&&Date.now()-stableSince>=this.replyQuietMs)throw fail('MUSE_MEDIA_UNREADABLE','MEDIA_URL_UNSUPPORTED: Muse trả liên kết không tải trực tiếp được và chưa có ảnh/video thật thay thế. Xem phản hồi Muse; tool không tự tạo lại yêu cầu.',502);
         if(output!=='text'&&!result.streaming&&!media&&!result.videos.length&&!result.images.length&&Date.now()-stableSince>=this.replyQuietMs){
-          const reply=result.ownedText||result.contextText;const problem=replyProblem(reply);
+          const reply=sharedConversation?result.ownedText||result.contextText:result.latestReply;
+          const problem=output==='video'&&!sharedConversation&&videoReady(reply)?null:replyProblem(reply);
           if(problem)throw fail(problem,`Muse đã trả lời nhưng chưa tạo ${output==='video'?'video':'ảnh'}. Phản hồi ${result.ownedText?'của cảnh':'trong cuộc trò chuyện'}: ${replyPreview(reply)}`,422);
         }
-        if (!sharedConversation&&output !== 'text' && result.text && !media && !result.streaming && Date.now() - stableSince > 20000) throw fail(output === 'image' ? 'MUSE_NO_IMAGE' : 'MUSE_NO_VIDEO', `Muse chưa trả ${output === 'image' ? 'ảnh' : 'video'} cho yêu cầu này. Phản hồi: ${result.text.slice(0, 1000)}`);
+        // A video can finish in a separate message after the composer stops streaming.
+        if (!sharedConversation&&output === 'image' && result.text && !media && !result.streaming && Date.now() - stableSince > 20000) throw fail('MUSE_NO_IMAGE', `Muse chưa trả ảnh cho yêu cầu này. Phản hồi: ${replyPreview(result.text)}`);
       }
+      if(delivered)throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo video đã sẵn sàng. Mở đúng cuộc trò chuyện và bấm Nhận lại từ Muse.',409);
       throw fail('MUSE_TIMEOUT', 'Hết thời gian chờ Muse. Kiểm tra cửa sổ Muse trước khi thử lại để tránh tạo trùng hoặc tính phí hai lần.', 504);
     } catch (error) {
       if (signal.aborted) {
+        if(/MUSE_(?:TIMEOUT|WAIT_LIMIT|LOCAL_TIMEOUT)/.test(signal.reason?.message||''))throw signal.reason;
         if(sharedConversation){onStage('cancelled-provider');await this.finishCancelledShared(page,fileToken,deadline);throw signal.reason;}
         // A hidden worker still has a live DOM. Dispatch Stop there and give its
         // request time to finish before disposing the view, which aborts fetches.
