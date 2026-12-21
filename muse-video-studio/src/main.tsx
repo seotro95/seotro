@@ -22,6 +22,7 @@ import './styles.css';
 
 const STORAGE = 'muse-workstation-v1';
 const statusNames: Record<Status, string> = { ready: 'Sẵn sàng', queued: 'Đang chờ', running: 'Đang tạo', done: 'Hoàn tất', error: 'Lỗi', cancelled: 'Đã dừng' };
+type WorkspaceScene = Pick<Scene,'prompt'|'outputName'|'enabled'|'syncSelected'|'renderSettings'|'accountId'>;
 type Log = { time: string; scene: string; raw: string; hint: string };
 type ModalName = 'proxy-import' | 'import' | 'accounts' | 'diagnostics' | 'api' | 'clear-media' | 'clear-videos' | null;
 type Balance = { valueText: string; unit: 'token' | 'credit'; label: string; observedAt: string; source: string };
@@ -64,6 +65,7 @@ function App() {
   useEffect(()=>{window.museTransport?.rendererStage?.('interface');window.museTransport?.rendererState?.('ready')},[]);
   const [scenes, setScenes] = useState(()=>createScenes(MAX_SLOTS).map((scene,index)=>initial.scenes[index]||scene));
   const scenesRef = useRef(scenes);
+  const lastWorkspaceSave = useRef<{scenes:WorkspaceScene[];settings:Settings}>(undefined);
   const [settings, setSettings] = useState(initial.settings);
   const settingsRef = useRef(settings);
   const museLanes = useRef(1);
@@ -184,7 +186,17 @@ function App() {
   const loginPlace = embeddedLogin ? 'tab Muse ngay trong tool' : 'cửa sổ Chrome/Edge của chế độ web';
   const runningCount = scenes.filter(scene => scene.status === 'running').length;
   const videoResultCount=new Set([...library.filter(entry=>entry.media.kind==='video').map(entry=>entry.id),...scenes.flatMap(scene=>scene.video?[scene.video.savedId||scene.video.url]:[])]).size;
-  const savedResultIds=new Set(library.map(entry=>entry.id));
+  const savedResultIds=useMemo(()=>new Set(library.map(entry=>entry.id)),[library]);
+  const historyByScene=useMemo(()=>{
+    const histories=new Map<number,SavedMedia[]>();
+    for(const entry of library){
+      if(entry.media.kind!==settings.output)continue;
+      const history=histories.get(entry.sceneId);
+      if(history)history.push(entry);
+      else histories.set(entry.sceneId,[entry]);
+    }
+    return histories;
+  },[library,settings.output]);
   const queueResultsReady=libraryReady&&!scriptQueueLoading&&!recoveryMode;
   const queueResultAvailable=(entry:QueueFile['entries'][number])=>entry.state==='done'&&(!queueResultsReady||Boolean(entry.savedId&&savedResultIds.has(entry.savedId)));
   const clearVideosLocked=recoveryMode||!libraryReady||locked||busy||batch||cancelling||downloading||singleDownloads>0||scriptQueueLoading||scriptImportSaving||importReading||scriptQueueActive||scriptFeeding.current||Boolean(scriptRun.current)||Boolean(controller.current)||renderJobs.current.size>0||Boolean(status?.activeRequests)||Boolean(status?.workerProgress?.some(stage=>stage.active))||clearingAll.current;
@@ -637,7 +649,17 @@ function App() {
     return () => clearInterval(timer);
   }, [usingBrowser, modal, busy, diagnosticBusy, connectingId, sessionVerified,status?.restoringSessions]);
   useEffect(() => {
-    try { localStorage.setItem(STORAGE, JSON.stringify({ version: 1, settings, scenes: scenes.map(({ prompt, outputName, enabled, syncSelected, renderSettings, accountId }) => ({ prompt, outputName, enabled, syncSelected, renderSettings, accountId })) })); }
+    const previous=lastWorkspaceSave.current;
+    // Progress, media and other transient updates do not change the saved
+    // workspace. Avoid rewriting hundreds of prompts as each clip arrives.
+    if(previous?.settings===settings&&previous.scenes.length===scenes.length&&scenes.every((scene,index)=>{
+      const saved=previous.scenes[index];
+      return scene.prompt===saved.prompt&&scene.outputName===saved.outputName&&scene.enabled===saved.enabled&&
+        scene.syncSelected===saved.syncSelected&&scene.renderSettings===saved.renderSettings&&scene.accountId===saved.accountId;
+    }))return;
+    const savedScenes=scenes.map(({prompt,outputName,enabled,syncSelected,renderSettings,accountId})=>({prompt,outputName,enabled,syncSelected,renderSettings,accountId}));
+    lastWorkspaceSave.current={scenes:savedScenes,settings};
+    try { localStorage.setItem(STORAGE, JSON.stringify({version:1,settings,scenes:savedScenes})); }
     catch { setNotice('Trình duyệt không lưu được phiên. Hãy xuất dự án JSON để giữ kịch bản.'); }
   }, [scenes, settings]);
   useEffect(() => { if (!notice) return; const timer = setTimeout(() => setNotice(''), 7000); return () => clearTimeout(timer); }, [notice]);
@@ -1180,7 +1202,7 @@ function App() {
         const currentSettings=sceneSettings(settings,scene);
         const stage=actualProgress.find(stage=>stage.sceneId===scene.id&&stage.active);
         const media = scene[settings.output];
-        const history = library.filter(entry => entry.sceneId === scene.id && entry.media.kind === settings.output);
+        const history = historyByScene.get(scene.id)||[];
         const sceneBusy = scene.status === 'running' || scene.status === 'queued';
         const needsSource = settings.output === 'video' && currentSettings.videoInput === 'image' && !scene.reference && !scene.image;
         const quality = media ? meetsResolution(media) : null;

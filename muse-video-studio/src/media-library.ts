@@ -1,3 +1,4 @@
+import {decodeMediaBytes} from './media-bytes.ts';
 import type { MediaResult, Settings } from './core.ts';
 
 export type SavedMedia = { batchId?: string; id: string; sceneId: number; accountId?: number; prompt: string; createdAt: string; persisted: boolean; media: MediaResult; settings?: Settings; referenceId?: string };
@@ -39,7 +40,7 @@ export async function loadMedia(): Promise<SavedMedia[]> {
       request.onerror = () => reject(request.error);
     });
     return entries.sort((a, b) => b.createdAt.localeCompare(a.createdAt)).map(entry => {
-      const bytes = Uint8Array.from(atob(entry.media.base64), ch => ch.charCodeAt(0));
+      const bytes = decodeMediaBytes(entry.media.base64);
       return { ...entry, persisted: true, media: { ...entry.media, savedId: entry.id, url: URL.createObjectURL(new Blob([bytes], { type: entry.media.mimeType })) } };
     });
   } finally { db.close(); }

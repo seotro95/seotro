@@ -86,12 +86,12 @@ export class MuseAccounts {
       if(this.preferredConcurrency!==count)await this.requestConcurrency(count);
       return {executionConcurrency:count,preferredConcurrency:count,...(driver.parallelStrategy?{parallelStrategy:driver.parallelStrategy}:{}),concurrencyWarning:''};
     }
-    try{return await this.setConcurrency(count,signal,id,{allowSharedFastPath:!retryIsolated})}catch(error){
+    try{return await this.setConcurrency(count,signal,id,{allowSharedFastPath:!retryIsolated,reuseVerified:true})}catch(error){
       if(count===1||signal.aborted||!/MUSE_PARALLEL_|MUSE_NEW_CHAT_UNAVAILABLE|MUSE_COMPOSER_NOT_READY/.test(error.message))throw error;
       if(error.parallelReason==='MUSE_NEW_CHAT_UNAVAILABLE'&&this.driver(id).useSharedConversation){
-        try{const result=await this.driver(id).useSharedConversation(count,signal);this.concurrencyWarning=`Muse ${id} đang dùng một cuộc trò chuyện. Studio gửi nhóm kế tiếp khi ô soạn sẵn sàng.`;return {...result,preferredConcurrency:count,concurrencyWarning:this.concurrencyWarning}}catch(sharedError){if(signal.aborted)throw sharedError;}
+        try{const result=await this.driver(id).useSharedConversation(count,signal,{reuseVerified:true});this.concurrencyWarning=`Muse ${id} đang dùng một cuộc trò chuyện. Studio gửi nhóm kế tiếp khi ô soạn sẵn sàng.`;return {...result,preferredConcurrency:count,concurrencyWarning:this.concurrencyWarning}}catch(sharedError){if(signal.aborted)throw sharedError;}
       }
-      await this.driver(id).setConcurrency(1,signal);
+      await this.driver(id).setConcurrency(1,signal,{reuseVerified:true});
       return {executionConcurrency:1,preferredConcurrency:count,concurrencyWarning:this.fallback(id,error,count),serialFallback:true,message:this.fallbacks.get(id)};
     }
   }

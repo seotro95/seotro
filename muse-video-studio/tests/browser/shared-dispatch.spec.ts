@@ -11,10 +11,19 @@ test('all six references enter the shared composer wave before the UI sees any p
   const requests:{sceneId:number;batchId:string;waitBudgetMs:number;submissionGroup:{id:string;size:number}}[]=[];
   let finish!:()=>void;
   const holdResults=new Promise<void>(resolve=>finish=resolve);
-  await page.addInitScript(()=>localStorage.setItem('muse-workstation-v1',JSON.stringify({
+  const workspaceWrites:string[]=[];
+  await page.exposeFunction('recordWorkspaceSave',(value:string)=>workspaceWrites.push(value));
+  await page.addInitScript(()=>{
+    const write=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(key,value){
+      if(key==='muse-workstation-v1')void (window as unknown as {recordWorkspaceSave(value:string):Promise<void>}).recordWorkspaceSave(value);
+      return write.call(this,key,value);
+    };
+    localStorage.setItem('muse-workstation-v1',JSON.stringify({
     version:1,settings:{slotCount:6,requestedConcurrency:1,accountMode:'single',accountPlanMode:'expanded',videoInput:'image'},
     scenes:Array.from({length:6},(_,i)=>({prompt:`Move the subject in clip ${i+1}.`,enabled:true}))
-  })));
+    }));
+  });
   await page.route('**/api/status',route=>route.fulfill({json:{
     museConfigured:true,transport:'browser',multiAccount:true,executionConcurrency:6,accounts:[account]
   }}));
@@ -35,6 +44,8 @@ test('all six references enter the shared composer wave before the UI sees any p
       await page.getByTestId(`scene-${scene}`).getByRole('button',{name:'+ Chọn ảnh nhân vật',exact:true}).click();
       await (await chooser).setFiles({name:`frame-${scene}.png`,mimeType:'image/png',buffer:Buffer.concat([png,Buffer.from([scene])])});
     }
+    await expect.poll(()=>workspaceWrites.length).toBeGreaterThan(1);
+    const savedBeforeRun=workspaceWrites.length;
     await page.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
     await expect.poll(()=>requests.map(request=>request.sceneId).sort((a,b)=>a-b)).toEqual([1,2,3,4,5,6]);
     expect(preparation).toEqual([6]);
@@ -43,5 +54,8 @@ test('all six references enter the shared composer wave before the UI sees any p
     await expect(page.locator('.status-badge.running')).toHaveCount(6);
     finish();
     await expect(page.locator('.status-badge.done')).toHaveCount(6);
+    expect(workspaceWrites).toHaveLength(savedBeforeRun);
+    await page.getByLabel('Kịch bản cảnh 1',{exact:true}).fill('A modified scene must be saved.');
+    await expect.poll(()=>JSON.parse(workspaceWrites.at(-1)!).scenes[0].prompt).toBe('A modified scene must be saved.');
   }finally{finish?.();}
 });

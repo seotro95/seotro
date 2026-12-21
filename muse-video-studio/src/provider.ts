@@ -1,3 +1,4 @@
+import {decodeMediaBytes} from './media-bytes.ts';
 import{withinDeadline}from'./request-deadline.ts';
 import type { Mode, Reference, Settings, MediaResult } from './core.ts';
 import { outputStem, uniqueOutputFilename } from '../output-names.mjs';
@@ -55,10 +56,10 @@ export async function readImage(file: File): Promise<Reference> {
 async function mediaResult(kind: Settings['output'], result: ResponseMedia, settings: Settings): Promise<MediaResult> {
   const allowed = kind === 'image' ? ['image/png', 'image/jpeg', 'image/webp'] : ['video/mp4', 'video/webm', 'video/quicktime'];
   if (!result || typeof result.base64 !== 'string' || !result.base64 || !allowed.includes(result.mimeType)) throw new Error('MUSE_MEDIA_INVALID: Muse chưa trả về tệp ảnh/video hợp lệ.');
-  let bytes: Uint8Array;
+  let bytes: Uint8Array<ArrayBuffer>;
   const clean = result.base64.replace(/^data:[^;]+;base64,/, '').replace(/\s/g, '');
-  try { bytes = Uint8Array.from(atob(clean), c => c.charCodeAt(0)); } catch { throw new Error('MUSE_MEDIA_INVALID: Dữ liệu base64 không hợp lệ.'); }
-  const url = URL.createObjectURL(new Blob([bytes.slice().buffer], { type: result.mimeType }));
+  try { bytes = decodeMediaBytes(clean); } catch { throw new Error('MUSE_MEDIA_INVALID: Dữ liệu base64 không hợp lệ.'); }
+  const url = URL.createObjectURL(new Blob([bytes], { type: result.mimeType }));
   let metadata = result.metadata && [result.metadata.width, result.metadata.height].every(n => Number.isFinite(n) && n > 0) ? result.metadata : undefined;
   if (kind === 'image') {
     try { metadata = await new Promise((resolve, reject) => { const img = new Image(); img.onload = () => resolve({ width: img.naturalWidth, height: img.naturalHeight }); img.onerror = reject; img.src = url; }); }

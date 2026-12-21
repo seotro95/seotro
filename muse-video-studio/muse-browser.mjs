@@ -27,6 +27,7 @@ const NAMED_EDITOR = ['Message', 'Message Muse', 'Tin nhắn', 'Nhập tin nhắ
 const NEW_CHAT = /^(?:(?:(?:start|create) (?:a )?)?new (?:chat|conversation|thread)|cuộc trò chuyện mới|cuộc hội thoại mới|trò chuyện mới|chat mới|bắt đầu trò chuyện|tạo cuộc trò chuyện mới)(?:\s*(?:\([^)]{1,30}\)|\[[^\]]{1,30}\]|(?:ctrl|cmd|alt|⌘)[+\s].{0,20}))?$/i;
 const MESSAGES = '[data-message-item]';
 const STOP = '[data-testid="hatch-composer-stop-button"]';
+const RECENT_SESSION_MS = 5000;
 const NOTICE = '[data-testid="assistant-response-error-notice"]';
 const OTP_INPUT = [
   'input[autocomplete~="one-time-code" i]', 'input[name="otp" i]',
@@ -148,6 +149,7 @@ export class MuseBrowser {
     this.submitGroups.clear();
     const active = this.active;
     this.active = null;
+    this.verifiedSession = undefined;
     if (active) {
       if (this.parallelRoutes.length) this.maxConcurrency = 1;
       this.parallelRoutes = [];
@@ -248,10 +250,13 @@ export class MuseBrowser {
     }
     return false;
   }
-  async refreshActive({ background = false,includeDetails=true } = {}) {
+  async refreshActive({background=false,includeDetails=true,reuseVerified=false}={}){
     if(background&&this.active?.isLoginVisible?.())return;
     const page=this.active?.page;
     if(this.refreshing&&this.refreshingPage===page)return this.refreshing;
+    const recent=this.verifiedSession;
+    if(reuseVerified&&!includeDetails&&recent&&recent.page===page&&!page.isClosed()&&this.account(1).authenticated&&
+      recent.url===page.url()&&Date.now()-recent.checkedAt<RECENT_SESSION_MS&&!this.active?.isLoginVisible?.())return;
     const pending=this.refreshSession({background,includeDetails});this.refreshing=pending;this.refreshingPage=page;
     try{return await pending}finally{if(this.refreshing===pending){this.refreshing=null;this.refreshingPage=null}}
   }
@@ -262,6 +267,8 @@ export class MuseBrowser {
     // anonymous auth POSTs while the user is requesting/entering a code.
     if (background && active.isLoginVisible?.()) return;
     const account = this.account(active.id);
+    this.verifiedSession=undefined;
+    const url=active.page.url();
     // The login page remains separate from the ten worker conversations.
     if (new URL(active.page.url()).origin !== new URL(this.serviceURL).origin) {
       Object.assign(account, { authenticated: false, sessionAuthenticated: false, composerReady: false, state: 'login_open', balance: null, connectionMessage: 'Hoàn tất đăng nhập để tab xác thực quay về Muse, rồi bấm Kiểm tra phiên.' }); return;
@@ -280,6 +287,7 @@ export class MuseBrowser {
     account.sessionAuthenticated = probe.authenticated;
     account.composerReady = composerReady;
     account.authenticated = probe.authenticated;
+    if(account.authenticated&&composerReady&&active.page.url()===url)this.verifiedSession={page:active.page,url,checkedAt:Date.now()};
     const workspaceMissing=probe.authenticated&&!composerReady&&account.state==='workspace_unavailable';
     account.state = workspaceMissing?'workspace_unavailable':probe.authenticated ? 'ready' : probe.state;
     account.connectionMessage = workspaceMissing?account.connectionMessage:probe.authenticated ? 'Phiên Muse đã được xác minh. Tool mở ô soạn riêng khi bạn bấm tạo từng cảnh hoặc cả bộ.' : probe.message;
@@ -356,8 +364,8 @@ export class MuseBrowser {
     }
     return null;
   }
-  async ensureComposerReady(signal){
-    signal.throwIfAborted();await this.open(1);await this.refreshActive({includeDetails:false});
+  async ensureComposerReady(signal,{reuseVerified=false}={}){
+    signal.throwIfAborted();await this.open(1);await this.refreshActive({includeDetails:false,reuseVerified});
     const account=this.account(1),page=this.active.page;
     if(!account.authenticated)throw fail('MUSE_LOGIN_REQUIRED',account.connectionMessage||'Hoàn tất đăng nhập Muse trước khi chạy.',401);
     const started=Date.now(),budget=Math.min(this.composerTimeoutMs,15000);let reloaded=false,opened=false;
@@ -431,12 +439,12 @@ export class MuseBrowser {
     if(/[?&#](?:access_token|id_token|code|state)=/i.test(url.search+url.hash))return null;
     return url.href;
   }
-  async setConcurrency(count, signal, {allowSharedFastPath=false}={}) {
+  async setConcurrency(count, signal, {allowSharedFastPath=false,reuseVerified=false}={}) {
     if(!isLaneCount(count))throw fail('MUSE_CONCURRENCY_INVALID','Chọn từ 1 đến 10 ô mỗi tài khoản.',400);
     if(this.reserved||this.workers.size)throw fail('MUSE_CHAT_BUSY','Đợi các cảnh hoàn tất trước khi đổi số luồng.',409);
     await this.closePreparedPages();this.parallelStrategy='workers';this.maxConcurrency=1;this.concurrencyProbe={requested:count,checked:0,state:'checking'};
-    if(count===1){await this.ensureComposerReady(signal);this.concurrencyProbe.state='ready';return {executionConcurrency:1,message:'Đã xác minh ô Message; sẵn sàng chạy lần lượt.'}}
-    await this.open();await this.refreshActive();
+    if(count===1){await this.ensureComposerReady(signal,{reuseVerified});this.concurrencyProbe.state='ready';return {executionConcurrency:1,message:'Đã xác minh ô Message; sẵn sàng chạy lần lượt.'}}
+    await this.open();await this.refreshActive({includeDetails:!reuseVerified,reuseVerified});
     if(!this.account(1).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Đăng nhập Muse và kiểm tra phiên trước khi bật song song.',401);
     // A verified single-chat page without New chat cannot provide independent
     // worker conversations. Avoid opening four redundant copies per account.
@@ -465,9 +473,9 @@ export class MuseBrowser {
       return {executionConcurrency:count,parallelStrategy:'workers',message:`Đã chuẩn bị sẵn ${count} trang Muse riêng; các ô gửi cùng lượt sau khi nhập đủ prompt. Không đợi kết quả ô trước.`};
     }catch(error){await dispose();this.concurrencyProbe.state='unavailable';if(signal.aborted||/MUSE_LOGIN_REQUIRED|MUSE_SESSION_|MUSE_CHAT_BUSY/.test(error.message))throw error;throw Object.assign(fail('MUSE_PARALLEL_UNVERIFIED','Chưa chuẩn bị được các trang Muse riêng để chạy đồng thời.',409),{parallelReason:error.message.split(':')[0]})}finally{signal.removeEventListener('abort',stop)}
   }
-  async useSharedConversation(count,signal){
+  async useSharedConversation(count,signal,{reuseVerified=false}={}){
     if(!isLaneCount(count))throw fail('MUSE_CONCURRENCY_INVALID','Chọn 1–10 ô.',400);
-    signal.throwIfAborted();await this.closePreparedPages();await this.refreshActive({includeDetails:false});if(!this.account(1).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Cần đăng nhập Muse.',401);
+    signal.throwIfAborted();await this.closePreparedPages();await this.refreshActive({includeDetails:false,reuseVerified});if(!this.account(1).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Cần đăng nhập Muse.',401);
     const frame=await this.prepareConversation(this.active.page,{reuse:true});const editor=await this.findComposer(frame)||await this.initialComposer(frame)||await this.waitForComposer(frame);if((await this.editorText(editor)).trim())throw fail('MUSE_DRAFT_EXISTS','Ô Muse có bản nháp; chưa ghi đè.',409);
     this.parallelStrategy='shared-conversation';this.maxConcurrency=Math.min(count,6);this.concurrencyProbe={requested:count,checked:this.maxConcurrency,state:'ready',strategy:'shared-conversation'};
     return {executionConcurrency:this.maxConcurrency,parallelStrategy:'shared-conversation',message:'Muse đang mở một cuộc trò chuyện. Studio gửi nhóm tiếp theo khi ô soạn sẵn sàng.'};
@@ -677,7 +685,7 @@ export class MuseBrowser {
       await this.open(accountId);
       owned = this.active;
       progress.phase='checking-session';
-      await this.refreshActive({includeDetails:false});
+      await this.refreshActive({includeDetails:false,reuseVerified:Boolean(batchId)&&!checkOnly});
       if (!this.account(accountId).authenticated) {
         const account = this.account(accountId);
         const code = account.state === 'check_failed' ? 'MUSE_SESSION_CHECK_FAILED' : 'MUSE_LOGIN_REQUIRED';
@@ -829,6 +837,9 @@ export class MuseBrowser {
       },group.control.signal);
       if(!rows.length)return;
       const baseline=snapshot.keys;
+      const taskRows=rows.map(({fileToken,label,sourceClip})=>({fileToken,label,sourceClip}));
+      const sceneByToken=new Map(rows.map(({fileToken,sceneId})=>[fileToken,sceneId]));
+      const clipLabels=rows.map(({sceneId,label,sourceClip})=>({sceneId,label,sourceClip:sourceClip||null}));
       let revealToken,nextRevealAt=0,revealIndex=0,deliveryConfirmed=false;
       let acknowledged=false,lastSignature='',stableSince=Date.now();const ackDeadline=Date.now()+Math.min(this.submitTimeoutMs,this.timeoutMs);
       while(Date.now()<budget&&!group.cancelled){
@@ -846,7 +857,7 @@ export class MuseBrowser {
           for(const row of rows)if(!row.done)row.reject(row.signal.reason||fail('ABORTED','Đã dừng lượt tạo.'));
           return;
         }
-        const state=await page.evaluate(inspectBatchDOM,{marker,rows:rows.map(row=>({fileToken:row.fileToken,label:row.label,sourceClip:row.sourceClip})),baseline,baselineTexts:snapshot.texts,acknowledged,bindings,output,revealToken,allowScopedLabels:!overlapped,allowSingle:!overlapped&&rows.length===1&&this.sharedSignals.size===1});
+        const state=await page.evaluate(inspectBatchDOM,{marker,rows:taskRows,baseline,baselineTexts:snapshot.texts,acknowledged,bindings,output,revealToken,allowScopedLabels:!overlapped,allowSingle:!overlapped&&rows.length===1&&this.sharedSignals.size===1});
         revealToken=undefined;
         deliveryConfirmed||=state.deliveryConfirmed;
         if(deliveryConfirmed&&state.anchored&&!state.otherUserAfterAnchor&&!state.streaming&&!overlapped&&Date.now()>=nextRevealAt){
@@ -862,9 +873,10 @@ export class MuseBrowser {
         const unique=new Set(state.media.filter(item=>!item.uncertain||item.owner).map(item=>item.owner||item.key)).size;
         const groupQuotaReply=output==='video'&&acknowledged&&!state.streaming&&!state.otherUserAfterAnchor&&
           !state.media.length&&(rows.length===1||!Object.keys(state.rowTexts).length)&&state.composerReplyText;
+        const observation={checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:state.replyCount,visibleVideos:output==='video'?unique:0,visibleImages:output==='image'?unique:0,matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,mediaActions:state.media.map(item=>({kind:item.kind,action:item.previewId?'video-preview':item.nativeButton?'download-button':item.nativeDownload?'native-link':'direct-file',protocol:(()=>{try{return new URL(item.src,page.url()).protocol}catch{return 'invalid'}})(),sceneId:Number(sceneByToken.get(item.owner))||null})),clipLabels,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:Number(sceneByToken.get(item.owner))||null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'batch',reply:replyPreview(state.text),batchSize:rows.length,messagesSent:1,waitLimitSeconds:250};
         for(const row of rows){
           if(row.done)continue;
-          row.onObservation?.({checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:state.replyCount,visibleVideos:output==='video'?unique:0,visibleImages:output==='image'?unique:0,matchedMedia:Boolean(state.matches[row.fileToken]),matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,mediaActions:state.media.map(item=>({kind:item.kind,action:item.previewId?'video-preview':item.nativeButton?'download-button':item.nativeDownload?'native-link':'direct-file',protocol:(()=>{try{return new URL(item.src,page.url()).protocol}catch{return 'invalid'}})(),sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),clipLabels:rows.map(item=>({sceneId:item.sceneId,label:item.label,sourceClip:item.sourceClip||null})),unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:Number(rows.find(row=>row.fileToken===item.owner)?.sceneId)||null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'batch',reply:replyPreview(state.text),batchSize:rows.length,messagesSent:1,waitLimitSeconds:250});
+          row.onObservation?.({...observation,matchedMedia:Boolean(state.matches[row.fileToken])});
           if(row.signal.aborted)row.onStage('cancelled-provider');else if(state.text&&!state.matches[row.fileToken])row.onStage('reply-received');
           const candidates=[state.matches[row.fileToken],...state.media.filter(item=>item.owner===row.fileToken)].filter(Boolean).filter((item,index,all)=>all.findIndex(value=>value.key===item.key)===index);candidatesFor.set(row,candidates);
           let media=candidates.find(item=>!failedSources.get(row)?.has(item.key));
@@ -1010,8 +1022,10 @@ export class MuseBrowser {
     const previewRetries=new Map();
     try {
       await editor.press('Enter');
+      let pollDelay=0;
       while (Date.now() < deadline) {
-        await pause(this.pollMs, signal);
+        if(pollDelay)await pause(pollDelay,signal);
+        pollDelay=this.pollMs;
         if (this.unsafeMarkers.has(marker)) throw fail('MUSE_SHARED_CONVERSATION', 'Các luồng Muse đang dùng chung hội thoại. Đã dừng nhận kết quả để tránh ghép nhầm; không tự gửi lại.', 409);
         const result = await page.evaluate(({ messages, stop, notice, marker, otherMarkers,sharedConversation,fileToken,output,acknowledged,earlierAssistantIds }) => {
           const visible = el => Boolean(el && el.getClientRects().length);
@@ -1183,7 +1197,7 @@ export class MuseBrowser {
             const timer=setTimeout(()=>control.abort(),120000);
             try{
             let blob;
-            if(nativeMedia){const bytes=Uint8Array.from(atob(nativeMedia.base64),char=>char.charCodeAt(0));blob=new Blob([bytes],{type:nativeMedia.mimeType})}
+            if(nativeMedia){const bytes=Uint8Array.fromBase64?Uint8Array.fromBase64(nativeMedia.base64):Uint8Array.from(atob(nativeMedia.base64),char=>char.charCodeAt(0));blob=new Blob([bytes],{type:nativeMedia.mimeType})}
             else{let response;try{response=await fetch(url.href,{signal:control.signal,credentials:'same-origin'})}catch{throw Error('MEDIA_FETCH_FAILED')}
               if(!response.ok)throw Error('MEDIA_HTTP_'+response.status);if(/^(?:text\/html|application\/json)(?:;|$)/i.test(response.headers.get('content-type')||''))throw Error('MEDIA_RESPONSE_NOT_MEDIA');blob=await response.blob();}
             if(!blob.size)throw Error('MEDIA_EMPTY');if(blob.size>100*1024*1024)throw Error('MEDIA_TOO_LARGE');
