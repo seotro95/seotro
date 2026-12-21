@@ -25,9 +25,9 @@ const statusNames: Record<Status, string> = { ready: 'Sẵn sàng', queued: 'Đa
 type Log = { time: string; scene: string; raw: string; hint: string };
 type ModalName = 'proxy-import' | 'import' | 'accounts' | 'diagnostics' | 'api' | 'clear-media' | 'clear-videos' | null;
 type Balance = { valueText: string; unit: 'token' | 'credit'; label: string; observedAt: string; source: string };
-type AccountSession = {concurrencyWarning?:string;queued?:number; persistence?:{savedAt:number|null;hasSession:boolean}; executionConcurrency?:number; proxy?:{slots?:Record<number,NonNullable<AccountSession['proxy']>>;exitIP?:string;ipState?:string;ipError?:string;ipCheckedAt?:string;supported:boolean;enabled:boolean;server:string;hasUsername:boolean;hasPassword:boolean};persistenceMessage?:string;label?: string; running?: number; balance?: Balance | null; id: number; state: string; authenticated: boolean; sessionAuthenticated?: boolean; composerReady?: boolean; connectionMessage?: string; checkedAt: string | null; active: boolean };
-type ProviderStatus = {canRecoverMedia?:boolean;version?:string;executionAccountId?:number;restoringSessions?:boolean; preferredConcurrency?: number; multiAccount?: boolean; museConfigured: boolean; busy: boolean; transport?: 'browser' | 'adapter'; accounts?: AccountSession[]; embeddedLogin?: boolean; activeRequests?: number; maxConcurrency?: number; executionConcurrency?: number; concurrencyWarning?: string; concurrencyProbe?: {requested:number;checked:number;state:string}; workerProgress?: { accountId?:number; batchId: string | null; sceneId: number | null; output: string; phase: string; submitted: boolean; active: boolean; startedAt?:number; observation?:{checkedAt:string;messageAcknowledged:boolean;assistantReplies:number;visibleVideos:number;visibleImages:number;matchedMedia:boolean;matchedCount?:number;unmatchedCount?:number;captionLinked?:number;recoveryOnly?:boolean;streaming:boolean;replyScope:string;reply:string;batchSize?:number;messagesSent?:number;waitLimitSeconds?:number} }[] };
-type RenderJob = { deadline?:number; submissionGroup?:{id:string;size:number}; accountId: number; scene: Scene; settings: Settings; action: 'render' | 'enhance' | 'recover'; control: AbortController; started: boolean; preparing?:boolean; scriptEntryId?:string };
+type AccountSession = {parallelStrategy?:'workers'|'shared-conversation';concurrencyWarning?:string;queued?:number; persistence?:{savedAt:number|null;hasSession:boolean}; executionConcurrency?:number; proxy?:{slots?:Record<number,NonNullable<AccountSession['proxy']>>;exitIP?:string;ipState?:string;ipError?:string;ipCheckedAt?:string;supported:boolean;enabled:boolean;server:string;hasUsername:boolean;hasPassword:boolean};persistenceMessage?:string;label?: string; running?: number; balance?: Balance | null; id: number; state: string; authenticated: boolean; sessionAuthenticated?: boolean; composerReady?: boolean; connectionMessage?: string; checkedAt: string | null; active: boolean };
+type ProviderStatus = {canRecoverMedia?:boolean;version?:string;executionAccountId?:number;restoringSessions?:boolean; preferredConcurrency?: number; multiAccount?: boolean; museConfigured: boolean; busy: boolean; transport?: 'browser' | 'adapter'; accounts?: AccountSession[]; embeddedLogin?: boolean; activeRequests?: number; maxConcurrency?: number; executionConcurrency?: number; concurrencyWarning?: string; concurrencyProbe?: {requested:number;checked:number;state:string}; workerProgress?: { accountId?:number; submissionGroupId?:string; composerReleased?:boolean; previousPhase?:string; sentAt?:number; submittedAt?:number; batchId: string | null; sceneId: number | null; output: string; phase: string; submitted: boolean; active: boolean; startedAt?:number; observation?:{checkedAt:string;messageAcknowledged:boolean;assistantReplies:number;visibleVideos:number;visibleImages:number;matchedMedia:boolean;matchedCount?:number;unmatchedCount?:number;captionLinked?:number;recoveryOnly?:boolean;streaming:boolean;replyScope:string;reply:string;batchSize?:number;messagesSent?:number;waitLimitSeconds?:number} }[] };
+type RenderJob = { sharedComposer?:boolean; deadline?:number; submissionGroup?:{id:string;size:number}; accountId: number; scene: Scene; settings: Settings; action: 'render' | 'enhance' | 'recover'; control: AbortController; started: boolean; preparing?:boolean; scriptEntryId?:string };
 type RenderBatch = { control: AbortController; batchId: string; completed: number; failed: number; cancelled: number; loginRequired: boolean; preparationQueue:MediaQueue; preparations:Map<number,Promise<{accountId:number;lanes:number;error?:string}>> };
 const hasVerifiedSession = (account?: AccountSession) => Boolean(account?.sessionAuthenticated ?? account?.authenticated);
 const accountStateName = (account?: AccountSession) => !account ? 'Chưa kết nối' : account.state==='workspace_unavailable'?'Đã xác minh · chưa mở được Message':hasVerifiedSession(account) ? account.active ? 'Đã xác minh' : 'Phiên đã lưu' : account.state === 'awaiting_code' ? 'Đang chờ mã xác nhận' : account.state === 'check_failed' ? 'Chưa xác minh được phiên' : account.state === 'login_open' ? 'Chờ đăng nhập' : account.state === 'saved' || account.state === 'session_saved' ? 'Cần kiểm tra phiên' : 'Chưa kết nối';
@@ -68,6 +68,8 @@ function App() {
   const settingsRef = useRef(settings);
   const museLanes = useRef(1);
   const accountLanes=useRef(new Map<number,number>());
+  const sharedAccounts=useRef(new Set<number>());
+  const releasedComposerGroups=useRef(new Set<string>());
   const [globalImage, setGlobalImage] = useState<Reference | null>(null);
   const [library, setLibrary] = useState<SavedMedia[]>([]);
   const libraryRef = useRef(library);
@@ -207,7 +209,22 @@ function App() {
     statusPending.current = true;
     if (showLoading) setStatusLoading(true);
     setStatusError('');
-    try { const result = await providerStatus(); for(const account of result.accounts||[])accountLanes.current.set(account.id,account.executionConcurrency||1); setStatus(result); if (result.accounts?.some(hasVerifiedSession)) setConnectionError(''); }
+    try{
+      const result=await providerStatus();
+      for(const account of result.accounts||[]){
+        accountLanes.current.set(account.id,account.executionConcurrency||1);
+        if(account.parallelStrategy==='shared-conversation')sharedAccounts.current.add(account.id);
+        else if(account.parallelStrategy==='workers')sharedAccounts.current.delete(account.id);
+      }
+      const currentBatch=renderBatch.current?.batchId;
+      if(currentBatch)for(const stage of result.workerProgress||[]){
+        if(stage.batchId===currentBatch&&stage.composerReleased&&stage.submissionGroupId)
+          releasedComposerGroups.current.add(stage.submissionGroupId);
+      }
+      setStatus(result);
+      if(result.accounts?.some(hasVerifiedSession))setConnectionError('');
+      if(currentBatch)pumpRenders();
+    }
     catch (e) { setStatus(null); setStatusError(errorInfo(e).raw); }
     finally { setStatusLoading(false); statusPending.current = false; }
   }
@@ -694,6 +711,7 @@ function App() {
     if (!renderBatch.current) {
       const control = new AbortController(); controller.current = control;
       renderBatch.current = { control, batchId: crypto.randomUUID(), completed: 0, failed: 0, cancelled: 0, loginRequired: false, preparations:new Map(), preparationQueue:new MediaQueue(3) };
+      releasedComposerGroups.current.clear();
       setBusy(true); setCancelling(false);
     }
     return renderBatch.current;
@@ -702,13 +720,52 @@ function App() {
     const batch = renderBatch.current;
     if (!batch) return;
     const jobs = renderJobs.current;
-    const active = [...jobs.values()].filter(job => job.started);
-    let running = active.length; let museRunning = active.filter(job => job.settings.mode === 'muse').length;
-    for (const job of jobs.values()) {
-      if (running >= MAX_SLOTS || batch.control.signal.aborted) break;
-      if (job.preparing || job.started || (job.settings.mode === 'muse' && usingBrowser && (active.filter(other=>other.settings.mode==='muse'&&other.accountId===job.accountId).length >= Math.min(lanesForAccount(job.settings,job.accountId),accountLanes.current.get(job.accountId)??1)))) continue;
-      job.started = true; active.push(job); running++; if (job.settings.mode === 'muse') museRunning++;
-      void renderOne(job, batch);
+    const rows=[...jobs.values()];
+    const active=rows.filter(job=>job.started);
+    const ownComposer=(job:RenderJob)=>job.settings.mode==='muse'&&usingBrowser&&
+      sharedAccounts.current.has(job.accountId)&&!proxyFor(job.accountId,job.scene.id)?.enabled;
+    const ready=(job:RenderJob)=>!job.preparing&&!job.started&&!job.control.signal.aborted;
+    const reference=(job:RenderJob)=>{
+      const {scene,settings}=job;
+      if(settings.output==='image'&&!settings.r2v)return undefined;
+      return scene.reference||(settings.output==='video'&&settings.videoInput==='image'?scene.image:undefined);
+    };
+    const start=(group:RenderJob[])=>{
+      for(const item of group){item.started=true;active.push(item);}
+      for(const item of group)void renderOne(item,batch);
+    };
+    for(const job of rows){
+      if(active.length>=MAX_SLOTS||batch.control.signal.aborted)break;
+      if(!ready(job))continue;
+      const browser=job.settings.mode==='muse'&&usingBrowser;
+      const accountActive=browser?active.filter(item=>item.settings.mode==='muse'&&item.accountId===job.accountId):[];
+      const room=browser?Math.min(lanesForAccount(job.settings,job.accountId),accountLanes.current.get(job.accountId)??1)-accountActive.length:1;
+      if(room<1)continue;
+      if(!ownComposer(job)){start([job]);continue;}
+      if(job.action!=='render'){
+        if(!accountActive.length)start([job]);
+        continue;
+      }
+      // Keep the next reference in the UI queue until Muse has released the
+      // shared composer. The current generation may still be working remotely.
+      if(accountActive.some(item=>item.action!=='render'||(item.sharedComposer&&
+        !releasedComposerGroups.current.has(item.submissionGroup!.id))))continue;
+      const image=reference(job);
+      const group=rows.filter(item=>{
+        if(!ready(item)||item.accountId!==job.accountId||item.action!=='render'||
+          item.settings.output!==job.settings.output||!ownComposer(item))return false;
+        const other=reference(item);
+        return image?.base64===other?.base64&&image?.mimeType===other?.mimeType;
+      }).slice(0,Math.min(room,MAX_SLOTS-active.length));
+      const submissionGroup={id:crypto.randomUUID(),size:group.length};
+      for(const item of group){
+        item.sharedComposer=true;
+        item.submissionGroup=submissionGroup;
+        // Time spent waiting for the shared composer isn't part of the
+        // request. Each admitted group gets its own existing 250s budget.
+        item.deadline=undefined;
+      }
+      start(group);
     }
     if (jobs.size) return;
     if(scriptRun.current){if(!scriptFeeding.current)void feedScriptQueue();return;}
@@ -748,7 +805,7 @@ function App() {
         failure = info.raw; finalStatus = 'error'; batch.failed++;
         if (/MUSE_LOGIN_REQUIRED/.test(info.raw)) batch.loginRequired = true;
         if (/MUSE_SHARED_CONVERSATION|MUSE_PARALLEL_UNVERIFIED|MUSE_PARALLEL_PREPARE_FAILED|MUSE_PARALLEL_LIMIT|MUSE_SUBMIT_NOT_ACKNOWLEDGED/.test(info.raw)) {
-          museLanes.current=1;accountLanes.current.set(job.accountId,1);
+          museLanes.current=1;accountLanes.current.set(job.accountId,1);sharedAccounts.current.delete(job.accountId);
           setStatus(current=>current?{...current,executionConcurrency:1,concurrencyWarning:'Không chạy được song song; tự chuyển các ô còn lại sang từng luồng một.'}:current);
           void refreshStatus(false);
         }
@@ -782,8 +839,12 @@ function App() {
       for(const accountId of accountIds)if(!startedBatch.preparations.has(accountId)){
         const wanted=config.accountPlanMode==='standard'?1:requiredConcurrency??lanesForAccount(config,accountId);
         const prepare=async (signal:AbortSignal)=>{
-          const prepared=await accountAction('prepare',{accountId,concurrency:wanted},signal);
+          const preferIndependent=wanted>1&&targets.filter(scene=>accountForScene(scene,config)===accountId).length>1;
+          const prepared=await accountAction('prepare',{accountId,concurrency:wanted,preferIndependent},signal);
           accountLanes.current.set(accountId,prepared.executionConcurrency);
+          const strategy=prepared.parallelStrategy||prepared.accounts?.find((account:AccountSession)=>account.id===accountId)?.parallelStrategy;
+          if(strategy==='shared-conversation')sharedAccounts.current.add(accountId);
+          else sharedAccounts.current.delete(accountId);
           if(config.accountMode==='single')museLanes.current=prepared.executionConcurrency;
           setStatus(current=>current?{...current,...(prepared.accounts?{accounts:prepared.accounts}:{}),concurrencyWarning:prepared.concurrencyWarning}:current);
           return {accountId,lanes:prepared.executionConcurrency};
@@ -803,7 +864,7 @@ function App() {
           const group=targets.filter(scene=>accountForScene(scene,config)===accountId);
           if(renderBatch.current!==startedBatch)return {lanes:0,ids:[]};
           const wave=group.slice(0,result.lanes).filter(scene=>renderJobs.current.has(scene.id)&&!proxyFor(accountId,scene.id)?.enabled);
-          if(wave.length>1){
+          if(!sharedAccounts.current.has(accountId)&&wave.length>1){
             const submissionGroup={id:crypto.randomUUID(),size:wave.length};
             for(const scene of wave)renderJobs.current.get(scene.id)!.submissionGroup=submissionGroup;
           }
@@ -844,7 +905,8 @@ function App() {
     if(config.mode==='muse'&&usingBrowser){
       for(const accountId of new Set(targets.map(scene=>accountForScene(scene,config)))){
         const wave=targets.filter(scene=>accountForScene(scene,config)===accountId).slice(0,Math.min(lanesForAccount(config,accountId),accountLanes.current.get(accountId)??1));
-        if(initialDeadline)for(const scene of wave)renderJobs.current.get(scene.id)!.deadline=initialDeadline;
+        if(sharedAccounts.current.has(accountId))continue;
+        if(initialDeadline&&wave.length===1)for(const scene of wave)renderJobs.current.get(scene.id)!.deadline=initialDeadline;
         const shared=wave.filter(scene=>!proxyFor(accountId,scene.id)?.enabled);
         if(shared.length>1){const submissionGroup={id:crypto.randomUUID(),size:shared.length};for(const scene of shared)renderJobs.current.get(scene.id)!.submissionGroup=submissionGroup;}
       }
@@ -950,7 +1012,7 @@ function App() {
     catch(error){if(request===importReadId.current)setNotice(errorInfo(error).raw);}
     finally{if(request===importReadId.current)setImportReading(false)}
   }
-  function sceneErrorReport(scene:Scene){const accountId=accountForScene(scene,settingsRef.current);const stage=status?.workerProgress?.filter(row=>row.sceneId===scene.id&&row.output===settingsRef.current.output&&(row.accountId===undefined||row.accountId===accountId)).at(-1);return JSON.stringify({version:status?.version||'unknown',time:new Date().toISOString(),output:settingsRef.current.output,sceneId:scene.id,accountId:accountForScene(scene,settingsRef.current),requestedConcurrency:settingsRef.current.requestedConcurrency,executionConcurrency:status?.accounts?.find(account=>account.id===accountForScene(scene,settingsRef.current))?.executionConcurrency,phase:stage?.phase,observation:stage?.observation,error:scene.error},null,2)}
+  function sceneErrorReport(scene:Scene){const accountId=accountForScene(scene,settingsRef.current);const stage=status?.workerProgress?.filter(row=>row.sceneId===scene.id&&row.output===settingsRef.current.output&&(row.accountId===undefined||row.accountId===accountId)).at(-1);return JSON.stringify({version:status?.version||'unknown',time:new Date().toISOString(),output:settingsRef.current.output,sceneId:scene.id,accountId:accountForScene(scene,settingsRef.current),requestedConcurrency:settingsRef.current.requestedConcurrency,executionConcurrency:status?.accounts?.find(account=>account.id===accountForScene(scene,settingsRef.current))?.executionConcurrency,phase:stage?.phase,previousPhase:stage?.previousPhase,submitted:stage?.submitted,sentAt:stage?.sentAt,submittedAt:stage?.submittedAt,observation:stage?.observation,error:scene.error},null,2)}
   async function copySceneError(scene:Scene){
     const text=sceneErrorReport(scene);
     try{if(window.museTransport?.copyError)await window.museTransport.copyError(text);else await navigator.clipboard.writeText(text);setNotice(`Đã sao chép lỗi ô ${scene.id}.`)}catch{downloadSceneError(scene);setNotice('Đã tải báo cáo lỗi TXT vì không ghi được clipboard.')}
@@ -1084,7 +1146,7 @@ function App() {
         return <article key={scene.id} className={`scene-card ${!scene.enabled ? 'disabled-card' : ''} status-${scene.status}`} data-testid={`scene-${scene.id}`}>
           <header className="scene-header"><span className="scene-number">#{String(scene.id).padStart(2, '0')}</span><span className={`status-badge ${scene.status}`}>{scene.status === 'running' && <LoaderCircle className="spin" size={10}/>}{statusNames[scene.status]}</span><label className="scene-enable"><input type="checkbox" aria-label={`Bật cảnh ${scene.id}`} checked={scene.enabled} disabled={locked} onChange={e => changeScene(scene.id, { enabled: e.target.checked }, false)}/>Bật</label><span className="same-account-tag" title={status?.accounts?.find(account=>account.id===accountFor(scene.id))?.label}>{`Muse ${String(accountFor(scene.id)).padStart(2,'0')}`}</span></header>
           <div className="card-content">{scene.outputName&&<h3 className="scene-title" title={scene.outputName}>[{scene.id}] {scene.outputName}</h3>}<div className="scene-sync"><label><input type="checkbox" aria-label={`Chọn đồng bộ cảnh ${scene.id}`} checked={scene.syncSelected!==false} disabled={locked} onChange={e=>changeScene(scene.id,{syncSelected:e.target.checked},false)}/>Đồng bộ</label><button className="micro-button" aria-label={`Chỉnh cài đặt ô ${scene.id}`} aria-pressed={editingScene.id===scene.id} onClick={()=>setFocusedScene(scene.id)}>Chỉnh ô</button></div><p className="scene-config">{currentSettings.aspectRatio} · {settings.output==='image'?currentSettings.imageResolution.toUpperCase():`${currentSettings.resolution.toUpperCase()} · ${currentSettings.duration}s`}</p>{multipleAccounts&&status?.multiAccount&&<label className="scene-account-selector">Tài khoản Muse <select aria-label={`Tài khoản cảnh ${scene.id}`} value={accountFor(scene.id)} disabled={connectionLocked} onChange={e=>changeScene(scene.id,{accountId:Number(e.target.value)})}>{status.accounts?.map(account=><option key={account.id} value={account.id}>{String(account.id).padStart(2,'0')} · {account.label} · {accountStateName(account)}</option>)}</select></label>}{embeddedLogin&&proxyButton(accountFor(scene.id),scene.id)}{multipleAccounts && settings.mode==='muse' && !accountReady(scene) && <p className="source-note red">Chưa xác minh Muse {String(accountFor(scene.id)).padStart(2,'0')}. <button className="micro-button" disabled={connectionLocked} onClick={()=>void connectAccount(false,accountFor(scene.id))}>Đăng nhập</button></p>}
-            {stage&&<p className="worker-phase" role="status">{({'preparing':'Chuẩn bị luồng','checking-session':'Kiểm tra phiên','opening-page':'Tải trang Muse','waiting-editor':'Chuẩn bị ô Message','waiting-attachment':'Chờ Muse dọn ảnh của lượt đã gửi','cancelled-provider':'Đã dừng ô · chờ Muse kết thúc tác vụ đã nhận','waiting-serial':'Tự chuyển tuần tự · chờ đến lượt','waiting-slot':'Chờ ô trống trên tài khoản','waiting-cohort':'Đã sẵn sàng · chờ các ô cùng lượt để gửi đồng thời','waiting-provider':'Chờ Muse kết thúc lượt trước','sending':'Đang gửi prompt','submitted':'Đã gửi yêu cầu · chờ tệp mới, tối đa 250 giây','reply-received':'Muse đã trả lời · đang kiểm tra kết quả','timeout':'Hết thời gian chờ Muse','recovering':'Nhận lại tệp đã tạo · không gửi prompt','downloading':'Đang tải kết quả'} as Record<string,string>)[stage.phase]||stage.phase}{stage.startedAt?` · ${Math.max(0,Math.floor((Date.now()-stage.startedAt)/1000))}s`:''}</p>}
+            {stage&&<p className="worker-phase" role="status">{({'preparing':'Chuẩn bị luồng','checking-session':'Kiểm tra phiên','opening-page':'Tải trang Muse','waiting-editor':'Chuẩn bị ô Message','waiting-attachment':'Chờ Muse dọn ảnh của lượt đã gửi','cancelled-provider':'Đã dừng ô · chờ Muse kết thúc tác vụ đã nhận','waiting-serial':'Tự chuyển tuần tự · chờ đến lượt','waiting-slot':'Chờ ô trống trên tài khoản','waiting-cohort':'Đã sẵn sàng · chờ các ô cùng lượt để gửi đồng thời','waiting-composer':'Đang chờ ô soạn Muse','waiting-provider':'Chờ Muse kết thúc lượt trước','sending':'Đang gửi prompt','submitted':'Đã gửi yêu cầu · chờ tệp mới, tối đa 250 giây','reply-received':'Muse đã trả lời · đang kiểm tra kết quả','timeout':'Hết thời gian chờ Muse','recovering':'Nhận lại tệp đã tạo · không gửi prompt','downloading':'Đang tải kết quả'} as Record<string,string>)[stage.phase]||stage.phase}{stage.startedAt?` · ${Math.max(0,Math.floor((Date.now()-stage.startedAt)/1000))}s`:''}</p>}
             {sceneBusy && <p className="source-note">{scene.enhancing ? 'AI Enhance' : scene.activeOutput === 'image' ? 'Tác vụ ảnh' : 'Tác vụ video'} đang dùng bản chụp thiết lập lúc bắt đầu. Bạn có thể sửa cho lượt tiếp theo.</p>}
             <div className="video-preview">{media ? <>{media.kind === 'image' ? <button className="image-open" aria-label={`Xem ảnh cảnh ${scene.id}`} onClick={() => { setViewerNatural(false); setViewer({ id: scene.id, media:{...media,outputName:scene.outputName} }); }}><img className="generated-image" loading="lazy" decoding="async" src={media.url} alt={`Ảnh kết quả cảnh ${scene.id}`}/></button> : <video src={media.url} controls playsInline preload="none" aria-label={`Video cảnh ${scene.id}`}/>} {media.demo && <span className="preview-label">{media.kind === 'image' ? 'ẢNH KIỂM THỬ' : 'CLIP KIỂM THỬ'}</span>}</> : <div className="empty-video">{scene.status === 'running' ? <LoaderCircle className="spin" size={25}/> : settings.output === 'image' ? <ImagePlus size={23}/> : <Clapperboard size={23}/>}<span>{scene.status === 'running' ? scene.enhancing ? 'Đang trau chuốt prompt…' : settings.mode==='demo'?'Đang tạo bản kiểm thử…':stage?.phase==='downloading'?'Đang tải tệp từ Muse…':'Đang chờ tệp mới từ Muse…' : scene.status === 'queued' ? 'Đang chờ đến lượt…' : scene.status === 'error' ? `Tạo ${outputLabel} thất bại` : !scene.enabled ? 'Cảnh đã tắt' : `Chưa khởi tạo ${outputLabel}`}</span>{scene.status === 'running' && <small>Có thể mất vài phút</small>}</div>}</div>
             {sceneBusy&&stage?.observation&&<div className="scene-observation">{stage.observation.batchSize&&<p>Một yêu cầu Muse · {stage.observation.batchSize} prompt · tối đa 250 giây</p>}<p>{stage.observation.visibleVideos||stage.observation.visibleImages?`Phát hiện ${settings.output==='video'?stage.observation.visibleVideos:stage.observation.visibleImages} nguồn ${outputLabel} mới của lượt này`:stage.observation.assistantReplies?'Muse đã trả lời nhưng chưa thấy video/ảnh phù hợp.':'Chưa thấy phản hồi tạo nội dung.'}</p>{stage.observation.reply&&<details><summary>Phản hồi gần nhất của Muse</summary><pre>{stage.observation.reply}</pre></details>}<button className="micro-button" aria-label={`Sao chép trạng thái cảnh ${scene.id}`} onClick={()=>void copySceneError(scene)}><Copy size={13}/>Sao chép trạng thái</button><button className="micro-button" aria-label={`Tải trạng thái TXT cảnh ${scene.id}`} onClick={()=>downloadSceneError(scene)}><Download size={13}/>Tải trạng thái TXT</button></div>}

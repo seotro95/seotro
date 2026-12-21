@@ -24,7 +24,7 @@ const FIELD = 'textarea:not([data-hatch-composer-prehydration-input="true"]):not
 const NAMED_EDITOR = ['Message', 'Message Muse', 'Tin nhắn', 'Nhập tin nhắn'].flatMap(label => FIELD.split(', ').flatMap(field =>
   [`${field}[aria-label="${label}" i]:visible`, `${field}[placeholder="${label}" i]:visible`]
 )).concat('[data-lexical-editor="true"][contenteditable="true"]:visible').map(selector => `${selector}:not([data-message-item] *)`).join(', ');
-const NEW_CHAT = /^(new chat|new conversation|new thread|cuộc trò chuyện mới|cuộc hội thoại mới|trò chuyện mới|chat mới|bắt đầu trò chuyện)(?:\s*(?:\([^)]{1,30}\)|\[[^\]]{1,30}\]|(?:ctrl|cmd|alt|⌘)[+\s].{0,20}))?$/i;
+const NEW_CHAT = /^(?:(?:(?:start|create) (?:a )?)?new (?:chat|conversation|thread)|cuộc trò chuyện mới|cuộc hội thoại mới|trò chuyện mới|chat mới|bắt đầu trò chuyện|tạo cuộc trò chuyện mới)(?:\s*(?:\([^)]{1,30}\)|\[[^\]]{1,30}\]|(?:ctrl|cmd|alt|⌘)[+\s].{0,20}))?$/i;
 const MESSAGES = '[data-message-item]';
 const STOP = '[data-testid="hatch-composer-stop-button"]';
 const NOTICE = '[data-testid="assistant-response-error-notice"]';
@@ -91,7 +91,7 @@ const pause = (ms, signal) => new Promise((resolve, reject) => {
 
 export class MuseBrowser {
   constructor({ profileRoot, accountProfile, serviceURL = 'https://muse.ai/', launchOptions, sessionFactory, onVerified, timeoutMs = RENDER_TIMEOUT_MS, pollMs = 500, quietMs = 1500, composerTimeoutMs = 45000, submitTimeoutMs = 15000, replyQuietMs = 1500, maxConcurrency = 1 } = {}) {
-    this.nativeFileQueue=new MediaQueue(1);
+    this.nativeFileQueues=new WeakMap();
     this.profileRoot = profileRoot;
     this.serviceURL = serviceURL;
     this.launchOptions = launchOptions;
@@ -425,14 +425,15 @@ export class MuseBrowser {
     if(!this.account(1).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Đăng nhập Muse và kiểm tra phiên trước khi bật song song.',401);
     // A verified single-chat page without New chat cannot provide independent
     // worker conversations. Avoid opening four redundant copies per account.
-    if(allowSharedFastPath&&!await this.newChatControl(this.active.page)){this.concurrencyProbe.state='unavailable';throw Object.assign(fail('MUSE_PARALLEL_UNVERIFIED','Trang hiện tại dùng một cuộc trò chuyện; chuyển sang gửi trong cùng chat.',409),{parallelReason:'MUSE_NEW_CHAT_UNAVAILABLE'})}
+    const hasNewChat=Boolean(await this.newChatControl(this.active.page));
+    if(allowSharedFastPath&&!hasNewChat){this.concurrencyProbe.state='unavailable';throw Object.assign(fail('MUSE_PARALLEL_UNVERIFIED','Trang hiện tại dùng một cuộc trò chuyện; chuyển sang gửi trong cùng chat.',409),{parallelReason:'MUSE_NEW_CHAT_UNAVAILABLE'})}
     const owned=this.active;const pages=new Set();const lanes=[];let next=0;let failure;
     // Let in-flight page creation settle before closing any probe. Closing
     // targets while Chromium is creating sibling targets can stall on Windows.
     const stop=()=>{failure||=signal.reason||fail('ABORTED','Đã dừng chuẩn bị tài khoản.')};
     const dispose=async()=>{for(const page of pages)await(owned.destroyWorkerPage?owned.destroyWorkerPage(page):page.close()).catch(()=>{})};
     signal.addEventListener('abort',stop,{once:true});
-    const probe=async()=>{while(!failure&&next<count){next++;let page;try{
+    const probe=async(limit=count)=>{while(!failure&&next<count&&limit-- > 0){next++;let page;try{
       signal.throwIfAborted();page=await this.createWorkerPage();pages.add(page);if(failure)return;signal.throwIfAborted();
       await page.goto(this.workerURL(),{waitUntil:'domcontentloaded',timeout:45000});
       if(!this.conversationURL(page)||!await this.authenticated(page))throw fail('MUSE_PARALLEL_UNVERIFIED','Trang luồng riêng chưa dùng được phiên Muse đã đăng nhập; cần dùng lại trang đăng nhập để chạy tuần tự.',409);
@@ -440,9 +441,13 @@ export class MuseBrowser {
       lanes.push({page,url:this.conversationURL(page),busy:false});this.concurrencyProbe.checked++;
     }catch(error){if(!failure)failure=error}}};
     try{
-      await Promise.all(Array.from({length:Math.min(4,count)},probe));if(failure)throw failure;signal.throwIfAborted();
+      // The active chat may hide the action while the worker workspace
+      // exposes it. Probe one new view before opening the rest in that case.
+      if(!hasNewChat)await probe(1);
+      await Promise.all(Array.from({length:Math.min(4,count-next)},()=>probe()));
+      if(failure)throw failure;signal.throwIfAborted();
       this.parallelRoutes=lanes;this.maxConcurrency=count;this.concurrencyProbe.state='ready';
-      return {executionConcurrency:count,message:`Đã chuẩn bị sẵn ${count} trang Muse riêng; các ô gửi cùng lượt sau khi nhập đủ prompt. Không đợi kết quả ô trước.`};
+      return {executionConcurrency:count,parallelStrategy:'workers',message:`Đã chuẩn bị sẵn ${count} trang Muse riêng; các ô gửi cùng lượt sau khi nhập đủ prompt. Không đợi kết quả ô trước.`};
     }catch(error){await dispose();this.concurrencyProbe.state='unavailable';if(signal.aborted||/MUSE_LOGIN_REQUIRED|MUSE_SESSION_|MUSE_CHAT_BUSY/.test(error.message))throw error;throw Object.assign(fail('MUSE_PARALLEL_UNVERIFIED','Chưa chuẩn bị được các trang Muse riêng để chạy đồng thời.',409),{parallelReason:error.message.split(':')[0]})}finally{signal.removeEventListener('abort',stop)}
   }
   async useSharedConversation(count,signal){
@@ -450,7 +455,7 @@ export class MuseBrowser {
     signal.throwIfAborted();await this.closePreparedPages();await this.refreshActive({includeDetails:false});if(!this.account(1).authenticated)throw fail('MUSE_LOGIN_REQUIRED','Cần đăng nhập Muse.',401);
     const frame=await this.prepareConversation(this.active.page,{reuse:true});const editor=await this.findComposer(frame)||await this.initialComposer(frame)||await this.waitForComposer(frame);if((await this.editorText(editor)).trim())throw fail('MUSE_DRAFT_EXISTS','Ô Muse có bản nháp; chưa ghi đè.',409);
     this.parallelStrategy='shared-conversation';this.maxConcurrency=Math.min(count,6);this.concurrencyProbe={requested:count,checked:this.maxConcurrency,state:'ready',strategy:'shared-conversation'};
-    return {executionConcurrency:this.maxConcurrency,parallelStrategy:'shared-conversation',message:`Gửi ${this.maxConcurrency} tin nhắn liên tiếp trong cùng cuộc trò chuyện, không đợi kết quả trước. Các ô còn lại chờ.`};
+    return {executionConcurrency:this.maxConcurrency,parallelStrategy:'shared-conversation',message:'Muse đang mở một cuộc trò chuyện. Studio gửi nhóm tiếp theo khi ô soạn sẵn sàng.'};
   }
   acquireComposer(signal){
     signal.throwIfAborted();return new Promise((resolve,reject)=>{
@@ -519,14 +524,17 @@ export class MuseBrowser {
   }
   async prepareEmptyComposer(page,signal,onStage=()=>{}){
     const deadline=Date.now()+Math.min(this.composerTimeoutMs,18000);
-    const allowRemoveAt=Date.now()+2000;
+    const checkedAt=Date.now();
     let clicked=false;
     for(;;){
       signal.throwIfAborted();
       const editor=await this.findComposer(page)||await this.initialComposer(page)||await this.waitForComposer(page);
       if((await this.editorText(editor)).trim())throw fail('MUSE_DRAFT_EXISTS','Ô soạn Muse đang có bản nháp. Nội dung được giữ nguyên.',409);
       const previous=this.ownedAttachments.get(page);
-      const removeId=previous?.acknowledged&&!clicked&&Date.now()>=allowRemoveAt?randomUUID():undefined;
+      // Once Muse has started or finished the previous request, the composer
+      // is free. Give the UI a short chance to clear the acknowledged image.
+      const grace=previous?.composerReleased?240:2000;
+      const removeId=previous?.acknowledged&&!clicked&&Date.now()-checkedAt>=grace?randomUUID():undefined;
       const state=await editor.evaluate(composerAttachments,{ownedSource:previous?.source,removeId});
       if(!state.sources.length){this.ownedAttachments.delete(page);return editor;}
       if(!previous||state.sources.length!==1||state.sources[0]!==previous.source){
@@ -543,7 +551,12 @@ export class MuseBrowser {
         const remove=page.locator(`[data-muse-studio-remove-attachment="${state.removeId}"]`);
         // Click the provider's remove action for this exact acknowledged
         // preview. Do not remove DOM or overwrite the composer to clear it.
-        clicked=await remove.click({timeout:1200,noWaitAfter:true}).then(()=>true,()=>false);
+        try{
+          const keyboard=await remove.evaluate(node=>node.tagName==='BUTTON'&&node.type==='button',undefined,{timeout:1200});
+          if(keyboard)await remove.press('Enter',{timeout:1200});
+          else await remove.click({timeout:1200,noWaitAfter:true});
+          clicked=true;
+        }catch{clicked=false;}
       }
       if(Date.now()>=deadline)throw fail('MUSE_COMPOSER_ATTACHMENT_STUCK','Ảnh của lượt trước vẫn còn trong ô soạn Muse. Ô này chưa gửi prompt.',409);
       await pause(180,signal);
@@ -630,7 +643,7 @@ export class MuseBrowser {
     if (this.workers.size >= MAX_ACCOUNT_LANES) throw fail('MUSE_CONCURRENCY_LIMIT', 'Đã chạy đủ 10 ô trên tài khoản Muse.', 429);
     const key = randomUUID();
     this.workers.set(key, null);
-    const progress = { batchId: batchId || null, sceneId: sceneId || null, output, phase: 'preparing', submitted: false, active: true, startedAt: Date.now() };
+    const progress = { batchId: batchId || null, sceneId: sceneId || null, output, phase: 'preparing', submitted: false, active: true, startedAt: Date.now(), submissionGroupId:submissionGroup?.id };
     this.workerStages.set(key, progress);
     while (this.workerStages.size > 64) {
       const oldest = [...this.workerStages].find(([, stage]) => !stage.active);
@@ -682,7 +695,7 @@ export class MuseBrowser {
       signal.throwIfAborted();
       if (!sharedConversation&&await conversation.locator(STOP).first().isVisible().catch(() => false)) throw fail('MUSE_CHAT_BUSY', 'Cuộc trò chuyện này đang xử lý yêu cầu khác. Chưa gửi prompt.', 409);
       if (checkOnly) return { ready: true, message: 'Đã mở được ô Message trong trang luồng riêng. Chưa gửi prompt hoặc yêu cầu tạo nội dung.', details: await this.composerDiagnostics(page) };
-      const result = await this.sendTurn({ page: conversation, prompt, image, output, signal,batchId,sceneId,submissionGroup,sharedConversation,trackAtStart:reuseLogin, onSubmit: () => { sending = true; progress.phase = 'sending';progress.sentAt=Date.now(); }, beforeSubmit:submitBarrier?()=>submitBarrier.ready():undefined,onObservation: details=>{progress.observation=details;}, onStage: phase => { progress.phase = phase; if (phase === 'submitted'){progress.submitted = true;progress.submittedAt=Date.now();} } });
+      const result = await this.sendTurn({ page: conversation, prompt, image, output, signal,batchId,sceneId,submissionGroup,sharedConversation,trackAtStart:reuseLogin, onSubmit: () => { sending = true; progress.phase = 'sending';progress.sentAt=Date.now(); }, beforeSubmit:submitBarrier?()=>submitBarrier.ready():undefined,onComposerReleased:()=>{progress.composerReleased=true;},onObservation: details=>{progress.observation=details;}, onStage: phase => { progress.phase = phase; if (phase === 'submitted'){progress.submitted = true;progress.submittedAt=Date.now();} } });
       if(result.captionPending)this.pendingCaptions.add(conversationKey);
       if (output === 'image' && batchId && sceneId && result.fingerprint) {
         let batch = this.imageBatches.get(batchId);
@@ -696,6 +709,7 @@ export class MuseBrowser {
       }
       progress.phase = 'done'; return result;
     } catch (error) {
+      progress.previousPhase=progress.phase;
       progress.phase = signal.aborted ? /TIMEOUT/.test(signal.reason?.message||'')?'timeout':'cancelled' : 'error';
       const wrapped=Object.assign(new Error(error.message),{status:error.status,notSubmitted:!sending,safeSerialRetry:error.safeSerialRetry===true,parallelFailure:parallelAttempt&&!signal.aborted&&((!sending&&!/MUSE_LOGIN_|MUSE_SESSION_|MUSE_WORKSPACE_ORIGIN|MUSE_DRAFT_|MUSE_ATTACHMENT_|MUSE_UPLOAD_/.test(error.message))||/MUSE_SHARED_CONVERSATION|MUSE_PARALLEL_LIMIT|MUSE_SUBMIT_NOT_ACKNOWLEDGED|MUSE_TIMEOUT/.test(error.message))});
       throw signal.aborted?signal.reason:wrapped;
@@ -742,33 +756,53 @@ export class MuseBrowser {
     let rows=input.filter(row=>!row.done);let release;let sent=false;let overlapped=false;const downloads=new Set(),attempts=new Map(),unsupportedSince=new Map(),failedSources=new Map(),candidatesFor=new Map(),bindings={};
     const rejectPending=error=>rows.forEach(row=>{if(!row.done)row.reject(error)});
     try{
+      for(const row of rows)row.onStage('waiting-composer');
       release=await this.acquireComposer(group.control.signal);
       for(const row of rows)if(row.signal.aborted)row.reject(row.signal.reason);
       rows=rows.filter(row=>!row.done);if(!rows.length)return;
       if(this.parallelStrategy!=='shared-conversation')throw fail('MUSE_PARALLEL_UNVERIFIED','Đã chuyển sang tuần tự trước khi gửi lượt gộp.',409);
       const page=rows[0].page,output=rows[0].output;const marker=`studio-batch-${randomUUID()}`;
-      const budget=Math.min(...rows.map(row=>row.createdAt+this.timeoutMs));const snapshot=await page.evaluate(inspectBatchDOM,{captureOnly:true,output});const baseline=snapshot.keys;
-      let editor=await this.prepareEmptyComposer(page,group.control.signal,stage=>rows.forEach(row=>row.onStage(stage)));
-      rows.forEach((row,index)=>row.label=`CLIP_${String(row.sceneId||index+1).padStart(3,'0')}_${marker.slice('studio-batch-'.length, 'studio-batch-'.length+8)}`);
-      const prefixes=rows.map(row=>{const at=row.prompt.indexOf('\nScene:\n');return at<0?null:{head:row.prompt.slice(0,at),scene:row.prompt.slice(at+8)}});
-      const common=prefixes.every(value=>value&&value.head===prefixes[0]?.head)?prefixes[0].head:'';
-      rows.forEach((row,index)=>{row.sourceClip=Number((prefixes[index]?.scene||row.prompt).trim().match(/^CLIP[ _-]*(\d{1,4})\b/i)?.[1])||undefined});
-      const tasks=rows.map((row,index)=>`[BEGIN_CLIP ${row.label} ${row.fileToken}]\n${common?prefixes[index].scene:row.prompt}\n[END_CLIP ${row.fileToken}]`).join('\n\n');
-      const message=`[${marker}]\nCreate ${rows.length} independent ${output==='video'?'video':'image'} file${rows.length===1?'':'s'} now in this ONE request. Each task below is a separate output; use the available generation tool for every task. ${output==='video'?'Keep the requested duration for EACH video; do not stitch the tasks into one long film. Include a final list with one real downloadable video attachment or working download link per completed clip, labelled with the exact CLIP code. Keep links and labels together even if previews were sent earlier.':''} Do not just write a plan or ask whether to start.\nFor each result, put its CLIP label in the same list item or heading as its native attachment or real download link. Preserve the real working URL; never invent file paths or rename files just for tracking. If a task cannot be generated, give its label and concrete reason.\n\n${common?'Apply these instructions to EACH task:\n'+common+'\n\n':''}${tasks}`;
-      const maxLength=Number(await editor.getAttribute('maxlength'));if(maxLength>0&&message.length>maxLength)throw fail('MUSE_BATCH_TOO_LONG','Yêu cầu gộp vượt độ dài Muse cho phép. Chưa gửi prompt; chuyển sang từng ô và giữ đủ nội dung.',409);
-      const attachment=rows[0].image?await this.attach(page,rows[0].image,group.control.signal):null;
-      editor=await this.writeMessage(page,message,group.control.signal);group.control.signal.throwIfAborted();
-      await this.confirmComposerAttachment(editor,attachment,marker,group.control.signal);
-      for(const row of rows){row.onSubmit();this.sharedSignals.set(row.fileToken,row.signal)}sent=true;
-      await editor.press('Enter');
+      const budget=Date.now()+this.timeoutMs;
+      let snapshot,attachment;
+      // The same WebContents cannot use the native file viewer and the
+      // composer at once. Remote generations and direct transfers still overlap.
+      await this.nativeQueueFor(page).run(async()=>{
+        for(const row of rows)if(row.signal.aborted)row.reject(row.signal.reason);
+        rows=rows.filter(row=>!row.done);
+        if(!rows.length)return;
+        snapshot=await page.evaluate(inspectBatchDOM,{captureOnly:true,output});
+        let editor=await this.prepareEmptyComposer(page,group.control.signal,stage=>rows.forEach(row=>row.onStage(stage)));
+        rows.forEach((row,index)=>row.label=`CLIP_${String(row.sceneId||index+1).padStart(3,'0')}_${marker.slice('studio-batch-'.length, 'studio-batch-'.length+8)}`);
+        const prefixes=rows.map(row=>{const at=row.prompt.indexOf('\nScene:\n');return at<0?null:{head:row.prompt.slice(0,at),scene:row.prompt.slice(at+8)}});
+        const common=prefixes.every(value=>value&&value.head===prefixes[0]?.head)?prefixes[0].head:'';
+        rows.forEach((row,index)=>{row.sourceClip=Number((prefixes[index]?.scene||row.prompt).trim().match(/^CLIP[ _-]*(\d{1,4})\b/i)?.[1])||undefined});
+        const tasks=rows.map((row,index)=>`[BEGIN_CLIP ${row.label} ${row.fileToken}]\n${common?prefixes[index].scene:row.prompt}\n[END_CLIP ${row.fileToken}]`).join('\n\n');
+        const message=`[${marker}]\nCreate ${rows.length} independent ${output==='video'?'video':'image'} file${rows.length===1?'':'s'} now in this ONE request. Each task below is a separate output; use the available generation tool for every task. ${output==='video'?'Keep the requested duration for EACH video; do not stitch the tasks into one long film. Include a final list with one real downloadable video attachment or working download link per completed clip, labelled with the exact CLIP code. Keep links and labels together even if previews were sent earlier.':''} Do not just write a plan or ask whether to start.\nFor each result, put its CLIP label in the same list item or heading as its native attachment or real download link. Preserve the real working URL; never invent file paths or rename files just for tracking. If a task cannot be generated, give its label and concrete reason.\n\n${common?'Apply these instructions to EACH task:\n'+common+'\n\n':''}${tasks}`;
+        const maxLength=Number(await editor.getAttribute('maxlength'));if(maxLength>0&&message.length>maxLength)throw fail('MUSE_BATCH_TOO_LONG','Yêu cầu gộp vượt độ dài Muse cho phép. Chưa gửi prompt; chuyển sang từng ô và giữ đủ nội dung.',409);
+        attachment=rows[0].image?await this.attach(page,rows[0].image,group.control.signal):null;
+        editor=await this.writeMessage(page,message,group.control.signal);group.control.signal.throwIfAborted();
+        await this.confirmComposerAttachment(editor,attachment,marker,group.control.signal);
+        for(const row of rows){row.onSubmit();this.sharedSignals.set(row.fileToken,row.signal)}sent=true;
+        await editor.press('Enter');
+      },group.control.signal);
+      if(!rows.length)return;
+      const baseline=snapshot.keys;
       let revealToken,nextRevealAt=0,revealIndex=0,deliveryConfirmed=false;
       let acknowledged=false,lastSignature='',stableSince=Date.now();const ackDeadline=Date.now()+Math.min(this.submitTimeoutMs,this.timeoutMs);
       while(Date.now()<budget&&!group.cancelled){
         if(this.sharedSignals.size>rows.length)overlapped=true;
         if(rows.every(row=>row.done))return;
-        if([...this.sharedSignals.values()].every(signal=>signal.aborted)){
-          if(!this.sharedStopPromise)this.sharedStopPromise=(async()=>{await page.locator(STOP).first().evaluate(button=>button.click(),undefined,{timeout:3000}).catch(()=>{});await pause(200)})();
-          await this.sharedStopPromise;for(const row of rows)if(!row.done)row.reject(row.signal.reason||fail('ABORTED','Đã dừng lượt tạo.'));return;
+        const activeSignals=[...this.sharedSignals.values()];
+        if(activeSignals.every(signal=>signal.aborted)){
+          // A deadline ends Studio's wait. Leave accepted Muse work alone so
+          // the resulting file can still be recovered later.
+          const onlyTimeouts=activeSignals.every(signal=>/MUSE_(?:TIMEOUT|WAIT_LIMIT|LOCAL_TIMEOUT)/.test(signal.reason?.message||''));
+          if(!onlyTimeouts){
+            if(!this.sharedStopPromise)this.sharedStopPromise=(async()=>{await page.locator(STOP).first().evaluate(button=>button.click(),undefined,{timeout:3000}).catch(()=>{});await pause(200)})();
+            await this.sharedStopPromise;
+          }
+          for(const row of rows)if(!row.done)row.reject(row.signal.reason||fail('ABORTED','Đã dừng lượt tạo.'));
+          return;
         }
         const state=await page.evaluate(inspectBatchDOM,{marker,rows:rows.map(row=>({fileToken:row.fileToken,label:row.label,sourceClip:row.sourceClip})),baseline,baselineTexts:snapshot.texts,acknowledged,bindings,output,revealToken,allowScopedLabels:!overlapped,allowSingle:!overlapped&&rows.length===1&&this.sharedSignals.size===1});
         revealToken=undefined;
@@ -806,7 +840,11 @@ export class MuseBrowser {
         // An acknowledged user bubble alone never releases the next chat turn.
         // An explicit started-generation reply also frees the composer for an
         // additional card; it never marks the current result as completed.
-        if(release&&!state.streaming&&(Object.keys(state.matches).length||replyStarted(state.text))){release();release=null}
+        if(release&&acknowledged&&!state.streaming&&(Object.keys(state.matches).length||replyStarted(state.composerReplyText))){
+          if(attachment)attachment.composerReleased=true;
+          release();release=null;
+          for(const row of rows)row.onComposerReleased?.();
+        }
         if(deliveryConfirmed&&!state.streaming&&!downloads.size&&!state.media.length&&Date.now()-stableSince>=30000)
           throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo đã giao video nhưng không thấy tệp tải trong cuộc trò chuyện. Không gửi lại prompt.',409);
         if(!deliveryConfirmed&&!state.streaming&&!state.media.length&&state.text&&Date.now()-stableSince>=this.replyQuietMs){
@@ -973,7 +1011,11 @@ export class MuseBrowser {
           onStage('downloading');
           const reportedVideo=output==='video'&&!sharedConversation?actualVideoDetails(result.contextText):undefined;
           const previewWaitMs=Math.max(500,Math.min(16000,deadline-Date.now()));
-          try{return {...await this.downloadMedia(page,{...media,reportedVideo,previewWaitMs},output,signal),captionPending:!sharedConversation&&output==='video'&&result.streaming}}
+          try{
+            const value=await this.downloadMedia(page,{...media,reportedVideo,previewWaitMs},output,signal);
+            if(attachment)attachment.composerReleased=true;
+            return {...value,captionPending:!sharedConversation&&output==='video'&&result.streaming};
+          }
           catch(error){
             if(sharedConversation||signal.aborted)throw error;
             if(error.message.includes('MUSE_VIDEO_MISMATCH')){
@@ -1029,9 +1071,15 @@ export class MuseBrowser {
       if(completed)return;await pause(100);
     }
   }
+  nativeQueueFor(page){
+    const owner=page.page?.()||page;
+    let queue=this.nativeFileQueues.get(owner);
+    if(!queue){queue=new MediaQueue(1);this.nativeFileQueues.set(owner,queue);}
+    return queue;
+  }
   async downloadMedia(page,media,output,signal){
     if(output==='video'&&media.previewId){
-      return this.nativeFileQueue.run(()=>readVideoPreview(page,media,signal,async(context,item)=>{
+      return this.nativeQueueFor(page).run(()=>readVideoPreview(page,media,signal,async(context,item)=>{
         const transfer=value=>mediaQueue.run(async()=>verifyVideoResult(await this.downloadMediaNow(context,value,output,signal),media),signal);
         try{return await transfer(item)}catch(error){
           if(!item.nativeControl||item.nativeDownload||signal.aborted)throw error;
@@ -1044,12 +1092,11 @@ export class MuseBrowser {
       const result=await this.downloadMediaNow(page,value,output,signal);
       return output==='video'?verifyVideoResult(result,value):result;
     },signal);
-    if(media.nativeDownload)return this.nativeFileQueue.run(()=>work(media),signal);
+    if(media.nativeDownload)return this.nativeQueueFor(page).run(()=>work(media),signal);
     try{return await work(media)}catch(error){
       const missing=/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message);if(signal.aborted||error.message.includes('MUSE_VIDEO_MISMATCH')||!media.nativeId||!media.nativeControl||(missing&&!media.tryMissingControl))throw error;
-      // Release the shared transfer slot before waiting for this account's
-      // download control. Other accounts keep their own download capacity.
-      try{return await this.nativeFileQueue.run(()=>work({...media,nativeDownload:true}),signal)}catch(nativeError){if(missing&&!signal.aborted)throw error;throw nativeError}
+      // Serialize native actions within a view. Isolated tabs can download in parallel.
+      try{return await this.nativeQueueFor(page).run(()=>work({...media,nativeDownload:true}),signal)}catch(nativeError){if(missing&&!signal.aborted)throw error;throw nativeError}
     }
   }
   async downloadMediaNow(page,media,output,signal){

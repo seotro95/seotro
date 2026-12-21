@@ -253,6 +253,12 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   if(allowSingle&&rows.length===1&&(output!=='video'||!unclaimed.some(item=>item.ambiguous||item.nativeButton||item.uncertain))&&!matches[rows[0].fileToken]&&unclaimed.length===1)matches[rows[0].fileToken]=unclaimed[0];
   const freshReplies=replies.filter(node=>!previousTexts.has(hash(node.textContent||''))&&(!foreign(node)||captions.get(node)?.declared.size));
   const text=freshReplies.map(node=>node.innerText).join('\n\n').trim();
+  // A provider may repeat exactly the same acknowledgement for every turn.
+  // Read it from the current user turn for composer scheduling only. The
+  // historical text filter still applies to media attribution and diagnostics.
+  const composerReplyText=anchor>=0&&nextUser<0
+    ?replies.filter(node=>!foreign(node)).map(node=>node.innerText).join('\n\n').trim()
+    :'';
   const rowTexts={},general=[];
   for(const reply of freshReplies){const blocks=[...reply.querySelectorAll('p,li,h1,h2,h3,h4,h5,h6,div')].filter(node=>!node.querySelector('p,li,h1,h2,h3,h4,h5,h6,div'));for(const block of blocks.length?blocks:[reply]){const value=block.innerText?.trim();if(!value)continue;const owner=elementOwner(block);if(owner)rowTexts[owner]=[rowTexts[owner],value].filter(Boolean).join('\n\n');else general.push(value)}}
   const rowErrors={};for(const reply of freshReplies)for(const notice of reply.querySelectorAll('[data-testid="assistant-response-error-notice"]')){const owner=elementOwner(notice);if(owner)rowErrors[owner]=notice.innerText}
@@ -265,5 +271,7 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
       (/\bverified the delivered file has video\b/i.test(text)||
         new RegExp('\\ball\\s+'+rows.length+'\\s+(?:clips?|videos?)\\s+(?:are\\s+)?(?:done|complete|ready|finished)\\b','i').test(text))&&
       rows.every(row=>freshReplies.some(node=>captions.get(node)?.declared.has(row.fileToken)))));
-  return {deliveryConfirmed,anchored:anchor>=0,text,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming:Boolean(document.querySelector('[data-testid="hatch-composer-stop-button"]')?.getClientRects().length),matches,singleMedia,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&all.slice(anchor+1).some(node=>node.getAttribute('data-message-role')==='user')};
+  const stop=document.querySelector('[data-testid="hatch-composer-stop-button"]');
+  const streaming=Boolean(stop?.getClientRects().length&&getComputedStyle(stop).visibility==='visible');
+  return {deliveryConfirmed,anchored:anchor>=0,text,composerReplyText,rowTexts,rowErrors,generalText:general.join('\n\n'),replyCount:freshReplies.length,streaming,matches,singleMedia,media:media.filter(item=>item.kind===output),unclaimed:unclaimed.length,captionLinked,completedRows,replyLayout,unsupported:unsupported.filter(item=>item.kind===output),otherUserAfterAnchor:anchor>=0&&nextUser>=0};
 }

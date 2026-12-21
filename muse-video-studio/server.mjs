@@ -131,7 +131,7 @@ async function api(req, res, pathname) {
       if(action==='proxy'){await muse.setProxy(accountId,data.proxy,data.proxyScene);
         if(data.proxy?.enabled&&muse.checkProxyIP)await muse.checkProxyIP(accountId,abort.signal,data.proxyScene);
         return json(res,200,{accounts:muse.snapshot()})}
-      if (action === 'prepare') {if(!muse.prepareSingle)return json(res,200,{executionConcurrency:muse.maxConcurrency});return json(res,200,{...await muse.prepareSingle(abort.signal,data.concurrency,accountId,data.retryParallel===true),accounts:muse.snapshot()});}
+      if (action === 'prepare') {if(!muse.prepareSingle)return json(res,200,{executionConcurrency:muse.maxConcurrency});return json(res,200,{...await muse.prepareSingle(abort.signal,data.concurrency,accountId,data.retryParallel===true,data.preferIndependent===true),accounts:muse.snapshot()});}
       if (action === 'select') {if(muse.select)await muse.select(accountId);return json(res,200,{accounts:muse.snapshot()});}
       if (action === 'import') { if (!muse.supportsMultiAccount) return json(res,409,{error:'Kết nối chưa hỗ trợ nhiều tài khoản.'}); return json(res,200,{accounts:await muse.importLabels(data.labels)}); }
       if (action === 'concurrency') return json(res, 200, await muse.setConcurrency(data.concurrency, abort.signal,accountId));

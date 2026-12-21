@@ -36,6 +36,7 @@ export class MuseAccounts {
         ...session,sessionAuthenticated:saved||Boolean(session?.sessionAuthenticated??session?.authenticated),
         id,label:this.labels[index]||`Muse ${String(id).padStart(2,'0')}`,
         executionConcurrency:driver?.maxConcurrency||1,concurrencyWarning:this.fallbacks.get(id)||'',
+        parallelStrategy:driver?.parallelStrategy||'workers',
         queued:this.waiters.get(id)?.length||0,active:Boolean(driver?.active),running:this.usage.get(id)?.count||0,
         persistence,proxy:this.proxyStatus?.(id)||{supported:false}};
     });
@@ -71,17 +72,23 @@ export class MuseAccounts {
     this.fallbacks.set(id,message);this.fallbackRequested.set(id,count);this.concurrencyWarning=message;this.driver(id).maxConcurrency=1;this.driver(id).parallelStrategy='workers';
     return message;
   }
-  async prepareSingle(signal,count=this.preferredConcurrency,id=1,retryParallel=false) {
+  async prepareSingle(signal,count=this.preferredConcurrency,id=1,retryParallel=false,preferIndependent=false) {
     this.validateId(id);this.singleId=id;
     if(!isLaneCount(count))throw fail('MUSE_CONCURRENCY_INVALID','Chọn từ 1 đến 10 ô mỗi tài khoản.',400);
-    await this.driver(id).ensureComposerReady?.(signal);
-    if(!retryParallel&&this.driver(id).parallelStrategy==='shared-conversation'&&this.driver(id).concurrencyProbe?.requested===count)return {executionConcurrency:this.driver(id).maxConcurrency,preferredConcurrency:count,parallelStrategy:'shared-conversation',concurrencyWarning:this.concurrencyWarning};
-    if(!retryParallel&&count>1&&this.fallbacks.has(id)&&this.fallbackRequested.get(id)===count)return {executionConcurrency:1,preferredConcurrency:count,concurrencyWarning:this.fallbacks.get(id),serialFallback:true};
-    if(this.driver(id).maxConcurrency===count&&this.driver(id).parallelReady!==false){this.concurrencyWarning='';this.fallbacks.delete(id);this.fallbackRequested.delete(id);if(this.preferredConcurrency!==count)await this.requestConcurrency(count);return {executionConcurrency:this.driver(id).maxConcurrency,preferredConcurrency:count,concurrencyWarning:''};}
-    try{return await this.setConcurrency(count,signal,id,{allowSharedFastPath:!retryParallel})}catch(error){
+    const driver=this.driver(id);
+    await driver.ensureComposerReady?.(signal);
+    const retryIsolated=retryParallel||preferIndependent;
+    if(!retryIsolated&&driver.parallelStrategy==='shared-conversation'&&driver.concurrencyProbe?.requested===count)return {executionConcurrency:driver.maxConcurrency,preferredConcurrency:count,parallelStrategy:'shared-conversation',concurrencyWarning:this.concurrencyWarning};
+    if(!retryIsolated&&count>1&&this.fallbacks.has(id)&&this.fallbackRequested.get(id)===count)return {executionConcurrency:1,preferredConcurrency:count,concurrencyWarning:this.fallbacks.get(id),serialFallback:true};
+    if(driver.maxConcurrency===count&&driver.parallelReady!==false&&(!retryIsolated||driver.parallelStrategy!=='shared-conversation')){
+      this.concurrencyWarning='';this.fallbacks.delete(id);this.fallbackRequested.delete(id);
+      if(this.preferredConcurrency!==count)await this.requestConcurrency(count);
+      return {executionConcurrency:count,preferredConcurrency:count,...(driver.parallelStrategy?{parallelStrategy:driver.parallelStrategy}:{}),concurrencyWarning:''};
+    }
+    try{return await this.setConcurrency(count,signal,id,{allowSharedFastPath:!retryIsolated})}catch(error){
       if(count===1||signal.aborted||!/MUSE_PARALLEL_|MUSE_NEW_CHAT_UNAVAILABLE|MUSE_COMPOSER_NOT_READY/.test(error.message))throw error;
       if(error.parallelReason==='MUSE_NEW_CHAT_UNAVAILABLE'&&this.driver(id).useSharedConversation){
-        try{const result=await this.driver(id).useSharedConversation(count,signal);this.concurrencyWarning=result.executionConcurrency<count?`Muse ${id}: gửi tối đa 6 yêu cầu đồng thời trong cùng cuộc trò chuyện; các ô còn lại chờ.`:'';return {...result,preferredConcurrency:count,concurrencyWarning:this.concurrencyWarning}}catch(sharedError){if(signal.aborted)throw sharedError;}
+        try{const result=await this.driver(id).useSharedConversation(count,signal);this.concurrencyWarning=`Muse ${id} đang dùng một cuộc trò chuyện. Studio gửi nhóm kế tiếp khi ô soạn sẵn sàng.`;return {...result,preferredConcurrency:count,concurrencyWarning:this.concurrencyWarning}}catch(sharedError){if(signal.aborted)throw sharedError;}
       }
       await this.driver(id).setConcurrency(1,signal);
       return {executionConcurrency:1,preferredConcurrency:count,concurrencyWarning:this.fallback(id,error,count),serialFallback:true,message:this.fallbacks.get(id)};

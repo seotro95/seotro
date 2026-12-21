@@ -14,14 +14,14 @@ const image=await readFile(path.join(root,'public/demo-image.png'));
 const clip=await readFile(path.join(root,'public/demo.mp4'));
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function until(fn){
-  const end=Date.now()+30000;
+  const end=Date.now()+60000;
   while(!await fn()){
     if(Date.now()>end)throw new Error('Studio or the test account did not open');
     await wait(40);
   }
 }
 
-test('six image-to-video slots survive a retained attachment in both serial and shared Muse chats',{timeout:150000},async()=>{
+test('six image-to-video slots retain their files and can generate simultaneously in independent chats',{timeout:240000},async()=>{
   const profile=await mkdtemp(path.join(os.tmpdir(),'muse-attachment-batch-'));
   const fixture=createMuseFixture({image,clip});
   Object.assign(fixture.state,{
@@ -94,8 +94,11 @@ test('six image-to-video slots survive a retained attachment in both serial and 
 
     await prepare(6);
     const grouped=jobs('Grouped',7,i=>201+Math.floor(i/2));
-    const groupId=crypto.randomUUID(),submissionGroup={id:crypto.randomUUID(),size:6};
-    const groupResults=await Promise.all(grouped.map(data=>send('/api/video',{...data,batchId:groupId,submissionGroup})));
+    const groupId=crypto.randomUUID();
+    const groupKeys=Array.from({length:3},()=>crypto.randomUUID());
+    const groupResults=await Promise.all(grouped.map((data,index)=>send('/api/video',{
+      ...data,batchId:groupId,submissionGroup:{id:groupKeys[Math.floor(index/2)],size:2}
+    })));
     groupResults.forEach((result,i)=>verify(result,grouped[i],201+Math.floor(i/2)));
     assert.equal(fixture.state.submitted.length,12);
     assert.equal(fixture.state.chatMessages.length,9,'Two slots that share an image use one Muse prompt');
@@ -116,6 +119,69 @@ test('six image-to-video slots survive a retained attachment in both serial and 
     assert.match(textWhileDraft.body.error,/MUSE_DRAFT_EXISTS/);
     assert.equal(await login.locator('#attachments img').getAttribute('src'),before);
     assert.equal(fixture.state.submitted.length,12);
+
+    await login.getByRole('button',{name:'Remove attachment',exact:true}).click();
+    await studio.evaluate(()=>localStorage.setItem('muse-workstation-v1',JSON.stringify({
+      version:1,settings:{slotCount:6,requestedConcurrency:6,accountMode:'single',accountPlanMode:'expanded',videoInput:'image'},
+      scenes:Array.from({length:6},(_,index)=>({prompt:`Overlapping scene ${index+1}.`,enabled:true}))
+    })));
+    await studio.reload();
+    const scenes=Array.from({length:6},(_,index)=>studio.getByTestId(`scene-${index+1}`));
+    for(const [index,scene] of scenes.entries()){
+      const chooser=studio.waitForEvent('filechooser');
+      await scene.getByRole('button',{name:'+ Chọn ảnh nhân vật',exact:true}).click();
+      await (await chooser).setFiles({
+        name:`unique-frame-${index+1}.png`,mimeType:'image/png',buffer:Buffer.concat([image,Buffer.from([31+index])])
+      });
+    }
+    // No result is available until the fixture releases it. Each next group
+    // must start after the explicit background acknowledgement, not after the
+    // previous media finishes. All six used different reference bytes.
+    fixture.state.hold=true;
+    await studio.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
+    await until(()=>fixture.state.pending.size===6);
+    assert.equal(fixture.state.submitted.length,18);
+    assert.deepEqual(fixture.state.submitted.slice(12).map(request=>request.attachmentTag),[31,32,33,34,35,36]);
+    for(const release of [...fixture.state.pending.values()].reverse())release();
+    for(const [index,scene] of scenes.entries()){
+      const video=scene.locator('.video-preview video');
+      await video.waitFor();
+      const clipId=await video.evaluate(async player=>{
+        const bytes=await(await fetch(player.src)).arrayBuffer();
+        return new DataView(bytes).getUint32(bytes.byteLength-4);
+      });
+      const request=fixture.state.submitted.find(value=>value.prompt.includes(`Overlapping scene ${index+1}.`));
+      assert.equal(clipId,request?.id);
+    }
+    assert.equal(fixture.state.submitted.length,18);
+
+    // Move from a shared workspace to a provider that exposes independent
+    // conversations. The next render must upgrade rather than retain the
+    // earlier shared fallback. No output is released until all six arrive.
+    fixture.state.newChat=true;
+    fixture.state.chatRoutes=true;
+    fixture.state.sharedHistory=true;
+    await login.reload();
+    for(const [index,scene] of scenes.entries()){
+      await scene.getByLabel(`Kịch bản cảnh ${index+1}`,{exact:true}).fill(`Parallel scene ${index+1}.`);
+    }
+    await studio.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
+    await until(()=>fixture.state.pending.size===6);
+    const parallel=fixture.state.submitted.slice(18);
+    assert.equal(parallel.length,6);
+    assert.equal(new Set(parallel.map(request=>request.path)).size,6,'Six requests use six separate Muse chats');
+    assert.deepEqual(parallel.map(request=>request.attachmentTag).sort((a,b)=>a-b),[31,32,33,34,35,36]);
+    for(const release of [...fixture.state.pending.values()].reverse())release();
+    for(const [index,scene] of scenes.entries()){
+      const video=scene.locator('.video-preview video');
+      await video.waitFor();
+      const clipId=await video.evaluate(async player=>{
+        const bytes=await(await fetch(player.src)).arrayBuffer();
+        return new DataView(bytes).getUint32(bytes.byteLength-4);
+      });
+      assert.equal(clipId,parallel.find(value=>value.prompt.includes(`Parallel scene ${index+1}.`))?.id);
+    }
+    assert.equal(fixture.state.submitted.length,24);
   }finally{
     fixture.releaseAll();
     await desktop?.close();
