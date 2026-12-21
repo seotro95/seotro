@@ -21,13 +21,13 @@ async function until(fn){
   }
 }
 
-test('six image-to-video slots retain their files and can generate simultaneously in independent chats',{timeout:240000},async()=>{
+test('six image-to-video slots submit before any result in shared and independent chats',{timeout:240000},async()=>{
   const profile=await mkdtemp(path.join(os.tmpdir(),'muse-attachment-batch-'));
   const fixture=createMuseFixture({image,clip});
   Object.assign(fixture.state,{
     behavior:'video',newChat:false,uniqueVideos:true,persistComposerAttachment:true,
     omitAttribution:true,labelReplies:true,separateCaptions:true,labelOnly:true,
-    labelBeforeMedia:true,backgroundGeneration:true
+    labelBeforeMedia:true,backgroundGeneration:true,omitBackgroundAcknowledgement:true
   });
   await new Promise(resolve=>fixture.server.listen(0,'127.0.0.1',resolve));
   const service=`http://127.0.0.1:${fixture.server.address().port}/`;
@@ -134,9 +134,8 @@ test('six image-to-video slots retain their files and can generate simultaneousl
         name:`unique-frame-${index+1}.png`,mimeType:'image/png',buffer:Buffer.concat([image,Buffer.from([31+index])])
       });
     }
-    // No result is available until the fixture releases it. Each next group
-    // must start after the explicit background acknowledgement, not after the
-    // previous media finishes. All six used different reference bytes.
+    // The fixture reopens its input without a status caption and holds each
+    // clip. All six must arrive first, each with different reference bytes.
     fixture.state.hold=true;
     await studio.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
     await until(()=>fixture.state.pending.size===6);
@@ -182,6 +181,24 @@ test('six image-to-video slots retain their files and can generate simultaneousl
       assert.equal(clipId,parallel.find(value=>value.prompt.includes(`Parallel scene ${index+1}.`))?.id);
     }
     assert.equal(fixture.state.submitted.length,24);
+
+    // A finished weekly-limit reply leaves future composer turns unsent.
+    Object.assign(fixture.state,{
+      newChat:false,chatRoutes:false,sharedHistory:false,backgroundGeneration:false,
+      hold:false,behavior:'reply',
+      replyText:'The video could not be generated. Your video limit for the last 7 days has been reached. Please try again later.'
+    });
+    await login.reload();
+    for(const [index,scene] of scenes.entries()){
+      await scene.getByLabel(`Kịch bản cảnh ${index+1}`,{exact:true}).fill(`Quota scene ${index+1}.`);
+    }
+    await studio.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
+    await scenes[0].getByText(/Muse báo tài khoản đã hết hạn mức tạo video/).waitFor();
+    for(const [index,scene] of scenes.slice(1).entries()){
+      await scene.getByText(/^Ô này chưa gửi\. Muse báo tài khoản đã hết hạn mức tạo video/).waitFor();
+      assert.equal(await scene.getByLabel(`Kịch bản cảnh ${index+2}`,{exact:true}).inputValue(),`Quota scene ${index+2}.`);
+    }
+    assert.equal(fixture.state.submitted.length,25);
   }finally{
     fixture.releaseAll();
     await desktop?.close();

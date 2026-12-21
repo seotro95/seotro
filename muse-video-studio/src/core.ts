@@ -75,6 +75,8 @@ export function errorInfo(error: unknown): { raw: string; hint: string } {
   else if (/MEDIA_ATTACHMENT_UNCERTAIN/i.test(raw)) hint = 'Lượt tải ảnh trước chưa xác định được kết quả. Bấm Tải lại Muse ở đúng tài khoản, mở đúng cuộc trò chuyện rồi Nhận lại từ Muse; chưa cần tạo ảnh hoặc video mới.';
   else if (/MUSE_MEDIA_UNREADABLE/i.test(raw)) hint = 'Tool chưa tải hoặc giải mã được tệp trả về. Xem chi tiết lỗi gốc và lịch sử Muse; không cần tạo lại nếu media đã hoàn thành ở Muse.';
   else if (/MUSE_ACTION_REQUIRED/i.test(raw)) hint = 'Muse đang yêu cầu xác nhận thay vì tạo nội dung. Xem câu trả lời Muse trong mã lỗi; tool không tự xác nhận hoặc gửi lại yêu cầu đã nhận.';
+  else if (/MUSE_VIDEO_WEEKLY_LIMIT_QUEUED:/i.test(raw)) hint = 'Ô này chưa gửi. Muse báo tài khoản đã hết hạn mức tạo video trong 7 ngày gần nhất. Prompt đã được giữ.';
+  else if (/MUSE_VIDEO_WEEKLY_LIMIT:/i.test(raw)) hint = 'Muse báo tài khoản đã hết hạn mức tạo video trong 7 ngày gần nhất. Chạy lại khi Muse cho phép tạo video tiếp.';
   else if (/MUSE_GENERATION_REFUSED/i.test(raw)) hint = 'Muse đã trả lời rằng chưa thể tạo nội dung theo yêu cầu. Xem lý do gốc về mô hình, quyền hoặc số dư, rồi điều chỉnh trước khi tạo lại.';
   else if (/MUSE_PROMPT_CLARIFICATION/i.test(raw)) hint = 'Muse yêu cầu làm rõ prompt. Viết mô tả ảnh/video cụ thể rồi tạo lại ô này.';
   else if (/MUSE_LOGIN_REQUIRED/i.test(raw)) hint = 'Mở Tài khoản Muse, đăng nhập trong tool rồi bấm Kiểm tra phiên. Mỗi cảnh dùng tài khoản được ghi trên ô.';

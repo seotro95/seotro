@@ -26,6 +26,7 @@ export class ChatBatches{
         ?[...this.collecting.values()].filter(value=>value.wave===wave&&!value.control.signal.aborted)
         :[group];
       if(scheduled.reduce((count,bucket)=>count+bucket.rows.filter(value=>!value.done).length,0)>=expected){
+        scheduled.sort((a,b)=>(a.rows[0].sceneId||0)-(b.rows[0].sceneId||0));
         queueMicrotask(()=>scheduled.forEach(bucket=>this.flush(bucket)));
       }
     });

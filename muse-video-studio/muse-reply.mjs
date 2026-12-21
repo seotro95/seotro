@@ -1,5 +1,10 @@
-export const replyStarted=text=>/\b(?:started|begun) (?:generation|generating|creating|(?:both|all|the|\d+|two|three|four|five|six)(?: [a-z]+){0,3} (?:images?|videos?|clips?))|\bgeneration (?:has started|is (?:now )?in progress)|đã bắt đầu tạo (?:ảnh|video)/i.test(String(text||''));
 export const videoReady=text=>/(?:^|\n)\s*(?:your (?:(?:new|generated) )?(?:video|clip) is (?:ready|complete|done)\b|here(?: is|'s|’s) (?:your|the) (?:(?:new|generated) )?(?:video|clip)\b|video của bạn đã (?:sẵn sàng|hoàn tất))/i.test(String(text||''));
+export const VIDEO_WEEKLY_LIMIT = 'MUSE_VIDEO_WEEKLY_LIMIT';
+export const VIDEO_WEEKLY_LIMIT_QUEUED = 'MUSE_VIDEO_WEEKLY_LIMIT_QUEUED';
+
+export function videoWeeklyLimit(text) {
+  return /\b(?:your|the) video(?: generation)? (?:limit|quota) for the (?:last|past) 7 days (?:has been reached|was reached|is exhausted)\b|\b(?:your|the) weekly video(?: generation)? (?:limit|quota) (?:has been reached|was reached|is exhausted)\b|\b(?:you(?:'ve|’ve| have) reached|you(?:'ve|’ve| have) exhausted) (?:your|the) weekly video(?: generation)? (?:limit|quota)\b|đã (?:chạm|đạt|hết) (?:hạn mức|giới hạn) tạo video (?:trong )?7 ngày/i.test(String(text||''));
+}
 
 export function actualVideoDetails(text) {
   const completion=String(text||'').split(/\n\s*\n/).filter(videoReady).at(-1);

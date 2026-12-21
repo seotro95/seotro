@@ -2,6 +2,7 @@ import {MAX_ACCOUNTS,MAX_ACCOUNT_LANES,MAX_SLOTS,isSlotCount,isLaneCount} from '
 import { readFile, writeFile, mkdir, rename } from 'node:fs/promises';
 import path from 'node:path';
 import { MuseBrowser } from './muse-browser.mjs';
+import {VIDEO_WEEKLY_LIMIT,VIDEO_WEEKLY_LIMIT_QUEUED} from './muse-reply.mjs';
 
 const fail = (code, message, status = 409) => Object.assign(new Error(`${code}: ${message}`), { status });
 export class MuseAccounts {
@@ -11,7 +12,7 @@ export class MuseAccounts {
     this.createDriver = createDriver || (id => new MuseBrowser({ profileRoot, ...(id === 1 ? {accountProfile} : { accountProfile: path.join(profileRoot, `slot-${String(id).padStart(2,'0')}`) }) }));
     this.shutdown=new AbortController();this.waiters=new Map();this.fallbacks=new Map();this.fallbackRequested=new Map();
     this.onSelect = onSelect; this.selectedId = 1; this.singleId = 1; this.drivers = new Map(); this.usage = new Map(); this.labels = [];
-    this.supportsMultiAccount = true; this.images = new Map();
+    this.supportsMultiAccount = true; this.images = new Map(); this.videoQuotaBatches = new Set();
     this.checkProxyIP=checkProxyIP;this.proxyStatus=proxyStatus;this.configureProxy=configureProxy;this.restoring=false;
     this.persistenceStatus=persistenceStatus;this.saveSessions=saveSessions;
   }
@@ -142,18 +143,34 @@ export class MuseAccounts {
   }
   async generate(method,data,signal) {
     signal=AbortSignal.any([signal,this.shutdown.signal]);signal.throwIfAborted();
-    const id=data.accountId;this.validateId(id);let retried=false;const request={...data,exclusive:method==='generateText'&&this.driver(id).parallelStrategy==='shared-conversation'};let lease=this.acquire(id,request,signal);
+    const id=data.accountId;this.validateId(id);
+    const quotaKey=method==='generateVideo'&&data.batchId?`${id}:${data.batchId}`:null;
+    const beforeCompose=()=>{
+      if(quotaKey&&this.videoQuotaBatches.has(quotaKey)){
+        throw fail(VIDEO_WEEKLY_LIMIT_QUEUED,'Muse đã báo hết hạn mức video 7 ngày. Ô này chưa gửi.',429);
+      }
+    };
+    const onVideoQuota=()=>{
+      if(!quotaKey)return;
+      this.videoQuotaBatches.add(quotaKey);
+      while(this.videoQuotaBatches.size>MAX_ACCOUNTS)this.videoQuotaBatches.delete(this.videoQuotaBatches.values().next().value);
+    };
+    beforeCompose();
+    const task=quotaKey?{...data,beforeCompose,onVideoQuota}:data;
+    let retried=false;const request={...data,exclusive:method==='generateText'&&this.driver(id).parallelStrategy==='shared-conversation'};let lease=this.acquire(id,request,signal);
     for(;;){
       const release=typeof lease==='function'?lease:await lease;let retry;
       try{
+        beforeCompose();
         const serial=this.fallbacks.has(id)||this.driver(id).maxConcurrency===1;
         if(this.fallbacks.has(id))await this.driver(id).closePreparedPages?.();
         const slot=this.slotDriver?.(id,data.sceneId);
-        const result=slot?await this.runSlot(slot,method,data,signal):await this.driver(id)[method]({...data,accountId:1,singleLane:serial||this.driver(id).parallelStrategy==='shared-conversation',submissionGroup:serial?undefined:data.submissionGroup},signal);
+        const result=slot?await this.runSlot(slot,method,task,signal):await this.driver(id)[method]({...task,accountId:1,singleLane:serial||this.driver(id).parallelStrategy==='shared-conversation',submissionGroup:serial?undefined:data.submissionGroup},signal);
         if(method==='generateImage')this.rememberImage(data,result);
         return result;
       }catch(error){
         if(signal.aborted)throw error;
+        if(error.message.startsWith(VIDEO_WEEKLY_LIMIT+':'))onVideoQuota();
         if(error.parallelFailure){this.fallback(id,error);}
         if(!retried&&error.parallelFailure&&(error.notSubmitted===true||error.safeSerialRetry===true)){
           retried=true;retry=this.acquire(id,request,signal);if(typeof retry!=='function')retry.catch(()=>{});
