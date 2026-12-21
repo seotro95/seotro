@@ -25,7 +25,7 @@ test('six image-to-video slots submit before any result in shared and independen
   const profile=await mkdtemp(path.join(os.tmpdir(),'muse-attachment-batch-'));
   const fixture=createMuseFixture({image,clip});
   Object.assign(fixture.state,{
-    behavior:'video',newChat:false,uniqueVideos:true,persistComposerAttachment:true,
+    behavior:'video',newChat:false,uniqueVideos:true,persistComposerAttachment:true,richComposer:true,reflowComposerText:true,
     omitAttribution:true,labelReplies:true,separateCaptions:true,labelOnly:true,
     labelBeforeMedia:true,backgroundGeneration:true,omitBackgroundAcknowledgement:true
   });
@@ -121,18 +121,29 @@ test('six image-to-video slots submit before any result in shared and independen
     assert.equal(fixture.state.submitted.length,12);
 
     await login.getByRole('button',{name:'Remove attachment',exact:true}).click();
+    const composer=login.locator('#fixture-editor');
+    const manualDraft='Keep this unfinished draft.';
+    await composer.fill(manualDraft);
+    const beforeDraft=await composer.textContent();
+    const resultWithDraft=await send('/api/video',{...grouped[0],batchId:crypto.randomUUID()});
+    assert.equal(resultWithDraft.ok,false);
+    assert.match(resultWithDraft.body.error,/MUSE_DRAFT_EXISTS/);
+    assert.equal(await composer.textContent(),beforeDraft);
+    assert.equal(fixture.state.submitted.length,12);
+    await composer.fill('');
     await studio.evaluate(()=>localStorage.setItem('muse-workstation-v1',JSON.stringify({
       version:1,settings:{slotCount:6,requestedConcurrency:6,accountMode:'single',accountPlanMode:'expanded',videoInput:'image'},
-      scenes:Array.from({length:6},(_,index)=>({prompt:`Overlapping scene ${index+1}.`,enabled:true}))
+      scenes:Array.from({length:6},(_,index)=>({prompt:`Overlapping scene ${index+1}.\n\n“She dances.” Cáfé và 🌄.`,enabled:true}))
     })));
     await studio.reload();
     const scenes=Array.from({length:6},(_,index)=>studio.getByTestId(`scene-${index+1}`));
+    const chooser=studio.waitForEvent('filechooser');
+    await studio.getByRole('button',{name:'Nhập ảnh hàng loạt',exact:true}).click();
+    await (await chooser).setFiles(scenes.map((_,index)=>({
+      name:`unique-frame-${index+1}.png`,mimeType:'image/png',buffer:Buffer.concat([image,Buffer.from([31+index])])
+    })).reverse());
     for(const [index,scene] of scenes.entries()){
-      const chooser=studio.waitForEvent('filechooser');
-      await scene.getByRole('button',{name:'+ Chọn ảnh nhân vật',exact:true}).click();
-      await (await chooser).setFiles({
-        name:`unique-frame-${index+1}.png`,mimeType:'image/png',buffer:Buffer.concat([image,Buffer.from([31+index])])
-      });
+      await scene.getByText(`unique-frame-${index+1}.png`,{exact:true}).waitFor();
     }
     // The fixture reopens its input without a status caption and holds each
     // clip. All six must arrive first, each with different reference bytes.
@@ -140,7 +151,9 @@ test('six image-to-video slots submit before any result in shared and independen
     await studio.getByRole('button',{name:'TẠO 6 VIDEO',exact:true}).click();
     await until(()=>fixture.state.pending.size===6);
     assert.equal(fixture.state.submitted.length,18);
-    assert.deepEqual(fixture.state.submitted.slice(12).map(request=>request.attachmentTag),[31,32,33,34,35,36]);
+    const shared=fixture.state.submitted.slice(12);
+    assert.deepEqual(shared.map(request=>request.attachmentTag),[31,32,33,34,35,36]);
+    assert.ok(shared.every(request=>request.prompt.includes('\n\n“She dances.” Cáfé và 🌄.')));
     for(const release of [...fixture.state.pending.values()].reverse())release();
     for(const [index,scene] of scenes.entries()){
       const video=scene.locator('.video-preview video');

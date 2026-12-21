@@ -103,6 +103,15 @@ const fixture = http.createServer(async (req, res) => {
   }
   document.querySelector('#new-chat')?.addEventListener('click',()=>{if(${Boolean(state.hashRoutes)}){history.replaceChildren();draftId=crypto.randomUUID();location.hash='/chat/'+draftId;conversationOpen=true;ready();return}if(${Boolean(state.chatRoutes)}){location.href='/chat/'+crypto.randomUUID();return}history.replaceChildren();draftId=crypto.randomUUID();conversationOpen=true;ready()});
   document.querySelector('#login').onclick=()=>{if(${Boolean(state.emailLogin)}){document.cookie='fixture_pending=sent; Max-Age=3600; SameSite=Strict';document.querySelector('#popup-feedback').textContent='Email sent';return}if(${state.loginInPopup === 'blank'}){const popup=window.open('about:blank');if(!popup){document.querySelector('#popup-feedback').textContent='Popup blocked';return}setTimeout(()=>{popup.location.href='/fixture-auth-popup'},50);return}if(${Boolean(state.loginInPopup)}){window.open('/fixture-auth-popup');return}document.cookie='fixture_session=connected; Max-Age=3600; SameSite=Strict';if(${Boolean(state.requireSessionStorage)})sessionStorage.setItem('fixture_scope','fixture-session-owned');ready()};
+  if(${Boolean(state.reflowComposerText)}){
+    editor.style.whiteSpace='normal';
+    const renderText=text=>{editor.textContent=text?text.normalize('NFD')+'\u200b':'';};
+    editor.addEventListener('input',()=>renderText(editor.innerText));
+    editor.addEventListener('paste',event=>{
+      event.preventDefault();
+      renderText(event.clipboardData.getData('text/plain'));
+    });
+  }
   let attachmentTag=Promise.resolve(null);
   const attachmentList=document.querySelector('#attachments');
   window.fixtureRemovedAttachments=0;
@@ -118,7 +127,7 @@ const fixture = http.createServer(async (req, res) => {
     chip.append(img,remove);attachmentList.append(chip);
   };
   stop.onclick=()=>{stop.style.display=${JSON.stringify(state.keepStreamingAfterMedia?'block':'none')};fetch('/stop')};
-  if(${state.initialMode !== 'inert'})editor.onkeydown=async e=>{if(e.key!=='Enter')return;e.preventDefault();const prompt=editor.tagName==='TEXTAREA'?editor.value:editor.innerText;const user=document.createElement('div');user.setAttribute('data-message-item','');user.setAttribute('data-message-role','user');user.textContent=${Boolean(state.collapsedUserMessages)}?prompt.slice(0,180):prompt;history.appendChild(user);sharedChannel?.postMessage(prompt);if(editor.tagName==='TEXTAREA')editor.value='';else editor.replaceChildren();const attached=root.querySelectorAll('img').length;if(!${Boolean(state.persistComposerAttachment)})attachmentList.replaceChildren();root.querySelector('input').value='';stop.style.display='block';
+  if(${state.initialMode !== 'inert'})editor.onkeydown=async e=>{if(e.key!=='Enter')return;e.preventDefault();const prompt=editor.tagName==='TEXTAREA'?editor.value:${Boolean(state.reflowComposerText)}?editor.textContent.normalize('NFC').replace(/\u200b/g,''):editor.innerText;const user=document.createElement('div');user.setAttribute('data-message-item','');user.setAttribute('data-message-role','user');user.textContent=${Boolean(state.collapsedUserMessages)}?prompt.slice(0,180):prompt;history.appendChild(user);sharedChannel?.postMessage(prompt);if(editor.tagName==='TEXTAREA')editor.value='';else editor.replaceChildren();const attached=root.querySelectorAll('img').length;if(!${Boolean(state.persistComposerAttachment)})attachmentList.replaceChildren();root.querySelector('input').value='';stop.style.display='block';
     const sentAttachmentTag=attached&&${Boolean(state.persistComposerAttachment)}?await attachmentTag:undefined;
     const envelope=await(await fetch('/turn',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt,attached,attachmentTag:sentAttachmentTag,draftId,visibility:document.visibilityState,href:location.href,path:location.pathname,viewport:{width:innerWidth,height:innerHeight},prehydrationValue:prehydration?.value||'',prehydrationFocus,prehydrationInputEvents,initialMode:${JSON.stringify(state.initialMode)}})})).json();
     const combinedReply=${Boolean(state.combineReplies)}?document.createElement('div'):null;if(combinedReply){combinedReply.setAttribute('data-message-item','');combinedReply.setAttribute('data-message-role','assistant');}

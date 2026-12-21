@@ -37,6 +37,21 @@ const OTP_INPUT = [
 // Chromium's rich editor can expose extra blank lines via innerText after fill.
 // Compare normalized layout whitespace; the original prompt is still entered.
 const comparableText = text => text.replace(/\r\n?/g, '\n').replace(/\u00a0/g, ' ').replace(/\n+/g, '\n').trim();
+// Rich editors can flatten paragraphs, expand spaces, or add an invisible
+// caret character. Preserve words, punctuation and tracking markers in the comparison.
+const comparableRichText = text => text.normalize('NFC').replace(/\u200b/g,'').replace(/\s+/g,' ').trim();
+function readComposerText(el){
+  if(el.tagName==='TEXTAREA')return {text:el.value,rich:false};
+  return {text:el.innerText,raw:el.textContent||'',rich:true,lexical:el.getAttribute('data-lexical-editor')==='true'};
+}
+function matchesComposerText(value,message){
+  const normalize=value.rich?comparableRichText:comparableText;
+  const expected=normalize(message);
+  return normalize(value.text)===expected||(value.rich&&normalize(value.raw)===expected);
+}
+function hasComposerText(value){
+  return value.rich?Boolean(comparableRichText(value.text)||comparableRichText(value.raw)):Boolean(comparableText(value.text));
+}
 const fail = (code, text, status = 502) => Object.assign(new Error(`${code}: ${text}`), { status });
 
 // Inspect only the active editor's composer. Use the exact uploaded preview
@@ -724,33 +739,57 @@ export class MuseBrowser {
   }
   async checkComposer(signal) { return this.turn({ accountId: 1, checkOnly: true, signal }); }
   async editorText(editor) {
-    return comparableText(await editor.evaluate(el => el.tagName === 'TEXTAREA' ? el.value : el.innerText || el.textContent || ''));
+    const value=await editor.evaluate(readComposerText);
+    if(!hasComposerText(value))return '';
+    return comparableText(value.text||value.raw||'');
   }
   async writeMessage(page, message, signal) {
-    let editor = await this.findComposer(page) || await this.initialComposer(page) || await this.waitForComposer(page);
-    if ((await this.editorText(editor)).trim()) throw fail('MUSE_DRAFT_EXISTS', 'Ô Message đang có bản nháp. Tool chưa ghi đè hoặc gửi prompt.', 409);
-    let ownedText = '';
-    const prefix = Array.from(message)[0];
-    const expectedText = comparableText(message);
-    if (await editor.getAttribute('data-hatch-composer-prehydration-input') === 'true') {
-      // Enter the first character through the input element. It may replace the
-      // textarea and transfer only this prefix into a hydrated editor.
+    const findEditor=async()=>await this.findComposer(page)||await this.initialComposer(page)||await this.waitForComposer(page);
+    let editor=await findEditor();
+    if(hasComposerText(await editor.evaluate(readComposerText)))throw fail('MUSE_DRAFT_EXISTS','Ô Message đang có bản nháp. Tool chưa ghi đè hoặc gửi prompt.',409);
+    const prefix=Array.from(message)[0];
+    const draftChanged=()=>fail('MUSE_DRAFT_CHANGED','Nội dung ô Message đã thay đổi trong lúc nhập. Chưa nhấn gửi để tránh ghi đè bản nháp.',409);
+    if(await editor.getAttribute('data-hatch-composer-prehydration-input')==='true'){
       await editor.fill(prefix);
-      ownedText = comparableText(prefix);
-      await pause(100, signal);
+      await pause(100,signal);
     }
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for(let attempt=0;attempt<3;attempt++){
       signal.throwIfAborted();
-      editor = await this.findComposer(page) || await this.initialComposer(page) || await this.waitForComposer(page);
-      const text = await this.editorText(editor);
-      if (text && text !== ownedText && text !== expectedText && text !== comparableText(prefix)) throw fail('MUSE_DRAFT_CHANGED', 'Nội dung ô Message đã thay đổi trong lúc nhập. Chưa nhấn gửi để tránh ghi đè bản nháp.', 409);
-      if (text !== expectedText) await editor.fill(message);
-      ownedText = expectedText;
-      await pause(100, signal);
-      const current = await this.findComposer(page) || await this.initialComposer(page) || await this.waitForComposer(page);
-      if (await this.editorText(current) === expectedText) return current;
+      editor=await findEditor();
+      const before=await editor.evaluate(readComposerText);
+      if(matchesComposerText(before,message))return editor;
+      if(hasComposerText(before)&&!matchesComposerText(before,prefix))throw draftChanged();
+      // Let Lexical process the original line breaks as plain-text paste. This
+      // event carries its own data; all six pages keep independent inputs.
+      if(attempt===0&&before.lexical&&!hasComposerText(before)){
+        const outcome=await editor.evaluate((el,text)=>{
+          el.focus();
+          if(!el.isConnected)return 'replaced';
+          if(el.textContent?.replace(/\u200b/g,'').trim())return 'draft';
+          const clipboardData=new DataTransfer();
+          clipboardData.setData('text/plain',text);
+          return el.dispatchEvent(new ClipboardEvent('paste',{clipboardData,bubbles:true,cancelable:true}))?'unhandled':'handled';
+        },message);
+        if(outcome==='draft')throw draftChanged();
+        if(outcome!=='unhandled'){await pause(100,signal);continue;}
+        if(hasComposerText(await editor.evaluate(readComposerText)))continue;
+      }
+      await editor.fill(message);
+      await pause(100,signal);
     }
-    throw fail('MUSE_EDITOR_CHANGED', 'Muse đổi ô nhập nhưng chưa giữ đủ prompt. Chưa nhấn gửi. Kiểm tra cuộc trò chuyện rồi thử lại.', 409);
+    editor=await findEditor();
+    const after=await editor.evaluate(readComposerText);
+    if(matchesComposerText(after,message))return editor;
+    if(hasComposerText(after)&&!matchesComposerText(after,prefix))throw draftChanged();
+    throw fail('MUSE_EDITOR_CHANGED','Muse đổi ô nhập nhưng chưa giữ đủ prompt. Chưa nhấn gửi. Kiểm tra cuộc trò chuyện rồi thử lại.',409);
+  }
+  async confirmComposerMessage(page, message, attachment, marker, signal){
+    const editor=await this.findComposer(page)||await this.initialComposer(page);
+    if(!editor||!matchesComposerText(await editor.evaluate(readComposerText),message)){
+      throw fail('MUSE_DRAFT_CHANGED','Nội dung ô Message đã thay đổi trước khi gửi. Bản nháp được giữ nguyên.',409);
+    }
+    await this.confirmComposerAttachment(editor,attachment,marker,signal);
+    return editor;
   }
   async sendSharedBatch(input,group){
     let rows=input.filter(row=>!row.done);let release;let sent=false;let overlapped=false;const downloads=new Set(),attempts=new Map(),unsupportedSince=new Map(),failedSources=new Map(),candidatesFor=new Map(),bindings={};
@@ -783,8 +822,8 @@ export class MuseBrowser {
         const message=`[${marker}]\nCreate ${rows.length} independent ${output==='video'?'video':'image'} file${rows.length===1?'':'s'} now in this ONE request. Each task below is a separate output; use the available generation tool for every task. ${output==='video'?'Keep the requested duration for EACH video; do not stitch the tasks into one long film. Include a final list with one real downloadable video attachment or working download link per completed clip, labelled with the exact CLIP code. Keep links and labels together even if previews were sent earlier.':''} Do not just write a plan or ask whether to start.\nFor each result, put its CLIP label in the same list item or heading as its native attachment or real download link. Preserve the real working URL; never invent file paths or rename files just for tracking. If a task cannot be generated, give its label and concrete reason.\n\n${common?'Apply these instructions to EACH task:\n'+common+'\n\n':''}${tasks}`;
         const maxLength=Number(await editor.getAttribute('maxlength'));if(maxLength>0&&message.length>maxLength)throw fail('MUSE_BATCH_TOO_LONG','Yêu cầu gộp vượt độ dài Muse cho phép. Chưa gửi prompt; chuyển sang từng ô và giữ đủ nội dung.',409);
         attachment=rows[0].image?await this.attach(page,rows[0].image,group.control.signal):null;
-        editor=await this.writeMessage(page,message,group.control.signal);group.control.signal.throwIfAborted();
-        await this.confirmComposerAttachment(editor,attachment,marker,group.control.signal);
+        await this.writeMessage(page,message,group.control.signal);
+        editor=await this.confirmComposerMessage(page,message,attachment,marker,group.control.signal);
         for(const row of rows){row.onSubmit();this.sharedSignals.set(row.fileToken,row.signal)}sent=true;
         await editor.press('Enter');
       },group.control.signal);
@@ -945,10 +984,10 @@ export class MuseBrowser {
     const requestTag=`[Request marker: ${marker}${slot}. Do not include this marker in your reply.]`;
     const message=sharedConversation?`[${fileToken}]\n${requestTag}\n${prompt}${delivery}`:trackAtStart?`${requestTag}\n${prompt}`:`${prompt}\n\n${requestTag}`;
     const earlierAssistantIds=await page.evaluate(()=>[...document.querySelectorAll('[data-message-item][data-message-role="assistant"]')].map(node=>{node.dataset.museStudioObservationId||=crypto.randomUUID();return node.dataset.museStudioObservationId}));
-    editor = await this.writeMessage(page, message, signal);
+    await this.writeMessage(page, message, signal);
     signal.throwIfAborted();
     if(beforeSubmit){onStage('waiting-cohort');await beforeSubmit();signal.throwIfAborted();}
-    await this.confirmComposerAttachment(editor,attachment,marker,signal);
+    editor=await this.confirmComposerMessage(page,message,attachment,marker,signal);
     onSubmit();
     this.inFlightMarkers.add(marker);if(sharedConversation)this.sharedSignals.set(marker,signal);
     const deadline = Date.now() + this.timeoutMs;

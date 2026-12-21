@@ -145,6 +145,7 @@ function App() {
   const renderBatch = useRef<RenderBatch | null>(null);
   const statusPending = useRef(false);
   const imageInput = useRef<HTMLInputElement>(null);
+  const batchImageInput = useRef<HTMLInputElement>(null);
   const imageTarget = useRef<number | 'global'>('global');
   const fileInput = useRef<HTMLInputElement>(null);
   const locked = diagnosticBusy || imageBusy || connectingId !== null || libraryLoading || deletingMedia !== null || Boolean(status?.restoringSessions)||proxyBusy||dataBusy;
@@ -634,6 +635,31 @@ function App() {
     catch (e) { setNotice(errorInfo(e).raw); }
     finally { setImageBusy(false); }
   }
+  async function importImages(files:File[]){
+    if(!files.length||locked||busy)return;
+    const targets=visibleWorkspace(scenesRef.current,settingsRef.current).filter(scene=>scene.enabled);
+    if(!targets.length)return;
+    const byName=new Intl.Collator('vi',{numeric:true});
+    const ordered=files.sort((a,b)=>byName.compare(a.name,b.name));
+    const references=new Map<number,Reference>();
+    const invalid:string[]=[];
+    setImageBusy(true);
+    try{
+      for(const [index,file] of ordered.slice(0,targets.length).entries()){
+        try{references.set(targets[index].id,await readImage(file));}
+        catch{invalid.push(`ô ${targets[index].id} (${file.name})`);}
+      }
+      updateScenes(all=>all.map(scene=>{
+        const reference=references.get(scene.id);
+        return reference?{...invalidate(scene),reference}:scene;
+      }));
+      const excess=Math.max(0,ordered.length-targets.length);
+      const problems=invalid.length
+        ?` Giữ nguyên ${invalid.length} ô có ảnh lỗi hoặc quá 8 MB. Kiểm tra ${invalid.slice(0,3).join(', ')}${invalid.length>3?', …':'.'}`
+        :'';
+      setNotice(`Đã nhập ${references.size} ảnh theo tên tệp.${problems}${excess?` Còn ${excess} ảnh vì thiếu ô đang bật.`:''}`);
+    }finally{setImageBusy(false);}
+  }
   useEffect(()=>{let disposed=false;void loadScriptQueue().then(files=>{if(!disposed){scriptFilesRef.current=files;setScriptFiles(files);}}).catch(error=>setNotice(errorInfo(error).raw)).finally(()=>{if(!disposed)setScriptQueueLoading(false)});return()=>{disposed=true}},[]);
   function changeScriptQueue(change:(files:QueueFile[])=>QueueFile[],publishAfterSave=false){
     if(clearingAll.current)return Promise.resolve();
@@ -1046,6 +1072,7 @@ function App() {
   return <div className="app-shell">
     {recoveryMode&&<aside className="recovery-banner" role="status"><strong>Chế độ khôi phục Studio</strong><p>Ảnh/video đã lưu chưa được tải vào giao diện. Tài khoản, kịch bản và thư viện cũ được giữ. Đóng ứng dụng rồi mở Muse AI Studio.exe để trở về chế độ thường.</p></aside>}
     <input ref={imageInput} type="file" accept="image/png,image/jpeg,image/webp" hidden onChange={e => { void handleImage(e.target.files?.[0]); e.target.value = ''; }}/>
+    <input ref={batchImageInput} type="file" accept="image/png,image/jpeg,image/webp" multiple hidden onChange={e => { const files=Array.from(e.currentTarget.files||[]);e.currentTarget.value='';void importImages(files); }}/>
     <input ref={fileInput} type="file" accept=".txt,.srt" multiple hidden onChange={e => { void importFiles(e.target.files); e.target.value = ''; }}/>
     <header className="topbar">
       <div className="studio-tabs" aria-label="Loại nội dung"><button disabled={locked} aria-pressed={settings.output === 'video'} onClick={() => changeSettings({ output: 'video' })}><Video size={17}/>Tạo video</button><button disabled={locked} aria-pressed={settings.output === 'image'} onClick={() => changeSettings({ output: 'image' })}><ImagePlus size={17}/>Tạo ảnh hàng loạt</button><span>MUSE AI STUDIO · ẢNH / VIDEO</span></div>
@@ -1056,6 +1083,7 @@ function App() {
         <button className="button" title="Lưu các kết quả đang chọn vào một thư mục thường, tự đánh số tiếp" disabled={!done || downloading || libraryLoading} onClick={() => void downloadAll()}><Download size={17}/>{downloading ? 'Đang lưu thư mục…' : `Tải tất cả (${done}/${slotCount})`}</button>
         <button className="button" disabled={downloading} onClick={() => void chooseExportDirectory().then(result => { if (!result.cancelled) setNotice(`Đã chọn nơi lưu: ${result.name}`); }).catch(error => setNotice(logError(error,'Chọn thư mục').raw))}><FolderOpen size={17}/>Thư mục lưu</button>
         <button className="button" disabled={locked} onClick={() => setModal('import')}><FileText size={18}/>Nhập TXT / SRT</button>
+        <button className="button" disabled={locked||busy||!enabled} title="Gán ảnh theo thứ tự tên tệp vào các ô đang bật" onClick={()=>batchImageInput.current?.click()}><ImagePlus size={18}/>Nhập ảnh hàng loạt</button>
         <button className="button" onClick={() => setModal('accounts')}><Users size={19}/>Tài khoản Muse</button>
         <button className="button" onClick={()=>void openAutomation()}><Link2 size={17}/>Cổng API</button><button className="button danger" disabled={recoveryMode||!library.length||busy||locked||downloading} onClick={()=>setModal('clear-media')}><Trash2 size={16}/>Xóa toàn bộ</button>
         <button className="button diagnostic-button" onClick={() => setModal('diagnostics')}><ShieldPlus size={19}/>Chẩn đoán API</button>
@@ -1154,7 +1182,7 @@ function App() {
             {media?.referenceCompressed && <p className="source-note">Ảnh đầu vào đã nén dưới 8 MB; ảnh gốc được giữ.</p>}
             {media?.kind === 'image' && <button className="micro-button animate-image" disabled={locked} onClick={() => useImagesForVideo([scene.id])}><Video size={12}/>Dùng ảnh này tạo video</button>}
             <div className="reference-box"><div className="reference-heading"><ScanFace size={19}/><span>{settings.output === 'video' && currentSettings.videoInput === 'image' ? 'Ảnh đầu vào:' : 'Ảnh nhân vật:'}</span>{scene.reference && <button className="remove-image" aria-label={`Gỡ ảnh cảnh ${scene.id}`} disabled={locked} onClick={() => applyReference(null,scene.id)}><X size={12}/></button>}</div>
-              {scene.reference ? <button className="scene-image" disabled={locked} aria-label={`Đổi ảnh cảnh ${scene.id}`} onClick={() => void chooseImage(scene.id)}><img src={scene.reference.url} alt={`Nhân vật cảnh ${scene.id}`}/><span>{scene.reference.id === globalImage?.id ? 'Ảnh chung · đã đồng bộ' : 'Ảnh riêng'}<small>Nhấn để đổi ảnh</small></span></button> : <button className="select-image" disabled={locked} onClick={() => void chooseImage(scene.id)}><ImagePlus size={18}/>+ Chọn ảnh nhân vật</button>}
+              {scene.reference ? <button className="scene-image" disabled={locked} aria-label={`Đổi ảnh cảnh ${scene.id}`} title={scene.reference.name} onClick={() => void chooseImage(scene.id)}><img src={scene.reference.url} alt={`Nhân vật cảnh ${scene.id}`}/><span>{scene.reference.id === globalImage?.id ? 'Ảnh chung · đã đồng bộ' : 'Ảnh riêng'}<small>{scene.reference.name}</small></span></button> : <button className="select-image" disabled={locked} onClick={() => void chooseImage(scene.id)}><ImagePlus size={18}/>+ Chọn ảnh nhân vật</button>}
               {globalImage && scene.reference?.id !== globalImage.id && <button className="paste-image" disabled={locked} onClick={() => applyReference(globalImage,scene.id)}><Copy size={10}/>Dùng ảnh chung</button>}
               {needsSource && <p className="source-note red">Cần ảnh đầu vào để tạo video từ ảnh.</p>}
               {!currentSettings.r2v && settings.output === 'image' && <p className="source-note">Theo prompt độc lập · không gửi ảnh nhân vật.</p>}
