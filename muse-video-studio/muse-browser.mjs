@@ -38,6 +38,38 @@ const OTP_INPUT = [
 // Compare normalized layout whitespace; the original prompt is still entered.
 const comparableText = text => text.replace(/\r\n?/g, '\n').replace(/\u00a0/g, ' ').replace(/\n+/g, '\n').trim();
 const fail = (code, text, status = 502) => Object.assign(new Error(`${code}: ${text}`), { status });
+
+// Inspect only the active editor's composer. Use the exact uploaded preview
+// identity to distinguish an attachment left by Studio from a user's draft.
+function composerAttachments(editor,{ownedSource,removeId}={}){
+  const composer=editor.closest('[data-hatch-composer-root],form');
+  if(!composer)return {sources:[]};
+  const attachments='[data-attachment],[data-testid*="attachment" i],[data-testid*="uploaded-image" i]';
+  const images=[...composer.querySelectorAll('img')].filter(img=>{
+    if(img.closest('[data-message-item]'))return false;
+    const src=img.getAttribute('src')||img.currentSrc;
+    return Boolean(src&&(src===ownedSource||src.startsWith('blob:')||img.closest(attachments)));
+  });
+  const source=img=>img.getAttribute('src')||img.currentSrc;
+  const sources=images.map(source);
+  if(!removeId||images.length!==1||sources[0]!==ownedSource)return {sources};
+  const removeName=/\b(?:remove|discard|clear)[\s_-]+(?:attached[\s_-]+)?(?:image|attachment|photo|file)\b|(?:gỡ|bỏ|xóa)\s+(?:ảnh|tệp đính kèm)/i;
+  for(let container=images[0].parentElement;container&&container!==composer;container=container.parentElement){
+    if(container.contains(editor)||container.querySelectorAll('img').length!==1)break;
+    const buttons=[...container.querySelectorAll('button,[role="button"]')].filter(button=>{
+      if(button.matches('[disabled],[aria-disabled="true"]')||button.closest('[hidden],[inert]')||!button.getClientRects().length)return false;
+      const names=[button.getAttribute('aria-label'),button.getAttribute('title'),button.getAttribute('data-testid'),
+        button.querySelector('svg title')?.textContent,button.innerText].filter(Boolean);
+      return names.some(name=>removeName.test(name)&&!/(?:\ball\b|tất cả)/i.test(name));
+    });
+    if(buttons.length>1)break;
+    if(buttons.length===1){
+      buttons[0].dataset.museStudioRemoveAttachment=removeId;
+      return {sources,removeId};
+    }
+  }
+  return {sources};
+}
 function verifyVideoResult(result,media){
   const actual=result.metadata;
   const expected=media.reportedVideo||{};
@@ -83,7 +115,7 @@ export class MuseBrowser {
     this.imageBatches = new Map();
     this.parallelRoutes = [];
     this.submitGroups=new SubmitGroups();this.parallelStrategy='workers';this.composerQueue=[];this.composerBusy=false;this.sharedSignals=new Map();this.sharedStopPromise=null;
-    this.pendingCaptions=new Set();this.composerOwners=new WeakMap();this.chatBatches=new ChatBatches((rows,group)=>this.sendSharedBatch(rows,group),{limit:()=>Math.min(6,this.maxConcurrency)});
+    this.pendingCaptions=new Set();this.composerOwners=new WeakMap();this.ownedAttachments=new WeakMap();this.chatBatches=new ChatBatches((rows,group)=>this.sendSharedBatch(rows,group),{limit:()=>Math.min(6,this.maxConcurrency)});
     this.active = null;
     this.profilePath = accountProfile || path.join(this.profileRoot, 'slot-01');
     this.accounts = [{ id: 1, state: existsSync(this.profile(1)) ? 'saved' : 'disconnected', authenticated: false, sessionAuthenticated: false, composerReady: false, connectionMessage: '', checkedAt: null, balance: null }];
@@ -485,7 +517,39 @@ export class MuseBrowser {
     await this.waitForComposer(frame);
     return frame;
   }
-  async attach(page, image) {
+  async prepareEmptyComposer(page,signal,onStage=()=>{}){
+    const deadline=Date.now()+Math.min(this.composerTimeoutMs,18000);
+    const allowRemoveAt=Date.now()+2000;
+    let clicked=false;
+    for(;;){
+      signal.throwIfAborted();
+      const editor=await this.findComposer(page)||await this.initialComposer(page)||await this.waitForComposer(page);
+      if((await this.editorText(editor)).trim())throw fail('MUSE_DRAFT_EXISTS','Ô soạn Muse đang có bản nháp. Nội dung được giữ nguyên.',409);
+      const previous=this.ownedAttachments.get(page);
+      const removeId=previous?.acknowledged&&!clicked&&Date.now()>=allowRemoveAt?randomUUID():undefined;
+      const state=await editor.evaluate(composerAttachments,{ownedSource:previous?.source,removeId});
+      if(!state.sources.length){this.ownedAttachments.delete(page);return editor;}
+      if(!previous||state.sources.length!==1||state.sources[0]!==previous.source){
+        throw fail('MUSE_DRAFT_EXISTS','Ô soạn Muse đang có ảnh trong bản nháp. Studio giữ nguyên ảnh và chưa gửi prompt.',409);
+      }
+      onStage('waiting-attachment');
+      if(!previous.acknowledged&&previous.marker){
+        previous.acknowledged=await page.evaluate(marker=>[...document.querySelectorAll('[data-message-item][data-message-role="user"]')]
+          .some(node=>node.textContent.includes(marker)),previous.marker);
+      }
+      if(state.removeId){
+        signal.throwIfAborted();
+        if(await this.editorText(editor))throw fail('MUSE_DRAFT_EXISTS','Bản nháp Muse vừa thay đổi. Studio giữ nguyên nội dung.',409);
+        const remove=page.locator(`[data-muse-studio-remove-attachment="${state.removeId}"]`);
+        // Click the provider's remove action for this exact acknowledged
+        // preview. Do not remove DOM or overwrite the composer to clear it.
+        clicked=await remove.click({timeout:1200,noWaitAfter:true}).then(()=>true,()=>false);
+      }
+      if(Date.now()>=deadline)throw fail('MUSE_COMPOSER_ATTACHMENT_STUCK','Ảnh của lượt trước vẫn còn trong ô soạn Muse. Ô này chưa gửi prompt.',409);
+      await pause(180,signal);
+    }
+  }
+  async attach(page, image, signal) {
     const editor = await this.findComposer(page) || await this.initialComposer(page) || await this.waitForComposer(page);
     const hatch = editor.locator('xpath=ancestor::*[@data-hatch-composer-root][1]');
     const form = editor.locator('xpath=ancestor::form[1]');
@@ -493,15 +557,35 @@ export class MuseBrowser {
     const input = area.locator('input[type="file"]').first();
     if (!await input.count()) throw fail('MUSE_ATTACHMENT_UNAVAILABLE', 'Không tìm thấy ô tải ảnh trong Muse. Chưa gửi prompt. Mở cửa sổ Muse kiểm tra giao diện hoặc bỏ ảnh tham chiếu trước khi thử lại.');
     const previousImages=await area.locator('img').evaluateAll(images=>images.map(img=>img.currentSrc||img.getAttribute('src')));
+    signal.throwIfAborted();
     await input.setInputFiles({ name: `reference.${image.mimeType === 'image/jpeg' ? 'jpg' : image.mimeType.split('/')[1]}`, mimeType: image.mimeType, buffer: Buffer.from(image.base64, 'base64') });
     const areaHandle = await area.elementHandle();
+    let uploaded;
     try {
-      await page.waitForFunction(({root,previous}) => root?.isConnected&&Array.from(root.querySelectorAll('img')).some(img => {
-        const src=img.currentSrc||img.getAttribute('src');
-        return src&&!previous.includes(src)&&!img.closest('[data-message-item]')&&img.complete&&img.naturalWidth>0;
-      }), {root:areaHandle,previous:previousImages}, {timeout:30000});
-    } catch { throw fail('MUSE_UPLOAD_NOT_READY', 'Ảnh chưa xuất hiện trong ô soạn Muse. Chưa gửi prompt; kiểm tra cửa sổ Muse rồi thử lại.'); }
-    finally { await areaHandle?.dispose(); }
+      uploaded=await page.waitForFunction(({root,previous}) => {
+        if(!root?.isConnected)return false;
+        const added=[...root.querySelectorAll('img')].filter(img=>{
+          const src=img.getAttribute('src')||img.currentSrc;
+          return src&&!previous.includes(src)&&!img.closest('[data-message-item]')&&img.complete&&img.naturalWidth>0;
+        });
+        return added.length===1&&(added[0].getAttribute('src')||added[0].currentSrc);
+      },{root:areaHandle,previous:previousImages},{timeout:Math.min(this.timeoutMs,30000)});
+      const record={source:await uploaded.jsonValue(),marker:null,acknowledged:false};
+      this.ownedAttachments.set(page,record);
+      signal.throwIfAborted();
+      return record;
+    }catch{
+      signal.throwIfAborted();
+      throw fail('MUSE_UPLOAD_NOT_READY','Ảnh chưa xuất hiện trong ô soạn Muse. Ô này chưa gửi prompt.');
+    }finally{await uploaded?.dispose();await areaHandle?.dispose();}
+  }
+  async confirmComposerAttachment(editor,attachment,marker,signal){
+    const {sources}=await editor.evaluate(composerAttachments,{ownedSource:attachment?.source});
+    if(attachment?sources.length!==1||sources[0]!==attachment.source:sources.length>0){
+      throw fail('MUSE_UPLOAD_CHANGED','Ảnh trong ô soạn Muse đã thay đổi. Ô này chưa gửi prompt.',409);
+    }
+    signal.throwIfAborted();
+    if(attachment)attachment.marker=marker;
   }
   takeTurn(signal) {
     signal.throwIfAborted();
@@ -664,9 +748,7 @@ export class MuseBrowser {
       if(this.parallelStrategy!=='shared-conversation')throw fail('MUSE_PARALLEL_UNVERIFIED','Đã chuyển sang tuần tự trước khi gửi lượt gộp.',409);
       const page=rows[0].page,output=rows[0].output;const marker=`studio-batch-${randomUUID()}`;
       const budget=Math.min(...rows.map(row=>row.createdAt+this.timeoutMs));const snapshot=await page.evaluate(inspectBatchDOM,{captureOnly:true,output});const baseline=snapshot.keys;
-      let editor=await this.findComposer(page)||await this.initialComposer(page)||await this.waitForComposer(page);
-      if((await this.editorText(editor)).trim())throw fail('MUSE_DRAFT_EXISTS','Muse đang có bản nháp. Chưa gửi lượt gộp.',409);
-      if(await editor.locator('xpath=ancestor::*[@data-hatch-composer-root or self::form][1]').locator('img[src^="blob:"]:not([data-message-item] *)').count())throw fail('MUSE_DRAFT_EXISTS','Muse đang có ảnh trong bản nháp. Tool chưa gửi lượt gộp.',409);
+      let editor=await this.prepareEmptyComposer(page,group.control.signal,stage=>rows.forEach(row=>row.onStage(stage)));
       rows.forEach((row,index)=>row.label=`CLIP_${String(row.sceneId||index+1).padStart(3,'0')}_${marker.slice('studio-batch-'.length, 'studio-batch-'.length+8)}`);
       const prefixes=rows.map(row=>{const at=row.prompt.indexOf('\nScene:\n');return at<0?null:{head:row.prompt.slice(0,at),scene:row.prompt.slice(at+8)}});
       const common=prefixes.every(value=>value&&value.head===prefixes[0]?.head)?prefixes[0].head:'';
@@ -674,8 +756,9 @@ export class MuseBrowser {
       const tasks=rows.map((row,index)=>`[BEGIN_CLIP ${row.label} ${row.fileToken}]\n${common?prefixes[index].scene:row.prompt}\n[END_CLIP ${row.fileToken}]`).join('\n\n');
       const message=`[${marker}]\nCreate ${rows.length} independent ${output==='video'?'video':'image'} file${rows.length===1?'':'s'} now in this ONE request. Each task below is a separate output; use the available generation tool for every task. ${output==='video'?'Keep the requested duration for EACH video; do not stitch the tasks into one long film. Include a final list with one real downloadable video attachment or working download link per completed clip, labelled with the exact CLIP code. Keep links and labels together even if previews were sent earlier.':''} Do not just write a plan or ask whether to start.\nFor each result, put its CLIP label in the same list item or heading as its native attachment or real download link. Preserve the real working URL; never invent file paths or rename files just for tracking. If a task cannot be generated, give its label and concrete reason.\n\n${common?'Apply these instructions to EACH task:\n'+common+'\n\n':''}${tasks}`;
       const maxLength=Number(await editor.getAttribute('maxlength'));if(maxLength>0&&message.length>maxLength)throw fail('MUSE_BATCH_TOO_LONG','Yêu cầu gộp vượt độ dài Muse cho phép. Chưa gửi prompt; chuyển sang từng ô và giữ đủ nội dung.',409);
-      if(rows[0].image)await this.attach(page,rows[0].image);
+      const attachment=rows[0].image?await this.attach(page,rows[0].image,group.control.signal):null;
       editor=await this.writeMessage(page,message,group.control.signal);group.control.signal.throwIfAborted();
+      await this.confirmComposerAttachment(editor,attachment,marker,group.control.signal);
       for(const row of rows){row.onSubmit();this.sharedSignals.set(row.fileToken,row.signal)}sent=true;
       await editor.press('Enter');
       let revealToken,nextRevealAt=0,revealIndex=0,deliveryConfirmed=false;
@@ -697,7 +780,7 @@ export class MuseBrowser {
             nextRevealAt=Date.now()+900;
           }
         }
-        if(state.anchored&&!acknowledged){acknowledged=true;for(const row of rows)if(!row.done)row.onStage('submitted')}
+        if(state.anchored&&!acknowledged){acknowledged=true;if(attachment)attachment.acknowledged=true;for(const row of rows)if(!row.done)row.onStage('submitted')}
         if(!acknowledged&&Date.now()>=ackDeadline)throw fail('MUSE_SUBMIT_NOT_ACKNOWLEDGED','Muse chưa xác nhận đã nhận yêu cầu gộp. Tool không tự gửi trùng.',504);
         const signature=JSON.stringify([state.text,state.media.map(item=>item.key)]);if(signature!==lastSignature){lastSignature=signature;stableSince=Date.now()}
         const unique=new Set(state.media.filter(item=>!item.uncertain||item.owner).map(item=>item.owner||item.key)).size;
@@ -797,10 +880,8 @@ export class MuseBrowser {
     let releaseComposer=sharedConversation?await this.acquireComposer(signal):null;
     try{
     if(sharedConversation&&this.parallelStrategy!=='shared-conversation')throw fail('MUSE_PARALLEL_UNVERIFIED','Đã chuyển về tuần tự trước khi gửi ô này.',409);
-    let editor = await this.findComposer(page) || await this.initialComposer(page) || await this.waitForComposer(page);
-    if ((await editor.innerText().catch(() => '')).trim() || (await editor.inputValue().catch(() => '')).trim()) throw fail('MUSE_DRAFT_EXISTS', 'Ô soạn Muse đang có nội dung chưa gửi. Gửi hoặc xóa bản nháp đó trước; tool không ghi đè.', 409);
-    if (await editor.locator('xpath=ancestor::*[@data-hatch-composer-root or self::form][1]').locator('img[src^="blob:"]:not([data-message-item] *)').count()) throw fail('MUSE_DRAFT_EXISTS', 'Ô soạn Muse đang có ảnh chưa gửi. Xử lý bản nháp đó trước; tool không gửi kèm ảnh cũ.', 409);
-    if (image) await this.attach(page, image);
+    let editor=await this.prepareEmptyComposer(page,signal,onStage);
+    const attachment=image?await this.attach(page,image,signal):null;
     signal.throwIfAborted();
     const marker = `studio-request-${randomUUID()}`;
     const fileToken='MUSE_'+marker.slice('studio-request-'.length).replaceAll('-','');
@@ -812,6 +893,7 @@ export class MuseBrowser {
     editor = await this.writeMessage(page, message, signal);
     signal.throwIfAborted();
     if(beforeSubmit){onStage('waiting-cohort');await beforeSubmit();signal.throwIfAborted();}
+    await this.confirmComposerAttachment(editor,attachment,marker,signal);
     onSubmit();
     this.inFlightMarkers.add(marker);if(sharedConversation)this.sharedSignals.set(marker,signal);
     const deadline = Date.now() + this.timeoutMs;
@@ -877,7 +959,7 @@ export class MuseBrowser {
           throw fail('MUSE_SHARED_CONVERSATION', 'Một hội thoại nhận nhiều yêu cầu xen kẽ. Tool dừng để tránh lấy nhầm ảnh; hãy chuẩn bị lại các ô trước khi chạy tiếp. Không tự gửi lại.', 409);
         }
         if(result.error){const capacity=/concurren|at (?:the same|a) time|already (?:generating|processing)|too many (?:active|parallel|simultaneous)|tác vụ.{0,40}đồng thời/i.test(result.error);const error=fail(capacity?'MUSE_PARALLEL_LIMIT':'MUSE_GENERATION_ERROR',result.error);if(capacity)error.safeSerialRetry=true;throw error;}
-        if ((result.anchored||(sharedConversation&&result.namedMedia)) && !acknowledged) { acknowledged = true; onStage('submitted');releaseComposer?.();releaseComposer=null; }
+        if ((result.anchored||(sharedConversation&&result.namedMedia)) && !acknowledged) { acknowledged = true; if(attachment&&result.anchored)attachment.acknowledged=true;onStage('submitted');releaseComposer?.();releaseComposer=null; }
         if (!result.anchored && !acknowledged && Date.now() >= acknowledgementDeadline) throw fail('MUSE_SUBMIT_NOT_ACKNOWLEDGED', 'Muse chưa xác nhận đã nhận prompt sau thao tác gửi. Tool không tự gửi lại. Mở cuộc trò chuyện kiểm tra trước khi thử lại để tránh tạo trùng.', 504);
         onObservation({checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:result.replyCount,visibleVideos:result.videos.length,visibleImages:result.images.length,matchedMedia:sharedConversation?Boolean(result.namedMedia):output==='video'?result.videos.length>0:output==='image'?result.images.length>0:false,streaming:result.streaming,replyScope:result.ownedText?'scene':'conversation',reply:replyPreview(result.ownedText||result.contextText)});
         if(acknowledged&&result.contextText&&!result.namedMedia)onStage('reply-received');
