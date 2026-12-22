@@ -264,13 +264,13 @@ function App() {
     setSelectedAccount(id);setConnectingId(id);
     try {await accountAction('select',{accountId:id})}catch(error){setNotice(logError(error,'Chọn tài khoản').raw)}finally{setConnectingId(null)}
   }
-  async function connectAccount(check=false,id=selectedAccount,sidePanel=false) {
+  async function connectAccount(check=false,id=selectedAccount) {
     if (connectionLocked) return;
     setSelectedAccount(id); setConnectingId(id);
     setConnectionError('');
     if (!check) setComposerCheck(null);
     try {
-      const result = await accountAction(check?'check':'connect',{accountId:id,...(!check&&embeddedLogin&&sidePanel?{presentation:'panel'}:{})});
+      const result = await accountAction(check?'check':'connect',{accountId:id});
       setStatus(current => current ? { ...current, accounts: result.accounts } : current);
       const account = result.accounts.find((account: AccountSession) => account.id === id);
       setNotice(account?.connectionMessage || (hasVerifiedSession(account) ? 'Đã xác minh phiên tài khoản Muse đang chọn.' : `Đăng nhập trực tiếp trên trang Muse trong ${loginPlace}, rồi quay về Studio bấm Kiểm tra phiên.`));
@@ -325,7 +325,7 @@ function App() {
   async function openMarkedLogins(){
     if(connectionLocked||!pendingLogins.length)return;
     if(!openLoginWindows){
-      void connectAccount(false,pendingLogins[0].id,true);
+      void connectAccount(false,pendingLogins[0].id);
       return;
     }
     if(pendingLogins.length>MAX_LOGIN_WINDOWS){
@@ -1484,7 +1484,7 @@ function App() {
                 {proxyButton(account.id)}
                 <div className="account-row-actions">
                   <button className="micro-button" aria-label={`${account.state==='awaiting_code'?'Nhập mã':'Đăng nhập'} Muse ${account.id}`} disabled={connectionLocked}
-                    onClick={()=>void connectAccount(false,account.id,true)}>{account.state==='awaiting_code'?'Nhập mã':'Đăng nhập'}</button>
+                    onClick={()=>void connectAccount(false,account.id)}>{account.state==='awaiting_code'?'Nhập mã':'Đăng nhập'}</button>
                   <button className="micro-button" aria-label={`Kiểm tra Muse ${account.id}`} disabled={connectionLocked}
                     onClick={()=>void connectAccount(true,account.id)}>Kiểm tra</button>
                 </div>

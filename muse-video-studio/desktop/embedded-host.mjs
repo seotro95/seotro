@@ -116,6 +116,7 @@ export class EmbeddedMuseHost {
   showLogin(presentation=this.loginPresentation) {
     if(!this.login||this.window.isDestroyed())return;
     if(this.loginWindow){
+      if(presentation==='page'&&!this.loginWindow.isMaximized())this.loginWindow.maximize();
       this.loginWindow.show();
       this.login.view.webContents.focus();
       return;
@@ -132,9 +133,10 @@ export class EmbeddedMuseHost {
   }
   showLoginWindow(bounds,title) {
     if(this.loginWindow){
+      if(this.loginWindow.isMinimized())this.loginWindow.restore();
+      if(this.loginWindow.isMaximized())this.loginWindow.unmaximize();
       this.loginWindow.setBounds(bounds);
       this.loginWindow.setTitle(title);
-      if(this.loginWindow.isMinimized())this.loginWindow.restore();
       return this.loginWindow;
     }
     const login=this.login;

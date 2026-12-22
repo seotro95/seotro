@@ -50,21 +50,20 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     await manager.getByRole('button',{name:'Đăng nhập Muse 2',exact:true}).click();
     const login=await until(()=>desktop.context().pages().find(page=>page.url()===service),'Muse 2 did not open');
     await shell.getByText(`Muse 02 · ${new URL(service).origin}`,{exact:true}).waitFor();
-    let size=await desktop.evaluate(({BrowserWindow},urls)=>{
+    const size=await desktop.evaluate(({BrowserWindow},url)=>{
       const window=BrowserWindow.getAllWindows()[0];
-      const views=window.contentView.children;
-      const studio=views.find(view=>view.webContents?.getURL()===urls.studio)?.getBounds();
-      const login=views.find(view=>view.webContents?.getURL()===urls.login)?.getBounds();
-      return {studio,login,width:window.getContentSize()[0],windows:BrowserWindow.getAllWindows().length};
-    },{studio:studio.url(),login:login.url()});
-    assert.equal(size.windows,1,'The form and account table share the main window');
-    assert.equal(size.login.x,size.studio.width);
-    assert.equal(size.login.width+size.studio.width,size.width);
-    assert.ok(size.login.x>0);
+      const login=window.contentView.children.find(view=>view.webContents?.getURL()===url)?.getBounds();
+      const [width,height]=window.getContentSize();
+      return {login,width,height,windows:BrowserWindow.getAllWindows().length};
+    },login.url());
+    assert.equal(size.windows,1,'The form opens in the main window');
+    assert.deepEqual(size.login,{x:0,y:54,width:size.width,height:size.height-54},'Muse fills the workspace');
 
     await login.getByLabel('Email đăng nhập',{exact:true}).fill('fixture-two@example.invalid');
     await login.getByRole('button',{name:'Gửi mã',exact:true}).click();
     await login.getByLabel('Mã xác nhận',{exact:true}).waitFor();
+    const back=shell.getByRole('button',{name:'← Về Studio',exact:true});
+    await back.click();
     await manager.getByRole('button',{name:'Nhập mã Muse 2',exact:true}).waitFor();
     assert.equal(await manager.getByRole('button',{name:'Nhập mã Muse 3',exact:true}).count(),0);
     assert.equal(fixture.state.otpChecksDuringPending||0,0);
@@ -73,6 +72,7 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     await shell.getByText(`Muse 03 · ${new URL(service).origin}`,{exact:true}).waitFor();
     const other=await until(()=>desktop.context().pages().find(page=>page!==login&&page.url()===service),'Muse 3 did not open');
     assert.equal(await other.getByLabel('Mã xác nhận',{exact:true}).isVisible(),false);
+    await back.click();
     await manager.getByRole('button',{name:'Nhập mã Muse 2',exact:true}).click();
     await shell.getByText(`Muse 02 · ${new URL(service).origin}`,{exact:true}).waitFor();
     assert.equal(await login.getByLabel('Email đăng nhập',{exact:true}).inputValue(),'fixture-two@example.invalid');
@@ -163,7 +163,14 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
       windows.sort((a,b)=>a.bounds.y-b.bounds.y||a.bounds.x-b.bounds.x);
       assert.deepEqual(windows.map(row=>row.id),profileIds,'Windows follow profile order');
       assert.ok(windows.every(row=>row.bounds.width<=520&&row.bounds.height<=620));
-      await desktop.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().find(window=>window.getTitle().startsWith('Muse #04 ·'))?.focus());
+      const opened=await studio.evaluate(async()=>{
+        const response=await fetch('/api/account/connect',{method:'POST',headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({accountId:4})});
+        return response.ok;
+      });
+      assert.equal(opened,true);
+      await until(()=>desktop.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().find(window=>window.getTitle().startsWith('Muse #04 ·'))?.isMaximized()),
+        'Opening a profile individually did not maximize its existing login window');
     }
     const fourth=await until(async()=>{
       for(const page of desktop.context().pages().filter(page=>page.url()===service)){
