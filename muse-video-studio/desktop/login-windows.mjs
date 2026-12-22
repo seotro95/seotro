@@ -1,3 +1,7 @@
+export function loginWindowTitle({id,label}){
+  return `Muse #${String(id).padStart(2,'0')} · ${label}`;
+}
+
 export function loginWindowBounds(area,count){
   if(!count)return [];
   const gap=Math.min(8,Math.floor(Math.min(area.width,area.height)/4));

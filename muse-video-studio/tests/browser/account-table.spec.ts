@@ -75,31 +75,32 @@ test('TXT account import still accepts names with optional lane counts',async({p
   await expect(page.getByText('2 hồ sơ đã chọn',{exact:true})).toBeVisible();
 });
 
-test('TXT and pasted email rows discard pipe suffixes and assign labels to the checked profiles',async({page})=>{
-  await page.route('**/api/status',route=>route.fulfill({json:status}));
+test('a twenty-row TXT can assign six email labels starting at the selected row',async({page})=>{
+  let accounts=profiles;
+  await page.route('**/api/status',route=>route.fulfill({json:{...status,accounts}}));
   const actions:unknown[]=[];
   await page.route('**/api/account/*',route=>{
-    actions.push({url:new URL(route.request().url()).pathname,body:route.request().postDataJSON()});
-    return route.fulfill({json:{accounts:profiles}});
+    const body=route.request().postDataJSON();
+    actions.push({url:new URL(route.request().url()).pathname,body});
+    const names=new Map<number,string>(body.accountIds.map((id:number,index:number)=>[id,body.labels[index]]));
+    accounts=accounts.map(profile=>({...profile,label:names.get(profile.id)??profile.label}));
+    return route.fulfill({json:{accounts}});
   });
   await page.goto('/');
   await page.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();
-  await page.getByLabel('Chọn hồ sơ Muse 7',{exact:true}).check();
+  const profileIds=[2,6,7,8,12,500];
+  for(const id of [...profileIds].reverse())await page.getByLabel(`Chọn hồ sơ Muse ${id}`,{exact:true}).check();
   const input=page.getByLabel('Tệp tài khoản TXT',{exact:true});
   const preview=page.getByLabel('Danh sách tài khoản',{exact:true});
-  const raw='\uFEFF first@example.invalid|discard-one|\r\nsecond@other.example.invalid  |discard-two|';
-  const labels=['first@example.invalid','second@other.example.invalid'];
+  expect((await preview.boundingBox())!.height).toBeGreaterThan(160);
+  const labels=Array.from({length:20},(_,index)=>`profile${index+1}@example.invalid`);
+  const raw='\uFEFF'+labels.map((label,index)=>`${label} |discard-${index}|`).join('\r\n');
   const initial=await preview.inputValue();
   await input.setInputFiles(file('invalid.txt','Not an email|discard-this'));
   await expect(page.getByRole('alert')).toContainText('Dòng 1');
   await expect(preview).toHaveValue(initial);
   await input.setInputFiles(file('accounts.txt',raw));
   await expect(preview).toHaveValue(labels.join('\n'));
-  const save=page.getByRole('button',{name:'Gán tên vào hồ sơ đã chọn',exact:true});
-  await save.click();
-  await expect(page.getByRole('alert')).toContainText('Có 2 dòng và 1 hồ sơ đã chọn');
-  expect(actions).toEqual([]);
-  await page.getByLabel('Chọn hồ sơ Muse 2',{exact:true}).check();
   await preview.fill('');
   await preview.evaluate((element,value)=>{
     const clipboardData=new DataTransfer();
@@ -107,8 +108,21 @@ test('TXT and pasted email rows discard pipe suffixes and assign labels to the c
     element.dispatchEvent(new ClipboardEvent('paste',{clipboardData,bubbles:true,cancelable:true}));
   },raw);
   await expect(preview).toHaveValue(labels.join('\n'));
+  const start=page.getByLabel('Bắt đầu từ dòng',{exact:true});
+  const save=page.getByRole('button',{name:'Gán tên vào hồ sơ đã chọn',exact:true});
+  await expect(start).toHaveValue('1');
+  await start.fill('21');
+  await expect(save).toBeDisabled();
+  expect(actions).toEqual([]);
+  await start.fill('7');
+  await expect(page.getByText('Gán dòng 7–12 trong 20 dòng vào 6 hồ sơ theo số tăng dần.')).toBeVisible();
   await save.click();
-  await expect.poll(()=>actions).toEqual([{url:'/api/account/import',body:{labels,accountIds:[2,7]}}]);
-  await expect(page.getByText('2 hồ sơ đã chọn',{exact:true})).toBeVisible();
+  await expect.poll(()=>actions).toEqual([{url:'/api/account/import',body:{labels:labels.slice(6,12),accountIds:profileIds}}]);
+  await expect(page.getByText('6 hồ sơ đã chọn',{exact:true})).toBeVisible();
+  await expect(preview).toHaveValue(labels.join('\n'));
+  await page.context().grantPermissions(['clipboard-read','clipboard-write']);
+  await page.getByLabel('Chi tiết Muse 2',{exact:true}).click();
+  await page.getByRole('button',{name:'Sao chép email Muse 2',exact:true}).click();
+  await expect.poll(()=>page.evaluate(()=>navigator.clipboard.readText())).toBe(labels[6]);
   expect(await page.evaluate(()=>JSON.stringify(localStorage))).not.toContain('discard-');
 });

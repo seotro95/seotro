@@ -133,6 +133,7 @@ export class EmbeddedMuseHost {
   showLoginWindow(bounds,title) {
     if(this.loginWindow){
       this.loginWindow.setBounds(bounds);
+      this.loginWindow.setTitle(title);
       if(this.loginWindow.isMinimized())this.loginWindow.restore();
       return this.loginWindow;
     }

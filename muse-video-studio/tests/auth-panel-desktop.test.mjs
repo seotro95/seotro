@@ -98,11 +98,12 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     await manager.getByLabel('Chọn hồ sơ Muse 2',{exact:true}).check();
     await manager.getByLabel('Tệp tài khoản TXT',{exact:true}).setInputFiles({
       name:'profiles.txt',mimeType:'text/plain',
-      buffer:Buffer.from('fixture-two@example.invalid|discard-one|\r\nfixture-three@example.invalid |discard-two|')
+      buffer:Buffer.from('fixture-unused@example.invalid|discard-zero|\r\nfixture-two@example.invalid|discard-one|\r\nfixture-three@example.invalid |discard-two|')
     });
     const preview=manager.getByLabel('Danh sách tài khoản',{exact:true});
-    await until(async()=>await preview.inputValue()==='fixture-two@example.invalid\nfixture-three@example.invalid',
+    await until(async()=>await preview.inputValue()==='fixture-unused@example.invalid\nfixture-two@example.invalid\nfixture-three@example.invalid',
       'Imported TXT did not preview only the emails');
+    await manager.getByLabel('Bắt đầu từ dòng',{exact:true}).fill('2');
     await manager.getByRole('button',{name:'Gán tên vào hồ sơ đã chọn',exact:true}).click();
     const assigned=await until(async()=>{
       const result=await getStatus();
@@ -149,6 +150,15 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     assert.deepEqual(windows.map(row=>row.id).sort((a,b)=>a-b),profileIds);
     assert.ok(windows.every(row=>row.title.includes(`profile${row.id}@example.invalid`)));
     assert.equal(new Set(windows.map(row=>row.storage)).size,profileIds.length,'Each window has its own profile storage');
+    const renamed=await studio.evaluate(async()=>{
+      const response=await fetch('/api/account/import',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({labels:['renamed-four@example.invalid'],accountIds:[4]})});
+      return response.ok;
+    });
+    assert.equal(renamed,true);
+    const updated=await loginWindows();
+    assert.equal(updated.find(row=>row.id===4).title,'Muse #04 · renamed-four@example.invalid');
+    assert.ok(updated.filter(row=>row.id!==4).every(row=>row.title.includes(`profile${row.id}@example.invalid`)));
     if(process.platform==='win32'){
       windows.sort((a,b)=>a.bounds.y-b.bounds.y||a.bounds.x-b.bounds.x);
       assert.deepEqual(windows.map(row=>row.id),profileIds,'Windows follow profile order');

@@ -18,7 +18,7 @@ import {AccountProxies} from './account-proxy.mjs';
 import {storageCodec} from './storage-codec.mjs';
 import {dataLocation,importData} from './data-location.mjs';
 import {StudioStartup} from './studio-startup.mjs';
-import {loginWindowBounds,watchLoginWindow} from './login-windows.mjs';
+import {loginWindowBounds,loginWindowTitle,watchLoginWindow} from './login-windows.mjs';
 import os from 'node:os';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -139,7 +139,13 @@ async function start() {
           return {...owned,initialURL:accountStorage.workspaceURL(id)||serviceURL,restoreStorage:()=>restoreTabStorage(owned.page,storage,serviceURL)};
         }});
     },
-    onSelect: id=>{for(const owned of hosts.values())owned.hideLogin();host=hosts.get(id);window.webContents.send('studio:account',id);}
+    onSelect: id=>{for(const owned of hosts.values())owned.hideLogin();host=hosts.get(id);window.webContents.send('studio:account',id);},
+    onLabelsChanged:accounts=>{
+      for(const account of accounts){
+        const popup=hosts.get(account.id)?.loginWindow;
+        if(popup&&!popup.isDestroyed())popup.setTitle(loginWindowTitle(account));
+      }
+    }
   }).load();
   muse.importProxies=async rows=>{
     const keys=await proxies.importBatch(rows);
@@ -227,12 +233,10 @@ async function start() {
       const results=await Promise.allSettled(arranged.map(async(id,index)=>{
         const driver=muse.driver(id);
         const owned=hosts.get(id);
-        const label=accounts.get(id).label;
-        const title=`Muse #${String(id).padStart(2,'0')} · ${label}`;
         const previous=owned.loginWindow;
         if(!previous)await driver.open(1);
         if(closing)throw new Error('Studio đang đóng.');
-        const popup=owned.showLoginWindow(bounds[index],title);
+        const popup=owned.showLoginWindow(bounds[index],loginWindowTitle(muse.account(id)));
         if(!popup)throw new Error('Không mở được cửa sổ Muse.');
         if(!previous)watchLoginWindow({popup,driver,serviceURL,onVerified:()=>saveSession(id),onStateChanged:refresh});
       }));

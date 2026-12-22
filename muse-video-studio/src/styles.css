@@ -94,7 +94,9 @@
 
 .account-list-toolbar{align-items:center;margin:12px 0}
 .account-list-toolbar .button{min-height:31px;padding:0 9px}
-.account-import textarea#account-list{min-height:52px}
+.account-import textarea#account-list{min-height:172px;line-height:1.55}
+.account-import-range{align-items:center}
+.account-import-range input{width:72px;background:#0d1422;color:#e1e9ff;border:1px solid #384461;padding:5px 8px;border-radius:6px}
 .account-grid{display:block;max-height:min(55vh,560px);overflow:auto;margin:10px 0;border:1px solid #29384f;border-radius:8px}
 .account-grid .account-item{position:relative;display:block;padding:0;border:0;border-radius:0;background:transparent}
 .account-grid .account-item+.account-item{border-top:1px solid #263248}

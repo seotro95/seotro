@@ -6,12 +6,13 @@ import {VIDEO_WEEKLY_LIMIT,VIDEO_WEEKLY_LIMIT_QUEUED} from './muse-reply.mjs';
 
 const fail = (code, message, status = 409) => Object.assign(new Error(`${code}: ${message}`), { status });
 export class MuseAccounts {
-  constructor({ profileRoot, accountProfile, createDriver, slotDriver, preferredConcurrency = 6, onSelect = () => {}, proxyStatus, configureProxy, checkProxyIP, persistenceStatus,saveSessions }) {
+  constructor({ profileRoot, accountProfile, createDriver, slotDriver, preferredConcurrency = 6, onSelect = () => {}, onLabelsChanged, proxyStatus, configureProxy, checkProxyIP, persistenceStatus,saveSessions }) {
     this.profileRoot = profileRoot; this.preferredConcurrency=preferredConcurrency;this.concurrencyWarning='';
     this.slotDriver=slotDriver;this.runningSlots=new Map();
     this.createDriver = createDriver || (id => new MuseBrowser({ profileRoot, ...(id === 1 ? {accountProfile} : { accountProfile: path.join(profileRoot, `slot-${String(id).padStart(2,'0')}`) }) }));
     this.shutdown=new AbortController();this.waiters=new Map();this.fallbacks=new Map();this.fallbackRequested=new Map();
     this.onSelect = onSelect; this.selectedId = 1; this.singleId = 1; this.drivers = new Map(); this.usage = new Map(); this.labels = [];
+    this.onLabelsChanged=onLabelsChanged;
     this.supportsMultiAccount = true; this.images = new Map(); this.videoQuotaBatches = new Set();
     this.checkProxyIP=checkProxyIP;this.proxyStatus=proxyStatus;this.configureProxy=configureProxy;this.restoring=false;
     this.persistenceStatus=persistenceStatus;this.saveSessions=saveSessions;
@@ -159,7 +160,10 @@ export class MuseAccounts {
     await mkdir(this.profileRoot,{recursive:true,mode:0o700});
     const file=path.join(this.profileRoot,'account-labels.json');
     await writeFile(file+'.tmp',JSON.stringify(values),{mode:0o600}); await rename(file+'.tmp',file);
-    this.labels=values; return this.snapshot();
+    this.labels=values;
+    const accounts=this.snapshot();
+    this.onLabelsChanged?.(accounts);
+    return accounts;
   }
   canAcquire(id,data){
     const usage=this.usage.get(id);
