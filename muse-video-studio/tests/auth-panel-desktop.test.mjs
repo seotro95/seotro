@@ -44,6 +44,15 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     const studio=await until(()=>desktop.context().pages().find(page=>/^http:\/\/127\.0\.0\.1:/.test(page.url())&&!page.url().startsWith(service)),
       'Studio did not open');
     const getStatus=()=>studio.evaluate(()=>fetch('/api/status').then(response=>response.json()));
+    const changeAccount=(action,data)=>until(async()=>{
+      const response=await studio.evaluate(async({action,data})=>{
+        const result=await fetch(`/api/account/${action}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+        return {status:result.status,error:(await result.json()).error};
+      },{action,data});
+      if(response.status===409&&response.error?.startsWith('Đang có tác vụ hoặc chuẩn bị phiên.'))return false;
+      assert.equal(response.status,200,response.error);
+      return true;
+    },`Account action ${action} remained busy`);
     await studio.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();
     const manager=studio.getByRole('dialog',{name:'Quản lý tài khoản Muse',exact:true});
 
@@ -150,12 +159,7 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     assert.deepEqual(windows.map(row=>row.id).sort((a,b)=>a-b),profileIds);
     assert.ok(windows.every(row=>row.title.includes(`profile${row.id}@example.invalid`)));
     assert.equal(new Set(windows.map(row=>row.storage)).size,profileIds.length,'Each window has its own profile storage');
-    const renamed=await studio.evaluate(async()=>{
-      const response=await fetch('/api/account/import',{method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({labels:['renamed-four@example.invalid'],accountIds:[4]})});
-      return response.ok;
-    });
-    assert.equal(renamed,true);
+    await changeAccount('import',{labels:['renamed-four@example.invalid'],accountIds:[4]});
     const updated=await loginWindows();
     assert.equal(updated.find(row=>row.id===4).title,'Muse #04 · renamed-four@example.invalid');
     assert.ok(updated.filter(row=>row.id!==4).every(row=>row.title.includes(`profile${row.id}@example.invalid`)));
@@ -163,12 +167,7 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
       windows.sort((a,b)=>a.bounds.y-b.bounds.y||a.bounds.x-b.bounds.x);
       assert.deepEqual(windows.map(row=>row.id),profileIds,'Windows follow profile order');
       assert.ok(windows.every(row=>row.bounds.width<=520&&row.bounds.height<=620));
-      const opened=await studio.evaluate(async()=>{
-        const response=await fetch('/api/account/connect',{method:'POST',headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({accountId:4})});
-        return response.ok;
-      });
-      assert.equal(opened,true);
+      await changeAccount('connect',{accountId:4});
       await until(()=>desktop.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().find(window=>window.getTitle().startsWith('Muse #04 ·'))?.isMaximized()),
         'Opening a profile individually did not maximize its existing login window');
     }
