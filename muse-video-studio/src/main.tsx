@@ -135,7 +135,8 @@ function App() {
   const [accountList, setAccountList] = useState('');
   const [scenePage,setScenePage]=useState(0);
   const [accountQuery,setAccountQuery]=useState('');
-  const [accountPage,setAccountPage]=useState(0);
+  const accountTable=useRef<HTMLDivElement>(null);
+  const [openAccountDetails,setOpenAccountDetails]=useState<Set<number>>(()=>new Set());
   const [markedAccounts,setMarkedAccounts]=useState<Set<number>>(()=>new Set());
   const [accountImportError,setAccountImportError]=useState('');
   const [accountCheckMessage,setAccountCheckMessage]=useState('');
@@ -165,16 +166,16 @@ function App() {
   const scenePages=Math.max(1,Math.ceil(visibleScenes.length/scenePageSize));
   const currentScenePage=Math.min(scenePage,scenePages-1);
   const sceneCards=visibleScenes.slice(currentScenePage*scenePageSize,(currentScenePage+1)*scenePageSize);
-  const filteredAccounts=(status?.accounts||[]).filter(account=>!accountQuery.trim()||
-    `${account.id} ${account.label}`.toLowerCase().includes(accountQuery.trim().toLowerCase()));
+  const accountsById=useMemo(()=>new Map(status?.accounts?.map(account=>[account.id,account])),[status?.accounts]);
+  const accountSearch=accountQuery.trim().toLowerCase();
+  const filteredAccounts=(status?.accounts||[]).filter(account=>!accountSearch||
+    `${account.id} ${account.label}`.toLowerCase().includes(accountSearch));
   const markedProfiles=(status?.accounts||[]).filter(account=>markedAccounts.has(account.id));
   const allMatchesMarked=filteredAccounts.length>0&&filteredAccounts.every(account=>markedAccounts.has(account.id));
   const someMatchesMarked=filteredAccounts.some(account=>markedAccounts.has(account.id));
   const pendingLogins=markedProfiles.filter(account=>!hasVerifiedSession(account)&&
     (!account.persistence?.hasSession||['login_open','awaiting_code','check_failed'].includes(account.state)));
   const openLoginWindows=window.museTransport?.openLoginWindows;
-  const accountPages=Math.max(1,Math.ceil(filteredAccounts.length/40));
-  const currentAccountPage=Math.min(accountPage,accountPages-1);
   const editingScene=visibleScenes.find(scene=>scene.id===focusedScene)||visibleScenes[0]||scenes[0];
   const editingSettings=sceneSettings(settings,editingScene);
   const syncIds=visibleScenes.filter(scene=>scene.syncSelected!==false).map(scene=>scene.id);
@@ -295,6 +296,15 @@ function App() {
       return next;
     });
   }
+  function toggleAccountDetails(id:number,open:boolean){
+    setOpenAccountDetails(current=>{
+      if(current.has(id)===open)return current;
+      const next=new Set(current);
+      if(open)next.add(id);
+      else next.delete(id);
+      return next;
+    });
+  }
   async function checkMarkedAccounts(){
     if(connectionLocked||!markedProfiles.length)return;
     setConnectingId(selectedAccount);
@@ -352,7 +362,7 @@ function App() {
     }catch(error){setAccountImportError(errorInfo(error).raw);}
   }
   function proxyFor(id:number,scene?:number){
-    const account=status?.accounts?.find(row=>row.id===id)?.proxy;
+    const account=accountsById.get(id)?.proxy;
     return scene?account?.slots?.[scene]:account;
   }
   const editingProxy=proxyAccount===null?undefined:proxyFor(proxyAccount,proxyScene);
@@ -435,7 +445,7 @@ function App() {
       }
       applyAccountPlan(plan.labels.map((_,index)=>index+1),1,plan.overrides,'expanded');
       setMarkedAccounts(new Set(plan.labels.map((_,index)=>index+1)));
-      setAccountQuery('');setAccountPage(0);setScenePage(0);
+      setAccountQuery('');accountTable.current?.scrollTo({top:0});setScenePage(0);
       setNotice(`Đã nhập ${plan.labels.length} hồ sơ và bố trí ${plan.total} ô. Đăng nhập hoặc kiểm tra phiên Muse trước khi chạy.`);
     }catch(error){setAccountImportError(logError(error,'Nhập tài khoản').raw)}
     finally{setConnectingId(null)}
@@ -1427,19 +1437,20 @@ function App() {
             <span>{markedProfiles.length} hồ sơ đã chọn</span>
             <button className="button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>void checkMarkedAccounts()}>Kiểm tra phiên đã chọn</button>
             <button className="button" disabled={!pendingLogins.length||connectionLocked} onClick={()=>void openMarkedLogins()}>{openLoginWindows?'Đăng nhập hồ sơ đã chọn':'Mở hồ sơ cần đăng nhập'}</button>
+            {openLoginWindows&&<small className="muted">Tối đa {MAX_LOGIN_WINDOWS} cửa sổ đăng nhập</small>}
             {embeddedLogin&&<button className="button" disabled={!markedProfiles.length||connectionLocked}
               onClick={()=>setModal('account-proxy-import')}>Nhập proxy TXT cho hồ sơ đã chọn</button>}
           </div>
           {accountCheckMessage&&<p role="status" className="small muted">{accountCheckMessage}</p>}
           <div className="preset-row">
-            <label>Tìm tài khoản <input aria-label="Tìm tài khoản" value={accountQuery} onChange={event=>{setAccountQuery(event.target.value);setAccountPage(0);}}/></label>
-            <button className="micro-button" disabled={currentAccountPage===0} onClick={()=>setAccountPage(currentAccountPage-1)}>Trang tài khoản trước</button>
-            <span>{filteredAccounts.length} hồ sơ · {currentAccountPage+1}/{accountPages}</span>
-            <button className="micro-button" disabled={currentAccountPage+1>=accountPages} onClick={()=>setAccountPage(currentAccountPage+1)}>Trang tài khoản sau</button>
+            <label>Tìm tài khoản <input aria-label="Tìm tài khoản" value={accountQuery} onChange={event=>{
+              setAccountQuery(event.target.value);accountTable.current?.scrollTo({top:0});
+            }}/></label>
+            <span aria-live="polite">{filteredAccounts.length} hồ sơ{accountSearch?` / ${accountsById.size}`:''}</span>
           </div>
-          <div className="account-grid">
+          <div className="account-grid" ref={accountTable} role="region" aria-label="Danh sách hồ sơ Muse" tabIndex={0}>
             <div className="account-row account-row-labels" aria-hidden="true"><span/><span>Hồ sơ</span><span>Phiên Muse</span><span>Proxy</span><span>Thao tác</span></div>
-            {filteredAccounts.slice(currentAccountPage*40,(currentAccountPage+1)*40).map(account=><article className="account-item"
+            {filteredAccounts.map(account=><article className="account-item"
               data-selected={markedAccounts.has(account.id)} key={account.id}>
               <div className="account-row">
                 <input type="checkbox" aria-label={`Chọn hồ sơ Muse ${account.id}`} checked={markedAccounts.has(account.id)}
@@ -1456,9 +1467,10 @@ function App() {
                     onClick={()=>void connectAccount(true,account.id)}>Kiểm tra</button>
                 </div>
               </div>
-              <details className="account-row-details">
+              <details className="account-row-details" open={openAccountDetails.has(account.id)}
+                onToggle={event=>toggleAccountDetails(account.id,event.currentTarget.open)}>
                 <summary aria-label={`Chi tiết Muse ${account.id}`}>Chi tiết</summary>
-                <div className="account-detail-grid">
+                {openAccountDetails.has(account.id)&&<div className="account-detail-grid">
                   <small>{account.balance?`${account.balance.valueText} ${account.balance.unit}`:'Chưa đọc được số dư'}</small>
                   <small className={account.persistence?.hasSession?'mint':'muted'}>{account.persistence?.hasSession?
                     (account.persistence.savedAt?`Đã lưu · ${new Date(account.persistence.savedAt).toLocaleString('vi-VN')}`:'Đã lưu trên máy'):'Chưa có bản lưu phiên mã hóa'}</small>
@@ -1470,7 +1482,7 @@ function App() {
                   {account.proxy?.ipError&&<small className="red">{account.proxy.ipError}</small>}
                   {account.persistenceMessage&&<small className="red">{account.persistenceMessage}</small>}
                   {account.concurrencyWarning&&<small className="mint">{account.concurrencyWarning}</small>}
-                </div>
+                </div>}
               </details>
             </article>)}
           </div>

@@ -95,12 +95,13 @@
 .account-list-toolbar{align-items:center;margin:12px 0}
 .account-list-toolbar .button{min-height:31px;padding:0 9px}
 .account-import textarea#account-list{min-height:52px}
-.account-grid{display:block;margin:10px 0;border:1px solid #29384f;border-radius:8px}
+.account-grid{display:block;max-height:min(55vh,560px);overflow:auto;margin:10px 0;border:1px solid #29384f;border-radius:8px}
 .account-grid .account-item{position:relative;display:block;padding:0;border:0;border-radius:0;background:transparent}
 .account-grid .account-item+.account-item{border-top:1px solid #263248}
 .account-grid .account-item[data-selected="true"]{background:#272044;box-shadow:inset 2px 0 #a28bff}
 .account-row{display:grid;grid-template-columns:18px minmax(115px,1.2fr) minmax(82px,.75fr) minmax(100px,1.35fr) max-content;align-items:center;gap:9px;min-height:42px;padding:5px 10px}
-.account-row-labels{min-height:32px;background:#192438;color:#aebbd1;font-size:11px;font-weight:700;border-radius:7px 7px 0 0;border-bottom:1px solid #29384f}
+.account-row-labels{position:sticky;top:0;z-index:1;min-height:32px;background:#192438;color:#aebbd1;font-size:11px;font-weight:700;border-radius:7px 7px 0 0;border-bottom:1px solid #29384f}
+.account-grid .account-item{scroll-margin-top:32px}
 .account-row .profile-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .profile-label .muted{font-size:10px;margin-right:3px}
 .account-row .proxy-badge{margin:0;min-width:0}

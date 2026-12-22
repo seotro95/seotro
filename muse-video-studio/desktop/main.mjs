@@ -236,6 +236,9 @@ async function start() {
         if(!popup)throw new Error('Không mở được cửa sổ Muse.');
         if(!previous)watchLoginWindow({popup,driver,serviceURL,onVerified:()=>saveSession(id),onStateChanged:refresh});
       }));
+      // Windows may finish loading out of order. Stack the lower rows above
+      // the earlier rows so the title bars can be used when rows overlap.
+      for(const id of arranged)hosts.get(id)?.loginWindow?.moveTop();
       return {
         opened:targets.filter(id=>results[arranged.indexOf(id)].status==='fulfilled'),
         failed:targets.filter(id=>results[arranged.indexOf(id)].status==='rejected')

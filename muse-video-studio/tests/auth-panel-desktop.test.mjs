@@ -22,7 +22,7 @@ async function until(predicate,message){
   throw new Error(message);
 }
 
-test('the account table docks the official Muse form and reports OTP on the correct profile',{timeout:120000},async()=>{
+test('the account table lists 500 profiles and keeps 20 official login windows separate',{timeout:180000},async()=>{
   const profile=await mkdtemp(path.join(os.tmpdir(),'muse-login-panel-'));
   const fixture=createMuseFixture({image,clip});
   Object.assign(fixture.state,{otpLogin:true,rejectAuthChecksDuringOtp:true});
@@ -116,34 +116,44 @@ test('the account table docks the official Muse form and reports OTP on the corr
     assert.equal(fixture.state.otpRequests,1);
 
     await manager.getByRole('button',{name:'Bỏ chọn hồ sơ',exact:true}).click();
-    for(const id of [8,4,6,5,7]){
+    assert.equal(await manager.locator('.account-item').count(),500);
+    const profileIds=[...Array.from({length:19},(_,index)=>index+4),500];
+    for(const id of [...profileIds].reverse()){
       await manager.getByLabel(`Chọn hồ sơ Muse ${id}`,{exact:true}).check();
     }
-    await preview.fill(Array.from({length:5},(_,index)=>`profile${index+4}@example.invalid`).join('\n'));
+    const loginSelected=manager.getByRole('button',{name:'Đăng nhập hồ sơ đã chọn',exact:true});
+    const extra=manager.getByLabel('Chọn hồ sơ Muse 499',{exact:true});
+    await extra.check();
+    await loginSelected.click();
+    await manager.getByText('Chọn tối đa 20 hồ sơ cần đăng nhập cùng lúc.',{exact:true}).waitFor();
+    await extra.uncheck();
+    await preview.fill(profileIds.map(id=>`profile${id}@example.invalid`).join('\n'));
     await manager.getByRole('button',{name:'Gán tên vào hồ sơ đã chọn',exact:true}).click();
-    await until(async()=>(await getStatus()).accounts[7].label==='profile8@example.invalid','Profile labels were not assigned');
+    await until(async()=>(await getStatus()).accounts[499].label==='profile500@example.invalid','Profile labels were not assigned');
     await desktop.evaluate(({session},url)=>session.fromPartition('persist:muse-04').cookies.set({
       url,name:'fixture_window_marker',value:'four'
     }),service);
-    await manager.getByRole('button',{name:'Đăng nhập hồ sơ đã chọn',exact:true}).click();
+    await loginSelected.click();
     const loginWindows=()=>desktop.evaluate(({BrowserWindow},url)=>BrowserWindow.getAllWindows().flatMap(window=>{
       const title=window.getTitle();
       const view=window.contentView.children.find(child=>child.webContents?.getURL()===url);
-      if(!title.startsWith('Muse #')||!view?.webContents)return [];
-      return [{id:Number(title.slice(6,8)),title,bounds:window.getBounds(),url:view.webContents.getURL(),
+      const id=title.match(/^Muse #(\d+) ·/)?.[1];
+      if(!id||!view?.webContents)return [];
+      return [{id:Number(id),title,bounds:window.getBounds(),url:view.webContents.getURL(),
         storage:view.webContents.session.getStoragePath()}];
     }),service);
     const windows=await until(async()=>{
       const values=await loginWindows();
-      return values.length===5&&values.every(value=>value.url===service)&&values;
-    },'Five official login windows did not open together');
-    assert.deepEqual(windows.map(row=>row.id).sort((a,b)=>a-b),[4,5,6,7,8]);
+      return values.length===profileIds.length&&values;
+    },'Twenty official login windows did not open together');
+    assert.deepEqual(windows.map(row=>row.id).sort((a,b)=>a-b),profileIds);
     assert.ok(windows.every(row=>row.title.includes(`profile${row.id}@example.invalid`)));
-    assert.equal(new Set(windows.map(row=>row.storage)).size,5,'Each window has its own profile storage');
+    assert.equal(new Set(windows.map(row=>row.storage)).size,profileIds.length,'Each window has its own profile storage');
     if(process.platform==='win32'){
       windows.sort((a,b)=>a.bounds.y-b.bounds.y||a.bounds.x-b.bounds.x);
-      assert.deepEqual(windows.map(row=>row.id),[4,5,6,7,8],'Windows follow profile order');
+      assert.deepEqual(windows.map(row=>row.id),profileIds,'Windows follow profile order');
       assert.ok(windows.every(row=>row.bounds.width<=520&&row.bounds.height<=620));
+      await desktop.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().find(window=>window.getTitle().startsWith('Muse #04 ·'))?.focus());
     }
     const fourth=await until(async()=>{
       for(const page of desktop.context().pages().filter(page=>page.url()===service)){
@@ -159,19 +169,19 @@ test('the account table docks the official Muse form and reports OTP on the corr
     else await sendCode.click();
     await fourth.getByLabel('Mã xác nhận',{exact:true}).waitFor();
     await manager.getByRole('button',{name:'Nhập mã Muse 4',exact:true}).waitFor();
-    assert.equal((await loginWindows()).length,5);
+    assert.equal((await loginWindows()).length,profileIds.length);
     const otp=fourth.getByLabel('Mã xác nhận',{exact:true});
     await otp.fill('135791');
     if(process.env.MUSE_ELECTRON_HEADLESS==='1')await otp.press('Enter');
     else await fourth.getByRole('button',{name:'Xác nhận mã',exact:true}).click();
     const remaining=await until(async()=>{
       const values=await loginWindows();
-      return values.length===4&&values;
+      return values.length===profileIds.length-1&&values;
     },'The verified profile window did not close');
-    assert.deepEqual(remaining.map(row=>row.id).sort((a,b)=>a-b),[5,6,7,8]);
+    assert.deepEqual(remaining.map(row=>row.id).sort((a,b)=>a-b),profileIds.slice(1));
     const final=await getStatus();
     assert.equal(final.accounts[3].authenticated,true);
-    assert.ok(final.accounts.slice(4,8).every(account=>!account.authenticated));
+    assert.ok(profileIds.slice(1).every(id=>!final.accounts[id-1].authenticated));
     assert.equal(await fourth.isClosed(),false,'The logged-in session remains open for the user’s jobs');
     assert.equal(fixture.state.otpChecksDuringPending||0,0);
   }finally{

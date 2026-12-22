@@ -1,15 +1,19 @@
 export function loginWindowBounds(area,count){
   if(!count)return [];
-  const gap=8;
-  const columns=Math.min(count,area.width>=1260?3:area.width>=800?2:1);
+  const gap=Math.min(8,Math.floor(Math.min(area.width,area.height)/4));
+  const columns=Math.min(count,Math.max(1,Math.floor((area.width-gap)/(384+gap))));
   const rows=Math.ceil(count/columns);
-  const width=Math.min(520,Math.floor((area.width-gap*(columns+1))/columns));
-  const height=Math.min(620,Math.floor((area.height-gap*(rows+1))/rows));
+  const width=Math.max(1,Math.min(520,Math.floor((area.width-gap*(columns+1))/columns)));
+  const availableHeight=Math.max(1,area.height-gap*2);
+  const rowHeight=Math.floor((availableHeight-gap*(rows-1))/rows);
+  const height=Math.min(620,availableHeight,Math.max(400,rowHeight));
+  // On a shorter display, overlap rows and leave each window's title bar accessible.
+  const rowStep=rows===1?0:Math.min(height+gap,Math.floor((availableHeight-height)/(rows-1)));
   const left=area.x+Math.floor((area.width-columns*width-(columns-1)*gap)/2);
   const top=area.y+gap;
   return Array.from({length:count},(_,index)=>({
     x:left+(index%columns)*(width+gap),
-    y:top+Math.floor(index/columns)*(height+gap),
+    y:top+Math.floor(index/columns)*rowStep,
     width,height
   }));
 }
