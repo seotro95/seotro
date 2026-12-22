@@ -21,12 +21,18 @@ import type{QueueFile}from'./script-queue.ts';
 import './styles.css';
 
 const STORAGE = 'muse-workstation-v1';
+const proxyRegions=new Intl.DisplayNames(['vi'],{type:'region',fallback:'none'});
+function proxyCountryName(code?:string){
+  if(!code||!/^[A-Z]{2}$/.test(code))return '';
+  const name=proxyRegions.of(code);
+  return name?`${name} (${code})`:code;
+}
 const statusNames: Record<Status, string> = { ready: 'Sẵn sàng', queued: 'Đang chờ', running: 'Đang tạo', done: 'Hoàn tất', error: 'Lỗi', cancelled: 'Đã dừng' };
 type WorkspaceScene = Pick<Scene,'prompt'|'outputName'|'enabled'|'syncSelected'|'renderSettings'|'accountId'>;
 type Log = { time: string; scene: string; raw: string; hint: string };
 type ModalName = 'account-proxy-import' | 'proxy-import' | 'import' | 'accounts' | 'diagnostics' | 'api' | 'clear-media' | 'clear-videos' | null;
 type Balance = { valueText: string; unit: 'token' | 'credit'; label: string; observedAt: string; source: string };
-type AccountSession = {parallelStrategy?:'workers'|'shared-conversation';concurrencyWarning?:string;queued?:number; persistence?:{savedAt:number|null;hasSession:boolean}; executionConcurrency?:number; proxy?:{slots?:Record<number,NonNullable<AccountSession['proxy']>>;exitIP?:string;ipState?:string;ipError?:string;ipCheckedAt?:string;supported:boolean;enabled:boolean;server:string;hasUsername:boolean;hasPassword:boolean};persistenceMessage?:string;label?: string; running?: number; balance?: Balance | null; id: number; state: string; authenticated: boolean; sessionAuthenticated?: boolean; composerReady?: boolean; connectionMessage?: string; checkedAt: string | null; active: boolean };
+type AccountSession = {parallelStrategy?:'workers'|'shared-conversation';concurrencyWarning?:string;queued?:number; persistence?:{savedAt:number|null;hasSession:boolean}; executionConcurrency?:number; proxy?:{slots?:Record<number,NonNullable<AccountSession['proxy']>>;exitIP?:string;exitCountry?:string;ipState?:string;ipError?:string;ipCheckedAt?:string;supported:boolean;enabled:boolean;server:string;hasUsername:boolean;hasPassword:boolean};persistenceMessage?:string;label?: string; running?: number; balance?: Balance | null; id: number; state: string; authenticated: boolean; sessionAuthenticated?: boolean; composerReady?: boolean; connectionMessage?: string; checkedAt: string | null; active: boolean };
 type ProviderStatus = {canRecoverMedia?:boolean;version?:string;executionAccountId?:number;restoringSessions?:boolean; preferredConcurrency?: number; multiAccount?: boolean; museConfigured: boolean; busy: boolean; transport?: 'browser' | 'adapter'; accounts?: AccountSession[]; embeddedLogin?: boolean; activeRequests?: number; maxConcurrency?: number; executionConcurrency?: number; concurrencyWarning?: string; concurrencyProbe?: {requested:number;checked:number;state:string}; workerProgress?: { accountId?:number; submissionGroupId?:string; composerReleased?:boolean; previousPhase?:string; sentAt?:number; submittedAt?:number; batchId: string | null; sceneId: number | null; output: string; phase: string; submitted: boolean; active: boolean; startedAt?:number; observation?:{checkedAt:string;messageAcknowledged:boolean;assistantReplies:number;visibleVideos:number;visibleImages:number;matchedMedia:boolean;matchedCount?:number;unmatchedCount?:number;captionLinked?:number;recoveryOnly?:boolean;streaming:boolean;replyScope:string;reply:string;batchSize?:number;messagesSent?:number;waitLimitSeconds?:number} }[] };
 type RenderJob = { deadline?:number; submissionGroup?:{id:string;size:number}; accountId: number; requestedLanes?:number; scene: Scene; settings: Settings; action: 'render' | 'enhance' | 'recover'; control: AbortController; started: boolean; preparing?:boolean; scriptEntryId?:string };
 type RenderBatch = { control: AbortController; batchId: string; completed: number; failed: number; cancelled: number; loginRequired: boolean; videoQuotaAccounts:Set<number>; preparationQueue:MediaQueue; preparations:Map<number,Promise<{accountId:number;lanes:number;error?:string}>> };
@@ -387,18 +393,20 @@ function App() {
     return scene?account?.slots?.[scene]:account;
   }
   const editingProxy=proxyAccount===null?undefined:proxyFor(proxyAccount,proxyScene);
+  const effectiveProxyScene=editingProxy?.enabled?proxyScene:undefined;
+  const effectiveEditingProxy=proxyAccount===null?undefined:proxyFor(proxyAccount,effectiveProxyScene);
   function proxyButton(id:number,scene?:number,picker=false){
     const own=proxyFor(id,scene);
     const proxy=own||proxyFor(id);
     const state=proxy?.enabled?proxy.ipState||'unknown':'off';
     const label=state==='ready'?'Đang hoạt động':state==='error'?'Lỗi kết nối':state==='checking'?'Đang kiểm tra':state==='off'?'Chưa đặt':'Chưa kiểm tra';
     const address=proxy?.server?.replace(/^https?:\/\//,'');
-    const title=[label,proxy?.server,proxy?.exitIP,proxy?.ipError,proxy?.ipCheckedAt&&new Date(proxy.ipCheckedAt).toLocaleString('vi-VN')].filter(Boolean).join(' · ');
+    const title=[label,proxy?.server,proxy?.exitIP,proxyCountryName(proxy?.exitCountry),proxy?.ipError,proxy?.ipCheckedAt&&new Date(proxy.ipCheckedAt).toLocaleString('vi-VN')].filter(Boolean).join(' · ');
     return <button type="button" className={'proxy-badge proxy-'+state}
       aria-label={scene?`Proxy cảnh ${scene}`:picker?`Proxy tài khoản chạy ${id}`:`Proxy Muse ${id}`}
       title={title} disabled={connectionLocked||!proxy?.supported} onClick={()=>openProxy(id,scene)}>
       <i aria-hidden="true"/><span>{scene?(own?'Ô '+scene:'Muse '+String(id).padStart(2,'0'))+' · ':''}{address||'Thêm proxy'}</span>
-      {state!=='off'&&<small>{label}</small>}
+      {state!=='off'&&<small>{state==='ready'&&proxy?.exitCountry?`${proxy.exitCountry} · ${label}`:label}</small>}
     </button>;
   }
   function openProxy(id:number,scene?:number){
@@ -443,7 +451,9 @@ function App() {
     try{
       const result=await accountAction('proxy-ip',{accountId:id,proxyScene:scene});
       setStatus(current=>current?{...current,accounts:result.accounts}:current);
-      setNotice(result.proxy.ipState==='ready'?`IP proxy Muse ${id}: ${result.proxy.exitIP}`:result.proxy.ipError||'Chưa xác nhận được IP proxy.');
+      if(result.proxy.ipState!=='ready'){setNotice(result.proxy.ipError||'Chưa xác nhận được IP proxy.');return;}
+      const country=proxyCountryName(result.proxy.exitCountry)||'Chưa xác định quốc gia';
+      setNotice(`IP thoát Muse ${id}${scene?` · Ô ${scene}`:''} · ${result.proxy.exitIP} · ${country}`);
     }catch(error){setProxyError(errorInfo(error).raw)}finally{setProxyBusy(false)}
   }
   async function importAccounts() {
@@ -1440,7 +1450,11 @@ function App() {
     {modal === 'accounts' && <Modal title="Quản lý tài khoản Muse" eyebrow="HỒ SƠ MUSE" wide close={() => {setModal(null);setProxyAccount(null);setProxyDraft({enabled:false,server:'',username:'',password:'',replaceCredentials:false})}}>
       <div className="modal-body">
         {proxyAccount!==null&&<section key={proxyAccount+'-'+proxyScene} ref={scrollProxyForm} className="proxy-form" aria-label={`Proxy tài khoản ${proxyAccount}`}><h3>Proxy Muse {String(proxyAccount).padStart(2,'0')} {proxyScene?'· Ô '+proxyScene:''}</h3>
-        {editingProxy?.ipError&&<p className="red">{editingProxy.ipError}</p>}<label className="proxy-ip-field">IP đang dùng<input readOnly aria-label="IP proxy đang chọn" value={editingProxy?.exitIP||'Chưa kiểm tra'}/></label><button className="micro-button" disabled={connectionLocked||!editingProxy?.enabled} onClick={()=>void checkProxyIP(proxyAccount,proxyScene)}>Kiểm tra IP proxy đã lưu</button><p className="small muted">{proxyScene?'Chỉ áp dụng cho ô này của tài khoản đã chọn. Tắt để dùng proxy tài khoản: '+(proxyFor(proxyAccount)?.server||'chưa đặt'):'Áp dụng cho các ô chưa đặt proxy riêng. Khi lưu, Studio kiểm tra kết nối qua api.ipify.org.'}</p><label className="checkbox-label"><input type="checkbox" aria-label="Bật proxy" checked={proxyDraft.enabled} disabled={proxyBusy} onChange={e=>setProxyDraft({...proxyDraft,enabled:e.target.checked})}/>Bật proxy riêng</label><label className="field-label">Địa chỉ proxy<input aria-label="Địa chỉ proxy" disabled={proxyBusy||!proxyDraft.enabled} value={proxyDraft.server} onChange={e=>setProxyDraft({...proxyDraft,server:e.target.value})} autoComplete="off" spellCheck={false}
+        {effectiveEditingProxy?.ipError&&<p className="red">{effectiveEditingProxy.ipError}</p>}
+        {proxyScene!==undefined&&!effectiveProxyScene&&effectiveEditingProxy?.enabled&&<p className="small muted">Ô này dùng proxy của hồ sơ Muse {proxyAccount}.</p>}
+        <label className="proxy-ip-field">IP thoát<input readOnly aria-label="IP proxy đang chọn" value={effectiveEditingProxy?.exitIP||'Chưa kiểm tra'}/></label>
+        <label className="proxy-ip-field">Quốc gia theo IP<input readOnly aria-label="Quốc gia proxy đang chọn" value={proxyCountryName(effectiveEditingProxy?.exitCountry)||'Chưa xác định'}/></label>
+        <button className="micro-button" disabled={connectionLocked||!effectiveEditingProxy?.enabled} onClick={()=>void checkProxyIP(proxyAccount,effectiveProxyScene)}>Kiểm tra IP proxy đã lưu</button><p className="small muted">{proxyScene?'Chỉ áp dụng cho ô này của tài khoản đã chọn. Tắt để dùng proxy tài khoản: '+(proxyFor(proxyAccount)?.server||'chưa đặt'):'Áp dụng cho các ô chưa đặt proxy riêng. Khi lưu, Studio kiểm tra IP thoát và quốc gia theo IP.'}</p><label className="checkbox-label"><input type="checkbox" aria-label="Bật proxy" checked={proxyDraft.enabled} disabled={proxyBusy} onChange={e=>setProxyDraft({...proxyDraft,enabled:e.target.checked})}/>Bật proxy riêng</label><label className="field-label">Địa chỉ proxy<input aria-label="Địa chỉ proxy" disabled={proxyBusy||!proxyDraft.enabled} value={proxyDraft.server} onChange={e=>setProxyDraft({...proxyDraft,server:e.target.value})} autoComplete="off" spellCheck={false}
           onPaste={e=>{const value=e.clipboardData.getData('text');if(splitProxy(value))e.preventDefault()}}
           onBlur={e=>splitProxy(e.currentTarget.value)}
           placeholder="host:port:user:pass hoặc user:pass@host:port"/></label><label className="checkbox-label"><input type="checkbox" aria-label="Thay tài khoản proxy" checked={proxyDraft.replaceCredentials} disabled={proxyBusy||!proxyDraft.enabled} onChange={e=>setProxyDraft({...proxyDraft,replaceCredentials:e.target.checked})}/>Đăng nhập proxy / đổi thông tin đã lưu</label>{proxyDraft.replaceCredentials&&<><label className="field-label">Tên đăng nhập proxy<input aria-label="Tên đăng nhập proxy" autoComplete="off" value={proxyDraft.username} disabled={proxyBusy} onChange={e=>setProxyDraft({...proxyDraft,username:e.target.value})}/></label><label className="field-label">Mật khẩu proxy<input aria-label="Mật khẩu proxy" type="password" autoComplete="new-password" value={proxyDraft.password} disabled={proxyBusy} onChange={e=>setProxyDraft({...proxyDraft,password:e.target.value})}/></label></>}<p className="small muted">Bỏ “Thay tài khoản proxy” để giữ thông tin đã lưu ở cùng địa chỉ. HTTP/HTTPS hỗ trợ đăng nhập. SOCKS5 dùng không mật khẩu. Thông tin lưu được mã hóa trên máy.</p>{proxyError&&<p className="red" role="alert">{proxyError}</p>}<div className="preset-row"><button className="button primary" disabled={proxyBusy||connectionLocked} onClick={()=>void saveProxy()}>Lưu proxy</button><button className="button" disabled={proxyBusy} onClick={closeProxy}>Đóng proxy</button></div></section>}
@@ -1521,8 +1535,10 @@ function App() {
                   <small>{account.balance?`${account.balance.valueText} ${account.balance.unit}`:'Chưa đọc được số dư'}</small>
                   <small className={account.persistence?.hasSession?'mint':'muted'}>{account.persistence?.hasSession?
                     (account.persistence.savedAt?`Đã lưu · ${new Date(account.persistence.savedAt).toLocaleString('vi-VN')}`:'Đã lưu trên máy'):'Chưa có bản lưu phiên mã hóa'}</small>
-                  <label className="proxy-ip-field">IP proxy<input readOnly aria-label={`IP proxy ${account.id}`}
+                  <label className="proxy-ip-field">IP thoát<input readOnly aria-label={`IP proxy ${account.id}`}
                     value={account.proxy?.exitIP||(account.proxy?.ipState==='checking'?'Đang kiểm tra…':'Chưa kiểm tra')}/></label>
+                  <label className="proxy-ip-field">Quốc gia theo IP<input readOnly aria-label={`Quốc gia proxy ${account.id}`}
+                    value={proxyCountryName(account.proxy?.exitCountry)||'Chưa xác định'}/></label>
                   <button className="micro-button" aria-label={`Kiểm tra IP proxy ${account.id}`} disabled={connectionLocked||!account.proxy?.enabled}
                     onClick={()=>void checkProxyIP(account.id)}>Kiểm tra IP</button>
                   {account.proxy?.ipCheckedAt&&<small>{new Date(account.proxy.ipCheckedAt).toLocaleString('vi-VN')}</small>}

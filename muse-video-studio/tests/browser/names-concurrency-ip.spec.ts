@@ -42,12 +42,14 @@ test('10 accounts × 6 submits sixty concurrent videos, caps each account at six
  await page.getByLabel('Ô chạy tài khoản 1',{exact:true}).selectOption('2');await expect(page.locator('.scene-card')).toHaveCount(56);await page.reload();await expect(page.getByLabel('Ô chạy tài khoản 1',{exact:true})).toHaveValue('2');await expect(page.getByLabel('Ô chạy tài khoản 2',{exact:true})).toHaveValue('6');
  await page.getByLabel('Ô chạy mỗi tài khoản',{exact:true}).selectOption('10');await expect(page.locator('.scene-card')).toHaveCount(100);await page.getByLabel('Ô chạy mỗi tài khoản',{exact:true}).selectOption('1');await expect(page.locator('.scene-card')).toHaveCount(10);await page.getByLabel('Ô chạy mỗi tài khoản',{exact:true}).selectOption('6');await expect(page.getByLabel('Kịch bản cảnh 60',{exact:true})).toHaveValue('Scene 60 plain prompt');
 });
-test('each proxy has an independent read-only IP, check action and error state',async({page})=>{
- const rows=accounts.map(account=>({...account,proxy:{supported:true,enabled:true,server:`http://proxy${account.id}.invalid:8000`,exitIP:'',ipState:'unchecked'}}));
+test('each proxy shows its own exit IP and country after checking',async({page})=>{
+ const rows=accounts.map(account=>({...account,proxy:{supported:true,enabled:true,server:`http://proxy${account.id}.invalid:8000`,exitIP:'',exitCountry:'',ipState:'unchecked'}}));
  await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'browser',embeddedLogin:true,multiAccount:true,accounts:rows}}));
- const calls:number[]=[];await page.route('**/api/account/proxy-ip',route=>{const id=route.request().postDataJSON().accountId;calls.push(id);rows[id-1].proxy={...rows[id-1].proxy,exitIP:id===2?'203.0.113.2':'',ipState:id===2?'ready':'error'};return route.fulfill({json:{accounts:rows,proxy:{...rows[id-1].proxy,ipError:id===2?'':'Proxy connection failed'}}})});
+ const calls:number[]=[];await page.route('**/api/account/proxy-ip',route=>{const id=route.request().postDataJSON().accountId;calls.push(id);rows[id-1].proxy={...rows[id-1].proxy,exitIP:id===2?'203.0.113.2':'',exitCountry:id===2?'JP':'',ipState:id===2?'ready':'error'};return route.fulfill({json:{accounts:rows,proxy:{...rows[id-1].proxy,ipError:id===2?'':'Proxy connection failed'}}})});
  await page.goto('/');await page.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();await page.getByLabel('Chi tiết Muse 2',{exact:true}).click();await page.getByLabel('Chi tiết Muse 1',{exact:true}).click();await expect(page.getByLabel('IP proxy 2',{exact:true})).toHaveValue('Chưa kiểm tra');
  await page.getByRole('button',{name:'Kiểm tra IP proxy 2',exact:true}).click();await expect(page.getByLabel('IP proxy 2',{exact:true})).toHaveValue('203.0.113.2');await expect(page.getByLabel('IP proxy 1',{exact:true})).toHaveValue('Chưa kiểm tra');expect(calls).toEqual([2]);
+ await expect(page.getByLabel('Quốc gia proxy 2',{exact:true})).toHaveValue('Nhật Bản (JP)');
+ await expect(page.getByLabel('Quốc gia proxy 1',{exact:true})).toHaveValue('Chưa xác định');
 });
 test('different account limits submit exactly two and four simultaneous videos on their assigned accounts',async({page})=>{
  const rows=accounts.map(account=>({...account}));const prepares:any[]=[];const calls:any[]=[];const release:Array<()=>Promise<void>>=[];

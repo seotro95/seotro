@@ -13,7 +13,7 @@ import { FolderExports } from './folder-export.mjs';
 import { AutomationServer } from './automation-server.mjs';
 import { randomUUID } from 'node:crypto';
 import {AccountStorage} from './account-storage.mjs';
-import {requestProxyIP} from './proxy-ip.mjs';
+import {requestProxyIP,requestProxyLocation} from './proxy-ip.mjs';
 import {AccountProxies} from './account-proxy.mjs';
 import {storageCodec} from './storage-codec.mjs';
 import {dataLocation,importData} from './data-location.mjs';
@@ -71,7 +71,14 @@ async function start() {
   const codec=await storageCodec(safeStorage);
   accountStorage=new AccountStorage({userData,codec,serviceURL,allowBasic:Boolean(fixture)});
   const savedAccountIds=await accountStorage.savedIds();
-  const proxies=await new AccountProxies({storage:accountStorage,inheritedProxy:process.env.HTTPS_PROXY||process.env.HTTP_PROXY,sessionForAccount:id=>session.fromPartition(partitionFor(id)),lookupIP:(accountSession,credentials,signal)=>requestProxyIP({session:accountSession,request:options=>net.request(options),credentials,signal})}).load();
+  const probe=(lookup)=>(accountSession,credentials,signal,url)=>lookup({
+    session:accountSession,request:options=>net.request(options),credentials,signal,url
+  });
+  const proxies=await new AccountProxies({
+    storage:accountStorage,inheritedProxy:process.env.HTTPS_PROXY||process.env.HTTP_PROXY,
+    sessionForAccount:id=>session.fromPartition(partitionFor(id)),serviceURL:fixture?undefined:serviceURL,
+    lookupIP:probe(requestProxyIP),lookupLocation:probe(requestProxyLocation)
+  }).load();
   app.on('login',(event,contents,_details,info,callback)=>{const credentials=proxies.credentials(contents,info);if(credentials){event.preventDefault();callback(credentials.username,credentials.password)}});
   const saveSession=(id,changed=false)=>{
     if(!muse?.drivers.get(id)?.active)return Promise.resolve();
@@ -127,13 +134,13 @@ async function start() {
       museSession.webRequest.onCompleted(details=>log.completed(details));
       museSession.webRequest.onErrorOccurred(details=>log.failed(details));
       museSession.setPermissionRequestHandler((_contents,_permission,callback)=>callback(false));
-      const configured=proxies.apply(id,museSession);
       const ownedHost=new EmbeddedMuseHost({window,userData,serviceURL,partition,connection:museConnection,onLoginLayout:()=>updateViewLayout()});hosts.set(id,ownedHost);if(!host)host=ownedHost;
       return new MuseBrowser({profileRoot:userData,accountProfile:id===1?userData:path.join(userData,`account-${id}`),serviceURL,
         onVerified:()=>saveSession(id),
         maxConcurrency:fixture&&id===1&&process.env.MUSE_TEST_PARALLEL==='1'?10:1,
         sessionFactory:async()=>{
-          await configured;const storage=await accountStorage.restore(id,museSession);
+          await proxies.apply(id,museSession);
+          const storage=await accountStorage.restore(id,museSession);
           if(!museSession.studioSaveAttached){museSession.studioSaveAttached=true;museSession.cookies.on('changed',()=>{if(closing)return;clearTimeout(saveTimers.get(id));saveTimers.set(id,setTimeout(()=>{saveTimers.delete(id);void saveSession(id,true)},500))})}
           const owned=await ownedHost.openSession();
           return {...owned,initialURL:accountStorage.workspaceURL(id)||serviceURL,restoreStorage:()=>restoreTabStorage(owned.page,storage,serviceURL)};

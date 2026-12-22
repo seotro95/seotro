@@ -58,7 +58,7 @@ export function ProxyImport({targets,disabled,apply,scope='scene'}:{targets:Targ
             <td>{row.proxy.username?'Có':'Không'}</td></tr>
         })}</tbody>
       </table></div>
-      <p className="small muted">Khi áp dụng, Studio thay cả thông tin đăng nhập proxy ở các {unit} trên, lưu mã hóa trên máy và kiểm tra IP qua api.ipify.org.</p>
+      <p className="small muted">Khi áp dụng, Studio lưu mã hóa cấu hình proxy của các {unit} trên và kiểm tra IP thoát cùng quốc gia theo IP.</p>
       <button className="button primary" disabled={disabled||reading||saving||!!plan.errors.length||!plan.rows.length}
         onClick={()=>void save(plan)}>Áp dụng cho {plan.rows.length} {unit}</button>
     </>}

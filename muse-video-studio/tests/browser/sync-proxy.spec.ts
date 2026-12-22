@@ -50,6 +50,32 @@ test('optional proxy form is scoped to one account and does not echo saved crede
  await page.getByRole('button',{name:'Proxy Muse 3',exact:true}).click();await page.getByLabel('Bật proxy',{exact:true}).check();await page.getByLabel('Địa chỉ proxy',{exact:true}).fill('http://proxy.example.invalid:9000');await page.getByLabel('Thay tài khoản proxy',{exact:true}).check();await page.getByLabel('Tên đăng nhập proxy',{exact:true}).fill('proxy-user');await page.getByLabel('Mật khẩu proxy',{exact:true}).fill('fixture-password');await page.getByRole('button',{name:'Lưu proxy',exact:true}).click();await expect.poll(()=>calls.length).toBe(2);expect(calls[1].accountId).toBe(3);expect(calls[1].proxy.password).toBe('fixture-password');expect(await page.evaluate(()=>localStorage.getItem('muse-workstation-v1'))).not.toContain('fixture-password');
 });
 
+test('a scene without a proxy override displays and checks its account exit',async({page})=>{
+ const proxy={supported:true,enabled:true,server:'http://account.invalid:9000',exitIP:'198.51.100.8',exitCountry:'JP',ipState:'ready',slots:{
+  2:{supported:true,enabled:true,server:'http://scene.invalid:9001',exitIP:'203.0.113.4',exitCountry:'GB',ipState:'ready'}
+ }};
+ const accounts=[{id:1,label:'Muse 01',state:'ready',authenticated:true,sessionAuthenticated:true,proxy}];
+ await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'browser',embeddedLogin:true,multiAccount:true,accounts}}));
+ const checks:unknown[]=[];
+ await page.route('**/api/account/proxy-ip',route=>{
+  const data=route.request().postDataJSON();checks.push(data);
+  return route.fulfill({json:{accounts,proxy:data.proxyScene===2?proxy.slots[2]:proxy}});
+ });
+ await page.goto('/');
+ await page.getByRole('button',{name:'Proxy cảnh 1',exact:true}).click();
+ const manager=page.getByRole('dialog',{name:'Quản lý tài khoản Muse',exact:true});
+ await expect(manager.getByLabel('IP proxy đang chọn')).toHaveValue('198.51.100.8');
+ await expect(manager.getByLabel('Quốc gia proxy đang chọn')).toHaveValue('Nhật Bản (JP)');
+ await manager.getByRole('button',{name:'Kiểm tra IP proxy đã lưu',exact:true}).click();
+ await expect.poll(()=>checks).toEqual([{accountId:1}]);
+ await manager.getByRole('button',{name:'Đóng',exact:true}).click();
+ await page.getByRole('button',{name:'Proxy cảnh 2',exact:true}).click();
+ await expect(manager.getByLabel('IP proxy đang chọn')).toHaveValue('203.0.113.4');
+ await expect(manager.getByLabel('Quốc gia proxy đang chọn')).toHaveValue('Vương quốc Anh (GB)');
+ await manager.getByRole('button',{name:'Kiểm tra IP proxy đã lưu',exact:true}).click();
+ await expect.poll(()=>checks).toEqual([{accountId:1},{accountId:1,proxyScene:2}]);
+});
+
 test('character sync copies and updates prompt and photo only on selected cards',async({page})=>{
   await page.route('**/api/status',route=>route.fulfill({json:{museConfigured:true,transport:'adapter',accounts:[]}}));
   await page.goto('/');

@@ -1,5 +1,19 @@
 import {isSlotCount,isAccountId,MAX_SLOTS,MAX_ACCOUNTS} from '../limits.mjs';
+import {PROXY_IP_URL,PROXY_LOCATION_URL} from './proxy-ip.mjs';
 const fail=message=>Object.assign(new Error('MUSE_PROXY_INVALID: '+message),{status:400});
+const proxyHost=hostname=>hostname.toLowerCase().replace(/^\[|\]$/g,'').replace(/\.$/,'');
+const proxyPort=url=>Number(url.port||({'http:':80,'https:':443,'socks5:':1080}[url.protocol]));
+
+function isConfiguredRoute(route,server){
+  const url=new URL(server);
+  const schemes={'http:':['PROXY','HTTP'],'https:':['HTTPS'],'socks5:':['SOCKS5']}[url.protocol];
+  const hops=(route||'').split(';').map(value=>value.trim()).filter(Boolean);
+  return hops.length>0&&hops.every(hop=>{
+    const match=hop.match(/^(\w+)\s+(\[[\da-f:.]+\]|[^:\s]+):(\d+)$/i);
+    return match&&schemes.includes(match[1].toUpperCase())&&
+      proxyHost(match[2])===proxyHost(url.hostname)&&Number(match[3])===proxyPort(url);
+  });
+}
 export function normalizeProxy(data,previous){
   if(data?.enabled===false)return null;
   if(data?.enabled!==true||typeof data.server!=='string'||data.server.length>512)throw fail('Nhập địa chỉ proxy hợp lệ hoặc tắt proxy.');
@@ -14,7 +28,10 @@ export function normalizeProxy(data,previous){
   return {server,username,password};
 }
 export class AccountProxies {
-  constructor({storage,inheritedProxy,sessionForAccount,lookupIP}){this.storage=storage;this.inheritedProxy=inheritedProxy;this.sessionForAccount=sessionForAccount;this.lookupIP=lookupIP;this.configs=new Map();this.sessions=new Map();this.ipStatus=new Map();this.checks=new Map()}
+  constructor({storage,inheritedProxy,sessionForAccount,lookupIP,lookupLocation,serviceURL,ipURL=PROXY_IP_URL,locationURL=PROXY_LOCATION_URL}){
+    Object.assign(this,{storage,inheritedProxy,sessionForAccount,lookupIP,lookupLocation,serviceURL,ipURL,locationURL});
+    this.configs=new Map();this.sessions=new Map();this.applications=new Map();this.ipStatus=new Map();this.checks=new Map();
+  }
   async load(){
     for(let id=1;id<=MAX_ACCOUNTS;id++){
       const data=await this.storage.read(id,'proxy');
@@ -45,25 +62,50 @@ export class AccountProxies {
     if(this.checks.has(id))return this.checks.get(id);
     const config=this.configs.get(id);
     const task=(async()=>{
-      this.ipStatus.set(id,{ipState:'checking',exitIP:'',ipError:'',ipCheckedAt:null});
+      this.ipStatus.set(id,{ipState:'checking',exitIP:'',exitCountry:'',ipError:'',ipCheckedAt:null});
       try{
         const session=this.sessions.get(id)||await this.sessionForAccount?.(id);
         if(!session||!this.lookupIP)throw new Error('Kiểm tra IP proxy cần bản desktop.');
-        if(!this.sessions.has(id))await this.apply(id,session);
-        const route=await session.resolveProxy('https://api.ipify.org?format=json');
-        if(!route||route.split(';').some(value=>value.trim()==='DIRECT'))throw new Error('Proxy đang trả đường đi trực tiếp. Chưa xác nhận IP proxy.');
-        const exitIP=await this.lookupIP(session,info=>this.credentials({session},info),signal);
+        await this.apply(id,session);
+        const verifyRoute=async(url,target)=>{
+          const route=await session.resolveProxy(url);
+          if(!isConfiguredRoute(route,config.server))throw new Error(`Chromium không chọn proxy đã gắn cho ${target}. Chưa xác nhận IP proxy.`);
+        };
+        if(this.serviceURL)await verifyRoute(this.serviceURL,'Muse');
+        const probe=async(url,lookup)=>{
+          await verifyRoute(url,'điểm kiểm tra IP');
+          signal?.throwIfAborted();
+          return lookup(session,info=>this.credentials({session},info),signal,url);
+        };
+        let location;
+        if(this.lookupLocation){
+          try{location=await probe(this.locationURL,this.lookupLocation)}
+          catch{signal?.throwIfAborted();}
+        }
+        if(!location)location={exitIP:await probe(this.ipURL,this.lookupIP),exitCountry:''};
         if(config!==this.configs.get(id))throw new Error('Proxy đã thay đổi trong lúc kiểm tra.');
-        this.ipStatus.set(id,{ipState:'ready',exitIP,ipError:'',ipCheckedAt:new Date().toISOString()});
-      }catch(error){if(config===this.configs.get(id))this.ipStatus.set(id,{ipState:'error',exitIP:'',ipError:error.message,ipCheckedAt:new Date().toISOString()});}
+        this.ipStatus.set(id,{ipState:'ready',...location,ipError:'',ipCheckedAt:new Date().toISOString()});
+      }catch(error){if(config===this.configs.get(id))this.ipStatus.set(id,{ipState:'error',exitIP:'',exitCountry:'',ipError:error.message,ipCheckedAt:new Date().toISOString()});}
       return this.snapshot(id);
     })().finally(()=>this.checks.delete(id));this.checks.set(id,task);return task;
   }
-  async apply(id,session){
-    const server=this.configs.get(id)?.server||this.inheritedProxy;
-    await session.setProxy(server?{mode:'fixed_servers',proxyRules:server,proxyBypassRules:'localhost;127.0.0.1'}:{mode:'direct'});
-    await session.closeAllConnections();
+  apply(id,session){
+    const config=this.configs.get(id);
+    const previous=this.applications.get(id);
+    if(previous?.session===session&&previous.config===config)return previous.task;
     this.sessions.set(id,session);
+    // Register synchronously so saving a new proxy can queue behind an
+    // in-flight profile open. The older apply must never finish last.
+    const task=Promise.resolve(previous?.task).catch(()=>{}).then(async()=>{
+      const server=config?.server||this.inheritedProxy;
+      await session.setProxy(server?{mode:'fixed_servers',proxyRules:server,proxyBypassRules:'localhost;127.0.0.1'}:{mode:'direct'});
+      if(previous)await session.clearAuthCache?.();
+      await session.closeAllConnections();
+    });
+    const application={session,config,task};
+    this.applications.set(id,application);
+    void task.catch(()=>{if(this.applications.get(id)===application)this.applications.delete(id);});
+    return task;
   }
   async configure(id,data){
     await this.commitChanges(Number(String(id).split(':')[0]),new Map([[id,normalizeProxy(data,this.configs.get(id))]]));
@@ -97,18 +139,15 @@ export class AccountProxies {
     for(const key of changes.keys()){
       this.ipStatus.delete(key);
       const session=this.sessions.get(key);
-      if(session){
-        await session.clearAuthCache?.();
-        await this.apply(key,session);
-      }
+      if(session)await this.apply(key,session);
     }
   }
   credentials(contents,info){
     if(!info.isProxy)return null;
     const entry=[...this.sessions].find(([,session])=>session===contents?.session);const config=entry&&this.configs.get(entry[0]);
     if(!config||!config.username)return null;
-    const url=new URL(config.server);const port=Number(url.port||(url.protocol==='https:'?443:1080));
-    if(info.host!==url.hostname||Number(info.port)!==(url.protocol==='http:'&&!url.port?80:port))return null;
+    const url=new URL(config.server);
+    if(typeof info.host!=='string'||proxyHost(info.host)!==proxyHost(url.hostname)||Number(info.port)!==proxyPort(url))return null;
     return {username:config.username,password:config.password};
   }
 }
