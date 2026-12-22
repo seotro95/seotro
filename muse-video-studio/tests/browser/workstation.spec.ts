@@ -303,6 +303,7 @@ test('each scene retains previous images and videos across reload, lets users se
   await page.getByLabel('Kịch bản cảnh 1', { exact: true }).fill('Second blue image');
   await scene.getByRole('button', { name: 'Tạo cảnh này', exact: true }).click();
   await expect(scene.locator('.history-entry')).toHaveCount(2);
+  await scene.locator('.media-history summary').click();
   await scene.screenshot({ path: 'test-results/scene-saved-history.png' });
   await scene.getByRole('button', { name: 'Xem bản 1 cảnh 1', exact: true }).click();
   const download = page.waitForEvent('download');
@@ -323,6 +324,7 @@ test('each scene retains previous images and videos across reload, lets users se
   await expect(scene.locator('.history-entry')).toHaveCount(1);
   await page.getByRole('button', { name: 'Tạo ảnh hàng loạt', exact: true }).click();
   await expect(scene.locator('.history-entry')).toHaveCount(2);
+  await scene.locator('.media-history summary').click();
   await scene.getByRole('button', { name: 'Xem bản 1 cảnh 1', exact: true }).click();
   expect(await selectedPixel()).toEqual([255,0,0,255]);
   await scene.getByRole('button', { name: 'Xóa bản 2 cảnh 1', exact: true }).click();

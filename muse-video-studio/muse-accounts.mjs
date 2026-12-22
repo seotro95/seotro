@@ -74,14 +74,14 @@ export class MuseAccounts {
     this.fallbacks.set(id,message);this.fallbackRequested.set(id,count);this.concurrencyWarning=message;this.driver(id).maxConcurrency=1;this.driver(id).parallelStrategy='workers';
     return message;
   }
-  async prepareSingle(signal,count=this.preferredConcurrency,id=1,retryParallel=false,preferIndependent=false) {
+  async prepareSingle(signal,count=this.preferredConcurrency,id=1,retryParallel=false,preferIndependent=false,retryFallback=false) {
     this.validateId(id);this.singleId=id;
     if(!isLaneCount(count))throw fail('MUSE_CONCURRENCY_INVALID','Chọn từ 1 đến 10 ô mỗi tài khoản.',400);
     const driver=this.driver(id);
-    await driver.ensureComposerReady?.(signal);
+    await driver.ensureComposerReady?.(signal,{reuseVerified:true});
     const retryIsolated=retryParallel||preferIndependent;
     if(!retryIsolated&&driver.parallelStrategy==='shared-conversation'&&driver.concurrencyProbe?.requested===count)return {executionConcurrency:driver.maxConcurrency,preferredConcurrency:count,parallelStrategy:'shared-conversation',concurrencyWarning:this.concurrencyWarning};
-    if(!retryIsolated&&count>1&&this.fallbacks.has(id)&&this.fallbackRequested.get(id)===count)return {executionConcurrency:1,preferredConcurrency:count,concurrencyWarning:this.fallbacks.get(id),serialFallback:true};
+    if(!retryIsolated&&!retryFallback&&count>1&&this.fallbacks.has(id)&&this.fallbackRequested.get(id)===count)return {executionConcurrency:1,preferredConcurrency:count,concurrencyWarning:this.fallbacks.get(id),serialFallback:true};
     if(driver.maxConcurrency===count&&driver.parallelReady!==false&&(!retryIsolated||driver.parallelStrategy!=='shared-conversation')){
       this.concurrencyWarning='';this.fallbacks.delete(id);this.fallbackRequested.delete(id);
       if(this.preferredConcurrency!==count)await this.requestConcurrency(count);

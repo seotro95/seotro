@@ -184,15 +184,19 @@ export async function readVideoPreview(frame,media,signal,read,{waitMs=16000}={}
       if(popups.size===1)for(const popup of popups)if(!popup.isClosed()&&/^https?:/.test(popup.url()))await scan(popup,true);
       if(popups.size>1)throw fail('AMBIGUOUS_VIEWERS');
 
-      // Prefer a unique Download action for the scoped player. A preview
-      // stream can use a MediaSource blob and cannot be fetched as a file.
+      // Fetch an exposed file first. Use the scoped Download action before
+      // trying any MediaSource blob exposed by the viewer.
       const uniqueFiles=[...new Map(files.map(entry=>[entry.item.src,entry])).values()];
       const choices=[];
+      const file=uniqueFiles.length===1?uniqueFiles[0]:null;
+      const direct=file&&/^(?:https?:|data:)/i.test(file.item.src);
+      if(direct)choices.push(file);
       if(actions.length===1)choices.push(actions[0]);
-      if(uniqueFiles.length===1)choices.push(uniqueFiles[0]);
+      if(file&&!direct)choices.push(file);
       for(const {context,item} of choices){
-        if(tried.has(item.src))continue;
-        tried.add(item.src);
+        const key=item.nativeId||item.src;
+        if(tried.has(key))continue;
+        tried.add(key);
         try{return await read(context,item)}
         catch(error){signal.throwIfAborted();lastError=error}
       }

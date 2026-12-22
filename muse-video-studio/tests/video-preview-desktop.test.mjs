@@ -45,6 +45,21 @@ test('packaged Studio routes batched posters and a delayed single video to the c
           const title=document.createElement('p');title.textContent=code;header.append(title);tools(header);
         }else{
           id=Number(src.match(/generated-(\d+)\.mp4/)?.[1]);
+          if(id===8){
+            player.setAttribute('data-src',src);
+            player.removeAttribute('src');
+            continue;
+          }
+          if(id===9){
+            const download=document.createElement('button');download.textContent='Download video';
+            download.onclick=event=>{
+              if(!event.isTrusted)return;
+              const link=document.createElement('a');link.href=src;link.download='clip.mp4';
+              document.body.append(link);link.click();link.remove();
+            };
+            reply.replaceChildren(download);
+            continue;
+          }
           const caption=document.createElement('div');
           caption.setAttribute('data-message-item','');
           caption.dataset.messageRole='assistant';
@@ -104,6 +119,11 @@ test('packaged Studio routes batched posters and a delayed single video to the c
             }
             video.src=id===5?URL.createObjectURL(await (await fetch(src)).blob()):src;
             dialog.append(video);
+            if(id===1){
+              const download=document.createElement('button');download.textContent='Download video';
+              download.onclick=()=>window.wrongClicks++;
+              dialog.append(download);
+            }
           }
         };
         reply.replaceChildren(card);tools(reply);
@@ -231,6 +251,17 @@ test('packaged Studio routes batched posters and a delayed single video to the c
   assert.equal(fromImageBytes,7,'The original media from the exact viewer is rendered in scene 8');
   assert.equal(await login.locator('[data-test-player]').count(),0);
   assert.equal(fixture.state.chatMessages.length,3);
+
+  fixture.state.videoNotReadyReads=2;
+  for(const [assetId,prompt] of [[8,'Wait for the new video file.'],[9,'Receive a video with a download button only.']]){
+    const response=await studio.evaluate(data=>window.museTransport.request(crypto.randomUUID(),'/api/video',data),
+      {...single,sceneId:assetId,batchId:crypto.randomUUID(),prompt});
+    assert.ok(response.ok,response.body.error);
+    const bytes=Buffer.from(response.body.base64,'base64');
+    assert.equal(bytes.readUInt32BE(bytes.length-4),assetId);
+    assert.equal(fixture.state.submitted.length,assetId,'Reading a result never submits another generation');
+  }
+  assert.equal(fixture.state.notReadyReads,2);
 
   await studio.getByRole('button',{name:'Quản lý tài khoản',exact:true}).click();
   const manager=studio.getByRole('dialog',{name:'Quản lý tài khoản Muse',exact:true});

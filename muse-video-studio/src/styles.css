@@ -118,3 +118,13 @@
   .account-row .proxy-badge{grid-column:2}
   .account-row-actions{grid-column:3;padding-right:0;flex-wrap:wrap}
 }
+
+.scene-grid{align-items:start;gap:12px}
+.scene-grid .scene-header{min-height:42px;padding:6px 8px}
+.scene-grid .card-content{padding:8px}
+.scene-grid .video-preview{max-height:135px}
+.scene-grid .reference-box{margin-top:7px;padding:6px}
+.scene-grid .scene-account-selector select{padding:5px}
+.scene-grid .scene-card textarea{height:72px;min-height:56px}
+.scene-grid .card-footer{padding:6px 8px}
+@media(min-width:1400px){.scene-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}

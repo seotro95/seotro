@@ -140,7 +140,8 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
       if(!captureOnly&&seen.has(id))continue;
       const name=[button.getAttribute('aria-label'),button.getAttribute('title'),button.innerText].join(' ');
       const kind=/\bvideo\b|video/i.test(name)?'video':/\bimage\b|ảnh/i.test(name)?'image':output;
-      assets.set(id,{key:id,src:id,kind,rank:20,uncertain:true,nativeDownload:true,nativeControl:true,nativeButton:true,nativeId:button.dataset.museStudioFileId,owner:elementOwner(button)});
+      assets.set(id,{key:id,src:id,kind,rank:20,uncertain:true,nativeDownload:true,nativeControl:true,nativeButton:true,nativeId:button.dataset.museStudioFileId,owner:elementOwner(button),
+        explicitVideoDownload:kind==='video'&&/\bvideo\b|\bclip\b/i.test(name)});
       sources.push({key:id,kind,reply});
     }
     if(output==='video'&&!sources.some(source=>source.reply===reply&&source.kind==='video')){
@@ -248,7 +249,8 @@ export function inspectBatchDOM({marker,rows=[],baseline=[],baselineTexts=[],cap
   if(turnOnly&&anchor>=0&&!rows.length){
     const downloadAliases=new Set(aliases.values());
     const candidates=media.filter(item=>item.kind===output&&!downloadAliases.has(item));
-    if(candidates.length===1&&!candidates[0].ambiguous&&!candidates[0].uncertain)singleMedia=candidates[0];
+    const [only]=candidates;
+    if(candidates.length===1&&!only.ambiguous&&(!only.uncertain||only.explicitVideoDownload))singleMedia=only;
   }
   if(allowSingle&&rows.length===1&&(output!=='video'||!unclaimed.some(item=>item.ambiguous||item.nativeButton||item.uncertain))&&!matches[rows[0].fileToken]&&unclaimed.length===1)matches[rows[0].fileToken]=unclaimed[0];
   const freshReplies=replies.filter(node=>!previousTexts.has(hash(node.textContent||''))&&(!foreign(node)||captions.get(node)?.declared.size));

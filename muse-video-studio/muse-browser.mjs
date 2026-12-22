@@ -97,6 +97,8 @@ function verifyVideoResult(result,media){
   }
   return result;
 }
+const pendingMediaFile=error=>/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message);
+const mediaRetryDelay=count=>Math.min(4000,250*2**Math.min(count,4));
 const pause = (ms, signal) => new Promise((resolve, reject) => {
   if (signal?.aborted) return reject(signal.reason);
   const finish = () => { signal?.removeEventListener('abort', abort); resolve(); };
@@ -909,7 +911,7 @@ export class MuseBrowser {
           if(row.signal.aborted){row.reject(row.signal.reason);this.sharedSignals.delete(row.fileToken);continue;}
           downloads.add(row);row.onStage('downloading');
           void this.downloadMedia(page,{...media,tryMissingControl:(attempts.get(row)?.count||0)>=2},output,row.signal).then(value=>{bindings[row.fileToken]=media.key;row.resolve({...value,captionPending:false});},error=>{
-            if(!row.signal.aborted&&(/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message)||(media.uncertain&&/MEDIA_RESPONSE_NOT_MEDIA/.test(error.message)))){const count=(attempts.get(row)?.count||0)+1;attempts.set(row,{key:media.key,count,nextAt:Date.now()+Math.min(10000,500*2**Math.min(count,6))});downloads.delete(row);row.onStage('reply-received');return;}const tried=failedSources.get(row)||new Set();tried.add(media.key);failedSources.set(row,tried);if(!row.signal.aborted&&candidatesFor.get(row)?.some(item=>!tried.has(item.key))){downloads.delete(row);row.onStage('reply-received');return;}row.reject(error);
+            if(!row.signal.aborted&&(pendingMediaFile(error)||(media.uncertain&&/MEDIA_RESPONSE_NOT_MEDIA/.test(error.message)))){const count=(attempts.get(row)?.count||0)+1;attempts.set(row,{key:media.key,count,nextAt:Date.now()+mediaRetryDelay(count)});downloads.delete(row);row.onStage('reply-received');return;}const tried=failedSources.get(row)||new Set();tried.add(media.key);failedSources.set(row,tried);if(!row.signal.aborted&&candidatesFor.get(row)?.some(item=>!tried.has(item.key))){downloads.delete(row);row.onStage('reply-received');return;}row.reject(error);
           }).finally(()=>{if(row.done)this.sharedSignals.delete(row.fileToken)});
         }
         // The provider can reopen its composer while video generation is
@@ -1029,6 +1031,7 @@ export class MuseBrowser {
     let invalidVideo;
     let pendingPreview;
     const unusableSources=new Set();
+    const fileRetries=new Map();
     const previewRetries=new Map();
     try {
       await editor.press('Enter');
@@ -1100,14 +1103,14 @@ export class MuseBrowser {
         if(output==='video'&&!sharedConversation&&videoReady(result.contextText))delivered=true;
         if (output === 'text' && result.anchored && result.text && !result.streaming && Date.now() - stableSince >= this.quietMs) return { text: result.text };
         const media = sharedConversation?result.namedMedia:output === 'video'
-          ? result.videos.find(item=>!unusableSources.has(item.src)&&(previewRetries.get(item.src)?.at||0)<=Date.now())
+          ? result.videos.find(item=>!unusableSources.has(item.src)&&(previewRetries.get(item.src)?.at||0)<=Date.now()&&(fileRetries.get(item.src)?.at||0)<=Date.now())
           : output === 'image' ? result.images[0] : null;
         if (media && (sharedConversation||!result.streaming||output==='video')) {
           onStage('downloading');
           const reportedVideo=output==='video'&&!sharedConversation?actualVideoDetails(result.contextText):undefined;
           const previewWaitMs=Math.max(500,Math.min(16000,deadline-Date.now()));
           try{
-            const value=await this.downloadMedia(page,{...media,reportedVideo,previewWaitMs},output,signal);
+            const value=await this.downloadMedia(page,{...media,reportedVideo,previewWaitMs,tryMissingControl:(fileRetries.get(media.src)?.count||0)>=2},output,signal);
             if(attachment)attachment.composerReleased=true;
             return {...value,captionPending:!sharedConversation&&output==='video'&&result.streaming};
           }
@@ -1116,6 +1119,9 @@ export class MuseBrowser {
             if(error.message.includes('MUSE_VIDEO_MISMATCH')){
               invalidVideo=error;
               unusableSources.add(media.src);
+            }else if(output==='video'&&pendingMediaFile(error)){
+              const count=(fileRetries.get(media.src)?.count||0)+1;
+              fileRetries.set(media.src,{at:Date.now()+mediaRetryDelay(count),count});
             }else if(media.previewId&&error.message.includes('MUSE_VIDEO_PREVIEW: NO_VIDEO_SOURCE')){
               pendingPreview=error;
               const retries=previewRetries.get(media.src)?.count||0;
@@ -1189,7 +1195,7 @@ export class MuseBrowser {
     },signal);
     if(media.nativeDownload)return this.nativeQueueFor(page).run(()=>work(media),signal);
     try{return await work(media)}catch(error){
-      const missing=/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message);if(signal.aborted||error.message.includes('MUSE_VIDEO_MISMATCH')||!media.nativeId||!media.nativeControl||(missing&&!media.tryMissingControl))throw error;
+      const missing=pendingMediaFile(error);if(signal.aborted||error.message.includes('MUSE_VIDEO_MISMATCH')||!media.nativeId||!media.nativeControl||(missing&&!media.tryMissingControl))throw error;
       // Serialize native actions within a view. Isolated tabs can download in parallel.
       try{return await this.nativeQueueFor(page).run(()=>work({...media,nativeDownload:true}),signal)}catch(nativeError){if(missing&&!signal.aborted)throw error;throw nativeError}
     }
