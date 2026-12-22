@@ -105,6 +105,7 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
 
     await manager.getByLabel('Chọn hồ sơ Muse 3',{exact:true}).check();
     await manager.getByLabel('Chọn hồ sơ Muse 2',{exact:true}).check();
+    await manager.getByLabel('Tự gán khi chọn tệp hoặc dán cả danh sách',{exact:true}).uncheck();
     await manager.getByLabel('Tệp tài khoản TXT',{exact:true}).setInputFiles({
       name:'profiles.txt',mimeType:'text/plain',
       buffer:Buffer.from('fixture-unused@example.invalid|discard-zero|\r\nfixture-two@example.invalid|discard-one|\r\nfixture-three@example.invalid |discard-two|')
@@ -149,7 +150,7 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
       const view=window.contentView.children.find(child=>child.webContents?.getURL()===url);
       const id=title.match(/^Muse #(\d+) ·/)?.[1];
       if(!id||!view?.webContents)return [];
-      return [{id:Number(id),title,bounds:window.getBounds(),url:view.webContents.getURL(),
+      return [{id:Number(id),title,bounds:window.getBounds(),url:view.webContents.getURL(),shown:window.isVisible()&&!window.isMinimized(),
         storage:view.webContents.session.getStoragePath()}];
     }),service);
     const windows=await until(async()=>{
@@ -180,6 +181,34 @@ test('the account table lists 500 profiles and keeps 20 official login windows s
     const email=fourth.getByLabel('Email đăng nhập',{exact:true});
     assert.equal(await email.inputValue(),'');
     await email.fill('fixture-four@example.invalid');
+    const chooseWindowMenuItem=async label=>{
+      await desktop.evaluate(({Menu})=>{
+        const popup=Menu.prototype.popup;
+        Menu.prototype.popup=function(){
+          globalThis.fixtureLoginWindowMenu=this;
+          Menu.prototype.popup=popup;
+        };
+      });
+      await shell.getByRole('button',{name:'Cửa sổ Muse',exact:true}).evaluate(button=>button.click());
+      const clicked=await desktop.evaluate((_,label)=>{
+        const command=globalThis.fixtureLoginWindowMenu?.items.find(item=>item.label===label);
+        delete globalThis.fixtureLoginWindowMenu;
+        if(!command?.enabled)return false;
+        command.click();
+        return true;
+      },label);
+      assert.equal(clicked,true,`Could not use window menu command ${label}`);
+    };
+    await chooseWindowMenuItem('Ẩn Muse #04');
+    const hidden=await loginWindows();
+    assert.deepEqual(hidden.filter(row=>!row.shown).map(row=>row.id),[4]);
+    await chooseWindowMenuItem('Hiện Muse #04');
+    assert.ok((await loginWindows()).every(row=>row.shown));
+    await chooseWindowMenuItem('Ẩn tất cả cửa sổ Muse');
+    assert.ok((await loginWindows()).every(row=>!row.shown));
+    await chooseWindowMenuItem('Hiện tất cả cửa sổ Muse');
+    assert.ok((await loginWindows()).every(row=>row.shown));
+    assert.equal(await email.inputValue(),'fixture-four@example.invalid','Hide and show preserve the page and its input');
     const sendCode=fourth.getByRole('button',{name:'Gửi mã',exact:true});
     if(process.env.MUSE_ELECTRON_HEADLESS==='1')await email.press('Enter');
     else await sendCode.click();

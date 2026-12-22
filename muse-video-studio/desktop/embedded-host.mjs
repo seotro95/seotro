@@ -131,13 +131,17 @@ export class EmbeddedMuseHost {
     this.window.webContents.send('studio:view-changed',this.loginPresentation==='panel'?'muse-panel':'muse');
     this.publishLoginOrigin();
   }
-  showLoginWindow(bounds,title) {
+  showLoginWindow(bounds,title,showExisting=true) {
     if(this.loginWindow){
-      if(this.loginWindow.isMinimized())this.loginWindow.restore();
-      if(this.loginWindow.isMaximized())this.loginWindow.unmaximize();
-      this.loginWindow.setBounds(bounds);
-      this.loginWindow.setTitle(title);
-      return this.loginWindow;
+      const popup=this.loginWindow;
+      popup.setTitle(title);
+      if(showExisting){
+        if(popup.isMinimized())popup.restore();
+        if(popup.isMaximized())popup.unmaximize();
+        popup.setBounds(bounds);
+        if(!popup.isVisible())popup.showInactive();
+      }else if(popup.isVisible()&&!popup.isMinimized()&&!popup.isMaximized())popup.setBounds(bounds);
+      return popup;
     }
     const login=this.login;
     if(!login||login.page.isClosed()||this.window.isDestroyed())return null;

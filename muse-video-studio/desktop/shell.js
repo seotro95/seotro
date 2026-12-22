@@ -25,7 +25,7 @@ for(const [id,action] of [['reload-studio','retry'],['retry-studio','retry'],['r
   finally{button.disabled=false}
 };
 window.studioDesktop.onVersion(version => { document.querySelector('nav strong').textContent = `MUSE AI STUDIO ${version}`; });
-for (const name of ['studio', 'muse', 'email-link', 'reload-muse', 'login-diagnostics']) document.getElementById(name).onclick = async () => {
+for (const name of ['studio', 'muse', 'login-windows', 'email-link', 'reload-muse', 'login-diagnostics']) document.getElementById(name).onclick = async () => {
   message.textContent = '';
   try { await window.studioDesktop.show(name); }
   catch (error) { message.textContent = error.message; message.title = error.message; }

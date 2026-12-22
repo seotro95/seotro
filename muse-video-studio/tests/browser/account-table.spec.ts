@@ -43,12 +43,21 @@ test('all 500 compact accounts share one list and map proxy TXT to selected rows
   expect(checks).toEqual([[2,500]]);
 
   await page.getByRole('button',{name:'Nhập proxy TXT cho hồ sơ đã chọn',exact:true}).click();
-  await page.getByLabel('Tệp proxy TXT',{exact:true}).setInputFiles(file('proxies.txt',
-    'first.example.invalid:9000:proxy-user:fixture-secret\nhttps://second.example.invalid:9001'));
+  const proxyFile=file('proxies.txt','first.example.invalid:9000:proxy-user:fixture-secret\nhttps://second.example.invalid:9001');
+  const proxyInput=page.getByLabel('Tệp proxy TXT',{exact:true});
+  const autoProxy=page.getByLabel('Tự gán proxy khi chọn tệp TXT',{exact:true});
+  await expect(autoProxy).toBeChecked();
+  await proxyInput.setInputFiles(file('invalid.txt','invalid\nhttps://second.example.invalid:9001'));
+  await expect(page.getByRole('alert')).toContainText('Dòng 1');
+  expect(writes).toEqual([]);
+  await autoProxy.uncheck();
+  await proxyInput.setInputFiles(proxyFile);
   await expect(page.locator('.proxy-list tbody tr').first()).toContainText('Account 2');
   await expect(page.locator('.proxy-list tbody tr').last()).toContainText('Account 500');
   await expect(page.getByRole('dialog')).not.toContainText('fixture-secret');
-  await page.getByRole('button',{name:'Áp dụng cho 2 hồ sơ',exact:true}).click();
+  expect(writes).toEqual([]);
+  await autoProxy.check();
+  await proxyInput.setInputFiles(proxyFile);
   await expect(page.getByRole('heading',{name:'Quản lý tài khoản Muse',exact:true})).toBeVisible();
   expect(writes).toEqual([[
     {accountId:2,proxy:{server:'http://first.example.invalid:9000',username:'proxy-user',password:'fixture-secret'}},
@@ -92,6 +101,9 @@ test('a twenty-row TXT can assign six email labels starting at the selected row'
   for(const id of [...profileIds].reverse())await page.getByLabel(`Chọn hồ sơ Muse ${id}`,{exact:true}).check();
   const input=page.getByLabel('Tệp tài khoản TXT',{exact:true});
   const preview=page.getByLabel('Danh sách tài khoản',{exact:true});
+  const autoAssign=page.getByLabel('Tự gán khi chọn tệp hoặc dán cả danh sách',{exact:true});
+  await expect(autoAssign).toBeChecked();
+  await autoAssign.uncheck();
   expect((await preview.boundingBox())!.height).toBeGreaterThan(160);
   const labels=Array.from({length:20},(_,index)=>`profile${index+1}@example.invalid`);
   const raw='\uFEFF'+labels.map((label,index)=>`${label} |discard-${index}|`).join('\r\n');
@@ -124,5 +136,22 @@ test('a twenty-row TXT can assign six email labels starting at the selected row'
   await page.getByLabel('Chi tiết Muse 2',{exact:true}).click();
   await page.getByRole('button',{name:'Sao chép email Muse 2',exact:true}).click();
   await expect.poll(()=>page.evaluate(()=>navigator.clipboard.readText())).toBe(labels[6]);
+  await autoAssign.check();
+  const imported=labels.map(label=>`new-${label}`);
+  await input.setInputFiles(file('other.txt',imported.join('\n')));
+  await expect.poll(()=>actions[1]).toEqual({
+    url:'/api/account/import',body:{labels:imported.slice(0,6),accountIds:profileIds}
+  });
+  await expect(preview).toBeEnabled();
+  await preview.fill('');
+  await preview.evaluate((element,value)=>{
+    const clipboardData=new DataTransfer();
+    clipboardData.setData('text/plain',value);
+    element.dispatchEvent(new ClipboardEvent('paste',{clipboardData,bubbles:true,cancelable:true}));
+  },raw);
+  await expect.poll(()=>actions[2]).toEqual({
+    url:'/api/account/import',body:{labels:labels.slice(0,6),accountIds:profileIds}
+  });
+  await expect(preview).toHaveValue(labels.join('\n'));
   expect(await page.evaluate(()=>JSON.stringify(localStorage))).not.toContain('discard-');
 });

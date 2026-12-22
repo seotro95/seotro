@@ -134,6 +134,7 @@ function App() {
   const [proxyBusy,setProxyBusy]=useState(false);const [proxyError,setProxyError]=useState('');
   const [accountList, setAccountList] = useState('');
   const [accountImportStart,setAccountImportStart]=useState('1');
+  const [autoAssignAccounts,setAutoAssignAccounts]=useState(true);
   const [scenePage,setScenePage]=useState(0);
   const [accountQuery,setAccountQuery]=useState('');
   const accountTable=useRef<HTMLDivElement>(null);
@@ -172,6 +173,7 @@ function App() {
   const filteredAccounts=(status?.accounts||[]).filter(account=>!accountSearch||
     `${account.id} ${account.label}`.toLowerCase().includes(accountSearch));
   const markedProfiles=(status?.accounts||[]).filter(account=>markedAccounts.has(account.id));
+  const markedAccountIds=markedProfiles.map(account=>account.id).sort((first,second)=>first-second);
   const accountLineCount=useMemo(()=>accountList.split(/\r\n?|\n/).filter(line=>line.trim()).length,[accountList]);
   const showAccountRange=markedProfiles.length>0&&accountLineCount>markedProfiles.length;
   const accountRangeStart=showAccountRange?Number(accountImportStart):1;
@@ -353,20 +355,24 @@ function App() {
       const plan=parseAccountList(accountLabelsFromText(text));
       setAccountList(plan.labels.map((label,index)=>plan.overrides[index+1]?`${label}\t${plan.overrides[index+1]}`:label).join('\n'));
       setAccountImportStart('1');
+      if(autoAssignAccounts&&markedAccountIds.length)await saveAccountLabels(plan,markedAccountIds);
     }catch(error){
       setAccountImportError(error instanceof TypeError?'Chọn tệp TXT mã hóa UTF-8.':errorInfo(error).raw);
     }finally{setAccountFileReading(false);}
   }
-  function pasteAccountLabels(event:React.ClipboardEvent<HTMLTextAreaElement>){
+  async function pasteAccountLabels(event:React.ClipboardEvent<HTMLTextAreaElement>){
     const text=event.clipboardData.getData('text/plain');
-    if(!text.includes('|'))return;
-    event.preventDefault();
     const {selectionStart,selectionEnd}=event.currentTarget;
+    const replacingList=!accountList.trim()||(selectionStart===0&&selectionEnd===accountList.length);
+    const autoAssign=autoAssignAccounts&&markedAccountIds.length>0&&replacingList&&Boolean(text.trim());
+    if(!text.includes('|')&&!autoAssign)return;
+    event.preventDefault();
+    setAccountImportError('');
     try{
       const labels=accountLabelsFromText(text);
-      setAccountList(current=>current.slice(0,selectionStart)+labels+current.slice(selectionEnd));
+      setAccountList(replacingList?labels:accountList.slice(0,selectionStart)+labels+accountList.slice(selectionEnd));
       setAccountImportStart('1');
-      setAccountImportError('');
+      if(autoAssign)await saveAccountLabels(parseAccountList(labels),markedAccountIds);
     }catch(error){setAccountImportError(errorInfo(error).raw);}
   }
   async function copyProfileEmail(account:AccountSession){
@@ -444,10 +450,13 @@ function App() {
     if(connectionLocked||accountFileReading||!accountRangeValid)return;
     setAccountImportError('');
     try{
-      const plan=parseAccountList(accountList);
-      const accountIds=markedProfiles.map(account=>account.id).sort((first,second)=>first-second);
-      const labels=accountIds.length?plan.labels.slice(accountRangeStart-1,accountRangeEnd):plan.labels;
-      setConnectingId(selectedAccount);
+      await saveAccountLabels(parseAccountList(accountList),markedAccountIds,accountRangeStart);
+    }catch(error){setAccountImportError(logError(error,'Nhập tài khoản').raw)}
+  }
+  async function saveAccountLabels(plan:ReturnType<typeof parseAccountList>,accountIds:number[],start=1){
+    const labels=accountIds.length?plan.labels.slice(start-1,start-1+accountIds.length):plan.labels;
+    setConnectingId(selectedAccount);
+    try{
       const result=await accountAction('import',{
         labels,...(accountIds.length?{accountIds:accountIds.slice(0,labels.length)}:{})
       });
@@ -460,8 +469,7 @@ function App() {
       setMarkedAccounts(new Set(plan.labels.map((_,index)=>index+1)));
       setAccountQuery('');accountTable.current?.scrollTo({top:0});setScenePage(0);
       setNotice(`Đã nhập ${plan.labels.length} hồ sơ và bố trí ${plan.total} ô. Đăng nhập hoặc kiểm tra phiên Muse trước khi chạy.`);
-    }catch(error){setAccountImportError(logError(error,'Nhập tài khoản').raw)}
-    finally{setConnectingId(null)}
+    }finally{setConnectingId(null)}
   }
 
   async function checkComposer() {
@@ -1431,7 +1439,7 @@ function App() {
             <label className="field-label" htmlFor="account-list">Nhập danh sách tài khoản</label>
             <p className="small muted">Mỗi dòng một email hoặc tên hồ sơ. Dòng có dấu | chỉ lấy email ở cột đầu. Tích hồ sơ để gán tên theo số hồ sơ tăng dần. Khi tạo danh sách mới, có thể thêm số luồng sau phím Tab.</p>
             <textarea id="account-list" aria-label="Danh sách tài khoản" rows={8} disabled={connectionLocked||accountFileReading}
-              value={accountList} onChange={event=>{setAccountList(event.target.value);setAccountImportStart('1');setAccountImportError('');}} onPaste={pasteAccountLabels}
+              value={accountList} onChange={event=>{setAccountList(event.target.value);setAccountImportStart('1');setAccountImportError('');}} onPaste={event=>void pasteAccountLabels(event)}
               placeholder={'taikhoan1@example.com\ntaikhoan2@example.com'}/>
             {showAccountRange&&<div className="preset-row account-import-range">
               <label htmlFor="account-import-start">Bắt đầu từ dòng</label>
@@ -1448,14 +1456,16 @@ function App() {
                   const file=event.currentTarget.files?.[0];event.currentTarget.value='';if(file)void readAccountList(file);
                 }}/></label>
               <button className="button" disabled={connectionLocked||accountFileReading||!accountList.trim()||!accountRangeValid} onClick={()=>void importAccounts()}>{markedProfiles.length?'Gán tên vào hồ sơ đã chọn':'Lưu danh sách'}</button>
+              <label className="checkbox-label"><input type="checkbox" checked={autoAssignAccounts} disabled={connectionLocked||accountFileReading}
+                onChange={event=>setAutoAssignAccounts(event.target.checked)}/>Tự gán khi chọn tệp hoặc dán cả danh sách</label>
             </div>
             {accountImportError&&<p role="alert" className="red">{accountImportError}</p>}
           </div>
           <div className="preset-row account-list-toolbar">
             <label className="checkbox-label"><input type="checkbox" checked={allMatchesMarked}
               ref={node=>{if(node)node.indeterminate=someMatchesMarked&&!allMatchesMarked;}}
-              disabled={!filteredAccounts.length||connectionLocked} onChange={toggleMatchingAccounts}/>Chọn tất cả kết quả</label>
-            <button className="micro-button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>setMarkedAccounts(new Set())}>Bỏ chọn hồ sơ</button>
+              disabled={!filteredAccounts.length||connectionLocked||accountFileReading} onChange={toggleMatchingAccounts}/>Chọn tất cả kết quả</label>
+            <button className="micro-button" disabled={!markedProfiles.length||connectionLocked||accountFileReading} onClick={()=>setMarkedAccounts(new Set())}>Bỏ chọn hồ sơ</button>
             <span>{markedProfiles.length} hồ sơ đã chọn</span>
             <button className="button" disabled={!markedProfiles.length||connectionLocked} onClick={()=>void checkMarkedAccounts()}>Kiểm tra phiên đã chọn</button>
             <button className="button" disabled={!pendingLogins.length||connectionLocked} onClick={()=>void openMarkedLogins()}>{openLoginWindows?'Đăng nhập hồ sơ đã chọn':'Mở hồ sơ cần đăng nhập'}</button>
@@ -1476,7 +1486,7 @@ function App() {
               data-selected={markedAccounts.has(account.id)} key={account.id}>
               <div className="account-row">
                 <input type="checkbox" aria-label={`Chọn hồ sơ Muse ${account.id}`} checked={markedAccounts.has(account.id)}
-                  disabled={connectionLocked} onChange={event=>markAccount(account.id,event.target.checked)}/>
+                  disabled={connectionLocked||accountFileReading} onChange={event=>markAccount(account.id,event.target.checked)}/>
                 <strong className="profile-label" title={account.label}>
                   <span className="muted">#{String(account.id).padStart(2,'0')}</span> <span>{account.label}</span>
                 </strong>

@@ -1,5 +1,5 @@
 import {MAX_SLOTS,MAX_LOGIN_WINDOWS,isAccountId} from '../limits.mjs';
-import { app, BrowserWindow, WebContentsView, ipcMain, dialog, session, clipboard, shell, safeStorage, net, screen } from 'electron';
+import { app, BrowserWindow, Menu, WebContentsView, ipcMain, dialog, session, clipboard, shell, safeStorage, net, screen } from 'electron';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -212,6 +212,51 @@ async function start() {
     }
     throw new Error('Unknown data action');
   });
+  const loginPopups=()=>[...hosts].flatMap(([id,owned])=>{
+    const popup=owned.loginWindow;
+    return popup&&!popup.isDestroyed()?[[id,popup]]:[];
+  }).sort(([first],[second])=>first-second);
+  const isPopupShown=popup=>popup.isVisible()&&!popup.isMinimized();
+  const showPopupsMenu=(owner=window)=>{
+    const popups=loginPopups();
+    const showPopup=(popup,focus)=>{
+      if(popup.isDestroyed())return;
+      if(popup.isMinimized())popup.restore();
+      if(focus)popup.show();
+      else popup.showInactive();
+      popup.moveTop();
+    };
+    const items=popups.length?[
+      {label:'Ẩn tất cả cửa sổ Muse',enabled:popups.some(([,popup])=>isPopupShown(popup)),click:()=>{
+        for(const [,popup] of popups)if(!popup.isDestroyed())popup.hide();
+        if(!window.isDestroyed())window.focus();
+      }},
+      {label:'Hiện tất cả cửa sổ Muse',enabled:popups.some(([,popup])=>!isPopupShown(popup)),click:()=>{
+        for(const [,popup] of popups)showPopup(popup,false);
+      }},
+      {type:'separator'},
+      ...popups.map(([id,popup])=>({
+        label:`${isPopupShown(popup)?'Ẩn':'Hiện'} Muse #${String(id).padStart(2,'0')}`,
+        click:()=>{
+          if(popup.isDestroyed())return;
+          if(isPopupShown(popup))popup.hide();
+          else showPopup(popup,true);
+        }
+      }))
+    ]:[{label:'Chưa có cửa sổ Muse đang mở',enabled:false}];
+    Menu.buildFromTemplate(items).popup({window:owner});
+  };
+  const addPopupsShortcut=(contents,owner)=>{
+    const shortcut=(event,input)=>{
+      if(input.type!=='keyDown'||input.isAutoRepeat||!input.control||!input.shift||input.alt||input.key.toLowerCase()!=='m')return;
+      event.preventDefault();
+      if(!owner.isDestroyed())showPopupsMenu(owner);
+    };
+    contents.on('before-input-event',shortcut);
+    return ()=>contents.off('before-input-event',shortcut);
+  };
+  addPopupsShortcut(window.webContents,window);
+  addPopupsShortcut(studio.webContents,window);
   let openingLoginWindows=false;
   ipcMain.handle('studio:open-login-windows',async(event,ids)=>{
     if(event.sender!==studio.webContents)throw new Error('Untrusted login window sender');
@@ -223,7 +268,7 @@ async function start() {
     }
     const accounts=new Map(muse.snapshot().map(account=>[account.id,account]));
     const targets=ids.filter(id=>!accounts.get(id)?.sessionAuthenticated);
-    const arranged=[...new Set([...targets,...[...hosts].filter(([,owned])=>owned.loginWindow).map(([id])=>id)])].sort((a,b)=>a-b);
+    const arranged=[...new Set([...targets,...loginPopups().map(([id])=>id)])].sort((a,b)=>a-b);
     if(arranged.length>MAX_LOGIN_WINDOWS)throw new Error(`Có thể mở cùng lúc tối đa ${MAX_LOGIN_WINDOWS} cửa sổ đăng nhập.`);
     const area=screen.getDisplayMatching(window.getBounds()).workArea;
     const bounds=loginWindowBounds(area,arranged.length);
@@ -236,13 +281,20 @@ async function start() {
         const previous=owned.loginWindow;
         if(!previous)await driver.open(1);
         if(closing)throw new Error('Studio đang đóng.');
-        const popup=owned.showLoginWindow(bounds[index],loginWindowTitle(muse.account(id)));
+        const popup=owned.showLoginWindow(bounds[index],loginWindowTitle(muse.account(id)),targets.includes(id));
         if(!popup)throw new Error('Không mở được cửa sổ Muse.');
-        if(!previous)watchLoginWindow({popup,driver,serviceURL,onVerified:()=>saveSession(id),onStateChanged:refresh});
+        if(!previous){
+          const contents=owned.login.view.webContents;
+          popup.once('closed',addPopupsShortcut(contents,popup));
+          watchLoginWindow({popup,driver,serviceURL,onVerified:()=>saveSession(id),onStateChanged:refresh});
+        }
       }));
       // Windows may finish loading out of order. Stack the lower rows above
       // the earlier rows so the title bars can be used when rows overlap.
-      for(const id of arranged)hosts.get(id)?.loginWindow?.moveTop();
+      for(const id of arranged){
+        const popup=hosts.get(id)?.loginWindow;
+        if(popup&&isPopupShown(popup))popup.moveTop();
+      }
       return {
         opened:targets.filter(id=>results[arranged.indexOf(id)].status==='fulfilled'),
         failed:targets.filter(id=>results[arranged.indexOf(id)].status==='rejected')
@@ -340,7 +392,8 @@ async function start() {
   ipcMain.on('studio:email-close', event => { if (emailWindow && event.sender === emailWindow.webContents) emailWindow.close(); });
   ipcMain.handle('studio:view', async (event, name) => {
     if (event.sender !== window.webContents) throw new Error('Untrusted sender');
-    if (name === 'studio') {
+    if (name === 'login-windows') showPopupsMenu();
+    else if (name === 'studio') {
       for (const owned of hosts.values()) owned.hideLogin();
       window.contentView.addChildView(studio); layout();
       studio.setVisible(startup.snapshot().phase==='ready');
