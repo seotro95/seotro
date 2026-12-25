@@ -42,6 +42,15 @@ ORIGINAL_WAVES = {
     if (path := SOURCE_WAVE_DIR / f"{index:02}.mkv").is_file()
 }
 
+HD_NAMES = ("Lụa băng", "Hoàng hôn", "Quỹ đạo tím", "Ngọc lam", "Lửa vàng",
+            "Vòng đôi hồng", "Mưa sao", "Dải ngân hà", "Phản chiếu", "Nhịp san hô",
+            "Hào quang", "Cầu vồng")
+ORIGINAL_WAVES.update({
+    f"{i:02} · HD · {name}": path
+    for i, name in enumerate(HD_NAMES, 20)
+    if (path := SOURCE_WAVE_DIR / f"{i:02}.mkv").is_file()
+})
+
 WAVE_WIDTH, WAVE_HEIGHT = 384, 64
 
 

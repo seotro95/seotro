@@ -276,19 +276,11 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
             extra -= additional
 
     seek = ["-ss", str(trim_start)] if trim_start else []
-    # A single, frame-aligned cycle can go straight from the decoder to the
-    # final filters. Keep the same input slot for fallback to the concat list.
-    if (direct_cycle and len(inputs) == 1 and not ping_pong and inputs[0][3]
-            and source_frames < budget and direct_cycle(source_frames / fps) == source_frames / fps):
-        progress("Dựng trực tiếp từ video gốc, bỏ tệp hình trung gian…")
-        video, index, frames, _ = inputs[0]
-        args = [*seek, "-threads", str(threads), "-i", str(video)]
-        chain = f"[0:{index}]{normalize},trim=end_frame={frames},setpts=PTS-STARTPTS[direct_cycle]"
-        return args, [chain], "[direct_cycle]", 1, frames / fps
-
-    # Read a small, sufficiently long group directly to avoid temporary encodes.
+    # For a reusable loop all sources can go straight to the final filters.
+    direct = (direct_cycle and all(item[3] for item in inputs) and source_frames < budget
+              and direct_cycle(source_frames / fps) == source_frames / fps)
     if (not ping_pong and not original_audio and not any(overlaps) and fast and len(planned) <= 4
-            and all(precise for _, _, _, precise in planned)):
+            and (direct or all(precise for _, _, _, precise in planned))):
         progress("Đang cắt và ghép trực tiếp, bỏ bước mã hóa trung gian…")
         arguments, filters, streams = [], [], []
         decode_threads = max(1, threads // len(planned))
@@ -300,6 +292,9 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
         if len(streams) > 1:
             filters.append("".join(streams) + f"concat=n={len(streams)}:v=1:a=0[sequence]")
         sequence = "[sequence]" if len(streams) > 1 else streams[0]
+        if direct:
+            filters.append(sequence + "null[direct_cycle]")
+            sequence = "[direct_cycle]"
         return arguments, filters, sequence, len(planned), sum(item[2] for item in planned) / fps
 
     segments = []
@@ -568,7 +563,7 @@ def title_reel(graph, span, period, fps, title_xy, wave):
     step = math.gcd(span, period)
     slots = span // step
     script = graph[-1]
-    if wave:
+    if wave and not (wave == "hd" and (span * 2) % 9 == 0):
         script = script.replace("[wave]", f",trim=end_frame={span*fps},loop=loop=3:size={span*fps}:start=0,"
                                 f"settb=1/{fps},setpts=N[wave]", 1)
     start = script.index("drawtext=fontfile=font.ttf:textfile=title.txt")
@@ -596,7 +591,8 @@ _last_reel = None
 def reel_signature(root, inputs, graph, fps, resolution, portrait, cycle, cancel):
     # Only the tail trim varies with the length of a replacement playlist.
     script = re.sub(r"trim=end_frame=\d+,setpts=N/\(", "trim=end_frame=END,setpts=N/(", graph[-1], count=1)
-    digest = hashlib.sha256(repr((script, fps, resolution, portrait, cycle)).encode())
+    # Preserve input order and trim offsets in the key.
+    digest = hashlib.sha256(repr((script, fps, resolution, portrait, cycle, inputs)).encode())
     paths = [p for p in root.iterdir() if p.name not in ("music.txt", "music.pcm", "tracks.m4a")]
     paths += [Path(inputs[i+1]) for i, flag in enumerate(inputs)
               if flag == "-i" and Path(inputs[i+1]).is_absolute()]
@@ -633,7 +629,7 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
                   "-c:v", "qtrle", *([] if reel else key), "-pix_fmt", "argb", "cycle-wave.mov"] if sidecar else [])
     global _last_reel
     signature = None
-    if reel and not sidecar:
+    if (reel or "[direct_cycle]" in graph[-1]) and not sidecar:
         signature = reel_signature(root, inputs, cycle_graph, fps, resolution, portrait, cycle, cancel)
     cached = _last_reel
     hit = signature and cached and cached[0] == signature
@@ -643,7 +639,7 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
     else:
         size = RESOLUTIONS[resolution]
         encoder = encoder_options(True, *(size[::-1] if portrait else size), fps, lambda _: None, cancel)
-        cpu = (["-c:v", "libx264", "-preset", "veryfast", "-crf", "22"] if length >= cycle * 4
+        cpu = (["-c:v", "libx264", "-preset", "veryfast", "-crf", "23"] if length >= cycle * 4
                else ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "24"])
         # A driver can pass the short encoder probe but fail on a real filter graph.
         # Retry only the short cycle, not the entire playlist.
@@ -884,6 +880,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
 
         inputs, filters, sequence, next_input, sequence_length = prepare(None if moving else cycle_for)
         source_args = len(inputs)
+        source_filters = len(filters)
         if not tracks and original_audio:
             length = min(length, sequence_length) if length is not None else sequence_length
         audio = "0:a:0" if original_audio else f"{next_input}:a:0"
@@ -919,6 +916,12 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                     source = "[wave_keyed]"
                 else:
                     shape = f"fps={fps},format=rgba,{shape}"
+                if wave_sharpen:
+                    # Work on the transparent layer before compositing, never on the footage.
+                    if not tint_custom:
+                        tint += ",lutrgb=r='clip((val-10)*1.12,0,255)':g='clip((val-10)*1.12,0,255)':b='clip((val-10)*1.12,0,255)'"
+                    if original or wave_key or selected.get("pix_fmt", "").startswith(("rgba", "bgra", "yuva", "argb")):
+                        tint += ",lutrgb=a='clip(val*1.18,0,255)'"
                 filters.append(f"{source}{shape}{tint}[wave]")
             else:
                 if tint_custom:
@@ -990,7 +993,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             if (2 <= span <= 24 and interval >= span and length >= 5*span
                     and 2*(span + span//math.gcd(span, interval)) < cycle
                     and (not original or loop_wave)):
-                reel = (span, interval, title_xy, wave_input)
+                reel = (span, interval, title_xy, "hd" if original and "· HD ·" in wave else wave_input)
         if cycle and moving and not reel:
             progress(f"Dựng {cycle:g} giây hình, sóng và chữ đổi vị trí rồi ghép lặp…")
         elif cycle and loop_wave and original:
@@ -1012,8 +1015,9 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 # failed. Rebuild the input as an actual loop before full export.
                 progress("Vòng hình không đủ khung hoặc bộ mã hóa lỗi. Đang ghép lại…")
                 replacement, _, _, _, _ = prepare()
-                inputs[:source_args] = replacement
-                graph[-1] = ";".join(filters[1:]).replace("[direct_cycle]", "[0:v]")
+                # Keep numbered input slots for audio, logo and wave.
+                inputs[:source_args] = replacement + ["-i", str(videos[0])] * (len(videos) - 1)
+                graph[-1] = ";".join(filters[source_filters:]).replace("[direct_cycle]", "[0:v]")
             encoder = (["-c:v", "libx264", "-preset", "ultrafast", "-crf", "26"] if preview_seconds else
                        encoder_options(fast, width, height, fps, progress, cancel))
             try:

@@ -15,7 +15,7 @@ import tkinter as tk
 from tkinter import colorchooser, filedialog, font, messagebox, simpledialog, ttk
 
 from dance_edit import ExportCancellation, ExportStopped, FFMPEG, HIDDEN_PROCESS, probe
-from batch import check_jobs
+from batch import check_jobs, cpu_budget
 from montage import (DEFAULT_WAVE_MODE, FONTS, LOGO_POSITIONS, NO_TRANSITION, RESOLUTIONS, TEXT_SIZES,
                      TRANSITIONS, WAVES,
                      hex_color, render_montage, save_keyed_wave, save_wave_sample, stream)
@@ -426,7 +426,8 @@ class MediaList(ttk.Frame):
         if region in ("heading", "separator"):
             return
         self.dragged_row = self.row_at(event.y)
-        self.drag_select = self.dragged_row is None or bool(event.state & 0x0001)
+        self.drag_select = (self.dragged_row is None or bool(event.state & 0x0001)
+                            or (not self.video and self.list.identify_column(event.x) != "#1"))
         if self.dragged_row is None:
             self.dragged_row = self.drag_row_at(event.y)
         self.drag_start_y = event.y
@@ -595,7 +596,7 @@ class MontageApp(ttk.Frame):
         self.videos = MediaList(media, "Video · kéo để xếp thứ tự",
                                 {"*.mp4", "*.mov", "*.mkv", "*.webm"}, drag, entry_label="Video",
                                 video=True, on_change=self.update_repeat_choices)
-        self.tracks = MediaList(media, "Nhạc · kéo để xếp thứ tự",
+        self.tracks = MediaList(media, "Nhạc · kéo tên để chọn nhiều bài, kéo ↕ để đổi thứ tự",
                                 {"*.mp3", "*.wav", "*.m4a", "*.aac", "*.flac", "*.ogg"},
                                 drag, entry_label="Bài")
         media.add(self.videos, weight=1)
@@ -635,6 +636,9 @@ class MontageApp(ttk.Frame):
             row=5, column=0, columnspan=2, sticky="w")
         ttk.Checkbutton(wave_panel, text="Lưu thêm MOV (tắt để chỉ xuất MP4 nhanh hơn)", variable=self.save_wave).grid(
             row=6, column=0, columnspan=2, sticky="w")
+
+        ttk.Checkbutton(wave_panel, text="Tăng nét và độ rực của sóng", variable=self.wave_sharpen).grid(
+            row=7, column=0, columnspan=2, sticky="w")
 
         text_panel = ttk.LabelFrame(settings, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=1, column=1, sticky="nsew", padx=(5, 0), pady=6)
@@ -680,6 +684,9 @@ class MontageApp(ttk.Frame):
                         variable=self.loop_wave).grid(row=6, column=0, columnspan=4, sticky="w")
         ttk.Checkbutton(export, text="Tăng tốc chữ đổi chỗ · lặp cả sóng riêng (có thể cắt cảnh)",
                         variable=self.title_loop).grid(row=7, column=0, columnspan=4, sticky="w")
+        ttk.Button(export, text="Đặt Turbo · chữ đứng yên", command=self.turbo).grid(
+            row=8, column=0, columnspan=2, sticky="w")
+        ttk.Label(export, text="Lặp hình và sóng, chỉ xuất MP4").grid(row=8, column=2, columnspan=2)
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
@@ -1369,6 +1376,13 @@ class MontageApp(ttk.Frame):
 
         Thread(target=worker, daemon=True).start()
 
+    def turbo(self):
+        self.fast.set(True)
+        self.loop_wave.set(True)
+        self.save_wave.set(False)
+        self.move_minutes.set("0")
+        self.status.set("Turbo · Giữ chữ tại vị trí đầu và lặp sóng theo hình. Đặt lại phút đổi chữ để bật chuyển động.")
+
     def export_options(self, parent=None):
         parent = parent or self
         if not self.videos.paths or (not self.tracks.paths and not self.original_audio.get()):
@@ -1415,7 +1429,7 @@ class MontageApp(ttk.Frame):
         def worker():
             try:
                 started = time.monotonic()
-                result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)),
+                result = render_montage(**params, threads=min(12, cpu_budget()), progress=lambda text: self.events.put(("progress", text)),
                                         cancel=cancel)
                 note = f"100% · MP4 hoàn chỉnh: {output} · Video dài {result['seconds']:.2f} giây · Thời gian xuất {time.monotonic()-started:.1f} giây."
                 note += "\n" + result["timing"]
