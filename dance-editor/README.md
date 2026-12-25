@@ -27,6 +27,10 @@ Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nh�
 
 ### Xuất nhanh · Lớp 16
 
+Khi ghép lặp, tool dành sẵn chỗ cho mục lục MP4 để tránh di chuyển toàn bộ video khi hoàn tất. Sau khi xuất, xem thời gian chuẩn bị đầu vào, dựng hình, ghép và kiểm tra MP4. Nếu tool báo dựng toàn bộ, tác vụ đó không dùng vòng lặp nhanh.
+
+Với chữ đổi vị trí và chế độ chỉ xuất MP4, ứng dụng giữ tối đa một đoạn hình đã mã hóa trong bộ nhớ (tối đa 128 MiB). Giữ cửa sổ mở khi đổi nhạc. Nếu phần hình, clip đã chuẩn bị và các thiết lập dựng vẫn khớp, ứng dụng dùng lại đoạn hình. Vẫn cần thời gian chuẩn bị từng clip, xử lý nhạc và ghi MP4. Đóng ứng dụng sẽ xóa bộ nhớ tạm. Tắt MOV giúp giảm lượng dữ liệu ghi, mức tăng tốc tùy máy.
+
 Với 2 clip dài 10 giây, cắt đầu 1 giây, để **Cả danh sách**, **Cắt thẳng**, tắt lặp xuôi ngược và tiếng gốc. Chọn **Xuất nhanh · Lớp 16** và **Tăng tốc chữ đổi chỗ**. Giữ nguyên 2K, 24 fps và chữ đổi mỗi phút. Nếu ô mẫu là Tắt nhưng có tên sóng riêng, tool vẫn ghép sóng riêng. Chọn lại Tắt trong danh sách mẫu để gỡ tệp sóng. Bỏ chọn **Lưu thêm MOV** nếu chỉ cần MP4, sóng trong MP4 vẫn giữ nguyên.
 
 Với cấu hình trên và danh sách nhạc dài hơn 4 phút 1 giây, ứng dụng mã hóa hai vòng 18 giây cho hai vị trí chữ và sáu đoạn chuyển động dài một giây. Sau đó ứng dụng nối các đoạn theo đúng thời gian của nhạc. Sóng riêng bắt đầu lại sau mỗi vòng 18 giây, kể cả khi lưu thêm MOV. Bỏ chọn tăng tốc chữ đổi chỗ để sóng riêng chạy liên tục. Nếu thời lượng clip không tròn giây hoặc bố cục khác, ứng dụng có thể dùng vòng dài hơn hoặc dựng toàn bộ.

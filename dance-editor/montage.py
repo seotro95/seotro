@@ -1,5 +1,7 @@
 """Ghép video đã bỏ âm gốc, nhạc, sóng âm và chữ."""
 import argparse
+import hashlib
+import time
 from contextlib import nullcontext
 from fractions import Fraction
 import json
@@ -578,7 +580,36 @@ def title_reel(graph, span, period, fps, title_xy, wave):
     for axis, expression in zip("xy", title_xy):
         value = re.sub(r"\bt\b", clock, expression)
         after = after.replace(f"{axis}='{expression}'", f"{axis}='{value}'", 1)
+    # Discard unused transition frames on both inputs before the costly
+    # overlay and resize. Keep the MOV branch on its own original clock.
+    if wave and "[wave]scale=" in before and "[base][w]overlay=" in before:
+        before = before.replace("[wave]scale=", "[wave]" + select + "scale=", 1)
+        before = before.replace("[base][w]overlay=", "[base]" + select + "null[kept];[kept][w]overlay=", 1)
+        select = ""
     return [*graph[:-1], before + select + after], 2 * (span + slots)
+
+
+# One immutable entry shared by the queue. Never retain soundtrack data.
+_last_reel = None
+
+
+def reel_signature(root, inputs, graph, fps, resolution, portrait, cycle, cancel):
+    # Only the tail trim varies with the length of a replacement playlist.
+    script = re.sub(r"trim=end_frame=\d+,setpts=N/\(", "trim=end_frame=END,setpts=N/(", graph[-1], count=1)
+    digest = hashlib.sha256(repr((script, fps, resolution, portrait, cycle)).encode())
+    paths = [p for p in root.iterdir() if p.name not in ("music.txt", "music.pcm", "tracks.m4a")]
+    paths += [Path(inputs[i+1]) for i, flag in enumerate(inputs)
+              if flag == "-i" and Path(inputs[i+1]).is_absolute()]
+    for path in sorted(paths):
+        if not path.is_file():
+            continue
+        digest.update(repr((path.name, path.stat().st_size)).encode())
+        with path.open("rb") as f:
+            for block in iter(lambda: f.read(1024*1024), b""):
+                if cancel:
+                    cancel.check()
+                digest.update(block)
+    return digest.digest()
 
 
 def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, resolution,
@@ -600,35 +631,45 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
     # Keep the alpha layer lossless. Both outputs must end on the same frame.
     wave_args = (["-map", sidecar[1], "-frames:v", str(wave_frames), "-r", str(fps),
                   "-c:v", "qtrle", *([] if reel else key), "-pix_fmt", "argb", "cycle-wave.mov"] if sidecar else [])
-    size = RESOLUTIONS[resolution]
-    encoder = encoder_options(True, *(size[::-1] if portrait else size), fps, lambda _: None, cancel)
-    cpu = (["-c:v", "libx264", "-preset", "veryfast", "-crf", "22"] if length >= cycle * 4
-           else ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "24"])
-    # A driver can pass the short encoder probe but fail on a real filter graph.
-    # Retry only the short cycle, not the entire playlist.
-    for flags in ([cpu] if encoder[1] == "libx264" else [encoder, cpu]):
-        progress("Dựng vòng hình · " + (flags[1] if flags[1] != "libx264" else "CPU x264 " + flags[3]))
-        try:
-            encode_progress(inputs + cycle_graph + [
-                "-map", "[cycle]", "-an", "-frames:v", str(frame_count), "-r", str(fps),
-                *flags, *key, "-bf", "0", "-threads", str(threads), "-pix_fmt", "yuv420p", "cycle.mp4",
-                *wave_args,
-            ], root, cycle, resolution, lambda msg: progress("Vòng hình · " + msg), cancel)
-            if reel:
-                rows = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_packets",
-                            "-show_entries", "packet=pts_time,flags", "-of", "json", str(root / "cycle.mp4")],
-                           cancel=cancel)
-                keys = {float(pkt["pts_time"]) for pkt in json.loads(rows)["packets"] if "K" in pkt["flags"]}
-                if any(start not in keys for start, _ in title_segments(span, period, length)):
-                    raise ValueError("Thiếu khung khóa đổi chữ.")
-            elif moving and not has_loop_key(root / "cycle.mp4", cancel):
-                raise ValueError("Thiếu khung khóa tại điểm lặp.")
-            break
-        except ValueError:
-            if flags is cpu:
-                progress("Không dựng được vòng hình. Đang chuyển sang xuất đầy đủ…")
-                return False
-            progress("GPU không hoàn tất vòng hình. Thử lại vòng này bằng CPU…")
+    global _last_reel
+    signature = None
+    if reel and not sidecar:
+        signature = reel_signature(root, inputs, cycle_graph, fps, resolution, portrait, cycle, cancel)
+    cached = _last_reel
+    hit = signature and cached and cached[0] == signature
+    if hit:
+        progress("Đã dùng lại hình từ lần xuất trước · không cần mã hóa lại")
+        (root / "cycle.mp4").write_bytes(cached[1])
+    else:
+        size = RESOLUTIONS[resolution]
+        encoder = encoder_options(True, *(size[::-1] if portrait else size), fps, lambda _: None, cancel)
+        cpu = (["-c:v", "libx264", "-preset", "veryfast", "-crf", "22"] if length >= cycle * 4
+               else ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "24"])
+        # A driver can pass the short encoder probe but fail on a real filter graph.
+        # Retry only the short cycle, not the entire playlist.
+        for flags in ([cpu] if encoder[1] == "libx264" else [encoder, cpu]):
+            progress("Dựng vòng hình · " + (flags[1] if flags[1] != "libx264" else "CPU x264 " + flags[3]))
+            try:
+                encode_progress(inputs + cycle_graph + [
+                    "-map", "[cycle]", "-an", "-frames:v", str(frame_count), "-r", str(fps),
+                    *flags, *key, "-bf", "0", "-threads", str(threads), "-pix_fmt", "yuv420p", "cycle.mp4",
+                    *wave_args,
+                ], root, cycle, resolution, lambda msg: progress("Vòng hình · " + msg), cancel)
+                if reel:
+                    rows = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_packets",
+                                "-show_entries", "packet=pts_time,flags", "-of", "json", str(root / "cycle.mp4")],
+                               cancel=cancel)
+                    keys = {float(pkt["pts_time"]) for pkt in json.loads(rows)["packets"] if "K" in pkt["flags"]}
+                    if any(start not in keys for start, _ in title_segments(span, period, length)):
+                        raise ValueError("Thiếu khung khóa đổi chữ.")
+                elif moving and not has_loop_key(root / "cycle.mp4", cancel):
+                    raise ValueError("Thiếu khung khóa tại điểm lặp.")
+                break
+            except ValueError:
+                if flags is cpu:
+                    progress("Không dựng được vòng hình. Đang chuyển sang xuất đầy đủ…")
+                    return False
+                progress("GPU không hoàn tất vòng hình. Thử lại vòng này bằng CPU…")
     if sidecar:
         wave = stream(probe(root / "cycle-wave.mov", cancel=cancel), root / "cycle-wave.mov", "video")
         if wave.get("nb_frames") != str(wave_frames) or (moving and not reel and not has_loop_key(root / "cycle-wave.mov", cancel)):
@@ -640,6 +681,8 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
             return False
     except (KeyError, TypeError, ValueError):
         return False
+    if signature and not hit and (root / "cycle.mp4").stat().st_size <= 128 * 1024**2:
+        _last_reel = (signature, (root / "cycle.mp4").read_bytes())
     progress("Ghép các đoạn đã mã hóa đến hết nhạc…" if reel else f"Dùng lại {cycle:g} giây hình · ghép đến hết nhạc…")
     def repeat_input(name):
         if reel and name == "cycle.mp4":
@@ -663,7 +706,8 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
         *music_input, *wave_input,
         "-map", "0:v:0", "-map", "1:a:0", "-t", f"{length:.9f}",
         "-c:v", "copy", *audio_format,
-        "-movflags", "+faststart", "-f", "mp4", "result.mp4", *wave_copy,
+        # Reserve space for the index instead of rewriting the whole MP4.
+        "-moov_size", str(65536 + math.ceil(length) * 2048), "-f", "mp4", "result.mp4", *wave_copy,
     ], root, length, resolution, progress, cancel)
     return True
 
@@ -695,6 +739,17 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    wave_key=False, wave_key_color="#000000", wave_key_similarity=.10,
                    wave_key_blend=.05, wave_sharpen=True, preview_raw=False,
                    trim_start=1, trim_end=0, repeat_video=None, ping_pong=False, loop_wave=False, title_loop=False):
+    started = time.monotonic()
+    stamps = {}
+    notify = progress
+    def progress(message):
+        if message.startswith(("Đang chuẩn bị video", "Đang cắt và ghép", "Đang tạo chuyển cảnh")):
+            stamps.setdefault("video", time.monotonic())
+        elif message.startswith(("Ghép các đoạn đã", "Dùng lại ")):
+            stamps.setdefault("mux", time.monotonic())
+        elif message.startswith(("Dựng vòng hình ·", "Đã dùng lại hình", "Mã hóa nhanh")):
+            stamps["encoder"] = message.split(" · ")[-1] if not message.startswith("Đã dùng") else "Dùng lại hình"
+        notify(message)
     if cancel is not None:
         cancel.check()
     if transition not in TRANSITIONS:
@@ -981,7 +1036,13 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 (root / "waves.mov").replace(wave_file)
             result.replace(output)
     progress("Đã xuất MP4 · 100%")
-    return {"seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
+    end = time.monotonic()
+    video_start = stamps.get("video", started)
+    mux_start = stamps.get("mux", end)
+    report = (f"Nhạc và đầu vào {video_start-started:.1f}s · Hình {mux_start-video_start:.1f}s · "
+              f"Ghi MP4/kiểm tra {end-mux_start:.1f}s · {stamps.get('encoder', 'Xuất đầy đủ')}"
+              if "mux" in stamps else "Dựng toàn bộ video · " + stamps.get("encoder", "Chế độ thường"))
+    return {"timing": report, "seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
             "wave_file": str(wave_file) if wave_export else None,
             "text_frames": read_text_metrics(log) if metadata else {},
             "text_sizes": {kind: item[2] for kind, item in titles.items()}}

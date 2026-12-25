@@ -32,3 +32,27 @@ class TitleSegments(unittest.TestCase):
         entries = list(title_segments(18, 60, 3784))
         self.assertEqual(max(start + size for start, size in entries), 42)
         self.assertEqual(entries[:5], [(0, 18), (0, 18), (0, 18), (0, 6), (37, 1)])
+
+
+class CacheKey(unittest.TestCase):
+    def test_ignore_music_but_invalidate_visual_changes(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from montage import reel_signature
+
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            def key(length=2000, fps=24):
+                script = f"[0:v]trim=end_frame={length},setpts=N/({fps}*TB)[base]"
+                return reel_signature(root, [], [script], fps, "2K", False, 42, None)
+            (root / "title.txt").write_text("A")
+            (root / "clip-0001.mp4").write_bytes(b"first")
+            original = key()
+            (root / "tracks.m4a").write_bytes(b"other playlist")
+            self.assertEqual(key(4000), original)
+            self.assertNotEqual(key(fps=15), original)
+            (root / "title.txt").write_text("B")
+            self.assertNotEqual(key(), original)
+            (root / "title.txt").write_text("A")
+            (root / "clip-0001.mp4").write_bytes(b"other")
+            self.assertNotEqual(key(), original)

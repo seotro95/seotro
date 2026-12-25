@@ -1418,6 +1418,7 @@ class MontageApp(ttk.Frame):
                 result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)),
                                         cancel=cancel)
                 note = f"100% · MP4 hoàn chỉnh: {output} · Video dài {result['seconds']:.2f} giây · Thời gian xuất {time.monotonic()-started:.1f} giây."
+                note += "\n" + result["timing"]
                 if result["wave_file"]:
                     note += f"\nLớp sóng dùng để dựng lại: {result['wave_file']}"
                 self.events.put(("done", (output.resolve(), note)))
