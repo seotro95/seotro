@@ -2,6 +2,12 @@
 
 Tự ghép video nhảy theo danh sách nhạc và xuất MP4 H.264 ở 24 hoặc 15 fps.
 
+## Ghi MP4 trực tiếp
+
+Chọn **Đặt Turbo**, tắt âm thanh video gốc và bỏ lưu MOV. Với vòng hình phù hợp và các bài M4A AAC-LC cùng cấu hình, ứng dụng ghi trực tiếp dữ liệu hình và nhạc vào MP4. Xem kết quả ở dòng trạng thái **Ghi trực tiếp** và **AAC gốc**. Khi cần trộn tiếng hoặc đổi định dạng, âm thanh được mã hóa lại. Tốc độ phụ thuộc vào ổ ghi và dung lượng MP4.
+
+Nút **Xóa sóng** gỡ lớp sóng và tắt lưu MOV, giữ nguyên tệp nguồn. Dùng thanh cuộn hoặc **Đến phần xuất MP4** để di chuyển trong cửa sổ nhỏ.
+
 ## Mở ứng dụng
 
 Cài Python 3.10 trở lên có Tkinter và FFmpeg có `libx264` và `drawtext`. Cả `ffmpeg` và `ffprobe` cần có trong PATH. Trên Windows, giải nén rồi mở `Mo-Dance-Editor.pyw` bằng Python windowed. Cách này không mở cửa sổ CMD. Khi cần, trình khởi động thử cài gói kéo thả ở chế độ ẩn vào thư mục riêng của Dance Editor. Vẫn có thể dùng nút **Thêm tệp** nếu không cài được. `Khoi-dong.cmd` là lối mở dự phòng và có thể lóe cửa sổ lệnh lúc khởi động.
@@ -41,7 +47,7 @@ Với 2 clip dài 10 giây, cắt đầu 1 giây, để **Cả danh sách**, **C
 
 Với cấu hình trên và danh sách nhạc dài hơn 4 phút 1 giây, ứng dụng mã hóa hai vòng 18 giây cho hai vị trí chữ và sáu đoạn chuyển động dài một giây. Sau đó ứng dụng nối các đoạn theo đúng thời gian của nhạc. Sóng riêng bắt đầu lại sau mỗi vòng 18 giây, kể cả khi lưu thêm MOV. Bỏ chọn tăng tốc chữ đổi chỗ để sóng riêng chạy liên tục. Nếu thời lượng clip không tròn giây hoặc bố cục khác, ứng dụng có thể dùng vòng dài hơn hoặc dựng toàn bộ.
 
-Nhạc M4A stereo AAC-LC cùng cấu hình được ghép trực tiếp nếu đủ điều kiện. Khi không tương thích, ứng dụng chuyển sang giải mã và mã hóa AAC. Tốc độ còn phụ thuộc dung lượng ghi ra, nhất là khi lưu thêm MOV trên ổ đĩa chậm.
+Nhạc M4A mono hoặc stereo AAC-LC cùng cấu hình được ghép trực tiếp nếu đủ điều kiện. Khi không tương thích, ứng dụng chuyển sang giải mã và mã hóa AAC ở mức đặt 320 kb/s. Tốc độ còn phụ thuộc dung lượng ghi ra, nhất là khi lưu thêm MOV trên ổ đĩa chậm.
 
 **Xuất nhanh cho video lặp** dựng một vòng hình rồi sao chép các khung đã mã hóa tới hết nhạc. Giữ nguyên độ phân giải, tốc độ khung hình và thứ tự clip. Có thể lưu cả sóng mẫu trong tệp MOV riêng. Bỏ chọn lưu MOV nếu chỉ cần MP4 để giảm dung lượng và thời gian ghi đĩa.
 

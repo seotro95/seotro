@@ -1,5 +1,7 @@
 """Ghép video đã bỏ âm gốc, nhạc, sóng âm và chữ."""
 import argparse
+import fastmux
+import struct
 import hashlib
 import time
 from contextlib import nullcontext
@@ -112,7 +114,7 @@ def font_path(style):
 
 
 def copy_playlist(tracks, root, progress, cancel):
-    """Remux compatible, local stereo AAC-LC tracks without a PCM round trip."""
+    """Remux compatible, local AAC-LC tracks without a PCM round trip."""
     if not tracks or not all(t.suffix.lower() == ".m4a" for t in tracks):
         return None
     lines, total, config = [], 0., None
@@ -122,7 +124,7 @@ def copy_playlist(tracks, root, progress, cancel):
                                    "sha256", "-of", "json", str(path)], cancel=cancel))
             streams = data["streams"]
             a = streams[0]
-            if (a.get("codec_name") != "aac" or a.get("profile") != "LC" or a.get("channels") != 2
+            if (a.get("codec_name") != "aac" or a.get("profile") != "LC" or a.get("channels") not in (1, 2)
                     or not a.get("extradata_hash") or float(a.get("start_time", 0)) != 0
                     or any(not s["disposition"].get("attached_pic") for s in streams[1:])):
                 return None
@@ -138,8 +140,8 @@ def copy_playlist(tracks, root, progress, cancel):
             lines.append(f"file '{escaped}'\nduration {duration:.9f}\n")
             total += duration
         (root / "music.txt").write_text("".join(lines), encoding="utf-8")
-        command(["-f", "concat", "-safe", "0", "-protocol_whitelist", "file", "-i", "music.txt",
-                 "-map", "0:a:0", "-c:a", "copy", "-t", f"{total:.9f}", "tracks.m4a"],
+        command(["-copyts", "-f", "concat", "-safe", "0", "-protocol_whitelist", "file", "-i", "music.txt",
+                 "-map", "0:a:0", "-c:a", "copy", "tracks.m4a"],
                 cwd=root, cancel=cancel)
         out = root / "tracks.m4a"
         actual = float(stream(probe(out, cancel=cancel), out, "audio")["duration"])
@@ -680,6 +682,18 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
     if signature and not hit and (root / "cycle.mp4").stat().st_size <= 128 * 1024**2:
         _last_reel = (signature, (root / "cycle.mp4").read_bytes())
     progress("Ghép các đoạn đã mã hóa đến hết nhạc…" if reel else f"Dùng lại {cycle:g} giây hình · ghép đến hết nhạc…")
+    if not sidecar and music_input == ["-i", "tracks.m4a"] and (reel or not moving):
+        if reel:
+            spans = ((start*fps, size*fps) for start, size in title_segments(span, period, length))
+        else:
+            spans = ((0, frame_count) for _ in range(math.ceil(length/cycle)+1))
+        try:
+            fastmux.assemble(root, fps, length, spans, progress, cancel)
+            verify_mp4(root / "result.mp4", threads, cancel)
+            progress("Đã ghi trực tiếp · giữ AAC")
+            return True
+        except (ValueError, KeyError, IndexError, struct.error, OverflowError, MemoryError):
+            progress("Chuyển sang ghép bằng FFmpeg để tương thích định dạng.")
     def repeat_input(name):
         if reel and name == "cycle.mp4":
             lines = [f"file '{name}'\ninpoint {start}\noutpoint {start+size}\nduration {size}\n"
@@ -743,6 +757,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
             stamps.setdefault("video", time.monotonic())
         elif message.startswith(("Ghép các đoạn đã", "Dùng lại ")):
             stamps.setdefault("mux", time.monotonic())
+        elif message.startswith("Đã ghi trực tiếp"):
+            stamps["native"] = True
         elif message.startswith(("Dựng vòng hình ·", "Đã dùng lại hình", "Mã hóa nhanh")):
             stamps["encoder"] = message.split(" · ")[-1] if not message.startswith("Đã dùng") else "Dùng lại hình"
         notify(message)
@@ -828,7 +844,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         root = Path(temp)
         music = root / "music.pcm"
         direct = (copy_playlist(tracks, root, progress, cancel)
-                  if fast and not preview_seconds and not original_audio
+                  if not preview_seconds and not original_audio
                   and (custom_wave or not wave_enabled) else None)
         music_input = (["-i", "tracks.m4a"] if direct else
                        ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"])
@@ -978,7 +994,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                 picture = label
         graph = ["-filter_complex_threads", str(min(2, threads)), "-filter_complex", ";".join(filters)]
         output_args = ["-map", picture, "-map", audio, "-t", f"{length:.9f}"]
-        audio_format = ["-c:a", "copy"] if direct else ["-c:a", "aac", "-profile:a", "aac_low", "-b:a", "192k"]
+        audio_format = ["-c:a", "copy"] if direct else ["-c:a", "aac", "-profile:a", "aac_low", "-b:a", "320k"]
         format_args = ["-threads", str(threads), "-pix_fmt", "yuv420p", "-tag:v", "avc1",
                        *audio_format, "-movflags", "+faststart", "-f", "mp4", "result.mp4"]
         sidecar = (["-map", "[saved]" if wave_visible else "[wave]", "-t", f"{length:.9f}", "-c:v", "qtrle",
@@ -1046,7 +1062,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
     report = (f"Nhạc và đầu vào {video_start-started:.1f}s · Hình {mux_start-video_start:.1f}s · "
               f"Ghi MP4/kiểm tra {end-mux_start:.1f}s · {stamps.get('encoder', 'Xuất đầy đủ')}"
               if "mux" in stamps else "Dựng toàn bộ video · " + stamps.get("encoder", "Chế độ thường"))
-    return {"timing": report, "seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
+    mode = "AAC gốc · không mã hóa lại" if direct else "AAC 320 kb/s · mã hóa lại"
+    if stamps.get("native"):
+        mode += " · Ghi trực tiếp"
+    return {"timing": report + " · " + mode, "seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
             "wave_file": str(wave_file) if wave_export else None,
             "text_frames": read_text_metrics(log) if metadata else {},
             "text_sizes": {kind: item[2] for kind, item in titles.items()}}

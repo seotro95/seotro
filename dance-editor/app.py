@@ -504,8 +504,38 @@ class MediaList(ttk.Frame):
 
 class MontageApp(ttk.Frame):
     def __init__(self, root, drag):
-        super().__init__(root, padding=16)
-        self.pack(fill="both", expand=True)
+        shell = ttk.Frame(root)
+        shell.pack(fill="both", expand=True)
+        shell.rowconfigure(0, weight=1)
+        shell.columnconfigure(0, weight=1)
+        viewport = tk.Canvas(shell, width=1090, height=800, highlightthickness=0)
+        viewport.grid(row=0, column=0, sticky="nsew")
+        vy = ttk.Scrollbar(shell, orient="vertical", command=viewport.yview)
+        vx = ttk.Scrollbar(shell, orient="horizontal", command=viewport.xview)
+        vy.grid(row=0, column=1, sticky="ns")
+        vx.grid(row=1, column=0, sticky="ew")
+        viewport.configure(yscrollcommand=vy.set, xscrollcommand=vx.set)
+        super().__init__(viewport, padding=10)
+        self.viewport = viewport
+        window = viewport.create_window(0, 0, window=self, anchor="nw")
+        def layout(_event=None):
+            viewport.itemconfigure(window, width=max(viewport.winfo_width(), self.winfo_reqwidth()),
+                                    height=max(viewport.winfo_height(), self.winfo_reqheight()))
+            viewport.configure(scrollregion=viewport.bbox("all"))
+        self.bind("<Configure>", layout)
+        viewport.bind("<Configure>", layout)
+        def scroll(event):
+            if event.widget.winfo_toplevel() != root:
+                return
+            if event.widget.winfo_class() in ("Treeview", "Text", "TCombobox", "TSpinbox"):
+                return
+            direction = -1 if event.num == 4 or event.delta > 0 else 1
+            viewport.yview_scroll(direction, "units")
+            return "break"
+        for event in ("<MouseWheel>", "<Button-4>", "<Button-5>"):
+            root.bind(event, scroll, add="+")
+        root.bind("<Next>", lambda _: viewport.yview_scroll(1,"pages"))
+        root.bind("<Prior>", lambda _: viewport.yview_scroll(-1,"pages"))
         self.columnconfigure((0, 1), weight=1)
         self.rowconfigure(1, weight=1, minsize=155)
         self.rowconfigure(2, weight=2, minsize=170)
@@ -589,6 +619,8 @@ class MontageApp(ttk.Frame):
                                    if drag else "Dùng Thêm tệp để chọn video và nhạc.")
         ttk.Label(self, text="Dance Editor", font=("TkDefaultFont", 19, "bold")).grid(
             row=0, column=0, sticky="w")
+        ttk.Button(self, text="↓ Đến phần xuất MP4", command=lambda: viewport.yview_moveto(1)).grid(
+            row=0, column=0, sticky="e")
         ttk.Button(self, text="Xóa cả hai danh sách", command=self.clear_media).grid(
             row=0, column=1, sticky="e")
         media = ttk.Panedwindow(self, orient="horizontal")
@@ -602,24 +634,11 @@ class MontageApp(ttk.Frame):
         media.add(self.videos, weight=1)
         media.add(self.tracks, weight=1)
 
-        settings_area = ttk.Frame(self)
-        settings_area.grid(row=2, column=0, columnspan=2, sticky="nsew", pady=6)
-        settings_area.columnconfigure(0, weight=1)
-        settings_area.rowconfigure(0, weight=1)
-        background = ttk.Style(self).lookup("TFrame", "background") or root.cget("background")
-        settings_canvas = tk.Canvas(settings_area, height=385, highlightthickness=0, background=background)
-        settings_canvas.grid(row=0, column=0, sticky="nsew")
-        settings_scroll = ttk.Scrollbar(settings_area, orient="vertical", command=settings_canvas.yview)
-        settings_scroll.grid(row=0, column=1, sticky="ns")
-        settings_canvas.configure(yscrollcommand=settings_scroll.set)
-        settings = ttk.Frame(settings_canvas)
+        settings = ttk.Frame(self)
+        settings.grid(row=2, column=0, columnspan=2, sticky="nsew", pady=6)
         settings.columnconfigure((0, 1), weight=1)
-        settings_window = settings_canvas.create_window(0, 0, window=settings, anchor="nw")
-        settings.bind("<Configure>", lambda _: settings_canvas.configure(
-            scrollregion=settings_canvas.bbox("all")))
-        settings_canvas.bind("<Configure>", lambda event: settings_canvas.itemconfigure(
-            settings_window, width=event.width))
-
+        ttk.Button(settings, text="↑ Danh sách", command=lambda: viewport.yview_moveto(0)).grid(
+            row=3, column=1, sticky="e")
         wave_panel = ttk.LabelFrame(settings, text="Sóng nhạc", padding=8)
         wave_panel.grid(row=1, column=0, sticky="nsew", padx=(0, 5), pady=6)
         wave_selector = self.combo(wave_panel, "Chọn sóng", self.wave, WAVES, 0)
@@ -640,6 +659,9 @@ class MontageApp(ttk.Frame):
         ttk.Checkbutton(wave_panel, text="Tăng nét và độ rực của sóng", variable=self.wave_sharpen).grid(
             row=7, column=0, columnspan=2, sticky="w")
 
+        ttk.Button(wave_panel, text="Xóa sóng", command=self.remove_preview_wave).grid(
+            row=4, column=1, sticky="e")
+        self.import_button.grid_configure(columnspan=1)
         text_panel = ttk.LabelFrame(settings, text="Văn bản / tên kênh", padding=8)
         text_panel.grid(row=1, column=1, sticky="nsew", padx=(5, 0), pady=6)
         self.title_text, _ = self.build_text_fields(text_panel)
@@ -976,9 +998,13 @@ class MontageApp(ttk.Frame):
         self.wave.set("Tắt")
         self.use_wave_file(None)
         self.wave_save_notice.set("")
-        self.preview_window.bounds = None
-        self.preview_window.draw_handles(None)
-        self.refresh_preview()
+        self.save_wave.set(False)
+        self.status.set("Đã gỡ sóng khỏi dự án. Tệp sóng gốc vẫn còn.")
+        if self.preview_window and self.preview_window.winfo_exists():
+            self.preview_window.bounds = None
+            self.preview_window.draw_handles(None)
+            if self.videos.paths:
+                self.refresh_preview()
 
     def build_preview_wave_tools(self, panel, focus_wave, toggle_key, zoom_wave):
         panel.columnconfigure(0, weight=1)
@@ -1424,6 +1450,7 @@ class MontageApp(ttk.Frame):
         self.update_export_button()
         self.export_status.set("Đang chuẩn bị xuất…")
         self.export_note.grid()
+        self.after_idle(lambda: self.viewport.yview_moveto(1))
         self.schedule_events()
 
         def worker():
@@ -1546,6 +1573,8 @@ def main():
     width = min(1380, root.winfo_screenwidth() - 36)
     height = min(root.winfo_reqheight(), root.winfo_screenheight() - 70)
     root.geometry(f"{width}x{height}")
+    if sys.platform == "win32":
+        root.state("zoomed")
     root.mainloop()
 
 
