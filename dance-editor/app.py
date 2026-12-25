@@ -568,6 +568,7 @@ class MontageApp(ttk.Frame):
         self.channel_label = tk.StringVar()
         self.title_value = tk.StringVar()
         self.fast = tk.BooleanVar(value=True)
+        self.loop_wave = tk.BooleanVar(value=True)
         self.fps = tk.StringVar(value="24")
         self.style = tk.StringVar(value="Đậm")
         self.font = tk.StringVar()
@@ -673,6 +674,8 @@ class MontageApp(ttk.Frame):
         self.combo(export, "Khung hình/giây", self.fps, ("24", "15"), 2)
         ttk.Checkbutton(export, text="Xuất nhanh (ưu tiên GPU)", variable=self.fast).grid(
             row=3, column=0, columnspan=2, sticky="w", pady=4)
+        ttk.Checkbutton(export, text="Lặp sóng mẫu từ đầu mỗi vòng video (nhanh hơn)",
+                        variable=self.loop_wave).grid(row=6, column=0, columnspan=4, sticky="w")
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
@@ -791,7 +794,7 @@ class MontageApp(ttk.Frame):
         try:
             name = clean_name(self.preset_name.get())
             options = self.options()
-            options.update(fps=int(self.fps.get()), fast=self.fast.get(), save_wave=self.save_wave.get())
+            options.update(fps=int(self.fps.get()), fast=self.fast.get(), loop_wave=self.loop_wave.get(), save_wave=self.save_wave.get())
             replace = preset_file(self.preset_folder, name).exists()
         except (OSError, ValueError) as error:
             messagebox.showerror("Lưu mẫu", str(error), parent=parent)
@@ -824,7 +827,7 @@ class MontageApp(ttk.Frame):
         except (OSError, ValueError, TypeError) as error:
             messagebox.showerror("Mở mẫu", str(error), parent=parent)
             return
-        for key in ("resolution", "fps", "fast", "transition", "save_wave", "wave", "wave_color", "tint_custom",
+        for key in ("resolution", "fps", "fast", "loop_wave", "transition", "save_wave", "wave", "wave_color", "tint_custom",
                     "text_color", "style", "move_minutes", "title_size", "channel_label",
                     "channel_color", "channel_size", "logo_position", "logo_size", "original_audio",
                     "trim_start", "trim_end", "ping_pong", *WAVE_KEY_DEFAULTS):
@@ -1380,7 +1383,7 @@ class MontageApp(ttk.Frame):
         if save_wave and (params["custom_wave"] or WAVES[params["wave"]] or params["wave"] in ORIGINAL_WAVES) and output.with_name(output.stem + "-song-nhac.mov").exists():
             if not messagebox.askyesno("Ghi đè", "Ghi đè lớp sóng nhạc đã có?", parent=parent):
                 return
-        params.update(output=output, save_wave=save_wave, fast=self.fast.get(), fps=int(self.fps.get()))
+        params.update(output=output, save_wave=save_wave, fast=self.fast.get(), loop_wave=self.loop_wave.get(), fps=int(self.fps.get()))
         return params
 
     def export(self):

@@ -13,7 +13,7 @@ WAVE_KEY_DEFAULTS = {
     "wave_key": False, "wave_key_color": "#000000", "wave_key_similarity": .10, "wave_key_blend": .05,
     "wave_sharpen": True,
 }
-OPTIONAL_LAYOUT = {"transition": NO_TRANSITION, "original_audio": False, "trim_start": 1, "trim_end": 0,
+OPTIONAL_LAYOUT = {"loop_wave": False, "transition": NO_TRANSITION, "original_audio": False, "trim_start": 1, "trim_end": 0,
                    "ping_pong": False, **WAVE_KEY_DEFAULTS}
 LAYOUT_KEYS = (
     "resolution", "portrait", "fps", "fast", "save_wave",
