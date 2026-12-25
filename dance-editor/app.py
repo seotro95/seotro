@@ -633,7 +633,7 @@ class MontageApp(ttk.Frame):
         self.import_button.grid(row=4, column=0, columnspan=2, sticky="w", pady=3)
         ttk.Label(wave_panel, textvariable=self.wave_note, wraplength=285).grid(
             row=5, column=0, columnspan=2, sticky="w")
-        ttk.Checkbutton(wave_panel, text="Lưu lớp sóng để dựng lại (.mov)", variable=self.save_wave).grid(
+        ttk.Checkbutton(wave_panel, text="Lưu thêm MOV (tắt để chỉ xuất MP4 nhanh hơn)", variable=self.save_wave).grid(
             row=6, column=0, columnspan=2, sticky="w")
 
         text_panel = ttk.LabelFrame(settings, text="Văn bản / tên kênh", padding=8)
@@ -674,11 +674,11 @@ class MontageApp(ttk.Frame):
         self.combo(export, "Độ phân giải", self.resolution, RESOLUTIONS, 0)
         self.combo(export, "Khung hình", self.aspect, ("16:9", "9:16"), 1)
         self.combo(export, "Khung hình/giây", self.fps, ("24", "15"), 2)
-        ttk.Checkbutton(export, text="Xuất nhanh (ưu tiên GPU)", variable=self.fast).grid(
+        ttk.Checkbutton(export, text="Xuất nhanh · Lớp 16", variable=self.fast).grid(
             row=3, column=0, columnspan=2, sticky="w", pady=4)
-        ttk.Checkbutton(export, text="Lặp sóng mẫu từ đầu mỗi vòng video (nhanh hơn)",
+        ttk.Checkbutton(export, text="Lặp sóng từ đầu mỗi vòng hình khi chữ đứng yên",
                         variable=self.loop_wave).grid(row=6, column=0, columnspan=4, sticky="w")
-        ttk.Checkbutton(export, text="Tăng tốc chữ đổi chỗ · lặp hình và sóng (có thể cắt cảnh)",
+        ttk.Checkbutton(export, text="Tăng tốc chữ đổi chỗ · lặp cả sóng riêng (có thể cắt cảnh)",
                         variable=self.title_loop).grid(row=7, column=0, columnspan=4, sticky="w")
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
@@ -939,7 +939,7 @@ class MontageApp(ttk.Frame):
     def describe_wave(self, *_):
         custom = self.custom_wave.get()
         if custom:
-            note = f"{Path(custom).name} · phát lặp"
+            note = f"Đang dùng sóng riêng · {Path(custom).name} (ưu tiên hơn mẫu)"
         elif self.wave.get() in ORIGINAL_WAVES:
             note = "Sóng gốc đã tách nền · phát lặp"
         else:

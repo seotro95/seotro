@@ -25,13 +25,21 @@ Khi xuất MP4 hoặc chạy hàng đợi, bạn vẫn có thể thay video, nh�
 5. Nhập chữ chính và tùy chọn tên kênh cố định ở góc trên phải. Chữ chính bắt đầu giữa màn hình, phía trên sóng. Mỗi 1 phút, chữ chuyển lên góc trên trái hoặc quay về vị trí gần sóng. Đổi **Đổi vị trí mỗi (phút)** hoặc nhập 0 để cố định chữ ở vị trí gần sóng. **Màu tên bài / chữ chính** và **Màu tên kênh góc phải** chỉnh độc lập. Có thể chọn kiểu chữ và phông `.ttf` hay `.otf`.
 6. Chọn 16:9 hoặc 9:16, độ phân giải 720p, 1080p, 2K hoặc 4K, rồi bấm **Tự động edit và xuất MP4**. **Xuất nhanh** thử NVENC, Quick Sync hoặc AMF khi tìm thấy bộ mã hóa dùng được. Máy không dùng được GPU dùng x264 ultrafast cho bản xuất nhanh dưới 4 vòng hoặc khi dựng toàn bộ, và veryfast cho bản lặp dài để giảm dung lượng. Để giảm thời gian và dung lượng tạm, có thể chọn 720p, 15 fps và tắt lưu lớp sóng riêng. 15 fps làm chuyển động kém mượt hơn 24 fps. Thời gian xuất còn phụ thuộc phần cứng và nguồn, đặc biệt ở 2K và 4K. Khi cần, chế độ nhanh ghép trực tiếp tối đa bốn clip có đủ hình cho bản xuất để bỏ bước mã hóa trung gian. Khi chỉ có một video và vòng lặp khớp độ dài clip sau cắt, ứng dụng dựng thẳng từ nguồn có thời lượng chính xác để tránh mã hóa hai lần. Nếu GPU gặp lỗi khi dựng vòng, ứng dụng thử lại vòng đó bằng CPU. Phần trăm hiện theo thời lượng MP4 đã mã hóa; tool báo 100% sau khi kiểm tra và lưu tệp thành công.
 
+### Xuất nhanh · Lớp 16
+
+Với 2 clip dài 10 giây, cắt đầu 1 giây, để **Cả danh sách**, **Cắt thẳng**, tắt lặp xuôi ngược và tiếng gốc. Chọn **Xuất nhanh · Lớp 16** và **Tăng tốc chữ đổi chỗ**. Giữ nguyên 2K, 24 fps và chữ đổi mỗi phút. Nếu ô mẫu là Tắt nhưng có tên sóng riêng, tool vẫn ghép sóng riêng. Chọn lại Tắt trong danh sách mẫu để gỡ tệp sóng. Bỏ chọn **Lưu thêm MOV** nếu chỉ cần MP4, sóng trong MP4 vẫn giữ nguyên.
+
+Với cấu hình trên và danh sách nhạc dài hơn 4 phút 1 giây, ứng dụng mã hóa hai vòng 18 giây cho hai vị trí chữ và sáu đoạn chuyển động dài một giây. Sau đó ứng dụng nối các đoạn theo đúng thời gian của nhạc. Sóng riêng bắt đầu lại sau mỗi vòng 18 giây, kể cả khi lưu thêm MOV. Bỏ chọn tăng tốc chữ đổi chỗ để sóng riêng chạy liên tục. Nếu thời lượng clip không tròn giây hoặc bố cục khác, ứng dụng có thể dùng vòng dài hơn hoặc dựng toàn bộ.
+
+Nhạc M4A stereo AAC-LC cùng cấu hình được ghép trực tiếp nếu đủ điều kiện. Khi không tương thích, ứng dụng chuyển sang giải mã và mã hóa AAC. Tốc độ còn phụ thuộc dung lượng ghi ra, nhất là khi lưu thêm MOV trên ổ đĩa chậm.
+
 **Xuất nhanh cho video lặp** dựng một vòng hình rồi sao chép các khung đã mã hóa tới hết nhạc. Giữ nguyên độ phân giải, tốc độ khung hình và thứ tự clip. Có thể lưu cả sóng mẫu trong tệp MOV riêng. Bỏ chọn lưu MOV nếu chỉ cần MP4 để giảm dung lượng và thời gian ghi đĩa.
 
 - Mặc định **Lặp sóng mẫu từ đầu mỗi vòng video** đồng bộ lại sóng đi kèm khi hình lặp. Tắt nếu cần sóng chạy liên tục. Khi đó ứng dụng tìm chu kỳ chung của hình và sóng. Mẫu bố cục cũ giữ cách chạy liên tục.
 - Nhạc phải dài ít nhất hai vòng, mỗi vòng tối đa 10 phút. Tắt âm thanh video gốc. Để chữ đứng yên, đặt số phút đổi vị trí là 0.
-- **Tăng tốc chữ đổi chỗ** bật mặc định, kể cả khi mở mẫu cũ chưa có tùy chọn này. Khi dùng Cắt thẳng, tắt tiếng video gốc, chọn cả danh sách, tắt lặp xuôi ngược và dùng sóng đi kèm hoặc tắt sóng, tool ưu tiên tìm chu kỳ chung của chữ, hình và sóng. Nếu không có chu kỳ chung đủ ngắn, tool có thể bắt đầu lại hình và sóng giữa một cảnh sau khi đã phát hết danh sách video ít nhất một lần. Bỏ chọn nếu cần giữ mạch hình và sóng liên tục. Nhạc không bị lặp theo hình.
+- **Tăng tốc chữ đổi chỗ** bật mặc định, kể cả khi mở mẫu cũ chưa có tùy chọn này. Khi dùng Cắt thẳng, tắt tiếng video gốc, chọn cả danh sách, tắt lặp xuôi ngược và dùng tệp sóng hoặc tắt sóng, tool ưu tiên tìm chu kỳ chung của chữ, hình và sóng. Nếu không có chu kỳ chung đủ ngắn, tool có thể bắt đầu lại hình và sóng giữa một cảnh sau khi đã phát hết danh sách video ít nhất một lần. Bỏ chọn nếu cần giữ mạch hình và sóng liên tục. Nhạc không bị lặp theo hình.
 - Ví dụ với chữ đổi mỗi phút và danh sách clip dưới hai phút, tool có thể dựng 121 giây đầu rồi lặp từ giây 1 để giữ chuyển động chữ ở mốc 2 phút. Cách này cần nhạc dài ít nhất 241 giây. Khi có chu kỳ chung phù hợp, thời lượng vòng có thể khác.
-- Sóng tự nhập, sóng phân tích âm thanh, lặp riêng một clip hoặc trộn tiếng gốc có thể cần dựng toàn bộ. Sau khi xuất, xem **Thời gian xuất** để đo tốc độ. **Video dài** là độ dài thành phẩm.
+- Sóng phân tích âm thanh, lặp riêng một clip hoặc trộn tiếng gốc có thể cần dựng toàn bộ. Sau khi xuất, xem **Thời gian xuất** để đo tốc độ. **Video dài** là độ dài thành phẩm.
 
 ## Mẫu sóng, logo và xem thử
 
