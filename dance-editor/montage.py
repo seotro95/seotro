@@ -11,7 +11,7 @@ import sys
 import subprocess
 import tempfile
 
-from dance_edit import FFMPEG, FPS, HIDDEN_PROCESS, media_process, probe, process_result
+from dance_edit import FFMPEG, FPS, HIDDEN_PROCESS, media_process, probe, process_result, run
 from wave_styles import (ORIGINAL_WAVES, STYLE_DATA, crop_wave_filter, live_wave,
                          tint_wave, write_texture)
 
@@ -184,7 +184,7 @@ def reverse_segments(root, segments, width, height, fps, threads, original_audio
 
 def prepare_videos(videos, root, width, height, length, fps, threads, progress, fast,
                    cancel=None, transition=None, original_audio=False, trim_start=1, trim_end=0,
-                   repeat_video=None, ping_pong=False):
+                   repeat_video=None, ping_pong=False, direct_cycle=None):
     normalize = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=decrease:"
                  f"force_divisible_by=2,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p")
     inputs = []
@@ -234,6 +234,16 @@ def prepare_videos(videos, root, width, height, length, fps, threads, progress, 
             extra -= additional
 
     seek = ["-ss", str(trim_start)] if trim_start else []
+    # A single, frame-aligned cycle can go straight from the decoder to the
+    # final filters. Keep the same input slot for fallback to the concat list.
+    if (direct_cycle and len(inputs) == 1 and not ping_pong and inputs[0][3]
+            and source_frames < budget and direct_cycle(source_frames / fps) == source_frames / fps):
+        progress("Dựng trực tiếp từ video gốc, bỏ tệp hình trung gian…")
+        video, index, frames, _ = inputs[0]
+        args = [*seek, "-threads", str(threads), "-i", str(video)]
+        chain = f"[0:{index}]{normalize},trim=end_frame={frames},setpts=PTS-STARTPTS[direct_cycle]"
+        return args, [chain], "[direct_cycle]", 1, frames / fps
+
     # Read a small, sufficiently long group directly to avoid temporary encodes.
     if (not ping_pong and not original_audio and not any(overlaps) and fast and len(planned) <= 4
             and all(precise for _, _, _, precise in planned)):
@@ -479,31 +489,54 @@ def save_keyed_wave(source, destination, color=None, similarity=.10, blend=.05, 
         stream(probe(sample), sample, "video")
         sample.replace(destination)
 
+def has_loop_key(path, cancel=None):
+    # The concat demuxer seeks to a keyframe. An earlier keyframe could
+    # replay part of the intro on every repetition.
+    data = run(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                "-read_intervals", "%+1.5", "-show_packets",
+                "-show_entries", "packet=pts_time,flags", "-of", "json", str(path)],
+               cancel=cancel)
+    return any(pkt.get("pts_time") == "1.000000" and "K" in pkt.get("flags", "")
+               for pkt in json.loads(data).get("packets", []))
+
+
 def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, resolution,
-                            threads, audio_format, progress, cancel, sidecar=None, portrait=False):
+                            threads, audio_format, progress, cancel, sidecar=None, portrait=False, moving=False):
     progress("Đang dựng một vòng hình để dùng lại…")
-    frame_count = round(cycle * fps)
+    # The first second starts at rest. Later pairs of title moves must include
+    # the animated return at t=2*period. Only repeat [1, cycle+1).
+    prefix = int(moving)
+    frame_count = round((cycle + prefix) * fps)
+    key = ["-force_key_frames", "1"] if moving else []
     cycle_graph = [*graph[:-1], f"{graph[-1]};{picture}settb=1/{fps},setpts=N[cycle]"]
     # Keep the alpha layer lossless. Both outputs must end on the same frame.
     wave_args = (["-map", sidecar[1], "-frames:v", str(frame_count), "-r", str(fps),
-                  "-c:v", "qtrle", "-pix_fmt", "argb", "cycle-wave.mov"] if sidecar else [])
+                  "-c:v", "qtrle", *key, "-pix_fmt", "argb", "cycle-wave.mov"] if sidecar else [])
     size = RESOLUTIONS[resolution]
     encoder = encoder_options(True, *(size[::-1] if portrait else size), fps, lambda _: None, cancel)
-    progress("Dựng vòng hình · " + (encoder[1] if encoder[1] != "libx264" else "CPU x264 veryfast"))
-    if encoder[1] == "libx264":
-        encoder = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21"]
-    try:
-        encode_progress(inputs + cycle_graph + [
-            "-map", "[cycle]", "-an", "-frames:v", str(frame_count), "-r", str(fps),
-            *encoder, "-bf", "0", "-threads", str(threads), "-pix_fmt", "yuv420p", "cycle.mp4",
-            *wave_args,
-        ], root, cycle, resolution, lambda msg: progress("Vòng hình · " + msg), cancel)
-    except ValueError:
-        progress("Không dựng được vòng hình. Đang chuyển sang xuất đầy đủ…")
-        return False
+    cpu = (["-c:v", "libx264", "-preset", "veryfast", "-crf", "22"] if length >= cycle * 4
+           else ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "24"])
+    # A driver can pass the short encoder probe but fail on a real filter graph.
+    # Retry only the short cycle, not the entire playlist.
+    for flags in ([cpu] if encoder[1] == "libx264" else [encoder, cpu]):
+        progress("Dựng vòng hình · " + (flags[1] if flags[1] != "libx264" else "CPU x264 " + flags[3]))
+        try:
+            encode_progress(inputs + cycle_graph + [
+                "-map", "[cycle]", "-an", "-frames:v", str(frame_count), "-r", str(fps),
+                *flags, *key, "-bf", "0", "-threads", str(threads), "-pix_fmt", "yuv420p", "cycle.mp4",
+                *wave_args,
+            ], root, cycle, resolution, lambda msg: progress("Vòng hình · " + msg), cancel)
+            if moving and not has_loop_key(root / "cycle.mp4", cancel):
+                raise ValueError("Thiếu khung khóa tại điểm lặp.")
+            break
+        except ValueError:
+            if flags is cpu:
+                progress("Không dựng được vòng hình. Đang chuyển sang xuất đầy đủ…")
+                return False
+            progress("GPU không hoàn tất vòng hình. Thử lại vòng này bằng CPU…")
     if sidecar:
         wave = stream(probe(root / "cycle-wave.mov", cancel=cancel), root / "cycle-wave.mov", "video")
-        if wave.get("nb_frames") != str(frame_count):
+        if wave.get("nb_frames") != str(frame_count) or (moving and not has_loop_key(root / "cycle-wave.mov", cancel)):
             return False
     video = stream(probe(root / "cycle.mp4", cancel=cancel), root / "cycle.mp4", "video")
     try:
@@ -513,11 +546,20 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
     except (KeyError, TypeError, ValueError):
         return False
     progress(f"Dùng lại {cycle:g} giây hình · ghép đến hết nhạc…")
-    wave_input = ["-stream_loop", "-1", "-i", "cycle-wave.mov"] if sidecar else []
+    def repeat_input(name):
+        if not moving:
+            return ["-stream_loop", "-1", "-i", name]
+        listing = name + ".txt"
+        count = max(0, math.ceil((length - prefix) / cycle) - 1)
+        (root / listing).write_text(f"file '{name}'\n" +
+                                    f"file '{name}'\ninpoint 1\n" * count, encoding="ascii")
+        return ["-f", "concat", "-safe", "1", "-i", listing]
+
+    wave_input = repeat_input("cycle-wave.mov") if sidecar else []
     wave_copy = (["-map", "2:v:0", "-c:v", "copy", "-t", f"{length:.9f}", "waves.mov"]
                  if sidecar else [])
     encode_progress([
-        "-stream_loop", "-1", "-i", "cycle.mp4",
+        *repeat_input("cycle.mp4"),
         "-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm", *wave_input,
         "-map", "0:v:0", "-map", "1:a:0", "-t", f"{length:.9f}",
         "-c:v", "copy", *audio_format,
@@ -552,7 +594,7 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                    cancel=None, transition=NO_TRANSITION, original_audio=False,
                    wave_key=False, wave_key_color="#000000", wave_key_similarity=.10,
                    wave_key_blend=.05, wave_sharpen=True, preview_raw=False,
-                   trim_start=1, trim_end=0, repeat_video=None, ping_pong=False, loop_wave=False):
+                   trim_start=1, trim_end=0, repeat_video=None, ping_pong=False, loop_wave=False, title_loop=False):
     if cancel is not None:
         cancel.check()
     if transition not in TRANSITIONS:
@@ -641,9 +683,42 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         if length is not None and length < 1 / fps:
             raise ValueError("Tổng thời lượng nhạc quá ngắn để xuất video.")
         effect = TRANSITIONS[transition] or ("fade" if ping_pong else None)
-        inputs, filters, sequence, next_input, sequence_length = prepare_videos(
-            videos, root, width, height, length, fps, threads, progress, fast, cancel,
-            effect, original_audio, trim_start, trim_end, repeat_video, ping_pong)
+        moving = bool(text.strip() and move_minutes and length and length > move_minutes * 60)
+
+        def cycle_for(seconds):
+            if (not fast or preview_seconds or original_audio or repeat_video
+                    or (wave_export and not original)):
+                return None
+            if moving:
+                if (wave_visible and not original) or ping_pong or effect:
+                    return None
+                pair = move_minutes * 120
+                if pair < 2 or not math.isclose(pair, round(pair), abs_tol=1e-8):
+                    return None
+                # Prefer a seamless common period. The optional bounded mode
+                # restarts the montage only after every source has been shown.
+                frames = math.lcm(round(seconds * fps), round(pair) * fps)
+                if original and not loop_wave:
+                    frames = math.lcm(frames, 9 * fps)
+                duration = frames / fps
+                if duration <= min(600, length / 3):
+                    return duration
+                if title_loop:
+                    duration = math.ceil(seconds / pair) * round(pair)
+                    if duration <= min(600, (length - 1) / 2):
+                        return duration
+                return None
+            match_wave = (wave_visible or wave_export) and not (loop_wave and original)
+            return repeated_picture_duration(seconds, length, fps, match_wave,
+                                             wave_info if original else None)
+
+        def prepare(direct=None):
+            return prepare_videos(videos, root, width, height, length, fps, threads, progress,
+                                  fast, cancel, effect, original_audio, trim_start, trim_end,
+                                  repeat_video, ping_pong, direct_cycle=direct)
+
+        inputs, filters, sequence, next_input, sequence_length = prepare(None if moving else cycle_for)
+        source_args = len(inputs)
         if not tracks and original_audio:
             length = min(length, sequence_length) if length is not None else sequence_length
         audio = "0:a:0" if original_audio else f"{next_input}:a:0"
@@ -743,14 +818,11 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         metadata = ["-loglevel", "repeat+info", "-nostats"] if preview_seconds and titles else []
         result = root / "result.mp4"
         log = b""
-        cycle = None
-        if (fast and not preview_seconds and not (original_audio or repeat_video) and (not wave_export or original)
-                and not (text.strip() and move_minutes and length > move_minutes * 60)):
-            match_wave = (wave_visible or wave_export) and not (loop_wave and original)
-            cycle = repeated_picture_duration(sequence_length, length, fps, match_wave,
-                                              wave_info if original else None)
-            if cycle and loop_wave and original:
-                progress("Sóng mẫu sẽ bắt đầu lại theo mỗi vòng hình.")
+        cycle = cycle_for(sequence_length)
+        if cycle and moving:
+            progress(f"Dựng {cycle:g} giây hình, sóng và chữ đổi vị trí rồi ghép lặp…")
+        elif cycle and loop_wave and original:
+            progress("Sóng mẫu sẽ bắt đầu lại theo mỗi vòng hình.")
         if preview_raw:
             if audio.startswith("["):
                 filters.append(f"{audio}atrim=duration={length:.9f},anullsink")
@@ -762,7 +834,14 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
                                    "-f", "rawvideo", result.name],
                                   root, length, resolution, progress, cancel)
         elif not (cycle and export_repeated_picture(inputs, graph, picture, cycle, length, fps, root,
-                                                    resolution, threads, audio_format, progress, cancel, sidecar, portrait)):
+                                                    resolution, threads, audio_format, progress, cancel, sidecar, portrait, moving)):
+            if sequence == "[direct_cycle]":
+                # The source reported the wrong frame count or the first encoder
+                # failed. Rebuild the input as an actual loop before full export.
+                progress("Vòng hình không đủ khung hoặc bộ mã hóa lỗi. Đang ghép lại…")
+                replacement, _, _, _, _ = prepare()
+                inputs[:source_args] = replacement
+                graph[-1] = ";".join(filters[1:]).replace("[direct_cycle]", "[0:v]")
             encoder = (["-c:v", "libx264", "-preset", "ultrafast", "-crf", "26"] if preview_seconds else
                        encoder_options(fast, width, height, fps, progress, cancel))
             try:

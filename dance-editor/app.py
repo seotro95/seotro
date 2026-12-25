@@ -1,4 +1,5 @@
 """Giao diện ghép video theo danh sách nhạc."""
+import time
 import json
 import math
 import os
@@ -569,6 +570,7 @@ class MontageApp(ttk.Frame):
         self.title_value = tk.StringVar()
         self.fast = tk.BooleanVar(value=True)
         self.loop_wave = tk.BooleanVar(value=True)
+        self.title_loop = tk.BooleanVar(value=True)
         self.fps = tk.StringVar(value="24")
         self.style = tk.StringVar(value="Đậm")
         self.font = tk.StringVar()
@@ -676,6 +678,8 @@ class MontageApp(ttk.Frame):
             row=3, column=0, columnspan=2, sticky="w", pady=4)
         ttk.Checkbutton(export, text="Lặp sóng mẫu từ đầu mỗi vòng video (nhanh hơn)",
                         variable=self.loop_wave).grid(row=6, column=0, columnspan=4, sticky="w")
+        ttk.Checkbutton(export, text="Tăng tốc chữ đổi chỗ · lặp hình và sóng (có thể cắt cảnh)",
+                        variable=self.title_loop).grid(row=7, column=0, columnspan=4, sticky="w")
         self.button = ttk.Button(export, text="Tự động edit và xuất MP4", command=self.export)
         self.button.grid(row=0, column=2, rowspan=2, padx=10)
         ttk.Button(export, text="Xem MP4", command=self.preview).grid(row=0, column=3)
@@ -794,7 +798,7 @@ class MontageApp(ttk.Frame):
         try:
             name = clean_name(self.preset_name.get())
             options = self.options()
-            options.update(fps=int(self.fps.get()), fast=self.fast.get(), loop_wave=self.loop_wave.get(), save_wave=self.save_wave.get())
+            options.update(fps=int(self.fps.get()), fast=self.fast.get(), loop_wave=self.loop_wave.get(), title_loop=self.title_loop.get(), save_wave=self.save_wave.get())
             replace = preset_file(self.preset_folder, name).exists()
         except (OSError, ValueError) as error:
             messagebox.showerror("Lưu mẫu", str(error), parent=parent)
@@ -827,7 +831,7 @@ class MontageApp(ttk.Frame):
         except (OSError, ValueError, TypeError) as error:
             messagebox.showerror("Mở mẫu", str(error), parent=parent)
             return
-        for key in ("resolution", "fps", "fast", "loop_wave", "transition", "save_wave", "wave", "wave_color", "tint_custom",
+        for key in ("resolution", "fps", "fast", "loop_wave", "title_loop", "transition", "save_wave", "wave", "wave_color", "tint_custom",
                     "text_color", "style", "move_minutes", "title_size", "channel_label",
                     "channel_color", "channel_size", "logo_position", "logo_size", "original_audio",
                     "trim_start", "trim_end", "ping_pong", *WAVE_KEY_DEFAULTS):
@@ -1383,7 +1387,7 @@ class MontageApp(ttk.Frame):
         if save_wave and (params["custom_wave"] or WAVES[params["wave"]] or params["wave"] in ORIGINAL_WAVES) and output.with_name(output.stem + "-song-nhac.mov").exists():
             if not messagebox.askyesno("Ghi đè", "Ghi đè lớp sóng nhạc đã có?", parent=parent):
                 return
-        params.update(output=output, save_wave=save_wave, fast=self.fast.get(), loop_wave=self.loop_wave.get(), fps=int(self.fps.get()))
+        params.update(output=output, save_wave=save_wave, fast=self.fast.get(), loop_wave=self.loop_wave.get(), title_loop=self.title_loop.get(), fps=int(self.fps.get()))
         return params
 
     def export(self):
@@ -1410,9 +1414,10 @@ class MontageApp(ttk.Frame):
 
         def worker():
             try:
+                started = time.monotonic()
                 result = render_montage(**params, progress=lambda text: self.events.put(("progress", text)),
                                         cancel=cancel)
-                note = f"100% · MP4 hoàn chỉnh: {output} · {result['seconds']:.2f} giây. Bấm Xem MP4 để phát."
+                note = f"100% · MP4 hoàn chỉnh: {output} · Video dài {result['seconds']:.2f} giây · Thời gian xuất {time.monotonic()-started:.1f} giây."
                 if result["wave_file"]:
                     note += f"\nLớp sóng dùng để dựng lại: {result['wave_file']}"
                 self.events.put(("done", (output.resolve(), note)))
