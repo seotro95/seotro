@@ -1,4 +1,4 @@
-"""Regression checks for the repeated-picture edit list, without any media."""
+"""Regression checks for video loops and mixed audio playlists."""
 import math
 import unittest
 
@@ -56,3 +56,27 @@ class CacheKey(unittest.TestCase):
             (root / "title.txt").write_text("A")
             (root / "clip-0001.mp4").write_bytes(b"other")
             self.assertNotEqual(key(), original)
+
+
+class Playlist(unittest.TestCase):
+    def test_mixed_audio(self):
+        import shutil
+        import tempfile
+        import subprocess
+        from pathlib import Path
+        from montage import prepare_aac, command
+        if not all(shutil.which(x) for x in ("ffprobe", "ffmpeg")):
+            self.skipTest("FFmpeg unavailable")
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            a, b = root / "first.m4a", root / "second.wav"
+            for path, freq in [(a, 540), (b, 770)]:
+                command(["-f", "lavfi", "-i", f"sine=frequency={freq}:duration=1",
+                         "-ar", "48000", "-ac", "2", str(path)])
+            duration, changed = prepare_aac([a, b], root, lambda _: None, None)
+            self.assertEqual(changed, 1)
+            self.assertAlmostEqual(duration, 2, delta=.03)
+            def packets(path):
+                return subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path),
+                    "-map", "0:a:0", "-c:a", "copy", "-f", "data", "-"])
+            self.assertTrue(packets(root / "tracks.m4a").startswith(packets(a)))

@@ -4,6 +4,8 @@ Tự ghép video nhảy theo danh sách nhạc và xuất MP4 H.264 ở 24 hoặ
 
 ## Ghi MP4 trực tiếp
 
+Khi dùng Turbo với sóng mẫu, sóng riêng hoặc tắt sóng, danh sách khác định dạng được xử lý tối đa bốn bài cùng lúc. Ứng dụng giữ các bài AAC-LC tương thích và chuyển các bài còn lại sang AAC ở mức đặt 320 kb/s. Dòng **đổi 1/10 bài** nghĩa là chỉ một bài được mã hóa lại. Nếu không thể nối an toàn, ứng dụng dùng chế độ tương thích và mã hóa lại danh sách.
+
 Chọn **Đặt Turbo**, tắt âm thanh video gốc và bỏ lưu MOV. Với vòng hình phù hợp và các bài M4A AAC-LC cùng cấu hình, ứng dụng ghi trực tiếp dữ liệu hình và nhạc vào MP4. Xem kết quả ở dòng trạng thái **Ghi trực tiếp** và **AAC gốc**. Khi cần trộn tiếng hoặc đổi định dạng, âm thanh được mã hóa lại. Tốc độ phụ thuộc vào ổ ghi và dung lượng MP4.
 
 Nút **Xóa sóng** gỡ lớp sóng và tắt lưu MOV, giữ nguyên tệp nguồn. Dùng thanh cuộn hoặc **Đến phần xuất MP4** để di chuyển trong cửa sổ nhỏ.

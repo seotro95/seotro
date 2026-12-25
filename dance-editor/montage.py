@@ -1,5 +1,7 @@
 """Ghép video đã bỏ âm gốc, nhạc, sóng âm và chữ."""
 import argparse
+import os
+from concurrent.futures import ThreadPoolExecutor
 import fastmux
 import struct
 import hashlib
@@ -128,7 +130,16 @@ def copy_playlist(tracks, root, progress, cancel):
                     or not a.get("extradata_hash") or float(a.get("start_time", 0)) != 0
                     or any(not s["disposition"].get("attached_pic") for s in streams[1:])):
                 return None
-            fmt = a["sample_rate"], a["time_base"], a["extradata_hash"]
+            # AAC-LC AudioSpecificConfig may explicitly signal that SBR is absent.
+            # Its standard two-byte equivalent has exactly the same decoding parameters.
+            signature = a["extradata_hash"]
+            frequency = {"44100": 4, "48000": 3}.get(a["sample_rate"])
+            if frequency:
+                asc = ((2 << 11) | (frequency << 7) | (a["channels"] << 3)).to_bytes(2, "big")
+                if signature in {"SHA256:" + hashlib.sha256(asc + tail).hexdigest()
+                                 for tail in (b"", bytes.fromhex("56e500"))}:
+                    signature = asc.hex()
+            fmt = a["sample_rate"], a["time_base"], a["channels"], signature
             if config and fmt != config:
                 return None
             config = fmt
@@ -151,6 +162,46 @@ def copy_playlist(tracks, root, progress, cancel):
     except (KeyError, IndexError, TypeError, ValueError):
         pass
     return None
+
+
+def prepare_aac(tracks, root, progress, cancel):
+    """Normalize stream order, preserve compatible AAC and encode other songs concurrently."""
+    if not tracks:
+        return None, 0
+    def inspect(path):
+        info = stream(probe(path, cancel=cancel), path, "audio")
+        if (info.get("codec_name") == "aac" and info.get("profile") == "LC"
+                and info.get("channels") in (1, 2) and info.get("sample_rate") in ("44100", "48000")):
+            return info["sample_rate"], info["channels"]
+        return None
+    try:
+        with tempfile.TemporaryDirectory(dir=root) as folder, ThreadPoolExecutor(
+                max_workers=min(4, os.cpu_count() or 2)) as pool:
+            configs = list(pool.map(inspect, tracks))
+            rate = "44100" if configs.count(("44100", 2)) > configs.count(("48000", 2)) else "48000"
+            target = configs[0] if configs[0] and configs.count(configs[0]) == len(tracks) else (rate, 2)
+            changed = len(tracks) - configs.count(target)
+            progress(f"Chuẩn bị nhạc song song · giữ AAC {len(tracks)-changed}/{len(tracks)} bài")
+            def convert(i):
+                if cancel:
+                    cancel.check()
+                out = Path(folder) / f"{i}.m4a"
+                options = (["-c:a", "copy"] if configs[i] == target else
+                           ["-ac", "2", "-ar", rate, "-c:a", "aac", "-b:a", "320k"])
+                command(["-threads", "1", "-i", str(tracks[i]), "-map", "0:a:0",
+                         "-map_metadata", "-1", *options, str(out)], cancel=cancel)
+                return out
+            files = []
+            for file in pool.map(convert, range(len(tracks))):
+                files.append(file)
+                progress(f"Đã chuẩn bị {len(files)}/{len(tracks)} bài")
+            duration = copy_playlist(files, root, lambda _: None, cancel)
+            if duration:
+                return duration, changed
+    except (ValueError, KeyError, TypeError):
+        pass
+    progress("Cấu hình nhạc khác nhau · dùng chế độ tương thích")
+    return None, 0
 
 
 def join_music(tracks, target, progress, limit=None, cancel=None):
@@ -690,7 +741,7 @@ def export_repeated_picture(inputs, graph, picture, cycle, length, fps, root, re
         try:
             fastmux.assemble(root, fps, length, spans, progress, cancel)
             verify_mp4(root / "result.mp4", threads, cancel)
-            progress("Đã ghi trực tiếp · giữ AAC")
+            progress("Đã ghi trực tiếp · MP4")
             return True
         except (ValueError, KeyError, IndexError, struct.error, OverflowError, MemoryError):
             progress("Chuyển sang ghép bằng FFmpeg để tương thích định dạng.")
@@ -846,6 +897,10 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
         direct = (copy_playlist(tracks, root, progress, cancel)
                   if not preview_seconds and not original_audio
                   and (custom_wave or not wave_enabled) else None)
+        changed = 0
+        if (not direct and fast and not original_audio and not preview_seconds
+                and (custom_wave or not wave_enabled)):
+            direct, changed = prepare_aac(tracks, root, progress, cancel)
         music_input = (["-i", "tracks.m4a"] if direct else
                        ["-f", "s16le", "-ar", str(RATE), "-ac", "2", "-i", "music.pcm"])
         length = direct or (join_music(tracks, music, progress, preview_seconds, cancel) if tracks else preview_seconds)
@@ -1063,6 +1118,8 @@ def render_montage(videos, tracks, output, *, resolution="1080p", portrait=False
               f"Ghi MP4/kiểm tra {end-mux_start:.1f}s · {stamps.get('encoder', 'Xuất đầy đủ')}"
               if "mux" in stamps else "Dựng toàn bộ video · " + stamps.get("encoder", "Chế độ thường"))
     mode = "AAC gốc · không mã hóa lại" if direct else "AAC 320 kb/s · mã hóa lại"
+    if changed:
+        mode = f"AAC 320 kb/s · đổi {changed}/{len(tracks)} bài"
     if stamps.get("native"):
         mode += " · Ghi trực tiếp"
     return {"timing": report + " · " + mode, "seconds": length, "width": width, "height": height, "wave_bounds": wave_bounds,
