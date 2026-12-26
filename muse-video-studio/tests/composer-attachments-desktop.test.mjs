@@ -236,6 +236,7 @@ test('six image-to-video slots create and recover in parallel, with distinct and
       assert.equal(await scene.getByLabel(`Kịch bản cảnh ${index+2}`,{exact:true}).inputValue(),`Quota scene ${index+2}.`);
     }
     assert.equal(fixture.state.submitted.length,25);
+    for(const scene of scenes)await scene.locator('strong.red').filter({hasText:'Hết lượt video (7 ngày)'}).waitFor();
     Object.assign(fixture.state,{behavior:'video',backgroundGeneration:true,hold:true});
     await login.reload();
     await studio.getByLabel('Ô đang chỉnh',{exact:true}).selectOption('1');
@@ -251,6 +252,7 @@ test('six image-to-video slots create and recover in parallel, with distinct and
     assert.ok(fixture.state.submitted.slice(25).every(request=>request.attachmentTag===31&&request.attached===1));
     fixture.releaseAll();
     for(const scene of scenes)await scene.locator('.video-preview video').waitFor();
+    await studio.locator('.scene-card strong.red').filter({hasText:'Hết lượt video'}).first().waitFor({state:'detached'});
   }finally{
     fixture.releaseAll();
     await desktop?.close();

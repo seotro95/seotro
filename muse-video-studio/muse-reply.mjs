@@ -6,6 +6,13 @@ export function videoWeeklyLimit(text) {
   return /\b(?:your|the) video(?: generation)? (?:limit|quota) for the (?:last|past) 7 days (?:has been reached|was reached|is exhausted)\b|\b(?:your|the) weekly video(?: generation)? (?:limit|quota) (?:has been reached|was reached|is exhausted)\b|\b(?:you(?:'ve|’ve| have) reached|you(?:'ve|’ve| have) exhausted) (?:your|the) weekly video(?: generation)? (?:limit|quota)\b|đã (?:chạm|đạt|hết) (?:hạn mức|giới hạn) tạo video (?:trong )?7 ngày/i.test(String(text||''));
 }
 
+export function videoLimitCode(text) {
+  const value=String(text||'').replace(/\s+/g,' ');
+  if(videoWeeklyLimit(value)||/đã hết lượt tạo video (?:trong )?(?:tuần này|7 ngày)|you(?:'ve|’ve| have) (?:hit|reached) your (?:7-day|weekly) video (?:generation )?limit/i.test(value))return VIDEO_WEEKLY_LIMIT;
+  if(/\byou(?:'ve|’ve| have) (?:hit|reached|exhausted|used up) (?:all )?your (?:daily |monthly )?video (?:generation |creation )?(?:quota|limit|credits)\b(?! (?:for )?(?:concurrent|parallel|at a time))|\byour (?:daily |monthly )?video (?:generation |creation )?(?:quota|limit) (?:has been reached|is exhausted)|\byou (?:have no|have 0) video generations? (?:remaining|left)|(?:đã hết|không còn) (?:số )?lượt tạo video|đã (?:đạt|chạm) (?:giới hạn|hạn mức) tạo video(?! đồng thời)/i.test(value))return 'MUSE_VIDEO_LIMIT';
+  return null;
+}
+
 export function actualVideoDetails(text) {
   const completion=String(text||'').split(/\n\s*\n/).filter(videoReady).at(-1);
   if(!completion)return {};

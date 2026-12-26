@@ -7,7 +7,7 @@ import { mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { readMuseBalance } from './muse-balance.mjs';
-import {actualVideoDetails,replyProblem,replyPreview,videoReady,videoWeeklyLimit,VIDEO_WEEKLY_LIMIT} from './muse-reply.mjs';
+import {actualVideoDetails,replyProblem,replyPreview,videoReady,videoLimitCode} from './muse-reply.mjs';
 import{mediaQueue,MediaQueue}from'./media-queue.mjs';
 import{readPageAttachment}from'./muse-attachment.mjs';
 import{ChatBatches}from'./chat-batches.mjs';
@@ -98,6 +98,7 @@ function verifyVideoResult(result,media){
   return result;
 }
 const pendingMediaFile=error=>/MEDIA_HTTP_404|MEDIA_EMPTY/.test(error.message);
+const retryableVideo=error=>pendingMediaFile(error)||/MUSE_VIDEO_PREVIEW: NO_VIDEO_SOURCE|MEDIA_HTTP_(?:408|500|502|503|504)\b|MEDIA_FETCH_FAILED/.test(error.message);
 const mediaRetryDelay=count=>Math.min(4000,250*2**Math.min(count,4));
 const pause = (ms, signal) => new Promise((resolve, reject) => {
   if (signal?.aborted) return reject(signal.reason);
@@ -746,7 +747,7 @@ export class MuseBrowser {
     } catch (error) {
       progress.previousPhase=progress.phase;
       progress.phase = signal.aborted ? /TIMEOUT/.test(signal.reason?.message||'')?'timeout':'cancelled' : 'error';
-      const wrapped=Object.assign(new Error(error.message),{status:error.status,notSubmitted:!sending,safeSerialRetry:error.safeSerialRetry===true,parallelFailure:parallelAttempt&&!signal.aborted&&((!sending&&!/MUSE_LOGIN_|MUSE_SESSION_|MUSE_WORKSPACE_ORIGIN|MUSE_DRAFT_|MUSE_ATTACHMENT_|MUSE_UPLOAD_|MUSE_VIDEO_WEEKLY_LIMIT/.test(error.message))||/MUSE_SHARED_CONVERSATION|MUSE_PARALLEL_LIMIT|MUSE_SUBMIT_NOT_ACKNOWLEDGED|MUSE_TIMEOUT/.test(error.message))});
+      const wrapped=Object.assign(new Error(error.message),{status:error.status,notSubmitted:!sending,safeSerialRetry:error.safeSerialRetry===true,parallelFailure:parallelAttempt&&!signal.aborted&&((!sending&&!/MUSE_LOGIN_|MUSE_SESSION_|MUSE_WORKSPACE_ORIGIN|MUSE_DRAFT_|MUSE_ATTACHMENT_|MUSE_UPLOAD_|MUSE_VIDEO_(?:WEEKLY_)?LIMIT/.test(error.message))||/MUSE_SHARED_CONVERSATION|MUSE_PARALLEL_LIMIT|MUSE_SUBMIT_NOT_ACKNOWLEDGED|MUSE_TIMEOUT/.test(error.message))});
       throw signal.aborted?signal.reason:wrapped;
     } finally {
       progress.active = false;
@@ -887,18 +888,23 @@ export class MuseBrowser {
           !state.media.length&&(rows.length===1||!Object.keys(state.rowTexts).length)&&state.composerReplyText;
         const observation={checkedAt:new Date().toISOString(),messageAcknowledged:acknowledged,assistantReplies:state.replyCount,visibleVideos:output==='video'?unique:0,visibleImages:output==='image'?unique:0,matchedCount:Object.keys(state.matches).length,unmatchedCount:state.unclaimed,captionLinked:state.captionLinked,mediaActions:state.media.map(item=>({kind:item.kind,action:item.previewId?'video-preview':item.nativeButton?'download-button':item.nativeDownload?'native-link':'direct-file',protocol:(()=>{try{return new URL(item.src,page.url()).protocol}catch{return 'invalid'}})(),sceneId:Number(sceneByToken.get(item.owner))||null})),clipLabels,unsupportedMedia:state.unsupported.map(item=>({scheme:item.scheme,locationClass:item.locationClass,element:item.element,sceneId:Number(sceneByToken.get(item.owner))||null})),replyLayout:state.replyLayout,streaming:state.streaming,replyScope:'batch',reply:replyPreview(state.text),batchSize:rows.length,messagesSent:1,waitLimitSeconds:250};
         for(const row of rows){
-          if(row.done)continue;
+          if(row.done||downloads.has(row))continue;
           row.onObservation?.({...observation,matchedMedia:Boolean(state.matches[row.fileToken])});
           if(row.signal.aborted)row.onStage('cancelled-provider');else if(state.text&&!state.matches[row.fileToken])row.onStage('reply-received');
           const candidates=[state.matches[row.fileToken],...state.media.filter(item=>item.owner===row.fileToken)].filter(Boolean).filter((item,index,all)=>all.findIndex(value=>value.key===item.key)===index);candidatesFor.set(row,candidates);
-          let media=candidates.find(item=>!failedSources.get(row)?.has(item.key));
+          const available=candidates.filter(item=>!failedSources.get(row)?.has(item.key));
+          const previous=attempts.get(row);
+          let media=available[0];
+          if(output==='video'&&previous&&media?.key===previous.key&&media.previewId){
+            media=available.find(item=>!item.previewId&&!item.uncertain)||media;
+          }
           if((attempts.get(row)?.count||0)>=2){const control=candidates.find(item=>item.nativeButton&&!failedSources.get(row)?.has(item.key));if(control)media=control;}
-          const weeklyReply=output==='video'&&!media&&[state.rowErrors[row.fileToken],
+          const quotaReply=output==='video'&&!media&&[state.rowErrors[row.fileToken],
             !state.streaming&&state.rowTexts[row.fileToken],
-            groupQuotaReply].find(videoWeeklyLimit);
-          if(weeklyReply){
-            row.onVideoQuota?.();
-            row.reject(fail(VIDEO_WEEKLY_LIMIT,replyPreview(weeklyReply),429));
+            groupQuotaReply].find(value=>videoLimitCode(value));
+          if(quotaReply){
+            row.onVideoQuota?.(videoLimitCode(quotaReply));
+            row.reject(fail(videoLimitCode(quotaReply),replyPreview(quotaReply),429));
             this.sharedSignals.delete(row.fileToken);
             continue;
           }
@@ -907,12 +913,12 @@ export class MuseBrowser {
           const blocked=state.unsupported.filter(item=>item.owner===row.fileToken);
           if(!media&&blocked.length){if(!unsupportedSince.has(row.fileToken))unsupportedSince.set(row.fileToken,Date.now());if(!state.streaming&&Date.now()-unsupportedSince.get(row.fileToken)>=5000&&Date.now()-stableSince>=this.replyQuietMs){row.reject(fail('MUSE_MEDIA_UNREADABLE',`MEDIA_URL_UNSUPPORTED: Liên kết của ${row.label} chưa có nguồn tệp hỗ trợ. Loại liên kết: ${[...new Set(blocked.map(item=>item.scheme+' ('+item.locationClass+', '+item.element+')'))].join(', ')}. Các ô khác tiếp tục; chưa tạo lại yêu cầu.`,502));this.sharedSignals.delete(row.fileToken);continue;}}
           else unsupportedSince.delete(row.fileToken);
-          if(!media||downloads.has(row))continue;const last=attempts.get(row);if(last?.key===media.key&&last.nextAt>Date.now())continue;
+          if(!media||(previous?.key===media.key&&previous.nextAt>Date.now()))continue;
           if(row.signal.aborted){row.reject(row.signal.reason);this.sharedSignals.delete(row.fileToken);continue;}
           downloads.add(row);row.onStage('downloading');
           void this.downloadMedia(page,{...media,tryMissingControl:(attempts.get(row)?.count||0)>=2},output,row.signal).then(value=>{bindings[row.fileToken]=media.key;row.resolve({...value,captionPending:false});},error=>{
-            if(!row.signal.aborted&&(pendingMediaFile(error)||(media.uncertain&&/MEDIA_RESPONSE_NOT_MEDIA/.test(error.message)))){const count=(attempts.get(row)?.count||0)+1;attempts.set(row,{key:media.key,count,nextAt:Date.now()+mediaRetryDelay(count)});downloads.delete(row);row.onStage('reply-received');return;}const tried=failedSources.get(row)||new Set();tried.add(media.key);failedSources.set(row,tried);if(!row.signal.aborted&&candidatesFor.get(row)?.some(item=>!tried.has(item.key))){downloads.delete(row);row.onStage('reply-received');return;}row.reject(error);
-          }).finally(()=>{if(row.done)this.sharedSignals.delete(row.fileToken)});
+            if(!row.signal.aborted&&((output==='video'?retryableVideo(error):pendingMediaFile(error))||(media.uncertain&&/MEDIA_RESPONSE_NOT_MEDIA/.test(error.message)))){const count=(attempts.get(row)?.count||0)+1;attempts.set(row,{key:media.key,count,nextAt:Date.now()+mediaRetryDelay(count)});downloads.delete(row);row.onStage('reply-received');return;}const tried=failedSources.get(row)||new Set();tried.add(media.key);failedSources.set(row,tried);if(!row.signal.aborted&&candidatesFor.get(row)?.some(item=>!tried.has(item.key))){downloads.delete(row);row.onStage('reply-received');return;}row.reject(error);
+          }).finally(()=>{downloads.delete(row);if(row.done)this.sharedSignals.delete(row.fileToken)});
         }
         // The provider can reopen its composer while video generation is
         // still running. Advance on confirmed delivery and an editable input.
@@ -926,10 +932,10 @@ export class MuseBrowser {
         }
         if(deliveryConfirmed&&!state.streaming&&!downloads.size&&!state.media.length&&Date.now()-stableSince>=30000)
           throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo đã giao video nhưng không thấy tệp tải trong cuộc trò chuyện. Không gửi lại prompt.',409);
-        if(!deliveryConfirmed&&!state.streaming&&!state.media.length&&state.text&&Date.now()-stableSince>=this.replyQuietMs){
+        if(!deliveryConfirmed&&!downloads.size&&!state.streaming&&!state.media.length&&state.text&&Date.now()-stableSince>=this.replyQuietMs){
           const problem=replyProblem(state.generalText);if(problem){const error=fail(problem,`Muse chưa tạo ${output==='video'?'video':'ảnh'} cho lượt gộp: ${replyPreview(state.generalText)}`,422);if(problem==='MUSE_PARALLEL_LIMIT'&&/no (?:videos?|images?|generations?) (?:were|was|have been|has been) (?:created|started)|did not start any|chưa tạo.*(?:video|ảnh) nào|không tạo được.*(?:video|ảnh) nào/i.test(state.generalText))error.safeSerialRetry=true;throw error;}
         }
-        if(!state.streaming&&state.unclaimed&&state.completedRows>=rows.length&&this.sharedSignals.size<=rows.filter(row=>!row.done).length&&Date.now()-stableSince>=Math.max(8000,this.replyQuietMs))throw fail('MUSE_BATCH_UNMATCHED',`Đã thấy ${unique} nguồn media và nhãn hoàn thành nhưng chỉ ghép được ${Object.keys(state.matches).length}/${rows.length} ô. Dùng Nhận lại từ Muse để chỉ lấy tệp đã tạo, không gửi lại prompt.`,409);
+        if(!downloads.size&&!rows.some(row=>!row.done&&attempts.has(row))&&!state.streaming&&state.unclaimed&&state.completedRows>=rows.length&&this.sharedSignals.size<=rows.filter(row=>!row.done).length&&Date.now()-stableSince>=Math.max(8000,this.replyQuietMs))throw fail('MUSE_BATCH_UNMATCHED',`Đã thấy ${unique} nguồn media và nhãn hoàn thành nhưng chỉ ghép được ${Object.keys(state.matches).length}/${rows.length} ô. Dùng Nhận lại từ Muse để chỉ lấy tệp đã tạo, không gửi lại prompt.`,409);
         await pause(this.pollMs);
       }
       if(deliveryConfirmed)throw fail('MUSE_VIDEO_NOT_ATTACHED','Muse báo đã giao video nhưng chưa tìm thấy tệp khớp với ô này. Mở đúng cuộc trò chuyện và bấm Nhận lại từ Muse.',409);
@@ -956,7 +962,7 @@ export class MuseBrowser {
       if(!saved)throw fail('MUSE_RECOVER_HISTORY_MISSING','Chưa tìm được lượt có đúng prompt và số ô trong cuộc trò chuyện đang mở. Mở đúng cuộc trò chuyện trong Đăng nhập Muse trong tool, mở rộng tin nhắn prompt rồi bấm Nhận lại.',404);
       const baseline=await frame.evaluate(inspectBatchDOM,{marker:saved.marker,rows:saved.rows,captureOnly:true,beforeMarker:true,output:data.output});
       const deadline=Date.now()+Math.min(30000,this.timeoutMs);let state,revealed=false;
-      let pendingPreview;
+      let pendingPreview,retries=0;
       do{
         signal.throwIfAborted();
         const options={marker:saved.marker,rows:saved.rows,baseline:baseline.keys,baselineTexts:baseline.texts,acknowledged:true,output:data.output,allowScopedLabels:!saved.single};
@@ -990,8 +996,10 @@ export class MuseBrowser {
               return result;
             }catch(error){if(signal.aborted)throw error;lastError=error}
           }
-          if(!saved.single||!media.previewId||!lastError?.message.includes('NO_VIDEO_SOURCE'))throw lastError;
+          if(data.output!=='video'||!retryableVideo(lastError))throw lastError;
           pendingPreview=lastError;
+          await pause(Math.max(0,Math.min(deadline-Date.now(),mediaRetryDelay(++retries))),signal);
+          continue;
         }
         await pause(Math.min(300,this.pollMs),signal);
       }while(Date.now()<deadline);
@@ -1032,7 +1040,7 @@ export class MuseBrowser {
     let pendingPreview;
     const unusableSources=new Set();
     const fileRetries=new Map();
-    const previewRetries=new Map();
+
     try {
       await editor.press('Enter');
       let pollDelay=0;
@@ -1088,10 +1096,10 @@ export class MuseBrowser {
           throw fail('MUSE_SHARED_CONVERSATION', 'Một hội thoại nhận nhiều yêu cầu xen kẽ. Tool dừng để tránh lấy nhầm ảnh; hãy chuẩn bị lại các ô trước khi chạy tiếp. Không tự gửi lại.', 409);
         }
         if(output==='video'&&result.anchored){
-          const quotaReply=[result.error,!result.streaming&&!result.videos.length&&result.latestReply].find(videoWeeklyLimit);
+          const quotaReply=[result.error,!result.streaming&&!result.videos.length&&result.latestReply].find(value=>videoLimitCode(value));
           if(quotaReply){
-            onVideoQuota?.();
-            throw fail(VIDEO_WEEKLY_LIMIT,replyPreview(quotaReply),429);
+            onVideoQuota?.(videoLimitCode(quotaReply));
+            throw fail(videoLimitCode(quotaReply),replyPreview(quotaReply),429);
           }
         }
         if(result.error){const capacity=/concurren|at (?:the same|a) time|already (?:generating|processing)|too many (?:active|parallel|simultaneous)|tác vụ.{0,40}đồng thời/i.test(result.error);const error=fail(capacity?'MUSE_PARALLEL_LIMIT':'MUSE_GENERATION_ERROR',result.error);if(capacity)error.safeSerialRetry=true;throw error;}
@@ -1103,7 +1111,7 @@ export class MuseBrowser {
         if(output==='video'&&!sharedConversation&&videoReady(result.contextText))delivered=true;
         if (output === 'text' && result.anchored && result.text && !result.streaming && Date.now() - stableSince >= this.quietMs) return { text: result.text };
         const media = sharedConversation?result.namedMedia:output === 'video'
-          ? result.videos.find(item=>!unusableSources.has(item.src)&&(previewRetries.get(item.src)?.at||0)<=Date.now()&&(fileRetries.get(item.src)?.at||0)<=Date.now())
+          ? result.videos.find(item=>!unusableSources.has(item.src)&&(fileRetries.get(item.src)?.at||0)<=Date.now())
           : output === 'image' ? result.images[0] : null;
         if (media && (sharedConversation||!result.streaming||output==='video')) {
           onStage('downloading');
@@ -1119,14 +1127,10 @@ export class MuseBrowser {
             if(error.message.includes('MUSE_VIDEO_MISMATCH')){
               invalidVideo=error;
               unusableSources.add(media.src);
-            }else if(output==='video'&&pendingMediaFile(error)){
+            }else if(output==='video'&&retryableVideo(error)){
+              pendingPreview=error;
               const count=(fileRetries.get(media.src)?.count||0)+1;
               fileRetries.set(media.src,{at:Date.now()+mediaRetryDelay(count),count});
-            }else if(media.previewId&&error.message.includes('MUSE_VIDEO_PREVIEW: NO_VIDEO_SOURCE')){
-              pendingPreview=error;
-              const retries=previewRetries.get(media.src)?.count||0;
-              if(retries>=1)unusableSources.add(media.src);
-              else previewRetries.set(media.src,{at:Date.now()+1200,count:retries+1});
             }else throw error;
             continue;
           }

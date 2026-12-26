@@ -13,7 +13,7 @@ export class MuseAccounts {
     this.shutdown=new AbortController();this.waiters=new Map();this.fallbacks=new Map();this.fallbackRequested=new Map();
     this.onSelect = onSelect; this.selectedId = 1; this.singleId = 1; this.drivers = new Map(); this.usage = new Map(); this.labels = [];
     this.onLabelsChanged=onLabelsChanged;
-    this.supportsMultiAccount = true; this.images = new Map(); this.videoQuotaBatches = new Set();
+    this.supportsMultiAccount = true; this.images = new Map(); this.videoQuotaBatches = new Map();
     this.checkProxyIP=checkProxyIP;this.proxyStatus=proxyStatus;this.configureProxy=configureProxy;this.restoring=false;
     this.persistenceStatus=persistenceStatus;this.saveSessions=saveSessions;
   }
@@ -214,13 +214,14 @@ export class MuseAccounts {
     const quotaKey=method==='generateVideo'&&data.batchId?`${id}:${data.batchId}`:null;
     const beforeCompose=()=>{
       if(quotaKey&&this.videoQuotaBatches.has(quotaKey)){
+        if(this.videoQuotaBatches.get(quotaKey)==='MUSE_VIDEO_LIMIT')throw fail('MUSE_VIDEO_LIMIT_QUEUED','Muse báo hết lượt tạo video. Ô này chưa gửi.',429);
         throw fail(VIDEO_WEEKLY_LIMIT_QUEUED,'Muse đã báo hết hạn mức video 7 ngày. Ô này chưa gửi.',429);
       }
     };
-    const onVideoQuota=()=>{
+    const onVideoQuota=(code=VIDEO_WEEKLY_LIMIT)=>{
       if(!quotaKey)return;
-      this.videoQuotaBatches.add(quotaKey);
-      while(this.videoQuotaBatches.size>MAX_ACCOUNTS)this.videoQuotaBatches.delete(this.videoQuotaBatches.values().next().value);
+      this.videoQuotaBatches.set(quotaKey,code);
+      while(this.videoQuotaBatches.size>MAX_ACCOUNTS)this.videoQuotaBatches.delete(this.videoQuotaBatches.keys().next().value);
     };
     beforeCompose();
     const task=quotaKey?{...data,beforeCompose,onVideoQuota}:data;
@@ -237,7 +238,7 @@ export class MuseAccounts {
         return result;
       }catch(error){
         if(signal.aborted)throw error;
-        if(error.message.startsWith(VIDEO_WEEKLY_LIMIT+':'))onVideoQuota();
+        if(/^MUSE_VIDEO_(?:WEEKLY_)?LIMIT:/.test(error.message))onVideoQuota(error.message.split(':')[0]);
         if(error.parallelFailure){this.fallback(id,error);}
         if(!retried&&error.parallelFailure&&(error.notSubmitted===true||error.safeSerialRetry===true)){
           retried=true;retry=this.acquire(id,request,signal);if(typeof retry!=='function')retry.catch(()=>{});

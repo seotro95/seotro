@@ -124,3 +124,19 @@ test('the batch session check uses saved sessions and skips an unsigned profile'
   assert.deepEqual(opened,[[1,false],[3,false]]);
   assert.deepEqual(closed,[1,3]);
 });
+
+import {videoLimitCode} from '../muse-reply.mjs';
+test('video quota is specific to explicit exhaustion, not missing files, policy or concurrency',async()=>{
+  assert.equal(videoLimitCode('Your video limit for the last 7 days has been reached.'),'MUSE_VIDEO_WEEKLY_LIMIT');
+  assert.equal(videoLimitCode('Bạn đã hết lượt tạo video trong tuần này.'),'MUSE_VIDEO_WEEKLY_LIMIT');
+  for(const reply of ["You've reached your daily video generation limit.","Bạn đã hết lượt tạo video.","You have no video generations remaining."])
+    assert.equal(videoLimitCode(reply),'MUSE_VIDEO_LIMIT');
+  for(const reply of ['Too many parallel videos','Video could not be generated','No video source','Your video limit has not been reached','Bạn đã đạt giới hạn tạo video đồng thời'])
+    assert.equal(videoLimitCode(reply),null);
+  const pool=new MuseAccounts({createDriver:()=>({maxConcurrency:1,close:async()=>{},generateVideo:async()=>{throw Error('MUSE_VIDEO_LIMIT: daily')}})});
+  try{
+    const task={batchId:crypto.randomUUID(),accountId:1,sceneId:1};
+    await assert.rejects(pool.generateVideo(task,new AbortController().signal),/MUSE_VIDEO_LIMIT:/);
+    await assert.rejects(pool.generateVideo({...task,sceneId:2},new AbortController().signal),/MUSE_VIDEO_LIMIT_QUEUED:/);
+  }finally{await pool.close()}
+});

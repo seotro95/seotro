@@ -9,8 +9,19 @@ test('five native cards with thirteen replies and delayed interleaved captions c
  try{
   await pool.connect(1);await driver.active.page.getByRole('button',{name:'Fixture login',exact:true}).click();await driver.refreshActive();await pool.prepareSingle(control.signal,5,1);
   const batchId=crypto.randomUUID(),submissionGroup={id:crypto.randomUUID(),size:5};const requests=Array.from({length:5},(_,i)=>({accountId:1,sceneId:i+1,batchId,submissionGroup,prompt:'Saved landscape '+(i+1),modelDisplayName:'Omni 1.1 Flash',durationSeconds:10,resolution:'1080p',aspectRatio:'16:9'}));
+  const original=driver.downloadMedia.bind(driver);
+  const failed=new Set();
+  driver.downloadMedia=async(frame,media,output,signal)=>{
+    if(!failed.has(media.key)){
+      failed.add(media.key);
+      throw Error(failed.size%2?'MUSE_VIDEO_PREVIEW: NO_VIDEO_SOURCE':'MEDIA_HTTP_503');
+    }
+    return original(frame,media,output,signal);
+  };
   all=Promise.all(requests.map(data=>pool.generateVideo(data,control.signal)));await until(()=>fixture.state.pending.size===5);assert.equal(fixture.state.chatMessages.length,1);assert.equal(fixture.state.peak,5);
   for(const release of [...fixture.state.pending.values()].reverse())release();const results=await all;assert.equal(results.length,5);assert.equal(driver.maxConcurrency,5,'Attribution must not lower working concurrency to one');
+  assert.equal(failed.size,5);
+  driver.downloadMedia=original;
   const editor=driver.active.page.locator('#fixture-editor');await editor.fill('Keep this unrelated unsent draft');
   const before={messages:fixture.state.chatMessages.length,submitted:fixture.state.submitted.length,pages:driver.active.page.context().pages().length};
   // Re-render history as separate, lazy players with no src, plus a model
@@ -36,8 +47,10 @@ test('five native cards with thirteen replies and delayed interleaved captions c
   let openTransfers;
   const holdTransfers=new Promise(resolve=>openTransfers=resolve);
   driver.downloadMedia=async(frame,media,output,signal)=>{
+    const first=!pendingTransfers.has(media.key);
     pendingTransfers.add(media.key);
     await holdTransfers;
+    if(first)throw Error('MEDIA_HTTP_404');
     return download(frame,media,output,signal);
   };
   const recovery=Promise.all(requests.map(data=>pool.recoverMedia({...data,output:'video'},control.signal)));
